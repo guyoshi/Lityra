@@ -6,7 +6,7 @@
 
 — Não vou gastar o que me resta de força pra coçar teu nariz, Genrir.
 
-O sujeito tava deitado de bruços a pouco mais de um braço de distância de mim. Tentou erguer a mão, conseguiu tirá-la do chão e desistiu.
+O sujeito tava deitado de bruços a pouco mais de um braço de distância de mim. Até conseguiu tirar a mão do chão, mas desistiu de erguê-la.
 
 — Filho da puta.
 
@@ -16,7 +16,7 @@ O sujeito tava deitado de bruços a pouco mais de um braço de distância de mim
 
 Amanda soltou uma risada. Eu teria dado um soco nele se não estivesse ocupado tentando levantar a cabeça.
 
-Aquelas celas eram umas porcarias. As paredes transparentes permitiam que víssemos os prisioneiros do outro lado do corredor, mas a gravidade lá dentro era tão forte que mal conseguíamos nos arrastar. A minha prótese pesava uma barbaridade. Eu tinha conseguido apoiar o queixo sobre ela antes de o campo aumentar. Agora não sabia como tirá-la dali.
+Aquelas celas eram umas porcarias. As paredes transparentes permitiam que víssemos os prisioneiros do outro lado do corredor, mas a gravidade lá dentro era tão forte que mal conseguíamos nos arrastar. Meu braço de metal pesava uma barbaridade. Eu tinha conseguido apoiar o queixo sobre ela antes de o campo aumentar. Agora não sabia como tirá-la dali.
 
 Hardman estava sentado junto à parede, com as pernas esticadas e os braços sobre os joelhos.
 
@@ -26,9 +26,7 @@ Hardman estava sentado junto à parede, com as pernas esticadas e os braços sob
 
 Um guarda conduzia dois detidos pelo corredor. Um deles tinha a pele esverdeada e uma espécie de membrana que se estendia do queixo até o peito. O outro era tão baixo e largo que precisou passar de lado pela porta da cela.
 
-Na cápsula vizinha estavam Kord, Buni, Vivian e O'reilly.
-
-Kord tava me olhando havia um bom tempo.
+Na cápsula vizinha estavam Buni, Vivian, O’reilly e Kord, que tava me olhando havia um bom tempo.
 
 — Que foi, careca?
 
@@ -38,7 +36,7 @@ Kord tava me olhando havia um bom tempo.
 
 — Tô pensando no que vou fazer com você quando conseguir levantar.
 
-O'reilly apoiou a mão no chão.
+O’reilly apoiou a mão no chão.
 
 — Guarda essa discussão pra depois, irmão.
 
@@ -52,7 +50,7 @@ Buni soltou um gemido. Vivian virou-se imediatamente pra ele. O grandalhão tent
 
 — Não consigo respirar direito.
 
-O'reilly chamou os guardas.
+O’reilly chamou os guardas.
 
 Um deles aproximou-se da divisória, examinou as leituras e falou no comunicador. Outro homem apareceu no corredor, com um dispositivo preso ao antebraço. Consultou os indicadores da cela e reduziu o campo.
 
@@ -64,9 +62,7 @@ Buni assentiu.
 
 — Melhorou.
 
-O homem permaneceu ali até que o indicador de respiração estabilizasse. Em seguida, fez o mesmo ajuste nas outras cápsulas.
-
-Consegui me sentar.
+O homem ficou ali até o indicador de respiração estabilizar e fez o mesmo ajuste nas outras cápsulas. Finalmente consegui me sentar.
 
 Genrir coçou o nariz.
 
@@ -74,7 +70,7 @@ Genrir coçou o nariz.
 
 O guarda nem olhou na direção dele.
 
-Hardman ficou observando o dispositivo que o homem usava. Do outro lado da divisória, O'reilly acompanhou a abertura de uma das celas.
+Hardman ficou observando o dispositivo que o homem usava. Do outro lado da divisória, O’reilly acompanhou a abertura de uma das celas.
 
 — Viu? — perguntou o engenheiro.
 
@@ -88,7 +84,7 @@ Hardman fez sinal pra que eu falasse mais baixo.
 
 — Então a gente chama o filho da puta e pega o controle.
 
-— Que ideia extraordinária, Jasmey. Por que não solicita também a chave da estação?
+— Excelente, Jasmey. Quer que eu peça a chave da estação também?
 
 Amanda aproximou-se de nós.
 
@@ -116,11 +112,11 @@ Kord olhou pra mim.
 
 — Você devia parar de prometer coisa pros outros.
 
-O'reilly sentou-se ao lado de Buni.
+O’reilly sentou-se ao lado de Buni.
 
 — A gente sai daqui junto, meu amigo.
 
-— Relaxa, O'reilly. Quem tá usando o chapéu de capitão aqui?
+— Relaxa, O’reilly. Quem tá usando o chapéu de capitão aqui?
 
 — Até um cabide consegue usar um chapéu, Badrock.
 
@@ -130,7 +126,7 @@ Olhei pro sujeito.
 
 Genrir começou a rir. Até Buni deu um sorriso.
 
-O'reilly balançou a cabeça.
+O’reilly balançou a cabeça.
 
 — Você entendeu.
 
@@ -144,7 +140,7 @@ Levantei-me.
 
 ***
 
-A mulher de cabelos brancos estava sentada do outro lado de uma mesa, com o Nixstick apoiado sobre um recipiente estreito. Um oficial permanecia junto à porta.
+A mulher de cabelos brancos tava sentada do outro lado da mesa, com o Nixstick apoiado sobre um recipiente estreito. Um oficial permanecia junto à porta.
 
 Sentei na cadeira que me indicaram.
 
@@ -156,7 +152,7 @@ Sentei na cadeira que me indicaram.
 
 — Não estou presa, senhor Badrock.
 
-Aproximei o rosto do objeto.
+Inclinei-me sobre a mesa pra sentir melhor o cheiro.
 
 — Posso experimentar?
 
@@ -256,7 +252,7 @@ Fiquei olhando a imagem da nossa carga.
 
 Pensei um pouco.
 
-— Tá terminado.
+— Terminei.
 
 Cyrus chamou o guarda.
 
@@ -274,11 +270,11 @@ Quando voltei à cela, Amanda já estava lá.
 
 Hardman cruzou os braços.
 
-— Afirmar que estivemos na Aurora também desperta um interesse que preferiria evitar.
+— Dizer que estivemos na Aurora também pode despertar um interesse que eu preferiria evitar.
 
 — Eles já tinham encontrado a carga, Hardman.
 
-— Isso é verdade.
+Hardman fez uma careta.
 
 Amanda olhou pra mim.
 
@@ -294,7 +290,7 @@ Amanda olhou pra mim.
 
 Gostei daquela resposta.
 
-Do outro lado do corredor, O'reilly retornou acompanhado do Custodiante. O campo foi reduzido durante sua entrada, e a porta fechou-se novamente.
+Do outro lado do corredor, O’reilly retornou acompanhado do Custodiante. O campo foi reduzido durante sua entrada, e a porta fechou-se novamente.
 
 — E aí? — perguntou Kord.
 
@@ -302,7 +298,7 @@ Do outro lado do corredor, O'reilly retornou acompanhado do Custodiante. O campo
 
 — Como é?
 
-O'reilly se acomodou junto a Buni.
+O’reilly se sentou junto a Buni.
 
 — Já tive uns problemas com a Sombra.
 
@@ -324,7 +320,7 @@ Genrir começou a rir.
 
 — Matou alguém?
 
-O'reilly olhou pra ele.
+O’reilly olhou pra ele.
 
 — Depois eu conto.
 
@@ -340,7 +336,7 @@ Hardman aproximou-se da divisória.
 
 — Parece uma excelente ideia — falei.
 
-O'reilly olhou pra mim.
+O’reilly olhou pra mim.
 
 — Seria melhor se você não tivesse atirado neles depois de salvar o homem. Ela disse que o resgate vai constar no relatório, mas não vai apagar o ataque.
 
@@ -354,7 +350,7 @@ O'reilly olhou pra mim.
 
 Hardman assentiu.
 
-— E, neste momento, eles não precisam de nossa ajuda para manter-nos presos.
+— E, por enquanto, eles conseguem muito bem nos manter presos sem nossa ajuda.
 
 Buni baixou a cabeça.
 
@@ -368,27 +364,27 @@ Hardman acompanhou seu olhar.
 
 ***
 
-Ficamos detidos por mais de uma volta. Cada vez que perguntávamos quando poderíamos sair, recebíamos a mesma resposta. A investigação ainda não terminara.
+Ficamos detidos por mais de uma volta. Toda vez que perguntávamos quando poderíamos sair, os guardas diziam que a investigação ainda não tinha terminado.
 
 O Dr. Halverin confirmou que a amostra apresentava propriedades compatíveis com os registros antigos do gerbe. Cyrus ordenou que mantivessem a carga sob apreensão até verificarem sua origem. Hardman foi chamado novamente para falar sobre a Aurora e os registros do buraco negro.
 
-Quando retornou, parecia mais cansado do que irritado.
+Quando voltou, esfregou os olhos antes de se sentar.
 
 — Eles querem comparar nossas medições com os dados de outros observatórios.
 
 — E dá pra fazer isso?
 
-— Eventualmente. Não será rápido.
+— Dá. Só que isso pode levar um bom tempo.
 
 Kord socou a parede.
 
 — A gente vai ficar aqui enquanto eles estudam aquela porra?
 
-O'reilly fez sinal pra que se aproximasse.
+O’reilly fez sinal pra que se aproximasse.
 
 — Temos que sair antes que mudem a gente de lugar.
 
-Vivian bateu duas vezes na divisória. Quando todos olharam, indicou o corredor e imitou o movimento que um dos guardas fazia ao usar a ferramenta de manutenção.
+Vivian bateu duas vezes na divisória pra chamar nossa atenção e imitou o movimento que um dos guardas fazia ao usar a ferramenta de manutenção.
 
 Hardman a acompanhou com atenção.
 
@@ -410,7 +406,7 @@ Amanda aproximou-se.
 
 — Deixa comigo.
 
-O'reilly apontou pros registros acima das portas.
+O’reilly apontou pros registros acima das portas.
 
 — E depois? A gente ainda precisa chegar às docas.
 
@@ -424,15 +420,15 @@ Vivian fez sinal de que sabia quais eram as caixas.
 
 — E se a porta do hangar estiver fechada? — perguntei.
 
-— Aí teremos um problema — disse Hardman.
+— Aí teremos outro problema — disse Hardman.
 
 — Excelente plano.
 
 — Pode apresentar outro.
 
-— Não, gostei desse.
+— Não, esse tá ótimo.
 
-O'reilly aproximou o rosto da divisória.
+O’reilly aproximou o rosto da divisória.
 
 — Quando sairmos, ninguém vai correr pra um lado diferente sem avisar. Entenderam?
 
@@ -454,21 +450,21 @@ Vi o terceiro oficial deixar a ferramenta sobre a bancada enquanto conferia a id
 
 Vivian aproximou-se para mostrar um sinal.
 
-Depois não consegui ver direito o que fez. O guarda se virou quando Amanda levantou a voz. A mulher voltou pra sua cápsula, sentou-se e, quando Hardman olhou na direção dela, mostrou rapidamente uma ponta metálica por baixo da manga.
+Não consegui ver direito o que ela fez porque Amanda levantou a voz e o guarda se virou. Vivian voltou pra sua cápsula e, assim que Hardman olhou na direção dela, mostrou uma ponta metálica por baixo da manga.
 
 O engenheiro ergueu as sobrancelhas.
 
 Genrir abriu um sorriso.
 
-Ainda precisávamos que a ferramenta chegasse à outra cela. O'reilly pediu água para Buni, que tinha começado a tossir. Quando o guarda abriu a cápsula, Vivian levantou-se para entregar o recipiente vazio. O Custodiante aproximou-se para conferir o campo.
+Ainda precisávamos que a ferramenta chegasse à outra cela. O’reilly pediu água para Buni, que tinha começado a tossir. Quando o guarda abriu a cápsula, Vivian levantou-se para entregar o recipiente vazio. O Custodiante aproximou-se para conferir o campo.
 
 Amanda chamou o oficial que estava diante de nós.
 
 — Ele tá passando mal outra vez!
 
-Os homens olharam pra Buni. O'reilly levou o grandalhão até a entrada da cápsula.
+Os homens olharam pra Buni. O’reilly levou o grandalhão até a entrada da cápsula.
 
-Vivian apontou pra parede ao lado da porta. Um dos indicadores começou a piscar. A luz se distorceu por um instante, como se o vidro tivesse ficado ondulado.
+Vivian apontou pra parede ao lado da porta. Um dos indicadores começou a piscar. Por um instante, a luz atravessou o vidro em ondas.
 
 O Custodiante consultou seu dispositivo.
 
@@ -478,11 +474,11 @@ Hardman percebeu o que ela tinha feito.
 
 — Agora.
 
-Genrir segurou a divisória antes que a porta da nossa cela fechasse. Amanda puxou-o pra dentro e o guarda tentou impedir que se aproximassem.
+Genrir segurou a porta da nossa cela antes que fechasse. Amanda puxou o guarda pra dentro quando ele tentou afastar Genrir.
 
 A garota derrubou o oficial. Eu agarrei o braço dele e Genrir ajudou a retirar sua arma. Hardman tomou a ferramenta que Vivian tinha conseguido passar pela abertura entre as duas portas durante a confusão.
 
-O Custodiante tentou elevar a gravidade. O'reilly e Kord puxaram Buni para fora da cápsula antes que o campo atingisse a intensidade anterior. Vivian ficou junto à parede, fazendo sinais desesperados.
+O Custodiante tentou elevar a gravidade. O’reilly e Kord puxaram Buni para fora da cápsula antes que o campo atingisse a intensidade anterior. Vivian ficou junto à parede, fazendo sinais desesperados.
 
 Hardman abriu o painel de serviço e trabalhou no mecanismo. As portas de nosso trecho pararam de responder ao controle do Custodiante.
 
@@ -504,7 +500,7 @@ Passamos pelo corredor técnico antes que chegassem outros guardas. Hardman abri
 
 — A barriga foi. Falta a bunda!
 
-O'reilly mandou que parassem de berrar.
+O’reilly mandou que parassem de berrar.
 
 Chegamos à área de inspeção. A passagem dava pra uma varanda de serviço acima do hangar. Vi a Princesa na baía principal, presa por estruturas de contenção. Havia veículos de carga perto dela. A Prosépina aparecia através de uma abertura do hangar vizinho.
 
@@ -514,7 +510,7 @@ Descemos.
 
 Recuperei meu chapéu antes de qualquer outra coisa. Vivian encontrou o recipiente de seus instrumentos e retirou um embrulho que reconheci. Era o Olho de Domongo. Estava coberto por tecido, sem nenhum brilho. Ela o guardou junto às demais coisas que pegara da Princesa.
 
-Hardman recuperou o cronógrafo. O'reilly e Kord trouxeram as armas e os equipamentos que conseguiram localizar. Peguei minha bolsa e enfiei-a por dentro da roupa.
+Hardman recuperou o cronógrafo. O’reilly e Kord trouxeram as armas e os equipamentos que conseguiram encontrar. Peguei minha bolsa e enfiei-a por dentro da roupa.
 
 — Vamos pra Princesa! — gritei.
 
@@ -552,7 +548,7 @@ Hardman chegou ao painel do suporte e pediu que eu ligasse os sistemas internos.
 
 — Aguarde!
 
-Genrir ficou na escotilha até o engenheiro retornar. O'reilly ajudou-o a subir. Amanda fechou a entrada.
+Genrir ficou na escotilha até Hardman voltar. O’reilly ajudou o engenheiro a subir. Amanda fechou a entrada.
 
 A estrutura de contenção se soltou.
 
@@ -562,13 +558,13 @@ Puxei a Prosépina pra cima e passei pela abertura antes que a barreira terminas
 
 Saímos do entreposto com três embarcações da Sombra atrás de nós.
 
-A Prosépina era muito mais rápida desacoplada. Reconheci a resposta dos controles e fiz uma curva em torno da estrutura externa da estação. Amanda encontrou uma trajetória livre dos veículos de patrulha, e Hardman verificou a energia disponível.
+Desacoplada, a Prosépina era muito mais ágil. Fiz uma curva em torno da estrutura externa da estação. Amanda encontrou uma trajetória livre dos veículos de patrulha, e Hardman verificou a energia disponível.
 
 — Não podemos ir a Sumatram por este caminho. Eles têm outras unidades na rota.
 
 — Então escolhe outro lugar.
 
-O'reilly consultou a Carta.
+O’reilly consultou a Carta.
 
 — Velas. O sistema tem governo próprio e não possui acordo de patrulha com a Sombra.
 
@@ -578,7 +574,7 @@ Hardman calculou a distância.
 
 — Eles podem continuar vindo atrás da gente — disse Amanda.
 
-— Até a borda do sistema — respondeu O'reilly. — Pra entrar, precisam pedir autorização.
+— Até a borda do sistema — respondeu O’reilly. — Pra entrar, precisam pedir autorização.
 
 — Então vamos pra lá.
 
@@ -588,19 +584,17 @@ Conseguimos ganhar distância antes de iniciar a dobra. As luzes da estação de
 
 Mudamos de rota no próximo farol. A patrulha ainda vinha atrás. Quando nos aproximamos da fronteira de Velas, a autoridade local exigiu identificação e informou que as unidades estrangeiras deveriam aguardar autorização fora do sistema.
 
-Amanda transmitiu o pedido de entrada da Prosépina como embarcação civil em trânsito, com os dados que o porto exigia. A autorização demorou. Passei o tempo olhando os indicadores da patrulha.
+Amanda transmitiu o pedido de entrada da Prosépina como embarcação civil em trânsito, com os dados que o porto exigia. A autorização demorou, e passei esse tempo de olho nos indicadores da patrulha.
 
 Uma das naves da Sombra chegou à borda.
 
 A voz do oficial informou que comunicaria nossa situação às autoridades de Velas.
 
-O'reilly soltou o ar.
+O’reilly soltou o ar.
 
 — Agora entra, irmão.
 
-Entramos.
-
-As naves policiais ficaram pra trás.
+Entramos e deixamos as naves policiais pra trás.
 
 ***
 
@@ -610,7 +604,7 @@ Kord foi o primeiro a pedir uma bebida.
 
 — Procura nos compartimentos — respondi.
 
-Hardman tirou o cinto. Vivian estava sentada perto de Amanda, com o rosto cansado. Buni tinha conseguido encontrar uma garrafa de água e ofereceu a ela.
+Hardman soltou o cinto do assento. Vivian estava sentada perto de Amanda, com o rosto cansado. Buni tinha conseguido encontrar uma garrafa de água e ofereceu a ela.
 
 Genrir jogou-se numa cadeira.
 
@@ -618,7 +612,7 @@ Genrir jogou-se numa cadeira.
 
 — Foi só uma voltinha.
 
-O'reilly abriu o registro de horários.
+O’reilly abriu o registro de horários.
 
 — Já passaram as três voltas.
 
@@ -638,7 +632,7 @@ Hardman olhou pro painel. Depois pro corredor.
 
 Ele ficou me olhando.
 
-Kord parou na entrada do compartimento de carga. Olhou pra dentro. Virou a cabeça bem devagar.
+Kord parou na entrada do compartimento de carga e virou a cabeça bem devagar depois de olhar lá dentro.
 
 — Não.
 
