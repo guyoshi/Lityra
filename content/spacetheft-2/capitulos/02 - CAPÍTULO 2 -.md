@@ -1,6 +1,6 @@
 — Aquele ali também.
 
-O vendedor olhou na direção que eu apontava.
+O vendedor olhou pro carro que eu tinha apontado.
 
 — O senhor acabou de comprar dois veículos.
 
@@ -18,15 +18,15 @@ Genrir largou o copo que tinha na mão e foi até o veículo vermelho. Passou a 
 
 — Vai tomar no cu.
 
-O vendedor deu uma risadinha nervosa. Era um sujeito comprido, de pele azulada, com uma túnica prateada que provavelmente custava mais do que tudo que eu vestia. Pediu que o acompanhasse até a plataforma de demonstração.
+O vendedor deu uma risadinha nervosa. Era um sujeito comprido, de pele azulada, com uma túnica prateada que provavelmente custava mais do que tudo que eu vestia. Pediu pra eu acompanhá-lo até a plataforma de demonstração.
 
-Os carros levitavam a pouco menos de um metro do chão. Aquele preto tinha duas entradas largas de ventilação na frente, linhas luminosas percorrendo as laterais e um painel que se estendia por toda a largura do vidro. Quando encostei a mão na lataria, o vendedor mandou um dos auxiliares abrir a porta.
+Os carros levitavam a pouco menos de um metro do chão. O preto tinha duas entradas largas de ventilação na frente, luzes nas laterais e um painel que ocupava toda a largura do vidro. Quando encostei a mão na lataria, o vendedor mandou um dos auxiliares abrir a porta.
 
 — Propulsão gravitacional independente nas quatro extremidades. O modelo foi desenvolvido para circuitos de alta velocidade.
 
 — Quanto pega?
 
-Ele me mostrou os valores. Gostei tanto que nem esperei terminar a explicação.
+Ele me mostrou os números. Nem deixei o sujeito terminar a explicação.
 
 — Pode cobrar.
 
@@ -58,7 +58,7 @@ Buni se aproximou do carro preto e espiou o interior.
 
 Fechei a porta antes que Hardman terminasse.
 
-Abaixei o banco, examinei os pedais e procurei o controle lateral de inclinação. O carro respondeu com um ronco grave, e as linhas da pista de demonstração apareceram projetadas sobre o vidro.
+Abaixei o banco e procurei, junto aos pedais, o controle lateral de inclinação. O carro respondeu com um ronco grave, e as linhas da pista de demonstração apareceram projetadas sobre o vidro.
 
 Do outro lado do pátio, Genrir já tinha ligado o vermelho. Abaixou a janela.
 
@@ -96,7 +96,7 @@ Ele olhou pro painel que segurava. Depois olhou pros carros.
 
 Hardman levou as duas mãos à cabeça.
 
-A pista foi fechada ao público. Kord apareceu na varanda de observação com uma garrafa de necroriano e começou a berrar que apostava no carro vermelho. Amanda encostou-se no parapeito ao lado de Vivian. A ruiva fez alguns sinais.
+Fecharam a pista ao público. Kord apareceu na varanda de observação com uma garrafa de necroriano e começou a berrar que apostava no carro vermelho. Amanda encostou-se no parapeito ao lado de Vivian. A ruiva fez alguns sinais.
 
 Hardman respondeu alguma coisa que não consegui ouvir.
 
@@ -116,17 +116,11 @@ Genrir posicionou o carro na faixa de partida. Uma música começou a tocar nos 
 
 — Jasmey, eu só queria sentar.
 
-A luz mudou de cor.
-
-Saímos.
-
-Puta merda, que troço gostoso de pilotar.
+Assim que a luz mudou de cor, disparamos. Puta merda, que troço gostoso de pilotar.
 
 A primeira curva passava por cima de uma praça suspensa. Havia prédios de vidro esverdeado dos dois lados, jardins que desciam pelas fachadas e, mais abaixo, o mar de um azul tão forte que parecia emitir luz. Inclinei o carro e senti a força lateral me apertar contra o banco. Genrir apareceu junto à minha janela, sorrindo.
 
-Acelerei.
-
-Ele acelerou também.
+Acelerei, e o filho da puta acompanhou.
 
 — DEVAGAR! — gritou Buni.
 
@@ -138,17 +132,13 @@ Genrir cortou pela parte de dentro da curva seguinte. O idiota tinha aprendido a
 
 Vi o vermelho desaparecer pelo retrovisor.
 
-— Olha aí! — gritei.
+— Olha aí, Buni!
 
-Buni tava de olhos fechados.
+O grandalhão tava de olhos fechados.
 
 Na última subida, avistei o terraço da concessionária e o início da reta final. Genrir reapareceu à esquerda, um pouco atrás. Levantei dois dedos na direção dele.
 
-O desgraçado interpretou aquilo como um convite.
-
-Tentou me ultrapassar na entrada da curva.
-
-O carro dele bateu de leve no meu. O impacto fez o preto girar e o painel apitou. Corrigi a inclinação, reduzi a potência de um lado e consegui voltar a apontar pra pista. Só que agora tinha perdido a entrada da reta.
+O desgraçado interpretou aquilo como um convite e tentou me ultrapassar na entrada da curva. O carro dele bateu de leve no meu. O impacto fez o preto girar e o painel apitou. Corrigi a inclinação, reduzi a potência de um lado e consegui voltar a apontar pra pista. Só que agora tinha perdido a entrada da reta.
 
 Vi uma abertura entre duas estruturas de vidro.
 
@@ -158,15 +148,11 @@ Vi uma abertura entre duas estruturas de vidro.
 
 Passei por cima da divisória.
 
-O carro subiu alguns metros, atravessou o espaço entre as torres e chegou ao terraço de um hotel vizinho. O problema é que a pista daquele hotel não ficava onde eu imaginava.
-
-No lugar dela havia uma piscina.
+O carro subiu alguns metros, atravessou o espaço entre as torres e chegou ao terraço de um hotel vizinho. Onde eu imaginava que houvesse uma pista, havia uma piscina.
 
 Derrubei uma fileira de espreguiçadeiras, passei por cima de um sujeito que se jogou no chão e desliguei o impulso antes de acertar a parede. O carro desceu, raspou a borda da piscina e parou com a frente dentro da água.
 
-Buni não disse nada.
-
-Nem eu.
+Nem eu nem Buni dissemos nada.
 
 Uma senhora saiu de trás de uma coluna, abraçada a um vaso de plantas.
 
@@ -246,7 +232,7 @@ Genrir abriu uma garrafa.
 
 Hardman encarou o sujeito.
 
-O’reilly chegou logo depois, trazendo Buni pelo ombro. Vivian e Amanda vinham atrás.
+O’reilly chegou logo depois, com o braço sobre os ombros de Buni. Vivian e Amanda vinham atrás.
 
 — Tá tudo resolvido com o proprietário — disse O’reilly. — Consegui que não chamasse as autoridades locais, desde que a gente pague o reparo e deixe os carros fora do terraço.
 
@@ -352,7 +338,11 @@ Kord ficou parado com o pagamento na mão.
 
 — Tá bom, porra.
 
-Ela sorriu.
+Ela sorriu. O careca apontou pro Olho do Domongo, ainda apagado, preso ao cinto dela.
+
+— E esse troço aí, vai carregar até quando?
+
+Vivian deu um tapinha no Olho e pegou as compras. Pelo jeito, ia continuar carregando.
 
 Genrir apareceu certa vez com três facas, uma jaqueta cheia de placas brilhantes e um tapa-olho que emitia luz quando ele piscava.
 
@@ -370,7 +360,7 @@ Quando a luz começou a falhar, apareceu na sala com o tapa-olho na mão. Hardma
 
 — Ô, Hardman. Conserta isso aqui pra mim.
 
-O engenheiro examinou o tapa-olho.
+Hardman abriu o compartimento do tapa-olho.
 
 — A bateria está mal encaixada.
 
@@ -388,15 +378,11 @@ Hardman mandou que saísse da frente. No fim da volta, ameaçou arrancar a bater
 
 Quanto ao engenheiro, comprou mais peças do que todos nós juntos. Só que, segundo ele, eram despesas necessárias.
 
-A Prosépina tinha saído da Aurora bastante avariada. Precisamos mantê-la acoplada à Princesa até conseguir nos afastar daquela região. Quando encontramos um estaleiro disposto a fazer reparos sem perguntar demais, Hardman passou várias voltas acompanhando o serviço.
+A Prosépina tinha saído da Aurora bastante avariada. Precisamos mantê-la acoplada à Princesa enquanto nos afastávamos. Quando o buraco negro começou a crescer daquele jeito, já estávamos fora do horizonte de eventos, mas continuamos fugindo. Quando encontramos um estaleiro disposto a fazer reparos sem perguntar demais, Hardman passou várias voltas acompanhando o serviço.
 
-Na primeira vez que voltamos a pilotar a Prosépina separadamente, quase me deu vontade de abraçar o sujeito.
+Quando voltamos a pilotar a Prosépina separadamente, quase me deu vontade de abraçar o sujeito. Quase. Lembrei do que ele tinha me dito no corredor da Princesa, quando contei do gás em Kaséia. Melhor deixar o sujeito em paz.
 
-Quase.
-
-O que ele não conseguiu consertar foi a própria preocupação.
-
-Encontramo-lo na sala do hotel, com uma projeção ocupando a metade da mesa. Aproximei uma cadeira.
+Encontramos o sujeito na sala do hotel, com uma projeção ocupando metade da mesa. Puxei uma cadeira.
 
 — Ainda tá mexendo nisso?
 
@@ -440,11 +426,9 @@ Buni se aproximou.
 
 — Você sabe?
 
-— Não.
+— Não, Buni. Mas por que ela viria atrás da gente?
 
 O grandalhão apertou as mãos.
-
-— Mas não tem motivo.
 
 Hardman encerrou a projeção.
 
@@ -454,9 +438,7 @@ Kord levou um pedaço de carne à boca.
 
 — Por mim, aquele bicho pode comer o resto da estrela e ficar por lá.
 
-— Não sobrou muita estrela — comentou Amanda.
-
-Foi a primeira vez que a vi participar daquela conversa sem sair do cômodo.
+— Não sobrou muita estrela — comentou Amanda. Foi a primeira vez que a vi participar daquela conversa sem sair do cômodo.
 
 Hardman abriu outro painel.
 
@@ -482,7 +464,7 @@ Hardman mostrou a relação das vendas e dos pagamentos. Reconheci o valor das t
 
 — Eu sei.
 
-— Então por que não estabelecemos uma data para retornar?
+— Então por que ainda não marcamos o retorno?
 
 — Porque acabei de comprar um quarto com toalha quente.
 
@@ -648,7 +630,7 @@ Ri.
 
 — Não.
 
-Ela franziu a testa, como se tentasse encontrar uma lembrança específica.
+Ela franziu a testa, tentando lembrar de mais alguma coisa.
 
 — Deve fazer tempo demais.
 
@@ -686,7 +668,7 @@ Amanda olhou pros dois e sorriu.
 
 ***
 
-Quando o sol começou a baixar, Kord já tinha arranjado uma fogueira e convencido metade dos hóspedes a ouvir suas canções. Um sujeito de seis dedos acompanhava o ritmo batendo numa caixa de madeira. O’reilly cantava junto, e Buni tentava decorar a letra.
+Quando o sol começou a baixar, Kord já tinha arranjado uma fogueira e convencido metade dos hóspedes a ouvir suas canções. Um sujeito de seis dedos acompanhava o ritmo numa caixa de madeira. O’reilly cantava junto, e Buni tentava decorar a letra.
 
 "Se o pirata perde o rumo,
 Deixa o vento decidir,
@@ -739,7 +721,7 @@ Adorei.
 
 Pedi mais uma rodada pra todo mundo.
 
-Hardman veio até mim, de novo.
+Hardman veio atrás de mim de novo.
 
 — Poderia parar de anunciar seu nome para desconhecidos?
 
@@ -753,7 +735,7 @@ Ele segurou meu braço.
 
 — Jasmey.
 
-Tinha uma expressão diferente. Não tava mais tentando conter a irritação.
+Dessa vez nem parecia irritado.
 
 — Estou falando sério. Nós acabamos de sair da Lebargan. Não sabemos se Nastácia enviou alguém atrás de vocês. Não sabemos quem está recebendo os registros da Princesa. Já deixamos rastros em vários sistemas. Uma hora alguém vai nos encontrar.
 
@@ -917,7 +899,7 @@ Hardman ficou olhando a nave decolar.
 
 — Três voltas. Sei contar.
 
-— Então amanhã vamos ao estaleiro e organizamos a entrega.
+— Então, na próxima volta, vamos ao estaleiro e organizamos a entrega.
 
 — Primeiro vamos sair desse sistema.
 
