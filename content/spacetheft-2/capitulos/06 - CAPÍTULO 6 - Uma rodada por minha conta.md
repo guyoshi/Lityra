@@ -12,9 +12,9 @@ Virei o painel na direção dele.
 
 — Você vale isso.
 
-O engenheiro aproximou os óculos da tela.
+Hardman aproximou o rosto da tela.
 
-Havia uma fotografia dele no centro de um anúncio. Tinham utilizado uma imagem registrada durante nossa passagem pelo hotel. Hardman tava de braços cruzados, olhando pra algum sujeito fora do enquadramento, com uma expressão tão desagradável que comecei a rir antes de conseguir ler o restante.
+Tinham posto no anúncio uma fotografia tirada durante nossa passagem pelo hotel. Hardman tava de braços cruzados, olhando pra algum sujeito fora do enquadramento, com uma expressão tão desagradável que comecei a rir antes de conseguir ler o restante.
 
 — OLHA ESSA CARA!
 
@@ -26,7 +26,7 @@ Tirou o painel da minha mão.
 
 — Puta que pariu, Hardman! Parece que tá tentando cagar!
 
-Kord pegou o aparelho e mostrou a fotografia ao O'reilly. Os dois riram.
+Kord pegou o aparelho e mostrou a fotografia ao O’reilly. Os dois riram.
 
 Hardman recuperou o painel.
 
@@ -36,11 +36,7 @@ Amanda apontou pro terminal junto à entrada do porto.
 
 — Tá passando nos anúncios de recompensa.
 
-A imagem mudou. Apareceu outra fotografia.
-
-Minha.
-
-Parei de rir.
+A imagem mudou e apareceu a minha fotografia. Parei de rir.
 
 — Duzentos e cinquenta?
 
@@ -66,11 +62,11 @@ Genrir começou a procurar o próprio anúncio.
 
 — Cadê o meu?
 
-O terminal mostrou as fotografias de Amanda, Kord e O'reilly. Depois Buni, que tinha sido fotografado com um pão na mão.
+O terminal mostrou as fotografias de Amanda, Kord e O’reilly. Depois Buni, que tinha sido fotografado com um pão na mão.
 
 — Essa foto ficou boa — disse Buni.
 
-— Ficou mesmo, irmão — respondeu O'reilly.
+— Ficou mesmo, irmão — respondeu O’reilly.
 
 Quando apareceu Vivian, Kord parou de rir.
 
@@ -82,11 +78,11 @@ Hardman traduziu:
 
 — Diz que escolheram uma fotografia na qual ela estava de olhos fechados.
 
-Genrir finalmente encontrou a própria recompensa. Ficou olhando pro valor.
+Genrir enfim encontrou a própria recompensa e ficou olhando pro valor.
 
 — É só isso?
 
-— Fizeram o preço de um homem inteiro, Genrir. Tem que descontar o olho.
+— Devem ter feito o preço de um homem inteiro, Genrir. Aí descontaram o olho.
 
 Ele virou a cabeça na minha direção.
 
@@ -106,11 +102,9 @@ Ajeitei o chapéu.
 
 ***
 
-Velas era uma desgraça de lugar pra encontrar alguém que não quisesse ser encontrado.
+Velas era uma desgraça de lugar pra procurar alguém que não quisesse ser encontrado. Gostei da cidade assim que saímos do porto.
 
-Gostei da cidade assim que saímos do porto.
-
-Prédios de metal colorido se estendiam dos dois lados de uma avenida suspensa. As lojas projetavam hologramas enormes sobre as vias, e algumas fachadas tinham tantos painéis luminosos que mal dava pra saber onde terminava uma construção e começava a outra. Veículos gravitacionais circulavam por diferentes alturas. Uma música com um grave maravilhoso saía de um estabelecimento acima de nós.
+Prédios de metal colorido se estendiam dos dois lados de uma avenida suspensa. As lojas projetavam hologramas enormes sobre as vias, e algumas fachadas tinham tantos painéis luminosos que mal dava pra saber onde terminava uma construção e começava a outra. Veículos gravitacionais circulavam por diferentes alturas. De um estabelecimento acima de nós vinha uma música com um grave maravilhoso.
 
 O ar cheirava a comida, bebida e a alguma coisa que eu não gostaria de descobrir.
 
@@ -134,7 +128,7 @@ Hardman mostrou o painel de despesas.
 
 O grandalhão sorriu.
 
-Amanda aproximou-se de O'reilly.
+Amanda aproximou-se de O’reilly.
 
 — A Sombra pode conseguir autorização pra entrar aqui?
 
@@ -148,7 +142,7 @@ Ela assentiu.
 
 Passamos por uma tela que transmitia notícias locais. Uma mulher de pele acinzentada falava sobre o desaparecimento de trabalhadores de uma estação comercial. A imagem mostrava o rosto de algumas pessoas e uma advertência para que não aceitassem propostas de transporte de intermediários sem registro.
 
-O'reilly reduziu o passo.
+O’reilly reduziu o passo.
 
 — Mais uma.
 
@@ -164,17 +158,15 @@ Buni ficou olhando a fotografia de um dos desaparecidos.
 
 — Eles encontram as pessoas?
 
-— Às vezes — respondeu O'reilly.
+— Às vezes, meu amigo — respondeu O’reilly.
 
-O grandalhão acompanhou o grupo. Ninguém comentou mais nada.
+Buni ainda olhava pra tela quando os outros voltaram a andar.
 
 Encontramos um restaurante num dos níveis inferiores de uma torre comercial. Tinha uma varanda fechada com vista pra avenida e algumas mesas instaladas junto às janelas. A música vinha de um conjunto de caixas suspensas sobre o balcão. Havia poucas pessoas no salão e nenhuma tela transmitindo nossas fotografias.
 
-Hardman aprovou o lugar.
+Hardman aprovou o lugar e nos sentamos.
 
-Sentamos.
-
-O'reilly examinou o cardápio e descobriu um prato que podia ser dividido por várias pessoas. Buni pediu outro. Kord pediu duas garrafas de necroriano. Amanda escolheu uma bebida de cor amarela, e Vivian apontou pra uma travessa de frutas que o atendente carregava.
+O’reilly examinou o cardápio e descobriu um prato que podia ser dividido por várias pessoas. Buni pediu outro. Kord pediu duas garrafas de necroriano. Amanda escolheu uma bebida de cor amarela, e Vivian apontou pra uma travessa de frutas que o atendente carregava.
 
 — Pra mim, traz o melhor rum da casa — falei.
 
@@ -218,9 +210,7 @@ Buni pegou um pedaço de pão da cesta.
 
 — Ainda bem.
 
-Vivian empurrou a travessa de frutas na direção dele. Buni aceitou uma e ofereceu outra a Genrir. O sujeito olhou o negócio redondo, apertou-o entre os dedos e deu uma mordida.
-
-O líquido espirrou na camisa.
+Vivian empurrou a travessa de frutas na direção dele. Buni aceitou uma e ofereceu outra a Genrir. O sujeito apertou o negócio redondo entre os dedos e, assim que deu uma mordida, o líquido espirrou na camisa.
 
 Vivian cobriu a boca com a mão.
 
@@ -240,19 +230,17 @@ Kord começou a rir.
 
 Hardman afastou os copos antes que o sujeito começasse a limpar a mesa.
 
-Foi nessa hora que percebi um homem parado perto do balcão.
+Nessa hora reparei num homem parado perto do balcão.
 
-Tinha uma jaqueta bege, uma faixa escura presa ao pescoço e um aparelho nas mãos. Olhou pro aparelho, depois pra nossa mesa.
+Tinha uma jaqueta bege, uma faixa escura presa ao pescoço e um aparelho nas mãos. Olhou pro aparelho e depois pra nossa mesa. Continuei comendo.
 
-Continuei comendo.
-
-O'reilly também tinha visto o sujeito. Abaixou o copo e olhou na direção da entrada.
+O’reilly também tinha visto o sujeito. Abaixou o copo e olhou na direção da entrada.
 
 Dois homens entraram.
 
 Um deles ficou junto à porta. O outro veio até nós, tirando alguma coisa de dentro da jaqueta.
 
-O'reilly levantou-se.
+O’reilly levantou-se.
 
 — Buni, vem aqui um instante.
 
@@ -262,7 +250,7 @@ O'reilly levantou-se.
 
 Vivian olhou pra mim e fez um sinal que reconheci. Perigo.
 
-O homem parou ao lado da mesa.
+O homem parou junto à nossa mesa.
 
 — Jasmey Badrock?
 
@@ -288,7 +276,7 @@ Kord virou a mesa de lado.
 
 — BUNI!
 
-O grandalhão já tava atrás de O'reilly, perto de uma coluna. O'reilly apontou pro corredor que levava aos banheiros.
+O grandalhão já tava atrás de O’reilly, perto de uma coluna. O’reilly apontou pro corredor que levava aos banheiros.
 
 — Leva essas pessoas pra lá! Saiam da frente!
 
@@ -306,11 +294,7 @@ Genrir deu um soco no sujeito, tomou a arma e avançou berrando.
 
 Um dos caçadores apareceu junto à entrada.
 
-Genrir acelerou na direção dele.
-
-Pisou na bebida derramada.
-
-As pernas do idiota foram pra cima, a cabeça foi pra baixo e o restante do corpo atravessou o salão por baixo de uma mesa. Acertou o caçador nos joelhos e derrubou os dois.
+Genrir correu na direção dele e pisou na bebida derramada. As pernas do idiota foram pra cima, a cabeça foi pra baixo e o restante do corpo atravessou o salão por baixo de uma mesa. Acertou o caçador nos joelhos e derrubou os dois.
 
 Eu teria rido muito mais se não tivesse outro sujeito atirando na nossa direção.
 
@@ -330,13 +314,11 @@ O atendente tava escondido junto a uma máquina de bebidas.
 
 — Sim. Precisamos sair dele.
 
-Buni apareceu na passagem, ajudando um dos clientes a atravessar. O'reilly ficou junto à coluna e indicou o caminho aos outros.
+Buni apareceu na passagem, ajudando um dos clientes a atravessar. O’reilly ficou junto à coluna e indicou o caminho aos outros.
 
-O caçador que Genrir derrubara conseguiu se levantar. Agarrou o sujeito pela jaqueta e o empurrou contra uma divisória de vidro.
+O caçador que Genrir tinha derrubado conseguiu se levantar. Agarrou o idiota pela jaqueta e o empurrou contra uma divisória de vidro.
 
-O caçador acertou um soco na boca do Genrir. O idiota cuspiu alguma coisa no chão e devolveu o golpe com uma cabeçada.
-
-A divisória se partiu.
+O caçador acertou um soco na boca do Genrir, que cuspiu alguma coisa no chão e devolveu o golpe com uma cabeçada. A divisória se partiu.
 
 — AAAAAAAAH!
 
@@ -368,7 +350,7 @@ Ela assentiu e apontou pro braço do careca. Um pedaço da manga tinha sido quei
 
 — Não foi nada.
 
-Uma das garrafas sobre o balcão caiu perto de um equipamento de aquecimento danificado. Vi uma chama subir junto à prateleira.
+Uma das garrafas caiu perto de um equipamento de aquecimento danificado e vi uma chama subir junto à prateleira.
 
 — Hardman! Tá pegando fogo!
 
@@ -382,7 +364,7 @@ Buni estendeu a mão pro Hardman.
 
 — Vem!
 
-O engenheiro atravessou a abertura. O'reilly fez sinal pra que Amanda levasse Vivian junto.
+O engenheiro atravessou a abertura. O’reilly fez sinal pra que Amanda levasse Vivian junto.
 
 O último caçador ainda na entrada apontou a arma pra mim.
 
@@ -416,15 +398,15 @@ Trazia o atendente atrás dele e uma expressão que me lembrou a do dono do hote
 
 — Vocês não vão sair daqui sem pagar!
 
-Olhei pra garrafa na minha mão.
+Ergui a garrafa que ainda tava na minha mão.
 
 — Quanto é?
 
-Ele olhou pra garrafa.
+Ele olhou pra ela.
 
 — Acha que estou falando disso?
 
-O'reilly aproximou-se dele.
+O’reilly aproximou-se dele.
 
 — Senhor, aqueles homens começaram a briga. Temos testemunhas. A gente ajudou seus clientes a sair.
 
@@ -456,7 +438,7 @@ Genrir deu um passo na minha direção.
 
 — Quer descobrir? Abre a boca.
 
-Hardman pediu que abrisse a boca. Examinou o local e entregou-lhe uma gaze.
+Hardman pediu que Genrir abrisse a boca, examinou a gengiva e entregou uma gaze ao sujeito.
 
 — Precisará de atendimento quando voltarmos à nave.
 
@@ -470,9 +452,9 @@ Genrir olhou. Um pedaço de vidro havia cortado sua pele perto do cotovelo. O sa
 
 — Ah.
 
-— Como assim, ah?
+— Como não percebeu? — perguntou Hardman.
 
-— Nem senti.
+— Nem senti, baixinho.
 
 Buni entregou-lhe um pano.
 
@@ -482,17 +464,11 @@ Vivian pegou o braço de Genrir e examinou o corte. Ele tentou afastá-lo.
 
 Ela insistiu. Fez sinal pro Hardman, que verificou se havia fragmentos no ferimento e ajudou a limpar a pele.
 
-Vivian colocou os dedos junto às bordas do corte.
-
-Eu já tinha visto aquilo acontecer.
-
-A pele começou a se unir aos poucos. O sangue deixou de escorrer, e a abertura ficou reduzida a uma linha avermelhada.
+Vivian colocou os dedos junto às bordas do corte. Já tinha visto aquilo no meu próprio corpo. A pele começou a se unir aos poucos. O sangue deixou de escorrer, e a abertura ficou reduzida a uma linha avermelhada.
 
 Genrir observou sem dizer nada.
 
-Vivian afastou a mão. Encostou-se à parede e respirou fundo.
-
-Kord largou a caixa de suprimentos que estava carregando.
+Vivian afastou a mão e precisou se apoiar na parede. Kord se aproximou dela.
 
 — Vivian.
 
@@ -528,7 +504,7 @@ O proprietário continuava olhando pra gente.
 
 — Nada que quebre outra mesa — respondi.
 
-O'reilly aproximou-se dele.
+O’reilly aproximou-se dele.
 
 — Podemos pagar uma parte dos danos agora. Mas aqueles homens precisam responder pelo restante.
 
@@ -536,9 +512,9 @@ O sujeito apontou pra saída.
 
 — E nunca mais voltem.
 
-— Combinado — disse O'reilly.
+— Combinado — disse O’reilly.
 
-Hardman autorizou o pagamento depois que o proprietário confirmou o valor. Observei os números desaparecerem do painel.
+Hardman autorizou o pagamento depois que o proprietário confirmou o valor. Fiquei de olho no saldo.
 
 — Caralho. Tinha sido mais barato comer no hotel.
 
@@ -558,7 +534,7 @@ Kord queria que Vivian descansasse na Prosépina. Ela recusou a primeira vez, ma
 
 Buni não achou graça.
 
-O'reilly ficou com eles. Pretendia procurar informações sobre as recompensas através dos comerciantes do porto, sem utilizar os terminais públicos.
+O’reilly ficou com eles. Pretendia procurar informações sobre as recompensas através dos comerciantes do porto, sem utilizar os terminais públicos.
 
 Hardman me chamou pra conversar antes de sair.
 
@@ -590,9 +566,7 @@ Hardman fechou os olhos.
 
 — Por favor, não estimulem um ao outro.
 
-Fiquei pensando naquilo.
-
-Não teríamos dinheiro pra comprar uma nave que pudesse enfrentar a Lebargan. Mas conhecíamos uma embarcação que já tinha feito aquilo.
+Fiquei pensando no que Amanda tinha dito. Não teríamos dinheiro pra comprar uma nave que pudesse enfrentar a Lebargan, mas conhecíamos uma embarcação que já tinha feito aquilo.
 
 — A Fera Sideral.
 
@@ -606,11 +580,11 @@ O careca veio até mim.
 
 — Você tá brincando.
 
-— Não disse que vamos amanhã.
+— Não disse que vamos agora.
 
-— Nem amanhã, nem na próxima volta, nem quando o Cosmos acabar. Eu não volto praquela merda.
+— Nem agora, nem na próxima volta, nem quando o Cosmos acabar. Eu não volto praquela merda.
 
-O'reilly também se aproximou.
+O’reilly também se aproximou.
 
 — Jasmey, a gente passou muitos momentos preso lá.
 
@@ -634,7 +608,7 @@ Hardman guardou o painel.
 
 — Ótimo.
 
-O'reilly olhou pra mim por um tempo.
+O’reilly olhou pra mim por um tempo.
 
 — Não confunde ajudar a pensar com aceitar teu plano, irmão.
 
@@ -666,21 +640,15 @@ Continuei andando enquanto os dois discutiam.
 
 ***
 
-O homem que veio na minha direção não parecia interessado em comprar peças.
+Um sujeito de roupa escura, sem marcas, veio na minha direção. Tinha o rosto parcialmente coberto por uma proteção rígida. Andava no meio do corredor, desviando das pessoas sem olhar pra nenhuma delas.
 
-Vestia uma roupa escura, sem marcas, e tinha o rosto parcialmente coberto por uma proteção rígida. Andava no meio do corredor, desviando das pessoas sem olhar pra nenhuma delas.
-
-Parei.
-
-Ele também parou.
+Parei e o sujeito fez o mesmo.
 
 — Quer alguma coisa? — perguntei.
 
 O homem não respondeu.
 
-Olhou diretamente pra mim.
-
-Senti a mão de Amanda no meu ombro.
+Continuou me encarando. Senti a mão de Amanda no meu ombro.
 
 — Jasmey.
 
@@ -690,11 +658,9 @@ Quando voltei a olhar, o sujeito tava avançando.
 
 Saquei a pistola.
 
-Ele agarrou meu pulso antes que conseguisse apontar. Tentei puxar o braço, mas a mão dele não se moveu. Acertei seu peito com a prótese. O impacto fez um barulho metálico.
+Ele agarrou meu pulso antes que eu conseguisse apontar. Tentei soltar o braço, mas não adiantou. Acertei seu peito com a prótese. O impacto fez um barulho metálico.
 
-O sujeito me jogou contra uma prateleira.
-
-Peças caíram sobre minhas pernas.
+O sujeito me jogou contra uma prateleira e algumas peças caíram sobre minhas pernas.
 
 Genrir veio correndo.
 
@@ -706,11 +672,7 @@ O estranho desviou o braço de Genrir e o empurrou contra uma coluna. O disparo 
 
 Ele largou Genrir e voltou pra mim.
 
-Levantei a pistola.
-
-Atingi seu ombro.
-
-O revestimento da roupa se abriu. Por baixo dele, havia uma superfície de metal que continuou se movendo mesmo depois do impacto.
+Levantei a pistola e acertei o ombro do sujeito. O revestimento da roupa se abriu. Por baixo dele, havia uma superfície de metal que continuou se movendo mesmo depois do impacto.
 
 — É um androide! — gritou Amanda.
 
@@ -738,13 +700,11 @@ Recuei até o corredor. Um veículo de carga passava entre as oficinas.
 
 — Amanda!
 
-Ela olhou na direção do veículo.
-
-Entendeu.
+Ela olhou na direção do veículo e entendeu.
 
 Corremos os três pra passagem de serviço. Genrir agarrou a borda da plataforma do veículo e subiu. Amanda veio atrás dele.
 
-O motorista começou a gritar.
+O motorista começou a berrar.
 
 — Saiam daí!
 
@@ -774,7 +734,7 @@ Genrir olhou pra identificação acima da passagem.
 
 — Setor de carga inferior!
 
-O'reilly respondeu no mesmo canal.
+O’reilly respondeu no mesmo canal.
 
 — A saída de emergência leva ao nível das docas. Estamos indo pra lá.
 
@@ -782,7 +742,7 @@ Corremos até a escada de serviço. Um sinal de alarme começou a tocar nas ofic
 
 Chegamos à doca antes do androide.
 
-Hardman e O'reilly aguardavam junto à escotilha da Prosépina. Kord tava com uma arma na mão.
+Hardman e O’reilly aguardavam junto à escotilha da Prosépina. Kord tava com uma arma na mão.
 
 — Que porra foi dessa vez? — perguntou.
 
@@ -792,13 +752,7 @@ Genrir passou por ele. Amanda entrou atrás.
 
 Olhei pra passagem.
 
-O homem de roupa escura estava parado do outro lado, junto à barreira do porto. Dois agentes de segurança aproximavam-se para verificar o alarme das oficinas.
-
-Ele olhou pra mim.
-
-Não disse nada.
-
-Deu meia-volta e desapareceu entre as estruturas de carga.
+O homem de roupa escura tava parado do outro lado, junto à barreira do porto. Dois agentes de segurança se aproximavam pra verificar o alarme das oficinas. O sujeito olhou pra mim mais uma vez, deu meia-volta e desapareceu entre as estruturas de carga.
 
 Kord me puxou pra dentro.
 
@@ -816,7 +770,7 @@ Genrir apontou pra mim.
 
 — Veio direto nele.
 
-O'reilly olhou pro visor.
+O’reilly olhou pro visor.
 
 — Outro caçador do Mestre?
 
@@ -836,7 +790,7 @@ Ela olhou pra ele.
 
 — Desculpa.
 
-Hardman colocou a mão sobre a minha prótese e fez uma careta ao examinar a articulação.
+Hardman examinou a articulação da prótese e fez uma careta.
 
 — Precisamos consertar isto.
 
