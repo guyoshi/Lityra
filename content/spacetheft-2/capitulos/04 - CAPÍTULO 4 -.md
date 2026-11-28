@@ -38,7 +38,7 @@ O’reilly entrou na cabine com o painel que continha as informações do sobrev
 
 — Irmão, acho que ele vai perceber.
 
-Kord deu mais uma olhada no visor e saiu pra ver como Sargas tava. A Fera continuava se aproximando. A ampliação do visor permitia distinguir as estruturas dos conveses e as velas que se estendiam dos mastros. As torres pareciam pequenas construções sobre o casco até que uma das subnaves passou junto a elas e me deu uma ideia do tamanho daquela porcaria.
+A Fera continuava se aproximando. A ampliação do visor permitia distinguir as estruturas dos conveses e as velas que se estendiam dos mastros. As torres pareciam pequenas construções sobre o casco até que uma das subnaves passou junto a elas e me deu uma ideia do tamanho daquela porcaria.
 
 Na última vez que vi aquela embarcação por fora, acabara de escapar dela. A Princesa era uma nave muito melhor que a que tínhamos naquela ocasião, mas ainda seria uma estupidez enfrentar o Tzough.
 
@@ -136,7 +136,7 @@ Tzough voltou a olhar pra câmera.
 
 — Espero que tenha aprendido a cuidar de sua tripulação. É desagradável descobrir que os próprios homens preferem partir sem você.
 
-Kord tinha voltado à cabine. Apertou o encosto da minha cadeira.
+Kord apertou o encosto da minha cadeira.
 
 — Desliga.
 
