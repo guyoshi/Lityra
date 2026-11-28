@@ -26,7 +26,7 @@ Kord tava sentado com Vivian do outro lado da mesa. Parou de comer.
 
 — É, também achei da primeira vez.
 
-O'reilly inclinou-se pra ver a fotografia.
+O’reilly inclinou-se pra ver a fotografia.
 
 — Jasmey, eu dormi no deserto por causa dessa mulher.
 
@@ -46,7 +46,7 @@ Buni olhou pra mim.
 
 — Tá vendo? Nem o Buni presta.
 
-O grandalhão ficou tentando descobrir se tinha sido elogiado.
+Buni olhou pra mim sem saber se devia sorrir.
 
 Amanda pegou o painel de Genrir.
 
@@ -62,7 +62,7 @@ Hardman me olhou.
 
 — Não era você que pretendia estar em outro lugar?
 
-— Mudei de ideia.
+— Mudei de ideia. Alguém precisa voltar com a nave.
 
 Vivian fez alguns sinais.
 
@@ -92,7 +92,7 @@ Amanda o entregou.
 
 — Que mulher chata.
 
-Ela voltou a sentar-se. Genrir pediu pra ir junto, mas Amanda queria ajuda com o abastecimento. O sujeito olhou pro tapa-olho bege, passou a mão pela barba e disse que preferia ser visto por uma mulher depois de arrumar uma proteção decente.
+Amanda voltou a se sentar. Genrir pediu pra ir junto, mas Amanda queria ajuda com o abastecimento. O sujeito olhou pro tapa-olho bege, passou a mão pela barba e disse que preferia ser visto por uma mulher depois de arrumar uma proteção decente.
 
 Kord começou a cantar enquanto juntava os pratos.
 
@@ -102,7 +102,7 @@ Kord começou a cantar enquanto juntava os pratos.
 
 — Mas viu a moça novamente, já tá nu, pelado e liso...
 
-O'reilly soltou uma risada. Vivian bateu as mãos no ritmo da canção.
+O’reilly soltou uma risada. Vivian bateu as mãos no ritmo da canção.
 
 — E se ela pedir um beijo, vai dizer que é prejuízo?
 
@@ -116,13 +116,13 @@ O leilão acontecia no interior de uma antiga estação de passageiros que tinha
 
 Subimos por um elevador externo. Do lado de fora, o céu tava ficando escuro e as nuvens mais baixas tinham a cor alaranjada da estrela. Dava pra ver o planeta vizinho por trás da estrutura das torres. Era enorme, amarelado, com faixas de tempestades escuras que se estendiam de uma extremidade à outra.
 
-Uma das portas do elevador abriu. Dois homens entraram falando sobre um carregamento de peças militares. Um deles carregava uma caixa de madeira com uma alça dourada, e o outro tinha uma das mãos substituída por três garras de metal que se movimentavam independentemente.
+Uma das portas do elevador se abriu. Dois homens entraram falando sobre um carregamento de peças militares. Um deles carregava uma caixa de madeira com uma alça dourada, e o outro tinha uma das mãos substituída por três garras de metal que se movimentavam independentemente.
 
 O sujeito das garras olhou pro meu braço.
 
 — Qual é o modelo?
 
-— Não sei. Faz um tempo que tenho ele.
+— Não sei. Já faz um tempo que tô com ele.
 
 Hardman olhou pra mim.
 
@@ -130,7 +130,7 @@ Hardman olhou pra mim.
 
 — Não fui eu que fiz.
 
-O homem estendeu as garras.
+O homem abriu as três garras.
 
 — Essa aqui abre garrafa.
 
@@ -142,9 +142,9 @@ Ele mostrou como conseguia segurar uma garrafa imaginária entre duas das garras
 
 Hardman se afastou de mim.
 
-A porta abriu no antigo saguão de embarque. Havia três homens armados verificando as indicações dos convidados. Mera tinha enviado dois códigos. O sujeito que recebeu o nosso consultou o painel, apontou para uma placa ao lado e pediu que lêssemos as regras.
+A porta abriu no antigo saguão de embarque. Havia três homens armados verificando as indicações dos convidados. Mera tinha enviado dois códigos. O sujeito que recebeu nossos códigos consultou o painel, apontou pra uma placa ao lado e pediu que lêssemos as regras.
 
-A principal era bastante simples. Quem disparasse dentro do recinto pagaria pelos prejuízos e perderia o direito de voltar.
+A regra que mais me interessou era simples: quem disparasse dentro do recinto pagaria pelos prejuízos e perderia o direito de voltar.
 
 Olhei pro Hardman.
 
@@ -154,7 +154,7 @@ Olhei pro Hardman.
 
 Entramos.
 
-Nunca tinha visto tanta coisa roubada reunida num lugar sem ser dentro de uma nave dos Dales. Havia motores pequenos, armas, peças de decoração, quadros luminosos, equipamentos de mergulho, recipientes de material que Hardman não parava de olhar e uma espécie de vaso transparente dentro do qual um negócio peludo se mexia.
+Fora das naves dos Dales, nunca tinha visto tanta coisa roubada reunida num lugar. Havia motores pequenos, armas, peças de decoração, quadros luminosos, equipamentos de mergulho, recipientes de material que Hardman não parava de olhar e uma espécie de vaso transparente dentro do qual um negócio peludo se mexia.
 
 A mulher responsável pelo vaso tava tentando convencer um comprador de que a criatura conseguia identificar determinados minérios pelo cheiro. O comprador perguntou se também encontrava gerbe.
 
@@ -198,15 +198,13 @@ Não fiquei muito tempo olhando.
 
 A segunda fileira do lado direito tinha quatro lugares vagos. Um pouco mais adiante, vi uma mulher de jaqueta preta com um detalhe azul-petróleo nas costas. O cabelo caía sobre os ombros e havia uma trança fina junto à orelha.
 
-Passei por trás da fileira, dei a volta e me sentei ao lado dela.
+Passei por trás da fileira e me sentei ao lado dela.
 
 Luna tava com os olhos voltados pro palco. Segurava uma pequena placa com um número.
 
 — Até que enfim te encontrei, princesa.
 
-Ela virou a cabeça.
-
-Ficou me olhando por um instante e depois voltou a atenção pro palco.
+Ela virou a cabeça, ficou me olhando por um instante e voltou a atenção pro palco.
 
 — Pensei que estivesse morto.
 
@@ -256,7 +254,7 @@ A mulher da frente ergueu outra vez a placa. O leiloeiro anunciou um valor mais 
 
 Ela apoiou um cotovelo no braço da cadeira.
 
-— E você, Badrock? Ainda tá com aquele engenheiro bravo?
+— E você, Badrock? Ainda anda com aquele engenheiro bravo?
 
 — Tô. Ele mandou um beijo.
 
@@ -282,7 +280,7 @@ O leiloeiro apontou na nossa direção.
 
 — Quatro mil fichas para a compradora quarenta e seis.
 
-O sujeito aproximou a boca do meu ouvido.
+O sujeito falou junto ao meu ouvido.
 
 — Conhece esse aqui, Luna?
 
@@ -300,9 +298,7 @@ Olhei pra Luna.
 
 Grall soltou uma gargalhada tão alta que o leiloeiro parou de falar.
 
-Umas pessoas da frente viraram a cabeça.
-
-Luna fechou os olhos.
+Umas pessoas da frente viraram a cabeça. Luna fechou os olhos.
 
 — Grall.
 
@@ -446,7 +442,7 @@ Kurt apontou pra uma das telas do corredor.
 
 — Tem imagem daquela coisa? — perguntou Tessel.
 
-Hardman ajeitou os óculos.
+Hardman se inclinou na direção de Tessel.
 
 — Que coisa?
 
@@ -474,7 +470,7 @@ Kurt voltou a separar as fichas.
 
 Tessel guardou a peça com bastante cuidado.
 
-Grall se jogou no sofá. A mulher de cabelo prateado veio logo depois e colocou o painel diante de Kurt.
+Grall se jogou no sofá. A mulher de cabelo prateado apareceu logo depois com o painel e o colocou diante de Kurt.
 
 — O lote que queríamos foi retirado da lista. O comprador anterior voltou com outra proposta.
 
@@ -506,7 +502,7 @@ Ela olhou pra Luna.
 
 — Ótimo.
 
-Grall começou a rir de novo. Luna fez sinal pro atendente que passava. O homem trouxe seis copos e uma garrafa escura.
+Grall começou a rir de novo. Luna fez sinal pro atendente que passava. O homem trouxe copos e uma garrafa escura.
 
 Hardman observou o líquido enquanto ela servia.
 
@@ -554,7 +550,7 @@ Tessel foi o primeiro a falar.
 
 — A do Tzough?
 
-— Tem outra?
+— A própria.
 
 Grall se endireitou.
 
@@ -576,13 +572,7 @@ Luna apoiou os dedos na mesa.
 
 — A nave inteira.
 
-Ela me olhou por um instante.
-
-Começou a rir.
-
-Grall acompanhou.
-
-Hardman bebeu água.
+Ela me olhou por um instante e começou a rir. Grall acompanhou, enquanto Hardman bebia sua água.
 
 — Estamos interessados nos registros da construção — disse ele. — Ainda não elaboramos um plano.
 
@@ -654,7 +644,7 @@ Nixara desligou o painel.
 
 Luna assentiu.
 
-— Amanhã vou lá.
+— Vou lá na próxima volta.
 
 — Vou com você.
 
@@ -678,7 +668,7 @@ Luna apontou pra Tessel.
 
 Tessel deixou a bolsa sobre a mesa.
 
-— Valon é um planeta coberto de água. Há registros de veículos que desceram pra explorar regiões profundas. A maioria não enviou dados suficientes pra identificar o que aconteceu. A embarcação que levava aquele homem fez uma parada pra abastecer. Depois seguiu viagem. Não há registro de que tenha retornado.
+— Valon é coberto de água. Há registros de veículos que desceram pra explorar regiões profundas, mas a maioria não enviou dados suficientes pra saber o que aconteceu. A nave do projetista parou pra abastecer, seguiu viagem e, até onde sabemos, não voltou.
 
 — Há quanto tempo?
 
@@ -692,8 +682,6 @@ Hardman cruzou os braços.
 
 — Com que equipamento?
 
-Ninguém disse nada.
-
 Grall apontou pro painel de Nixara.
 
 — A gente tava tentando comprar parte dele.
@@ -706,11 +694,9 @@ Kurt juntou as fichas.
 
 Hardman olhou pra mim. Eu já tava pensando no que poderíamos fazer com uma porra de aparelho daqueles.
 
-— A gente arranja — falei.
+— A gente arranja — falei, olhando pra Luna.
 
-— Com o quê? — perguntou ele.
-
-Olhei pra Luna.
+— Com o quê? — perguntou Hardman.
 
 — Tenho uma nave. Tenho um engenheiro. Tenho gente que já trabalhou dentro da Fera. Se teu contato confirmar que esse aparelho presta e que o projetista conhece coisa que nos interessa, podemos ir juntos.
 
@@ -772,7 +758,7 @@ Nixara apontou pra uma placa com as regras do estabelecimento.
 
 — Não permitem disparar. Não vi nada sobre contrato.
 
-Fiquei olhando as fotografias até que a lista mudasse. Pensei nas máquinas da Fera e no Kord gritando com a gente pra não falar em voltar pra lá.
+Fiquei olhando as fotografias até a lista mudar. Lembrei das máquinas da Fera e do Kord berrando pra não falar em voltar pra lá.
 
 Luna me chamou junto à passagem.
 
@@ -798,7 +784,7 @@ Luna estendeu o recipiente.
 
 ***
 
-Convidamos os cinco pra Prosépina. O'reilly pediu que aguardássemos perto da cabine de acesso até que ele confirmasse com Amanda a área em que poderiam receber os visitantes. Não queria que ninguém circulasse sozinho pela nave.
+Convidamos Luna e os quatro companheiros pra Prosépina. O’reilly pediu que aguardássemos perto da cabine de acesso até que ele confirmasse com Amanda a área em que poderiam receber os visitantes. Não queria que ninguém circulasse sozinho pela nave.
 
 Luna olhou em volta assim que entrou.
 
@@ -836,7 +822,7 @@ O idiota apontou pro próprio tapa-olho.
 
 — Tá feio agora, mas esse aqui é provisório.
 
-— O olho também? — perguntei.
+— E o olho? É provisório também? — perguntei.
 
 Genrir me mostrou o dedo do meio.
 
@@ -876,7 +862,7 @@ Kord olhou pra mim.
 
 — Nada.
 
-O'reilly se apresentou aos demais. Tessel pediu licença pra ver o modelo do painel da cabine, e Amanda mostrou o equipamento sem permitir que ele tocasse nos comandos. Grall viu um dos instrumentos que Kord deixara perto da parede.
+O’reilly se apresentou aos demais. Tessel pediu licença pra ver o modelo do painel da cabine, e Amanda mostrou o equipamento sem permitir que ele tocasse nos comandos. Grall viu um dos instrumentos que Kord deixara perto da parede.
 
 — Tu toca isso?
 
@@ -896,7 +882,7 @@ Genrir puxou uma cadeira pra Grall.
 
 — Toca aí.
 
-O'reilly ergueu a mão.
+O’reilly ergueu a mão.
 
 — Depois. Primeiro vamos ouvir a proposta.
 
@@ -906,11 +892,11 @@ Kord ficou um tempão sem dizer nada.
 
 — Vocês tão falando de ir buscar um aparelho. Não tão falando de abordar o Tzough.
 
-— Por enquanto, só do aparelho — respondeu Amanda.
+— Por enquanto, só de buscar o aparelho — respondeu Amanda.
 
 — Então eu posso ajudar a buscar essa porra.
 
-O'reilly olhou pra ele.
+O’reilly olhou pra ele.
 
 — Se for uma viagem em que todos tenham condições de voltar.
 
@@ -940,7 +926,7 @@ Continuei lendo.
 
 — Combina antes — respondeu Kurt.
 
-— E se eu fizer sem saber que vou fazer?
+— E se eu fizer uma coisa foda que não tava no combinado?
 
 — Aí você conversa com os outros quando voltar.
 
@@ -954,13 +940,13 @@ Olhei pra Luna.
 
 — Atiram — disse Grall.
 
-— E se você mandar atirar e ninguém quiser?
+— E se ela mandar atirar e ninguém quiser?
 
 Grall deu de ombros.
 
 — Depende de quem ela quer que eu mate.
 
-O'reilly puxou o painel pra si.
+O’reilly puxou o painel pra si.
 
 — E essa parte aqui? Cada pessoa pode recusar uma expedição?
 
@@ -970,7 +956,7 @@ O'reilly puxou o painel pra si.
 
 — Isso é trabalho. Recebe parte.
 
-O'reilly assentiu.
+O’reilly assentiu.
 
 — Faz sentido.
 
@@ -998,15 +984,11 @@ Amanda se inclinou pra perto do engenheiro.
 
 — Quer contar a da piscina?
 
-— Não — respondi.
-
-Hardman abriu a boca.
-
-— NÃO!
+— NÃO! — respondi antes que Hardman abrisse a boca.
 
 Genrir já tava contando.
 
-Enquanto ele falava, Vivian pegou o painel de O'reilly e apontou pra linha sobre a divisão das despesas. Fez alguns sinais. Hardman traduziu a pergunta dela.
+Enquanto ele falava, Vivian pegou o painel de O’reilly e apontou pra linha sobre a divisão das despesas. Fez alguns sinais. Hardman traduziu a pergunta dela.
 
 — E se o objeto não for vendido?
 
@@ -1024,7 +1006,7 @@ Nixara fez uma anotação.
 
 — Melhor. Nenhum de nós consegue determinar o valor do aparelho ainda. Podemos tratar a recuperação como uma operação conjunta e discutir as condições do uso quando tivermos confirmado o que é.
 
-O'reilly assentiu.
+O’reilly assentiu.
 
 — Sem promessa de tomar a Fera.
 
@@ -1036,7 +1018,7 @@ Olhei pro engenheiro.
 
 ***
 
-O'reilly recebeu uma mensagem enquanto Nixara ainda anotava as condições. O aparelho vibrou sobre a mesa.
+Enquanto Nixara ainda anotava as condições, o aparelho de O’reilly vibrou sobre a mesa.
 
 — Buni, acho que chegou alguma coisa pra você.
 
@@ -1046,11 +1028,11 @@ O grandalhão deixou a garrafa que estava abrindo nas mãos de Genrir e foi até
 
 — Da mulher do posto de mensagens. Encaminhou a consulta pra um intermediário que trabalha com passageiros em Geores.
 
-Buni ficou parado ao lado da cadeira. O'reilly abriu o registro. O texto era curto. Dizia que alguém reconhecera a descrição de uma mulher que trabalhava num estabelecimento da região dos alojamentos de Geores. O remetente pedia mais informações antes de verificar os destinos de uma remessa de trabalhadores que havia saído do planeta.
+Buni ficou parado ao lado da cadeira. O’reilly abriu o registro. O texto era curto. Dizia que alguém reconhecera a descrição de uma mulher que trabalhava num estabelecimento da região dos alojamentos de Geores. O remetente pedia mais informações antes de verificar os destinos de uma remessa de trabalhadores que havia saído do planeta.
 
 — Trabalhadores? — perguntou Buni.
 
-O'reilly releu a mensagem.
+O’reilly releu a mensagem.
 
 — Pode não ser ela, irmão. Vou pedir que digam de que estabelecimento estão falando.
 
@@ -1062,7 +1044,7 @@ Amanda se aproximou.
 
 — Não manda nenhum dado da nave. Pede primeiro que enviem alguma coisa que comprove que conhecem a Madame.
 
-— Sim — respondeu O'reilly.
+— Sim — respondeu O’reilly.
 
 Luna olhou pro Buni.
 
@@ -1074,7 +1056,7 @@ Ele assentiu.
 
 — Entendi.
 
-Buni pediu que O'reilly lesse a mensagem outra vez. Vivian veio sentar-se ao lado dele e esperou que terminassem.
+Buni pediu que O’reilly lesse a mensagem outra vez. Vivian veio sentar-se ao lado dele e esperou que terminassem.
 
 Kord ficou perto dos dois. Grall, que ainda tava segurando o instrumento, estendeu-o ao careca.
 
@@ -1084,7 +1066,7 @@ Kord assentiu.
 
 Luna me chamou pra fora da cabine.
 
-— Vai comigo amanhã, então?
+— Vai comigo na próxima volta, então?
 
 — Vou.
 
