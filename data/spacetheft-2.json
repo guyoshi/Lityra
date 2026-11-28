@@ -4,23 +4,53 @@
   "chapters": [
     {
       "n": 1,
-      "title": "Capítulo 1",
+      "title": "O preço da ordem",
       "text": "content/spacetheft-2/capitulos/01 - CAPÍTULO 1 -.md"
     },
     {
       "n": 2,
-      "title": "Capítulo 2",
+      "title": "Uma vida de rei",
       "text": "content/spacetheft-2/capitulos/02 - CAPÍTULO 2 -.md"
     },
     {
       "n": 3,
-      "title": "Capítulo 3",
+      "title": "Vozes no vazio",
       "text": "content/spacetheft-2/capitulos/03 - CAPÍTULO 3 -.md"
     },
     {
       "n": 4,
-      "title": "Capítulo 4",
+      "title": "Um capitão de araque",
       "text": "content/spacetheft-2/capitulos/04 - CAPÍTULO 4 -.md"
+    },
+    {
+      "n": 5,
+      "title": "A conta ficou na mesa",
+      "text": "content/spacetheft-2/capitulos/05 - CAPÍTULO 5 - A conta ficou na mesa.md"
+    },
+    {
+      "n": 6,
+      "title": "Uma rodada por minha conta",
+      "text": "content/spacetheft-2/capitulos/06 - CAPÍTULO 6 - Uma rodada por minha conta.md"
+    },
+    {
+      "n": 7,
+      "title": "A mercadoria mais barata do universo",
+      "text": "content/spacetheft-2/capitulos/07 - CAPÍTULO 7 - A mercadoria mais barata do universo.md"
+    },
+    {
+      "n": 8,
+      "title": "Negócios entre velhos amigos",
+      "text": "content/spacetheft-2/capitulos/08 - CAPÍTULO 8 - Negócios entre velhos amigos.md"
+    },
+    {
+      "n": 9,
+      "title": "Acima das luzes",
+      "text": "content/spacetheft-2/capitulos/09 - CAPÍTULO 9 - Acima das luzes.md"
+    },
+    {
+      "n": 10,
+      "title": "Cores emprestadas",
+      "text": "content/spacetheft-2/capitulos/10 - CAPÍTULO 10 - Cores emprestadas.md"
     }
   ]
 }

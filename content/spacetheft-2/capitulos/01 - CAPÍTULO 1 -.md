@@ -1,529 +1,743 @@
+O primeiro homem a gritar o nome de Nastácia estava com o braço direito preso a uma tala.
 
+Taryn o reconheceu perto da entrada do Salão Central. Tinha trabalhado com ele na instalação dos emissores de campo, antes de a torre de Belzetar ser destruída. Naquela volta, fora necessário arrastá-lo para fora de uma passagem de manutenção. Agora o sujeito erguia o braço bom acima da cabeça e gritava pela capitã.
 
-A lâmpada vacilava acima, cuspindo faíscas de vez em quando, como se estivesse tão inquieta quanto aqueles que aguardavam em silêncio. O ar carregava o cheiro de ferrugem e óleo queimado, impregnado de horas sem circulação. Taryn, uma figura permanecia junto à mesa, estava imóvel, como se a própria respiração pudesse denunciar algo. Ao seu lado, Elara tamborilava os dedos sem parar, o som seco contra o metal denunciando sua pressa. Encostada à parede, uma terceira presença observava em silêncio, os olhos atentos acompanhando cada movimento. Era Kole, da manutenção das subnaves. A porta rangeu ao se abrir, e uma sombra robusta atravessou o vão, arrastando o som pesado das botas antes de se acomodar num canto, sem pressa, como se quisesse medir o silêncio antes de tocá-lo.
+Atrás dele, centenas de Dales faziam o mesmo.
 
-O homem que chegou foi o primeiro a quebrar o silêncio. A voz grave parecia arranhar a garganta.
+A projeção da Lebargan ocupava a parte central do salão. Aos poucos, as seções que ainda apareciam em vermelho passaram para o verde. A proteção principal estava funcionando novamente. Os reservatórios haviam sido abastecidos, três corredores de ligação já podiam ser atravessados e os vigias voltariam aos seus postos naquela volta.
 
-— Sempre detestei essas salas de manutenção. Lugar fedido, estreito... parece caixão. — disse Mavren passando os dedos pela barba áspera, os olhos fixos no chão. — Mas vocês insistem em se encontrar aqui.
+— Olha a diferença — disse um Dale ao lado de Taryn. — Com o Jelles, a gente passou quase quatro voltas sem água quente no dormitório.
 
-Taryn arqueou a sobrancelha, apoiando-se contra a parede.
+— Quatro? No meu foram seis.
 
-— Prefere o Salão Central, com cinquenta pares de ouvidos grudados em cada palavra?
+— A capitã sabe o que faz.
 
-— Prefiro não ter que falar disso. — o veterano respondeu seco. — O que vocês esperam conseguir?
+Taryn afastou-se para permitir que os dois enxergassem melhor.
 
-Elara inclinou-se sobre a mesa enferrujada, as mãos firmes. O olhar dela se fixou primeiro em Mavren, depois em Kole.
+A imagem da mulher apareceu acima da representação da nave. Vestia branco. Os cabelos compridos, negros e brancos, estavam afastados do lado queimado de seu rosto. O olho direito permanecia imóvel, enquanto o esquerdo percorria os indicadores que alguém projetava diante dela.
 
-— Esperamos sobreviver. E, se possível, dar um passo além disso.
+— A origem leste voltará a receber energia integral a partir do próximo turno. Os Dales dispensados dos trabalhos de recuperação devem comparecer aos treinamentos. As missões externas serão retomadas conforme a disponibilidade das subnaves.
 
-Kole soltou uma risada curta, quase um soluço.
+As conversas cessaram. Nastácia examinou uma última leitura.
 
-— Sobreviver? Vocês falam como se ainda houvesse escolha. — Seus dedos tamborilavam sem parar, marcando um ritmo de ansiedade. — Desde que ela acordou, cada corredor da Lebargan parece ter olhos. Cada volta, alguém desaparece.
+— Belzetar será reconstruída.
 
-Mavren estreitou os olhos.
+O salão inteiro explodiu em aplausos.
 
-— “Ela”? Diga o nome.
+Taryn não bateu palmas. Ficou observando a imagem até desaparecer, substituída pelo crânio que identificava a Lebargan.
 
-O jovem engoliu em seco, mas não disse. Foi Taryn quem preencheu o silêncio.
+— Nem a capitã merece um aplauso teu?
 
-— A capitã… — A palavra saiu suave, quase reverente, mas carregada de veneno. — A galáxia inteira tremeu quando soube que estava de volta.
+Era Elenko. Trazia uma bandeja do refeitório e duas garrafas encaixadas entre os dedos.
 
-Mavren soltou um suspiro, recostando-se na cadeira.
+— Eu aplaudi quando terminaram de consertar os reservatórios. Tava com sede.
 
-— E vocês acham que podem fazer frente a isso?
+Ele riu e ofereceu uma das garrafas.
 
-— Não é uma questão de querer ou não. — Elara respondeu. — É uma questão de não deixar tudo se afundar no vazio.
+— Vem comer.
 
-Kole levantou o olhar, olhos marejados de fúria e medo.
+Os dois conseguiram lugar numa mesa perto da parede. Um grupo de aprendizes atravessou o salão acompanhado de um instrutor. Entre eles estava o ruivo que Boriges vinha treinando. O garoto carregava duas espadas de exercício e mal conseguia esconder o sorriso ao ver a imagem da Lebargan.
 
-— Vocês falam de resistência como se fosse poesia. Mas fui eu quem passou códigos falsos para uma nave escapar. Fui eu quem abriu o hangar na volta do conflito. Se alguém rastrear, não será poesia que vai me salvar.
+— Um dia eu vou pilotar uma daquelas — disse ele, apontando para as subnaves no holograma.
 
-Taryn deu um passo à frente, firme.
+— Primeiro aprende a chegar no treino sem atrasar, Dock — respondeu o instrutor.
 
-— Se não tivesse feito, eles estariam mortos.
+Os outros aprendizes riram. Dock apressou o passo.
 
-— E talvez fosse melhor assim! — Kole explodiu, batendo a mão na mesa. — Você não entende, Taryn. Se ela descobrir, não vai só me punir. Vai nos arrastar um por um, até sobrar só poeira.
+Elenko acompanhou o grupo com os olhos.
 
-Um silêncio pesado caiu. A lâmpada oscilou mais uma vez, como um coração falhando.
+— Lembra quando a gente saiu da ala?
 
-Mavren pigarreou. 
+— Lembro.
 
-— Escaparam. Isso é o que importa. Mas me digam: alguém viu mesmo o que aconteceu com Jelles?
+— Eu achava que nunca mais ia conseguir dormir com tanto espaço no quarto.
 
-Elara fechou os olhos por um instante, escolhendo bem as palavras.
+Taryn abriu a garrafa. O comentário a fez lembrar de sua primeira noite fora do confinamento. Tinha deixado a luz acesa e passado parte da volta andando pelos corredores, maravilhada com a quantidade de lugares que podia visitar.
 
-— Não vi. Mas ouvi. Dezenas de relatos. Vozes espalhadas por toda a Unidale.
+— Você ainda pensa que é sortudo por ter saído de lá? — perguntou.
 
-Mavren franziu o cenho.
+— Claro.
 
-— Vozes... rumores. — Fitou os outros com dureza. — Rumores não vencem guerras. Até onde sabemos ele ainda pode estar vivo. 
+— E os que não saíram?
 
-— Vivo com a capitã no comando? Depois do que ele fez com a Lebargan? Eu duvido muito — disse Taryn — Além disso, às vezes, rumores movem mais que espadas. — Taryn rebateu. — Você deveria saber disso, Mavren.
+Elenko parou de mastigar.
 
-O veterano desviou o olhar.
+— Que tem eles?
 
-— O que eu sei é que, até prova contrária, Jelles pode estar morto. E não acho que Jasmey também deva estar vivo. Já se passaram meados desde que Jasmey fugiu, e a capitã não perdoa. Com certeza ela já deve ter mandado assassinos atrás dele. 
+— Não eram crianças igual a gente?
 
-— Por que ela não mandaria um dale? Em uma missão? — perguntou Elara. 
+— Eram.
 
-— Um dale? — riu Mavren — Estamos falando da capitã, não de Jelles. Ela é esperta. Conhece cada um de nós. Ela sabe o quão manipulador e influente Jasmey é, tal como sua capacidade de se livrar dos problemas. Se ela mandar alguém caçá-lo, será alguém que ela se certificasse que fizesse o trabalho, alguém que envie sua cabeça de volta como garantia. 
+— Então por que tiveram que morrer pra gente poder dormir num quarto?
 
-O assunto causou uma onda repentina de silêncio, como uma centelha proibida. Kole apertou os punhos, a respiração acelerada.
+O homem engoliu o que tinha na boca e olhou para a mesa ao lado.
 
-— Morto ou não, Jasmey não deveria ser chamado de traidor. — Sua voz saiu baixa, mas firme. — Não depois do que fez.
+— Por que você tá falando disso agora?
 
-Elara o encarou por alguns instantes e, pela primeira vez, um leve sorriso se formou em seus lábios cansados.
+— Tô perguntando.
 
-— Concordo. O cara voltou dos mortos. Lutou contra a tirania de Jelles. — A estrategista apoiou o cotovelo na mesa e falou mais baixo, como se dividisse um segredo íntimo. — Dizem que ele voltou apenas para nos liderar. E teria conseguido... se, infelizmente, alguém não tivesse acordado a Capitã.
+— Porque nem todo mundo serve pra ser Dale, Taryn. Você sabe disso.
 
-Cada vez que a palavra “Capitã” soava, o ar da sala pesava. 
+Ela encostou a garrafa na mesa.
 
-Um som metálico vibrou de repente nos braceletes, quebrando o silêncio. Kole ergueu o braço, e a tela holográfica azulada se abriu diante deles.
+— Sei o que ensinaram pra gente.
 
-— Notificação da Unidale... — murmurou — na postagem que fiz sobre quem apoia Jasmey. 
+— Ah, não. Você também?
 
-Linhas de comentários começaram a desfilar, rápidos, como enxame venenoso:
+— Também o quê?
 
-ArkeMar: Jasmey morreu como um covarde. Nem teve coragem de enfrentar Jelles de frente.
+— Esses idiotas que tão falando do Badrock na Unidale.
 
-GargantaFeroz17: Vocês acreditam nessas lendas? Ele nunca o enfrentou de verdade.
+Elenko abriu o visor do bracelete. Uma postagem mostrava uma montagem de Jasmey com uma coroa torta sobre a cabeça e o rosto coberto de lágrimas.
 
-GarrasNegras: Mais um Dale que caiu. Amanhã já teremos outro igual.
+O texto dizia que o grande libertador estava aceitando doações para comprar um braço novo.
 
-Espadadamorte: Ele está mais vivo do que todos nós.
+Havia dezenas de comentários. Alguns Dales perguntavam se o braço antigo havia ficado com o capitão Jelles. Outros discutiam qual seria a maneira mais engraçada de executar os traidores, caso algum deles aparecesse na Lebargan novamente.
 
-Mavren o olhou com a sobrancelha erguida.
+Uma resposta destoava das demais.
 
-— É melhor tomar cuidado. Não quer a capitã sabendo que está em um grupo que fala sobre um traidor.
+“Ele pelo menos teve coragem de voltar.”
 
-— Não se preocupe. — Kole suspirou, deslizando o dedo pela projeção. — Estamos em uma sala privada, codifiquei para que seja impossível rastreá-la. E a postagem foi apenas para encontrar outros apoiadores, para podermos criar um grupo privado apenas com eles. 
+Taryn reconheceu o nome de usuário. Kole.
 
-Elara soltou um riso de deboche.
+Alguém havia respondido com uma imagem de um bebê chorando.
 
-— Você realmente acha que conseguirá reunir essa gente na unidade? É muito fácil comentar anonimamente nela. Então esses idiotas se aproveitam para comentar o que querem. Ofender e opinar o que não sabem é o que mais fazem lá.
+— O pessoal não tem mais o que fazer — disse ela.
 
-Taryn suspirou:
+— Pois é. Imagina defender aquele babaca depois de tudo que ele fez com a nave.
 
-— Mas é entre os idiotas que os gênios se destacam. 
+— Você sabe o que ele fez?
 
-Mavren inclinou-se levemente para frente.
+— Destruiu Belzetar.
 
-— Desde quando conseguem abrir esses canais sem serem rastreados?
+— E antes disso?
 
-Kole congelou, os olhos arregalados. Taryn hesitou antes de responder:
+— Taryn.
 
-— Temos formas... atalhos. Pequenos envios de dados codificados. Só o suficiente para... manter contato.
+Elenko baixou a projeção.
 
-— Contato com quem? — Mavren franziu o cenho, a voz grave mas sem agressividade.
+— A capitã tá de volta. A gente não precisa mais discutir o Jelles.
 
-O silêncio foi resposta. Foi Elara quem quebrou, devagar:
+Ela terminou de beber.
 
-— Com ele. Enviamos a localização da Lebargan uma vez por hepton. 
+— Talvez seja justamente agora que a gente precise.
 
-Mavren tamborilou os dedos na mesa, pensativo. 
+Do outro lado do salão, uma nova leva de Dales começou a cantar. Era uma das canções que ouviam ainda pequenos, quando os instrutores contavam as conquistas dos antigos capitães. Elenko acompanhou o refrão com os dedos sobre a mesa.
 
-— Vocês mandam a localização da nave direto dos braceletes. — Sua voz soava quase como uma constatação. — Isso é muito arriscado.
+Taryn se levantou.
 
-Antes que qualquer um respondesse, um segundo som metálico ecoou em todos os braceletes ao mesmo tempo. Uma mensagem oficial, em vermelho pulsante, projetou-se diante deles:
+— Se quiser conversar mais tarde, vou estar no setor de exercícios.
 
-“Comunicado da Capitã:
+— Sobre o Badrock?
 
-Todos os Dales devem comparecer a sala de interrogatório nesta tarde.
+— Sobre a gente.
 
-Presença obrigatória. Ausência será considerada pena grave.”
+Ele ficou olhando para ela até que se afastasse.
 
-O silêncio caiu como uma sentença. A lâmpada acima chiou e vacilou, mergulhando a sala em clarões intermitentes.
+***
 
-Kole respirava rápido, as mãos trêmulas sobre a mesa.
-— Interrogatórios? Para todos os Dales?
+Kole estava deitado debaixo do motor de uma subnave quando Taryn chegou à doca da popa. Só se viam suas botas e o painel de diagnóstico apoiado junto ao quadril.
 
-— Isso não é normal. — Taryn falou baixo, como se cada palavra pudesse ser ouvida pelas paredes. — Se ela decidiu interrogar todos, é porque quer algo específico.
+— Você perdeu a cabeça?
 
-Elara cerrou os olhos, tentando manter o raciocínio frio.
+— Também tava com saudade.
 
-— Dizem que a capitã sabe ver a verdade nos olhos… não iria gostar de saber se os rumores são reais. 
+Ele continuou trabalhando.
 
-Mavren se levantou, devagar, o peso das botas ressoando no chão. Seus olhos varreram cada rosto, como se medisse o quanto cada um estava disposto a ouvir.
+— Tira aquela resposta da Unidale.
 
-— Vocês sabem o que isso significa.
+Kole deslizou para fora.
 
-— O quê? — Kole perguntou, engolindo em seco.
+— Já tirei.
 
-— Que ela já tem alguma coisa com ela. A capitã é estratégica, ela só age quando tem todas as fichas. — A voz do veterano era grave, firme, sem pressa. — Quando chegar a vez de vocês, nenhum de vocês conseguirá mentir. 
+— Depois de quanto tempo?
 
-As palavras pairaram no ar como ferrugem queimada. Taryn fechou os olhos, passando as mãos pelo cabelo.
+— Não sei. O pessoal começou a me mandar umas merdas e eu apaguei.
 
-— Se rastrearem os braceletes... se descobrirem os envios...
+Taryn se agachou ao lado dele. A pintura das paredes estava sendo refeita e, mais adiante, uma equipe instalava novos suportes para as subnaves de reconhecimento. Um dos mecânicos assobiava enquanto trabalhava.
 
-Elara tentou interromper, mas a própria voz falhou num sussurro:
+— Quantos falaram contigo?
 
-— Então todos nós já estamos marcados.
+— Quase todos pra me mandar tomar no cu.
 
-A lâmpada piscou de novo, como um coração falhando. Kole deixou escapar um som que era quase um soluço.
+— E os outros?
 
-— O que a gente faz, então? Espera pelo abate?
+Kole examinou a passagem atrás dela.
 
-Mavren se inclinou sobre a mesa, aproximando-se de cada um com o olhar.
+— Dois queriam conversar.
 
-— Não. Fugimos.
+— Conhece?
 
-O silêncio foi mais pesado que antes.
+— Uma é da origem oeste. O outro não sei.
 
-— Fugir? — Taryn arqueou a sobrancelha, incrédula. — Da Lebargan? Depois da invasão, todas as docas foram reforçadas.
+— Chama os dois.
 
-Kole riu nervoso, mas o som saiu áspero.
+— Nem pensar.
 
-— Ela está certa. Vocês viram o que fizeram com a Doca Leste? Três camadas de blindagem, sensores novos em cada entrada. Até o ar parece monitorado.
+— Não precisa falar de reunião nenhuma. Conversa primeiro. Descobre o que pensam.
 
-Elara não piscou.
-— É exatamente isso que eles querem que pensemos: que não há saída.
+Kole pegou uma chave de ajuste e voltou para baixo do motor.
 
-— E não há! — Kole rebateu, a voz subindo. — Você já tentou passar por um corredor com os dois braços da Capitã? Eles olham para você como se já soubessem seus pecados.
+— Você devia parar com isso.
 
-Mavren apoiou as mãos pesadas na mesa, curvando-se para frente.
+— Vai me dizer que se arrepende?
 
-— Há docas secretas de emergência. Pequenas, antigas, esquecidas. Naves para evacuação. Trabalhei com um Dale que cuidava delas, momentos atrás.
+O ruído da ferramenta cessou.
 
-Taryn soltou um riso curto, descrente.
+Taryn não precisou explicar a pergunta. Kole havia liberado uma das saídas durante a fuga de Jasmey e dos companheiros. Não tinha feito aquilo por dinheiro. Nem sequer sabia se Badrock conseguiria alcançar a doca.
 
-— Momentos atrás. Pode ser que já nem existam.
+— Se eu soubesse o que ia acontecer depois, talvez não tivesse aberto — respondeu ele.
 
-— Existem. — Mavren respondeu sem hesitar. — O problema é chegar até lá antes que alguém nos veja.
+— E ia deixar os caras morrerem lá?
 
-Um silêncio tenso os envolveu. A lâmpada chiou de novo, lançando sombras que se arrastavam pelas paredes. Kole esfregou o rosto com as mãos, como quem tentava acordar de um pesadelo.
+Ele demorou um pouco.
 
-— E se for uma armadilha? Se estivermos indo direto para a boca dela?
+— Eu não sei.
 
-Elara inclinou a cabeça, estudando cada um.
+Taryn se sentou no chão.
 
-— E se ficarmos? O que acham que vai acontecer quando estivermos diante dela na sala de interrogatórios?
+— O Badrock passou a vida fazendo o que mandavam. Você lembra dele. Se alguém falasse mal da Lebargan na frente daquele idiota, arranjaria uma briga.
 
-Taryn não respondeu de imediato. O brilho nos olhos denunciava o dilema: a sobrevivência contra a lealdade, a dúvida contra o medo. Mavren respirou fundo, os olhos fixos na lâmpada que piscava. Depois voltou-se lentamente para os outros.
+— Ainda arranjaria uma briga se falassem mal do chapéu dele.
 
-— Vocês acham que eu vim a esta reunião por acaso? — Sua voz era grave, mas calma. — Vim alertá-los. Eu sabia dos interrogatórios antes da notificação chegar.
+Ela sorriu.
 
-Kole arregalou os olhos.
+— Pois é. E o que fez ele mudar de ideia?
 
-— Como soube? 
+Kole saiu novamente debaixo da nave. Tinha uma mancha de graxa no nariz.
 
-— Tenho minhas fontes — Mavren confirmou, sem alterar o tom. — Normalmente, eu deixaria vocês perderem tempo com rumores. Mas desta vez é diferente. Ela está se movendo rápido demais. Parece que suspeita de algo. 
+— O Jelles tentou matar ele.
 
-O silêncio se estendeu, pesado. Taryn apertou os braços contra o corpo.
+— O Jelles mandou a gente matar um monte de gente. Nunca deixamos de obedecer por isso.
 
-— E mesmo assim, veio até aqui só para nos dizer que estamos condenados?
+— Você quer que eu faça o quê? Vá lá na frente do salão e pergunte pra todo mundo se já matou uma criança?
 
-Um esboço de sorriso amargo surgiu sob a barba grisalha de Mavren.
+— Quero que a gente comece a conversar sem precisar olhar por cima do ombro.
 
-— Não. Vim porque também trouxe uma saída — e virou-se para a porta — Elenko, entre por favor. 
+— Ótimo. Começa olhando ali.
 
-Foi então que uma voz inesperada soou do outro lado da porta, rouca, como o ranger de uma engrenagem.
+Taryn seguiu a indicação. Dois guardas atravessavam a doca acompanhados de Vek. O antigo companheiro de Jasmey usava as insígnias do conselho. Parou junto aos responsáveis pelos reparos e ouviu o relatório de um deles. Não olhou na direção de Taryn.
 
-— Certamente.
+Kole esperou que os três passassem.
 
-Os quatro se viraram bruscamente. Um homem abriu a porta, como se sempre tivesse estado ali escondido. Calado, coberto de graxa até os cotovelos, com a postura curvada de quem vive nos motores. Seus olhos eram escuros, fundos, quase apagados.
+— As saídas antigas estão sendo revisadas. A capitã mandou conferir até os acessos que o Jelles tinha fechado. Se descobrirem o que fiz...
 
-Kole recuou, assustado.
+— Não vamos deixar você sozinho.
 
-— Quem... quem diabos é você?
+— Não fala isso aqui.
 
-O estranho não respondeu de imediato. Foi Mavren quem preencheu o silêncio.
+Ela se levantou.
 
-— Elenko é mecânico de propulsores. Trabalha em silêncio desde antes de vocês chegarem. Ninguém presta atenção nele — e é justamente por isso que pode fazer o que nós não conseguimos. Elenko, explique como pode nos ajudar. 
+— Sala de manutenção da origem oeste. Depois do turno.
 
-Elenko ergueu o braço coberto de óleo e mostrou seu bracelete velho, riscado como se tivesse sobrevivido a guerras próprias.
+Kole fez uma careta.
 
-— Tenho os códigos de acesso. Sei onde estão as falhas. Posso abrir o hangar sem chamar atenção.
+— Leva pelo menos alguma coisa pra beber.
 
-Elara estreitou os olhos, desconfiada.
+***
 
-— Por que arriscaria sua vida por nós?
+Elara chegou antes de Mavren. Trouxe quatro pães e reclamou que havia precisado atravessar o refeitório inteiro para consegui-los. Kole estava sentado junto à mesa de ferramentas, com o visor do bracelete aberto.
 
-Elenko deu de ombros, a voz sem emoção.
+— Consegui mais um — anunciou Taryn.
 
-— Porque a Capitã não esquece. Já fiz coisas que ela chamaria de desordem. Mais cedo ou mais tarde, meu nome estará na lista. Prefiro cair tentando fugir do que esperar minha vez na fila.
+— Quem? — perguntou Elara.
 
-Taryn desviou o olhar, mordendo o lábio. Kole parecia prestes a desmoronar, os dedos tamborilando sem parar contra a mesa. Elara estudava Elenko como quem avalia uma arma velha, perigosa, mas ainda útil.
+— Um cara do setor de comunicações. Quer conversar antes.
 
-A lâmpada vacilou, mergulhando todos na escuridão por um segundo. No retorno da luz, Elara finalmente falou:
+— Já encontrou com ele?
 
-— Então fugimos. Hoje.
+— Não. Combinamos pra próxima volta.
 
-O peso da decisão caiu sobre cada um deles como uma corrente. O corredor que levava às docas secretas era estreito e quase abandonado, uma artéria esquecida da Lebargan. As lâmpadas piscavam em tons amarelados, algumas já queimadas, e o som distante dos motores da nave vibrava no metal como um coração enfurecido.
+Mavren entrou e fechou a porta.
 
-Elara caminhava à frente, passos firmes, mas os olhos corriam de um lado a outro, atentos a qualquer movimento. Taryn vinha logo atrás, sussurrando quase sem ar:
+— Vocês precisam arranjar um lugar menos fedido.
 
-— Estamos na Neocoloris. É uma zona proibida. Se alguém nos vir aqui, estamos mortos.
+— Tem alguma sugestão? — perguntou Elara.
 
-Mavren respondeu com a calma irritante de quem já viveu perigos demais:
+— O meu quarto. Desde que me deixem dormir e não apareçam lá.
 
-— Se não fizermos nada, estaremos mortos antes de amanhã de qualquer forma.
+Kole empurrou um pão na direção do veterano.
 
-Kole arrastava os pés, suando como se cada volta fosse seu último momento em liberdade. Elenko fechava a retaguarda, silencioso, movendo-se como quem conhecia cada parafuso da nave-mãe.
+— A gente tá tentando aumentar o grupo.
 
-Ao final do corredor, uma porta pesada com símbolos de aviso queimados pelo tempo se abriu com o código que Elenko digitou às pressas. O metal rangeu alto demais, e todos prenderam a respiração. Por um instante, o vazio pareceu gritar contra eles.
+— Pra quê?
 
-A garagem de emergência se revelou: um hangar semicircular, paredes cobertas de ferrugem e manchas de óleo, iluminado apenas por luzes vermelhas fracas. Três naves pequenas descansavam em suportes de ferro, como esqueletos de aves esquecidas. Cada uma tinha as cicatrizes de décadas sem uso: pintura descascada, cascos com remendos improvisados, motores expostos. A frente, era possível ver, através de uma barreira quântica de elétrons, a negritude do espaço. A barreira impedia tudo de sair e entrar, e deveria ser desativada na hora da partida, diretamente da nave. 
+— Pra fazer alguma coisa — disse Taryn.
 
-Kole deixou escapar um assobio nervoso.
+Mavren se sentou.
 
-— Essas coisas ainda voam?
+— Fazer o quê? Tomar a ponte? Desligar os motores? Vocês viram quantos Dales comemoraram hoje?
 
-— Voam. E por serem antigas, os sensores não identificam. — Elenko respondeu, seco. — Já levei meio cargueiro nelas. O truque é não se importar se metade das peças vai cair no espaço.
+Taryn tinha visto. Tinha atravessado o salão inteiro sem encontrar mais de dois rostos que não estivessem sorrindo.
 
-Taryn bufou, tentando rir, mas o som saiu mais como soluço.
+— Não vamos tomar a ponte com quatro pessoas.
 
-— Reconfortante...
+— Nem com quarenta.
 
-Elara se aproximou da nave mais inteira, com laterais arredondadas e motores menos corroídos que as demais.
+— Então arranjamos mais.
 
-— Esta. É pequena, mas rápida.
+Elara abriu um registro no visor.
 
-Elen, a piloto designada pelo grupo, já estava dentro do cockpit, correndo os olhos pelos sistemas antigos.
+— Temos gente na doca, na manutenção dos campos e nas comunicações. Não são muitos. E metade dos que disseram que viriam desistiu quando soube que a capitã tinha começado a rever os registros.
 
-— Funcionando. — anunciou, mesmo que a voz traísse dúvidas.
+— Quanto ao outro assunto? — perguntou Mavren.
 
-O grupo se apressou. Kole e Taryn deslizaram para os bancos secundários, mexendo nos controles auxiliares. Elara entrou logo depois, a mão tremendo ao prender o cinto. Mavren observava os arredores antes de embarcar, sempre desconfiado.
+Kole projetou uma tabela com horários e códigos de transmissão.
 
-O motor gemeu ao despertar, vibrando como um animal velho arrancado do sono. Luzes começaram a se acender no painel, e por um momento, todos respiraram aliviados.
+— Dá pra mandar pacotes de dados pelos equipamentos das subnaves quando fazem contato com relés externos. É pouca coisa. Não dá pra conversar, mas dá pra enviar uma posição ou um aviso.
 
-Até que o alarme soou.
+— Pra quem?
 
-Um grito metálico cortou o ar, acompanhado por uma luz escarlate que inundou o hangar. As portas se fecharam com um estrondo, travas hidráulicas surgindo das paredes como presas afiadas.
+— Pra Amanda, pro Badrock, pra qualquer um que consiga receber do lado de fora — explicou Elara. — Se estiverem vivos.
 
-— O que é isso?! — Kole gritou, as mãos desesperadas nos controles. — O comando… não responde!
+— E vocês sabem onde estão?
 
-Elenko batia contra os botões de emergência.
+— Não.
 
-— Estão desativados…
+— Então tão mandando a posição da Lebargan sem saber quem vai receber?
 
-O painel à frente da cabine piscou, substituindo as leituras por uma única transmissão. A imagem se formou devagar: primeiro o branco da estática, depois o contorno de um rosto.
+— Os pacotes são codificados — disse Kole. — A gente ainda precisa estabelecer contato.
 
-O cabelo rubro caía em desalinho sobre o uniforme branco manchado, o rosto marcado por queimaduras que deixavam dentes expostos como um sorriso forçando, algo entre humano e predatório. Seus olhos eram buracos escuros, fixos em cada um deles, como se estivesse presente ali, na cabine.
+Mavren passou a mão pela barba.
 
-O rosto da mulher, nada disse. Apenas olhava, a aparência séria. 
+— Não confiem nisso pra salvar a vida de vocês.
 
-O silêncio se tornou insuportável, até que sua voz surgiu, lenta, cortante:
+Taryn partiu um pão ao meio.
 
-— Pensaram que podiam sair da minha mesa de jogo?
+— Ninguém aqui tá esperando o Jasmey voltar com uma frota.
 
-Elara fechou os olhos, como se tivesse levado um golpe. Taryn agarrou o braço de Kole, e ele tremia como uma criança. Mavren apenas abaixou a cabeça.
+Elara olhou para ela.
 
-— A parte mais doce da traição é assistir o momento em que percebem que nunca estiveram no controle — disse uma voz feminina, fria vinda de algum lugar, 
+— Não seria ruim.
 
-O silêncio se estendeu, denso. Elara manteve os olhos fechados, como se quisesse apagar a imagem da mente. Kole soluçou sem som, e Taryn o segurava com força, como se pudesse evitar que ele desmoronasse. Elenko batia freneticamente nos painéis, mas cada luz se apagava uma a uma, como se a nave fosse engolida pelo próprio vazio. 
+— Seria ótimo. Mas e se não voltar? E se tiver morrido naquela estrela? A gente vai fingir que tudo tá certo porque o sujeito que resolveu enfrentar o Jelles não tá mais aqui?
 
-Então, a transmissão se dissolveu em estática, e as luzes do hangar falharam. A escuridão caiu por alguns instantes — até que o ambiente se iluminou em azul pálido.
+Kole fechou o visor.
 
-Uma porta no fundo abriu-se lentamente, deixando escapar um sopro metálico. E eles puderam ver ao fundo, a mesma mulher da imagem.
+— Tem uma coisa que eu queria saber.
 
-A mulher caminhava devagar, a capa branca roçando pelo chão sujo, as botas firmes marcando o compasso de sua entrada. O rosto queimado e deformado parecia ainda mais cruel sob aquela iluminação, dentes expostos em um meio-sorriso que não revelava alegria alguma, apenas domínio.
+— Fala.
 
-Seus olhos frios, rodeados por uma mancha escura, percorriam o hangar como quem lê um mapa. E, quando pousaram sobre eles, todos sentiram como se tivessem sido arrancados do corpo e colocados nus diante dela.
+— Se a gente conseguisse tirar a capitã, quem ia mandar?
 
-— Agentes falsos. Mensagens distorcidas. — A voz era calma, quase doce. — Cada passo de vocês foi registrado, cada palavra ecoou até mim.
+— Não sei.
 
-Elara engoliu em seco, sem conseguir encará-la.
+— Como não sabe?
 
-— Senhores. Qual é a segunda regra do código dos dales? — a mulher parou diante da nave, pousando a mão sobre o casco corroído como quem acaricia um brinquedo quebrado.
+— Não precisa escolher um capitão antes de decidir que não quer esse.
 
-Nenhum pareceu ter coragem de responder. Então Mavren se virou e disse: 
+Mavren soltou uma risada curta.
 
-— Não existe uma nave, sem uma obediência ao seu capitão. 
+— Explica isso pra um Dale.
 
-A capitã esboçou um sorriso. Então disse:
+Taryn puxou uma cadeira.
 
-— A Lebargan não tem brechas. Ela tem olhos em todo lugar. Para que a ordem não seja violada. 
+— É o que eu tô tentando fazer.
 
-Então virou-se, lentamente, até encontrar Mavren.
+Durante o resto do turno, discutiram onde poderiam encontrar pessoas dispostas a conversar. Elara queria falar primeiro com os Dales que haviam perdido companheiros nas últimas missões de Jelles. Kole preferia os trabalhadores que conheciam os registros de manutenção. Mavren insistiu que não incluíssem aprendizes nem usassem os braceletes para registrar nomes.
 
-Ele não reagiu. Apenas manteve a cabeça baixa.
+Quando terminaram, Taryn foi a última a sair.
 
-— Meu cão fiel. — A voz dela não subiu em volume, mas soou tão clara que cada sílaba reverberou no peito dos outros. — Ele os trouxe até mim, como sempre.
+***
 
-Kole arfou, olhando incrédulo para o veterano. Não conseguiu dizer nada. As palavras se engasgaram, virando apenas um grito contido.
+Na volta seguinte, havia uma mensagem do homem das comunicações.
 
-Taryn deixou escapar um “desgraçado” quase inaudível. Nastácia ergueu o queixo, um brilho cruel nos olhos. 
+Ele queria levar mais dois Dales.
 
-— Você também — disse ela, olhando para Elenko — volte ao seu trabalho. 
+Taryn leu o texto no dormitório e respondeu apenas com o horário. Não tinha conseguido reunir três pessoas novas de uma só vez desde que começara aquelas conversas. Vestiu o uniforme, prendeu a espada à cintura e desceu para o refeitório.
 
-Elenko assentiu e reverenciou a capitã, saindo de cabeça baixa em direção à saída da nave. A capitã então continuou. 
+Encontrou Elenko na fila.
 
-— É amargo… o sabor da traição, não é? O que acham disso, meus meninos? 
+— Pensei no que você falou — disse ele.
 
-Ela deu um passo à frente. O chão pareceu tremer. Foi então que as portas laterais se abriram. 
+Taryn ergueu a sobrancelha.
 
-Primeiro veio o som: um rangido grave, como se o ar fosse dilacerado. Depois, a sombra.
+— E?
 
-Então um colosso de armadura vermelha e dourada, ombros largos como muralhas, cada passo marcado pelo sibilo hidráulico das próteses. O capacete oval escondia o rosto, refletindo apenas o azul pálido das luzes. No peito, o painel projetava símbolos: um punho cerrado, uma lâmina, um crânio — sentenças em forma de ícones. Era ele, o Magistrate. 
+— Tem um amigo meu que também não gostou do que o Jelles andou fazendo.
 
-Os rumores atravessaram a mente dos presentes. As histórias do que ele fazia com suas vítimas. Era assustador. 
+— Quer conversar?
 
-Elara sentiu os joelhos fraquejarem. Kole se encolheu contra o banco, agarrando o braço de Taryn como um náufrago.
+— Talvez. Se você prometer que não vai passar a volta inteira falando do Badrock.
 
-E então, junto dele, veio o outro.
+— Prometo tentar.
 
-Mais baixo que o Magistrate, mas ainda gigantesco, seu corpo era uma colcha de implantes grotescos. O braço metálico cintilava sob a luz, lâminas retráteis surgindo como garras, enquanto o outro braço, coberto de tatuagens em neon, pulsava com símbolos vivos. A máscara de dentes metálicos soltava vapor a cada respiração, e os tubos que serpenteavam até o coração artificial pulsavam em ritmo acelerado, como se bombeassem pura raiva. E o mais assustador, em seu peito, diversos colares repletos de dentes, troféus de traidores ou inimigos que matou. 
+Ele riu. Pegou a própria bandeja e indicou o salão.
 
-Taryn mal conseguiu respirar diante da visão. 
+— Come comigo?
 
-Os dois gigantes pararam atrás de Nastácia, como guardiões de um trono invisível. A imagem era aterradora: a Capitã calma, firme, entre o carrasco cerimonial e o animal sanguinário.
+Taryn olhou o horário no bracelete.
 
-Nastácia ergueu a mão com a delicadeza de uma rainha.
+— Mais tarde. Tenho um compromisso.
 
-— Levem-nos ao salão principal. — Seu sorriso não era de triunfo, mas de simples constatação. — É hora dos jogos.
+— Boa sorte, então.
 
-Foram arrastados pelos corredores como gado levado ao abate. O chão de metal vibrava sob seus passos, e o eco dos mecanismos da Lebargan ressoava como um cântico fúnebre.
+Ela tomou o caminho da origem oeste. Passou por uma equipe que transportava placas de revestimento e por dois Dales disputando quem conseguiria erguer mais peso sem auxílio gravitacional. Perto de uma escada, um instrutor repreendia aprendizes por terem deixado as espadas no chão.
 
-Mas não eram corredores comuns. Todos sabiam disso. Eram os caminhos proibidos, a parte da nave de onde os Dales sempre desviavam o olhar. As paredes estavam cobertas de inscrições riscadas às pressas, como marcas de unhas — restos dos que haviam passado por ali antes deles. Manchas escuras, talvez ferrugem, talvez sangue seco, recobriam trechos do chão. O ar tinha cheiro de ozônio e ferro oxidado, sufocando mais que a própria gravidade.
+Tudo parecia mais organizado do que antes da destruição de Belzetar. Até a sinalização dos corredores havia sido restaurada. A Lebargan estava se recuperando com uma velocidade que Taryn não imaginara possível.
 
-Kole chorava sem parar, soluços entrecortados que ecoavam pelo corredor. Taryn caminhava com a cabeça baixa, os punhos fechados, tentando parecer firme mas vacilando a cada passo. Elara, de queixo erguido, respirava fundo, tentando não se deixar quebrar diante dos carcereiros que os seguiam — Magistrate e Major, sombras colossais que os cercavam como dois deuses do fim.
+Por um momento, pensou em voltar para o refeitório.
 
-Chegaram a uma porta circular, adornada com o emblema da Lebargan riscado de cicatrizes. O som do metal se abrindo foi como um suspiro do próprio inferno.
+Podia continuar treinando, aceitar missões, beber com Elenko e esperar que a capitã fosse melhor do que Jelles. Era o que quase todos os outros estavam fazendo.
 
-O salão era amplo, vazio, paredes lisas e prateadas refletindo a luz azulada que vinha do teto. Não havia móveis, nem adereços: apenas um círculo de chão marcado com linhas escuras, como arena improvisada para rituais de sangue. O ar estava frio, e cada respiração se tornava visível.
+Mas lembrou-se dos rostos dos companheiros que não tinham saído da ala.
 
-Nastácia entrou logo atrás deles, passos firmes e elegantes, como se desfilasse diante de súditos. Ergueu o queixo e deixou que o silêncio os afogasse.
+Continuou andando.
 
-— De quem… — sua voz cortou o ar. — De quem foi a ideia de enviar nossa localização aos traidores? 
+A sala combinada ficava perto de um compartimento de armazenamento. O homem das comunicações não aparecera. Havia apenas uma caixa de ferramentas e uma cadeira dobrável junto à porta.
 
-Kole tremeu, olhos marejados, incapaz de sustentar o silêncio.
+Taryn consultou o bracelete.
 
-— Eu… eu não… foi Taryn! — a acusação explodiu em soluços. — Ela disse que era o certo, que ele nos salvaria!
+Uma nova mensagem.
 
-Taryn ergueu a cabeça num rompante, lágrimas e raiva disputando espaço no rosto.
+“Pode entrar. Eles chegaram.”
 
-— Mentiroso! — sua voz ecoou pelo salão. — Você sabe que não fui eu, Kole! Foi você quem insistiu, você quem passou os códigos!
+Ela empurrou a porta.
 
-— Eu nunca faria isso! — Kole gritou, voz esganiçada, quase infantil. — Você me convenceu, Taryn, eu juro!
+Kole estava sentado no chão, com as mãos presas atrás das costas.
 
-Elara interrompeu-os, firme, encarando os dois:
+Antes que Taryn alcançasse a espada, alguém a agarrou pelo braço e a pressionou contra a parede. Outro Dale fechou uma algema em seu pulso. A lâmina foi arrancada do cinturão.
 
-— Chega! Vocês não percebem? É isso que ela quer.
+— Kole!
 
-Nastácia observava a troca como quem assiste a um jogo que já conhece o resultado. Um sorriso leve surgiu em seu rosto queimado, dentes à mostra.
+O mecânico ergueu a cabeça. Tinha um corte acima da sobrancelha.
 
-— É fascinante como o medo transforma irmãos em inimigos. — Seus olhos negros atravessaram os três. — Mas vocês não precisam discutir.
+— Desculpa.
 
-Deu um passo à frente, e os dois gigantes atrás dela avançaram juntos. O som dos mecanismos do Magistrate encheu o salão. O Major deixou escapar uma gargalhada abafada pela máscara.
+Taryn tentou virar-se. O homem que a segurava era alto e usava uma proteção metálica sobre os ombros. Ela reconheceu as insígnias do Major.
 
-— Já que não irão dizer a verdade... — continuou Nastácia, a voz suave, como quem consola. — Quero ver vocês confessarem com as próprias mãos. 
+— Ainda vai querer fazer reunião? — perguntou ele.
 
-Os três se entreolharam, desesperados. Nastácia parou à beira do círculo, a capa branca arrastando no chão. Cruzou os braços e inclinou levemente a cabeça, como quem observa peças de tabuleiro.
+Ela acertou-lhe uma cabeçada no queixo.
 
-— Quero que lutem… até a morte. — sua voz ecoou pelo metal. — Só um de vocês irá sobreviver.
+O Major recuou um passo, surpreso. Depois começou a rir.
 
-Elara deu um passo à frente, firme, apesar do tremor em seus dedos.
+— Gostei dessa.
 
-— Não vou fazer isso. Não irei feri-los.
+Segurou-a pela nuca e a empurrou para fora.
 
-Taryn assentiu, lágrimas escorrendo.
+***
 
-— Isso é insano. Quer nos ver despedaçar uns aos outros? 
+O caminho até o Salão de Conselho foi curto. Taryn imaginou que fossem levá-la a uma cela, mas os guardas entraram pela mesma passagem por onde os membros dos Nove costumavam circular.
 
-Kole, de joelhos, chorava.
+Elara estava ajoelhada perto da parede. Mavren permanecia sentado num banco, cercado por dois guardas. Kole foi colocado ao lado dela.
 
-— Eu não posso… eu não consigo…
+No fundo do salão, Elenko entregava seu bracelete a Vek.
 
-O Major soltou uma risada abafada pela máscara, a respiração ecoando como vapor em ebulição, então a voz saiu, grave como um raio:
+Taryn parou.
 
-— Sempre dizem isso, pequeno átomo. Até que a lâmina chega perto demais.
+— Filho da puta.
 
-Nastácia não moveu um músculo.
+Elenko olhou para ela. Parecia mais ofendido do que envergonhado.
 
-Elara levantou a voz, encarando a capitã com coragem desesperada.
+— Você queria fazer o quê? Arrastar a gente pra outra guerra?
 
-— Eu não vou me tornar assassina para o seu prazer.
+— Você podia ter ficado quieto!
 
-Por um momento, Nastácia apenas a olhou, fria, como se calculasse cada batimento cardíaco da jovem. Então fez um gesto quase imperceptível.
+— E esperar até que vocês destruíssem o que sobrou da nave?
 
-O Magistrate avançou. O som de seus pistões hidráulicos encheu o salão, cada passo marcado por um rangido grave. No painel de seu peito, o ícone vermelho mudou para uma foice.
+Vek devolveu o bracelete a ele.
 
-Ele agarrou Elara antes que os outros pudessem reagir. As garras se fecharam sobre o torso dela, e com um movimento seco, ele a ergueu do chão. O grito dela ecoou pelo salão, cortado pela pressão esmagadora. Ossos se partiram como vidro. Em seguida, o Magistrate a lançou contra o chão com força brutal. O corpo se contorceu num ângulo impossível, e o sangue se espalhou em poças escuras que refletiam a luz azulada.
+— Pode sair.
 
-O silêncio foi imediato. Kole gritou até perder o ar, Taryn recuou, ofegante, e Nastácia suspirou, como quem aprecia um espetáculo raro.
+Elenko passou por Taryn sem tocá-la.
 
-— O que estão esperando? — sua voz saiu quase doce. — Lutem.
+— Eu gosto de viver aqui.
 
-O Major deu um passo à frente, batendo o machado gravitacional no chão. O impacto vibrou pelas paredes.
+A porta fechou-se atrás dele.
 
-— Quero ver sangue.
+Só então Taryn percebeu a mulher sentada à mesa central.
 
-Kole tremia, os olhos fixos no corpo destroçado de Elara.
+Nastácia não usava a capa que aparecia nas transmissões. Tinha as mangas brancas dobradas junto aos pulsos e observava um conjunto de registros de manutenção. Uma mecha escura, atravessada por fios brancos, caía perto do olho que ainda enxergava.
 
-— Eu… eu não…
+Ao lado dela estava o Magistrate. A armadura escura cobria quase todo seu corpo. A lança que trazia na mão tinha uma extremidade elétrica apagada. Não se moveu quando o Major empurrou Taryn para o centro.
 
-Taryn chorava, mas fechou os punhos, encarando-o. Nastácia sorriu, fria, e recostou-se contra a parede do salão, como espectadora paciente, observando a inevitabilidade da violência.
+— Capitã, essa aqui bate bem pra uma ingrata.
 
-Kole atacou primeiro, desesperado, avançando com um soco mal direcionado. Taryn desviou, empurrou-o de volta.
+— Deixe-a em pé.
 
-— Para! — ela gritou. — Para, Kole!
+O Major soltou o braço de Taryn.
 
-Mas ele não parava. Os olhos arregalados, as lágrimas se misturando ao suor, a boca aberta em um choro sem som. Ele berrava e atacava de novo, golpe atrás de golpe, socos desordenados que batiam no ar ou raspavam seu ombro.
+Nastácia terminou de ler um dos registros.
 
-Ela tentou se afastar, mas ele a agarrou pela roupa, puxando-a para perto. O cheiro de sangue e ferrugem tomou conta. Taryn reagiu com um cotovelaço no rosto dele, o impacto estalando contra o nariz. Kole cambaleou para trás, com sangue jorrando das narinas, mas voltou, arfando como um animal acuado.
+— Vek. O depósito sob Belzetar.
 
-— Eu não quero morrer! — ele gritava, socando de novo, mesmo sem força. — Eu não quero!
+Ele aproximou outro painel.
 
-O punho acertou a bochecha dela, que sentiu o gosto metálico do próprio sangue. Taryn vacilou, então encheu-se de raiva e o atingiu com força no estômago. Kole caiu de joelhos, vomitando sangue e bile no chão metálico.
+— Conseguimos recuperar parte dos arquivos anteriores ao ataque. Os mais antigos ainda estão sendo restaurados.
 
-Mas ele não ficava no chão. Tossindo, arqueado, ele se arrastava de novo, as mãos manchando o rastro vermelho no piso.
+— Quero os acessos de Peron.
 
-Taryn chorava, o rosto molhado de lágrimas, mas já não podia mais recuar.
+— Sim, capitã.
 
-Ela desferiu um chute no ombro dele, derrubando-o de lado. Kole gemeu, mas virou-se de barriga para cima e tentou levantar.
+Ela afastou o painel e olhou para os prisioneiros.
 
-Ela então o golpeou com um soco na têmpora. A cabeça dele ricocheteou no metal, fazendo um som seco e aterrador.
+— Kole.
 
-— Desculpa… desculpa… — Taryn soluçava, cada golpe um pedido de perdão sufocado.
+O mecânico tentou levantar-se. Os guardas permitiram.
 
-Socou de novo. E de novo. As juntas de seus dedos abriram, o sangue agora era também o dela. Kole gemia, mas continuava tentando se erguer, como se o corpo não aceitasse a derrota.
+— Você autorizou a saída de uma subnave durante a invasão.
 
-Taryn o atingiu no rosto, depois no peito, depois na mandíbula. Cada impacto reverberava pelo salão, ecoando como marteladas.
+— Capitã, eu...
 
-O sangue de Kole respingava nas roupas dela, pintando seu braço, sua boca, seus olhos. Mas ele ainda se arrastava, arfando, olhos semicerrados, tentando se levantar, murmurando algo ininteligível.
+— Reconhece este registro?
 
-O Major ria baixo, batendo o machado no chão a cada impacto, como se marcasse o ritmo da luta. O Magistrate permanecia imóvel, um juiz silencioso, as sentenças brilhando em vermelho no peito.
+Vek projetou uma sequência de autorizações. Kole olhou para o próprio código.
 
-E Nastácia, calma, serena, observava a cena com um brilho predatório nos olhos — como se estivesse assistindo ao florescer inevitável da violência que ela mesma havia semeado.
+— Reconheço.
 
-Por fim, Taryn agarrou um pedaço de metal solto no chão e golpeou a cabeça de Kole, uma, duas, três vezes. O grito dela ecoou como faca no silêncio:
+— Foi coagido?
 
-— Desculpa!
+— Não.
 
-Kole caiu, quase inconsciente. Taryn ofegava, lágrimas e sangue borrando seu rosto. Ela ergueu o braço para o golpe final… e parou.
+Nastácia assentiu.
 
-O metal escorregou de sua mão. Ela se virou, de costas para Kole, soluçando.
+— Elara. Você copiou os itinerários das subnaves de reconhecimento.
 
-— Eu não vou matar. Podem me matar, mas eu não vou.
+— Sim.
 
-Nastácia ergueu uma sobrancelha, como se a cena fosse exatamente o que esperava. Seu sorriso se abriu devagar, predatório.
+— Para enviá-los a quem?
 
-— Que pena.
+Elara não respondeu.
 
-O Magistrate se moveu. Sem hesitar, atravessou Taryn com a lança elétrica, o corpo dela contorcendo-se em espasmos antes de cair sem vida ao lado de Elara.
+Nastácia esperou.
 
-O salão ficou em silêncio.
+— Não sei — disse ela por fim.
 
-Kole cambaleou, tentando se erguer sobre as próprias pernas, mas cada movimento parecia arrancar-lhe um pedaço da alma. O sangue escorria pelo rosto, pingando no chão metálico em gotas ritmadas, como um relógio de condenação. O mundo girava ao seu redor, mas ainda assim seus olhos foram forçados a registrar o cenário da derrota. Seu corpo tremia, o desespero pesava em cada respiração, mas o que o devastava não era o medo. Era a certeza absoluta de que a capitã havia vencido antes mesmo de o jogo começar.
+A capitã passou o olhar para Mavren.
 
-O corpo de Taryn estava estirado diante dele, imóvel, o olhar vazio ainda voltado para sua direção, como se até na morte o acusasse. O Magistrate permanecia ereto, imóvel, tão impassível quanto uma estátua esculpida pela própria morte, a lança elétrica ainda manchada pelo sangue dela. O Major ria, a máscara distorcendo o som em gargalhadas abafadas e grotescas que ecoavam pelo salão como zombarias de um carrasco embriagado de sangue. E no centro de tudo, serena, calma, intocada pelo caos que acabara de orquestrar, estava a capitã. O rosto marcado por queimaduras, os dentes à mostra no sorriso incompleto, e nos olhos a frieza de quem não via violência, apenas resultado.  Elainclinou levemente a cabeça, estudando-o como uma criança que observa um brinquedo quebrado. Então, com um sorriso gélido, falou com doçura cruel:
+— E você, veterano. Quantas vezes esteve com eles?
 
-— Sempre foi você, Kole. Desde o início. Não importava o que dissesse, eu sabia. Você foi o verdadeiro mentor desse plano patético.
+— Três.
 
-As lágrimas se misturaram ao sangue em seu rosto. Kole tentou negar, mas a voz não saía. Ele não conseguiria se defender mais. Ela se aproximou com passos lentos, e cada batida de seu calçado no chão ecoava como um julgamento.
+— Quatro.
 
-— E sobre Jasmey… — disse, baixando o tom até quase um sussurro, embora todos pudessem ouvir. — Ele nunca existiu de verdade. Não como herói. Era só mais uma ilusão para vocês se agarrarem. Um fantasma conveniente para fracos que não suportam a realidade.
+Mavren baixou os olhos.
 
-Kole ofegava, os joelhos falhando, mas não conseguia afastar o olhar. Nastácia parou diante dele. Sua mão subiu devagar, dedos frios e ásperos tocando o rosto ensanguentado dele com uma ternura perturbadora. O gesto não era de carinho, mas de posse. Os lábios dela se curvaram num meio-sorriso antes de se inclinarem sobre ele. O beijo foi suave, quase maternal, mas tão errado, tão fora de lugar, que gelou sua espinha mais que qualquer lâmina.
+Nastácia abriu o registro seguinte.
 
-Ela afastou o rosto e murmurou, firme, cada palavra um veredito:
+— Gostaria de compreender uma coisa. Jelles perdeu Belzetar, danificou a Lebargan e colocou a tripulação em risco. Vocês acreditam que desejo repetir o trabalho dele?
 
-— Crianças que não seguem as regras precisam ser punidas.
+Taryn olhou para Kole. Ninguém respondeu.
 
-O Magistrate e o Major se moveram ao mesmo tempo. As garras hidráulicas de um lado e o braço metálico cheio de lâminas do outro se fecharam sobre os braços de Kole, imobilizando-o. Ele tentou resistir, mas era como lutar contra duas muralhas vivas. O som do metal raspando contra a carne encheu o salão quando facas afiadas surgiram, arrastando-o para fora do círculo. Seu grito ficou preso na garganta. O destino que o aguardava não precisava ser descrito — era algo muito pior que a morte.
+— Não — disse ela.
 
-Nastácia virou-se, serena, caminhando lentamente até a saída. A capa branca arrastava-se pelo sangue no chão sem que ela parecesse se importar. O silêncio dos que assistiam era absoluto, apenas o som distante dos passos dela ecoando como sentença.
+A capitã voltou-se para Taryn.
 
-Ao atravessar a porta, seguiu até um corredor onde empurrou um metal na parede, e acessou uma passagem secreta que a levou até uma grande janela na lateral da nave, onde era possível ver as estrelas. Enquanto olhava para elas, pensava. A chave original. Onde ela estava? Por que apenas a cópia estava lá? Jelles teria escondido ela? Ou será que Jasmey tinha a roubado. Ele pensava que poderia se esconder atrás da ilusão de liberdade… Mas ela estava lá para restaurar o Código Dale. Ela iria arrancar esse veneno da esperança de cada coração. E erradicar a ideia de liberdade que Jasmey ousou espalhar.
+— Então?
 
-Após algum tempo, respirou fundo, e virou-se com uma certeza. A ordem fora restabelecida. A Lebargan tinha sua verdadeira capitã de volta. 
+— A gente não tá falando só do Jelles.
+
+— Prossiga.
+
+— Estamos falando de como vivemos aqui. Do que a gente faz quando mandam. De tudo que aprendemos antes mesmo de conseguir sair da ala.
+
+— Você lamenta ter se tornado uma Dale?
+
+— Lamento ter acreditado que não existia outra coisa.
+
+O Major soltou uma gargalhada. Nastácia não olhou para ele.
+
+— E o que existe?
+
+— Não sei. Quero descobrir.
+
+— Badrock mostrou a você?
+
+— Não. Ele mostrou que podia ir embora.
+
+— E trouxe a guerra para minha nave.
+
+— Porque tentaram matar ele.
+
+— Ele também tentou matar o capitão.
+
+— Depois de tudo que fizeram com ele.
+
+Nastácia recostou-se na cadeira.
+
+— Você o conhecia bem?
+
+— Conhecia o suficiente.
+
+— E a quantos Dales ele consultou antes de destruir minha torre?
+
+Taryn abriu a boca, mas não encontrou resposta.
+
+— A quantos perguntou se desejavam perder a proteção da Lebargan? — continuou Nastácia.
+
+— Ele fez o que precisava pra sair.
+
+— Naturalmente.
+
+A capitã levantou-se. Taryn acompanhou seus passos até a projeção da nave. Nastácia ampliou uma seção do casco. Uma fileira de compartimentos ainda aparecia em vermelho.
+
+— Há Dales trabalhando nessas passagens desde que despertei. Alguns perderam os companheiros. Outros, partes do corpo. Não me pediram liberdade. Pediram que eu consertasse a nave.
+
+Taryn apertou os dedos.
+
+— Porque é a única coisa que conhecem.
+
+— E é uma excelente coisa para conhecer.
+
+Nastácia desativou a projeção.
+
+— Vocês podem discordar de Jelles. Eu também discordava de muitas decisões dele. Mas não permitirei que transformem minha tripulação em inimigos uns dos outros.
+
+— Então deixa a gente sair.
+
+A capitã parou.
+
+— Você sabe o que está pedindo?
+
+— Sei.
+
+— Quer uma nave, combustível, alimento e acesso a informações que pertencem à Lebargan. Depois de participar da fuga de homens que quase a destruíram.
+
+— Não vou levar nada que não seja meu.
+
+Nastácia fitou o bracelete de Taryn.
+
+— O que é seu?
+
+Taryn ergueu o pulso preso.
+
+— A minha vida.
+
+Por um instante, só se ouviu o funcionamento dos equipamentos do salão.
+
+— Magistrate.
+
+O homem deu um passo à frente.
+
+— Retire as algemas dela.
+
+Taryn sentiu os pulsos livres. Esfregou a pele marcada e olhou para a porta.
+
+— Vek, devolva-lhe a espada.
+
+O Dale hesitou. Depois trouxe a arma confiscada.
+
+Taryn pegou o cabo.
+
+— Quer sair? — perguntou Nastácia.
+
+Ela assentiu.
+
+— Antes, quero que diga diante dos seus companheiros que os trouxe a esta situação.
+
+— Eles pensam por conta própria.
+
+— Foi você quem organizou os encontros.
+
+— Fui.
+
+— Quem convidou os outros.
+
+— Fui.
+
+— E continuará fazendo isso se eu permitir que volte aos dormitórios.
+
+— Continuarei.
+
+Nastácia aproximou-se.
+
+Taryn percebeu que a mulher era pouco mais alta que ela. Não havia pressa em seus movimentos. O lado queimado de seu rosto deixava à mostra parte dos dentes, mesmo quando mantinha a boca fechada.
+
+— Entregue a espada.
+
+— Não.
+
+O Major endireitou-se.
+
+Nastácia estendeu a mão.
+
+— Taryn.
+
+Ela recuou e ergueu a lâmina.
+
+— Não encosta em mim.
+
+A capitã não chamou os guardas.
+
+Taryn atacou.
+
+Nastácia desviou o primeiro golpe, segurou-lhe o pulso e girou o corpo para fora do alcance da espada. Taryn tentou acertá-la com o cotovelo. A mulher bloqueou o movimento e a atingiu atrás do joelho. Quando caiu, Taryn percebeu que ainda segurava a arma, mas sua mão estava virada para o lado errado.
+
+Nastácia pressionou o punho contra o chão. A espada escapou dos dedos.
+
+O Major fez menção de avançar.
+
+— Não.
+
+A capitã soltou Taryn e se levantou. Pegou a espada do chão e a entregou a Vek.
+
+— Leve os outros para os alojamentos de detenção. Quero saber quem recebeu os registros.
+
+Kole se pôs de pé.
+
+— Capitã, foi ela que chamou a gente, mas ninguém foi obrigado! A culpa não é só dela!
+
+Nastácia voltou o rosto para ele.
+
+— Eu sei.
+
+O Magistrate conduziu Elara para a saída. Mavren acompanhou os guardas. Kole tentou permanecer, mas o Major o segurou pelo ombro.
+
+Taryn procurou o olhar de Elara. A mulher virou a cabeça antes que a porta se fechasse.
+
+Nastácia aguardou até que o salão estivesse quase vazio.
+
+— Você teve a oportunidade de voltar ao seu posto.
+
+Taryn levantou-se com dificuldade.
+
+— Não quero voltar.
+
+— Eu compreendi.
+
+A capitã fez um gesto ao Magistrate, que havia retornado.
+
+O homem ativou a lança.
+
+Taryn pensou em correr. A porta estava fechada. Vek permanecia junto à mesa, segurando sua espada. Ela olhou para ele.
+
+— Quando o Badrock voltou, você acreditava que ele era um traidor?
+
+Vek não respondeu.
+
+— Você acreditava nele antes, não acreditava?
+
+Ele apertou o cabo da espada.
+
+Nastácia falou sem alterar o tom.
+
+— Vek, deixe-nos.
+
+Ele saiu.
+
+Taryn ouviu o mecanismo da porta. O Magistrate aguardava ao lado da capitã.
+
+— Vai dizer aos outros que eu traí a Lebargan?
+
+— Não é necessário dizer-lhes nada que não seja verdade.
+
+— E se tiver mais gente pensando igual a mim?
+
+— Espero que voltem ao trabalho.
+
+Taryn quase riu. Não conseguiu.
+
+— Não vai conseguir fazer todo mundo parar de pensar.
+
+Nastácia encarou-a por alguns instantes.
+
+— Não preciso.
+
+A capitã fez um sinal.
+
+Taryn ouviu a lança antes de sentir o golpe. Caiu de joelhos, perdeu a força nas mãos e viu a ponta das botas brancas de Nastácia diante de si.
+
+A última coisa que conseguiu ouvir foi a voz da mulher, falando com o Magistrate.
+
+— Informe os responsáveis pelo turno. O treinamento da origem oeste não será interrompido.

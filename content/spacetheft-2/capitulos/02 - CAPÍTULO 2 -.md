@@ -1,470 +1,954 @@
+— Aquele ali também.
 
+O vendedor olhou na direção que eu apontava.
 
-O sol batia como um soco quente no rosto. Eu me deitei na areia, braços atrás da cabeça, deixando o cheiro de sal e ferro oxidado entrar pelos pulmões. Não lembro da última vez em que tive seis meados de momentos de silêncio. Nenhuma explosão, nenhum alarme, nenhum capitão tentando arrancar minha cabeça. Só o barulho do mar, um azul tão perfeito que parecia mentira.
+— O senhor acabou de comprar dois veículos.
 
-Um robô baixote veio tropeçando na areia, a bandeja vibrando nas mãos metálicas. Derrubou metade das frutas antes de chegar até mim. Peguei uma, dei uma mordida e cuspi de volta na bandeja.
+— E quero aquele.
 
-— Doce como pedra — resmunguei.
+— O modelo vermelho?
 
-Hardman, deitado perto, ergueu os óculos escuros improvisados e bufou.
+— Não, o vermelho é dele. Quero o preto.
 
-— Se quiser urgões frescos no fim da galáxia, construa você mesmo seus robôs.
+Genrir largou o copo que tinha na mão e foi até o veículo vermelho. Passou a unha pela pintura brilhante.
 
-— Eles mal conseguem andar. — retruquei. — E parecem cuspir no que servem.
+— Por que eu fico com esse?
 
-— Eles são desajeitados. — O’reilly se intrometeu, ajustando a postura. Estava tentando ensinar outro robô a servir vinho sem tremer. — Mas com o tempo vão ficar bons. O nível de aprendizagem deles é alto. 
+— Combina com tua cara.
 
-Kord, roncando de barriga pra cima, resmungou sem abrir os olhos:
+— Vai tomar no cu.
 
-— Diferente do Jasmey Cabeça-Dura.
+O vendedor deu uma risadinha nervosa. Era um sujeito comprido, de pele azulada, com uma túnica prateada que provavelmente custava mais do que tudo que eu vestia. Pediu que o acompanhasse até a plataforma de demonstração.
 
-O’reilly riu em concordância e Genrir falou:
+Os carros levitavam a pouco menos de um metro do chão. Aquele preto tinha duas entradas largas de ventilação na frente, linhas luminosas percorrendo as laterais e um painel que se estendia por toda a largura do vidro. Quando encostei a mão na lataria, o vendedor mandou um dos auxiliares abrir a porta.
 
-— O filho da puta era insuportável na Lebargan. Continua sendo, mas pelo menos é um filho da puta com princípio. 
+— Propulsão gravitacional independente nas quatro extremidades. O modelo foi desenvolvido para circuitos de alta velocidade.
 
-— Ter princípios faz a diferença, meu caro — falei — olha onde meus princípios nos levaram. 
+— Quanto pega?
 
-Embora estávamos tranquilos, passamos por mau bocados para chegar até ali. Nos últimos dias, tínhamos abastecido em uma estação pirata numa rota alternativa, onde até os comerciantes pareciam prontos para nos vender ao primeiro federado. Escapamos às pressas, quase sem completar a carga de água. Evitávamos as autovias principais, pois eram repleta de membros da federação. Acabamos por cruzar um campo de meteoros num sistema distante. Atravessar aquilo foi como nadar de olhos fechados no meio de facas girando. A Prosépina saiu inteira por pura teimosia, com Genrir gritando de euforia enquanto todos os outros vomitavam nos assentos. 
+Ele me mostrou os valores. Gostei tanto que nem esperei terminar a explicação.
 
-Paramos em uma estação de refinaria onde encontramos um posto para abastecimento de Hélio 3. Estávamos quase sem combustível para fusão. A dobra consome muita energia. Sem combustível para fusão, teríamos de usar as velas, ou procurar algum portão de salto, o que seria melhor evitarmos, devido à carga preciosa que temos, visto que estes lugares são geralmente monitorados e com certeza, teríamos nossa nave revistada antes de cruzar o portal. Resumindo, aquele posto de refinaria foi nossa sorte grande. Saímos de lá e seguimos em direção à uma estação lagrange à beira de um planeta de Xeraxanos para comprarmos alimento e alguns recursos, além de consertar um pequeno problema com os sensores térmicos, provavelmente devido ao tempo que ficamos expostos à radiação na Aurora. Hardman comprou um curioso espelho, eu reabasteci nosso arsenal com algumas armas, e aproveitamos para vender o olho do domongo, que já não nos tinha mais utilidade, o mesmo já fedia há voltas, apodrecendo. 
+— Pode cobrar.
 
-Finalmente, paramos aqui. Havíamos chegado há um Meado de Momento, e ninguém falava em voltar ao espaço tão cedo.
+— Jasmey! — chamou Hardman.
 
-Vivian, sentada perto das ondas, não dizia nada, o que não é novidade. Só deixava que a água batesse nos tornozelos, olhos fixos no horizonte. A sombra dela, como sempre, parecia mais viva que ela própria.
+O engenheiro vinha atravessando o salão da concessionária, acompanhado de O’reilly e Buni. Usava uma roupa nova, cinza-clara, com bolsos suficientes pra enfiar metade das ferramentas da Princesa. Ao olhar pro vendedor, apertou os lábios.
 
-Buni ficava apenas na água. Cada onda que vinha, tentava desengonçadamente mergulhar por baixo dela. 
+— Não me diga que comprou outro.
 
-Outro robô se aproximou, oferecendo um copo de um líquido marrom com gelo translúcido. Peguei, encarei o líquido por um instante e bebi.
+— Comprei.
 
-— Isso aqui… tem gosto de ferrugem. — murmurei.
+— O que fará com três veículos? Nem sequer temos espaço para transportá-los.
 
-Genrir estourou em gargalhadas. 
+— Não vou transportar. Vou andar neles.
 
-— Qual a graça? — indaguei. 
+— E depois?
 
-— Pedi pra ele te entregar. É água com graxa — respondeu Genrir, quase desmaiando de tanto rir. Idiota!  
+— Compro outros.
 
-O’reilly revirou os olhos, e Hardman voltou a cochilar.
+Genrir começou a rir.
 
-Eu deveria estar rindo também. Mas o vazio sempre vem na maré baixa. E dessa vez, parecia que alguém o tinha deixado ancorado ali.
+Buni se aproximou do carro preto e espiou o interior.
 
-Caminhei pela praia, sentindo o vento salgado bater na cara. O som das risadas dos outros vinha lá de trás, misturado ao estalo da fogueira. Eles estavam bem. Ou fingindo estar.
+— Posso sentar?
 
-No canto mais afastado, onde a areia molhada já começava a grudar nos pés, havia um rastro. A marca de dois passos fundos, lado a lado.
-E uma bandeja de frutas, intacta, parcialmente afundada.
+— Entra aí, irmão.
 
-Me abaixei perto da bandeja, o mar batendo no tornozelo.
+— Jasmey, por favor, não...
 
-— Se não comer agora, vai ter só areia pro jantar.
+Fechei a porta antes que Hardman terminasse.
 
-O vento soprou forte, e imaginei o cabelo que não estava lá sendo soprado por ele.
+Abaixei o banco, examinei os pedais e procurei o controle lateral de inclinação. O carro respondeu com um ronco grave, e as linhas da pista de demonstração apareceram projetadas sobre o vidro.
 
-Fiquei um tempo olhando o horizonte, depois suspirei.
+Do outro lado do pátio, Genrir já tinha ligado o vermelho. Abaixou a janela.
 
-— Ouvi dizer que o gerbe perde o valor se alguém perto dele morrer de fome. Mas posso estar errado.
+— Aposta o quê?
 
-Uma ondulação mínima na areia. Um grão que rolou sozinho. 
+— O carro.
 
-— Bom, não temos um necroriano de qualidade nos arredores, mas… o rum daqui não é tão ruim. — dei um leve chute na areia, fingindo naturalidade. 
+— Mas foi você quem pagou!
 
-Então ouvi um som quase imperceptível, como o tecido roçando no ar. E então, uma forma começou a se formar, o contorno do rosto primeiro, depois os ombros, e por fim, ela inteira: cabelos desgrenhados, olhos vermelhos e o mesmo semblante firme de sempre, como se o mundo fosse uma ofensa pessoal.
+— Então não tem nada a perder.
 
-— Você é péssimo em deixar as pessoas em paz — disse Amanda, a voz rouca, baixa.
+Ele mostrou os dentes.
 
-Dava pra sentir o seu peso no ar. Depois que compramos aquele espelho, Amanda andava sumindo com frequência, embora todos fingissem não perceber. Talvez porque sabiam que ela precisava mais do vazio do que de companhia.
+Buni olhou pra mim.
 
-— É um talento natural. — forcei um sorriso. — Mas eu tô melhorando. Já consegui deixar Genrir calado por cinco minutos hoje.
+— A gente vai apostar esse aqui?
 
-Ela não riu, mas o olhar suavizou um pouco. O vento carregou o som do mar entre nós, e por um instante, parecia que só existíamos nós dois e o infinito à frente.
+— Vai depender do Genrir.
 
-— Sabe. Não é aconselhável ficar se afastando. Ainda mais invisível. 
+— Não gostei disso.
 
-Ela respirou fundo, sem olhar pra mim.
+O vendedor veio até a janela e explicou que a pista externa contornava a torre da concessionária, passava por três níveis de circulação e voltava ao ponto de partida. As duas primeiras voltas tinham limitação de velocidade para que os compradores se familiarizassem com os controles.
 
-— Eu… só quero ficar sozinha.
+Pedi que retirasse a limitação.
 
-Não precisei perguntar o que ela tinha, já sabia. 
+— Senhor, não recomendamos...
 
-— Sente falta dele, não é? — perguntei. 
+— Pago pela pista também.
 
-Amanda ajeitou uma mecha de cabelo atrás da orelha, mãos tremendo sem querer. Ela hesitou, e então falou, baixo:
+Ele olhou pro painel que segurava. Depois olhou pros carros.
 
-— Estávamos juntos desde pequeninos. Nem sei quantos anos eu tinha quando a gente chegou na Lebargan. Não lembro da viagem, nem de onde nos pegaram. Só lembro da porta da Ala 66 se fechando.
+— Poderíamos reservar o circuito para os senhores por um período.
 
-Ala 66. Só de ouvir o nome, meu estômago se revirou.
+— Ótimo.
 
-— O confinamento — disse.
+Hardman levou as duas mãos à cabeça.
 
-Ela continuou:
+A pista foi fechada ao público. Kord apareceu na varanda de observação com uma garrafa de necroriano e começou a berrar que apostava no carro vermelho. Amanda encostou-se no parapeito ao lado de Vivian. A ruiva fez alguns sinais.
 
-— Lutamos juntos… sobrevivemos juntos. Tudo era escuro, e o tempo parecia não passar. O Eric… tão idiota… o tempo todo me fazia rir.
+Hardman respondeu alguma coisa que não consegui ouvir.
 
-Olhei pro mar. Tentei imaginar duas crianças jogadas no coração da Lebargan. Não precisei imaginar muito. Eu já tinha vivido aquilo.
+— O que ela disse? — perguntei.
 
-— Bom, imagino que só vocês saíram vivos da Ala 66 — perguntei. 
+— Que você deveria comprar um veículo com espaço suficiente para o próprio ego.
 
-Amanda assentiu.
+Amanda gargalhou.
 
-— Fomos os únicos. Vimos todos morrer… e eu tinha tanto medo de perdê-lo. Principalmente porque eu ficaria sozinha. 
+— Manda ela vir andar comigo!
 
-Então houve uma pausa. O mar continuou quebrando na areia, indiferente.
+Vivian negou com tanta vontade que achei melhor não insistir.
 
-— Ele era tudo que eu tinha. — disse, a voz dela tremendo pela primeira vez. 
+Genrir posicionou o carro na faixa de partida. Uma música começou a tocar nos alto-falantes do circuito. Vi Buni apertar o cinto mais duas vezes.
 
-As palavras ficaram no vento, cortadas.
+— Tá tudo certo aí?
 
-Eu não sabia o que dizer. Nunca sei. Então fiz o que sempre faço: apontei a verdade.
+— Jasmey, eu só queria sentar.
 
-— Ele te trouxe até aqui. Se você está livre, se está em pé agora, é porque ele lutou por isso. É isso que um irmão deve fazer. 
+A luz mudou de cor.
 
-Ela me olhou, olhos cheios de sal que não era do mar.
+Saímos.
 
-— E o que eu faço sem ele?
+Puta merda, que troço gostoso de pilotar.
 
-Olhei para ela e vi seus lábios tremendo enquanto seu rosto era molhado mais uma vez por fileiras de lágrimas. 
+A primeira curva passava por cima de uma praça suspensa. Havia prédios de vidro esverdeado dos dois lados, jardins que desciam pelas fachadas e, mais abaixo, o mar de um azul tão forte que parecia emitir luz. Inclinei o carro e senti a força lateral me apertar contra o banco. Genrir apareceu junto à minha janela, sorrindo.
 
-— Sobrevive — respondi olhando-a nos olhos. 
+Acelerei.
 
-Amanda ficou em silêncio por um tempo, encarando o mar como se esperasse que ele devolvesse algo. Depois, falou baixo, quase sussurrando:
+Ele acelerou também.
 
-— Você lembra… da ala 66?
+— DEVAGAR! — gritou Buni.
 
-Demorei a responder. Não gosto quando puxam memórias que prefiro deixar enterradas, mas Amanda estava fragilizada.
+— Tá indo bem, Buni!
 
-— Lembro das brigas. — disse, seco. — Crianças jogadas juntas como animais famintos. Quem não mordia, morria.
+— EU NÃO TÔ FAZENDO NADA!
 
-Ela desviou os olhos, mas não me interrompeu. Continuei.
+Genrir cortou pela parte de dentro da curva seguinte. O idiota tinha aprendido a pilotar as mesmas porcarias que eu na Lebargan, mas parecia achar que ainda tava dentro de uma subnave. Deixou o carro subir demais e precisou compensar a inclinação na saída. Aproveitei pra passar por baixo.
 
-— Foi lá que conheci Genrir. — dei um meio sorriso, sem graça. — Desgraçado desde sempre. Já tentamos arrancar a garganta um do outro umas dez vezes antes de saímos do confinamento.
+Vi o vermelho desaparecer pelo retrovisor.
 
-Amanda quase riu, mas a sombra não saiu dos olhos dela.
+— Olha aí! — gritei.
 
-— Se lembra de algo antes da ala 66? — perguntou Amanda. 
+Buni tava de olhos fechados.
 
-Neguei com a cabeça. Não tinha nenhuma lembrança antes de acordar dentro do confinamento repleto de crianças. 
+Na última subida, avistei o terraço da concessionária e o início da reta final. Genrir reapareceu à esquerda, um pouco atrás. Levantei dois dedos na direção dele.
 
-Foi entre os meus pensamentos, que o mar deixou de ser só mar.
+O desgraçado interpretou aquilo como um convite.
 
-Um rugido metálico cortou o som das ondas. Virei a cabeça a tempo de ver a nave descer, engolindo areia e vento. A tranquilidade rachou em pedaços. Os robôs tropeçaram, bandejas caindo no chão, frutas voando pelo ar como tiros mal disparados.
+Tentou me ultrapassar na entrada da curva.
 
-A nave prateada e bem polida, com vidros escuros e algumas pinturas douradas, pousou ao lado da praia, abrindo a escotilha com estrondo.
+O carro dele bateu de leve no meu. O impacto fez o preto girar e o painel apitou. Corrigi a inclinação, reduzi a potência de um lado e consegui voltar a apontar pra pista. Só que agora tinha perdido a entrada da reta.
 
-Um homem desceu. Pelos trajes, não era pirata, nem era federado. Era pior: burocrata. Aquele tipo que cheira a papel velho e poder comprado. Sua túnica negra carregava o emblema estrelado, e a voz saiu clara, quase cerimonial:
+Vi uma abertura entre duas estruturas de vidro.
 
-— Em nome do Mestre Estelar, venho trazer sua cobrança.
+— Segura!
 
-Todos se calaram. Só o mar continuou batendo, indiferente.
+— O QUÊ?
 
-— O Mestre exige o pagamento imediato da dívida contraída. — o homem continuou, solene. — Cinquenta por cento de todo o gerbe retirado da Aurora.
+Passei por cima da divisória.
 
-Olhei pra ele como quem olha pra uma barata na sopa.
+O carro subiu alguns metros, atravessou o espaço entre as torres e chegou ao terraço de um hotel vizinho. O problema é que a pista daquele hotel não ficava onde eu imaginava.
 
-— Diga ao seu Mestre que estamos de férias no momento. Diga que ele vai receber… quando eu decidir.
+No lugar dela havia uma piscina.
 
-O homem franziu a testa, mas antes que pudesse responder, Hardman se levantou às pressas, nervoso. Os óculos escorregaram do nariz, e ele quase tropeçou na areia.
+Derrubei uma fileira de espreguiçadeiras, passei por cima de um sujeito que se jogou no chão e desliguei o impulso antes de acertar a parede. O carro desceu, raspou a borda da piscina e parou com a frente dentro da água.
 
-— N-não! Pode dizer ao Mestre que… que vamos providenciar o pagamento. Rapidamente. O quanto antes.
+Buni não disse nada.
 
-Olhei pra ele, incrédulo. Hardman não gaguejava. Não com tecnologia, não com invenções. Mas agora, diante de um simples mensageiro, parecia prestes a desmoronar.
+Nem eu.
 
-O representante apenas assentiu, anotou algo num dispositivo brilhante e falou:
+Uma senhora saiu de trás de uma coluna, abraçada a um vaso de plantas.
 
-— O mestre previu que isso poderia acontecer, e para isso pediu que pelo menos 1/3 do prometido fosse entregue hoje. 
+— Senhor! O senhor está bem?
 
-Os presentes se encararam, mas nenhum se pronunciou. Bando de covardes. Eu ia falar, mas O’reilly ergueu a mão com um sorriso sereno, como se tivesse estado no controle o tempo todo.
+— Tô ótimo.
 
-— Não creio que seja possível. — disse, a voz clara, carregada de calma. — O gerbe não está refinado o suficiente. E um mineral refinado, significa mais peso morto a ser carregado. Bom, com algumas gramas do material, vamos comprar um refinador. E em pouco tempo teremos o suficiente refinado para pagar nossas dívidas. 
+Olhei pro Buni.
 
-O homem franziu o cenho, avaliando. O’reilly não hesitou.
+— E você?
 
-— Pode confiar que não descumprimos nossa parte do acordo. O atraso não é por má fé, é uma questão de logística. O Mestre quer 50% do gerbe, não 50% de terra com vestígios de gerbe.
+Ele abriu a boca. Fechou de novo.
 
-O silêncio se prolongou, pesado. Até que o mensageiro relaxou os ombros e digitou algo em seu dispositivo.
+Genrir surgiu sobre o terraço, passou devagar ao nosso lado e pousou perto da área de serviço. Desceu do carro e veio correndo.
 
-— O Mestre concede a vocês sete voltas para liquidar a dívida. Se o prazo expirar, não haverá nova negociação. Assim que refinarem o mineral, deverão levá-lo até Moldar. 
+— GANHEI! GANHEI, FILHO DA PUTA!
 
-O burocrata mal caráter voltou à nave sem olhar para trás. Os motores rugiram de novo, e a nave desapareceu no céu em segundos.
+— A corrida nem terminou!
 
-Por alguns instantes, só se ouviu o mar e o barulho das bandejas caídas dos robôs ainda tremendo na areia.
+— Você tá dentro de uma piscina!
 
-Kord foi o primeiro a quebrar o silêncio com uma risada curta, nervosa.
+— Tecnicamente, só metade do carro.
 
-— Nos conseguiu mais sete voltas, O’reilly. Você devia ter nascido mercador em vez de pirata. 
+O sujeito se dobrou de tanto rir.
 
-O’reilly apenas ajeitou a roupa, fingindo indiferença.
+Dois funcionários do hotel vieram na nossa direção. O primeiro olhava pra piscina, pro carro e pras espreguiçadeiras, tentando decidir por onde começaria.
 
-— Às vezes, a diferença é só o uniforme.
+— Senhor, esta é uma área privativa!
 
-Hardman se virou para mim, a expressão carregada, os punhos cerrados.
+Saí do veículo.
 
-— Você é um idiota, Jasmey. Se o cara chega em Moldar com a mensagem que passou a ele… de férias? Fala sério! Acha que o Mestre Estelar iria ficar tranquilo sabendo que estamos de férias e não pagamos a dívida dele? 
+— Quanto custa?
 
-Levantei as mãos, deitado ainda na areia.
+— Como?
 
-— Relaxa. Eu ia dar um jeito.
+— A piscina. Os bancos. O que eu quebrei.
 
-— Um jeito? — Hardman cuspiu no chão, a voz quase quebrando. — Você fala como se fosse um jogo. Ele não é o capitãozinho de uma nave não. É o Mestre Estelar. Ele tem contatos na galáxia inteira. Estar na lista negra dele significa ser caçado por todos os dois braços. 
+O homem piscou.
 
-Kord se remexeu na areia, ainda rindo, mas o riso se apagou rápido. Coçou a barba rala e falou, meio sério, meio debochado:
+— Precisamos fazer uma avaliação dos danos.
 
-— Tá bom… mas me diz uma coisa. Como é que esse tal Mestre vai saber o que é exatamente "cinquenta por cento"? Hein? Ele tem uma balança mágica escondida no traseiro? Podíamos entregar umas caixas a menos e ele nunca ia saber.
+— Faz. E vê quanto custa reservar esse andar inteiro.
 
-Hardman se virou na hora, olhos faiscando por trás dos óculos tortos.
+Genrir parou de rir.
 
-— Da mesma forma que ele sabia que estávamos neste planeta aleatório — disse seco. — Ele sabe das coisas. Ele sempre sabe.
+— Pra quê?
 
-Kord arqueou as sobrancelhas, fingindo desdém, mas a tensão estava clara.
+— Tô precisando de um quarto.
 
-— Isso não responde a pergunta. Como ele poderia saber o que é metade do gerbe? Poderíamos mentir. 
+Buni enfim conseguiu soltar o cinto. Saiu de dentro do carro com as pernas moles e foi sentar no primeiro banco que ainda tava inteiro.
 
-Hardman respirou fundo, quase como se explicasse para uma criança.
+— Eu queria um pão — disse ele.
 
-— Estamos usando a Princesa do Inverno. A nave é dele, Kord. Foi acoplada à Prosépina desde a Aurora. Se você acha que não tem algum dispositivo escondido monitorando cada carga, cada rota e cada grama de gerbe, você não conhece o Mestre Estelar.
+Pedi ao funcionário que trouxesse a maior cesta de pães que tivesse.
 
-O silêncio caiu pesado. Até Genrir parou de rir.
+***
 
-Hardman continuou, a voz agora baixa, carregada de gravidade.
+Hardman apareceu no hotel antes da comida.
 
-— E se não entregarmos? O Mestre não precisa levantar um dedo. Ele banca assassinos em cada setor. Não são piratas comuns. São profissionais. Mercenários que respiram morte. Um pagamento gordo e vão nos caçar até o fim da galáxia.
+Tava vermelho.
 
-Senti todos me olhando. A sombra do nome “Mestre Estelar” pesava como chumbo. Eu quebrei o silêncio do jeito que sempre faço:
+Não sei se de raiva ou porque tinha corrido da concessionária até lá, mas gostei de imaginar que fosse pelas duas coisas.
 
-— Se ele mandar caçadores… — levantei devagar, limpando a areia do peito. — Eu mato cada um deles.
+— Vocês estão completamente fora de si!
 
-Falei como quem cospe um caroço de fruta, sem pensar duas vezes. A frase ficou no ar, dura, cheia de desafio.
+— Ganhamos um hotel, Hardman.
 
-Hardman balançou a cabeça, exasperado.
+— Vocês destruíram uma parte dele!
 
-— Você fala como se fosse invencível.
+— E pagamos.
 
-— Eu já voltei dos mortos, Hardman. — respondi, encarando-o. — Se tem alguém que pode pensar que é invencível, este sou eu.
+— Isso não elimina o fato de que chamaram a atenção de toda a região. Há gravações circulando nas redes locais. A segurança já me perguntou de onde viemos.
 
-A noite caiu devagar, e o mar trocou o azul por um preto riscado de estrelas. Os robôs continuavam tropeçando pela praia, servindo rum quente e comida fria, mas ninguém tinha mais apetite.
+Genrir abriu uma garrafa.
 
-Eu me afastei do grupo, sentei na beira da água. O sal grudava na pele e a brisa noturna batia forte, mas era melhor do que ouvir Hardman bufando como um cachorro velho.
+— Diz que viemos da piscina.
 
-Ouvi passos atrás. Amanda e Genrir. Não era coincidência. Vieram juntos de propósito.
+Hardman encarou o sujeito.
 
-— Vai me dizer que estão com insônia? — perguntei sem olhar.
+O’reilly chegou logo depois, trazendo Buni pelo ombro. Vivian e Amanda vinham atrás.
 
-Amanda sentou ao meu lado, o olhar perdido no mar escuro.
+— Tá tudo resolvido com o proprietário — disse O’reilly. — Consegui que não chamasse as autoridades locais, desde que a gente pague o reparo e deixe os carros fora do terraço.
 
-— Não é insônia. É preocupação.
+— Viu? — perguntei ao Hardman.
 
-Genrir ficou de pé atrás de nós, os braços cruzados. Mesmo no silêncio, parecia maior do que era.
+— Isso aconteceu porque O’reilly resolveu a situação que vocês criaram.
 
-— Já tem algum plano?  — Amanda disse.
+O’reilly abriu um sorriso.
 
-— Plano? — perguntei, querendo que ela fosse mais específica. 
+— E porque o nosso capitão tem dinheiro pra pagar.
 
-— Plano, Jasmey. Um plano para invadir a Lebargan e matar a capitã? 
+— Tenho pra caralho.
 
-Me virei para o mar e dei um sorriso de lado. 
+Hardman não sorriu.
 
-—Vamos relaxar por agora. Pensamos nisso com calma depois. 
+— O dinheiro não torna vocês invisíveis.
 
-Mas Amanda não me deixou. Ela insistiu:
+— Ainda bem. Acabei de comprar uma roupa que custou os olhos do Genrir.
 
-— Jasmey… Há dales lá dentro que estão esperando por você. Que estão se sacrificando por você. Ontem tivemos mais uma informação das coordenadas da nave. Sabe o que aconteceria se a capitã descobrisse que seus homens estão compartilhando a localização da Lebargan para o inimigo? Jasmey, quero que se lembre que Nastácia não é Jelles. Se ela te capturar, não irá hesitar em acabar com você. E você sabe como é que ela o faria. 
+Genrir parou de girar a garrafa entre os dedos.
 
-— Não se preocupe Amanda, eu já voltei dos mortos uma vez. Se ela me matar, eu volto de novo — ri, despreocupado. 
+— Fala do meu olho de novo, Badrock.
 
-— Não se esqueça que ela também voltou dos mortos — disse Amanda — Nastácia é peso pesado. 
+— Qual deles?
 
-Olhei para ela de canto e ela continuou:
+Kord, que vinha saindo do elevador, caiu na gargalhada. Genrir apontou pro meu braço de metal.
 
-— Jelles também parecia ser. E foi espaguetificado, lembra-se? 
+— Pelo menos não preciso de uma chave de fenda pra bater uma punheta.
 
-Amanda balançou a cabeça, séria.
+Kord começou a rir ainda mais. Hardman continuou de braços cruzados.
 
-— Jelles queria poder bruto, gritar mais alto que os outros, matar rápido. Você conhece a capitã. Ela não precisa disso. Ela faz tudo pela ordem. E nunca ninguém sabe o limite de sua ambição. Ninguém sabe o que se passa nos corredores secretos. O que ela faz com os homens que prende. Só há os rumores. E estes não são nada belos. 
+— Porra, Genrir. Não aguenta uma piadinha?
 
-— Eu conheço a capitã, Amanda. Passei minha vida inteira seguindo as ordens dela. Não preciso de um lembrete de sua crueldade nem de sua imprevisibilidade. 
+Ele me encarou.
 
-— É por isso que temos que matá-la. — Amanda continuou. — Não é a toa que o Sr. Peron deixou a chave contigo. Ele acreditava, como muitos, que você seria um capitão melhor que ela ou Jelles. Você tem sido um excelente capitão para nós. 
+— Aguento. Continua fazendo.
 
-— Excelente capitão, Amanda? — perguntei, rindo — o que fizemos desde que saímos da Aurora? Vagueamos pelo espaço, sobrevivemos a um campo de meteoritos, compramos alguns equipamentos… e tiramos umas férias. Não vejo nada nessas aventuras tortas que poderia me destacar como um excelente capitão. 
+Kord se aproximou com dois pratos enormes, um em cada mão.
 
-— Jasmey, você escapou da Fera Sideral, invadiu a Lebargan, descobriu a Aurora… 
+— Ô, Badrock, o restaurante desse lugar serve o bicho inteiro se pedir. Olha o tamanho dessa perna!
 
-— Mas não fiz isso por ninguém além de mim. 
+— Não vai comer isso no sofá — disse Hardman.
 
-— E você me tirou de lá. E a Genrir. E manteve todos… quase todos vivos. Jasmey, um capitão não pilota uma nave sozinho. Ele só precisa liderar — retorquiu Amanda — seja o que eles querem que você seja. Seja o nosso capitão, Jasmey. 
+Kord sentou no sofá.
 
-Eu respirei fundo. A areia escorregava sob meus dedos.
+Vivian pegou um guardanapo e colocou embaixo do prato dele. Kord olhou pra ela, depois pro engenheiro.
 
-— E o que você sugere? Quer que ataquemos a Lebargan de frente? — dei uma risada curta, sem humor. — Nem com cem naves teríamos chance. 
+— Pronto, mãe.
 
-Genrir resmungou, a voz grave.
+Hardman abriu a boca, pensou melhor e foi até o painel da parede.
 
-— Talvez, capitão… devêssemos só ficar bebendo até o Mestre Estelar nos cobrar a pele?
+O andar tinha quartos suficientes pra todo mundo, uma sala com vista pro mar e um terraço menor que ainda não havíamos destruído. A água da piscina principal escorria por canais de vidro junto à fachada. À noite, as luzes das outras torres acendiam uma após a outra, e dava pra ver veículos passando por vias suspensas até bem longe.
 
-Amanda me encarou, os olhos duros.
+Eu tinha dormido em celas, no chão de naves fedidas e em lugares onde precisava conferir se a comida ainda tava viva antes de botar na boca. Agora havia um painel perto da cama que me perguntava qual temperatura eu preferia pra toalha.
 
-— Você me disse algo, lembra? Que um tempo depois de Jelles te trair, você foi capturado por uma nave. Gigantesca. O lugar onde conheceu Hardman e os outros. 
+Fiquei um bom tempo testando aquilo.
 
-Olhei para ela. A memória veio como um soco. Prisão, correntes, cheiro de óleo queimado e carne podre.
+— Jasmey! — chamou Amanda, do corredor.
 
-— Quase tão grande quanto a Lebargan. — admiti. — Talvez a única capaz de encarar de frente.
+— Entra aí.
 
-Genrir se abaixou na areia, o rosto iluminado pela luz pálida das estrelas.
+Ela abriu a porta e me encontrou de roupão, com uma toalha quente em cada mão.
 
-— As músicas que o Kord vem cantando já mostram que o tal Senhor das Vórtices não é fácil de se enganar. — Ele cuspiu de lado. 
+— O que você tá fazendo?
 
-— Ele é louco — falei — E não o tipo de loucura que mete medo… é do tipo que envenena a própria tripulação. Os homens dele o seguem porque não têm escolha, não porque acreditam.
+— Escolhendo a melhor temperatura.
 
-Os dois ficaram em silêncio, olhando o mar se desfazer em espuma. Capitão Tzough. O nome ainda doía na memória.
+— Você tem duas.
 
-— E daí? — perguntou Amanda. — Louco ou não, ele tem a chave.
+— Uma pra cada braço.
 
-Genrir se inclinou mais perto, a voz baixa, mas firme.
+Ela olhou pro meu braço de metal.
 
-— Você já fez metade dos Dales reprovarem Jelles. Se esse Tzough é tão odiado quanto as canções dizem… você só precisa cutucar a ferida. A tripulação vai fazer o resto.
+— E esse sente calor desde quando?
 
-Amanda se adiantou, os olhos brilhando com uma centelha de esperança.
+— Não precisa sentir pra gostar.
 
-— Pense nisso, Jasmey. Se tomarmos essa Fera Sideral, não seremos só fugitivos. Seremos força. Força o bastante para encarar Nastácia e a Lebargan de frente.
+Amanda pegou uma das toalhas e jogou na minha cara.
 
-O termo “de frente” ficou batendo na minha cabeça. O mar rugia, como se risse da ideia. Mas mesmo assim, não consegui evitar o gosto amargo da verdade: eles estavam certos.
+— Vem comer.
 
-Amanda fixou o olhar em mim, como se tentasse atravessar minha teimosia. 
+***
 
-— Com a Fera ao nosso lado teremos alguma chance.
+Não era a primeira volta que passávamos gastando daquele jeito.
 
-Eu passei a mão pela areia, fechando os dedos como se segurasse algo que ainda não existia. Uma nave monstruosa, uma tripulação quebrada, um capitão louco… e a promessa de virar tudo isso contra Nastácia.
+Em uma estação comercial, tínhamos trocado uma pequena parte do gerbe por créditos suficientes pra comprar coisas que eu nem sabia que existiam. O restante continuava nos compartimentos de carga da Princesa do Inverno. Hardman fez questão de registrar cada porção vendida e separar o que deveríamos entregar ao Mestre.
 
-Sorri de canto, seco.
+Enquanto ele fazia contas, eu descobri que havia lugares onde o rum era servido em copos que mudavam de temperatura conforme a bebida. Kord descobriu um mercado inteiro de carnes defumadas. O’reilly passou uma tarde numa feira comprando presentes pra mãe. Buni adquiriu um punhado de sementes de uma fruta que conhecia da época em que vivia na fazenda.
 
-— Hardman e os outros não irão gostar nada disso — falei — quero ver conseguir convencê-los. 
+— Não vai plantar isso dentro da nave, né? — perguntou Kord.
 
-— Não precisamos. Pelo menos não agora — disse Amanda — Eles irão entender com o tempo. 
+— Não sei. Talvez dê.
 
-Então veio um som alto, parecido como um eco estranho no vento. Um grito longo, desajeitado, que logo se partiu em gargalhadas escandalosas. Amanda e Genrir se entreolharam, e eu já sabia de quem vinha.
+— Pergunta pro Hardman.
 
-— Buni. — suspirei, levantando. — Parece que exagerou na dose.
+— Ele vai dizer que não.
 
-Voltamos pela trilha iluminada pelas tochas improvisadas até o acampamento. A cena era patética e, de certo modo, reconfortante: uma fogueira no meio da areia, garrafas espalhadas por toda parte, Kord e Buni largados de um lado para o outro, cantando alguma música sem ritmo, cada um errando versos diferentes. Nunca tinha visto o velho Buni tão animado e falador. Sua voz, grossa e tímida, agora soava alegre e boba. 
+— Então não pergunta.
 
-O’reilly estava sentado mais afastado, ereto, tentando manter alguma dignidade com a taça na mão, mas era difícil ignorar o riso frouxo que escapava do canto da boca. Hardman, por sua vez, nem fingia: braços cruzados, óculos embaçados da fumaça, olhando a todos como se fosse o pai descontente de um bando de adolescentes. Vivian estava ao lado dele, imóvel, o reflexo das chamas brincando nos olhos, mas sem tocar na bebida que alguém havia colocado em sua frente.
+Vivian comprou roupas, alguns utensílios e uma maleta pequena de instrumentos. Passou um tempão examinando as coisas antes de escolher. Quando Kord tentou pagar por ela, Vivian afastou a mão dele e confirmou o pagamento no leitor.
 
-— Olhem só quem voltou! — Kord levantou a taça torta, tropeçando no próprio pé. — Nosso Dalezinho favorito!
+Kord ficou parado com o pagamento na mão.
 
-Antes que alguém respondesse, agarrei uma garrafa esquecida e virei de uma vez só. O rum queimou a garganta como fogo líquido, mas engoli até a última gota. Buni bateu palmas, Kord gritou como se eu tivesse acabado de ganhar uma batalha.
+— Tá bom, porra.
 
-— ISSO! — berrou Kord, arrancando outra garrafa do chão. — Agora sim é uma festa!
+Ela sorriu.
 
-Ele saiu servindo todos, distribuindo taças sem nem perguntar. Ao depositar na taça de Amanda, empurrou-a sem querer, o que a fez derrubar a taça dela. Mas não era problema, Kord a encheu de novo. Hardman resmungou, quando Kord encheu a dele, e jogou o conteúdo discretamente na areia antes de erguer o copo vazio. Vivian simplesmente deixou o dela de lado, mas Kord não perdoou: pegou a taça dela, brindou sozinho e virou num gole.
+Genrir apareceu certa vez com três facas, uma jaqueta cheia de placas brilhantes e um tapa-olho que emitia luz quando ele piscava.
 
-— À liberdade! — gritou ele, a voz arrastada mas cheia de força. — Aos que escaparam das correntes e cuspiram na cara dos carcereiros!
+— Mas como é que esse troço sabe quando você pisca? — perguntei.
 
-Genrir levantou a própria taça com entusiasmo.
+— Não sabe. É um botão.
 
-— Que se fodam todos eles!
+Ficou apertando o botão a tarde inteira.
 
-O coro explodiu. Até Hardman, sempre contido, ergueu a taça vazia com um sorriso discreto. Por um instante, todos nós éramos apenas piratas bêbados celebrando estarmos vivos.
+Quando a luz começou a falhar, apareceu na sala com o tapa-olho na mão. Hardman tava ajustando uma das ferramentas que tinha comprado.
 
-Então, claro, Kord estragou tudo. O rugido de vitória virou um engasgo, e logo ele se dobrou para frente, vomitando no meio da areia, quase dentro da fogueira.
+— Ô, baixinho. Conserta isso aqui pra mim.
 
-Buni caiu para trás de tanto rir.
+— Meu nome é Hardman.
 
-— Está botando os intestinos pra fora. Olha, olha — riu o homem, como uma criança feliz. 
+— Ô, Hardman. Conserta isso aqui pra mim.
 
-O’reilly virou o rosto, murmurando algo em desalento. Hardman soltou um suspiro tão longo que parecia ter esperado a noite inteira para fazer aquilo. Vivian apenas olhou, sem mover um músculo.
+O engenheiro examinou o tapa-olho.
 
-Genrir bateu nas costas de Kord com tanta força que o derrubou de vez, fazendo-o rolar na areia, gemendo.
+— A bateria está mal encaixada.
 
-— Campeão da resistência! — gritou, gargalhando.
+Genrir sentou-se ao lado dele. Hardman mostrou como abrir o compartimento e deixou que o próprio sujeito ajustasse o contato.
 
-A fogueira estalava, cuspindo faíscas para o céu. O mar rugia baixo ao fundo, como se fosse mais um bêbado na roda. 
+— Já tá funcionando?
 
-O’reilly ergueu a taça dele, a voz firme, quase solene.
+— Experimente.
 
-— Senhores, já que conseguimos sobreviver até aqui… acho que devíamos fazer mais que beber. Devíamos falar. Cada um de nós. Uma palavra, uma lembrança, algo em homenagem ao grupo que formamos.
+Genrir apertou o botão e apontou a luz pra cara do engenheiro.
 
-Buni bateu palmas molengas, rindo.
+— Obrigado, baixinho.
 
-— Discurso! Eu sempre choro em discursos! — E, como se obedecesse ao próprio aviso, as lágrimas já brotaram. — Mas eu vou falar… vou falar sim. — Ele fungou, respirando fundo. — Eu nunca pensei que teria amigos. Nunca. Eu achava que ia morrer sozinho, num canto, como um animal perdido. Mas agora eu olho pra vocês… — Ele apontou, um a um, com o dedo trêmulo. — E vejo irmãos. Até o Genrir, que acho assustador!
+Hardman mandou que saísse da frente. No fim da volta, ameaçou arrancar a bateria com os dentes.
 
-Genrir ergueu a taça e gargalhou.
+Quanto ao engenheiro, comprou mais peças do que todos nós juntos. Só que, segundo ele, eram despesas necessárias.
 
-— Se me bajular mais, eu vomito no teu colo.
+A Prosépina tinha saído da Aurora bastante avariada. Precisamos mantê-la acoplada à Princesa até conseguir nos afastar daquela região. Quando encontramos um estaleiro disposto a fazer reparos sem perguntar demais, Hardman passou várias voltas acompanhando o serviço.
 
-Buni riu e chorou ao mesmo tempo.
+Na primeira vez que voltamos a pilotar a Prosépina separadamente, quase me deu vontade de abraçar o sujeito.
 
-Kord sentou-se e ergueu o braço como se fosse falar, mas o braço caiu direto no ombro de O’reilly, e ele apagou ali mesmo, roncando.
+Quase.
 
-— Esse aí já fez o discurso dele — murmurou O’reilly, ajeitando-o como quem segura uma criança.
+O que ele não conseguiu consertar foi a própria preocupação.
 
-Hardman pigarreou, ajeitando os óculos, mas antes que abrisse a boca, Vivian ergueu a taça. Seus dedos se moveram rápidos no ar, precisos, como golpes de espada invisível. O fogo projetava sombras dançantes no rosto dela, os olhos fixos no grupo.
+Encontramo-lo na sala do hotel, com uma projeção ocupando a metade da mesa. Aproximei uma cadeira.
 
-Hardman observou, assentindo conforme traduzia.
+— Ainda tá mexendo nisso?
 
-— Ela diz… que nunca acreditou que estaria aqui, rindo com outros, depois de tudo. — A voz dele saiu mais baixa, quase respeitosa. — Que cada um de nós a salvou, de formas diferentes. E que… — ele parou, ajeitando os óculos, como se a frase pesasse — que ela não vai deixar ninguém esquecer quem somos, mesmo se tudo o resto for apagado.
+— Estou.
 
-Vivian fez um gesto final, a mão fechando em punho contra o peito.
+Reconheci o disco brilhante, os valores que se acumulavam na tela e aquela região escura no centro.
 
-Hardman pigarreou outra vez e acrescentou:
+— Pensei que já tivesse terminado.
 
-— Agora falo por mim: parem de agir como bárbaros. Rum não vence guerras. Se quisermos sobreviver, precisamos de disciplina. Precisamos de ordem.
+— Consegui recuperar as últimas medições dos sensores da Princesa.
 
-Genrir bufou, rindo.
+Hardman aumentou a imagem. Vi uma parte do gráfico se deslocar.
 
-— Olha só, até a garota muda fala algo mais bonito que você.
+— Isto não corresponde à quantidade de matéria que estava entrando no buraco negro.
 
-Buni fungou, sorrindo entre lágrimas.
+— Você falou isso quando saímos de lá.
 
-— Eu adoro quando a Vivian fala… mesmo sem falar.
+— E continuo sem uma explicação satisfatória.
 
-Kord, ainda meio pendurado no ombro de O’reilly, ergueu o braço mole.
+Kord colocou o prato na mesa.
 
-— Ordem… é uma merda. — E voltou a roncar.
+— Era aquele bicho?
 
-Hardman revirou os olhos.
+— Não sei.
 
-— Vocês estão vivos porque eu penso no que vocês não pensam.
+— Como não sabe? A gente viu a porra do bicho.
 
-Genrir ergueu a taça.
+— Vimos alguma coisa — corrigiu Hardman. — E logo depois os instrumentos registraram uma alteração que não deveria ocorrer daquela maneira. Isso não me permite concluir o que era, tampouco o que aconteceu com ela.
 
-— E estamos bêbados porque não pensamos no que você pensa.
+O’reilly ficou olhando pra projeção.
 
-Não pude deixar de notar a cara de desentendidos que todos fizeram, mas rapidamente as risadas explodiram, até Vivian deixou escapar um suspiro quase divertido, antes de voltar a fixar os olhos na chama da fogueira.
+— A Besta.
 
-Genrir assobiou, debochado.
+Hardman não respondeu imediatamente.
 
-— Alguém dá uma medalha pro professor.
+Buni se aproximou.
 
-— Eu daria um travesseiro — resmungou Buni, rindo entre soluços. — Pra dormir.
+— Será que ela vem atrás da gente?
 
-— É melhor do que morrer como idiotas — retrucou Hardman, firme.
+— Não tem motivo pra vir atrás de nós — falei.
 
-Genrir ergueu a taça dele, insolente, voz arrastada.
+— Você sabe?
 
-— Ordem é coisa de escravo. Eu bebo contra isso. — Deu um gole enorme, limpando a boca com a mão. — A gente nasceu pra ser lenda, e lenda não precisa de regra. Se morrer amanhã, quero morrer gritando, não marchando em fila.
+— Não.
 
-Buni bateu palmas, chorando de novo.
+O grandalhão apertou as mãos.
 
-— Isso, isso! Gritando! — e já começou a soluçar outra vez.
+— Mas não tem motivo.
 
-Minha vez. Peguei uma garrafa caída, virei metade num gole e sorri.
+Hardman encerrou a projeção.
 
-— Bom, agora sou eu. Vocês sabem que eu sou o melhor de todos. O mais forte, o mais bonito, o mais rápido. — Ri sozinho. — Mas também sei que sem vocês, eu já teria morrido dez vezes. Então, parabéns. Vocês são bons de briga, ruins de cabeça, mas têm sorte de andar comigo.
+— Guardei uma cópia dos registros. Por enquanto, é o que podemos fazer.
 
-Genrir bufou.
+Kord levou um pedaço de carne à boca.
 
-— Filho da puta modesto como sempre.
+— Por mim, aquele bicho pode comer o resto da estrela e ficar por lá.
 
-— É a verdade, aceite ou não. — retruquei.
+— Não sobrou muita estrela — comentou Amanda.
 
-Os olhares foram para Amanda. A última a discursar. Ela respirou fundo, segurando a taça com firmeza.
+Foi a primeira vez que a vi participar daquela conversa sem sair do cômodo.
 
-— Eu… brindo a nós. Ao fato de termos sobrevivido quando… quando tantos não…
+Hardman abriu outro painel.
 
-A voz dela falhou. O silêncio caiu pesado, todos evitaram encarar. Amanda desviou o olhar para o fogo, mordendo os lábios até quase sangrar.
+— Agora, se não se importam, gostaria de discutir nossos recursos.
 
-O’reilly levantou-se antes que a dor virasse constrangimento.
+Genrir se levantou.
 
-— E eu encerro. — ergueu a taça, a voz calma, firme. — Aos que se foram, e aos que ainda respiram. À liberdade, mesmo que seja curta.
+— Vou tomar banho.
 
-Todos ergueram suas taças. As taças se chocaram. O rum queimou na boca, mas o silêncio queimou mais.
+— Sente-se.
 
-O fogo iluminava as cicatrizes de cada um. Buni soluçava. Genrir ria. Hardman suspirava. Vivian apenas olhava. E eu, Jasmey Badrock, percebi que éramos uma tripulação quebrada, torta, mas éramos tudo o que tínhamos. 
+O sujeito olhou pra mim.
+
+— Ele manda agora?
+
+— Senta aí, Genrir. Quero ver quanto a gente gastou.
+
+Hardman mostrou a relação das vendas e dos pagamentos. Reconheci o valor das três compras da concessionária, a indenização do hotel e uma quantidade de números que não me interessava nem um pouco.
+
+— Ainda temos bastante — falei.
+
+— Temos, graças à carga que permanece na Princesa. Mas o Mestre Estelar conhece a quantidade registrada pelos sensores e espera receber metade do que encontramos.
+
+— Eu sei.
+
+— Então por que não estabelecemos uma data para retornar?
+
+— Porque acabei de comprar um quarto com toalha quente.
+
+Hardman fechou os olhos.
+
+— Não estou brincando, Jasmey.
+
+— Nem eu. Quer experimentar? É bom pra caralho.
+
+O’reilly se inclinou sobre a mesa.
+
+— Irmão, o Hardman tem razão nessa. A gente pode continuar viajando depois de resolver a dívida.
+
+Kord limpou os dedos no guardanapo.
+
+— Eu também prefiro saber quanto é meu antes de gastar tudo.
+
+— Tem muito gerbe naquela nave.
+
+— E metade não é nossa — disse Hardman.
+
+— Tá bom! Vamos resolver essa merda. Só quero aproveitar mais um pouco.
+
+Amanda me observou por alguns instantes.
+
+— Você também disse que ia tomar a Lebargan.
+
+— E vou.
+
+— Com qual nave?
+
+Olhei pra ela.
+
+— Vou encontrar uma.
+
+— Então talvez fosse bom começar a procurar.
+
+Ela se levantou e saiu. Vivian acompanhou-a com os olhos.
+
+Não consegui pensar numa resposta que não fosse mandar todo mundo parar de estragar meu dia.
+
+***
+
+Descemos à praia na volta seguinte.
+
+A areia era avermelhada, e o mar, perto da margem, tinha faixas claras que apareciam quando o sol atravessava a água. Pequenos robôs circulavam entre as cadeiras, levando bebidas e frutas aos hóspedes.
+
+Buni entrou na água antes mesmo de tirar as botas. Voltou correndo pra deixá-las na areia e passou o resto do tempo tentando convencer Genrir a nadar com ele.
+
+Kord deitou-se de barriga pra cima. Pediu quatro garrafas ao robô mais próximo.
+
+— Quatro? — perguntou O’reilly.
+
+— Uma pra cada mão.
+
+— Você tem duas.
+
+— As outras duas são pras próximas mãos.
+
+O’reilly abriu a própria cadeira.
+
+— Que o Divino Sacerdote tenha piedade desse fígado.
+
+Genrir veio até mim carregando um copo de líquido escuro.
+
+— Experimenta isso.
+
+— O que é?
+
+— Uma bebida daqui.
+
+Tomei um gole. Era horrível.
+
+— Que merda é essa?
+
+— Pedi pro robô misturar todos os xaropes.
+
+Cuspi na areia.
+
+Genrir quase caiu de tanto rir.
+
+— Vai tomar no cu.
+
+O robô se aproximou e perguntou se eu desejava outra dose.
+
+— Leva pro sujeito ali.
+
+Apontei pro Genrir.
+
+— E cobra no nome dele.
+
+Hardman estava sentado debaixo de uma cobertura, lendo alguma coisa. O robô trouxe uma bandeja, e o engenheiro ergueu a cabeça quando viu uma garrafa deslizando em direção ao livro.
+
+Conseguiu pegar a garrafa antes que caísse.
+
+— Esses equipamentos não foram projetados para terreno irregular.
+
+— Ensina eles — disse O’reilly.
+
+— Não sou funcionário do hotel.
+
+Pouco depois, vi Hardman agachado na areia, examinando as articulações das pernas de um dos robôs.
+
+— Eu sabia — falei.
+
+Ele fingiu não ouvir.
+
+Vivian veio buscar uma toalha. Tinha molhado os pés e deixou marcas na areia até a cadeira de Amanda, um pouco mais afastada das nossas. Amanda estava sentada com os joelhos dobrados, olhando pro mar.
+
+Vivian sentou-se ao lado dela.
+
+Fui pegar outra bebida. Quando voltei, Amanda tentava imitar um dos sinais que Vivian fazia.
+
+— Assim?
+
+Vivian corrigiu a posição de dois dedos.
+
+— Ah. Entendi.
+
+Fez o gesto de novo. Vivian assentiu.
+
+— O que vocês tão aprontando?
+
+Amanda olhou pra mim.
+
+— Tô aprendendo.
+
+— Já aprendeu a mandar o Genrir tomar no cu?
+
+Vivian fez um sinal com a mão.
+
+Amanda começou a rir.
+
+— Esse eu aprendi primeiro.
+
+— Maravilha.
+
+Sentei ao lado delas. Vivian apontou pra uma família perto da água. Duas crianças disputavam um balde cheio de conchas, e o adulto que as acompanhava tentava impedir que uma enterrasse o pé da outra.
+
+Fez alguns sinais pra Amanda, que demorou um pouco pra entender.
+
+— Quando eu era pequena?
+
+Vivian assentiu.
+
+Amanda olhou pras crianças.
+
+— Não sei. Nem lembro direito dessa idade.
+
+— Você não lembra de nada engraçado que o Eric fazia quando vocês eram pequenos? — perguntei.
+
+Ela pensou.
+
+— Depois que saímos da ala, lembro de um monte de coisa. Ele desmontou o comunicador do dormitório uma vez e jurou que ia fazer funcionar melhor. A gente ficou uma volta sem conseguir chamar ninguém.
+
+Ri.
+
+— Típico.
+
+— Mas de antes... — Ela mexeu na areia com o dedo. — Engraçado. Lembro de sair de lá com ele. De estar no corredor. Não lembro de como era a gente lá dentro.
+
+— Nem do Eric?
+
+— Não.
+
+Ela franziu a testa, como se tentasse encontrar uma lembrança específica.
+
+— Deve fazer tempo demais.
+
+Vivian tocou seu braço.
+
+Amanda sorriu um pouco.
+
+— Eu lembro dele tentando me ensinar a pilotar. Um porre. Explicava cada botão três vezes, mesmo quando eu já tinha entendido.
+
+— Ele fazia isso comigo.
+
+— Porque você nunca escutava.
+
+— E precisava?
+
+Ela deu uma risada curta. Depois ficou olhando pro balde das crianças.
+
+— Queria que ele tivesse visto isso aqui.
+
+Não soube o que responder.
+
+Lembrei da cara do Eric quando viu a Princesa do Inverno pela primeira vez. Do jeito que ficou olhando os controles, querendo sentar no meu lugar. O desgraçado teria comprado um carro e passado a volta inteira me desafiando pra uma corrida.
+
+— Ia dizer que eu pilotei mal pra caralho — falei.
+
+Amanda enxugou o canto do olho com o polegar.
+
+— E ia estar certo.
+
+Ficamos ali mais um pouco. Vivian encostou a cabeça no ombro dela.
+
+Lá atrás, ouvi o Genrir berrar. Buni tinha conseguido derrubá-lo dentro da água e agora tentava sair correndo antes que o sujeito levantasse.
+
+Amanda olhou pros dois e sorriu.
+
+***
+
+Quando o sol começou a baixar, Kord já tinha arranjado uma fogueira e convencido metade dos hóspedes a ouvir suas canções. Um sujeito de seis dedos acompanhava o ritmo batendo numa caixa de madeira. O’reilly cantava junto, e Buni tentava decorar a letra.
+
+"Se o pirata perde o rumo,
+Deixa o vento decidir,
+Se encontrar um velho amigo,
+Tem mais um pra dividir!"
+
+Kord ergueu a garrafa.
+
+— E se o filho da puta beber tudo?
+
+— Compra outra! — berrou Genrir.
+
+A plateia caiu na risada.
+
+Buni começou a cantar o refrão sozinho, adiantado, e Kord mandou que esperasse a vez. O grandalhão ficou tão concentrado esperando o momento certo que acabou perdendo a entrada de novo.
+
+Vivian bateu palmas, marcando o ritmo pra ele.
+
+Fui até Hardman, que tinha desistido de consertar os robôs e agora segurava um copo de água.
+
+Bati a unha de metal na borda do copo.
+
+Ele passou o copo pra outra mão.
+
+Bati de novo.
+
+— Você tem dinheiro suficiente para comprar todos os copos deste estabelecimento — disse ele.
+
+— Mas eu gostei desse.
+
+Hardman se levantou e foi sentar do outro lado da fogueira.
+
+Kord me ofereceu uma garrafa.
+
+— Ao nosso capitão!
+
+Genrir se levantou.
+
+— Ao nosso capitão, que perdeu uma corrida!
+
+— Vai se foder!
+
+Alguns hóspedes começaram a gritar junto. Um deles perguntou qual era meu nome. Dei um passo à frente e anunciei.
+
+— Jasmey Badrock!
+
+O sujeito ergueu a garrafa. Outros repetiram meu nome.
+
+Adorei.
+
+Pedi mais uma rodada pra todo mundo.
+
+Hardman veio até mim, de novo.
+
+— Poderia parar de anunciar seu nome para desconhecidos?
+
+— Quer que anuncie o teu também?
+
+— Não!
+
+— Pessoal, esse aqui é o...
+
+Ele segurou meu braço.
+
+— Jasmey.
+
+Tinha uma expressão diferente. Não tava mais tentando conter a irritação.
+
+— Estou falando sério. Nós acabamos de sair da Lebargan. Não sabemos se Nastácia enviou alguém atrás de vocês. Não sabemos quem está recebendo os registros da Princesa. Já deixamos rastros em vários sistemas. Uma hora alguém vai nos encontrar.
+
+— E aí?
+
+— E aí não será suficiente pagar os danos de uma piscina.
+
+Olhei pra fogueira. Kord tava cantando, O’reilly conversava com o sujeito de seis dedos e Buni tinha conseguido fazer Genrir rir de alguma coisa.
+
+— Hardman, olha pra esses caras. Faz quanto tempo que não podem fazer o que querem?
+
+— Sei perfeitamente há quanto tempo.
+
+— Então deixa eles aproveitarem.
+
+Ele me encarou.
+
+— Não estou pedindo que voltem a viver acorrentados. Estou pedindo que pense no que pode acontecer com eles.
+
+Não gostei daquela resposta. Principalmente porque eu sabia que ele não tava falando só de dinheiro.
+
+— Tá bom. Na próxima volta a gente sai daqui.
+
+— Promete?
+
+— Caralho, Hardman, sim.
+
+Ele assentiu e voltou pra cadeira.
+
+Pedi outra garrafa.
+
+***
+
+A nave prateada chegou quando ainda estávamos na praia.
+
+Veio do lado das torres, reduziu o impulso acima da água e pousou numa plataforma que dava acesso ao hotel. Tinha detalhes dourados e uma insígnia que reconheci no casco.
+
+O’reilly parou de cantar.
+
+— Acho que encontraram a gente, irmão.
+
+Um homem desceu acompanhado de dois seguranças. Tinha o uniforme impecável, um painel fino preso ao antebraço e sapatos que aparentemente nunca tinham pisado na areia.
+
+Kord ergueu a garrafa na direção dele.
+
+— Quer beber?
+
+— Procuro o capitão Jasmey Badrock.
+
+Levantei a mão.
+
+— Achou.
+
+O homem examinou o lugar. Depois olhou pro painel.
+
+— Venho em nome do Mestre Estelar.
+
+— Manda um abraço pra ele.
+
+— O Mestre recebeu os registros da Princesa do Inverno. Consta a coleta de uma quantidade considerável de gerbe.
+
+Hardman se aproximou. Amanda deixou a cadeira e veio ficar ao meu lado.
+
+— Recebeu os registros completos? — perguntou o engenheiro.
+
+— Todos os dados transmitidos à rede da Carta. Incluindo as quantidades desembarcadas nos últimos sistemas.
+
+Kord abaixou a garrafa.
+
+— Até isso?
+
+— O acordo firmado prevê a entrega de cinquenta por cento do material encontrado na Aurora.
+
+— A gente sabe — respondi.
+
+— Ótimo. Nesse caso, podemos providenciar a transferência.
+
+Olhei pra nave do sujeito.
+
+— Agora?
+
+— A Princesa encontra-se no estaleiro orbital. A transferência pode ser realizada lá.
+
+— Não vou sair correndo daqui porque o careca mandou um empregado me buscar.
+
+O homem não pareceu se ofender.
+
+— Houve tempo suficiente para os senhores retornarem ao Mestre.
+
+— A gente tava ocupado.
+
+Ele examinou as garrafas, a fogueira e os hóspedes que ainda não tinham ido embora.
+
+— Percebo.
+
+Genrir deu um passo na direção dele.
+
+— Qual é, ô imbecil? Quer participar da festa ou quer estragar ela?
+
+O’reilly colocou a mão no peito de Genrir antes que o sujeito se aproximasse mais.
+
+— Calma. Vamos conversar.
+
+Hardman olhou pra mim.
+
+— Podemos entregar a parte acordada e encerrar a questão.
+
+— Eu vou entregar quando estiver pronto.
+
+— O senhor assinou um contrato — disse o representante.
+
+— E vou cumprir.
+
+— Quando?
+
+Não respondi.
+
+O’reilly aproximou-se do homem e indicou o painel.
+
+— Senhor, nossas naves passaram por reparos. Ainda estamos organizando a carga e verificando as condições de transporte. Podemos combinar um prazo para a entrega?
+
+— O Mestre esperava que já tivesse sido feita.
+
+— Entendo. Mas acho que ele prefere receber o que lhe devem a ter de procurar outra tripulação pelo espaço.
+
+O homem olhou pra O’reilly. Depois pra mim.
+
+— Três voltas. A parte do Mestre deverá estar disponível para recolhimento, ou os senhores deverão apresentar-se a um de seus representantes com o material.
+
+Hardman abriu a boca.
+
+— Três voltas podem ser insuficientes para...
+
+— Três — repetiu o homem.
+
+O’reilly assentiu.
+
+— Certo.
+
+— O Mestre foi bastante generoso ao confiar-lhes uma de suas embarcações. Espero que se lembrem disso.
+
+— Eu também fui bastante generoso em encontrar a porra do tesouro pra ele.
+
+O representante registrou alguma coisa no painel.
+
+— Boa noite, capitão Badrock.
+
+Voltou pra plataforma, com os seguranças atrás.
+
+Genrir imitou o jeito que ele andava.
+
+Kord não riu.
+
+Hardman ficou olhando a nave decolar.
+
+— Eu avisei.
+
+— Não precisa começar.
+
+— Você compreendeu o que ele acabou de dizer?
+
+— Três voltas. Sei contar.
+
+— Então amanhã vamos ao estaleiro e organizamos a entrega.
+
+— Primeiro vamos sair desse sistema.
+
+Amanda virou-se pra mim.
+
+— Pra onde?
+
+— Ainda tô decidindo.
+
+— Jasmey, não temos motivo para adiar — disse Hardman.
+
+— Temos três voltas. Vou pagar o desgraçado, Hardman. Não quero ele escolhendo por mim nem a praia onde posso tomar uma bebida.
+
+O’reilly respirou fundo.
+
+— Só não transforma isso numa guerra por orgulho, irmão.
+
+Olhei pros outros. Buni segurava a garrafa de Kord, sem beber. Vivian tinha os braços cruzados. Genrir parecia pronto pra comprar uma briga com a nave que já desaparecia.
+
+— Vamos pegar as nossas coisas. Deixo os carros na concessionária pra vender. Na próxima volta a gente parte.
+
+Voltei pra fogueira. O robô se aproximou com a bandeja, agora andando bem melhor na areia.
+
+— Deseja mais alguma coisa, senhor?
+
+Olhei pro Hardman.
+
+— Viu? Consertou o bichinho.
+
+Ele recolheu o próprio copo.
+
+— Ao contrário de certas pessoas, ele aprende.
+
+Pedi a última rodada.

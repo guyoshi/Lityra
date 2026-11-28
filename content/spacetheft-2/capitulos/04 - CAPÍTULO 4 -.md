@@ -1,277 +1,953 @@
+— Tira a gente daqui, Badrock.
 
+Kord tava atrás da minha cadeira, olhando a imagem da Fera. Hardman ocupou o assento auxiliar e começou a conferir as leituras.
 
-As algemas que nos colocaram não eram de ferro ou corrente. Eram braceletes de metal escuro, presos aos pulsos e tornozelos, conectados entre si por fios de luz azul que se moviam como serpentes vivas. A cada movimento brusco, as linhas se intensificavam, queimando a pele com choques que faziam os músculos se contrair. Nada de correr, nada de heroísmo. Um passo mais largo que o permitido e você virava uma marionete elétrica.
+Amanda apontou pro mapa.
 
-Fomos conduzidos por corredores longos, metálicos, iluminados por faixas de luz branca que pulsavam no ritmo da nave. O som das botas batendo ecoava como tambor de execução. Às vezes passávamos por janelas largas, de onde se via o espaço negro recortado pelas estrelas e pelas sombras colossais das torres do entreposto.
+— Saíram da dobra perto do destroço.
 
-Guardas se alinhavam ao longo do caminho. Oficiais da Ordem em formação impecável, os visores vermelhos translúcidos refletindo nossos rostos cansados. Não falavam. Apenas seguiam com os olhos. Frios. Cada olhar parecia medir o quanto valíamos em problemas.
+— Eu tô vendo.
 
-Em um ponto do corredor, vi um deles agachado diante de uma porta fechada, conectando uma garra metálica brilhante nos circuitos, os dedos manipulando cabos expostos com destreza. Não sei o que fazia, mas parecia arrancar segredo da própria parede.
+— Tem mais naves — disse ela.
 
-Continuamos andando, cruzando com mais patrulhas, cada uma mais severa que a anterior. Alguns mantinham as mãos firmes em armas presas nas coxas. Outros apenas erguiam os queixos, como se não estivéssemos vivos, apenas carga sendo levada.
+Quatro sinais menores se separaram da leitura principal. Não precisei esperar que os instrumentos identificassem os alvos. Conhecia as embarcações que aquele velho costumava mandar atrás das presas.
 
-Por fim, chegamos à um grande bloco circular, dividido em compartimentos translúcidos, como cápsulas. Cada cela tinha paredes de vidro reforçado e um campo energético leitoso, que distorcia levemente o que estava dentro. O chão não era fixo: placas metálicas flutuavam em ângulos aleatórios, sustentadas por feixes gravitacionais instáveis. Cada passo dentro da cela era uma negociação com o equilíbrio. Era como se a gravidade mudasse em pontos diferentes, tornando qualquer tentativa de fuga uma comédia dolorosa.
+Aumentei o impulso.
 
-Oficiais da Ordem nos separaram em grupos. Eu fui jogado numa cela com Hardman, Amanda e Genrir. Na cápsula vizinha, vi O’reilly sendo empurrado junto de Buni e Kord.
+— Genrir, vai pros controles de armamento.
 
-As celas já não estavam vazias. Outros detidos dividiam o espaço conosco. Reconheci um humano comum, rosto cheio de cicatrizes, sentado no canto como um cão maltratado. Ao lado dele, uma criatura de pele esverdeada, com tentáculos curtos no lugar dos cabelos, que rangia o que quer que tivesse na boca de forma ritmada, como se se comunicasse assim. Mais adiante, um ser baixo e largo, como um bloco de pedra com olhos brilhantes. Todos nos observaram quando entramos, como animais de um zoológico recebendo novas presas.
+— Finalmente!
 
-Hardman bufou.
+— Não atira sem eu mandar.
 
-— Presos de novo. Que ótimo! — ouvi a voz de Kord resmungar. 
+— Puta merda.
 
-— São celas temporárias. Não fomos condenados. Só estamos… estacionados. Aguardando um interrogatório. 
+Kord segurou o ombro dele antes que saísse.
 
-— Ótimo. — respondi, rindo seco. — Prefiro estar “estacionado” do que morto. Além disso vamos sair daqui logo, não é? Não fizemos nada de errado. 
+— Escuta o que ele tá dizendo.
 
-— Nada de errado? — perguntou Hardman — Nada de errado? Exceto você ter atirado numa das naves da federação ou ter assediado a almirante. Isso sem contar o fato de que estávamos transportando um material desconhecido em território da federação sem autorização. Pra piorar sua amiga ali disse o que é o material que transportamos. Como podemos agora provar de onde veio? Vão achar que roubamos, e vão nos matar. A federação ficará com todo nosso tesouro. Por culpa sua Jasmey. 
+Genrir olhou pra mão do sujeito.
 
-— Se eu não dissesse que aquilo lá dentro era gerbe, provavelmente já tínhamos sido mandados para as prisões nas gigantes gasosas — explicou Amanda — Eu ganhei mais tempo pra gente. Eles vão investigar o material. E provavelmente irão querer nos interrogar para saber onde o conseguimos. 
+— Tô indo, careca.
 
-O’reilly estava com os olhos fixos nos outros prisioneiros, avaliando cada rosto. Genrir deu um sorriso torto.
+O'reilly entrou na cabine. Trazia um pequeno painel com as informações do sobrevivente.
 
-— A garota tem razão. Bom… eu até gostei daqui. Já tive piores lugares pra passar a noite. As máquinas da Lebargan, por exemplo. É escura e quente… 
+— O Sargas tá perguntando o que aconteceu.
 
-A porta de energia se fechou atrás de nós, e imediatamente sentimos o campo gravitacional mudar sob nossos pés. Um passo errado e caí no chão de lado, como um idiota. A criatura de tentáculos riu, uma risada molhada e desagradável. Meu corpo estava muito pesado. Tanto eu quanto os colegas estávamos caídos ao chão. Cada membro que tentássemos levantar, era um esforço imenso. 
+— Não fala pra ele — disse Kord.
 
-— Que merda é essa? — ouvi Genrir resmungar.
+— Irmão, acho que ele vai perceber.
 
-— Celas de gravidade — explicou Hardman, com dificuldade, a cara no chão — age como um amplificador de gravidade, o campo atua com gravidade até o nível 50. Claro que estaríamos mortos antes de alcançarmos o nível 15. Devemos estar entre os níveis 5 ou 6. 
+A Fera continuava se aproximando. A ampliação do visor permitia distinguir as estruturas dos conveses e as velas que se estendiam dos mastros. As torres pareciam pequenas construções sobre o casco até que uma das subnaves passou junto a elas e me deu uma ideia do tamanho daquela porcaria.
 
-— Essa merda não me deixa nem sequer coçar o nariz… — resmungou Genrir, tentando alcançar o nariz com a mão, mas o peso o fazia continuar no chão— Jasmey, coça pra mim, cara. 
+Na última vez em que tinha visto aquela embarcação por fora, acabara de escapar dela.
 
-— Não, não vou coçar seu nariz, imbecil — resmunguei me esforçando para respirar — Vou gastar minha energia… pra acabar com o primeiro oficial que vier me buscar. 
+Agora tinha uma nave muito melhor.
 
-Tentei mexer o pescoço, mas até isso doía. O ar parecia mais denso, pesado o suficiente pra colar os pensamentos na cabeça. Foi então que notei algo no chão metálico: riscos finos, meio curvos, arranhando o revestimento prateado. Passei o dedo com dificuldade, e as pontas da luva encaixaram perfeitamente nas marcas. Unhas. 
+Não significava que eu tava em condições de enfrentar o Tzough.
 
-Antes que eu pudesse comentar, ouvi uma voz abafada vindo da cela ao lado:
+Hardman verificou a rota de saída.
 
-— Vivian?
+— Não podemos iniciar a dobra nesta região. Há detritos demais e as naves deles estão interferindo na nossa trajetória.
 
-A voz Kord chamou pela mulher, e então de novo, mais alta, com um fiapo de desespero:
+— Dá pra chegar até a rota comercial?
 
-— Vivian! Onde está ela?
+— Se nos afastarmos primeiro.
 
-Virei a cabeça com esforço. Do outro lado do campo translúcido, dava pra ver O’reilly de joelhos e Buni encostado na parede, mas… nenhuma Vivian. 
+Um aviso apareceu no painel de Amanda.
 
-— Ela não estava com vocês? — perguntei, tentando me erguer e falhando miseravelmente.
+— Querem falar com a gente.
 
-O’reilly balançou a cabeça, franzindo o cenho.
+Kord se afastou do visor.
 
-— Eu… eu não me lembro dela ter entrado na cela conosco.
+— Não atende.
 
-Kord rosnou, puxando o corpo contra o chão, como se tentasse atravessar o campo na força da vontade.
+— Talvez queiram só negociar.
 
-— Eles a pegaram. Devem ter levado pro interrogatório.
+— Você nunca aprende, não?
 
-Então olhei para a outra cela, um sorriso sarcástico nos lábios.
+Amanda olhou pra mim. Fiz sinal para que aceitasse a transmissão.
 
-— Levaram a muda pro interrogatório, que genial! — falei, a voz carregada de ironia. 
+O rosto de um pirata apareceu na tela. Reconheci o sujeito antes mesmo de ouvir sua voz. Nosteratos. Tinha uma faixa escura sobre a testa e examinava nossos dados com bastante interesse.
 
-Kord girou o pescoço na direção dele, os olhos faiscando.
+— Identifique sua embarcação.
 
-— Cala a boca, seu verme. Se não fosse você, a gente nem estaria aqui!
+— Princesa do Inverno.
 
-Olhei pra ele, com o sangue fervendo.
+Ele consultou alguém fora do alcance da câmera.
 
-— Ora cale a boca, o pedaço de feto — respondi, forçando o corpo a se levantar alguns centímetros. — A culpa não é minha se vocês não sabem o que é viver de verdade. 
+— O que recolheram daquele navio?
 
-— Você é um imbecil arrogante, Jasmey! — gritou Kord. — Um capitão de merda irresponsável que só causa problemas. 
+— Um homem.
 
-— Engraçado, porque mesmo sabendo do meu feitio, concordou que eu seria o melhor para ser capitão — ri. 
+— E a carga?
 
-— Eu não concordei com nada. Os outros foram idiotas em acreditar…
+— Que carga?
 
-— Então todos são idiotas, menos o Kord. Quem é o arrogante, agora? 
+O pirata me encarou.
 
-— É um desgraçado, Jasmey Badrock. Devia ter te deixado morrer no espaço sugado por aquele buraco negro. 
+— Aguarde.
 
-— Kord, chega! — resmungou O’reilly. 
+A transmissão ficou sem imagem por alguns instantes.
 
-— Nem isso teve coragem de fazer. É um covarde! — resmunguei. O som das respirações, dos gemidos, tudo virou um coro de raiva e esforço.
+— Desliga essa merda — pediu Kord. — Aumenta a velocidade.
 
-— O que você disse, Badrock? Covarde? Eu? Deixa eu sair daqui que vou te mostrar meu punho covarde, seu verme. 
+Eu já tinha aumentado.
 
-— Não duraria 1 ecton em minhas mãos — falei. 
+Quando a imagem voltou, Nosteratos havia sido substituído por uma figura que ocupava quase toda a tela.
 
-— CHEGA! — berrou O’reilly — parecem duas crianças brigando, estamos em uma situação séria aqui. 
+A lente vermelha brilhava sobre o olho direito. A barba cinza, presa em pequenas tranças, descia sobre o casaco ornamentado. O capitão Tzough segurava um copo de rum numa mão e apoiava a outra no cabo de uma arma que provavelmente não gostava de emprestar a ninguém.
 
-— EI — disse uma voz de uma das outras celas — calem a boca, quero descansar. 
+Reconheceu-me.
 
-Me virei para o lado, a fúria preenchendo meu coração, até que a voz de O’reilly retornou:
+Abriu um sorriso.
 
-— Buni? 
+— Ora!
 
-Olhei pra cela ao lado mais uma vez. Buni estava caído de bruços, o corpo tremendo. As mãos agarravam o chão, os dedos se curvando como se tentassem puxar o ar pra dentro do corpo. O rosto dele estava roxo, os olhos virados, a boca abrindo e fechando sem som.
+Fiquei olhando pra ele.
 
-— Droga… — murmurei. — Ele não tá respirando!
+— Badrock?
 
-— Guardas! — O’reilly gritava, desesperado. — Guardas, ajuda!
+— O próprio.
 
-Por um momento, nada aconteceu. Só o som abafado do ar sendo sugado das tentativas falhas de Buni. Então a porta lateral se abriu com um estalo, e um Oficial da Ordem entrou.
+O velho começou a rir.
 
-Era alto, ombros largos, o visor vermelho escondendo metade do rosto. Não parecia cruel, mas também não parecia o tipo que se deixava abalar. Ele avaliou a cena, olhou pro chão, e então levou a mão até um dispositivo preso à cintura.
+— Meu caro rapaz! Juraram-me que você tinha desaparecido da galáxia.
 
-Um clique seco ecoou.
+— Andaram procurando pouco.
 
-De repente, o peso que nos esmagava afrouxou. O ar pareceu expandir, os pulmões voltaram a funcionar. Senti as pernas estremecerem, mas consegui ficar de pé.
+— E já possui uma embarcação?
 
-Buni puxou o ar com um gemido alto, o peito subindo e descendo num ritmo desesperado. O’reilly se ajoelhou ao lado dele, a voz trêmula:
+— Gostou?
 
-— Você tá bem, meu amigo? Consegue respirar?
+Tzough afastou-se da câmera. Vi uma parte de seus aposentos, os mapas sobre a mesa e algumas das coisas estranhas que guardava nas paredes.
 
-Buni assentiu, o rosto coberto de suor, os olhos marejados.
+— Muito elegante. Pequena, mas elegante. Quem é o capitão?
 
-— Só… pesado demais… — murmurou, tossindo.
+Ajeitei o chapéu.
 
-O oficial observou em silêncio por um instante, depois girou o dispositivo no pulso e recuou até a porta, que se fechou novamente, devolvendo o silêncio.
+— Eu.
 
-Antes que eu pudesse dizer qualquer coisa, notei Hardman observando o outro bloco de celas, os olhos semicerrados. Ele trocou um olhar rápido com O’reilly.
+Ele olhou pra mim por um instante. Depois virou-se na direção de alguém.
 
-— Notou o mesmo que eu? — perguntou, em voz baixa.
+— Ouviu, Nosteratos? O rapaz é capitão!
 
-O’reilly assentiu.
+A gargalhada dele foi acompanhada por outras vozes.
+
+Genrir soltou uma risada no comunicador interno.
+
+— Tá rindo de quê, filho da puta? — perguntei, tapando o microfone.
+
+Hardman apontou pro painel.
+
+— Duas embarcações estão se aproximando pela popa.
+
+Tzough voltou a olhar pra câmera.
+
+— Espero que tenha aprendido a cuidar de sua tripulação. É desagradável descobrir que os próprios homens preferem partir sem você.
+
+Kord fechou a mão sobre o encosto da cadeira.
+
+— Desliga.
+
+— O que quer, Tzough?
+
+— Aquilo que me pertence. Meus homens ainda não terminaram de recolher o saque. Aparentemente, você achou por bem auxiliá-los.
+
+— Não pegamos nada seu.
+
+— Então não haverá inconveniente em permitir uma inspeção.
+
+— Vai ter que confiar na minha palavra.
+
+O capitão bebeu um gole de rum.
+
+— Não me recordo de você ser um homem particularmente confiável.
+
+— Engraçado. Eu também não lembro disso sobre você.
+
+Ele sorriu.
+
+— Nosteratos, faça a gentileza de trazer a embarcação. Se o nosso pequeno capitão se comportar, talvez até o convide para beber conosco.
+
+Amanda interrompeu a transmissão.
+
+— Jasmey.
+
+— Eu ouvi.
+
+Hardman apontou uma região do mapa.
+
+— O planeta com anéis. Se contornarmos o setor externo, podemos usar as leituras dos detritos para dificultar a aproximação das naves menores. Depois disso, alcançamos uma trajetória de saída.
+
+— Por que não vamos direto?
+
+— Porque a Fera está entre nós e a rota mais curta.
+
+Olhei pra imagem.
+
+— Ah.
+
+— Precisamos de distância para escapar antes que consigam nos imobilizar.
+
+Girei a Princesa.
+
+Uma das naves de Tzough mudou de posição imediatamente.
+
+— Segurem-se.
+
+***
+
+Não demorou muito para descobrirmos que os piratas sabiam pilotar.
+
+A primeira embarcação tentou alcançar nossa lateral. A segunda manteve distância, esperando que eu desviasse da primeira. Genrir pediu autorização para disparar.
+
+— Ainda não.
+
+— Os caras tão chegando!
+
+— Eu sei!
+
+A Princesa respondeu ao ajuste de gravidade e mudou de direção. A nave mais próxima passou por onde estávamos um ecton antes.
+
+Vi um clarão junto ao seu casco.
+
+— Disparo! — gritou Amanda.
+
+O escudo absorveu parte do impacto. Os instrumentos acusaram uma oscilação na proteção do módulo onde a Prosépina estava acoplada.
+
+— Não force a estrutura traseira — avisou Hardman. — Estamos transportando outra nave.
+
+— Lembro disso toda vez que você fala.
+
+— Então tente demonstrar que se lembra.
+
+Outro disparo atingiu o escudo.
+
+— Genrir, agora!
+
+O desgraçado berrou de alegria.
+
+Vi o primeiro projétil sair da Princesa e passar longe da nave inimiga.
+
+— Acertou o quê?
+
+— Tô ajustando!
+
+O segundo passou mais perto. O piloto inimigo recuou, dando-nos espaço para mudar de trajetória.
+
+Amanda verificou a rota.
+
+— Temos mais duas à frente.
+
+— Eles tão tentando nos cercar — disse Hardman.
+
+— Eu sei o que estão tentando fazer!
+
+Puxei a Princesa pra baixo em relação ao plano dos anéis. As outras naves acompanharam a mudança, mas precisaram corrigir a formação.
+
+O planeta começou a ocupar uma parte cada vez maior do visor. Tinha faixas amareladas, outras de um azul escuro e algumas regiões cobertas por nuvens. Os anéis atravessavam o céu em camadas de brilho diferente.
+
+De longe, pareciam uma superfície sobre a qual dava pra caminhar.
+
+De perto, eram feitos de pedaços de gelo e pedra em órbita. Algumas regiões continham partículas pequenas, outras tinham fragmentos capazes de abrir um buraco do tamanho da Princesa.
+
+— Não entre na faixa mais densa — disse Hardman.
+
+— Não pretendo.
+
+— Estou vendo a sua trajetória.
+
+— Confia.
+
+— Não.
+
+Amanda ampliou o radar e indicou uma região menos carregada perto da borda dos anéis.
+
+— Ali. Se passarmos por cima dessa faixa, temos espaço pra manobrar.
+
+Ajustei a rota.
+
+O planeta se estendia pra esquerda, e a luz da estrela atingia os fragmentos de gelo. Alguns pareciam pequenas lâmpadas. Outros só apareciam quando refletiam a luz num ângulo diferente.
+
+Genrir continuava atirando. O'reilly, ao lado dele, transmitia as posições que Amanda indicava.
+
+— O da esquerda tá mudando de direção — disse O'reilly.
+
+— Eu vi!
+
+— O outro também.
+
+— Quer assumir os controles também?
+
+— Por isso mesmo tô ajudando.
+
+— Dá um desconto, O'reilly — falei. — O Genrir já tem que fazer o trabalho de dois olhos com um só.
+
+Ouvi O'reilly soltar uma risada.
+
+— Continua falando, Badrock. Na próxima eu te arranco o outro braço.
+
+Hardman virou-se pra mim.
+
+— Preste atenção na trajetória, Jasmey.
+
+A nave inimiga avançou por cima da nossa. Reduzi o impulso, deixei que passasse e mudei a inclinação da Princesa antes de voltar a acelerar.
+
+— Atrás! — gritou Genrir.
+
+— Então atira atrás, caralho!
+
+Hardman se virou.
+
+— Não atinjam os fragmentos maiores. Não precisamos de mais detritos nesta trajetória.
+
+— Ouviu, Genrir?
+
+— Ouvi!
+
+O sujeito acertou a borda de um fragmento.
+
+Uma nuvem de partículas se espalhou diante da nave inimiga. O piloto desviou a tempo, mas perdeu a posição.
+
+Hardman olhou pro teto.
+
+— Evidentemente.
+
+— Viu? Deu certo!
+
+— Isso não o torna um bom disparo.
+
+O terceiro pirata apareceu por baixo da faixa de gelo. Tive de corrigir a inclinação e acionar os propulsores laterais. Um aviso surgiu no painel, seguido de outro.
+
+A nave tremeu.
+
+O comunicador interno chiou.
+
+— O que aconteceu? — perguntou Buni.
+
+— Um pedaço de gelo — respondeu Amanda.
+
+— Grande?
+
+— Não muito.
+
+— Tá entrando?
+
+— Não, Buni.
+
+— Tá bom.
+
+Uma nova pancada fez o grandalhão gritar.
+
+Hardman conferiu a integridade dos escudos.
+
+— A proteção frontal ainda está funcionando. Temos de sair antes que a energia acumulada pelos impactos ultrapasse nossa capacidade de dissipação.
+
+— Tô tentando.
+
+O planeta desapareceu atrás de uma faixa mais brilhante de fragmentos. Reduzi a potência para atravessar a região sem transformar cada pedra num projétil contra o casco.
+
+As naves de Tzough ficaram espalhadas em torno de nós.
+
+Por um momento, achei que tínhamos conseguido.
+
+Então Amanda apontou pra leitura maior no mapa.
+
+A Fera Sideral tava contornando o anel por fora.
+
+— Como é que aquele troço anda tão depressa?
+
+Hardman calculou uma nova rota.
+
+— Ela não está tentando seguir cada uma de nossas manobras. Está antecipando o ponto em que precisaremos sair.
+
+Olhei pro mapa.
+
+— Filho da puta.
+
+— Ele sabe que nossa nave não pode atravessar o restante dos anéis sem sofrer danos.
+
+A Princesa recebeu outra transmissão.
+
+Tzough apareceu novamente.
+
+— Que belo espetáculo, capitão Badrock!
+
+A lente dele brilhava. Parecia estar se divertindo mais do que eu.
+
+— Não sabia que gostava de corridas — respondi.
+
+— Eu gosto de saber onde terminam.
+
+Amanda desligou o áudio de saída.
+
+— Temos uma abertura mais adiante.
+
+— Onde?
+
+Ela projetou a trajetória.
+
+— Se mudarmos de plano agora, antes de chegar à região que ele tá bloqueando, podemos nos afastar pelo lado oposto.
+
+Hardman verificou o espaço disponível.
+
+— Há uma rota de fuga. Mas não poderemos acelerar muito até nos afastarmos dos fragmentos.
+
+— E as naves menores?
+
+— Continuarão atrás de nós.
+
+Olhei pra posição da Fera. Tzough esperava que eu seguisse a curva em direção à região mais limpa. Era o que qualquer pessoa que quisesse continuar com a nave inteira faria.
+
+— Certo. Vamos fazer isso.
+
+Amanda esperou.
+
+— Isso o quê?
+
+— Sair pelo lado oposto.
+
+Girei a Princesa e reduzi a velocidade. Uma das naves perseguidoras passou perto demais. O piloto tentou corrigir o movimento, mas já tinha avançado pra posição em que esperava me encontrar.
+
+— Genrir!
+
+O disparo atingiu o escudo da embarcação. O piloto recuou.
+
+Acionei os propulsores laterais. A Princesa começou a se afastar do plano do anel.
+
+Vi a faixa brilhante descer no visor.
+
+— Mais acima — disse Amanda. — Isso.
+
+Um fragmento passou tão perto que desapareceu junto à borda do vidro. Senti uma vibração nos controles.
+
+Hardman soltou um som que não consegui identificar.
+
+— Que foi?
+
+— Nada. Continue.
+
+Bastava sair daquela região pra recuperar uma trajetória decente.
+
+Genrir atirou novamente. O'reilly anunciou que uma das naves havia se afastado. A outra continuava vindo pela nossa direita.
+
+Aumentei o impulso.
+
+Os anéis começaram a ficar pra trás.
+
+— Agora? — perguntei.
+
+Hardman conferiu a rota.
+
+— Ainda não. Mais alguns ectons.
+
+— E agora?
+
+— Jasmey.
+
+— Tá bom!
+
+A leitura da Fera mudou. Tzough havia corrigido a rota também, mas a distância entre nós aumentava.
+
+Foi então que Amanda encontrou os sinais do outro lado do planeta.
+
+— Hardman. Olha isso.
+
+Ele aproximou a imagem. Havia um farol comercial, três embarcações circulando nas proximidades e um aviso de trânsito.
+
+— Rota patrulhada — disse ele.
+
+— Por quem?
+
+Não precisou responder.
+
+Kord leu a identificação no painel.
+
+— Sombra Cósmica.
+
+***
+
+Se existia uma coisa capaz de fazer os piratas desistirem de nos perseguir, era a possibilidade de perderem algumas naves por causa de uma inspeção.
+
+A Fera não se aproximou da rota.
+
+As embarcações menores receberam alguma ordem, porque começaram a mudar de direção quase ao mesmo tempo.
+
+Genrir bateu no painel.
+
+— Aê, CARALHO!
+
+O'reilly pediu que o sujeito parasse de comemorar antes da hora.
+
+Eu olhei pra leitura da Fera. Estava se afastando.
+
+Tzough ainda nos enviou uma última mensagem.
+
+— Aproveite sua liberdade, capitão Badrock.
+
+Não gostei do jeito que ele falou aquilo.
+
+A transmissão foi encerrada.
+
+Deixei a Princesa continuar pelo corredor de saída e me espreguicei na cadeira.
+
+— Viram?
+
+— Vi — respondeu Hardman.
+
+— A gente fugiu do Tzough.
+
+— Também vi.
+
+— Com a nossa nave.
 
 — Sim.
 
-Genrir ergueu a sobrancelha, irritado.
+— Sem perder a carga.
 
-— O quê? Notaram o quê?
+— Jasmey, por favor, olhe para o painel.
 
-Hardman respirou fundo, olhando de canto para o painel luminoso sobre as portas.
+Olhei.
 
-— Aquele homem que veio até aqui… o que reduziu a pressão gravitacional. Ele é o Custodiante de Contenção. O responsável por todos os detidos neste setor. Cada cela, cada campo de gravidade, cada variação de força… tudo passa pelo comando dele.
+Uma das embarcações que circulavam perto do farol comercial havia alterado sua rota. Era comprida, com uma estrutura azul junto à parte inferior e uma insígnia luminosa sobre o casco.
 
-— Ótimo — ironizou Genrir. — E o que fazemos com essa informação? Pedimos educadamente pra ele abrir a porta?
+O receptor de comunicações emitiu um aviso.
 
-Hardman o ignorou.
+— Embarcação em trânsito, aqui é a Sombra Cósmica. Reduza seu impulso e transmita a identificação de registro.
 
-— Se quisermos sair daqui, precisamos chegar até ele. É o único que pode desativar o campo ou, pelo menos, reconfigurar o sistema.
+Olhei pra Amanda.
 
-— “Chegar até ele”? — Amanda o encarou. — Com o quê, pensamento positivo? Estamos presos em uma cela de gravidade sem chances de sair!
+Ela abriu o painel de identificação da Princesa. O código comercial do Mestre estava registrado, mas a verificação de trânsito não reconhecia a autorização daquele setor. A Prosépina, por sua vez, não carregava uma identificação civil aceita pela rede da rota.
 
-Hardman manteve o olhar fixo nas fendas das paredes, como se ouvisse algo além do som metálico.
+Hardman se inclinou.
 
-— Não necessariamente. Eles terão de nos tirar para interrogatório dentro de alguns instantes. E tem a Vivian que não foi capturada.
+— Transmita os dados disponíveis.
 
-A frase pairou no ar como uma fagulha. Buni se levantou meio trêmulo.
+— Tem certeza?
 
-— Não foi? 
+— Sim. Recebemos um pedido de socorro, recuperamos um sobrevivente e fomos perseguidos por piratas. Podemos explicar nossa presença.
 
-Hardman olhou para O’reilly, que levou o dedo aos lábios num gesto de silêncio, mas assentiu devagar.
+Amanda iniciou a transmissão.
 
-— Ela deve estar usando o espelho de fase — explicou Hardman — é a única explicação para ela não estar aqui agora. 
+— Aqui é a Princesa do Inverno. Estamos transportando um sobrevivente de ataque pirata. Precisamos de assistência médica.
 
-Buni olhou em volta, como se esperasse vê-la aparecer de repente.
+A resposta veio logo depois.
 
-— Então… ela pode estar aqui agora?
+— Confirmamos sua mensagem. Reduzam a velocidade para inspeção. Mantenham os sistemas de armamento desativados.
 
-Hardman fez um meio sorriso, o primeiro em horas.
+O'reilly apareceu na entrada da cabine.
 
-— Poderia. Mas não creio que esteja, senão já teria nos indicado… a questão é que ela é a nossa melhor chance de escapar daqui.
+— Boa. Deixa eles receberem o homem, a gente esclarece o que aconteceu e segue viagem.
 
-— Espera aí… — indagou Genrir em um sussurro — Ta falando daquele brinquedinho que você comprou do estranho? 
+— Eles vão revistar a nave — disse Kord.
 
-Hardman o fuzilou com o olhar.
+Hardman assentiu.
 
-— Não é um brinquedinho. É uma tecnologia de interferência de fase. 
+— É possível.
 
-— Mas se ela estiver invisível, ainda pode ser detectada, não? — perguntou Kord da outra cela. 
+— E o gerbe?
 
-Hardman respirou fundo, paciente como quem explica física pra crianças.
+Amanda olhou pra ele.
 
-— Não, Kord. O Espelho de Fase projeta um campo que muda a vibração do corpo em relação ao ambiente. A luz, o som e o calor passam direto, como se ela não existisse. É por isso que nenhum sensor detecta.
+— Temos como explicar de onde veio.
 
-Genrir ergueu uma sobrancelha.
+— Vocês vão contar da Aurora? — perguntou Genrir.
 
-— Então ela pode ficar invisível até algum guarda vacilar e ela poder nos libertar? 
+Ninguém respondeu.
 
-— Não exatamente — corrigiu Hardman. — Ele não dura pra sempre. O campo de fase consome energia biológica, e depois de uma meia hora, começa a instabilizar. A pessoa começa a cintilar, vibrar, e fica parcialmente visível. Além disso, se usado demais, pode afetar o corpo.
+Eu continuei olhando pro visor.
 
-Amanda completou, séria:
+A embarcação da Sombra se aproximava. Uma segunda nave surgiu perto do farol, acompanhada por dois aparelhos menores.
 
-— Eu percebi isso. Quase desmaiei algumas das vezes que usei. A sensação é horrível. 
+— Jasmey — chamou Hardman. — Reduza o impulso.
 
-Hardman hesitou.
+— E se resolverem apreender a carga?
 
-— Por isso eu te disse para usar por no máximo vinte minutos, e descansar. Se o campo colapsar enquanto ela estiver fora de fase… Parte do corpo pode não voltar completamente.
+— Não sabemos se isso acontecerá.
 
-O silêncio caiu por um instante.
+— E se quiserem ficar com a Princesa?
 
-Estalei a língua, impaciente.
+— Podemos apresentar o contrato do Mestre.
 
-— E você diz isso agora? A garota sabe dessa informação?
+— A Prosépina não tem registro civil — disse Amanda. — Vão querer saber de onde tiramos.
 
-— Não sei — disse Hardman —. Se ela ainda estiver por perto, tem pouco tempo para desativar parte do sistema de contenção, gerar um curto, ou um colapso de energia, qualquer coisa que nos dê brecha.
+O'reilly levantou as mãos.
 
-O’reilly, ainda ajoelhado ao lado de Buni, sussurrou: 
+— Um problema de cada vez. Eles ainda não prenderam ninguém.
 
+A voz voltou pelo comunicador.
 
+— Princesa do Inverno, sua velocidade permanece acima da permitida para aproximação. Reduza o impulso.
 
-A porta se abre e um guarda respinsável pelos prisioneiros entra, ele aumenta o campo gravitacional (mostre eles sentindo isso), e abre a cela do lado, retirando Buni de lá, o arrastando. Ele usa sua arma que carregava, e Buni se imobiliza, com um campo azul em volta. Apenas suas pernas se mexe. Jasmey fala baixo que conhece essa arma, e cita o nome e o que faz aos colegas. O homem leva Buni para interrogar (ele deve ter dito antes o que iria fazer). 
+Pus a mão no controle.
 
- 
+A Sombra mandou uma imagem com a área de inspeção. Ao redor dela, vários pontos indicavam as posições em que as embarcações de patrulha aguardavam.
 
-A porta se abre, eles saem e quando ia fechar, Jasmey nota alguma Vivian entrando (não diga o que houve, nem mencione vivian, apenas de sinais). 
+— A gente pode sair por ali — falei.
 
-Eles discutem onde Buni tinha sido levado, o que iriam perguntar, até que citam quando Vivian iria aparecer e Jasmey diz “ela já está aqui”. Então a garota aparece (faça ela aparecer como fiz na descrição de amanda no outro capítulo: “E então, uma forma começou a se formar, o contorno do rosto primeiro, depois os ombros, e por fim, ela inteira: cabelos desgrenhados, olhos vermelhos e o mesmo semblante firme de sempre, como se o mundo fosse uma ofensa pessoal.”), com um sorriso. 
+Hardman levou alguns instantes pra entender a direção que eu apontava.
 
-Kord se anima e a elogia. O’reilly agradece (a fé). Vivian então se vira pra eles, o espelho na mão, e gesticula, o que Hardman traduz (ela já encontrou uma rota de fuga. Ela diz que há uma rota de serviço que há menos guardas que liga as prisões até as docas. A nave está na Doca 3. 
+— Você não vai fazer isso.
 
+— A rota tá livre.
 
+— Porque estão esperando que paremos.
 
-O Entreposto tem dois eixos principais: corredor público / doca (onde chegaram) e núcleo técnico (por onde passam cabos e rotas de manutenção).
+— Exatamente.
 
-Entre as celas e as docas existe uma passagem de serviço — portas técnicas pequenas, painéis de manutenção e dutos — que são patrulhados menos e têm acesso direto ao sistema de suporte que comanda travas de docagem e sensores locais.
+— Isso não é uma oportunidade!
 
-A rota exige permissões especiais, que podem ser concedidas por um Hack-talon. Antes que ela continue, Hardman cita que viu um dos guardas portar um desses. 
+Amanda segurou meu braço.
 
-o padrão é: um detido vai, três ficam, um acompanhante de oficial fica do lado de fora do compartimento. Assim, quando um grupo é removido há sempre um corredor parcialmente livre.
+— Jasmey, escuta.
 
+Soltei a mão dela.
 
+— Se a gente ficar aqui, esses caras vão descobrir tudo que tem nos nossos compartimentos. Não atravessamos aquela merda de estrela pra entregar a fortuna pra um sujeito de uniforme.
 
-Vivian diz que o guarda que tem o talon está o tempo todo fumando, mas os fumantes diferentes da Almirante, só fumam na área de break, que é perto da zona da revista para os interrogatórios. Ela diz que irá esperar o guarda na área de break (onde fumam). E apanhará o talon do cinto silenciosamente; e esconderá numa dobra de roupa ou no bolso do próximo interrogado (quando ele estiver voltando) — ela deverá colocar no bolso do interrogado na volta dele, não na ida, pois ele já terá sido revistado. 
+— Não atravessamos a estrela — corrigiu Hardman. — E não sabemos se pretendem apreender alguma coisa.
 
-Risco: se o guarda notar, ativa alarme.
+— Badrock — chamou O'reilly. — Para a nave.
 
-  O Custodiante comanda remotamente reconfigurações locais. Ele tem uma sala de controle no nível -3, com painel de overrides. Para libertar todo mundo, seria ideal neutralizar (ou corromper) esse painel — mas é quase impossível sem acesso físico.
+Olhei pra ele.
 
-  Contudo: o Custodiante depende de um link físico de manutenção para emergências (um cabo de reforço que permite reconfigurações manuais). Esse cabo passa por um armário técnico na passagem de serviço — ali está a nossa chance.
+— Relaxa. Vou tirar a gente daqui.
 
-Muitos guardas fumam/consomem Nixstick-lite na área de break (ritual de break). Nesses momentos ficam menos atentos.
+— Não foi isso que eu pedi.
 
-Um guarda patrulheiro carrega um hack-talon preso no cinto (viu-se claramente a garra metálica na luz). Ele usa esse gadget em portas de manutenção e painéis que exigem manipulação física — a garra prende, retorqueia e injeta micro-códigos.
+Acelerei.
 
+Amanda fechou os olhos.
 
+***
 
-A Prosépina (o cofre do gerbe) está acoplada numa baía lateral, com travas de doca controladas por autorização do Custodiante. Ao lado, há uma shiplet menor — a nave Princesa do Inverno. esta tem braços de ignição independentes e um painel de bypass de backup que pode ser acionado manualmente a partir do compartimento de acesso da baía (a porta técnica acessível pela passagem de serviço).
+— Embarcação Princesa do Inverno, reduza seu impulso imediatamente.
 
+A nave de patrulha mudou de posição.
 
+Genrir ainda tava junto aos controles de armamento quando o aviso vermelho apareceu.
 
-Objetivo do plano: sair do Entreposto na Princesa e Prosépina; usar o hack-talon para abrir portas e romper fechamentos de rede; criar um blackout paralelo para anular sensores; 
+— Ih.
 
+— Ih o quê? — perguntei.
 
+— Tão mirando na gente.
 
-Escrever que assim que Vivian saiu, eles aguardaram, e o mesmo guarda que buscou Buni, veio buscar Genrir e fez o mesmo com ele pras imobilizá-lo. Esperaram e então Genrir retornou. Ao entrar, tirou o Hack-talon do bolso e entregou-o a Hardman. Genrir comenta como foi. 
+Hardman abriu a comunicação.
 
+— Aqui é Lias Hardman, engenheiro da Princesa. Estamos com dificuldades de controle...
 
+Olhou pra mim.
 
-Hardman pega o Hack talon e analisa toda a estrutura da nave. Ele acrescenta ao que Vivian disse anteriormente: com o hack-talon, abrirão o painel de manutenção do nodo de sensores (pequena caixa na passagem de serviço) e injetarão um loop de falsos dados (um mirror loop) que faz as câmeras e grav-scans repetirem um frame velho por 90 segundos. O hack-talon permite forçar a abertura física do painel e injeta código por contato; Hardman consegue desenvolver um patch rápido que executa o loop. Eles terão que agir quando o custodiante for abrir a cela. Vivian deve pegar o comando do custodiante quando ele sair com o próximo a interrogar, e quando ele sair, devem abrir as celas, injetar os dados falsos, e seguir usar triângulos cegos para mover-se pela passarela de manutenção até o armário com o cabo de override na sala do custodiante — abrir o armário com hack-talon, puxar cabo e criar um curto local que libera o bloqueio da travagem de doca 3, onde estão a Princesa e a Prosépina (bypass temporário).
+— ...que pretendemos solucionar imediatamente.
 
-Risco: se o Custodiante detectar anomalia na avaliação de integridade, vai reconfigurar. 
+Amanda foi até os controles auxiliares.
 
+— Me deixa assumir.
 
+— Eu tô pilotando!
 
-Os sensores no caminho são redundantes: câmeras ópticas + detectores térmicos + malha de microgravimetria. Para abrir um corredor seguro, é preciso enganar/afastar pelo menos dois desses núcleos: câmera + grav-scan; se a gravimetria detectar movimento que não se estabiliza, o campo fecha. Há pontos cegos sob as passarelas de manutenção (onde os feixes de sensores se cruzam e deixam um pequeno triângulo cego). Hardman consegue ver 2 desses triângulos entre as celas e a doca da Prosépina.
+— Então pilota na direção que eles mandaram!
 
-o hack-talon não só injeta dados falsos, mas também mapeia as checagens de integridade e aplica respostas corretivas (um patch que responde “OK” às sondagens). Hardman precisa preparar esse patch antes — e ele já mencionou que tem um patch rápido; reforçar que é testado em 1 nó.
+A nave da Sombra disparou um pulso luminoso à nossa frente. Os sensores identificaram uma alteração no campo gravitacional.
 
-Uma vez na Princesa, Hardman ativará o painel de ignição manual, precisará de 1–2 minutos para ligar motores em modo "silent start" (parcela reduzida de energia) e preparar a dobra. Jasmey pilotará fora da baía; Amanda segura comunicações e coberturas; Genrir, Buni e Kord fornecem força bruta se houver confrontos.
+Hardman apontou pro visor.
 
-Enquanto isso, Amanda. Assim que notarem que fugiram, Amanda irá usar o espelho para ficar invisível e aparecer na frente de um dos guardas numa extremidade distante das docas, num corredor. Os guardas correrão atras dela, que estará invisível, e apos passarem por ela nos corredores, ela voltará para a nave e eles decolarão. 
+— É um aviso de contenção. Não atravesse.
 
- 
+Mudei de trajetória.
 
-Execução: 
+— Viu?
 
-Injeção do loop nas câmeras; curta janela; Vivian manipula um feixe de luz dos sensores para que pareçam reconhecer a celas vazias; hack-talon abre a passagem; Hardman puxa o cabo; painel de ignição sem delay; Princesa parte com a tripulação
+— Viu o quê?
+
+— Não atravessei.
+
+Uma das embarcações menores acelerou em nossa direção.
+
+O painel anunciou uma tentativa de imobilização. A Princesa perdeu parte do impulso por alguns instantes, e a Prosépina vibrou atrás de nós.
+
+Genrir olhou pra mim.
+
+— Posso atirar?
+
+— NÃO! — respondeu Hardman.
+
+— Eu perguntei pro Jasmey.
+
+A embarcação menor aproximou-se da nossa lateral. Tinha uma estrutura estreita, quase sem janelas, e mantinha o emissor apontado para a Princesa.
+
+— Atira no emissor — falei.
+
+O'reilly segurou o braço de Genrir.
+
+— Não.
+
+Genrir olhou pra mão dele.
+
+Amanda virou-se pra mim.
+
+— Nem pense nisso.
+
+O aviso de contenção soou novamente.
+
+Eu tinha diante de mim os controles de voo e, junto ao painel principal, o comando do armamento que podia assumir em caso de necessidade.
+
+Hardman percebeu o que eu tava fazendo.
+
+— Jasmey!
+
+Disparei.
+
+Um clarão apareceu no casco da nave da Sombra. O emissor apagou, e a embarcação começou a se afastar da nossa trajetória, girando devagar.
+
+Por um instante, a Princesa recuperou a potência.
+
+— Pronto!
+
+Ninguém comemorou.
+
+Nem o Genrir.
+
+Hardman ficou olhando pro visor.
+
+— Você atirou numa nave da Sombra Cósmica.
+
+— No emissor.
+
+— Você ATIROU numa nave da Sombra Cósmica.
+
+Amanda soltou um palavrão.
+
+O'reilly largou o braço de Genrir.
+
+— Irmão, você não devia ter feito isso.
+
+— A gente ia ficar preso!
+
+— A gente ia ser revistado!
+
+A nave de patrulha enviou outro sinal. Dessa vez, não pediu que reduzíssemos o impulso.
+
+— Embarcação Princesa do Inverno, vocês estão sob ordem de detenção por ataque a uma unidade policial. Desativem os sistemas de armamento e encerrem a propulsão.
+
+Olhei pro Hardman.
+
+— Pelo menos agora a gente sabe.
+
+Ele ficou de boca aberta.
+
+— Pelo menos...
+
+Passou as mãos pelo rosto.
+
+— Pelo menos o quê, Jasmey?
+
+Não respondi.
+
+Duas embarcações que eu não tinha visto antes saíram de trás de uma estrutura de serviço do farol. Uma delas bloqueou nossa trajetória de saída, enquanto a outra se posicionou acima da Princesa.
+
+Aumentei a potência.
+
+Hardman verificou os instrumentos.
+
+— Não temos uma rota de dobra limpa.
+
+— Vamos encontrar uma.
+
+— Eles não vão permitir.
+
+— Então me ajuda!
+
+A Princesa sofreu outro pulso. As luzes da cabine oscilaram. Perdi a resposta do controle de impulso.
+
+Tentei novamente.
+
+Nada.
+
+— Hardman!
+
+O engenheiro abriu o painel de diagnóstico.
+
+— O campo deles está interferindo nos nossos sistemas. Reduza a potência, ou podemos comprometer os motores.
+
+— Nem pensar.
+
+— Se continuar forçando, vai danificar a Princesa e a Prosépina!
+
+Kord entrou na cabine.
+
+— O que você fez?
+
+— Tô resolvendo.
+
+— O que você FEZ, Badrock?
+
+Genrir respondeu antes de mim.
+
+— Atirou num dos caras.
+
+Kord olhou pro visor. Depois pra mim.
+
+— Puta que pariu.
+
+O aviso de aproximação surgiu novamente.
+
+Dessa vez, a nave policial não se manteve à distância. Vi os equipamentos de contenção brilharem junto ao casco e senti a Princesa ser puxada.
+
+O cinto apertou meu peito. Amanda agarrou o painel. Hardman conseguiu desativar os motores antes que o sistema continuasse tentando responder à força externa.
+
+Os indicadores de impulso ficaram escuros.
+
+— Não façam movimentos hostis — ordenou a voz do comunicador. — Suas embarcações serão conduzidas a uma instalação de inspeção e custódia.
+
+Olhei pra frente.
+
+Uma nave maior aguardava perto de uma estrutura que parecia uma estação. As luzes marcavam as entradas dos hangares, e outras embarcações policiais circulavam ao redor.
+
+Não era a Fera Sideral.
+
+Era pior.
+
+A Fera pelo menos tinha desistido de nos pegar.
+
+***
+
+A Princesa foi conduzida até uma baía de atracação do entreposto. Antes de entrar no hangar, recebemos instruções para liberar o acoplamento da Prosépina.
+
+— Não vamos separar as naves — falei.
+
+Hardman olhou pro painel. O sistema exibia uma solicitação de desligamento das conexões de transporte.
+
+— Se não liberarmos, eles farão a separação por conta própria.
+
+A voz policial repetiu a instrução.
+
+Amanda foi até o comando auxiliar. Olhou pra mim, esperou algum tipo de resposta e, quando não falei nada, iniciou o procedimento.
+
+A Prosépina se afastou lentamente da Princesa. Dois veículos de serviço a conduziram para uma baía vizinha.
+
+Kord observou a separação.
+
+— O gerbe tá aqui com a gente, né?
+
+— Tá — respondeu Hardman.
+
+— Então ninguém fala nada daquela carga.
+
+— Eles irão inspecioná-la.
+
+— Eu sei, porra. Mas ninguém precisa explicar o que é.
+
+Amanda olhou pro corredor.
+
+— Primeiro precisamos tirar o Sargas daqui.
+
+O homem continuava na enfermaria. Vivian estava ao lado dele, segurando sua mão, quando fomos buscá-lo. O'reilly explicou que a polícia receberia os registros do ataque e que ele teria acesso a tratamento.
+
+Sargas olhou pra mim.
+
+— Vocês vão ficar presos?
+
+— Não.
+
+Hardman pigarreou.
+
+— Ainda não sabemos.
+
+— Não se preocupa — falei.
+
+O sujeito assentiu. Pediu que não esquecêssemos as gravações do cronógrafo.
+
+— O Hardman tem as cópias. A gente entrega pra eles.
+
+Ele agradeceu.
+
+Voltei à entrada da nave e encontrei Genrir examinando o próprio tapa-olho.
+
+— Tá funcionando? — perguntei.
+
+Apertou o botão. Uma luz vermelha apareceu.
+
+— Tá.
+
+— Pelo menos alguma coisa deu certo.
+
+Ele soltou uma risada curta.
+
+Amanda passou por nós.
+
+— Desliga isso antes que resolvam confiscar o tapa-olho.
+
+Genrir guardou o botão sob a aba da roupa e obedeceu.
+
+Quando o hangar foi pressurizado, a Sombra ordenou que abríssemos a escotilha e saíssemos sem armas. Hardman recolheu os registros da missão num dispositivo de armazenamento, mas o agente do outro lado exigiu que o entregasse antes de pisar na plataforma.
+
+O engenheiro obedeceu.
+
+Eu fui o primeiro a descer.
+
+Havia uma fileira de oficiais junto à Princesa. Os trajes escuros tinham faixas azuis e visores avermelhados. Alguns seguravam armas. Outros carregavam equipamentos de inspeção.
+
+Dois deles aproximaram-se da escotilha para receber Sargas. O'reilly informou que ele precisava de atendimento. Vivian fez sinais pro Hardman, que explicou a lesão e os cuidados que já tinham sido realizados.
+
+Os oficiais levaram o homem numa maca.
+
+— Os demais, permaneçam onde estão.
+
+Um sujeito aproximou um leitor do meu braço de metal.
+
+— Cuidado com essa mão — falei. — É a minha favorita.
+
+Ele não respondeu.
+
+— A outra também é boa.
+
+Hardman fechou os olhos.
+
+O aparelho piscou. O oficial fez uma anotação.
+
+Ao fundo do hangar, uma mulher vinha na nossa direção, acompanhada por dois agentes. Tinha os cabelos brancos presos junto à cabeça, a pele morena e um uniforme cinza-claro que se distinguia das armaduras dos outros oficiais. Segurava um tubo escuro entre os dedos.
+
+Levou o objeto aos lábios. A ponta brilhou, e pequenas partículas púrpuras se dissiparam quando ela expirou.
+
+Parou diante de nós.
+
+O olhar passou por Amanda, Genrir, Kord, Buni, Vivian e Hardman. Então se deteve em mim.
+
+— Quem estava no comando da Princesa?
+
+Ergui a mão.
+
+— Eu.
+
+Ela consultou o painel de um dos oficiais.
+
+— E quem efetuou o disparo contra a nossa unidade?
+
+— Também fui eu.
+
+— A unidade era não tripulada. Não houve mortes.
+
+Hardman soltou o ar.
+
+— Ótimo — falei. — Então podemos ir?
+
+A mulher guardou o tubo no bolso.
+
+— Não.
+
+Olhou pro oficial ao lado.
+
+— Quero as duas embarcações inspecionadas e os registros do ataque ao transporte comercial preservados.
+
+Kord começou a protestar. Amanda puxou-o pelo braço.
+
+A mulher tornou a olhar pra mim.
+
+— O senhor terá bastante tempo para explicar suas decisões.
+
+Fez um sinal pros guardas.
+
+— Levem todos para as celas de gravidade.
