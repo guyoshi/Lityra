@@ -1,8 +1,4 @@
-O veículo da Luna era lindo.
-
-Tinha duas portas, uma frente comprida, preta, e quatro emissores de campo alojados embaixo de umas saliências na carroceria. Uma faixa azul acompanhava a lateral até a parte de trás, onde as luzes de sinalização formavam dois quadrados vermelhos. O interior tinha bancos de couro claro, um painel inclinado cheio de mostradores e um sistema de som que dava pra ouvir do outro lado da plataforma.
-
-Ela chegou buzinando.
+Luna chegou buzinando num carro lindo. Tinha duas portas, uma frente comprida, preta, e quatro emissores de campo alojados embaixo de umas saliências na carroceria. Uma faixa azul acompanhava a lateral até a parte de trás, onde as luzes de sinalização formavam dois quadrados vermelhos. O interior tinha bancos de couro claro, um painel inclinado cheio de mostradores e um sistema de som que dava pra ouvir do outro lado da plataforma.
 
 — Entra, querido!
 
@@ -16,9 +12,9 @@ Abri a porta do motorista.
 
 — Seus amigos me contaram.
 
-Dei a volta no veículo e entrei.
+Dei a volta e entrei pelo lado do passageiro.
 
-Luna tava com os cabelos presos atrás da cabeça. Tinha tirado a jaqueta e deixado sobre o banco de trás. Quando me viu examinando o painel, afastou minha mão de um dos controles.
+Luna tava com os cabelos presos atrás da cabeça. Tinha deixado a jaqueta sobre o banco de trás. Quando me viu examinando o painel, afastou minha mão de um dos controles.
 
 — Não mexe.
 
@@ -36,9 +32,7 @@ Coloquei o cinto.
 
 Ela puxou o veículo pra cima. Os outros carros que circulavam pelo porto pareciam parados quando passamos por eles. Luna inclinou a frente do veículo, entrou numa das faixas de trânsito e aumentou a intensidade do som.
 
-Gostei dela um pouco mais naquele instante.
-
-Tava tocando uma música com um grave bastante pesado. Por cima das batidas, uma voz repetia as mesmas palavras, cada vez mais distorcida. Uma sequência de luzes corria pelo painel, acompanhando o som.
+Gostei dela um pouco mais naquele instante. Tava tocando uma música com um grave bastante pesado. Por cima das batidas, uma voz repetia as mesmas palavras, cada vez mais distorcida. Uma sequência de luzes corria pelo painel, acompanhando o som.
 
 — Que música é essa?
 
@@ -66,7 +60,7 @@ Ela apontou pro céu.
 
 — É o que estamos fazendo.
 
-Luna saiu da faixa principal e entrou numa passagem que atravessava o interior de uma torre. Havia veículos estacionados dos dois lados, com os campos desligados, e uma mulher de uniforme indicava os lugares vagos.
+Luna deixou a faixa principal por uma passagem que atravessava o interior de uma torre. Havia veículos estacionados dos dois lados, com os campos desligados, e uma mulher de uniforme indicava os lugares vagos.
 
 — Chegamos?
 
@@ -82,7 +76,7 @@ Ela estacionou mesmo assim.
 
 Tiramos os cintos. Luna pegou a jaqueta.
 
-— Deixa eu falar com ele, tá?
+— Deixa que eu falo com ele, tá?
 
 — Por quê?
 
@@ -102,7 +96,7 @@ Tinha o cabelo grisalho cortado rente à cabeça, um bigode fino e uma barriga b
 
 Luna colocou algumas fichas sobre a mesa.
 
-Daven contou uma por uma.
+Daven contou as fichas uma por uma.
 
 — Tá faltando.
 
@@ -112,9 +106,7 @@ Daven contou uma por uma.
 
 — E a imagem foi paga.
 
-O sujeito guardou as fichas.
-
-Olhou pra mim.
+O sujeito guardou as fichas e olhou pra mim.
 
 — Já trabalhou em transporte?
 
@@ -132,7 +124,7 @@ Daven colocou um painel entre nós. Havia uma imagem de uma nave comercial, bast
 
 — Vi o recipiente. O filho da puta nem deixou o pessoal da carga tocar nele. Mandou trazer tudo que precisava na porta do alojamento e foi ele mesmo buscar.
 
-— E como sabe o que tinha no recipiente?
+— E como sabe que o Astrolábio tava dentro?
 
 Daven deslizou o dedo pelo painel. Apareceu uma cópia da relação de equipamentos declarados no embarque.
 
@@ -174,11 +166,11 @@ Daven pegou a primeira e olhou pra segunda.
 
 — Só não me procurem se decidirem fazer outra coisa com essa informação.
 
-Pegou a segunda também.
+Guardou também a segunda ficha.
 
 ***
 
-Comprei duas bebidas numa máquina perto da saída. Luna verificava os dados que tinha recebido, andando devagar pelo corredor.
+Comprei duas bebidas numa máquina perto da saída. Luna andava devagar pelo corredor, de olho nos dados que tinha recebido.
 
 — Tá satisfeita?
 
@@ -202,13 +194,7 @@ Entreguei-lhe uma das bebidas.
 
 Na plataforma de estacionamento, vi uma mulher tentando colocar uma caixa enorme no banco traseiro de um carro. O motorista estava do outro lado, pedindo que ela empurrasse com mais força. Enquanto Luna destrancava o veículo, a caixa escapou das mãos da mulher e se abriu.
 
-Uma porrada de bolas de tecido de várias cores espalhou-se pelo chão.
-
-Abaixei-me pra pegar uma que rolou na minha direção.
-
-Foi quando vi o sujeito.
-
-Tava do outro lado da plataforma, entre dois veículos. Vestia uma roupa escura. Uma das partes da proteção do rosto era de uma cor diferente das demais, como se tivesse sido substituída.
+Uma porrada de bolas de tecido de várias cores se espalhou pelo chão. Me abaixei pra pegar uma que rolou na minha direção e vi um sujeito do outro lado da plataforma, entre dois veículos. Vestia roupa escura e uma das peças da proteção do rosto tinha uma cor diferente das demais.
 
 Reconheci o filho da puta.
 
@@ -236,7 +222,7 @@ O negócio se partiu e o líquido escorreu pela proteção do rosto. O sujeito e
 
 — VAI!
 
-Luna acelerou. O androide continuou segurando a porta e foi arrastado por alguns metros. Tentei puxá-la, mas o desgraçado tinha muito mais força do que eu.
+Luna acelerou. O androide continuou agarrado à porta por alguns metros. Tentei puxá-la, mas o desgraçado tinha muito mais força do que eu.
 
 — Quem é esse? — gritou Luna.
 
@@ -248,9 +234,7 @@ O androide soltou a porta.
 
 Luna saiu da plataforma com a lateral do carro completamente aberta.
 
-Olhei pra trás.
-
-O sujeito tava de pé.
+Olhei pra trás. O sujeito ainda tava de pé.
 
 — Puta merda.
 
@@ -284,11 +268,9 @@ A voz repetiu o aviso.
 
 ***
 
-Achamos que havíamos perdido o sujeito.
+Achei que tínhamos perdido o sujeito, até um carro preto aparecer por baixo da faixa de trânsito e subir atrás de nós.
 
-Até um carro preto aparecer por baixo da faixa de trânsito e subir atrás de nós.
-
-O motorista do veículo que vinha ao nosso lado buzinou. O carro preto atravessou a faixa tão perto dele que um dos emissores de campo oscilou. As duas embarcações quase se tocaram.
+O motorista do veículo que vinha ao nosso lado buzinou. O carro preto atravessou a faixa tão perto dele que um dos emissores de campo oscilou. Os dois carros quase se tocaram.
 
 Vi o rosto do motorista através do vidro.
 
@@ -304,9 +286,7 @@ Luna olhou pelo espelho.
 
 Ela entrou numa faixa superior. A cidade tava bem mais bonita daquele lado. As luzes de sinalização eram azuis, os prédios tinham faixas roxas ao longo das estruturas e havia veículos circulando em todas as direções por corredores de alturas diferentes. A estrela já tinha desaparecido atrás das montanhas e o céu adquirira uma cor escura, com o enorme planeta amarelado acima de nós.
 
-Luna fez uma curva apertada em torno de uma torre.
-
-O sujeito fez a mesma curva.
+Luna fez uma curva apertada em torno de uma torre, mas o sujeito continuou atrás de nós.
 
 — Ele pilota bem — falei.
 
@@ -322,7 +302,7 @@ Luna acelerou até que o veículo da frente praticamente preenchesse nosso campo
 
 Ela desceu.
 
-Passamos por uma avenida onde as lojas projetavam figuras luminosas por cima do trânsito. A imagem de uma mulher gigantesca atravessou o capô. Por um segundo não vi nada além de uma porrada de pernas cor-de-rosa.
+Passamos por uma avenida onde as lojas projetavam figuras luminosas por cima do trânsito. A imagem de uma mulher gigantesca atravessou o capô. Por um instante só vi uma porrada de pernas cor-de-rosa.
 
 Luna riu.
 
@@ -344,17 +324,13 @@ Luna mudou de altura. O outro carro subiu junto e bateu na parte traseira do nos
 
 O veículo inclinou-se de lado.
 
-— Consegue manter?
+— Consegue manter o carro reto?
 
-— Consigo.
+— Se você parar de me fazer pergunta, consigo!
 
 O androide aproximou-se outra vez. Luna tentou afastar a traseira, mas a resposta do campo demorou. O sujeito encostou na lateral esquerda, empurrando o veículo na direção de uma das estruturas da avenida.
 
-Ela virou o controle.
-
-O carro subiu de repente.
-
-O outro permaneceu abaixo.
+Ela virou o controle e nosso carro subiu de repente. O outro ficou abaixo.
 
 Luna soltou o controle por um instante e apertou dois botões no painel. Vi os indicadores de campo se reorganizarem. O veículo voltou a responder, embora continuasse puxando um pouco pra direita.
 
@@ -374,13 +350,13 @@ Ela olhou pra mim.
 
 Luna desviou pra uma plataforma de manutenção que ficava atrás de uma torre. O veículo preto passou pela entrada e teve que dar a volta. Encostamos os apoios do carro no piso por alguns ectons.
 
-Tirei o cinto e passei por cima do console. Ela saiu do assento do motorista e se jogou no outro banco.
+Soltamos os cintos. Passei por cima do console enquanto Luna se espremia no espaço entre os bancos pra chegar ao assento do passageiro.
 
 — Caralho, cuidado com o braço!
 
 — Tô bem.
 
-Luna alcançou a trava da porta que restava e abriu o próprio cinto, passando-o pelo meu lado até conseguir se prender.
+Luna se prendeu ao cinto do passageiro, e coloquei o meu.
 
 — O emissor de trás não responde direito quando inclina muito. Se você for fazer merda, faz devagar.
 
@@ -388,13 +364,9 @@ Luna alcançou a trava da porta que restava e abriu o próprio cinto, passando-o
 
 — Confio tanto que vou ficar com a arma na mão.
 
-Apertei o controle.
+Apertei o controle e o carro subiu. Era uma maravilha. Mesmo com um dos emissores danificado, a resposta dos outros três era tão boa que consegui virar o veículo quase no mesmo lugar. Saímos pela outra extremidade da plataforma e entramos num corredor que dava acesso a uma das avenidas de carga.
 
-O carro subiu.
-
-Era uma maravilha. Mesmo com um dos emissores danificado, a resposta dos outros três era tão boa que consegui virar o veículo quase no mesmo lugar. Saímos pela outra extremidade da plataforma e entramos num corredor que dava acesso a uma das avenidas de carga.
-
-O androide apareceu.
+Vi o carro preto reaparecer.
 
 — Lá vem teu namorado — disse Luna.
 
@@ -410,9 +382,7 @@ O carro preto seguiu.
 
 — Ótimo.
 
-Ergui a frente.
-
-Passamos por cima de uma fila de veículos e subimos em direção às coberturas das torres. O vento ficou mais forte. Luna guardou a arma e começou a examinar os indicadores do campo.
+Ergui a frente e passei por cima de uma fila de veículos em direção às coberturas das torres. O vento ficou mais forte. Luna guardou a arma e começou a examinar os indicadores do campo.
 
 — Não sobe mais com esse emissor.
 
@@ -436,19 +406,15 @@ Luna pegou a pistola.
 
 Atirou na mão dele. O impacto fez um buraco na lataria, mas o sujeito continuou segurando. O campo traseiro oscilou e o carro caiu alguns metros.
 
-Luna foi jogada na direção da abertura.
-
-O cinto segurou seu quadril. Parte do corpo dela ficou pra fora do veículo.
+Luna foi jogada na direção da abertura. O cinto segurou seu quadril, mas parte do corpo dela ficou pra fora do carro.
 
 — LUNA!
 
-Ela tentou se agarrar ao painel. O androide estendeu a outra mão na minha direção.
+Ela tentou se agarrar ao painel enquanto o androide estendia a outra mão na minha direção.
 
 Eu podia tirar o carro da frente dele. Bastava virar de lado e acelerar. Mas Luna tava com um dos braços pra fora e o cinto tinha ficado torcido sob seu corpo.
 
-Soltei o controle com a mão esquerda e agarrei a parte de trás da jaqueta dela.
-
-O veículo inclinou-se.
+Soltei o controle com a mão esquerda pra agarrar a parte de trás da jaqueta dela, e o carro se inclinou.
 
 Luna conseguiu se apoiar no console e puxar a perna de volta. O androide ainda tava tão perto que vi a luz se refletir nas partes expostas do rosto dele.
 
@@ -488,21 +454,19 @@ Fiz o que ela disse.
 
 Descemos entre as estruturas, atravessamos a passagem e entramos num estacionamento coberto. Virei à esquerda, depois à direita. Luna indicou outra saída, que dava pra uma via bem menos movimentada.
 
-Reduzi a velocidade.
-
-Nenhum carro preto.
+Reduzi a velocidade. Não vi mais o carro preto.
 
 Luna olhou pelo espaço onde antes havia uma porta.
 
 — Continua.
 
-Continuei.
+Segui pela via.
 
 ***
 
 Paramos numa plataforma de serviço de um prédio que tava sendo reformado. Havia bobinas, pedaços de revestimento e umas lonas enormes presas às estruturas.
 
-Luna desceu, examinou o carro e começou a xingar.
+Luna desceu pra examinar o estrago.
 
 — Puta que pariu.
 
@@ -518,7 +482,7 @@ Apontei pro lado esquerdo.
 
 O carro emitiu o aviso sobre a porta aberta.
 
-Ela se abaixou diante do emissor traseiro.
+Ela se agachou diante do emissor traseiro.
 
 — Que filho da puta.
 
@@ -540,7 +504,7 @@ Peguei o comunicador. Amanda atendeu.
 
 — O quê?
 
-Contei onde havíamos encontrado o sujeito, que estávamos inteiros e que ele não parecia ter nos seguido até ali. Amanda pediu que não retornássemos pela entrada principal. O'reilly, ao fundo, disse que ia avisar o pessoal de Luna.
+Contei onde havíamos encontrado o sujeito, que estávamos inteiros e que ele não parecia ter nos seguido até ali. Amanda pediu que não retornássemos pela entrada principal. O’reilly, ao fundo, disse que ia avisar o pessoal de Luna.
 
 — Não traz esse cara pra nave — disse Amanda.
 
@@ -552,7 +516,7 @@ Contei onde havíamos encontrado o sujeito, que estávamos inteiros e que ele n�
 
 Desliguei.
 
-Luna tinha se sentado sobre uma das bobinas. Tava examinando um corte pequeno perto do punho. Tirei um pano limpo do bolso e entreguei pra ela.
+Luna tava sentada sobre uma das bobinas, examinando um corte pequeno perto do punho. Tirei um pano limpo do bolso e entreguei pra ela.
 
 — Quer que eu faça um curativo?
 
@@ -560,7 +524,7 @@ Luna tinha se sentado sobre uma das bobinas. Tava examinando um corte pequeno pe
 
 Ela limpou a pele.
 
-Sentei-me ao lado dela.
+Sentei ao lado dela.
 
 — Gostou de me ver dirigindo?
 
@@ -582,7 +546,7 @@ Peguei a mão dela.
 
 — Obrigado.
 
-Ela olhou pra minha mão, depois pra mim.
+Ela olhou pra mão que eu segurava e sorriu.
 
 — Vai começar a me cobrar pela porta?
 
@@ -594,13 +558,13 @@ Ela olhou pra minha mão, depois pra mim.
 
 Ela riu.
 
-Ficamos sentados um pouco. Lá embaixo, as luzes dos veículos passavam entre as torres, algumas em faixas tão próximas que pareciam fazer parte da mesma linha luminosa. A cidade ocupava as duas encostas de uma enorme depressão no terreno. Nos lugares onde não havia construções, a pedra tinha uma cor quase branca.
+Ficamos sentados um pouco. Lá embaixo, as luzes dos veículos passavam entre as torres, em faixas tão próximas que mal dava pra distinguir uma da outra. A cidade ocupava as duas encostas de uma enorme depressão no terreno. Nos lugares onde não havia construções, a pedra tinha uma cor quase branca.
 
 Uma faixa verde apareceu no céu, bem acima do planeta amarelado. Foi se abrindo em duas partes, que mudaram de forma enquanto se estendiam de uma extremidade do horizonte à outra.
 
 — Dá pra ver isso todo turno? — perguntei.
 
-— Não. Depende da atividade da estrela. Tava bonito quando cheguei em Velas, mas não assim.
+— Não. Depende da atividade da estrela. Vi uma quando cheguei em Velas, mas era bem menor.
 
 Luna tirou um pequeno aparelho da jaqueta e ligou a música que ouvimos no carro. Dessa vez, o som tava baixo. Ela encostou a cabeça no meu ombro.
 
@@ -670,7 +634,7 @@ Peguei-a pela cintura e puxei-a pra cima de mim. Beijei-a com vontade, e a desgr
 
 — Tira essa merda.
 
-Ela levantou e saiu andando com ele. Fui atrás.
+Ela se levantou com meu chapéu na cabeça. Fui atrás.
 
 — Luna!
 
@@ -680,7 +644,7 @@ Ela levantou e saiu andando com ele. Fui atrás.
 
 — Então vem buscar.
 
-Corri até ela, que desviou por trás de uma das bobinas. Consegui agarrá-la pela cintura. Luna levantou o chapéu, mas não o suficiente pra impedir que eu o recuperasse.
+Corri atrás dela, que desviou por trás de uma das bobinas. Consegui agarrá-la pela cintura. Luna levantou o chapéu, mas não o suficiente pra impedir que eu o recuperasse.
 
 Coloquei-o na cabeça.
 
@@ -716,7 +680,7 @@ Luna desceu.
 
 Luna fechou os olhos.
 
-Hardman aproximou-se do emissor traseiro. Ajoelhou-se e examinou o revestimento enquanto Kurt segurava uma das lanternas.
+Hardman se ajoelhou junto ao emissor traseiro e examinou o revestimento enquanto Kurt segurava uma das lanternas.
 
 — Não recomendo outro voo nessas condições. Precisará de assistência pra levá-lo à oficina.
 
