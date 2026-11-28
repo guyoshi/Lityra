@@ -22,15 +22,15 @@ Aumentei o impulso.
 
 — Puta merda.
 
-Kord segurou o ombro dele antes que saísse.
+Kord segurou Genrir antes que saísse.
 
 — Escuta o que ele tá dizendo.
 
-Genrir olhou pra mão do sujeito.
+Genrir afastou a mão do careca do ombro machucado.
 
 — Tô indo, careca.
 
-O'reilly entrou na cabine. Trazia um pequeno painel com as informações do sobrevivente.
+O’reilly entrou na cabine com o painel que continha as informações do sobrevivente.
 
 — O Sargas tá perguntando o que aconteceu.
 
@@ -38,13 +38,9 @@ O'reilly entrou na cabine. Trazia um pequeno painel com as informações do sobr
 
 — Irmão, acho que ele vai perceber.
 
-A Fera continuava se aproximando. A ampliação do visor permitia distinguir as estruturas dos conveses e as velas que se estendiam dos mastros. As torres pareciam pequenas construções sobre o casco até que uma das subnaves passou junto a elas e me deu uma ideia do tamanho daquela porcaria.
+Kord deu mais uma olhada no visor e saiu pra ver como Sargas tava. A Fera continuava se aproximando. A ampliação do visor permitia distinguir as estruturas dos conveses e as velas que se estendiam dos mastros. As torres pareciam pequenas construções sobre o casco até que uma das subnaves passou junto a elas e me deu uma ideia do tamanho daquela porcaria.
 
-Na última vez em que tinha visto aquela embarcação por fora, acabara de escapar dela.
-
-Agora tinha uma nave muito melhor.
-
-Não significava que eu tava em condições de enfrentar o Tzough.
+Na última vez que vi aquela embarcação por fora, acabara de escapar dela. A Princesa era uma nave muito melhor que a que tínhamos naquela ocasião, mas ainda seria uma estupidez enfrentar o Tzough.
 
 Hardman verificou a rota de saída.
 
@@ -66,9 +62,9 @@ Kord se afastou do visor.
 
 — Você nunca aprende, não?
 
-Amanda olhou pra mim. Fiz sinal para que aceitasse a transmissão.
+Amanda olhou pra mim. Fiz sinal pra que aceitasse a transmissão.
 
-O rosto de um pirata apareceu na tela. Reconheci o sujeito antes mesmo de ouvir sua voz. Nosteratos. Tinha uma faixa escura sobre a testa e examinava nossos dados com bastante interesse.
+Reconheci o pirata assim que apareceu na tela. Nosteratos, com uma faixa escura sobre a testa, examinava nossos dados.
 
 — Identifique sua embarcação.
 
@@ -98,15 +94,9 @@ Quando a imagem voltou, Nosteratos havia sido substituído por uma figura que oc
 
 A lente vermelha brilhava sobre o olho direito. A barba cinza, presa em pequenas tranças, descia sobre o casaco ornamentado. O capitão Tzough segurava um copo de rum numa mão e apoiava a outra no cabo de uma arma que provavelmente não gostava de emprestar a ninguém.
 
-Reconheceu-me.
+O velho abriu um sorriso quando me viu.
 
-Abriu um sorriso.
-
-— Ora!
-
-Fiquei olhando pra ele.
-
-— Badrock?
+— Ora! Badrock?
 
 — O próprio.
 
@@ -120,7 +110,7 @@ O velho começou a rir.
 
 — Gostou?
 
-Tzough afastou-se da câmera. Vi uma parte de seus aposentos, os mapas sobre a mesa e algumas das coisas estranhas que guardava nas paredes.
+Tzough se afastou da câmera. Vi uma parte de seus aposentos, os mapas sobre a mesa e algumas das coisas estranhas que guardava nas paredes.
 
 — Muito elegante. Pequena, mas elegante. Quem é o capitão?
 
@@ -146,7 +136,7 @@ Tzough voltou a olhar pra câmera.
 
 — Espero que tenha aprendido a cuidar de sua tripulação. É desagradável descobrir que os próprios homens preferem partir sem você.
 
-Kord fechou a mão sobre o encosto da cadeira.
+Kord tinha voltado à cabine. Apertou o encosto da minha cadeira.
 
 — Desliga.
 
@@ -198,9 +188,9 @@ Uma das naves de Tzough mudou de posição imediatamente.
 
 ***
 
-Não demorou muito para descobrirmos que os piratas sabiam pilotar.
+Aqueles filhos da puta sabiam pilotar.
 
-A primeira embarcação tentou alcançar nossa lateral. A segunda manteve distância, esperando que eu desviasse da primeira. Genrir pediu autorização para disparar.
+A primeira embarcação tentou alcançar nossa lateral. A segunda manteve distância, esperando que eu desviasse da primeira. Genrir pediu autorização pra disparar.
 
 — Ainda não.
 
@@ -234,13 +224,13 @@ Vi o primeiro projétil sair da Princesa e passar longe da nave inimiga.
 
 — Tô ajustando!
 
-O segundo passou mais perto. O piloto inimigo recuou, dando-nos espaço para mudar de trajetória.
+O segundo passou mais perto. O piloto inimigo recuou e consegui mudar de trajetória.
 
 Amanda verificou a rota.
 
 — Temos mais duas à frente.
 
-— Eles tão tentando nos cercar — disse Hardman.
+— Estão tentando nos cercar — disse Hardman.
 
 — Eu sei o que estão tentando fazer!
 
@@ -248,9 +238,7 @@ Puxei a Princesa pra baixo em relação ao plano dos anéis. As outras naves aco
 
 O planeta começou a ocupar uma parte cada vez maior do visor. Tinha faixas amareladas, outras de um azul escuro e algumas regiões cobertas por nuvens. Os anéis atravessavam o céu em camadas de brilho diferente.
 
-De longe, pareciam uma superfície sobre a qual dava pra caminhar.
-
-De perto, eram feitos de pedaços de gelo e pedra em órbita. Algumas regiões continham partículas pequenas, outras tinham fragmentos capazes de abrir um buraco do tamanho da Princesa.
+De longe, pareciam uma superfície sobre a qual dava pra caminhar. De perto, dava pra distinguir os pedaços de gelo e pedra em órbita. Algumas regiões tinham partículas pequenas, outras, fragmentos capazes de arrebentar a Princesa.
 
 — Não entre na faixa mais densa — disse Hardman.
 
@@ -270,9 +258,9 @@ Ajustei a rota.
 
 O planeta se estendia pra esquerda, e a luz da estrela atingia os fragmentos de gelo. Alguns pareciam pequenas lâmpadas. Outros só apareciam quando refletiam a luz num ângulo diferente.
 
-Genrir continuava atirando. O'reilly, ao lado dele, transmitia as posições que Amanda indicava.
+Genrir continuava atirando. O’reilly, ao lado dele, transmitia as posições que Amanda indicava.
 
-— O da esquerda tá mudando de direção — disse O'reilly.
+— O da esquerda tá mudando de direção — disse O’reilly.
 
 — Eu vi!
 
@@ -280,11 +268,11 @@ Genrir continuava atirando. O'reilly, ao lado dele, transmitia as posições que
 
 — Quer assumir os controles também?
 
-— Por isso mesmo tô ajudando.
+— Tô tentando evitar que sobre alguma coisa pra você desviar, irmão.
 
-— Dá um desconto, O'reilly — falei. — O Genrir já tem que fazer o trabalho de dois olhos com um só.
+— Dá um desconto, O’reilly — falei. — O Genrir já tem que fazer o trabalho de dois olhos com um só.
 
-Ouvi O'reilly soltar uma risada.
+Ouvi O’reilly soltar uma risada.
 
 — Continua falando, Badrock. Na próxima eu te arranco o outro braço.
 
@@ -300,7 +288,7 @@ A nave inimiga avançou por cima da nossa. Reduzi o impulso, deixei que passasse
 
 Hardman se virou.
 
-— Não atinjam os fragmentos maiores. Não precisamos de mais detritos nesta trajetória.
+— Cuidado com os fragmentos maiores. Se os atingirem, teremos ainda mais detritos pela frente.
 
 — Ouviu, Genrir?
 
@@ -318,11 +306,7 @@ Hardman olhou pro teto.
 
 — Isso não o torna um bom disparo.
 
-O terceiro pirata apareceu por baixo da faixa de gelo. Tive de corrigir a inclinação e acionar os propulsores laterais. Um aviso surgiu no painel, seguido de outro.
-
-A nave tremeu.
-
-O comunicador interno chiou.
+O terceiro pirata apareceu por baixo da faixa de gelo. Tive de corrigir a inclinação e acionar os propulsores laterais. Dois avisos surgiram no painel e a nave tremeu. Ouvi o comunicador interno chiar.
 
 — O que aconteceu? — perguntou Buni.
 
@@ -350,11 +334,7 @@ O planeta desapareceu atrás de uma faixa mais brilhante de fragmentos. Reduzi a
 
 As naves de Tzough ficaram espalhadas em torno de nós.
 
-Por um momento, achei que tínhamos conseguido.
-
-Então Amanda apontou pra leitura maior no mapa.
-
-A Fera Sideral tava contornando o anel por fora.
+Achei que tínhamos conseguido até Amanda apontar pra leitura maior no mapa. A Fera Sideral tava contornando o anel por fora.
 
 — Como é que aquele troço anda tão depressa?
 
@@ -400,13 +380,7 @@ Hardman verificou o espaço disponível.
 
 Olhei pra posição da Fera. Tzough esperava que eu seguisse a curva em direção à região mais limpa. Era o que qualquer pessoa que quisesse continuar com a nave inteira faria.
 
-— Certo. Vamos fazer isso.
-
-Amanda esperou.
-
-— Isso o quê?
-
-— Sair pelo lado oposto.
+— Certo. Vamos sair pelo lado oposto.
 
 Girei a Princesa e reduzi a velocidade. Uma das naves perseguidoras passou perto demais. O piloto tentou corrigir o movimento, mas já tinha avançado pra posição em que esperava me encontrar.
 
@@ -414,9 +388,7 @@ Girei a Princesa e reduzi a velocidade. Uma das naves perseguidoras passou perto
 
 O disparo atingiu o escudo da embarcação. O piloto recuou.
 
-Acionei os propulsores laterais. A Princesa começou a se afastar do plano do anel.
-
-Vi a faixa brilhante descer no visor.
+Acionei os propulsores laterais e vi a faixa brilhante descer no visor à medida que a Princesa se afastava do plano do anel.
 
 — Mais acima — disse Amanda. — Isso.
 
@@ -430,7 +402,7 @@ Hardman soltou um som que não consegui identificar.
 
 Bastava sair daquela região pra recuperar uma trajetória decente.
 
-Genrir atirou novamente. O'reilly anunciou que uma das naves havia se afastado. A outra continuava vindo pela nossa direita.
+Genrir atirou novamente. O’reilly anunciou que uma das naves havia se afastado. A outra continuava vindo pela nossa direita.
 
 Aumentei o impulso.
 
@@ -450,7 +422,7 @@ Hardman conferiu a rota.
 
 A leitura da Fera mudou. Tzough havia corrigido a rota também, mas a distância entre nós aumentava.
 
-Foi então que Amanda encontrou os sinais do outro lado do planeta.
+Amanda encontrou outros sinais do outro lado do planeta.
 
 — Hardman. Olha isso.
 
@@ -468,7 +440,7 @@ Kord leu a identificação no painel.
 
 ***
 
-Se existia uma coisa capaz de fazer os piratas desistirem de nos perseguir, era a possibilidade de perderem algumas naves por causa de uma inspeção.
+Pelo jeito, nem o Tzough tava disposto a perder algumas naves por causa de uma inspeção.
 
 A Fera não se aproximou da rota.
 
@@ -478,7 +450,7 @@ Genrir bateu no painel.
 
 — Aê, CARALHO!
 
-O'reilly pediu que o sujeito parasse de comemorar antes da hora.
+O’reilly pediu que o sujeito parasse de comemorar antes da hora.
 
 Eu olhei pra leitura da Fera. Estava se afastando.
 
@@ -536,7 +508,7 @@ A resposta veio logo depois.
 
 — Confirmamos sua mensagem. Reduzam a velocidade para inspeção. Mantenham os sistemas de armamento desativados.
 
-O'reilly apareceu na entrada da cabine.
+O’reilly apareceu na entrada da cabine.
 
 — Boa. Deixa eles receberem o homem, a gente esclarece o que aconteceu e segue viagem.
 
@@ -572,7 +544,7 @@ A embarcação da Sombra se aproximava. Uma segunda nave surgiu perto do farol, 
 
 — A Prosépina não tem registro civil — disse Amanda. — Vão querer saber de onde tiramos.
 
-O'reilly levantou as mãos.
+O’reilly levantou as mãos.
 
 — Um problema de cada vez. Eles ainda não prenderam ninguém.
 
@@ -602,13 +574,13 @@ Amanda segurou meu braço.
 
 — Jasmey, escuta.
 
-Soltei a mão dela.
+Afastei a mão dela do meu braço.
 
 — Se a gente ficar aqui, esses caras vão descobrir tudo que tem nos nossos compartimentos. Não atravessamos aquela merda de estrela pra entregar a fortuna pra um sujeito de uniforme.
 
 — Não atravessamos a estrela — corrigiu Hardman. — E não sabemos se pretendem apreender alguma coisa.
 
-— Badrock — chamou O'reilly. — Para a nave.
+— Badrock — chamou O’reilly. — Para a nave.
 
 Olhei pra ele.
 
@@ -680,7 +652,7 @@ A embarcação menor aproximou-se da nossa lateral. Tinha uma estrutura estreita
 
 — Atira no emissor — falei.
 
-O'reilly segurou o braço de Genrir.
+O’reilly segurou o braço de Genrir.
 
 — Não.
 
@@ -692,9 +664,7 @@ Amanda virou-se pra mim.
 
 O aviso de contenção soou novamente.
 
-Eu tinha diante de mim os controles de voo e, junto ao painel principal, o comando do armamento que podia assumir em caso de necessidade.
-
-Hardman percebeu o que eu tava fazendo.
+Tirei uma das mãos dos controles de voo e alcancei o comando de armamento do painel principal. Hardman percebeu o que eu tava fazendo.
 
 — Jasmey!
 
@@ -702,13 +672,11 @@ Disparei.
 
 Um clarão apareceu no casco da nave da Sombra. O emissor apagou, e a embarcação começou a se afastar da nossa trajetória, girando devagar.
 
-Por um instante, a Princesa recuperou a potência.
+A Princesa recuperou a potência por um instante.
 
 — Pronto!
 
-Ninguém comemorou.
-
-Nem o Genrir.
+Nem o Genrir comemorou.
 
 Hardman ficou olhando pro visor.
 
@@ -720,7 +688,7 @@ Hardman ficou olhando pro visor.
 
 Amanda soltou um palavrão.
 
-O'reilly largou o braço de Genrir.
+O’reilly largou o braço de Genrir.
 
 — Irmão, você não devia ter feito isso.
 
@@ -762,9 +730,7 @@ Hardman verificou os instrumentos.
 
 A Princesa sofreu outro pulso. As luzes da cabine oscilaram. Perdi a resposta do controle de impulso.
 
-Tentei novamente.
-
-Nada.
+Tentei de novo, sem resposta.
 
 — Hardman!
 
@@ -776,7 +742,7 @@ O engenheiro abriu o painel de diagnóstico.
 
 — Se continuar forçando, vai danificar a Princesa e a Prosépina!
 
-Kord entrou na cabine.
+Kord se aproximou da minha cadeira.
 
 — O que você fez?
 
@@ -806,11 +772,7 @@ Olhei pra frente.
 
 Uma nave maior aguardava perto de uma estrutura que parecia uma estação. As luzes marcavam as entradas dos hangares, e outras embarcações policiais circulavam ao redor.
 
-Não era a Fera Sideral.
-
-Era pior.
-
-A Fera pelo menos tinha desistido de nos pegar.
+Puta merda. A Fera pelo menos tinha desistido de nos pegar.
 
 ***
 
@@ -844,7 +806,7 @@ Amanda olhou pro corredor.
 
 — Primeiro precisamos tirar o Sargas daqui.
 
-O homem continuava na enfermaria. Vivian estava ao lado dele, segurando sua mão, quando fomos buscá-lo. O'reilly explicou que a polícia receberia os registros do ataque e que ele teria acesso a tratamento.
+O homem continuava na enfermaria. Vivian estava ao lado dele, segurando sua mão, quando fomos buscá-lo. O’reilly explicou que a polícia receberia os registros do ataque e que ele teria acesso a tratamento.
 
 Sargas olhou pra mim.
 
@@ -880,17 +842,13 @@ Amanda passou por nós.
 
 — Desliga isso antes que resolvam confiscar o tapa-olho.
 
-Genrir guardou o botão sob a aba da roupa e obedeceu.
+Genrir apagou a luz e escondeu o botão sob a aba da roupa.
 
-Quando o hangar foi pressurizado, a Sombra ordenou que abríssemos a escotilha e saíssemos sem armas. Hardman recolheu os registros da missão num dispositivo de armazenamento, mas o agente do outro lado exigiu que o entregasse antes de pisar na plataforma.
-
-O engenheiro obedeceu.
-
-Eu fui o primeiro a descer.
+Quando o hangar foi pressurizado, a Sombra ordenou que abríssemos a escotilha e saíssemos sem armas. Hardman recolheu os registros da missão num dispositivo de armazenamento. O agente do outro lado exigiu que o engenheiro o entregasse antes de pisar na plataforma. Depois que Hardman entregou o dispositivo, fui o primeiro a descer.
 
 Havia uma fileira de oficiais junto à Princesa. Os trajes escuros tinham faixas azuis e visores avermelhados. Alguns seguravam armas. Outros carregavam equipamentos de inspeção.
 
-Dois deles aproximaram-se da escotilha para receber Sargas. O'reilly informou que ele precisava de atendimento. Vivian fez sinais pro Hardman, que explicou a lesão e os cuidados que já tinham sido realizados.
+Dois deles aproximaram-se da escotilha para receber Sargas. O’reilly informou que ele precisava de atendimento. Vivian fez sinais pro Hardman, que explicou a lesão e os cuidados que já tinham sido realizados.
 
 Os oficiais levaram o homem numa maca.
 
@@ -914,7 +872,7 @@ Levou o objeto aos lábios. A ponta brilhou, e pequenas partículas púrpuras se
 
 Parou diante de nós.
 
-O olhar passou por Amanda, Genrir, Kord, Buni, Vivian e Hardman. Então se deteve em mim.
+Olhou pra Amanda, Genrir, Kord, Buni, Vivian, O’reilly e Hardman antes de parar em mim.
 
 — Quem estava no comando da Princesa?
 
