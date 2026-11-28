@@ -136,9 +136,9 @@ Luna bateu de leve no meu ombro.
 
 ***
 
-A nave de Luna se chamava Língua de Prata.
+A nave de Luna se chamava Supernova de Antares.
 
-Era um cargueiro de dimensões bastante modestas, embora fosse maior que a Prosépina. Tinha um casco central comprido, de cor cinza, e duas estruturas laterais que serviam de suporte a compartimentos de carga. A frente era pintada de branco. Perto da cabine, alguém tinha pintado uma boca aberta com uma língua prateada.
+Era um cargueiro de dimensões bastante modestas, embora fosse maior que a Prosépina. Tinha um casco central comprido, de cor cinza, e duas estruturas laterais que serviam de suporte a compartimentos de carga. A frente era pintada de branco. Perto da cabine, alguém tinha pintado uma estrela avermelhada se desfazendo numa explosão de riscos brancos e violetas.
 
 Genrir apontou pra figura assim que chegou ao hangar.
 
@@ -146,13 +146,13 @@ Genrir apontou pra figura assim que chegou ao hangar.
 
 — Eu — respondeu Grall.
 
-— Parece uma bunda.
+— Parece que a estrela tá levando um tiro.
 
 O sujeito começou a rir.
 
 Kurt nos mostrou o interior. O compartimento de carga tinha espaço suficiente pra acomodar a cápsula, desde que retirássemos uma das estruturas usadas pra transportar recipientes menores. Hardman e Tessel fizeram as medições, enquanto Buni ajudava a deslocar as caixas que ocupavam o caminho.
 
-Nixara ligou o projetor de bandeira da nave. Uma imagem apareceu acima do casco, visível através do painel do hangar. Era o desenho de uma língua comprida, prateada, sobre um fundo escuro.
+Nixara ligou o projetor de bandeira da nave. Uma imagem apareceu acima do casco, visível através do painel do hangar. Era a estrela vermelha no instante da explosão, com os raios violetas sobre um fundo escuro.
 
 — A identidade original não vai aparecer quando estivermos perto do transporte — disse ela.
 
@@ -198,7 +198,7 @@ Amanda empurrou uma caixa na direção de Genrir.
 
 Deixamos Velas em duas naves.
 
-A Língua de Prata faria a inspeção. A Prosépina aguardaria fora do corredor de trânsito, com Kurt no comando e Tessel acompanhando os sensores. Kord não tinha gostado muito de ficar longe de Vivian, mas a ruiva fez questão de participar da equipe que verificaria o equipamento. Hardman precisava de alguém que conhecesse suas ferramentas e pudesse ajudá-lo quando chegasse à cápsula.
+A Supernova de Antares faria a inspeção. A Prosépina aguardaria fora do corredor de trânsito, com Kurt no comando e Tessel acompanhando os sensores. Kord não tinha gostado muito de ficar longe de Vivian, mas a ruiva fez questão de participar da equipe que verificaria o equipamento. Hardman precisava de alguém que conhecesse suas ferramentas e pudesse ajudá-lo quando chegasse à cápsula.
 
 Amanda distribuiu os comunicadores.
 
@@ -724,7 +724,7 @@ Buni empurrou a plataforma e a cápsula finalmente atravessou a abertura.
 
 ***
 
-De volta à Língua de Prata, Hardman e Vivian começaram a fixar a cápsula nos pontos de carga. Nixara levou o painel de inspeção à cabine. Grall ajudou Kord a recolher a conexão externa.
+De volta à Supernova de Antares, Hardman e Vivian começaram a fixar a cápsula nos pontos de carga. Nixara levou o painel de inspeção à cabine. Grall ajudou Kord a recolher a conexão externa.
 
 Genrir entrou por último.
 
@@ -770,7 +770,7 @@ A mulher desligou.
 
 A Larex começou a se afastar. Kurt avisou que duas assinaturas de embarcações comerciais haviam surgido perto do corredor, mas nenhuma delas parecia estar vindo atrás de nós.
 
-Recolhi a bandeira emprestada. Nixara restaurou os registros originais da nave depois que nos afastamos do transporte. A Língua de Prata voltou a exibir a própria bandeira.
+Recolhi a bandeira emprestada. Nixara restaurou os registros originais da nave depois que nos afastamos do transporte. A Supernova de Antares voltou a exibir a própria bandeira.
 
 — Vamos sair daqui — disse Luna.
 
@@ -780,7 +780,7 @@ A Prosépina se aproximou pelo lado esquerdo. Kurt confirmou que tinha uma rota 
 
 Hardman não tava muito feliz quando fui ver nossa nova aquisição.
 
-A cápsula ocupava praticamente todo o centro do compartimento. O engenheiro estava sentado sobre uma caixa, com o painel apoiado no joelho. Vivian examinava um dos manipuladores. Tessel tinha voltado à Língua de Prata e andava em torno do equipamento, fazendo perguntas que Hardman ainda não tinha conseguido responder.
+A cápsula ocupava praticamente todo o centro do compartimento. O engenheiro estava sentado sobre uma caixa, com o painel apoiado no joelho. Vivian examinava um dos manipuladores. Tessel tinha voltado à Supernova de Antares e andava em torno do equipamento, fazendo perguntas que Hardman ainda não tinha conseguido responder.
 
 — E aí? — perguntei.
 

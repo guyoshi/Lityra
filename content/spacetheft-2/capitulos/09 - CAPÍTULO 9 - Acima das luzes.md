@@ -664,7 +664,7 @@ Ela sorriu.
 
 — Eu teria ficado.
 
-Puxei-a pra mais perto. Luna deixou que eu a beijasse. Quando nos afastamos, ela pegou o chapéu da minha cabeça e colocou na própria.
+Peguei-a pela cintura e puxei-a pra cima de mim. Beijei-a com vontade, e a desgraçada agarrou minha nuca e me beijou de volta com a mesma força. Quando nos afastamos, ela pegou o chapéu da minha cabeça e colocou na própria.
 
 — Ficou melhor em mim.
 
@@ -688,7 +688,7 @@ Coloquei-o na cabeça.
 
 — Insuportável.
 
-Ela me beijou de novo.
+Ela me puxou pela gola. Prendi-a junto ao meu peito e correspondi ao beijo.
 
 A música continuava tocando sobre a bobina.
 

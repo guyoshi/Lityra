@@ -10,7 +10,7 @@ A estrutura parecia um osso enorme, com um encaixe arredondado de cada lado. Hav
 
 O entreposto ficava no meio de um campo de destroços. Tinham aproveitado os pedaços maiores das embarcações para construir plataformas de embarque e alojamentos. Algumas partes ainda conservavam as cores das antigas frotas. Outras tinham sido pintadas de um amarelo tão forte que dava pra enxergar através da janela mesmo sem aumentar a imagem.
 
-A Língua de Prata seguia à nossa frente.
+A Supernova de Antares seguia à nossa frente.
 
 — Eles vendem as peças? — perguntou Genrir.
 

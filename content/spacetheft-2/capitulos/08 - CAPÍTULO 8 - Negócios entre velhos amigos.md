@@ -1108,7 +1108,7 @@ Ela me deu um tapa no peito.
 
 Ri.
 
-Luna encostou os lábios nos meus por um instante e se afastou antes que eu conseguisse segurá-la.
+Luna encostou os lábios nos meus. Segurei-a pela cintura e puxei-a contra mim. Ela agarrou minha camisa e correspondeu ao beijo, até se afastar rindo e me dar um tapinha no peito.
 
 — Te busco no porto, querido.
 

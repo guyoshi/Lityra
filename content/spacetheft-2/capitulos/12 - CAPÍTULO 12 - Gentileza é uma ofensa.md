@@ -44,7 +44,7 @@ Genrir se inclinou sobre meu assento.
 
 — Dá você.
 
-A Língua de Prata recebeu indicação de uma doca maior, onde seria possível descarregar a cápsula. Conduzi a Prosépina até o módulo ao lado. Assim que os mecanismos de acoplamento se fecharam, Genrir saiu do assento.
+A Supernova de Antares recebeu indicação de uma doca maior, onde seria possível descarregar a cápsula. Conduzi a Prosépina até o módulo ao lado. Assim que os mecanismos de acoplamento se fecharam, Genrir saiu do assento.
 
 — Bora pro cassino.
 
@@ -756,7 +756,7 @@ Quando voltaram, trouxeram comida pra todos. O'reilly precisava levar os registr
 
 ***
 
-Já era tarde quando Suri autorizou a transferência da cápsula de volta pra Língua de Prata.
+Já era tarde quando Suri autorizou a transferência da cápsula de volta pra Supernova de Antares.
 
 O teste do casco tinha sido concluído sem que encontrassem vazamentos nas condições especificadas pelo fabricante. Hardman ainda queria verificar os limites de operação antes de descermos a Valon. O manipulador direito voltava a responder, e Suri havia substituído o suporte e parte dos instrumentos que perdemos na abordagem.
 
@@ -788,7 +788,7 @@ O engenheiro ficou olhando pra ele.
 
 — Está bem.
 
-Kurt devolveu o painel e os dois levantaram. Quando Hardman passou por mim, perguntei se tinha aprendido alguma coisa sobre a pilotagem da Língua de Prata.
+Kurt devolveu o painel e os dois levantaram. Quando Hardman passou por mim, perguntei se tinha aprendido alguma coisa sobre a pilotagem da Supernova de Antares.
 
 — Aprendi que não precisa fazer barulho o tempo inteiro pra pilotar bem.
 
