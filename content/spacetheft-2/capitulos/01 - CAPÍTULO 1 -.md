@@ -1,10 +1,8 @@
 O primeiro homem a gritar o nome de Nastácia estava com o braço direito preso a uma tala.
 
-Taryn o reconheceu perto da entrada do Salão Central. Tinha trabalhado com ele na instalação dos emissores de campo, antes de a torre de Belzetar ser destruída. Naquela volta, fora necessário arrastá-lo para fora de uma passagem de manutenção. Agora o sujeito erguia o braço bom acima da cabeça e gritava pela capitã.
+Taryn o reconheceu perto da entrada do Salão Central. Tinham trabalhado juntos na instalação dos emissores de campo. Na volta em que Belzetar foi destruída, fora preciso arrastá-lo para fora de uma passagem de manutenção. Agora ele erguia o braço bom acima da cabeça, acompanhado pelos gritos de centenas de Dales.
 
-Atrás dele, centenas de Dales faziam o mesmo.
-
-A projeção da Lebargan ocupava a parte central do salão. Aos poucos, as seções que ainda apareciam em vermelho passaram para o verde. A proteção principal estava funcionando novamente. Os reservatórios haviam sido abastecidos, três corredores de ligação já podiam ser atravessados e os vigias voltariam aos seus postos naquela volta.
+A projeção da Lebargan ocupava a parte central do salão. As seções que ainda apareciam em vermelho foram passando para o verde. A proteção principal voltara a funcionar. Os reservatórios haviam sido abastecidos, três corredores de ligação já podiam ser atravessados e os vigias voltariam aos seus postos naquela volta.
 
 — Olha a diferença — disse um Dale ao lado de Taryn. — Com o Jelles, a gente passou quase quatro voltas sem água quente no dormitório.
 
@@ -14,7 +12,7 @@ A projeção da Lebargan ocupava a parte central do salão. Aos poucos, as seç�
 
 Taryn afastou-se para permitir que os dois enxergassem melhor.
 
-A imagem da mulher apareceu acima da representação da nave. Vestia branco. Os cabelos compridos, negros e brancos, estavam afastados do lado queimado de seu rosto. O olho direito permanecia imóvel, enquanto o esquerdo percorria os indicadores que alguém projetava diante dela.
+A imagem da capitã apareceu acima da nave. Vestia branco e mantinha os cabelos compridos, negros e brancos, afastados do lado queimado do rosto. O olho direito permanecia imóvel, enquanto o esquerdo percorria os indicadores que alguém projetava diante dela.
 
 — A origem leste voltará a receber energia integral a partir do próximo turno. Os Dales dispensados dos trabalhos de recuperação devem comparecer aos treinamentos. As missões externas serão retomadas conforme a disponibilidade das subnaves.
 
@@ -24,11 +22,11 @@ As conversas cessaram. Nastácia examinou uma última leitura.
 
 O salão inteiro explodiu em aplausos.
 
-Taryn não bateu palmas. Ficou observando a imagem até desaparecer, substituída pelo crânio que identificava a Lebargan.
+Taryn não bateu palmas. Observou a capitã até que o crânio da Lebargan ocupasse seu lugar.
 
 — Nem a capitã merece um aplauso teu?
 
-Era Elenko. Trazia uma bandeja do refeitório e duas garrafas encaixadas entre os dedos.
+Elenko trazia uma bandeja do refeitório e duas garrafas encaixadas entre os dedos.
 
 — Eu aplaudi quando terminaram de consertar os reservatórios. Tava com sede.
 
@@ -52,23 +50,19 @@ Elenko acompanhou o grupo com os olhos.
 
 — Eu achava que nunca mais ia conseguir dormir com tanto espaço no quarto.
 
-Taryn abriu a garrafa. O comentário a fez lembrar de sua primeira noite fora do confinamento. Tinha deixado a luz acesa e passado parte da volta andando pelos corredores, maravilhada com a quantidade de lugares que podia visitar.
+Taryn abriu a garrafa. Na primeira noite fora da ala, também deixara a luz do quarto acesa. Passara parte da volta andando pelos corredores só porque agora podia.
 
 — Você ainda pensa que é sortudo por ter saído de lá? — perguntou.
 
 — Claro.
 
-— E os que não saíram?
+— E as crianças que não saíram de lá?
 
 Elenko parou de mastigar.
 
-— Que tem eles?
+— Que tem elas?
 
-— Não eram crianças igual a gente?
-
-— Eram.
-
-— Então por que tiveram que morrer pra gente poder dormir num quarto?
+— Eram igual à gente. Por que tiveram que morrer pra gente poder dormir num quarto?
 
 O homem engoliu o que tinha na boca e olhou para a mesa ao lado.
 
@@ -92,13 +86,11 @@ Elenko abriu o visor do bracelete. Uma postagem mostrava uma montagem de Jasmey 
 
 O texto dizia que o grande libertador estava aceitando doações para comprar um braço novo.
 
-Havia dezenas de comentários. Alguns Dales perguntavam se o braço antigo havia ficado com o capitão Jelles. Outros discutiam qual seria a maneira mais engraçada de executar os traidores, caso algum deles aparecesse na Lebargan novamente.
+Nos comentários, alguns Dales perguntavam se o braço antigo havia ficado com o capitão Jelles. Outros discutiam qual seria a maneira mais engraçada de executar os traidores caso voltassem à Lebargan.
 
-Uma resposta destoava das demais.
+Entre dezenas de comentários, Taryn reconheceu um nome: Kole.
 
 “Ele pelo menos teve coragem de voltar.”
-
-Taryn reconheceu o nome de usuário. Kole.
 
 Alguém havia respondido com uma imagem de um bebê chorando.
 
@@ -156,11 +148,11 @@ Kole deslizou para fora.
 
 Taryn se agachou ao lado dele. A pintura das paredes estava sendo refeita e, mais adiante, uma equipe instalava novos suportes para as subnaves de reconhecimento. Um dos mecânicos assobiava enquanto trabalhava.
 
-— Quantos falaram contigo?
+— E alguém falou contigo sem ser pra te xingar?
 
-— Quase todos pra me mandar tomar no cu.
+— Quase todo mundo me mandou tomar no cu.
 
-— E os outros?
+— Quase?
 
 Kole examinou a passagem atrás dela.
 
@@ -174,7 +166,7 @@ Kole examinou a passagem atrás dela.
 
 — Nem pensar.
 
-— Não precisa falar de reunião nenhuma. Conversa primeiro. Descobre o que pensam.
+— Só conversa com eles, Kole. Nem precisa falar das reuniões.
 
 Kole pegou uma chave de ajuste e voltou para baixo do motor.
 
@@ -184,7 +176,7 @@ Kole pegou uma chave de ajuste e voltou para baixo do motor.
 
 O ruído da ferramenta cessou.
 
-Taryn não precisou explicar a pergunta. Kole havia liberado uma das saídas durante a fuga de Jasmey e dos companheiros. Não tinha feito aquilo por dinheiro. Nem sequer sabia se Badrock conseguiria alcançar a doca.
+Taryn não precisou explicar a pergunta. Kole havia liberado uma das saídas durante a fuga de Jasmey e dos companheiros. Não fizera aquilo por dinheiro e nem sabia se Badrock conseguiria alcançar a doca.
 
 — Se eu soubesse o que ia acontecer depois, talvez não tivesse aberto — respondeu ele.
 
@@ -214,7 +206,7 @@ Kole saiu novamente debaixo da nave. Tinha uma mancha de graxa no nariz.
 
 — Quero que a gente comece a conversar sem precisar olhar por cima do ombro.
 
-— Ótimo. Começa olhando ali.
+— Ótimo. Então dá uma olhada ali.
 
 Taryn seguiu a indicação. Dois guardas atravessavam a doca acompanhados de Vek. O antigo companheiro de Jasmey usava as insígnias do conselho. Parou junto aos responsáveis pelos reparos e ouviu o relatório de um deles. Não olhou na direção de Taryn.
 
@@ -248,7 +240,7 @@ Elara chegou antes de Mavren. Trouxe quatro pães e reclamou que havia precisado
 
 — Não. Combinamos pra próxima volta.
 
-Mavren entrou e fechou a porta.
+Mavren fechou a porta ao entrar.
 
 — Vocês precisam arranjar um lugar menos fedido.
 
@@ -268,9 +260,9 @@ Mavren se sentou.
 
 — Fazer o quê? Tomar a ponte? Desligar os motores? Vocês viram quantos Dales comemoraram hoje?
 
-Taryn tinha visto. Tinha atravessado o salão inteiro sem encontrar mais de dois rostos que não estivessem sorrindo.
+Taryn tinha atravessado o salão inteiro e mal encontrara alguém que não estivesse sorrindo.
 
-— Não vamos tomar a ponte com quatro pessoas.
+— Com quatro pessoas, nem chegaríamos à ponte.
 
 — Nem com quarenta.
 
@@ -280,7 +272,7 @@ Elara abriu um registro no visor.
 
 — Temos gente na doca, na manutenção dos campos e nas comunicações. Não são muitos. E metade dos que disseram que viriam desistiu quando soube que a capitã tinha começado a rever os registros.
 
-— Quanto ao outro assunto? — perguntou Mavren.
+— E os avisos que vocês queriam mandar pra fora? — perguntou Mavren.
 
 Kole projetou uma tabela com horários e códigos de transmissão.
 
@@ -340,13 +332,9 @@ Quando terminaram, Taryn foi a última a sair.
 
 ***
 
-Na volta seguinte, havia uma mensagem do homem das comunicações.
+Na volta seguinte, Taryn recebeu uma mensagem do homem das comunicações. Ele queria levar mais dois Dales.
 
-Ele queria levar mais dois Dales.
-
-Taryn leu o texto no dormitório e respondeu apenas com o horário. Não tinha conseguido reunir três pessoas novas de uma só vez desde que começara aquelas conversas. Vestiu o uniforme, prendeu a espada à cintura e desceu para o refeitório.
-
-Encontrou Elenko na fila.
+Taryn leu o texto no dormitório e respondeu apenas com o horário. Não tinha conseguido reunir três pessoas novas de uma só vez desde que começara aquelas conversas. Vestiu o uniforme, prendeu a espada à cintura e desceu para o refeitório, onde encontrou Elenko na fila.
 
 — Pensei no que você falou — disse ele.
 
@@ -376,19 +364,11 @@ Ela tomou o caminho da origem oeste. Passou por uma equipe que transportava plac
 
 Tudo parecia mais organizado do que antes da destruição de Belzetar. Até a sinalização dos corredores havia sido restaurada. A Lebargan estava se recuperando com uma velocidade que Taryn não imaginara possível.
 
-Por um momento, pensou em voltar para o refeitório.
-
-Podia continuar treinando, aceitar missões, beber com Elenko e esperar que a capitã fosse melhor do que Jelles. Era o que quase todos os outros estavam fazendo.
-
-Mas lembrou-se dos rostos dos companheiros que não tinham saído da ala.
-
-Continuou andando.
+Pensou em voltar para o refeitório. Podia continuar treinando, aceitar missões, beber com Elenko e esperar que a capitã fosse melhor do que Jelles, como quase todos estavam fazendo. Mas os rostos dos companheiros que não tinham saído da ala vieram à sua memória e ela continuou andando.
 
 A sala combinada ficava perto de um compartimento de armazenamento. O homem das comunicações não aparecera. Havia apenas uma caixa de ferramentas e uma cadeira dobrável junto à porta.
 
-Taryn consultou o bracelete.
-
-Uma nova mensagem.
+O bracelete de Taryn sinalizou uma nova mensagem.
 
 “Pode entrar. Eles chegaram.”
 
@@ -396,7 +376,7 @@ Ela empurrou a porta.
 
 Kole estava sentado no chão, com as mãos presas atrás das costas.
 
-Antes que Taryn alcançasse a espada, alguém a agarrou pelo braço e a pressionou contra a parede. Outro Dale fechou uma algema em seu pulso. A lâmina foi arrancada do cinturão.
+Antes que Taryn alcançasse a espada, alguém a agarrou pelo braço e a pressionou contra a parede. Outro Dale prendeu seus pulsos com algemas. A lâmina foi arrancada do cinturão.
 
 — Kole!
 
@@ -404,7 +384,7 @@ O mecânico ergueu a cabeça. Tinha um corte acima da sobrancelha.
 
 — Desculpa.
 
-Taryn tentou virar-se. O homem que a segurava era alto e usava uma proteção metálica sobre os ombros. Ela reconheceu as insígnias do Major.
+Taryn tentou virar-se e reconheceu as insígnias do Major na proteção metálica que cobria os ombros do homem.
 
 — Ainda vai querer fazer reunião? — perguntou ele.
 
@@ -428,7 +408,7 @@ Taryn parou.
 
 — Filho da puta.
 
-Elenko olhou para ela. Parecia mais ofendido do que envergonhado.
+Elenko franziu a testa ao olhar para ela.
 
 — Você queria fazer o quê? Arrastar a gente pra outra guerra?
 
@@ -628,11 +608,7 @@ Ela assentiu.
 
 — Eles pensam por conta própria.
 
-— Foi você quem organizou os encontros.
-
-— Fui.
-
-— Quem convidou os outros.
+— Foi você quem organizou os encontros e convidou os outros.
 
 — Fui.
 
@@ -640,9 +616,7 @@ Ela assentiu.
 
 — Continuarei.
 
-Nastácia aproximou-se.
-
-Taryn percebeu que a mulher era pouco mais alta que ela. Não havia pressa em seus movimentos. O lado queimado de seu rosto deixava à mostra parte dos dentes, mesmo quando mantinha a boca fechada.
+Nastácia aproximou-se sem pressa. Taryn percebeu que a mulher era pouco mais alta que ela. Alguns dentes apareciam no canto queimado da boca, mesmo quando a mantinha fechada.
 
 — Entregue a espada.
 
@@ -674,7 +648,7 @@ A capitã soltou Taryn e se levantou. Pegou a espada do chão e a entregou a Vek
 
 — Leve os outros para os alojamentos de detenção. Quero saber quem recebeu os registros.
 
-Kole se pôs de pé.
+Kole deu um passo na direção da capitã.
 
 — Capitã, foi ela que chamou a gente, mas ninguém foi obrigado! A culpa não é só dela!
 
@@ -736,8 +710,6 @@ Nastácia encarou-a por alguns instantes.
 
 A capitã fez um sinal.
 
-Taryn ouviu a lança antes de sentir o golpe. Caiu de joelhos, perdeu a força nas mãos e viu a ponta das botas brancas de Nastácia diante de si.
-
-A última coisa que conseguiu ouvir foi a voz da mulher, falando com o Magistrate.
+Taryn ouviu a lança antes de sentir o golpe. Caiu de joelhos, perdeu a força nas mãos e viu a ponta das botas brancas de Nastácia diante de si. A última coisa que ouviu foi a voz da capitã, falando com o Magistrate.
 
 — Informe os responsáveis pelo turno. O treinamento da origem oeste não será interrompido.
