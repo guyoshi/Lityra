@@ -130,7 +130,7 @@ Hardman parou pra ver uma das máquinas que desmontavam motores. Aproveitei pra 
 
 — Ninguém conhece esse.
 
-O vendedor ergueu um chapéu cor de vinho. Tinha umas abas que se abriam dos lados e um conjunto de pequenos LEDs perto da frente.
+O vendedor ergueu um chapéu cor de vinho. Tinha umas abas que se abriam dos lados e umas luzes minúsculas perto da frente.
 
 — Muda de cor, patrão. Sete combinações.
 
