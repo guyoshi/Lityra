@@ -138,7 +138,7 @@ Luna pretendia ficar na Supernova. Disse isso com a maior naturalidade enquanto 
 
 Grall deu uma gargalhada, que terminou numa tosse. Ainda sentia um pouco de dor quando ria daquele jeito desde a pancada que levou do androide. Nixara tirou da mão dele a caixa que o sujeito tinha começado a erguer e pediu que deixasse o trabalho pesado para os equipamentos de carga.
 
-Kurt tava sentado junto ao Hardman, verificando as condições de operação da cápsula. Havia duas unidades de energia, uma principal e outra de emergência, e o engenheiro tinha feito questão de separar os circuitos que liberavam o lastro. Se a propulsão parasse, ainda poderíamos reduzir o peso e subir. Tessel havia instalado o emissor acústico novo e uma sonda de exploração em um suporte externo. As outras duas, destinadas à comunicação com a superfície, seriam lançadas pela Supernova. Hardman também conferiu dois trajes de inspeção abissal que Narel havia incluído no equipamento. Eram rígidos junto ao tronco, com articulações protegidas por campos próprios, pequenas reservas de ar e lanternas presas aos capacetes. Tinham unidades independentes da cápsula. O engenheiro fez questão de me mostrar a câmara de saída, onde cabia um sujeito por vez, e perguntou se ainda lembrava como se prendia um cabo de segurança. Disse que tinha passado a vida inteira usando trajes de trabalho fora de naves. Ele pediu que demonstrasse mesmo assim.
+Kurt tava sentado junto ao Hardman, verificando as condições de operação da cápsula. Havia duas unidades de energia, uma principal e outra de emergência, e o engenheiro tinha feito questão de separar os circuitos que liberavam o lastro. Se a propulsão parasse, ainda poderíamos reduzir o peso e subir. Tessel havia instalado o emissor acústico novo e uma sonda de exploração em um suporte externo. As outras duas, destinadas à comunicação com a superfície, seriam lançadas pela Supernova. Hardman também conferiu dois trajes de inspeção abissal que Narel havia incluído no equipamento. Eram rígidos junto ao tronco, com articulações protegidas por campos próprios, pequenas reservas de ar e lanternas presas aos capacetes. Tinham unidades independentes da cápsula. O engenheiro fez questão de me mostrar a câmara de saída, onde cabia um sujeito por vez, com dois carretéis de segurança junto à escotilha, e perguntou se ainda lembrava como se prendia um cabo. Disse que tinha passado a vida inteira usando trajes de trabalho fora de naves. Ele pediu que demonstrasse mesmo assim.
 
 — E os campos gravitacionais? — perguntei. — Não dá pra tirar um pouco da pressão da água?
 
@@ -158,7 +158,7 @@ Kurt abriu a tabela de consumo.
 
 Kurt continuou olhando pro engenheiro.
 
-— Lias, se o aparelho tiver a um metro de vocês e der algum problema, deixa a porra do aparelho lá.
+— Lias, se o aparelho tiver a um passo de vocês e der algum problema, deixa a porra do aparelho lá.
 
 O engenheiro demorou um instante pra responder. Colocou a mão sobre a de Kurt, que ainda tava apoiada no painel.
 
@@ -182,7 +182,7 @@ A voz de Iara saiu do rádio antes que eu pudesse concordar.
 
 — Narel, temos formação convectiva a oeste. A última leitura tá muito diferente da anterior. Há uma janela de saída pro leste, mas recomendo que ninguém permaneça na água.
 
-Luna olhou pro painel. Hardman saiu da cápsula pra discutir a mudança das condições com Kurt. Quando voltou, explicou que ainda havia uma janela prevista para a aproximação ao ponto de lançamento, mas que não tentaríamos entrar na água se as condições piorassem antes da chegada. Se a janela fechasse, esperaríamos a tempestade passar nas naves. Tessel já tinha as duas sondas preparadas.
+Luna olhou pro painel. Hardman saiu da cápsula pra discutir a mudança das condições com Kurt. Quando voltou, explicou que ainda havia uma janela prevista para a aproximação ao ponto de lançamento, mas que não tentaríamos entrar na água se as condições piorassem antes da chegada. Se a janela fechasse, esperaríamos a tempestade passar nas naves. As duas sondas de comunicação já estavam preparadas na Supernova.
 
 ***
 
