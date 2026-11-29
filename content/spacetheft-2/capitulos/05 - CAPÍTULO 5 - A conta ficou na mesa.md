@@ -506,4 +506,4 @@ O careca abriu a outra porta. Não havia nada além de equipamentos, alguns reci
 
 — Jasmey... todo o gerbe estava na Princesa.
 
-Tinha saído daquele hotel com dinheiro suficiente pra comprar uma porrada de naves. Fiquei olhando pras caixas de suprimentos até o Kord fechar a porta.
+Quando saí daquele hotel, ainda tinha uma fortuna guardada na Princesa. Fiquei olhando pras caixas de suprimentos até o Kord fechar a porta.
