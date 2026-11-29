@@ -1,0 +1,501 @@
+O’reilly pediu que ligassem a imagem da almirante no painel de um dos postos do convés. Tive de tirar duas caixas de ferramentas de cima da bancada pra conseguir enxergar a mulher. Cyrus tinha um corte perto da orelha e falava com alguém que estava do outro lado da cabine.
+
+— Aqui é O’reilly. Consegue me ouvir, almirante?
+
+Ela voltou o rosto pro painel.
+
+— Onde está Badrock?
+
+— Do meu lado. O capitão Tzough morreu. Estamos tentando interromper os disparos da Fera.
+
+— Quem está no comando da embarcação?
+
+O barbudo olhou pra mim. Ergui os ombros.
+
+— No momento, almirante, tem uma porrada de gente comandando alguma coisa nessa nave — falei.
+
+A mulher não achou graça. O’reilly voltou a falar.
+
+— Temos trabalhadores que precisam de assistência médica. Alguns já estão indo ao encontro de suas embarcações. Gostaria que considerasse o pacto de salvamento.
+
+— Senhor O’reilly, ainda estamos recebendo disparos. Não vou permitir que minhas equipes atravessem aquela barreira nessas condições.
+
+— O engenheiro tá trabalhando pra resolver isso. Podemos liberar o acesso às docas inferiores assim que ele confirmar a segurança da passagem.
+
+Cyrus pediu que aguardássemos. Hardman chamou pelo comunicador. Tinha conseguido interromper a alimentação de mais dois canhões, mas o último ainda funcionava de maneira independente. O’reilly perguntou em que região ficava o controle local.
+
+Olhei na direção da torre mais próxima. Genrir já vinha correndo.
+
+— Os caras lá em cima não tão querendo sair! — gritou ele.
+
+— Diz que o velho morreu, porra!
+
+— Eu disse! O desgraçado quer que a gente prove.
+
+Olhei pro tricórnio na mão do Genrir. Pedi que me acompanhasse até a torre.
+
+O sujeito que ocupava o posto era um homem com uma porrada de anéis nos dedos. Tinha mais dois piratas com ele. Um deles apontou a arma quando nos viu subir a escada. Genrir mostrou o chapéu.
+
+— Tá vendo essa merda?
+
+O homem dos anéis olhou na direção da proa, onde alguns trabalhadores ainda se mantinham afastados de Obscuro.
+
+— E o capitão?
+
+— Se quiser conversar com ele, vai ter que esperar o bicho sair de cima.
+
+O homem deixou a mão sobre os controles. Olhei pro canhão.
+
+— Aquela mulher lá fora tem nave suficiente pra acabar com essa porra toda. Se tu atirar mais uma vez, provavelmente vai descobrir o que acontece quando ela perde a paciência.
+
+Um dos piratas guardou a arma. Disse que tinha uma subnave na doca e queria saber se conseguiria sair. Expliquei que O’reilly tava conversando com a polícia. O homem dos anéis afastou-se dos controles.
+
+Genrir foi até o painel e pediu que Hardman lhe dissesse quais eram os comandos que precisava desligar. Assim que o canhão parou de girar, o sujeito levantou o tricórnio acima da cabeça.
+
+— PRONTO, PORRA!
+
+A voz do engenheiro saiu do comunicador.
+
+— Armamento da proa inativo. Muito obrigado, Genrir.
+
+O desgraçado ficou todo feliz.
+
+Quando voltamos ao posto do convés, O’reilly já discutia com Cyrus a maneira como as equipes chegariam às docas. A almirante aceitou enviar os médicos primeiro, acompanhados por oficiais. Exigiu que mantivéssemos as armas longe da área de transferência.
+
+— Posso suspender os disparos enquanto houver colaboração — disse ela. — Isso não modifica a situação de nenhum dos senhores perante a Sombra.
+
+— Entendemos, almirante. Precisamos de um pouco de tempo pra organizar o pessoal.
+
+— E preciso da relação dos detidos, dos registros de carga e de acesso aos alojamentos.
+
+O’reilly chamou Hardman. O engenheiro confirmou que conseguia abrir as portas dos alojamentos. Não sabia se os piratas haviam destruído parte dos registros, mas os trabalhadores responsáveis pelo transporte de mercadorias podiam ajudá-lo a encontrá-los.
+
+Cyrus olhou novamente pra mim.
+
+— E o senhor Badrock permanecerá longe de qualquer embarcação da minha frota.
+
+— Eu nem tava pensando em visitar a senhora.
+
+Ela fechou a transmissão.
+
+O’reilly bateu de leve no meu ombro.
+
+— Faz o favor de deixar a conversa comigo, irmão.
+
+— Tô tentando.
+
+A primeira embarcação médica atravessou a barreira da Fera quando descíamos pro hall de saída. Vi os trabalhadores se afastarem das escotilhas pra dar passagem aos oficiais. Alguns ergueram os braços, embora ninguém tivesse pedido que fizessem aquilo. Um sujeito de uniforme preto tentou explicar que não estavam ali pra prendê-los. Teve de repetir a mesma coisa umas três vezes até que o pessoal acreditasse.
+
+Kord tava sentado no chão, junto à Vivian. Buni havia arranjado uma manta pra ruiva e segurava um dos recipientes que o pessoal trouxera das docas. Quando me viu, o grandalhão abriu um sorriso.
+
+— O Genrir disse que tu matou o Tzough.
+
+— Matei, cara.
+
+Kord ergueu a cabeça.
+
+— E o Nosteratos?
+
+Abaixei-me perto dele.
+
+— Tá preso. O Zekko e o Genrir pegaram aquele desgraçado.
+
+O careca começou a se levantar. Vivian agarrou a roupa dele. Kord olhou pra ruiva e voltou a se sentar.
+
+— Fica tranquilo, Vivian. Não vou sair daqui.
+
+Dois médicos se aproximaram. Um deles pediu que abríssemos espaço e o outro começou a examinar o ferimento. Hardman chegou pouco depois e explicou o que tinha feito nas máquinas. A médica olhou pra Vivian quando soube que a ruiva conseguia regenerar os próprios tecidos.
+
+— Ela já tentou utilizar essa capacidade?
+
+Hardman assentiu.
+
+— O sangramento diminuiu, mas ela está muito debilitada. Não recomendo que volte a fazê-lo.
+
+Kord segurou a mão da ruiva enquanto a médica examinava as leituras.
+
+— Ela vai ficar bem?
+
+— Preciso tratar o ferimento e repor parte do que perdeu. Há uma unidade médica disponível na embarcação que está acoplada à Fera. Podemos fazer isso lá.
+
+Vivian fez alguns sinais. Kord olhou pra Hardman, depois pra médica.
+
+— Eu posso ir com ela?
+
+A mulher disse que sim, desde que permitisse que o pessoal trabalhasse. A ruiva apontou pro resto de nós. O careca fez um sinal que já tinha visto os dois utilizarem várias vezes. Disse que voltariam quando Vivian estivesse em condições de viajar.
+
+Buni acompanhou os médicos até a passagem. Fiquei olhando pra ruiva enquanto a levavam.
+
+Hardman veio até mim.
+
+— Preciso examinar a sua prótese, Jasmey. Está sangrando junto à junção com o ombro.
+
+Olhei pra proteção. Tinha um corte na pele, perto da parte em que o metal começava. O restante do sangue devia ser do Tzough.
+
+— Dá pra esperar um pouquinho?
+
+— Está esperando desde Lylac.
+
+Tive de me sentar.
+
+Enquanto Buni foi buscar uma faixa, o engenheiro abriu a cobertura danificada, retirou a chave discretamente e pediu que a guardasse antes que alguém viesse examinar a prótese. Coloquei a peça no bolso interno da jaqueta. Hardman limpou o ferimento e acomodou o braço na faixa que Buni trouxe do material médico. Precisaria substituir a articulação e verificar as ligações com o restante da prótese. Naquelas condições, eu podia mexer os dedos, mas não devia utilizar a mão pra sustentar peso.
+
+— Porra, Hardman. Tem uma nave inteira cheia de metal aqui.
+
+— E pretendo aproveitar parte dele, depois de verificar se há componentes adequados.
+
+— E se pegar a perna do Tzough?
+
+O sujeito me olhou por cima dos óculos.
+
+— Espero sinceramente que esteja brincando.
+
+Buni começou a rir. Eu também.
+
+Tivemos de procurar O’reilly quando os oficiais começaram a recolher os homens que haviam sido detidos pelos trabalhadores. Nosteratos vinha pelo corredor com as mãos presas. Reconheci o jeito de andar do desgraçado antes de enxergar a cara dele.
+
+Zekko tava junto aos oficiais. Um deles perguntou se tinha sido responsável pela captura.
+
+— Eu e mais uns caras — respondeu Zekko.
+
+O pirata olhou pra nós.
+
+— Acham que vão ficar com a nave, vermes? Aquela mulher vai prender vocês assim que terminar de pegar o que quer.
+
+O’reilly pediu ao oficial que registrasse o depoimento de Kord e de Vivian antes de encaminhar Nosteratos. O homem confirmou que recolheriam os testemunhos quando os dois estivessem disponíveis.
+
+Nosteratos voltou a olhar pra mim. Não disse mais nada. Os oficiais o levaram.
+
+Tinha passado tanta porra de tempo querendo ver aquele desgraçado preso numa corrente que, quando aconteceu, senti vontade de chamar Kord pra assistir. Mas o careca tava cuidando da Vivian. Era bem melhor que ficasse onde estava.
+
+Demoramos algumas horas pra reunir os trabalhadores nas regiões em que a estrutura ainda oferecia segurança. Hardman passou a maior parte do tempo correndo entre as máquinas e as docas. O’reilly encontrou os responsáveis pelo registro de mercadorias e acompanhou a transferência dos arquivos para a Sombra. Havia listas de pagamentos, nomes de intermediários e registros de embarcações que levavam trabalhadores à Fera. Algumas daquelas naves ainda estavam acopladas aos conveses.
+
+Os oficiais ficaram particularmente interessados no relato de Buni sobre Doldon. O grandalhão teve dificuldade pra explicar tudo o que havia acontecido. Começou pela Madame, depois falou do sujeito que tinha encontrado e da mulher que os levou ao depósito. O’reilly ajudou-o a organizar as informações, sem responder por ele.
+
+Quando terminaram, Buni veio se sentar do meu lado.
+
+— A mulher da Sombra disse que podem mandar gente lá pra procurar a Madame.
+
+— Tomara que encontrem ela, Buni.
+
+— E tu acha que ela tá lá?
+
+Olhei pro grandalhão. Tinha vontade de falar que sim. Já havia dito tanta merda praquele sujeito que achei melhor falar o que sabia.
+
+— Não sei, cara. Pode ser que ela nem tenha saído de Geores. A gente vai ter que procurar.
+
+Buni ficou olhando pras próprias mãos. Depois me perguntou se eu pretendia voltar à Prosépina.
+
+— A nave tá com a Luna, Buni.
+
+— Minhas plantas tão lá.
+
+Porra.
+
+Disse que tentaria descobrir o que tinha acontecido com a nave. Não prometi que conseguiria trazer as plantas de volta. O grandalhão se levantou quando Hardman pediu ajuda pra levar algumas ferramentas às máquinas.
+
+Fui atrás dele.
+
+Encontrei Seel numa das passagens que levavam ao convés. O sujeito tinha retirado a proteção da perna danificada e examinava os componentes internos. Tentou se levantar quando me viu.
+
+— Fica aí, desgraçado. Tu vai acabar quebrando o resto dessa porra.
+
+Ele continuou sentado. Aproximei-me e encostei na parede.
+
+— Seel, né?
+
+— Sim.
+
+Tinha uma porrada de perguntas que queria fazer ao sujeito. Só que agora ele não tava tentando arrancar meu braço, e não sabia se devia apontar uma arma pra conseguir as respostas.
+
+— Onde tu levou a Amanda?
+
+Seel olhou pra mim.
+
+— À Lebargan.
+
+Sentei-me no chão, perto dele.
+
+— Tu entregou a garota pra Nastácia?
+
+— Sim. A capitã ordenou que fosse encaminhada aos alojamentos de observação após a avaliação inicial.
+
+— Ela tava viva quando tu saiu?
+
+— Estava.
+
+Respirei fundo. Tinha imaginado um monte de merda durante a viagem. A última coisa que Amanda havia me dito em Lylac era pra sair dali. Voltei a pensar nela, agarrada à proteção que prendia meu braço, tentando me tirar de perto daquele sujeito.
+
+— E onde tá a Lebargan?
+
+— Não possuo sua posição atual. A embarcação se deslocou depois que iniciei a missão. As coordenadas que utilizei para retornar não são válidas indefinidamente.
+
+— Tem como descobrir?
+
+— Posso examinar os registros disponíveis em minha embarcação. Também há informações de rotas e procedimentos de comunicação que talvez sejam úteis.
+
+Olhei pro sujeito.
+
+— Por que tu tá me contando essas coisas?
+
+Seel ficou em silêncio por um instante.
+
+— Você solicitou a informação.
+
+— Solicitei em Lylac também. Quase arrancou a minha porra de braço.
+
+— Naquela ocasião, minha instrução era recuperar a chave.
+
+— E agora?
+
+O androide olhou pra passagem. Havia um grupo de trabalhadores tentando retirar uma corrente presa ao piso. Um deles utilizava a ferramenta que Hardman deixara ali.
+
+— Não concluí a instrução.
+
+— Isso eu percebi. O que tu pretende fazer?
+
+— Ainda não estabeleci um objetivo.
+
+Fiquei pensando na resposta. Até pouco tempo atrás, tinha certeza de que o sujeito só sabia repetir as merdas que Nastácia mandava dizer.
+
+— Pois bem. A gente vai atrás da Lebargan. Se quiser vir junto, pode ajudar a encontrar a nave.
+
+— Por quê?
+
+— Porque quero buscar a Amanda, porra!
+
+— Refiro-me à sua proposta de que eu permaneça nesta embarcação.
+
+Abri a boca e comecei a rir. O filho da puta nem se mexeu.
+
+— Porque tu é útil, Seel. E porque ninguém aqui vai te obrigar a ficar.
+
+O androide olhou novamente para os trabalhadores.
+
+— Nesse caso, permanecerei.
+
+Levantei-me. Pedi que fosse comigo procurar Hardman. O sujeito ergueu a cabeça.
+
+— Por quê?
+
+— PORRA, SEEL! Pra consertar essa merda de perna!
+
+Ele se levantou e veio atrás de mim.
+
+Hardman ficou tão interessado na estrutura da perna do androide que, durante um bom tempo, nem se lembrou de que precisava falar com Cyrus. Mostrou a Seel algumas peças que havia encontrado nas máquinas e explicou que não sabia se conseguiria utilizá-las sem comprometer outros sistemas. Seel pediu que lhe mostrasse as dimensões das peças.
+
+Deixei os dois discutindo.
+
+O’reilly conseguiu que Cyrus viesse pessoalmente a uma das salas próximas às docas. A almirante chegou com dois oficiais, um dos quais carregava os registros que Hardman havia fornecido. O barbudo puxou uma cadeira pra ela. Eu me sentei do outro lado.
+
+— Não vou reconhecer a propriedade da Fera Sideral em nome de nenhum dos senhores — começou Cyrus. — Há uma quantidade considerável de pessoas que ainda precisam ser identificadas, e as mercadorias que encontramos serão objeto de investigação.
+
+— Almirante, nós não estamos pedindo que devolva as mercadorias — respondeu O’reilly. — Pode levar o que conseguir identificar. Tem embarcações usadas no transporte dos trabalhadores e gente que pode depor sobre elas. Precisamos de condições pra retirar quem quiser ir embora.
+
+— E o restante?
+
+— Alguns querem ficar. Trabalharam aqui durante muito tempo, conhecem a nave e não têm pra onde ir. Não podemos obrigá-los a acompanhar a Sombra.
+
+Cyrus examinou o relatório. Perguntou quantas pessoas ainda estavam nos alojamentos e se havia registros das que tinham sido transferidas. O’reilly mostrou-lhe a relação provisória. Hardman confirmou pelo comunicador que nenhuma das pessoas precisava permanecer nos postos contra a própria vontade. Havia voluntários suficientes pra manter a alimentação dos sistemas essenciais.
+
+A almirante desligou o painel.
+
+— O senhor já esteve sob nossa custódia antes, O’reilly. Conhece as condições deste pacto.
+
+— Conheço. Não tô pedindo que esqueça o que aconteceu na prisão. Tô pedindo que considere o que conseguimos fazer aqui.
+
+— A sua tripulação roubou uma embarcação apreendida e fugiu. Badrock atacou uma unidade da Sombra. E hoje voltaram a tomar uma nave durante uma operação policial.
+
+— Também colaboramos com a retirada dos caçadores e ajudamos a encontrar esta embarcação, almirante. A senhora recebeu os registros do ataque ao transporte que encontramos perto dos destroços. Agora tem testemunhas que viveram aqui.
+
+Cyrus me olhou.
+
+— O senhor sabia perfeitamente o que estava fazendo quando nos conduziu até a Fera.
+
+— Sabia que meus amigos tavam aqui.
+
+— E podia ter entregue as informações sem roubar aquela embarcação.
+
+— Podia.
+
+O’reilly virou a cabeça na minha direção. Não falei mais nada.
+
+Cyrus abriu o relatório outra vez. A mulher tinha uma unidade menor avariada, precisava enviar os feridos pra um posto com instalações médicas e ainda tinha uma porrada de prisioneiros pra transportar. Não parecia particularmente interessada em gastar os recursos que lhe restavam tentando ocupar uma nave daquele tamanho.
+
+— Permitirei que permaneçam aqui enquanto concluímos a retirada das pessoas e das embarcações apreendidas. Receberemos os registros de tráfico e os depoimentos disponíveis. Depois disso, terão passagem temporária até deixarem este corredor. Não tentarão abordar nenhuma de nossas unidades, não interferirão no transporte dos detidos e manterão o armamento inativo durante a retirada. A autorização não cobre outras rotas nem anula os processos em andamento.
+
+O’reilly assentiu.
+
+— Aceitamos.
+
+— O gerbe permanece apreendido. E o senhor continua procurado, Badrock.
+
+Tinha esperança de conversar sobre aquela porra de gerbe. Decidi que não era uma boa ocasião.
+
+— Muito obrigado, almirante — disse O’reilly.
+
+Ela se levantou.
+
+— Ainda precisamos terminar esta operação. Quando receberem autorização de saída, desapareçam, Badrock. Antes que eu mude de ideia.
+
+Acompanhei a mulher até a porta. Tive vontade de lhe pedir uma garrafa de Nix pra comemorar, mas o O’reilly tava olhando pra mim.
+
+Deixei a desgraçada ir embora.
+
+Quando a última equipe de inspeção deixou os alojamentos, fui procurar Ederos.
+
+O sujeito permanecia sentado na mesma cela em que o conhecera. A porta tava aberta, e havia uma embalagem de comida no chão, junto aos pés dele. Aproximei-me das grades.
+
+— Ô, Ederos. Tu sabe que pode sair daí, né?
+
+O velho olhou pra mim.
+
+— E quem tá mandando agora?
+
+— Tô tentando descobrir.
+
+Ele soltou um resmungo.
+
+— Da última vez que vocês tentaram sair, mataram gente.
+
+Sentei-me junto à entrada.
+
+— Tem umas naves da Sombra levando o pessoal. Se quiser, o O’reilly arranja um lugar pra ti. Não precisa ficar aqui.
+
+— E se eu não quiser ir?
+
+— Então pode ficar. Só não vejo muita razão pra ficar atrás dessa porra de grade.
+
+O velho olhou para a passagem. Perguntou se podia levar a comida. Disse que podia levar até o recipiente.
+
+Quando saí, Ederos ainda tava sentado. Não voltei pra buscá-lo. Se o sujeito precisasse de tempo pra atravessar aquela porta, era problema dele.
+
+Encontrei uma mulher no convés que conhecia o animal do capitão. Tinha trabalhado no transporte de alimentos para Obscuro e sabia onde ficava o recinto utilizado pela criatura. Com ajuda de outros dois trabalhadores, conseguiu atraí-la pra longe do corpo de Tzough. Não gostei muito da ideia de passar pelo bicho quando ele chegou perto da passagem. A mulher pediu que permanecêssemos afastados e conduziu a criatura até o recinto.
+
+— Ele precisa comer — explicou ela. — E não vai aceitar que fiquem mexendo nele só porque o capitão morreu.
+
+— Pois pode deixar que não vou mexer naquela porra.
+
+Os oficiais recolheram o corpo de Tzough depois que Obscuro se afastou. O cutelo foi entregue com as outras armas que estavam sendo registradas. Pedi à mulher que continuasse cuidando da criatura se pretendesse permanecer na Fera. Disse que gostava do trabalho, desde que não precisasse voltar a servir de comida pro bicho toda vez que alguém esquecesse de alimentá-lo.
+
+Concordei.
+
+Kord retornou com Vivian quando a maior parte dos trabalhadores que queriam partir já havia embarcado. A médica autorizou a transferência de volta, desde que tivéssemos condições de mantê-la em repouso e monitorar a recuperação. Hardman tinha arranjado um espaço na instalação médica da Fera. Vivian vinha sentada num equipamento de transporte, com uma proteção junto ao lado do corpo. Tava com uma cara muito melhor, embora continuasse cansada.
+
+Buni correu pra abraçá-la. Kord precisou segurar o grandalhão antes que apertasse a ruiva.
+
+— DEVAGAR, PORRA!
+
+Vivian começou a rir. Fez sinal de que tava bem. O careca olhou pra mim.
+
+— Disseram que ela não pode carregar nada nem tentar usar aquela merda de poder enquanto não recuperar as forças.
+
+— Então não deixa ela fazer isso.
+
+A ruiva me olhou e fez um sinal que reconheci perfeitamente. Mandou que cuidasse do meu braço.
+
+— Tá bom, Vivian.
+
+Kord caiu na risada.
+
+O’reilly pediu que nos reuníssemos com os trabalhadores que pretendiam ficar. Encontramos uma sala próxima às máquinas onde havia bancos suficientes. Genrir chegou com o tricórnio de Tzough numa mão e uma garrafa na outra. Pedi que colocasse as duas coisas sobre a mesa.
+
+Hardman trouxe uma relação dos problemas da nave. Tinha proteção externa danificada, torres inoperantes, velas que não podiam ser recolhidas normalmente e uma porrada de unidades que precisavam de reparo. Não tinha dinheiro suficiente pra resolver metade daquelas merdas.
+
+— E não podemos simplesmente declarar que todos os recursos encontrados nos depósitos nos pertencem — explicou ele. — Parte da carga ainda está sendo examinada.
+
+Genrir olhou pra mim.
+
+— O grandioso capitão Badrock conquistou uma nave e não tem dinheiro pra consertar ela.
+
+— Quer pagar?
+
+O sujeito sorriu. Ainda faltava o dente da frente.
+
+O’reilly distribuiu os painéis que tinha preparado. Havia uma relação de pessoas dispostas a permanecer e dos serviços que sabiam realizar. Zekko queria trabalhar nas máquinas, pelo menos até encontrar um lugar em que gostaria de viver. Outros tinham interesse em pilotar subnaves, trabalhar no armazenamento de mercadorias ou ajudar a reparar o casco.
+
+— Precisamos acertar como serão divididos os ganhos — disse o barbudo. — E o que acontece se alguém resolver sair.
+
+Lembrei do acordo que fizemos em Velas com a Luna. Não tinha muita vontade de discutir aquela merda outra vez, mas o O’reilly tava certo.
+
+Hardman propôs que as despesas da embarcação fossem cobertas antes de distribuirmos os ganhos. Zekko quis saber quem teria acesso aos registros de gastos. O engenheiro disse que podíamos mantê-los disponíveis para a tripulação. Uma mulher perguntou se teria de participar de abordagens. Respondi que não. Se alguém não quisesse aceitar um trabalho, podia dizer isso antes de partirmos.
+
+Kord se inclinou sobre a mesa.
+
+— E quando quiser ir embora, Badrock?
+
+— Quando chegar num lugar onde possa sair em segurança, vai embora.
+
+— Mesmo se tu tiver alguma porra importante pra fazer?
+
+Olhei pro careca. Lembrei da cara dele quando saíra da Prosépina em Doldon.
+
+— Mesmo assim, Kord.
+
+O sujeito recostou-se no banco. Vivian tocou no ombro dele. Buni perguntou se podíamos arranjar uma parte da nave pra cultivar comida. Hardman disse que procuraria um compartimento adequado depois dos reparos mais urgentes.
+
+O’reilly continuou escrevendo. Não tinha acontecido muita coisa que me deixasse particularmente orgulhoso naquela reunião. Tava endividado, com uma nave quebrada e um monte de gente querendo saber o que eu faria pra não deixar que a vida deles virasse a mesma merda de antes.
+
+Quando terminamos, o barbudo ergueu a cabeça.
+
+— Falta uma coisa. Quem vai ficar responsável pelo comando?
+
+Genrir pegou o tricórnio da mesa.
+
+— Eu.
+
+Kord começou a rir.
+
+— Nem com dois olhos, desgraçado.
+
+Genrir jogou um pedaço de pano nele. Buni apontou pra mim.
+
+— O Jasmey sabe pilotar a Fera?
+
+— Sei pilotar uma porrada de coisas, Buni. Vou precisar aprender um pouquinho sobre essa.
+
+Hardman assentiu.
+
+— Há uma equipe de pilotos que decidiu permanecer. Posso verificar as condições técnicas da embarcação e ajudá-lo a conhecer os controles.
+
+Zekko olhou para os outros trabalhadores.
+
+— Foi o Badrock que disse que a gente podia sair. Se continuar valendo, por mim pode ficar com o chapéu.
+
+Uma das mulheres concordou. O’reilly pediu que os demais dissessem o que pensavam. Houve alguns sujeitos que não se manifestaram, e outros perguntaram se poderíamos rever a decisão depois. Disse que podíamos discutir o assunto junto com os artigos de bordo. Não ia colocar ninguém numa corrente pra obrigá-lo a gostar de mim.
+
+Genrir me entregou o tricórnio.
+
+Tirei meu chapéu branco. O Buni pegou-o antes que caísse da mesa e começou a limpar a sujeira da borda com a própria roupa.
+
+Coloquei o chapéu de Tzough na cabeça. Tava um pouquinho largo.
+
+— E aí, O’reilly?
+
+O barbudo sorriu.
+
+— Ficou bonito, capitão.
+
+— Eu sei.
+
+Kord soltou uma gargalhada e bateu a mão na mesa. Os trabalhadores começaram a fazer barulho. Ouvi alguém gritar meu nome. Buni foi o primeiro dos desgraçados a gritar junto. Vivian bateu palmas, e o careca ergueu os braços, berrando tão alto que o Hardman pediu que parasse de assustar a ruiva.
+
+Genrir me entregou a garrafa.
+
+Bebi um gole. Era uma merda de bebida, mas não reclamei.
+
+Fomos até o comando assim que Cyrus confirmou a conclusão da retirada e enviou a autorização temporária de passagem. Hardman havia desativado a projeção da bandeira de Tzough. A Fera partiria sem ela. Teríamos tempo pra decidir o que colocar no lugar.
+
+O painel diante do assento principal era enorme. Havia controles para os campos gravitacionais, as velas, as unidades de propulsão e os sistemas de navegação. Um dos pilotos que tinha permanecido me mostrou o que precisava verificar antes de movimentar a nave. Hardman ficou junto às unidades de energia. O’reilly examinava a relação das rotas que estávamos autorizados a percorrer.
+
+Buni trouxe meu chapéu branco e o deixou num compartimento junto ao assento. Kord acomodou Vivian perto da entrada. Genrir ficou olhando os controles de armamento até que o engenheiro o proibiu de mexer neles. Seel veio por último, apoiando-se numa das estruturas da passagem. A perna ainda precisava de reparos.
+
+Hardman conectou o Astrolábio ao painel. Disse que podia examinar os registros da Lebargan que conhecíamos e compará-los ao que encontrasse no acervo do projetista. Não havia uma localização disponível. Seel precisaria verificar os próprios registros, e ainda teríamos de reparar a Fera antes de enfrentar uma embarcação daquele tamanho.
+
+Olhei pras estrelas. Tinha passado boa parte da vida olhando pra elas de dentro da Lebargan. Não conseguia imaginar o que teria acontecido comigo se o Sr. Peron não tivesse me dado aquela porra de orbe.
+
+— Pra onde vamos, irmão? — perguntou O’reilly.
+
+Olhei pros meus companheiros.
+
+— Vamos conquistar a Lebargan.

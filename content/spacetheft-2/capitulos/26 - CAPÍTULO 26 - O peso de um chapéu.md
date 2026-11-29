@@ -10,8 +10,6 @@ Olhei para os dois homens que aguardavam junto à plataforma. Um deles carregava
 
 Não gostava muito de descobrir que o filho da puta tinha razão.
 
-***
-
 Hardman conseguiu encontrar uma maneira de restabelecer a comunicação com os setores que o capitão havia isolado. O’reilly acompanhava os avisos que chegavam e tentava organizar o pessoal. Assim que voltei à sala de distribuição, o engenheiro ergueu a cabeça.
 
 — Jasmey, precisamos conversar sobre...
@@ -79,8 +77,6 @@ Hardman olhou pra espada no meu cinturão.
 Seel acompanhou o trabalho do engenheiro. Quando Hardman terminou, consegui manter o antebraço um pouco afastado do peito. Ainda mexia os dedos. O sujeito fechou a proteção e pediu que eu não tentasse alterar a posição novamente.
 
 Agradeci. Hardman voltou aos controles.
-
-***
 
 O caminho até a proa tava cheio de gente.
 
@@ -150,8 +146,6 @@ Olhei pro comunicador.
 
 Soltei o botão de transmissão. O engenheiro ia ficar puto comigo.
 
-***
-
 Nosteratos saiu de trás de um dos suportes da torre. Trazia a espada curva numa mão e o chicote na outra. O nariz tava coberto de sangue.
 
 — Capitão, esse aqui é o sujeito que tá falando com os vermes.
@@ -191,8 +185,6 @@ Tentei acertá-lo antes que erguesse o cutelo. O sujeito desviou e me deu uma pa
 O metal da perna dele bateu perto da minha cabeça. Apoiei a mão boa no chão e me levantei.
 
 Porra, o velho ainda era rápido.
-
-***
 
 A gravidade diminuiu novamente.
 
@@ -242,8 +234,6 @@ Aproveitei a distração pra recuperar a espada. Tzough voltou a olhar pra mim. 
 
 O velho ergueu o cutelo.
 
-***
-
 Genrir apareceu do outro lado do convés acompanhado por alguns trabalhadores. Nosteratos correu na direção deles, ainda com o chicote. Vi Genrir se abaixar quando o sujeito tentou acertá-lo. Zekko e outros dois homens foram atrás do pirata. Não consegui acompanhar o restante. Tzough tava novamente perto de mim.
 
 Seel tinha conseguido afastar Obscuro da escada, mas a criatura continuava tentando alcançá-lo. O androide não tinha condições de correr. Cada vez que precisava apoiar o peso na perna que havíamos danificado, a articulação cedia um pouco. Ainda assim, mantinha-se entre a criatura e os trabalhadores que tentavam descer do convés.
@@ -275,8 +265,6 @@ O velho olhou pro próprio braço. O sangue escorria até o cabo do cutelo.
 Ficou de pé novamente.
 
 — Muito bem.
-
-***
 
 O comunicador voltou a chamar. Hardman informou que o pessoal das máquinas havia retomado outra unidade. Cyrus exigia que fossem interrompidos os disparos contra as embarcações da Sombra.
 
@@ -335,8 +323,6 @@ Fiquei olhando pra ele. Tinha imaginado matar aquele desgraçado tantas vezes en
 Aproximei-me. A lente vermelha já não brilhava.
 
 Recolhi o chapéu do velho.
-
-***
 
 Obscuro continuava no convés.
 

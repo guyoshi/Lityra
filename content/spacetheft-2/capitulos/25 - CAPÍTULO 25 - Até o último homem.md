@@ -38,8 +38,6 @@ Kord olhou pra mim.
 
 O desgraçado ainda lembrava daquela merda.
 
-***
-
 O’reilly apareceu com Genrir enquanto Hardman verificava os últimos controles. O barbudo trazia uma arma pequena que mal aparecia entre seus dedos. Genrir tinha conseguido arranjar uma espada, uma pistola e um corte novo na testa.
 
 — Porra, Badrock! Trouxe a polícia junto?
@@ -71,8 +69,6 @@ O’reilly olhou pra passagem.
 — Primeiro precisamos tirar o pessoal das máquinas, irmão.
 
 Tava certo. Não tinha adiantado praticamente porra nenhuma matar o Jelles e deixar a Lebargan nas mãos da Nastácia.
-
-***
 
 Encontramos Buni perto das fornalhas.
 
@@ -121,8 +117,6 @@ Zekko olhou pro teto.
 — Vão matar alguém pra mostrar que tão falando sério.
 
 Não precisei perguntar por que o sujeito acreditava nisso.
-
-***
 
 Hardman conseguiu recuperar o elevador de serviço. Os trabalhadores começaram a chegar de outros pisos. Uma mulher vinha carregando o companheiro, dois sujeitos traziam ferramentas e um homem que não devia conseguir correr muito bem tinha amarrado uma proteção de metal junto à perna.
 
@@ -183,8 +177,6 @@ O careca virou a cabeça. Foi até Vivian. Hardman pediu que o ajudasse a carreg
 Nosteratos voltou a aparecer do outro lado da passagem. Dessa vez, trazia mais homens.
 
 O’reilly mandou que recuássemos.
-
-***
 
 Perdemos as fornalhas e parte das máquinas naquela confusão. O capitão havia ordenado que fechassem algumas passagens, separando os trabalhadores que tinham conseguido chegar ao posto de distribuição daqueles que ainda estavam nos alojamentos.
 
@@ -280,8 +272,6 @@ Kord soltou o ar pelo nariz.
 
 — Então vê se não morre, filho da puta. Ainda não terminei de brigar contigo.
 
-***
-
 Buni e Genrir levaram Vivian, Kord e os primeiros feridos até o hall. O’reilly ficou com os trabalhadores que decidiram permanecer. Hardman abriu o canal interno. Uma luz acendeu no painel.
 
 — Pode falar, Jasmey.
@@ -313,8 +303,6 @@ Desliguei o comunicador. Hardman ficou olhando pro painel. Não aconteceu porra 
 Uma voz surgiu pelo canal de serviço. Era um homem que dizia trabalhar na manutenção das torres. Perguntou se conseguíamos liberar a passagem do piso inferior. O’reilly pegou o comunicador. Outra voz pediu ajuda pra abrir os alojamentos. Hardman começou a distribuir instruções de acordo com os setores que ainda podíamos alcançar.
 
 Não ouvi ninguém gritar meu nome. O pessoal só começou a trabalhar.
-
-***
 
 Uma explosão transmitida pela estrutura fez as lâmpadas se apagarem. Hardman avisou que havíamos perdido a ligação com uma das unidades auxiliares. O’reilly foi verificar os trabalhadores que ocupavam o corredor.
 
