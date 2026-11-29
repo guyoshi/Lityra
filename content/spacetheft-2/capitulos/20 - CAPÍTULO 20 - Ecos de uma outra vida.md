@@ -34,7 +34,7 @@ O corredor que levava ao núcleo estava diferente. As paredes haviam recebido um
 
 Amanda odiou perceber o quanto aquilo lhe trouxe alívio.
 
-O homem que a recebeu no Salão de Conselho tinha uma armadura escura que lhe cobria o corpo até o pescoço. Amanda se lembrava vagamente dele de antes do ataque à Lebargan. O outro, que trazia as insígnias do Major nos ombros, tinha um sorriso desagradável e andava em torno da mesa central, batendo a ponta dos dedos sobre o metal.
+O Magistrate recebeu Amanda no Salão de Conselho. Tinha uma armadura escura que lhe cobria o corpo até o pescoço. Amanda se lembrava vagamente dele de antes do ataque à Lebargan. O outro, que trazia as insígnias do Major nos ombros, tinha um sorriso desagradável e andava em torno da mesa central, batendo a ponta dos dedos sobre o metal.
 
 — Olha só quem voltou — disse ele. — Tava começando a achar que os amigos do Badrock não gostavam mais da nossa companhia.
 
@@ -444,7 +444,7 @@ Amanda sentiu um frio no estômago. Devolveu a pequena embarcação à prateleir
 
 — O Eric nunca falou desse lugar. Nem uma vez. Ele conhecia a senhora?
 
-Nastácia aproximou-se e Amanda colocou o brinquedo na prateleira.
+Nastácia aproximou-se.
 
 — Sempre teve grande afeição por ele.
 
