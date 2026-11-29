@@ -42,7 +42,7 @@ Hardman conseguiu recuperar a imagem de três das câmeras. A quarta tinha perdi
 
 — O casco continua íntegro, Jasmey. Não espero que o metal desapareça diante de nossos olhos. Estou mais preocupado com as vedações e o tempo que ficaremos sujeitos a essas contrações.
 
-Luna tentou falar com Kurt. Tessel mudou a frequência, esperou a próxima tentativa e mostrou-lhe o indicador apagado. Não conseguíamos estabelecer contato com a sonda de superfície. A circulação de ar continuava funcionando, mas, se perdêssemos a energia principal, a reserva teria de alimentar também a unidade que removia o gás da nossa respiração. Não dava pra passar uma volta inteira dentro daquela barriga esperando o bicho terminar de almoçar.
+Luna tentou falar com Kurt. Tessel mudou a frequência, esperou a próxima tentativa e mostrou-lhe o indicador apagado. Não conseguíamos estabelecer contato com a sonda de superfície. A circulação de ar continuava funcionando, mas, se perdêssemos a energia principal, a reserva teria de alimentar também a unidade que removia o gás carbônico que exalávamos. Não dava pra passar uma volta inteira dentro daquela barriga esperando o bicho terminar de almoçar.
 
 Tessel colocou na tela a imagem de uma extensão escura perto da cápsula. Parecia um monte de ossos misturados com pedaços de organismos que não consegui reconhecer. Uma estrutura rígida, com quase o comprimento do braço do nosso manipulador, surgiu por entre os restos e foi empurrada por uma corrente de líquido em direção a uma passagem acima de nós.
 
@@ -78,15 +78,15 @@ Luna pegou um dos trajes.
 
 — Lias, a gente vai até aquela abertura e volta. Se tu disser que a parede começou a se mexer, não esperamos terminar o que estivermos fazendo.
 
-Hardman ficou olhando para os indicadores. Pediu que Tessel monitorasse as duas câmeras voltadas para a reentrância enquanto ele mantinha a cápsula junto aos restos. Não havia espaço para três pessoas na câmara de saída, e alguém precisava ficar nos controles. O feniciniano nos entregou uma lanterna portátil além das que já estavam nos capacetes. Queria que registrássemos a identificação do casco e do que encontrássemos.
+Hardman ficou olhando para os indicadores. Pediu que Tessel monitorasse as duas câmeras voltadas para a reentrância enquanto ele mantinha a cápsula junto aos restos. Só tínhamos dois trajes, e alguém precisava ficar nos controles. O feniciniano nos entregou uma lanterna portátil além das que já estavam nos capacetes. Queria que registrássemos a identificação do casco e do que encontrássemos.
 ***
 Nunca levei tanto tempo pra vestir um traje.
 
-O cotovelo da prótese emperrou na manga rígida. Luna precisou me ajudar a encaixar a proteção, e fiquei esperando Hardman terminar de conferir a vedação enquanto ela prendia o cabelo dentro do capacete. Os trajes de inspeção tinham um campo próprio nas articulações, independente dos sistemas da cápsula. O engenheiro conferiu a carga dos dois e conectou nossos cabos de segurança aos pontos de fixação junto à escotilha.
+O cotovelo da prótese emperrou na manga rígida. Luna precisou me ajudar a encaixar a proteção, e fiquei esperando Hardman terminar de conferir a vedação enquanto ela prendia o cabelo dentro do capacete. Os trajes de inspeção tinham um campo próprio nas articulações, independente dos sistemas da cápsula. O engenheiro conferiu a carga dos dois e conferiu os carretéis junto à escotilha e os engates dos cabos em nossos trajes.
 
 — Não puxem os cabos perto de uma dobra. Se ficarem presos, avisem antes de tentar soltá-los. Quero ouvir os dois durante todo o percurso.
 
-Entrei primeiro na pequena câmara de saída. A tampa interna fechou e o líquido começou a entrar do outro lado. No começo, enxergava Luna através da janelinha da tampa. Depois a água ficou tão turva que só conseguia ver meu próprio reflexo. Quando a pressão se igualou e a escotilha externa abriu, fui envolvido por aquela merda até a cabeça.
+Entrei primeiro na pequena câmara de saída. A tampa interna fechou e o líquido começou a entrar pelo sistema de equalização. No começo, enxergava Luna através da janelinha da tampa. Depois a água ficou tão turva que só conseguia ver meu próprio reflexo. Quando a pressão se igualou e a escotilha externa abriu, encontrei o engate do carretel pelo tato e prendi o cabo ao traje. Saí da câmara envolvido por aquela merda até a cabeça.
 
 Acendi a lanterna do capacete. Iluminava um monte de partículas a poucos passos de mim. Parecia que tinha entrado numa panela de comida que alguém deixara apodrecer. Um pedaço de pele passou tão perto do vidro que tive de empurrá-lo com a mão. A baba se esticou entre os dedos da luva. Tentei sacudir a mão e acabei encostando a porra no capacete.
 
@@ -168,7 +168,7 @@ Tentei tirar a bota sem me apoiar na parede e quase caí. Tessel veio me ajudar.
 
 — Fica com a minha bota inteira, porra!
 
-Luna começou a rir e precisou tapar o nariz. Hardman recolheu os trajes na câmara, lavou as partes contaminadas com a água de limpeza e pediu que usássemos os panos e o pouco material de descontaminação que havia a bordo. Tava com a pele do pulso ardendo onde uma gota escorrera ao tirar a luva. Lavei a região até parar de arder. O engenheiro guardou os panos num recipiente fechado. A porra do cheiro continuou na cabine.
+Luna começou a rir e precisou tapar o nariz. Hardman recolheu os trajes na câmara, lavou as partes contaminadas com a água de limpeza e pediu que usássemos os panos e o pouco material de descontaminação que havia a bordo. Tava com a pele do pulso esquerdo ardendo onde uma gota escorrera ao tirar a luva. Lavei a região até parar de arder. O engenheiro guardou os panos num recipiente fechado. A água de limpeza não ia durar muito se continuássemos daquele jeito. A porra do cheiro continuou na cabine.
 
 O estojo estava sobre uma superfície que Luna havia coberto com material de proteção. Hardman limpou-o, verificou a vedação e utilizou um dos instrumentos que trouxera da Supernova para conferir a pressão interna. Só então abriu o recipiente.
 
@@ -242,7 +242,7 @@ Uma luz azul passou pelo visor. Depois outra. Vi uma massa escura se afastar, mo
 
 — Estamos fora! — gritou Tessel.
 
-Tentei levar a cápsula na direção contrária à criatura. O propulsor restante respondeu durante alguns ectons e parou. As luzes externas se apagaram, seguidas por parte dos instrumentos. Tessel ainda conseguiu gravar os últimos quadros da câmera, nos quais apareciam as estruturas laterais do animal. Disse que provavelmente era uma fêmea. Não tive vontade de pedir que acendesse a luz pra ter certeza.
+Tentei levar a cápsula na direção contrária à criatura. O propulsor restante respondeu durante alguns ectons e parou. As luzes externas se apagaram, seguidas por parte dos instrumentos. Tessel ainda conseguiu guardar os últimos quadros da câmera, nos quais apareciam as estruturas laterais do animal. Disse que provavelmente era uma fêmea. Não tive vontade de pedir que acendesse a luz pra ter certeza.
 
 Hardman abriu a proteção do painel de emergência. Uma luz pequena acendeu sobre nossos assentos. O engenheiro conferiu a pressão interna, ligou a reserva de circulação de ar e acionou a liberação de parte do lastro de emergência. O feniciniano ficou acompanhando as leituras que ainda estavam disponíveis. A cápsula começou a subir.
 
