@@ -62,8 +62,6 @@ O’reilly guardou o comunicador.
 
 — Daqui a pouco a gente chega.
 
-***
-
 Doldon tinha um céu amarelo. Quando a embarcação atravessou as nuvens, Kord viu uma extensão de construções baixas, cercadas por montanhas de material descartado. Havia torres industriais que soltavam fumaça e estruturas de transporte que atravessavam os bairros mais afastados. Algumas casas tinham sido construídas debaixo dessas estruturas.
 
 O porto de Arvend ficava junto a um enorme mercado de peças. Os comerciantes pagavam para que as naves pousassem perto de seus depósitos e utilizavam veículos pequenos para transportar as mercadorias até as ruas.
@@ -146,8 +144,6 @@ A mulher fechou a última embalagem.
 
 Entregou a sacola a O’reilly e chamou o próximo freguês. Kord olhou para o endereço no comunicador. Já não estava com tanta vontade de comer.
 
-***
-
 O escritório ocupava o piso inferior de uma construção que parecia ter servido de alojamento industrial. Uma placa azul anunciava serviços de colocação profissional e transporte de trabalhadores.
 
 Havia uma mulher sentada junto à entrada. Tinha os cabelos castanhos presos atrás da cabeça e um casaco que lhe cobria os braços. Quando O’reilly mostrou a imagem de Buni, ela examinou o comunicador.
@@ -197,8 +193,6 @@ Saíram. Kord esperou que se afastassem da entrada.
 — A mulher trabalha num escritório de contratação e não sabe dizer nem quem contratou o pessoal. Vamos encontrar o Buni, mas não deixa ninguém separar a gente quando chegarmos lá.
 
 Genrir ajustou o cinturão. Kord já estava olhando para as pessoas que passavam na direção dos depósitos, tentando encontrar Buni.
-
-***
 
 O setor dos antigos depósitos era mais silencioso que o mercado. Havia poucas pessoas nas ruas, e várias portas estavam fechadas com placas de metal. Um veículo de carga passou por eles carregando recipientes cobertos por uma lona.
 
@@ -284,8 +278,6 @@ O’reilly enviou a mensagem mesmo assim. O aparelho não confirmou a entrega.
 
 — Depois tento de novo.
 
-***
-
 O interior do depósito tinha dois pisos. No primeiro, havia recipientes empilhados e uma mesa junto à parede. Uma porta larga levava a outro compartimento. O segundo piso era acessível por uma escada de metal. Marn chamou alguém. Uma mulher robusta desceu a escada. Tinha uma cicatriz grossa junto à boca e carregava um painel.
 
 — Encontrou os outros? — perguntou.
@@ -359,8 +351,6 @@ O homem que estava mais perto apontou a arma para Vivian.
 — No chão.
 
 Kord sacou a pistola. Genrir disparou.
-
-***
 
 O primeiro disparo atingiu a proteção de metal junto à porta. O homem que ameaçara Vivian se abaixou. Kord puxou a ruiva para trás de um recipiente enquanto O’reilly empurrava a mesa de lado. Buni caiu junto à parede. Marn correu em direção à escada. Genrir atirou novamente e avançou até uma das estruturas de carga.
 
@@ -458,8 +448,6 @@ Genrir ergueu a pistola. Kord segurou-lhe o pulso.
 
 Kord apertou-lhe o pulso. Havia um sujeito com a arma apontada para O’reilly e outro a poucos passos de Buni. Genrir olhou para Vivian, depois para o grandalhão, e baixou a pistola. Kord fez o mesmo. Não tinha esquecido o que acontecia quando os homens que compravam trabalhadores encontravam alguém que não podia mais trabalhar.
 
-***
-
 O homem que revistou Kord arrancou-lhe o cinturão e esvaziou os bolsos da calça. Outro levou a bolsa com as roupas e o instrumento.
 
 Quando tentou retirar sua jaqueta, Kord puxou o braço.
@@ -546,8 +534,6 @@ A mulher abriu os registros dos comunicadores.
 
 A mulher não respondeu. Buni baixou a cabeça. Kord continuou olhando para Marn até que o sujeito saiu. Teria dado tudo para poder acertá-lo na cara.
 
-***
-
 Levaram os cinco para um compartimento junto à área de embarque. Havia outras pessoas esperando, algumas com as mãos presas, outras sentadas junto a pequenas bolsas. Uma mulher de cabelos curtos segurava o braço de um homem mais velho que mal conseguia ficar de pé.
 
 Kord viu um guarda jogar as roupas e os pertences dos prisioneiros dentro de uma caixa.
@@ -575,8 +561,6 @@ O careca olhou para ele e entendeu. Aproveitou que o guarda deixara o velho esco
 — Aquela ali. É a minha.
 
 O guarda puxou a jaqueta da caixa e a jogou na direção dele. Kord vestiu-a sem colocar a mão no bolso.
-
-***
 
 A nave de transporte não tinha janelas. Os homens os dividiram em dois compartimentos, separando algumas pessoas que haviam sido compradas por contratantes diferentes. O’reilly pediu que os cinco permanecessem juntos, alegando que Genrir precisava de ajuda para se mover.
 
