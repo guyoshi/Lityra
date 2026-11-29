@@ -126,8 +126,6 @@ Ela foi pra cabine. Vivian recolheu a tigela de Kord e apontou pros pés dele, q
 
 Vivian virou-se, apontou pra cadeira e arqueou as sobrancelhas. Ele tirou os pés. Genrir começou a rir.
 
-***
-
 Eu tava na cabine de comando quando o receptor de comunicações emitiu um sinal estranho. Não reconheci o aviso. O receptor soltou três notas curtas, fez uma pausa e repetiu as mesmas três notas. Amanda se aproximou do painel auxiliar.
 
 — Parece um pedido de socorro. Deixa eu ver de onde veio.
@@ -253,8 +251,6 @@ Kord pegou o próprio capacete.
 Genrir bateu no meu ombro.
 
 — Bora, capitão.
-
-***
 
 A Princesa nos deixou a uma distância segura do destroço. Saímos pela câmara externa, presos às linhas de segurança até atravessarmos a região de fragmentos maiores.
 
@@ -473,8 +469,6 @@ Eu ainda tava agarrado à borda da entrada quando vi uma caixa de carga passar g
 — DEIXA ESSA PORRA!
 
 Olhei pra caixa. A parte boa de ser rico era não precisar arriscar a vida por uma caixa que talvez contivesse meias. Soltei a barra e fui atrás deles.
-
-***
 
 Vivian já tinha preparado um lugar para Sargas na enfermaria improvisada da Princesa.
 
