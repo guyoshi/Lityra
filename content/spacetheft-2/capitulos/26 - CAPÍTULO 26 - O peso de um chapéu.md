@@ -78,9 +78,7 @@ Hardman olhou pra espada no meu cinturão.
 
 Seel acompanhou o trabalho do engenheiro. Quando Hardman terminou, consegui manter o antebraço um pouco afastado do peito. Ainda mexia os dedos. O sujeito fechou a proteção e pediu que eu não tentasse alterar a posição novamente.
 
-Agradeci. Hardman voltou aos controles.
-
-Deixamos Hardman com os controles e seguimos pelas passagens que os trabalhadores haviam recuperado. O caminho até a proa tava cheio de gente. Tivemos de abrir espaço pra uma mulher que descia com uma manta suja de sangue nos braços.
+Agradeci e seguimos pelas passagens que os trabalhadores haviam recuperado, enquanto Hardman voltava aos controles. O caminho até a proa tava cheio de gente. Tivemos de abrir espaço pra uma mulher que descia com uma manta suja de sangue nos braços.
 
 O’reilly acompanhou a gente até o posto que os trabalhadores haviam ocupado perto de um dos elevadores. Genrir apareceu carregando a pistola e uma espada que parecia ter encontrado em algum lugar particularmente sujo. Tava com um pedaço de tecido amarrado em torno da cabeça.
 
