@@ -121,7 +121,8 @@
       "signupAvailable": false,
       "series": "Spacetheft",
       "order": 2,
-      "artBase": "https://guyoshi.github.io/dimensoesinfinitassite/assets/books/spacetheft/livro-2/"
+      "artBase": "https://guyoshi.github.io/dimensoesinfinitassite/assets/books/spacetheft/livro-2/",
+      "cover": "assets/covers/spacetheft-2.webp?v=3e29adcfdad8e7f1"
     },
     {
       "id": "viajantes-dimensionais-2",
