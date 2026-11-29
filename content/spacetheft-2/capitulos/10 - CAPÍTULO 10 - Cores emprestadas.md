@@ -1,4 +1,4 @@
-— Jasmey, mesmo que vendêssemos a Prosépina, não conseguiríamos comprar isto e preparar uma expedição.
+— Jasmey, com o que ainda temos disponível, não conseguiríamos comprar isto e preparar uma expedição.
 
 Hardman virou o painel na minha direção. De um lado tinha o que restava dos nossos créditos, do outro o orçamento de uma cápsula de exploração usada que o Kurt havia encontrado. Fiz a conta duas vezes, na esperança de que tivesse lido algum dos números errado.
 
@@ -32,9 +32,7 @@ Amanda veio do alojamento e colocou uma jarra de água sobre a mesa.
 
 — E a transportadora que o Daven mencionou?
 
-Luna abriu a relação de equipamentos. A Larex levava uma cápsula abissal, suprimentos pra uma colônia de extração e alguns recipientes de instrumentos científicos. O carregamento passaria por um entreposto de transbordo antes de seguir viagem.
-
-Hardman examinou a imagem da cápsula.
+Luna abriu a relação de equipamentos. A Larex levava uma cápsula abissal, suprimentos pra uma colônia de extração e alguns recipientes de instrumentos científicos. O carregamento passaria por um entreposto de transbordo antes de seguir viagem. Hardman examinou a imagem da cápsula.
 
 — Esta, sim, merece consideração.
 
@@ -42,11 +40,9 @@ Hardman examinou a imagem da cápsula.
 
 Kurt abriu a boca pra me lembrar da conta. Amanda pegou o painel antes que ele terminasse. Tinha convivido comigo tempo suficiente pra saber que eu já não tava pensando em comprar porra nenhuma.
 
- — Quero saber onde ela vai estar.
+— Quero saber onde ela vai estar.
 
-Luna mostrou a rota.
-
-O’reilly inclinou-se sobre a mesa.
+Luna mostrou a rota. O’reilly inclinou-se sobre a mesa.
 
 — Não vamos atacar uma nave dessas no meio do porto. Tem trabalhador pra todo lado, e a segurança de Velas já tá de olho na gente.
 
@@ -56,7 +52,7 @@ Kord tava encostado junto à passagem.
 
 — E depois, Badrock? Tu lembra do transporte que a Fera abriu no meio? Uma bala no lugar errado e a gente vai ter que catar a porra da cápsula no espaço.
 
-— Não vamos abrir buraco nenhum — respondeu Amanda, olhando também pro Genrir, que acabava de aparecer. — Nem adianta pegar aquela arma que tu comprou.
+— Não vamos abrir buraco nenhum — respondeu Amanda, olhando também pro Genrir, que acabava de aparecer. — Nem adianta começar a escolher arma, Genrir.
 
 Hardman olhou pra mim.
 
@@ -146,9 +142,7 @@ Hardman examinou o painel que ela usava.
 
 — Conferi os dois. Agora, se você me perguntar qualquer coisa sobre os registros do motor, vai ter que abrir aquela tampa e olhar sozinho.
 
-Ela ofereceu uma ferramenta ao engenheiro.
-
-Hardman pegou a ferramenta. Kurt, que já tava abrindo uma das tampas de acesso, chamou-o pra mostrar onde estavam os componentes. Os dois desapareceram pela passagem.
+Ela ofereceu uma ferramenta ao engenheiro. Hardman pegou a ferramenta. Kurt, que já tava abrindo uma das tampas de acesso, chamou-o pra mostrar onde estavam os componentes. Os dois desapareceram pela passagem.
 
 Genrir se aproximou de mim.
 
@@ -162,11 +156,7 @@ Amanda empurrou uma caixa na direção de Genrir.
 
 ***
 
-Deixamos Velas em duas naves.
-
-A Supernova de Antares faria a inspeção. A Prosépina aguardaria fora do corredor de trânsito, com Kurt no comando e Tessel acompanhando os sensores. Kord não tinha gostado muito de ficar longe de Vivian, mas a ruiva fez questão de participar da equipe que verificaria o equipamento. Hardman precisava de alguém que conhecesse suas ferramentas e pudesse ajudá-lo quando chegasse à cápsula.
-
-Amanda distribuiu os comunicadores.
+Deixamos Velas em duas naves. A Supernova de Antares faria a inspeção. A Prosépina aguardaria fora do corredor de trânsito, com Kurt no comando e Tessel acompanhando os sensores. Kord não tinha gostado muito de ficar longe de Vivian, mas a ruiva fez questão de participar da equipe que verificaria o equipamento. Hardman precisava de alguém que conhecesse suas ferramentas e pudesse ajudá-lo quando chegasse à cápsula. Amanda distribuiu os comunicadores.
 
 — Ninguém sai atirando antes de saber o que tá do outro lado. O objetivo é o equipamento, não a nave.
 
@@ -228,11 +218,7 @@ As luzes dos veículos de sinalização do corredor comercial formavam uma linha
 
 — É a Larex — disse Nixara.
 
-Aproximei-me.
-
-A bandeira do transporte apareceu acima do casco. Era a imagem de três círculos verdes. A nossa projeção mudou pouco antes de entrarmos em seu campo de comunicação.
-
-Luna ocupou o assento ao meu lado.
+Aproximei-me. A bandeira do transporte apareceu acima do casco. Era a imagem de três círculos verdes. A nossa projeção mudou pouco antes de entrarmos em seu campo de comunicação. Luna ocupou o assento ao meu lado.
 
 — Deixa o O’reilly falar. Se te der vontade de contar alguma vantagem, fala no meu ouvido que eu finjo que acredito.
 
@@ -298,11 +284,7 @@ O mecanismo de acoplamento fechou-se, e Amanda apareceu na cabine assim que o pa
 
 ***
 
-O homem que nos recebeu chamava-se Iven Sar.
-
-Tinha uma barba curta, os cabelos presos num rabo pequeno e um olho esquerdo de cor dourada. O outro era castanho. Usava uma roupa verde com diversos bolsos e carregava um painel no qual constavam as informações da carga.
-
-Olhou pra Amanda, Nixara, Hardman e Vivian.
+O homem que nos recebeu chamava-se Iven Sar. Tinha uma barba curta, os cabelos presos num rabo pequeno e um olho esquerdo de cor dourada. O outro era castanho. Usava uma roupa verde com diversos bolsos e carregava um painel no qual constavam as informações da carga. Olhou pra Amanda, Nixara, Hardman e Vivian.
 
 — São todos da inspeção?
 
@@ -312,19 +294,11 @@ Hardman ajeitou os óculos.
 
 — Boa viagem.
 
-Vivian acenou.
-
-Iven olhou pro instrumento que ela trazia e depois pro documento que Nixara mostrou.
+Vivian acenou. Iven olhou pro instrumento que ela trazia e depois pro documento que Nixara mostrou.
 
 — Por aqui.
 
-Amanda fez sinal pelo comunicador pra que Kord, Buni, Grall e Genrir aguardassem junto à nossa escotilha. Eu tava na nave, mas conseguia ver parte do corredor pela câmera de Amanda.
-
-Iven levou os quatro ao compartimento de carga.
-
-A cápsula era maior do que parecia na fotografia. Tinha uma forma arredondada, duas janelas pequenas e um conjunto de propulsores protegidos por estruturas grossas. Os manipuladores estavam dobrados contra a parte inferior do casco.
-
-Tava linda.
+Amanda fez sinal pelo comunicador pra que Kord, Buni, Grall e Genrir aguardassem junto à nossa escotilha. Eu tava na nave, mas conseguia ver parte do corredor pela câmera de Amanda. Iven levou os quatro ao compartimento de carga. A cápsula era maior do que parecia na fotografia. Tinha uma forma arredondada, duas janelas pequenas e um conjunto de propulsores protegidos por estruturas grossas. Os manipuladores estavam dobrados contra a parte inferior do casco. Tava linda.
 
 — Caralho — falei.
 
@@ -340,9 +314,7 @@ Hardman começou a examinar o equipamento. Iven ficou ao lado dele.
 
 — Não pretendo ligar. Posso verificar a identificação da unidade?
 
-Iven apontou pra uma placa.
-
-Enquanto Hardman e Vivian examinavam a cápsula, Amanda olhou em volta. O compartimento tinha vários recipientes presos ao piso. Perto da parede, havia seis jaulas. De dentro delas vinha um barulho que o comunicador não reproduzia muito bem.
+Iven apontou pra uma placa. Enquanto Hardman e Vivian examinavam a cápsula, Amanda olhou em volta. O compartimento tinha vários recipientes presos ao piso. Perto da parede, havia seis jaulas. De dentro delas vinha um barulho que o comunicador não reproduzia muito bem.
 
 — O que estão transportando ali? — perguntou ela.
 
@@ -356,9 +328,7 @@ Uma das criaturas encostou-se às barras. Era um bicho comprido, de seis pernas,
 
 — Se não encostar neles, não.
 
-Hardman chamou Vivian. A ruiva segurou a lanterna enquanto ele examinava o conjunto de conexões na lateral da cápsula.
-
-Nixara recebeu uma notificação no painel.
+Hardman chamou Vivian. A ruiva segurou a lanterna enquanto ele examinava o conjunto de conexões na lateral da cápsula. Nixara recebeu uma notificação no painel.
 
 — Puta merda. A consulta voltou — disse Nixara pelo nosso canal. — Pediram que a nave da autoridade repita a identificação.
 
@@ -368,15 +338,11 @@ Luna aproximou o rosto do painel.
 
 — Era. O relé deve estar mais perto do que estimamos. Quando compararem a resposta com o nosso registro, acabou.
 
-Nixara fechou o documento.
-
-Iven recebeu uma chamada.
+Nixara fechou o documento. Iven recebeu uma chamada.
 
 — Um instante.
 
-Afastou-se dos outros. Amanda levou a mão à cintura.
-
-O’reilly levantou-se da cadeira.
+Afastou-se dos outros. Amanda levou a mão à cintura. O’reilly levantou-se da cadeira.
 
 — Jasmey, espera. Ainda dá pra conversar.
 
@@ -406,13 +372,13 @@ Hardman ficou tão sem graça que não respondeu.
 
 — A gente precisa da cápsula, Iven. Só dela. Não vamos levar os outros volumes.
 
-O homem levantou as mãos.
+O homem segurou o painel junto ao peito.
 
 — Se levarem aquilo, vão cobrar de mim. Eu sou responsável por cada peça que entrou aqui!
 
 Amanda indicou o painel que ele ainda segurava.
 
-— Deixa eles cobrarem da gente. Agora larga isso, por favor.
+— Deixa eles cobrarem da gente. Agora põe o painel no chão, por favor.
 
 Mandei Kord e os outros entrarem. O’reilly foi com eles. Luna ficou na cabine enquanto eu verificava a conexão entre os compartimentos das duas naves.
 
@@ -428,15 +394,11 @@ Luna ligou o comunicador.
 
 — Assim que terminarmos.
 
-A comunicação foi interrompida.
-
-O alarme da Larex começou a tocar.
+A comunicação foi interrompida. O alarme da Larex começou a tocar.
 
 — Merda — falei.
 
-Corri pra passagem de acoplamento.
-
-Quando cheguei ao compartimento, Hardman já tinha aberto uma das proteções de transporte da cápsula. Vivian segurava as ferramentas. Buni e Kord estavam ajudando a retirar os suportes que a mantinham presa ao piso.
+Corri pra passagem de acoplamento. Quando cheguei ao compartimento, Hardman já tinha aberto uma das proteções de transporte da cápsula. Vivian segurava as ferramentas. Buni e Kord estavam ajudando a retirar os suportes que a mantinham presa ao piso.
 
 — Precisamos da energia da plataforma de carga — disse Hardman. — O equipamento não pode ser arrastado.
 
@@ -444,9 +406,7 @@ Grall foi até Iven.
 
 — Onde tá o controle?
 
-O homem apontou pra parede.
-
-Grall chamou Genrir, que foi até lá e encontrou o painel.
+O homem apontou pra parede. Grall chamou Genrir, que foi até lá e encontrou o painel.
 
 — Ô, Hardman! Qual desses botões levanta a máquina?
 
@@ -460,21 +420,13 @@ Uma pancada atingiu a porta de acesso. Amanda virou-se. O’reilly aproximou-se 
 
 — Pois pede que ela tire pelo menos os trabalhadores desse corredor, Luna. A gente não vai ficar aqui muito mais tempo.
 
-Hardman chamou Grall e Genrir. Tava explicando quais suportes precisavam ser recolhidos quando ouvi um disparo.
-
-O painel da porta soltou fumaça.
-
-Amanda e O’reilly recuaram pra trás de um recipiente. A entrada abriu parcialmente. Um sujeito de uniforme apontou uma arma através da abertura.
-
-Genrir ergueu a pistola.
+Hardman chamou Grall e Genrir. Tava explicando quais suportes precisavam ser recolhidos quando ouvi um disparo. O painel da porta soltou fumaça. Amanda e O’reilly recuaram pra trás de um recipiente. A entrada abriu parcialmente. Um sujeito de uniforme apontou uma arma através da abertura. Genrir ergueu a pistola.
 
 — AMANDA, O SUJEITO TÁ MIRANDO PRA CÁ!
 
 — ESPERA!
 
-O sujeito atirou.
-
-Atingiu uma das caixas atrás de nós. Grall puxou Genrir pro lado, e Amanda respondeu. O homem recuou.
+O sujeito atirou. Atingiu uma das caixas atrás de nós. Grall puxou Genrir pro lado, e Amanda respondeu. O homem recuou.
 
 Mais dois disparos vieram da passagem. Um deles atingiu uma das barras das jaulas.
 
@@ -486,11 +438,7 @@ Correu em direção ao centro do compartimento com as abas azuis da cabeça aber
 
 — NÃO ATIRA! — gritou Iven.
 
-O bicho passou por Genrir, derrubou uma caixa e agarrou a manga de Grall com os dentes.
-
-Grall tentou puxar o braço.
-
-A criatura puxou de volta.
+O bicho passou por Genrir, derrubou uma caixa e agarrou a manga de Grall com os dentes. Grall tentou puxar o braço. A criatura puxou de volta.
 
 — Ô, FILHO DA PUTA!
 
@@ -498,19 +446,11 @@ Genrir começou a rir.
 
 — Tem que pedir licença pra tirar a roupa!
 
-O animal soltou a manga e avançou na direção dele.
-
-Genrir parou de rir.
-
-Correu.
+O animal soltou a manga e avançou na direção dele. Genrir parou de rir. Correu.
 
 ***
 
-Em poucos ectons, tinha gente dos dois lados da porta atirando e um bicho correndo entre as caixas. Iven tentava alcançar uma das jaulas. Amanda pediu que O’reilly o ajudasse a sair da linha de tiro.
-
-A criatura parou diante de Buni.
-
-O grandalhão ergueu as mãos.
+Em poucos ectons, tinha gente dos dois lados da porta atirando e um bicho correndo entre as caixas. Iven tentava alcançar uma das jaulas. Amanda pediu que O’reilly o ajudasse a sair da linha de tiro. A criatura parou diante de Buni. O grandalhão ergueu as mãos.
 
 — Calma, bichinho. Eu não vou te fazer nada.
 
@@ -536,21 +476,15 @@ Buni pegou o saco. Retirou um pedaço do alimento e colocou-o no chão. A criatu
 
 Deu outro passo pra trás e colocou mais um pedaço no chão. Na Lebargan, teriam abatido o bicho e servido no refeitório antes de perguntar de quem era. Buni tava conseguindo fazer um animal de seis pernas atravessar um tiroteio sem dar uma patada em ninguém. Bom, pelo menos desde que o saco de comida apareceu.
 
-Vivian apareceu ao lado dele. Fez um sinal pra que mantivesse a distância, depois apontou pra uma jaula de transporte vazia no outro canto. Buni entendeu. Começou a conduzir o animal naquela direção.
-
-Kord tava ajudando Hardman a mover a cápsula.
+Vivian apareceu ao lado dele. Fez um sinal pra que mantivesse a distância, depois apontou pra uma jaula de transporte vazia no outro canto. Buni entendeu. Começou a conduzir o animal naquela direção. Kord tava ajudando Hardman a mover a cápsula.
 
 — Vivian! Sai de perto dessa porra!
 
-Ela fez sinal pra que esperasse.
-
-O careca olhou pro Buni.
+Ela fez sinal pra que esperasse. O careca olhou pro Buni.
 
 — Se esse bicho fizer alguma coisa com ela, eu te enfi...
 
-Um disparo atingiu a estrutura da cápsula.
-
-Hardman levantou a cabeça.
+Um disparo atingiu a estrutura da cápsula. Hardman levantou a cabeça.
 
 — CUIDADO!
 
@@ -592,9 +526,7 @@ Um dos guardas avançou pela passagem. Amanda acertou a arma dele com um disparo
 
 — Escuta, a gente já vai embora. Se continuar esse tiroteio, vão acabar atingindo os animais ou o casco. Fala com a comandante.
 
-Iven olhou pra jaula.
-
-Pegou seu comunicador.
+Iven olhou pra jaula. Pegou seu comunicador.
 
 — Comandante, parem de atirar dentro do compartimento! A carga tá sendo atingida!
 
@@ -602,17 +534,11 @@ A resposta não veio na mesma hora. O sujeito repetiu.
 
 — Temos animais soltos e equipamentos danificados. Parem!
 
-Os disparos cessaram por alguns ectons.
-
-Amanda olhou pra nós.
+Os disparos cessaram por alguns ectons. Amanda olhou pra nós.
 
 — Vão!
 
-Buni correu pra ajudar Kord. Vivian recuperou a caixa de ferramentas e Tessel, pelo comunicador da Prosépina, orientou Hardman sobre os pontos de fixação que tinham medido antes da partida.
-
-A cápsula chegou à abertura.
-
-Era apertado pra caralho.
+Buni correu pra ajudar Kord. Vivian recuperou a caixa de ferramentas e Tessel, pelo comunicador da Prosépina, orientou Hardman sobre os pontos de fixação que tinham medido antes da partida. A cápsula chegou à abertura. Era apertado pra caralho.
 
 — Pelas medidas que fizemos no hangar, deveria passar — disse Hardman.
 
@@ -628,17 +554,11 @@ Grall e Kord puxaram o suporte com toda a força. Genrir tentou ajudar e quase p
 
 — TÔ TIRANDO!
 
-A peça soltou.
-
-Buni empurrou a plataforma e a cápsula finalmente atravessou a abertura.
+A peça soltou. Buni empurrou a plataforma e a cápsula finalmente atravessou a abertura.
 
 ***
 
-De volta à Supernova de Antares, Hardman e Vivian começaram a fixar a cápsula nos pontos de carga. Nixara levou o painel de inspeção à cabine. Grall ajudou Kord a recolher a conexão externa.
-
-Genrir entrou por último.
-
-Genrir começou a contar o pessoal. Amanda o interrompeu quando viu O’reilly chegando com Iven, que tava com um corte na testa.
+De volta à Supernova de Antares, Hardman e Vivian começaram a fixar a cápsula nos pontos de carga. Nixara levou o painel de inspeção à cabine. Grall ajudou Kord a recolher a conexão externa. Genrir veio atrás dos outros e começou a contar o pessoal. Amanda o interrompeu quando viu O’reilly chegando com Iven, que tava com um corte na testa.
 
 — Tem certeza de que não quer que a Vivian veja isso, meu amigo? — perguntou O’reilly.
 
@@ -654,11 +574,7 @@ Amanda esperou que ele voltasse à Larex antes de fechar a entrada.
 
 — Jasmey, pode sair.
 
-Corri pra cabine.
-
-Luna se afastou do assento assim que cheguei. A estrutura de acoplamento foi recolhida, e puxei a nave pra trás.
-
-A comandante da Larex apareceu na tela.
+Corri pra cabine. Luna se afastou do assento assim que cheguei. A estrutura de acoplamento foi recolhida, e puxei a nave pra trás. A comandante da Larex apareceu na tela.
 
 — Vocês vão responder por isso.
 
@@ -666,9 +582,7 @@ A comandante da Larex apareceu na tela.
 
 — Jasmey — disse O’reilly.
 
-A mulher desligou.
-
-A Larex começou a se afastar. Kurt avisou que duas assinaturas de embarcações comerciais haviam surgido perto do corredor, mas nenhuma delas parecia estar vindo atrás de nós.
+A mulher desligou. A Larex começou a se afastar. Kurt avisou que duas assinaturas de embarcações comerciais haviam surgido perto do corredor, mas nenhuma delas parecia estar vindo atrás de nós.
 
 Recolhi a bandeira emprestada. Nixara restaurou os registros originais da nave depois que nos afastamos do transporte. A Supernova de Antares voltou a exibir a própria bandeira.
 
@@ -728,9 +642,7 @@ Vivian fez dois sinais e tentou pegar o curativo da mão dele.
 
 — Eu sei que tu sabe fazer, mulher. Deixa eu fazer uma vez, porra.
 
-Vivian estendeu a mão.
-
-Buni veio até nós.
+Vivian estendeu a mão. Buni veio até nós.
 
 — Acho que ele tava assustado porque tava todo mundo atirando — disse Buni.
 
@@ -754,9 +666,7 @@ Genrir abriu um sorriso, mostrando a falta do dente.
 
 — Porque eu o impedi — completou Hardman.
 
-Genrir fechou a boca.
-
-O’reilly chegou com Luna e Nixara. Trazia um painel com a resposta de Daven à mensagem que havíamos enviado antes de sair de Velas.
+Genrir fechou a boca. O’reilly chegou com Luna e Nixara. Trazia um painel com a resposta de Daven à mensagem que havíamos enviado antes de sair de Velas.
 
 — O contato conseguiu falar com o Vardek. Ele tá disposto a receber a gente no entreposto.
 
