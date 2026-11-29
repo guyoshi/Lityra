@@ -250,13 +250,13 @@ Olhei pro sujeito.
 
 Seel ficou em silêncio por um instante.
 
-— Você solicitou a informação. Não recebi instrução para ocultá-la.
+— Você solicitou a informação.
 
-— Solicitei em Lylac também. Quase arrancou a minha porra de braço.
+— Solicitei quando tu tava preso debaixo daquela porra de plataforma também. Tu disse que não tinha autorização.
 
-— Naquela ocasião, minha instrução era recuperar a chave.
+— Enquanto seguia a instrução de Nastácia, não tinha autorização para responder sobre Amanda. Já não estou impedido de fornecer essa informação.
 
-— E agora?
+— E a instrução de recuperar a chave?
 
 O androide olhou pra passagem. Havia um grupo de trabalhadores tentando retirar uma corrente presa ao piso. Um deles utilizava a ferramenta que Hardman deixara ali.
 
