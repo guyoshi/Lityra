@@ -698,11 +698,11 @@ Ela ficou me olhando.
 
 Amanda apareceu no corredor e me perguntou, em voz baixa, por que eu tinha trazido todo mundo.
 
-— Negócios.
+— Negócios. A Luna conhece um sujeito que pode ajudar com a Fera.
 
-— A gente mal conhece essas pessoas.
+— E precisava trazer todo mundo? Jasmey, não quero mais ninguém entrando nos alojamentos. A gente acabou de recuperar as coisas que roubaram de vocês.
 
-— Por isso trouxe. Pra você conhecer.
+Antes que respondesse, Amanda chamou O’reilly e pediu que arranjasse lugar pra conversa perto da cabine. Pelo jeito, eu tinha convidado cinco pessoas pra dentro de uma nave que não era só minha sem perguntar a ninguém.
 
 Genrir vinha atrás dela. Olhou pra Luna, abriu um sorriso e estendeu a mão.
 
@@ -740,17 +740,19 @@ Vivian segurou o braço dele e fez um sinal. Kord olhou pra ela.
 
 Luna levantou as mãos.
 
-— Não vim comprar a nave.
+— Não vim comprar a nave, Kord.
 
-— Você não comprou a outra.
+— Nem comprou a outra, filha da puta.
 
-— É verdade.
+Luna não riu dessa vez.
+
+— Não vou fingir que não roubei vocês. Tô aqui porque o Badrock tem um negócio que me interessa. Se tu não quiser fazer parte dele, não preciso que faça.
 
 Kord olhou pra mim.
 
-— E tu tá rindo do quê?
+— Escutou isso, Badrock?
 
-— Nada.
+Fingi que tava ocupado procurando uma cadeira.
 
 O’reilly se apresentou aos demais. Tessel pediu licença pra ver o modelo do painel da cabine, e Amanda mostrou o equipamento sem permitir que ele tocasse nos comandos. Grall viu um dos instrumentos que Kord deixara perto da parede.
 
@@ -812,7 +814,9 @@ Continuei lendo.
 
 — E se eu fizer uma coisa foda que não tava no combinado?
 
-— Aí você conversa com os outros quando voltar.
+Kurt indicou uma anotação no documento.
+
+— Uma vez tive que ficar numa doca consertando o propulsor enquanto o resto do pessoal foi atrás da carga. Não era o trabalho que eu tinha combinado fazer. Na volta, a gente acertou a minha parte. Se quiser mais, conversa com quem fez o resto do serviço contigo.
 
 Olhei pra Luna.
 
@@ -834,19 +838,13 @@ O’reilly puxou o painel pra si.
 
 — E essa parte aqui? Cada pessoa pode recusar uma expedição?
 
-— Pode. Só não pode receber parte de um serviço que não fez — disse Nixara.
+— Pode. Só não recebe parte de um serviço que não fez — explicou Nixara. — Se estiver tomando conta da nave enquanto os outros descem, tá trabalhando. Tem direito à parte dele.
 
-— E se alguém ficar na nave tomando conta enquanto os outros descem?
+O’reilly passou o painel pro Kord, que tava sentado do outro lado da mesa. O careca leu aquela linha antes de devolver o aparelho.
 
-— Isso é trabalho. Recebe parte.
+— Quero isso aí no nosso acordo também.
 
-O’reilly assentiu.
-
-— Faz sentido.
-
-Amanda olhou pra mim.
-
-— Faz mesmo.
+Amanda concordou. Tinha um monte de gente prestando atenção naquela porra de documento que eu nem pretendia assinar.
 
 — Na hora que uma nave vier atirando na nossa bunda, quero ver vocês fazendo votação.
 
