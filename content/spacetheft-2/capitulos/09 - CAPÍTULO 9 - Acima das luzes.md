@@ -58,8 +58,6 @@ Tiramos os cintos. Luna pegou a jaqueta.
 
 — E deixa que eu falo com ele, tá? Quero que o sujeito continue falando comigo depois que a gente sair.
 
-***
-
 O homem que procurávamos se chamava Daven. Vendia refeições num daqueles estabelecimentos em que as pessoas sentavam diante de uma janela e recebiam a comida numa bandeja que saía da própria mesa.
 
 Tinha o cabelo grisalho cortado rente à cabeça, um bigode fino e uma barriga bastante maior do que o avental permitia esconder. Vi o sujeito erguer dois dedos na direção da Luna quando chegamos. Ela sentou-se diante dele, e me acomodei ao seu lado.
@@ -134,8 +132,6 @@ Luna tirou mais duas fichas do bolso. Daven pegou a primeira e olhou pra segunda
 
 Guardou também a segunda ficha.
 
-***
-
 Comprei duas bebidas numa máquina perto da saída. Luna andava devagar pelo corredor, de olho nos dados que tinha recebido.
 
 — E aí, já dá pra planejar a viagem?
@@ -203,8 +199,6 @@ Uma voz saiu do painel, avisando que a porta direita estava aberta.
 — Obrigado, filho da puta! — gritou Luna.
 
 A voz repetiu o aviso.
-
-***
 
 Achei que tínhamos perdido o sujeito, até um carro preto aparecer por baixo da faixa de trânsito e subir atrás de nós.
 
@@ -358,8 +352,6 @@ Luna olhou pelo espaço onde antes havia uma porta.
 
 Segui pela via.
 
-***
-
 Paramos numa plataforma de serviço de um prédio que tava sendo reformado. Havia bobinas, pedaços de revestimento e umas lonas enormes presas às estruturas. Luna desceu pra examinar o estrago.
 
 — Puta que pariu.
@@ -495,8 +487,6 @@ Corri atrás dela, que desviou por trás de uma das bobinas. Consegui agarrá-la
 — Insuportável.
 
 Ela me puxou pela gola. Prendi-a junto ao meu peito e correspondi ao beijo. A música continuava tocando sobre a bobina.
-
-***
 
 Quando voltamos ao porto, Kurt e Nixara estavam esperando perto da plataforma. Hardman veio atrás deles, carregando uma bolsa de ferramentas. Luna estacionou com cuidado. Kurt examinou a lateral do veículo.
 
