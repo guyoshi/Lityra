@@ -92,8 +92,6 @@ Taryn se levantou.
 
 Ele ficou olhando para ela até que se afastasse.
 
-***
-
 Kole estava deitado debaixo do motor de uma subnave quando Taryn chegou à doca da popa. Só se viam suas botas e o painel de diagnóstico apoiado junto ao quadril.
 
 — Você perdeu a cabeça?
@@ -179,8 +177,6 @@ Ela se levantou.
 Kole fez uma careta.
 
 — Leva pelo menos alguma coisa pra beber.
-
-***
 
 Elara chegou antes de Mavren. Trouxe quatro pães e reclamou que havia precisado atravessar o refeitório inteiro para consegui-los. Kole estava sentado junto à mesa de ferramentas, com o visor do bracelete aberto.
 
@@ -276,8 +272,6 @@ Durante o resto do turno, discutiram onde poderiam encontrar pessoas dispostas a
 
 Quando terminaram, Elara recolheu os pães que sobraram. Kole apagou a tabela do visor sob o olhar de Mavren. Taryn ajudou a recolocar as ferramentas nos lugares em que as haviam encontrado. Um turno de trabalho começaria naquela sala dali a pouco, e nenhum dos mecânicos que entrassem teria motivo para imaginar que quatro Dales tinham passado parte da volta discutindo quem poderia mandar na Lebargan.
 
-***
-
 Na volta seguinte, Taryn recebeu uma mensagem do homem das comunicações. Ele queria levar mais dois Dales.
 
 Taryn leu o texto no dormitório e respondeu apenas com o horário. Não tinha conseguido reunir três pessoas novas de uma só vez desde que começara aquelas conversas. Vestiu o uniforme, prendeu a espada à cintura e desceu para o refeitório, onde encontrou Elenko na fila.
@@ -331,8 +325,6 @@ Ela acertou-lhe uma cabeçada no queixo. O Major recuou um passo, surpreso. Depo
 — Gostei dessa.
 
 Segurou-a pela nuca e a empurrou para fora.
-
-***
 
 O caminho até o Salão de Conselho foi curto. Taryn imaginou que fossem levá-la a uma cela, mas os guardas entraram pela mesma passagem por onde os membros dos Nove costumavam circular.
 
