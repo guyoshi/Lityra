@@ -88,8 +88,6 @@ O sujeito tirou as mãos dos controles e se levantou.
 
 — Se quiser entregar os dois, vai ter que fazer isso sem mim.
 
-***
-
 Fui atrás das armas que Grall guardava no compartimento de carga. O sujeito me alcançou junto ao armário e colocou a mão sobre a porta antes que conseguisse abri-la.
 
 — Badrock, se quiser me acertar, acerta. Mas não abre esse negócio.
@@ -153,8 +151,6 @@ Luna ficou parada. Tinha um pouco de sangue seco perto da orelha, que eu não ha
 — Jasmey... desculpa.
 
 Saí dali antes que dissesse alguma coisa que não queria dizer.
-
-***
 
 A unidade de embarque dos caçadores era pequena, mas o compartimento de transferência comportava seis homens armados. O sujeito da proteção no queixo foi o primeiro a entrar. Trouxe um painel com as duas ordens de recompensa e pediu que déssemos alguns passos pra frente.
 
@@ -237,8 +233,6 @@ Levaram o Hardman primeiro. Luna se aproximou de mim antes que eu atravessasse a
 — Fica com a porra da porta, querida.
 
 Entrei na unidade de embarque.
-
-***
 
 O homem do queixo de metal se chamava Rask. Descobri o nome porque o sujeito que pilotava a unidade começou a reclamar que ele tinha prometido uma transferência mais rápida. O piloto tava preocupado com o tempo que precisaríamos passar sobre a atmosfera de Valon. Rask mandou que se preocupasse com a própria função.
 
@@ -331,8 +325,6 @@ O engenheiro olhou pro meu braço.
 — Na última vez, sim.
 
 Voltou a examinar o painel. Fiquei tentando lembrar quantos outros propulsores já havia estragado desde que conheci o sujeito.
-
-***
 
 A nave já havia deixado a atmosfera quando ouvimos os primeiros gritos vindos da cabine.
 
