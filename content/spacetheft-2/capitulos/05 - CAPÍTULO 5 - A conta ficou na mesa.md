@@ -108,8 +108,6 @@ Antes que pudesse responder, a luz acima da porta mudou de cor.
 
 Levantei-me.
 
-***
-
 A mulher de cabelos brancos tava sentada do outro lado da mesa, com o Nixstick apoiado sobre um recipiente estreito. Um oficial permanecia junto à porta. Sentei na cadeira que me indicaram.
 
 — Que cheiro bom. O que é isso, por sinal? Achei que fosse proibido fumar numa prisão.
@@ -202,8 +200,6 @@ Fiquei olhando a imagem da nossa carga.
 
 Cyrus chamou o guarda.
 
-***
-
 Quando voltei à cela, Amanda já estava lá.
 
 — Você contou do gerbe?
@@ -286,8 +282,6 @@ Hardman acompanhou seu olhar.
 
 — Está.
 
-***
-
 Ficamos detidos por mais de uma volta. Toda vez que perguntávamos quando poderíamos sair, os guardas diziam que a investigação ainda não tinha terminado.
 
 O Dr. Halverin confirmou que a amostra apresentava propriedades compatíveis com os registros antigos do gerbe. Cyrus ordenou que mantivessem a carga sob apreensão até verificarem sua origem. Hardman foi chamado novamente para falar sobre a Aurora e os registros do buraco negro.
@@ -347,8 +341,6 @@ Genrir olhou pra mim.
 — Ouviu, capitão?
 
 Mostrei o dedo do meio.
-
-***
 
 A oportunidade veio quando chamaram Vivian para uma nova verificação de identidade.
 
@@ -434,8 +426,6 @@ Hardman chegou ao painel do suporte e pediu que eu ligasse os sistemas internos.
 
 Genrir ficou na escotilha até Hardman voltar. O’reilly ajudou o engenheiro a subir. Amanda fechou a entrada. A estrutura de contenção se soltou. Puxei a Prosépina pra cima e passei pela abertura antes que a barreira terminasse de fechar.
 
-***
-
 Saímos do entreposto com três embarcações da Sombra atrás de nós.
 
 Desacoplada, a Prosépina era muito mais ágil. Fiz uma curva em torno da estrutura externa da estação. Amanda encontrou uma trajetória livre dos veículos de patrulha, e Hardman verificou a energia disponível.
@@ -469,8 +459,6 @@ Amanda transmitiu o pedido de entrada da Prosépina como embarcação civil em t
 — Agora entra, irmão.
 
 Entramos e deixamos as naves policiais pra trás.
-
-***
 
 Kord foi o primeiro a pedir uma bebida.
 
