@@ -1,196 +1,102 @@
 Hardman retirou a proteção do meu braço e colocou-a sobre a mesa.
 
-— Mexa os dedos.
+Hardman pediu que mexesse os dedos e depois tentasse dobrar o cotovelo. Mal comecei a fazer força e o engenheiro segurou meu braço.
 
-Mexi.
+— Não force, Jasmey. Deixe-me ver o que aconteceu aqui.
 
-— Agora tente dobrar o cotovelo.
+Aproximou a lanterna da articulação. Tinha uma peça de metal deformada entre dois dos componentes que ele havia instalado em Velas.
 
-Tentei.
+— Foi bem pior desta vez. Não tenho uma articulação nova para substituir esta, mas talvez consiga recuperar parte dos movimentos.
 
-— Porra.
+— Só preciso conseguir pilotar, Hardman. Faz o que der.
 
-— Não force.
+Ele começou a trabalhar. Kurt estava sentado do outro lado da mesa, com dois painéis à sua frente. Passava de um pro outro, verificando as respostas dos contatos que havia procurado depois que saímos de Lylac.
 
-O engenheiro aproximou a lanterna da articulação. Tinha uma peça de metal deformada entre dois dos componentes que ele havia instalado em Velas.
+— Kurt, nenhum daqueles teus contatos viu a porra da nave?
 
-— Foi bem pior desta vez.
+— Um respondeu que não tem registro dessa identificação. Os outros ainda não mandaram nada. A Nixara tá procurando naves do mesmo modelo, caso alguém reconheça a configuração externa.
 
-— Consegue consertar?
+Era a terceira vez que perguntava alguma coisa ao sujeito desde que o engenheiro começou a mexer no meu braço.
 
-— Consigo recuperar parte dos movimentos. Não tenho uma articulação nova para substituir esta.
+Olhei pro visor. Do lado de fora, a Supernova de Antares continuava acoplada à Prosépina. Luna tinha voltado pra sua nave pra acertar a rota com Tessel. Hardman ergueu a cabeça.
 
-— Recupera tudo que puder.
+— Preciso que pare de mexer o braço toda vez que se vira para o Kurt, Jasmey.
 
-Ele começou a trabalhar.
+Kurt segurou a parte inferior da prótese enquanto o engenheiro encaixava a ferramenta. Fiquei olhando pro visor por um tempo.
 
-Kurt estava sentado do outro lado da mesa, com dois painéis à sua frente. Passava de um pro outro, verificando as respostas dos contatos que havia procurado depois que saímos de Lylac.
+— Kurt, tu acha que a Amanda tá viva?
 
-— Nada? — perguntei.
+O sujeito parou de mexer nos painéis.
 
-— Um dos postos não tem registro de uma nave com aquela identificação. Os outros ainda não responderam.
-
-— E a Nixara?
-
-— Tá procurando outras naves do mesmo modelo. Pode ser que alguém reconheça a configuração externa.
-
-— Pode ser.
-
-Olhei pro visor. Do lado de fora, a Supernova de Antares continuava acoplada à Prosépina. Luna tinha voltado pra sua nave pra acertar a rota com Tessel.
-
-Hardman ergueu a cabeça.
-
-— Preciso que mantenha o braço imóvel.
-
-— Tô mantendo.
-
-— Não está.
-
-Kurt segurou a parte inferior da prótese enquanto o engenheiro encaixava a ferramenta.
-
-Ficamos algum tempo sem falar.
-
-— Você acha que ela tá viva? — perguntei.
-
-Kurt olhou pra mim.
-
-— Amanda?
-
-Assenti.
-
-— Acho.
-
-— Por quê?
-
-— Porque o sujeito teve oportunidade de matar ela e não matou.
+— Acho. Pelo que vi no porto, podia ter matado ela várias vezes. Por que ia carregar uma pessoa daquele jeito se quisesse só matar?
 
 Hardman retirou a ferramenta.
 
-— Concordo. A maneira como ele a levou sugere que tinha interesse em capturá-la.
+— Também me parece que ele pretendia capturá-la, Jasmey.
 
 — O que a Nastácia ia querer com a Amanda?
 
-Nenhum dos dois respondeu.
-
-Eu sabia o que a desgraçada havia feito com o Eric. Tinha visto a imagem. Ainda conseguia me lembrar do jeito que Amanda gritou quando a mulher apareceu com ele no visor.
+Nenhum dos dois respondeu. Eu sabia o que a desgraçada havia feito com o Eric. Tinha visto a imagem. Ainda conseguia me lembrar do jeito que Amanda gritou quando a mulher apareceu com ele no visor.
 
 Hardman colocou outra peça na articulação.
 
-— Pronto. Tente agora.
+— Tente dobrar o cotovelo agora. Devagar.
 
-Dobrei o braço.
+A porra do cotovelo se mexeu, com um pequeno ruído no final do movimento. Hardman impediu que tentasse esticá-lo com força.
 
-A porra do cotovelo se mexeu devagar, com um pequeno ruído no final do movimento.
-
-— Melhor.
-
-— Evite utilizar a prótese para golpes. Sob esforço, a articulação pode se bloquear novamente.
-
-— Beleza.
-
-— Estou falando sério.
-
-— Eu também.
+— Isso é suficiente para movimentar os controles, Jasmey. Se utilizar a prótese para golpear alguém, a articulação poderá bloquear novamente. Não tenho como garantir outro reparo.
 
 Kurt soltou o braço.
 
 — Vou ver se chegou alguma coisa na outra nave.
 
-Hardman assentiu.
+Hardman assentiu. Quando o sujeito saiu, o engenheiro começou a recolher as ferramentas.
 
-Quando o sujeito saiu, o engenheiro começou a recolher as ferramentas.
+— Jasmey, enquanto estamos a sós... o androide sabia seu nome. E não acredito que tenha perguntado por uma segunda chave por engano.
 
-— Jasmey.
+Continuei mexendo os dedos, tentando descobrir se tinha perdido a força em algum deles.
 
-— Que foi?
+— Pois é. Não sei que merda o filho da puta sabe a meu respeito.
 
-— O androide sabia seu nome. Sabia da chave. Não acredito que tenha perguntado por uma segunda chave por engano.
-
-Olhei pra ele.
-
-— Também não.
-
-Hardman esperou.
-
-— E?
-
-— E eu não sei o que aquele filho da puta sabe.
-
-Ele ficou olhando pra minha cara.
-
-Depois fechou a caixa de ferramentas.
+Hardman esperou que eu dissesse mais alguma coisa. Depois fechou a caixa de ferramentas.
 
 ***
 
-Buni tava colocando as bandejas de sementes perto da iluminação do alojamento quando entrei.
+Buni tava colocando as bandejas de sementes perto da iluminação do alojamento quando entrei. Uma delas já tinha uns brotinhos verdes.
 
-Uma delas já tinha uns brotinhos verdes.
+— Olha aqui, Jasmey! Tá vendo essas duas? A Vivian disse que, quando crescerem um pouquinho mais, a gente vai ter que deixar um espacinho entre elas.
 
-— Olha, Jasmey.
-
-Aproximei-me.
-
-— Tá crescendo.
-
-— Tá. A Vivian disse que tem que deixar um espacinho entre elas quando crescerem mais.
-
-— Legal.
-
-O grandalhão sorriu.
+Aproximei-me. Não fazia a menor ideia de como o sujeito tinha conseguido fazer alguma coisa nascer naquela porra de nave. Sorriu quando me viu olhando pras sementes.
 
 Havia uma bandeja vazia junto à parede. Amanda tinha separado aquela pra ele, em Lylac.
 
 Buni pegou um pano e limpou um pouco da terra que havia caído no chão.
 
-— Quando a Amanda voltar, vou mostrar pra ela.
+— Quando a Amanda voltar, vou mostrar pra ela. Foi ela que ajudou a escolher onde botar as bandejas.
 
-— Vai.
+Buni reparou que tava segurando o braço de metal junto ao corpo e perguntou se o Hardman tinha conseguido consertá-lo. Mostrei que já conseguia mexer os dedos e dobrar um pouco o cotovelo.
 
-Ele olhou pra mim.
+— É melhor tomar cuidado, Jasmey. Lembra o que ele falou lá em Velas?
 
-— O Hardman consertou teu braço?
+Voltou a mexer nas bandejas.
 
-Mexi os dedos.
-
-— Mais ou menos.
-
-— É bom tomar cuidado.
-
-— Eu sei.
-
-Ele voltou a mexer nas bandejas.
-
-— O'reilly disse que a gente vai passar perto de Doldon.
-
-— Vamos.
-
-— Tem muito transporte lá, né?
-
-— Deve ter.
-
-— Talvez alguém saiba de onde saiu a nave que levou a Madame.
-
-Olhei pro sujeito.
+— O’reilly disse que a gente vai passar perto de Doldon. Se tiver bastante transporte lá, talvez dê pra perguntar de onde veio a nave que levou a Madame.
 
 — Agora não, Buni.
 
-— Eu só queria perguntar.
+— Mas posso perguntar pra alguém enquanto tiverem fazendo o resto das coisas, né? Nem precisa sair da nave.
 
-— A gente não vai ficar procurando transporte em todo planeta por onde passar.
+— A gente não vai ficar procurando transporte em cada porra de planeta por onde passar.
 
-Buni baixou a cabeça.
-
-— Tá bom.
-
-Saí do alojamento.
+Buni baixou a cabeça e voltou a limpar a terra que tinha caído da bandeja. Saí do alojamento.
 
 ***
 
-O'reilly estava verificando os comunicadores quando a voz de Nixara saiu do painel.
+O’reilly estava verificando os comunicadores quando a voz de Nixara saiu do painel.
 
 — Conseguimos contato com o posto de Doldon. Eles vão encaminhar as consultas que ficaram pendentes.
 
-O'reilly respondeu:
+O’reilly respondeu:
 
 — Obrigado, irmã. A gente precisa receber também os registros de Geores. O intermediário não respondeu ao meu último pedido.
 
@@ -198,129 +104,83 @@ O'reilly respondeu:
 
 Sentei no assento do piloto.
 
-— Quanto tempo a gente vai ficar nesse sistema?
+— O’reilly, dá pra receber tudo isso sem ficar parado lá no posto uma volta inteira?
 
-— Só o necessário pra receber os dados e fazer a última conferência das rotas — respondeu O'reilly.
-
-— Ótimo.
+— É o que pretendo, irmão. Receber os dados, conferir a rota e seguir viagem.
 
 Kord tava sentado atrás de mim, com Vivian. A ruiva tinha trazido uma bebida pro sujeito, que ficava girando o copo entre as mãos.
 
-— E depois? — perguntou ele.
-
-— Valon.
-
-— Ainda?
+— Então continua achando que a gente tem que ir pra Valon, Badrock?
 
 Virei a cadeira.
 
-— Kord, a gente já conversou sobre isso.
+— Kord, a gente conversou pra caralho sobre isso.
 
-— Você conversou. Eu fiquei ouvindo.
+— Tu conversou. O resto do pessoal tava tentando descobrir onde levaram a Amanda.
 
-O'reilly olhou pro careca.
+O’reilly olhou pro careca.
 
 — Irmão, ainda não temos informação suficiente pra procurar a Amanda. Se descobrirmos alguma coisa, podemos reconsiderar.
 
-— É isso que eu tô dizendo.
+— Pois vamos esperar receber as informações antes de decidir pra onde ir — disse Kord.
 
-— A gente não vai voltar pra Lylac — falei.
+— A gente não vai voltar pra Lylac.
 
-Kord se levantou.
+O careca se levantou.
 
-— Quem falou em voltar pra Lylac, porra?
+— Mas quem falou em voltar pra Lylac, porra?
 
-Vivian tocou no braço dele. O careca olhou pra ela e respirou fundo.
-
-— Tá. Tá bom.
-
-Saiu da cabine.
-
-O'reilly continuou examinando os registros.
+Vivian tocou no braço dele. Kord olhou pra ela, deixou o copo sobre a mesa e saiu da cabine. O’reilly continuou examinando os registros.
 
 ***
 
 A primeira coisa que vimos quando chegamos ao sistema de Doldon foi uma instalação de comunicação. Ficava perto de uma lua acinzentada, cercada por pequenas plataformas onde as embarcações comerciais podiam aguardar a transmissão de dados.
 
-O'reilly solicitou a recuperação das mensagens que havíamos perdido durante as viagens. Nixara fez o mesmo da Supernova.
+O’reilly solicitou a recuperação das mensagens que havíamos perdido durante as viagens. Nixara fez o mesmo da Supernova.
 
-Tinha uma porrada de coisa que não interessava a ninguém. Avisos de abastecimento, alterações nas rotas comerciais, uma resposta do pessoal da oficina de Nacar sobre um dos instrumentos que Hardman havia comprado.
+Tinha uma porrada de coisa que não interessava a ninguém. Avisos de abastecimento, alterações nas rotas comerciais, uma resposta do pessoal da oficina de Nacar sobre um dos instrumentos que Hardman havia comprado. Então O’reilly parou de mexer no painel.
 
-Então O'reilly parou de mexer no painel.
+— Jasmey, lembra de ter recebido alguma mensagem do intermediário de Geores quando tava na cabine em Nacar?
 
-— Jasmey.
-
-— Hum?
-
-— Você recebeu alguma mensagem em Nacar?
-
-Olhei pra ele.
-
-— De quem?
-
-Ele aproximou a imagem.
-
-— Do intermediário de Geores.
-
-Fiquei olhando pro registro.
+Olhei pro registro que o sujeito tinha aberto. Reconheci o remetente.
 
 Buni entrou na cabine carregando uma embalagem de comida.
 
-— Chegou alguma coisa?
+— Chegou alguma coisa da Madame, O’reilly?
 
-O'reilly não respondeu de imediato.
+O sujeito olhou pra mim antes de responder.
 
-— Irmão, tem uma mensagem que foi entregue ao nosso comunicador enquanto a gente tava em Nacar.
+— Tem uma mensagem que foi entregue ao nosso comunicador enquanto a gente tava em Nacar, irmão.
 
-Buni colocou a embalagem sobre a mesa.
+Buni colocou a embalagem sobre a mesa e veio ver o que dizia.
 
-— A da Madame?
+O’reilly abriu o arquivo que o posto tinha recuperado.
 
-— É.
+A mensagem informava que a mulher havia desembarcado em Doldon. Havia um endereço de um escritório de contratação de trabalhadores na cidade de Arvend. O intermediário dizia que ela havia perguntado se alguém procurara por ela em Geores e que o responsável pelo escritório poderia localizá-la. O’reilly leu tudo duas vezes. Buni se aproximou tanto do painel que quase encostou o nariz nele.
 
-— O que diz?
+— Mas isso é aqui, né? O’reilly, A GENTE TÁ AQUI!
 
-O'reilly abriu o arquivo que o posto tinha recuperado.
-
-A mensagem informava que a mulher havia desembarcado em Doldon. Havia um endereço de um escritório de contratação de trabalhadores na cidade de Arvend. O intermediário dizia que ela havia perguntado se alguém procurara por ela em Geores e que o responsável pelo escritório poderia localizá-la.
-
-O'reilly leu tudo duas vezes.
-
-Buni se aproximou tanto do painel que quase encostou o nariz nele.
-
-— É aqui?
-
-— É neste sistema.
-
-— A GENTE TÁ AQUI!
-
-Hardman apareceu na entrada da cabine. Vivian e Kord vieram atrás dele.
-
-Buni agarrou meu ombro.
+Hardman apareceu na entrada da cabine. Vivian e Kord vieram atrás dele. Buni agarrou meu ombro.
 
 — Jasmey, a Madame tá aqui!
 
-Olhei pro O'reilly.
-
-Ele continuava olhando o registro.
+Olhei pro O’reilly. Ele continuava olhando o registro.
 
 — Esta mensagem foi recebida antes de sairmos de Nacar.
 
-— Mas como? — perguntou Buni.
+— Mas tu não tinha olhado as mensagens lá? — perguntou Buni.
 
-— Não sei. Não tava mais no comunicador quando fiz a próxima consulta.
+— Olhei, irmão. Não tava no comunicador quando fiz a consulta seguinte.
 
-Hardman se aproximou.
+Hardman se aproximou pra examinar o registro.
 
-— Pode ter sido apagada no próprio aparelho. O posto conservou o registro de entrega e uma cópia.
+— Se alguém a apagou no próprio aparelho, não teria eliminado a cópia que permaneceu no posto.
 
-O'reilly virou-se pra mim.
+O’reilly virou-se pra mim.
 
 — Jasmey, você tava na cabine enquanto fomos comer.
 
-Não respondi.
-
-Kord ergueu a cabeça.
+Não respondi. Kord ergueu a cabeça.
 
 — Badrock?
 
@@ -330,23 +190,21 @@ Olhei pro painel de navegação.
 
 Buni soltou meu ombro.
 
-— Viu?
+— Tu... tu recebeu isso lá no cassino?
 
-— Vi.
+— Na nave, Buni. Antes de sairmos.
 
-— E por que não me falou?
+— Mas por que tu não me chamou?
 
-— Porque a gente ia pra Valon.
+— Porque a gente ia pra Valon, porra.
 
-O'reilly ficou parado.
+O’reilly olhou pro registro e depois pra mim.
 
-— Você apagou?
+— Foi você que apagou, irmão?
 
-— Apaguei.
+— Foi.
 
-Ninguém falou nada durante alguns segundos.
-
-Buni olhou pra mensagem de novo.
+Buni ainda tava com a mão aberta, no lugar onde antes segurava meu ombro. Não falou nada. Buni olhou pra mensagem de novo.
 
 — Mas ela perguntou por mim.
 
@@ -356,149 +214,93 @@ Buni olhou pra mensagem de novo.
 
 — O CARA TÁ DIZENDO QUE ELA PERGUNTOU! Não é a mulher falando contigo!
 
-O grandalhão recuou um passo.
+O grandalhão recuou um passo. Hardman tirou os óculos.
 
-Hardman tirou os óculos.
+— Poderia ter discutido a informação conosco. Não lhe cabia decidir o que ele deveria saber, Jasmey.
 
-— Você recebeu uma informação importante para ele e decidiu ocultá-la?
+— E aí a gente ia largar tudo pra procurar a porra de um escritório porque alguém disse que viu uma mulher!
 
-— Decidi que a gente não ia desviar a rota por causa de uma mensagem que nem tinha confirmação.
+— Estávamos em Nacar. Amanda ainda estava conosco.
 
-— Não foi isso que perguntei.
-
-— PORRA, HARDMAN, EU ACABEI DE RESPONDER!
+Abri a boca pra falar da Amanda. O filho da puta tinha razão quanto àquela parte. Mesmo assim, não tava disposto a ouvi-lo.
 
 Buni ficou olhando pra mim.
 
-— Você sabia.
+— Mas tu me viu perguntando pra ele toda volta, Jasmey. Eu te mostrei as plantas, te falei que a Madame podia tá aqui... Tu já sabia.
 
-— Sabia que tinha uma mensagem.
-
-— Você me viu perguntando pra ele a cada volta.
-
-O'reilly baixou o painel.
-
-— Buni...
-
-— Ele sabia, O'reilly.
-
-O grandalhão saiu da cabine.
-
-Vivian foi atrás dele.
-
-Kord ficou olhando pra minha cara.
+O’reilly baixou o painel e tentou se aproximar do grandalhão. Buni não olhava mais pra mim. O grandalhão saiu da cabine. Vivian foi atrás dele. Kord ficou olhando pra minha cara.
 
 — Seu filho da puta.
 
-— Vai começar?
+— Vai começar também, Kord?
 
-— Vou.
+— Se tu quer que eu finja que não ouvi essa merda toda, pode esquecer.
 
 ***
 
-Buni voltou com uma bolsa.
+Buni voltou com uma bolsa. Tinha guardado duas mudas de roupa, um pouco de comida e o recipiente onde levava os créditos que ainda possuía.
 
-Tinha guardado duas mudas de roupa, um pouco de comida e o recipiente onde levava os créditos que ainda possuía.
+— Buni, que porra de bolsa é essa?
 
-— O que tá fazendo? — perguntei.
+— Vou procurar a Madame. Se encontrar ela, volto pra ajudar a Amanda.
 
-— Vou procurar ela.
+— Tu não vai sair da nave. A gente precisa buscar a Amanda agora.
 
-— Não vai sair da nave.
+Ele apertou a bolsa e olhou pro chão.
 
-Ele apertou a bolsa.
+— Eu também quero buscar ela, Jasmey. Só que... eu já tô aqui. Posso ir naquele escritório e perguntar.
 
-— Vou.
+— E se não encontrar a Madame?
 
-— Buni, a gente tem que buscar a Amanda.
-
-— Eu também quero buscar a Amanda.
-
-— Então fica aqui.
-
-O grandalhão olhou pro chão.
-
-— Se eu encontrar a Madame, volto.
-
-— E se não encontrar?
-
-Ele não respondeu.
+Ele continuou olhando pro chão.
 
 — A mensagem veio de um sujeito que nem conhece — continuei. — Pode ser uma merda qualquer. Pode ser alguém querendo teu dinheiro.
 
-— Eu vou perguntar.
+— Só vou perguntar, Jasmey.
 
-— Porra, Buni!
+Tentei passar na frente dele, mas O’reilly se colocou entre nós.
 
-O'reilly se colocou entre nós.
-
-— Irmão, deixa ele falar.
-
-— Ele já falou!
+— Deixa o grandão terminar de falar, irmão.
 
 Buni ergueu a cabeça.
 
-— Eu não sei quando vou voltar aqui. Não sei se ela vai ficar lá esperando. Eu preciso ir.
+— Eu não sei quando vou voltar aqui. Nem sei se ela vai ficar lá esperando. Preciso ir, Jasmey.
 
 Hardman abriu o mapa do sistema.
 
 — Há um transporte regular entre esta instalação e Arvend. Poderíamos verificar o endereço antes de prosseguirmos.
 
-— Quanto tempo? — perguntei.
+— E quanto tempo a gente vai ficar parado aqui, Hardman? Porque ninguém consegue me responder isso.
 
-— Não sei. Dependerá do que encontrarmos.
-
-— Pois é. Não sabe.
+— Dependerá do que encontrarmos.
 
 Kord colocou o copo sobre a mesa.
 
-— Deixa o Buni ir atrás da mulher, porra.
+— Porra, Badrock, tu escondeu a mensagem do grandão uma vez. Vai impedir o cara de ir atrás da mulher agora?
 
-— Não tô impedindo o sujeito de procurar ela. Tô dizendo que não vai ser agora.
-
-— Então tá impedindo.
+— Tô dizendo que não dá pra fazer isso AGORA, KORD!
 
 Olhei pro careca.
 
 — Temos uma pessoa presa na Lebargan!
 
-— NÃO SABEMOS ONDE A AMANDA TÁ!
+— NÃO SABEMOS ONDE A AMANDA TÁ! Tu quer ir pro fundo de um planeta atrás de uma máquina que talvez nem esteja lá, mas não consegue esperar o Buni ir até a porra de um escritório!
 
-— E vamos descobrir!
+— Tem um registro da Fera naquela máquina, Kord! É a chance que a gente tem de entrar na Lebargan!
 
-— Como? Indo pro fundo de um planeta atrás de uma máquina que a gente nem sabe se tá lá?
+— Tava lá quando falaram, seu desgraçado!
 
-— Tem um registro da Fera naquela máquina!
-
-— Eu sei, Badrock! Tava lá quando falaram!
-
-O'reilly ergueu as mãos.
-
-— Não precisamos transformar isso numa briga.
-
-— Não sou eu que tô querendo brigar — falei.
-
-Buni pegou o painel que O'reilly havia deixado na mesa. Copiou o endereço de Arvend pro próprio comunicador e colocou-o no bolso.
+O’reilly ergueu as mãos, pedindo que a gente parasse de berrar. Só então reparei que Buni tava copiando o endereço pro comunicador. Ele guardou o aparelho no bolso.
 
 — Vou pedir pra Luna me levar até o transporte.
 
-— Buni.
-
-Ele olhou pra mim.
+Chamei o sujeito antes que chegasse à passagem. Ele parou, ainda segurando a bolsa.
 
 — Se fosse a Amanda, você ia, né?
 
-Não consegui pensar numa resposta que não fosse uma porrada de palavrões.
+Não consegui pensar numa resposta que não fosse uma porrada de palavrões. Buni passou por mim. Vivian segurou a mão dele por um instante. Fez alguns sinais. O grandalhão balançou a cabeça.
 
-Buni passou por mim.
-
-Vivian segurou a mão dele por um instante. Fez alguns sinais. O grandalhão balançou a cabeça.
-
-— Não, Vivian. Vocês têm que ajudar a Amanda.
-
-Ela apontou pra bolsa.
-
-— Eu consigo ir sozinho.
+— Não, Vivian. Vocês têm que ajudar a Amanda. Eu sei que tu quer ir comigo, mas eu consigo ir sozinho.
 
 Deu um beijo na testa da ruiva e saiu.
 
@@ -506,41 +308,29 @@ Deu um beijo na testa da ruiva e saiu.
 
 Luna veio falar comigo enquanto Buni comprava a passagem no posto de comunicação.
 
-— Que aconteceu?
+— Badrock, o Buni veio me pedir ajuda pra comprar uma passagem. Que aconteceu?
 
-— O sujeito resolveu ir atrás da mulher.
-
-— Aqui?
-
-— É.
-
-— E você tá deixando?
-
-— Não tô deixando porra nenhuma. Ele tá indo.
+— O sujeito resolveu ir atrás da mulher. A gente vai ter que seguir sem ele, pelo jeito.
 
 Luna olhou pra entrada.
 
-— Quer que eu converse com ele?
+— Vocês brigaram?
 
-— Não adianta.
+— Não adianta falar com ele, Luna. Já tentei.
 
 Ela ficou olhando pra mim.
 
-— Ele tem dinheiro pra viagem de volta?
+— E ele tem dinheiro pra voltar?
 
-— Sei lá.
+Dei de ombros. Luna chamou Nixara pelo comunicador e pediu que verificasse o preço dos transportes entre o posto e Doldon.
 
-Luna chamou Nixara pelo comunicador e pediu que verificasse o preço dos transportes entre o posto e Doldon.
+— Deixa isso, Luna.
 
-— Não precisa — falei.
-
-— Precisa, querido. O cara vai pra um planeta que não conhece.
+— Deixa nada, querido. O cara vai pra um planeta que não conhece.
 
 Nixara respondeu que havia uma passagem disponível em uma embarcação que partiria logo. O retorno só estava previsto para a volta seguinte.
 
-Luna pediu que reservasse a passagem de volta, se ainda fosse possível.
-
-Olhei pra ela.
+Luna pediu que reservasse a passagem de volta, se ainda fosse possível. Olhei pra ela.
 
 — Vai pagar a passagem do sujeito?
 
@@ -554,17 +344,9 @@ Buni apareceu na passagem. Agradeceu a Luna pela ajuda, depois olhou pra mim.
 
 — Quando encontrar ela, mando notícia.
 
-Não respondi.
+Não respondi. O grandalhão abraçou Hardman. O engenheiro demorou um instante, mas levantou os braços e correspondeu.
 
-O grandalhão abraçou Hardman. O engenheiro demorou um instante, mas levantou os braços e correspondeu.
-
-O'reilly foi com Buni até o acesso ao posto. Vivian acompanhou os dois. Kord veio atrás.
-
-Fiquei junto à escotilha.
-
-Vi Buni entrar no corredor de acoplamento com a bolsa sobre o ombro.
-
-Ele olhou pra trás uma última vez.
+O’reilly foi com Buni até o acesso ao posto. Vivian acompanhou os dois. Kord veio atrás. Fiquei junto à escotilha. Vi Buni entrar no corredor de acoplamento com a bolsa sobre o ombro. Ele olhou pra trás uma última vez.
 
 Depois foi embora.
 
@@ -572,21 +354,15 @@ Depois foi embora.
 
 — A gente vai atrás dele.
 
-O'reilly disse isso assim que voltou à Prosépina.
+O’reilly disse isso assim que voltou à Prosépina. Levantei a cabeça.
 
-Levantei a cabeça.
+— Como assim, O’reilly?
 
-— O quê?
-
-— Vou com o Kord e a Vivian. Não quero que ele vá sozinho.
-
-— E por que não foram junto?
-
-— Porque a embarcação já tava partindo. Vamos pegar a próxima.
+— Vou com o Kord e a Vivian. Não queria que o grandão fosse sozinho, irmão, mas não deu tempo de pegar aquela embarcação. Vamos na próxima.
 
 Kord entrou carregando a bolsa.
 
-— O'reilly, tem um transporte de carga que aceita passageiro. Sai daqui a pouco.
+— O’reilly, tem um transporte de carga que aceita passageiro. Sai daqui a pouco.
 
 — Certo.
 
@@ -596,29 +372,17 @@ Fiquei olhando pros dois.
 
 Ele parou.
 
-— Que foi?
+— A gente vai pra Valon, Kord. Tu conhece aquelas máquinas da Fera. O Hardman vai precisar de ti quando a gente conseguir entrar lá!
 
-— A gente vai pra Valon.
+— Quando conseguir entrar lá, tu me procura. Agora vou buscar o Buni.
 
-— Você vai pra Valon.
-
-— E você vai fazer o quê? Voltar pra Geores com o Buni?
-
-— Vou buscar o Buni.
-
-— Eu preciso de você naquela nave!
+— EU PRECISO DE VOCÊ NA NAVE!
 
 Kord apontou pra mim.
 
-— Não vem com essa merda.
+— Não vem com essa merda, Badrock.
 
-— Você conhece as máquinas da Fera! O Hardman vai precisar de ajuda!
-
-— EU SEI!
-
-Vivian apareceu com uma bolsa menor. Tinha guardado algumas roupas e os instrumentos que usava pra se comunicar quando encontrava gente que não conhecia os sinais.
-
-Apontei pra ela.
+Vivian apareceu com uma bolsa menor. Tinha guardado algumas roupas e os instrumentos que usava pra se comunicar quando encontrava gente que não conhecia os sinais. Apontei pra ela.
 
 — Vivian, fica aqui.
 
@@ -632,15 +396,15 @@ Kord largou a bolsa no chão.
 
 Olhei pro sujeito.
 
-— Eu não sou o Tzough.
+— Não sou a porra do Tzough, Kord.
 
-— Então para de agir como ele!
+— Pois é! Então por que tá berrando comigo porque eu quero sair da tua nave?
 
 — TÔ TENTANDO SALVAR A AMANDA!
 
-— E eu tô tentando não perder o Buni!
+— E EU TÔ TENTANDO NÃO PERDER O BUNI!
 
-O'reilly aproximou-se dos dois.
+O’reilly aproximou-se dos dois.
 
 — Kord.
 
@@ -652,47 +416,33 @@ O careca olhou pra ele, depois pra mim.
 
 — Então não me manda largar a bolsa.
 
-Fiquei quieto.
-
-Kord a pegou de volta.
+Fiquei quieto. Kord a pegou de volta.
 
 — Não sou teu Dale, Badrock.
 
-Vivian estendeu a mão pro careca. Ele segurou.
-
-O'reilly olhou pra mim.
+Vivian estendeu a mão pro careca. Ele segurou. O’reilly olhou pra mim.
 
 — Irmão, a gente vai tentar encontrar o Buni e voltar. Se descobrir alguma coisa sobre a Amanda, avisa. Se a gente descobrir alguma coisa aqui, também avisa.
 
-— E se eu não estiver aqui quando voltarem?
+— E se não estivermos mais aqui quando vocês voltarem? Não vou ficar esperando, O’reilly.
 
-— A gente se encontra em outro lugar.
-
-— Não vou ficar esperando.
-
-— Eu sei.
+— A gente se encontra em outro lugar, irmão. Já fizemos viagem pior sem saber quando íamos nos ver de novo.
 
 Genrir tava encostado na parede, ouvindo a conversa.
 
 — Vou com eles.
 
-Virei na direção do sujeito.
+Virei na direção do sujeito. Achei que pelo menos o idiota fosse ficar comigo, mas ele já tava colocando a pistola no cinturão.
 
-— Você?
+— Até tu, Genrir?
 
-Ele colocou a pistola no cinturão.
+— O grandão não sabe nem discutir com um vendedor sem pedir desculpa. Se esse cara que mandou a mensagem for um filho da puta, vai ser bom ter mais alguém lá com eles.
 
-— Eu.
-
-— Por quê?
-
-— Porque o grandão não sabe nem discutir com um vendedor sem pedir desculpa. E esses dois tão falando de ir atrás de um sujeito que pode ser um filho da puta.
-
-— Você tá ouvindo o que eu tô falando?
+— E a porra da Fera?
 
 Genrir abriu um sorriso sem o dente da frente.
 
-— Tô. Não sou obrigado a concordar.
+— Não preciso ir pra Valon pra entrar na Fera depois, Badrock.
 
 — Você também quer abandonar a Amanda?
 
@@ -704,37 +454,21 @@ Ele se aproximou.
 
 — Eu tava lá quando a gente perdeu o Eric. Tava lá quando pegaram a Amanda. Tu não precisa me lembrar.
 
-— Então fica!
+— Então fica comigo, porra!
 
-— Quando descobrir onde ela tá, manda notícia. Eu vou.
+— Quando descobrir onde ela tá, manda notícia. Vou atrás de vocês.
 
-— Vai dar uma de herói com o Buni?
-
-— Se precisar.
-
-Genrir virou-se pro Kord.
-
-— Tem espaço nessa merda de transporte?
-
-— Tem.
-
-— Então bora.
+Genrir se virou pro Kord e perguntou se ainda tinha espaço naquele transporte. O careca disse que tinha. O idiota foi buscar as coisas dele.
 
 ***
 
 Hardman ainda tava na cabine quando fui pegar a arma.
 
-— O que pretende fazer? — perguntou.
-
-— Sair daqui.
-
-Ele olhou pra arma.
-
-— Com isso?
+— Jasmey, o que pretende fazer com essa arma?
 
 Guardei a pistola no cinturão.
 
-— Não vou atirar em ninguém, porra.
+— Vou sair daqui, Hardman. Não vou atirar em ninguém, porra.
 
 — Fico aliviado.
 
@@ -742,71 +476,49 @@ Kurt apareceu na entrada, com uma pequena bolsa de equipamentos. Entregou-a ao e
 
 — O receptor da Supernova tá configurado. Se quiser testar, a Nixara pode confirmar do outro lado.
 
-Hardman assentiu.
+Hardman assentiu. Retirou de uma gaveta o cronógrafo que Sargas havia nos dado. Abriu a tampa e ajustou um dos anéis.
 
-Retirou de uma gaveta o cronógrafo que Sargas havia nos dado.
+— O’reilly!
 
-Abriu a tampa e ajustou um dos anéis.
-
-— O'reilly!
-
-O sujeito voltou à cabine.
-
-Hardman estendeu-lhe o aparelho.
+O sujeito voltou à cabine. Hardman estendeu-lhe o aparelho.
 
 — Leve isto.
 
-O'reilly pegou o cronógrafo.
+O’reilly pegou o cronógrafo.
 
-— Não é melhor ficar na nave?
+— Tem certeza, irmão? O aparelho tem os registros que vocês precisam pra ir a Valon?
 
-— Temos os sistemas de navegação de duas embarcações. Vocês não têm. O receptor pode registrar a posição e a trajetória quando dispuser de referências de navegação, e a unidade de transmissão possui alimentação independente. Caso precisem enviar um pedido de ajuda, poderão fazê-lo quando houver um relé compatível ao alcance.
+— Temos os sistemas de navegação das duas embarcações. Vocês não terão nada além dos próprios comunicadores. Este aparelho pode registrar posição e trajetória quando houver referências de navegação. Tem alimentação independente. Se precisarem enviar uma mensagem de emergência, basta que encontrem um relé compatível ao alcance.
 
 Kurt apontou pro painel.
 
 — A Prosépina e a Supernova vão aceitar os avisos desse aparelho. Não quer dizer que cheguem na mesma hora. Depende de onde estivermos.
 
-O'reilly assentiu.
+O’reilly assentiu.
 
 — Certo.
 
-Hardman mostrou-lhe os comandos essenciais.
+Hardman mostrou-lhe os comandos essenciais. Kord veio chamar o barbudo. Trazia uma jaqueta velha, que Vivian havia retirado da bolsa dele por causa de um rasgo no bolso.
 
-Kord veio chamar o barbudo. Trazia uma jaqueta velha, que Vivian havia retirado da bolsa dele por causa de um rasgo no bolso.
+— Me dá isso aí, irmão. Tem um bolso aqui dentro que não rasgou.
 
-— Dá isso aqui — disse Kord.
+O’reilly entregou-lhe o cronógrafo enquanto terminava de guardar o próprio comunicador. Kord colocou o aparelho no bolso interno da jaqueta.
 
-O'reilly entregou-lhe o cronógrafo enquanto terminava de guardar o próprio comunicador.
+— Depois me ensina a mexer nessa porra, que não quero apertar o botão errado.
 
-Kord colocou o aparelho no bolso interno da jaqueta.
-
-— Depois você me ensina essa merda.
-
-— Ensino.
-
-Vivian veio até Hardman. Fez alguns sinais e apontou pro alojamento.
-
-O engenheiro assentiu.
+Vivian veio até Hardman. Fez alguns sinais e apontou pro alojamento. O engenheiro assentiu.
 
 — Sim. Ficará guardado.
 
-— O quê? — perguntei.
+— Que negócio vocês tão falando?
 
-— O Olho de Domongo. Ela prefere deixá-lo a bordo. Não vê razão para levá-lo a Doldon.
+— Vivian prefere deixar o Olho de Domongo a bordo. Não vê razão para levá-lo a Doldon.
 
-Vivian confirmou com a cabeça. Apontou pra si mesma e depois pra entrada.
-
-Hardman sorriu.
+Vivian confirmou com a cabeça. Apontou pra si mesma e depois pra entrada. Hardman sorriu.
 
 — Quando voltar, estará aqui.
 
-Ela abraçou o engenheiro.
-
-Depois veio até mim.
-
-A ruiva ficou olhando pra minha cara. Fez um sinal que não entendi. Repetiu devagar.
-
-Hardman traduziu:
+Ela abraçou o engenheiro e depois veio até mim. A ruiva ficou olhando pra minha cara e fez um sinal que não entendi. Repetiu devagar. Hardman traduziu:
 
 — Ela quer que encontre Amanda.
 
@@ -814,75 +526,37 @@ Olhei pra Vivian.
 
 — Vou encontrar.
 
-Ela assentiu.
-
-Não me abraçou.
+Ela assentiu. Não me abraçou.
 
 ***
 
 Quando o pessoal saiu, a nave ficou silenciosa pra caralho.
 
-O instrumento de Kord não tava mais junto à mesa. O'reilly tinha levado o enfeite de vidro que comprara em Lylac. Genrir deixou uma das embalagens de comida aberta sobre o assento.
+O instrumento de Kord não tava mais junto à mesa. O’reilly tinha levado o enfeite de vidro que comprara em Lylac. Genrir deixou uma das embalagens de comida aberta sobre o assento. As bandejas de Buni continuavam no alojamento. Fui até lá e olhei pros brotos. Não sabia nem quanto de água precisava colocar naquela merda.
 
-As bandejas de Buni continuavam no alojamento.
+Voltei à cabine. Hardman examinava o mapa.
 
-Fui até lá e olhei pros brotos.
+— E tu, Hardman? Vai pegar o próximo transporte também?
 
-Não sabia nem quanto de água precisava colocar naquela merda.
+— Pretendo ir a Valon. Acredito que o Astrolábio nos dê uma possibilidade concreta de encontrar meios para enfrentar a Lebargan.
 
-Voltei à cabine.
-
-Hardman examinava o mapa.
-
-— Vai embora também? — perguntei.
-
-— Não.
-
-— Por quê?
-
-— Porque acredito que recuperar o Astrolábio seja uma possibilidade concreta de encontrar meios para enfrentar a Lebargan.
-
-— Tá vendo?
+— Tá vendo? Pelo menos alguém...
 
 Ele virou o assento.
 
-— Não terminei.
+— Deixe-me terminar, Jasmey. Quero encontrar Amanda. E, se houver uma maneira de impedir que a Lebargan faça a outros povos o que fez ao meu, quero encontrá-la. São essas as minhas razões para ficar. Não estou aqui porque você tem autoridade sobre mim.
 
-Fiquei olhando pra ele.
-
-— Acredito também que Amanda precisa de ajuda. E, se houver uma maneira de impedir que a Lebargan faça a outros povos o que fez ao meu, quero encontrá-la. São minhas razões para ficar.
-
-— Tá bom.
-
-— Não estou aqui porque você tem autoridade sobre mim.
-
-— Eu sei.
-
-— Sabe?
-
-Não respondi.
-
-O engenheiro voltou pro mapa.
-
-Luna entrou com Kurt.
+Não sabia o que dizer ao engenheiro. Queria que o desgraçado voltasse a olhar pro mapa antes que me perguntasse mais alguma coisa. O engenheiro voltou pro mapa. Luna entrou com Kurt.
 
 — A gente pode partir quando quiser — disse ela.
 
 Kurt olhou pra cabine.
 
-— Cadê o pessoal?
+— E o pessoal? Ainda tá no posto?
 
 — Foram atrás do Buni.
 
-Ele ficou parado um instante.
-
-— Todos?
-
-— É.
-
-Hardman assentiu.
-
-Kurt olhou pro engenheiro.
+Kurt ficou olhando pra cabine vazia. Hardman confirmou com a cabeça quando o sujeito perguntou se todos tinham ido. Kurt olhou pro engenheiro.
 
 — Então vem pra Supernova. Tem espaço pra trabalhar na cápsula.
 
@@ -892,21 +566,13 @@ Hardman recolheu os painéis.
 
 Luna veio até mim e colocou a mão no meu ombro.
 
-— Quer que eu pilote?
+— Quer que eu leve a Prosépina até o próximo sistema, querido? Você acabou de consertar o braço.
 
-— Não.
+— Eu piloto, Luna.
 
-Ela assentiu.
+Ela apertou meu ombro de leve. Foi até a passagem e chamou Kurt. Fiquei no assento do piloto enquanto Hardman terminava os cálculos.
 
-— Tá.
-
-Foi até a passagem e chamou Kurt.
-
-Fiquei no assento do piloto enquanto Hardman terminava os cálculos.
-
-A voz do posto de comunicação saiu do painel, solicitando a confirmação da partida.
-
-Confirmei.
+A voz do posto de comunicação saiu do painel, solicitando a confirmação da partida. Confirmei.
 
 — Quantas pessoas a bordo da Prosépina? — perguntou o sujeito.
 
