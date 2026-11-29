@@ -218,5 +218,5 @@ Tentei de novo. Dessa vez, alguém atendeu, mas não consegui entender a voz, po
 
 O celular escorregou da minha mão e caiu. Quando me abaixei para pegá-lo, a ligação tinha caído. Tentei ligar novamente. Nada: a tela apagada, o aparelho encharcado.
 
-Não sabia o que fazer. Virei devagar para o interior da gruta e vi, perto do chão, alguns ossos ao lado de um relógio dourado. Achei ouvir um tique-taque sob a chuva. Quando me aproximei, percebi um crânio olhando diretamente para mim.
+Não sabia o que fazer. Virei devagar para o interior da gruta e vi, perto do chão, alguns ossos e um relógio dourado entre as pedras. Peguei-o sem pensar. O metal estava gelado demais, e um arrepio estranho subiu pelo meu braço, então o larguei de volta. Quando me aproximei dos ossos, percebi um crânio olhando diretamente para mim.
 

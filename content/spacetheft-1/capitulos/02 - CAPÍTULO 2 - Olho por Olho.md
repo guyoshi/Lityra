@@ -10,7 +10,15 @@ Quer saber por que eu gostava tanto daquela nave? Tinha piscinas termais, comida
 
 A capitã Nastácia estava em coma desde que atacaram a Lebargan. Jelles assumiu o comando e boa parte dos Dales achava que obedecer a ele era o mesmo que obedecer a ela. O próprio Jelles parecia gostar bastante da ideia, a julgar pelo conforto com que ocupava o lugar da capitã. Ninguém sabia quando ela ia acordar.
 
-No perímetro da Lebargan, os Dales mais velhos ensinavam a molecada a sobreviver e a se virar no espaço. O capitão Jelles observava minha chegada. Acenei pra ele e guiei a nave até a doca da popa, onde o chão se abriu pra me receber. Uma subnave saía da plataforma vizinha. Ajustei o impulso lateral, deixei que passasse e girei a minha antes de descer. Quando o encarregado da doca terminou de indicar a posição de pouso, eu já tava com os apoios no lugar. Assim que pousei, me livrei dos cintos. Tava louco pra ver a cara do Vek quando soubesse da adaga.
+No perímetro da Lebargan, os Dales mais velhos ensinavam a molecada a sobreviver e a se virar no espaço. O capitão Jelles observava minha chegada. Acenei pra ele e guiei a nave até a doca da popa, onde o chão se abriu pra me receber. Uma subnave saía da plataforma vizinha. Ajustei o impulso lateral, deixei que passasse e girei a minha antes de descer. Quando o encarregado da doca terminou de indicar a posição de pouso, eu já tava com os apoios no lugar. Assim que pousei, me livrei dos cintos. O Kole apareceu junto à escotilha com o painel de manutenção debaixo do braço.
+
+— O apoio esquerdo tá fazendo barulho de novo, Badrock.
+
+— Então você já sabe qual é o problema.
+
+— Sei. É quem pilota.
+
+Deixei o sujeito com a nave. Tava louco pra ver a cara do Vek quando soubesse da adaga.
 
 Vek estendeu a mão e eu apertei com vontade. Ainda tinha gosma de Domongo entre os dedos. Podia ter limpado a mão antes, mas aí eu perderia a cara que ele fez.
 

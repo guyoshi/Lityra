@@ -166,6 +166,8 @@ Aproximei a chave do rosto. Reconheci até as marcas de ferrugem. Era idêntica 
 
 Ela olhou pra chave, depois pra mim. Não sabia explicar. Nem fazia ideia de como aquele objeto tinha cabido no orbe.
 
+Guardei a chave no bolso interno da roupa antes que alguém mais entrasse.
+
 Um aviso apareceu no painel. Os campos da Lebargan estavam voltando a funcionar.
 
 — Como? — Amanda se inclinou sobre os controles. — Jelles tá morto!
@@ -198,13 +200,13 @@ Amanda encostou a testa no meu ombro.
 
 — Eu não vou voltar lá só pra matar a Nastácia. Se fizer isso, vai aparecer outro capitão e continuar o trabalho dela.
 
-Olhei pra chave na minha mão. Não sabia por que Peron me dera aquilo. Mas sabia o que Jelles podia fazer com uma peça igual.
+Não sabia por que Peron me dera aquela chave. Mas sabia o que Jelles podia fazer com uma peça igual.
 
 Vivian veio até nós com o Olho do Domongo preso ao cinto. O feixe tinha desaparecido.
 
 — Desde que saí da Ala 66, é a mesma merda — disse Genrir. — Cai um capitão, entra outro. O resto obedece.
 
-Pensei no Dock, no Vek, no moleque que eu tinha matado na Ala 66. Pensei no Eric, que nunca tinha conseguido pilotar as naves que queria. Apertei a chave.
+Pensei no Dock, no Vek, no moleque que eu tinha matado na Ala 66. Pensei no Eric, que nunca tinha conseguido pilotar as naves que queria.
 
 — Então dessa vez eu assumo. Vou tomar a Lebargan e mudar aquela merda. — Olhei pros outros. — Não vou obrigar ninguém a vir comigo. Já fiz isso vezes demais. Temos gerbe suficiente pra pagar o Mestre e cada um seguir a vida que quiser.
 
@@ -230,7 +232,7 @@ Buni olhou pro chão. Vivian tocou o braço dele.
 
 — Ainda vou encontrar ela. Mas não quero abandonar vocês.
 
-Vivian fez sinal de que ficaria. Olhou pra chave e depois pra mim.
+Vivian fez sinal de que ficaria.
 
 Mostrei a ela o sinal de agradecimento. Dessa vez, consegui fazer direito.
 
@@ -250,17 +252,7 @@ Amanda respirou fundo e se virou pros outros.
 
 — Pra onde vamos?
 
-Tava todo mundo olhando pra mim. Antes que conseguisse responder, ouvi o comunicador.
-
-— Princesa do Inverno, aqui é Dock. Não atirem!
-
-Aproximei a imagem no radar.
-
-Três subnaves tinham se separado da Lebargan antes da dobra. A mais próxima corrigia a trajetória com pequenos impulsos irregulares. Dock voltou a chamar no rádio.
-
-Olhei pras três naves. O Eric tinha me falado que nem todo mundo aceitava Jelles. O moleque tinha acabado de decidir por conta própria o que faria. Queria ouvir o que tinha pra dizer.
-
-Um novo alerta interrompeu a transmissão. No monitor, o disco em torno do buraco negro ganhou brilho. Os sensores registraram um aumento da região de captura, rápido demais para ser explicado pela matéria que víamos cair nele. Hardman se aproximou do painel e ampliou as leituras. Ninguém falou.
+Tava todo mundo olhando pra mim. Antes que conseguisse responder, um novo alerta apareceu no painel. No monitor, o disco em torno do buraco negro ganhou brilho. Os sensores registraram um aumento da região de captura, rápido demais para ser explicado pela matéria que víamos cair nele. Hardman se aproximou do painel e ampliou as leituras. Ninguém falou.
 
 Olhei pro engenheiro. Depois pra direção em que a Lebargan tinha desaparecido.
 

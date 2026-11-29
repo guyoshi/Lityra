@@ -64,7 +64,7 @@ O jeito que ela respondeu não ajudou em nada.
 
 — E o que ele quer, exatamente?
 
-— Abrir uma porta entre o mundo inferior e o mundo de vocês — disse, como se falasse de uma reforma de casa. — Para que outros demônios subam. E está muito perto de conseguir. Todo demônio precisa de um canal para agir, e Agouro procura uma alma viva capaz de abrir essa passagem. Não é qualquer alma que serve. Também não serve uma já comprometida com ele em outro pacto, nem uma que ele tomou à força. Precisa que a pessoa aceite se entregar por vontade própria. Os demônios dos sentidos lhe dão poder para alcançar os vivos, mas não substituem essa escolha.
+— Abrir uma passagem até o lugar de onde eles vêm — disse, como se falasse de uma reforma de casa. — Lá estão os mais fortes, que não atravessam sozinhos e mandam outros no lugar deles, para se alimentar dos vivos e dos mortos que não descansaram. O Agouro quer abrir caminho para os de lá. E está muito perto de conseguir. Todo demônio precisa de um canal para agir, e ele procura uma alma viva capaz de abrir essa passagem. Não é qualquer alma que serve. Também não serve uma já comprometida com ele em outro pacto, nem uma que ele tomou à força. Precisa que a pessoa aceite se entregar por vontade própria. Os demônios dos sentidos lhe dão poder para alcançar os vivos, mas não substituem essa escolha.
 
 Aquela parte eu já suspeitava. Mas havia uma pergunta que não me deixava em paz desde a D. Maria Marques.
 
@@ -408,7 +408,7 @@ Ele não respondeu, e o silêncio foi resposta suficiente.
 
 — Está dizendo que o Agouro não vai cumprir a parte dele?
 
-— Ele está dizendo que demônios são demônios — respondi. — Não estão aqui pra nos ajudar, estão aqui pra eles. Vocês podem nos ajudar a impedir que ele abra a porta, e se conseguirmos teremos tempo pra pensar numa forma de lidar com o pacto. Se não fizermos nada, ele vai usar uma alma pra abrir um portal, e ninguém sabe o que vem depois.
+— Ele está dizendo que demônios são demônios — respondi. — Não estão aqui pra nos ajudar, estão aqui pra eles. Vocês podem nos ajudar a impedir que ele abra a passagem, e se conseguirmos teremos tempo pra pensar numa forma de lidar com o pacto. Se não fizermos nada, ele vai usar uma alma pra abrir caminho pros demônios de lá, e ninguém sabe o que vem depois.
 
 — Não me interessa o que vai acontecer. Não vou deixar meu pai preso a isso.
 

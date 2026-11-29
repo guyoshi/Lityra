@@ -36,6 +36,8 @@ Depois de comer, escolhi o treino de esgrima das 1:300, dali a sessenta ectons. 
 
 Pelo visto ele não sabia onde ficava o banheiro. Fui até o arsenal buscar a minha. Eras e eras de tecnologia e continuávamos treinando pra matar uns aos outros com pedaços de metal. Adorava aquela parte. Vi alguns dos Dales me acompanharem com os olhos. Deviam estar calculando as chances de ganhar de mim. Podiam continuar calculando. Boriges, com aquela espada de cabo em forma de serpente, era o único ali que podia me dar algum trabalho.
 
+Taryn tava terminando um treino com outro Dale. O sujeito deixou a espada cair e ela a devolveu pelo cabo, antes de se juntar à roda.
+
 — Que comecem os jogos — anunciei.
 
 Boriges pegou a espada na parede, parou no centro do grupo e olhou para um dos membros que eu não reconhecia: um jovem de cabelos ruivos.

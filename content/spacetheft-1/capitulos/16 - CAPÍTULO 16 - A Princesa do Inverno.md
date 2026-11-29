@@ -418,6 +418,8 @@ Ele voltou a olhar pra gente.
 
 — Cinquenta por cento de tudo que encontrarem na Aurora. É o combinado. Não tentem me enganar. Tenho olhos por toda a galáxia.
 
+— Os sensores da Princesa registram quanto gerbe for recolhido a bordo. Saberei quanto encontraram, mesmo que descarreguem tudo antes de voltar.
+
 — As embarcações que utilizam a Carta devolvem os dados de suas observações — Hardman explicou, baixo. — É assim que ele mantém os registros atualizados.
 
 O Mestre assentiu.
@@ -453,6 +455,24 @@ Vivian abriu um compartimento na parede e fez sinal pro Buni olhar dentro. Tinha
 Devolvi o copo ao Buni. Tava mais interessado na nave, de qualquer jeito.
 
 Hardman se inclinou sobre um dos controles, examinando os indicadores.
+
+Kord se aproximou dele.
+
+— E aí, consegue desligar aqueles sensores?
+
+— Acabamos de aceitar o acordo, Kord.
+
+— Não perguntei isso.
+
+Hardman olhou pro painel e abriu os registros do sistema. Tentou desativar o módulo de monitoramento, mas um aviso apareceu na tela. Conferiu outro menu, tentou de novo e fechou os olhos.
+
+— Está integrado ao chip central. Se desligarmos esse sistema, comprometemos os controles da nave.
+
+— Então o desgraçado vai saber até onde a gente tá?
+
+— Quando houver conexão com a rede da Carta, sim. E vai receber os registros da carga.
+
+Kord soltou um palavrão. Hardman voltou aos controles.
 
 — Jasmey, gostaria que esperasse até verificarmos o sistema de navegação.
 

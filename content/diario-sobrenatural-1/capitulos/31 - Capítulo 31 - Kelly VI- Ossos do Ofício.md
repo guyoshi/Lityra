@@ -68,9 +68,9 @@ A ideia entrou em mim devagar, veneno doce. Ela falava de trocar uma vida por ou
 
 — Você quer que eu condene alguém para ter o meu irmão de volta? — a palavra “condenar” me saiu antes que eu pudesse suavizá-la.
 
-— Ninguém será condenado. O meu Senhor só precisa que ele concorde, e vai usar o corpo dele por um momento — disse, com uma segurança que eu queria acreditar. — O garoto se chama Junior. Mora numa casa grande, perto da praça de Vila Velha, e escreve num caderno de capa azul. Sua irmã quer morar perto do Vinicius, não quer? Ajude-a a convencer seus pais. Quando forem procurar casa, tente a rua dele. Depois se aproxime do garoto. Meu Senhor lhe dirá a hora de trazê-lo.
+— Ninguém será condenado. O meu Senhor só precisa que ele concorde, e vai usar o corpo dele por um momento — disse, com uma segurança que eu queria acreditar. — Em breve vai ficar uma casa livre para a sua família. Convença os seus pais a comprarem. Depois, aproxime-se do garoto que vai aparecer no seu caminho. O meu Senhor lhe dirá a hora de trazê-lo.
 
-Eu sabia, e isso era o pior. Hesitei. Aquilo me assustava mais que qualquer história de terror, mas a visão do Enzo não era normal, e a possibilidade de tê-lo de volta, por mais absurda…
+Eu sabia como convencer os meus pais, e isso era o pior. Hesitei. Aquilo me assustava mais que qualquer história de terror, mas a visão do Enzo não era normal, e a possibilidade de tê-lo de volta, por mais absurda…
 
 — KELLY! — o grito da minha irmã cortou o ar como um tiro.
 
@@ -120,7 +120,7 @@ Fagulha. Incêndio. As palavras dela se misturaram às da menina do beco, como s
 
 — Eu não sabia disso… — murmurou, com uma sombra de preocupação. — A sua mãe não me fala nada. Ela acha que sou maluca, que escolhi ser assim. Ninguém escolhe ser médium, você sabe. Se um dia descobrir ser como eu, não tenha medo deles. Um dia eles foram como nós.
 
-Assenti, com um sorriso torto. Ela se levantou e saiu, me deixando com um nome na cabeça, uma decisão no peito e um peso na consciência. Priscila já procurava um jeito de morar perto do Vini. Quando começou a mostrar casas, reconheci a rua que Ingrid descrevera. Havia uma casa à venda bem ao lado da que eu procurava. Falei bem da vizinhança, da escola, do espaço. Priscila achou que tinha convencido todo mundo sozinha. Não me ocorreu perguntar por que aquela casa tinha ficado vaga justo quando precisávamos dela.
+Assenti, com um sorriso torto. Ela se levantou e saiu, me deixando com um nome na cabeça, uma decisão no peito e um peso na consciência. Priscila já procurava um jeito de morar perto do Vini. Quando começou a mostrar casas, uma delas tinha acabado de ser desocupada, e o preço era bom demais. Falei bem da vizinhança, da escola, do espaço. Priscila achou que tinha convencido todo mundo sozinha. Não me ocorreu perguntar por que aquela casa tinha ficado vaga justo quando precisávamos dela.
 
 A partir dali eu sabia o que ia fazer e, pior, sabia que ia fazer mesmo assim.
 
@@ -156,13 +156,13 @@ Cada frase acertava um lugar diferente em mim, e eu sabia que merecia ouvir, o q
 
 — Alguns Elos foram parar nas nossas casas, certo? — interrompeu Vinícius. — Podem ser qualquer porcaria.
 
-— Dias atrás tive uma visão — disse Jennifer, com os olhos distantes. — Vi Ingrid com o ursinho, uma coleira, uma mulher mexendo num álbum de fotos, uma senhora ajeitando os óculos e um relógio dourado. Quando peguei aquele álbum na casa dos Marques, a Mãe apareceu. Acho que é o Elo dela. Algum desses objetos veio parar na casa de vocês?
+— Dias atrás tive um sonho — disse Jennifer, com os olhos distantes. — Vi Ingrid com o ursinho, uma coleira, uma mulher mexendo num álbum de fotos, uma senhora ajeitando os óculos e um relógio dourado. Acho que cada objeto pertence a um dos seis. A coleira a gente já destruiu: era do cão. Quando peguei aquele álbum na casa dos Marques, a Mãe apareceu, então o álbum deve ser o Elo dela. A senhora dos óculos só pode ser a Avó, que mexe com o olhar. O ursinho estava com a Ingrid, então é dela. Sobra o relógio, e acho que é do Pai: ele sente tudo pela vibração, e relógio é tique-taque. Do Suéten não vi nada. Algum desses objetos veio parar na casa de vocês?
 
 — Os óculos — disse Junior. — Recebi uma encomenda esquisita, uma caixa com uma lente de óculos estranha.
 
 — Eu achei uma lente dentro de um livro que meus pais me deram — falou Pedro. — Disseram que um rapaz passou na rua entregando livros.
 
-— Esse rapaz devia ser o Alex — concluiu Jennifer. — Ele ou Francis levou partes do Elo da avó para as duas casas. Vinícius, tem relógio dourado na sua?
+— Esse rapaz devia ser o Alex — concluiu Jennifer. — Ele ou Francis levou partes do Elo da avó para as duas casas, então os óculos são dela mesmo. A coleira estava na minha, as lentes nas de vocês dois, e falta a do Vinícius. Tem relógio dourado na sua?
 
 — Acho que sim. Meu pai tinha vários, mas foi vendendo quando o dinheiro começou a faltar.
 
@@ -173,7 +173,7 @@ Cada frase acertava um lugar diferente em mim, e eu sabia que merecia ouvir, o q
 — Vão destruir todos os relógios do meu pai? — resmungou Vini. Jennifer o encarou, e ele bufou e assentiu.
 Tirei da mochila o ursinho do Enzo. Havia uma costura azul na orelha, meio solta. Ninguém lá em casa lembrava direito quando ele tinha aparecido entre as coisas do meu irmão. Eu o trouxera porque, desde aquela conversa sobre Ingrid, deixar o brinquedo sozinho em casa me incomodava. Jennifer o pegou com cuidado.
 
-— A Kelly está com o Elo da casa dela — continuou. — Melhor destruir antes de ir atrás dos outros.
+— O ursinho deve ser o Elo da Ingrid, e a Kelly já está com ele — continuou. — Melhor destruir antes de ir atrás dos outros.
 
 — Não — falei, com a voz tremida, mas firme. — É melhor destruirmos tudo junto, senão chamamos a atenção das criaturas de novo.
 
@@ -181,7 +181,7 @@ Tirei da mochila o ursinho do Enzo. Havia uma costura azul na orelha, meio solta
 
 A imagem dele engolido pela terra me atravessou outra vez. Ainda custava acreditar que estava ali, inteiro.
 
-— Acho que sei onde tem um Elo — continuei, sentindo os olhos deles voltarem para mim, mesmo depois de tudo. — Lembram da gruta onde encontramos os ossos? Tinha um relógio dourado ao lado. Achei que alguém tivesse deixado cair, mas agora...
+— Acho que sei onde tem um Elo… — Parei no meio da frase. Um buraco, a chuva, o guarda-chuva rasgado, a menina correndo entre as árvores, e uma coisa dourada brilhando perto do chão. Eu tinha esquecido isso, ou fingido esquecer. — Quando fui atrás da Ingrid na floresta, caí numa gruta. Tinha uns ossos lá e um relógio dourado. Peguei, o metal estava gelado de um jeito esquisito, e larguei. Pode ser um Elo. Pode ser que não.
 
 — Se for, não precisa haver outro relógio na casa do Vini — disse Jennifer.
 
@@ -205,13 +205,13 @@ Corri em direção à floresta, que parecia diferente agora, mais espessa e escu
 
 — Não consigo lembrar — admiti. — É tudo igual, só vejo árvore.
 
-Jennifer me observou por alguns segundos, fechou os olhos e ficou imóvel como uma estátua, enquanto a floresta parecia prender a respiração. Quando abriu os olhos, apontou para a esquerda.
+Jennifer me observou por alguns segundos e voltou o rosto para a mata. Não olhava para as árvores, e sim para o espaço entre elas, e os olhos dela se moviam devagar, como quem acompanha gente passando, enquanto a floresta parecia prender a respiração. Então apontou para a esquerda.
 
 — É por ali.
 
 — Como é que você sabe?
 
-— Eles me disseram.
+— Não sei explicar. Eles estão indo para lá.
 
 — Eles quem?
 
