@@ -24,9 +24,7 @@ Quando saímos da dobra, a luz azulada que ocupava o visor desapareceu, e vi o p
 
 — Caralho, Hardman! Cadê a terra?
 
-Ele finalmente abandonou os registros.
-
-Valon era azul. Tinha umas manchas brancas de nuvens e umas regiões mais escuras perto dos polos, mas, mesmo aumentando a imagem, não consegui encontrar um pedaço de terra onde a gente pudesse pousar. Já tinha visto planetas com oceanos grandes. Na Lebargan, alguns dos Dales gostavam de apostar quanto tempo conseguiriam sobreviver nos mundos que visitávamos sem utilizar equipamento algum. Em Valon, pelo jeito, a aposta começava com a capacidade de nadar.
+Ele finalmente abandonou os registros. Valon era azul. Tinha umas manchas brancas de nuvens e umas regiões mais escuras perto dos polos, mas, mesmo aumentando a imagem, não consegui encontrar um pedaço de terra onde a gente pudesse pousar. Já tinha visto planetas com oceanos grandes. Na Lebargan, alguns dos Dales gostavam de apostar quanto tempo conseguiriam sobreviver nos mundos que visitávamos sem utilizar equipamento algum. Em Valon, pelo jeito, a aposta começava com a capacidade de nadar.
 
 — É possível que não haja terra exposta nesse hemisfério — explicou Hardman. — Os registros indicam um oceano que cobre praticamente toda a superfície. Não confunda as manchas escuras com continentes.
 
@@ -72,7 +70,7 @@ O sujeito que nos recebeu pelo rádio perguntou quantas pessoas estavam a bordo 
 
 O sujeito se chamava Narel. Era um homem de pele escura e cabelo grisalho, com um olho artificial que tinha uma lente amarela no lugar da pupila. Encontramos o desgraçado assim que saímos da nave. Tava de pé junto à passagem articulada, segurando um casaco que o vento fazia bater nas pernas. A julgar pela cara dele, já tinha se arrependido de nos autorizar a pousar.
 
-— Vieram buscar alguém? — perguntou Narel, tentando tirar o cabelo da frente do olho que ainda era dele.
+— Vieram buscar alguém? — perguntou Narel, segurando o casaco contra o peito.
 
 Luna mostrou a identificação da expedição.
 
@@ -102,9 +100,7 @@ Tessel colocou o próprio equipamento sobre a mesa. O feniciniano examinou os re
 
 — Qual era o intervalo entre as emissões?
 
-A moça mostrou a tabela. Tessel explicou ao Hardman que o identificador acústico possuía uma alimentação independente do sistema principal, embora ninguém pudesse garantir que ainda estivesse funcionando. A gente teria de colocar as sondas na água, procurar nas regiões onde as correntes podiam ter levado a cápsula e torcer pra aquele aparelho continuar emitindo.
-
-Narel olhou pra Luna.
+A moça mostrou a tabela. Tessel explicou ao Hardman que o identificador acústico possuía uma alimentação independente do sistema principal, embora ninguém pudesse garantir que ainda estivesse funcionando. A gente teria de colocar as sondas na água, procurar nas regiões onde as correntes podiam ter levado a cápsula e torcer pra aquele aparelho continuar emitindo. Narel olhou pra Luna.
 
 — Vocês vão mesmo descer? O último sujeito que pediu esses registros já tinha feito mais mergulhos que todos os meus funcionários juntos. Deixou gente aqui esperando por ele.
 
@@ -142,7 +138,7 @@ Luna pretendia ficar na Supernova. Disse isso com a maior naturalidade enquanto 
 
 Grall deu uma gargalhada, que terminou numa tosse. Ainda sentia um pouco de dor quando ria daquele jeito desde a pancada que levou do androide. Nixara tirou da mão dele a caixa que o sujeito tinha começado a erguer e pediu que deixasse o trabalho pesado para os equipamentos de carga.
 
-Kurt tava sentado junto ao Hardman, verificando as condições de operação da cápsula. Havia duas unidades de energia, uma principal e outra de emergência, e o engenheiro tinha feito questão de separar os circuitos que liberavam o lastro. Se a propulsão parasse, ainda poderíamos reduzir o peso e subir. Tessel havia instalado o emissor acústico novo e uma sonda de exploração em um suporte externo. As outras duas, destinadas à comunicação com a superfície, seriam lançadas pela Supernova.
+Kurt tava sentado junto ao Hardman, verificando as condições de operação da cápsula. Havia duas unidades de energia, uma principal e outra de emergência, e o engenheiro tinha feito questão de separar os circuitos que liberavam o lastro. Se a propulsão parasse, ainda poderíamos reduzir o peso e subir. Tessel havia instalado o emissor acústico novo e uma sonda de exploração em um suporte externo. As outras duas, destinadas à comunicação com a superfície, seriam lançadas pela Supernova. Hardman também conferiu dois trajes de inspeção abissal que Narel havia incluído no equipamento. Eram rígidos junto ao tronco, com articulações protegidas por campos próprios, pequenas reservas de ar e lanternas presas aos capacetes. Tinham unidades independentes da cápsula. O engenheiro fez questão de me mostrar a câmara de saída, onde cabia um sujeito por vez, e perguntou se ainda lembrava como se prendia um cabo de segurança. Disse que tinha passado a vida inteira usando trajes de trabalho fora de naves. Ele pediu que demonstrasse mesmo assim.
 
 — E os campos gravitacionais? — perguntei. — Não dá pra tirar um pouco da pressão da água?
 
@@ -192,7 +188,7 @@ Luna olhou pro painel. Hardman saiu da cápsula pra discutir a mudança das cond
 
 O primeiro raio apareceu quando estávamos a caminho da área de lançamento.
 
-A Supernova levava a cápsula presa sob o suporte de carga. Kurt podia lançá-la longe das torres que começavam a surgir e ganhar altitude, mas o mar já não tava tão calmo quanto no momento em que havíamos deixado a plataforma. A Prosépina vinha do outro lado, sob o comando de Nixara, que alternava as comunicações com os controles de voo. Tinha ficado um pouco acima de nós, pronta pra acompanhar a região pelo ar. Narel mandara recolher os equipamentos externos da plataforma. Iara confirmou que ainda havia uma janela de lançamento no ponto escolhido, embora menor do que a prevista. Hardman ficou acompanhando o relatório até a cápsula começar a descer do suporte.
+A Supernova levava a cápsula presa sob o suporte de carga. Kurt podia lançá-la longe das torres que começavam a surgir e ganhar altitude, mas o mar já não tava tão calmo quanto no momento em que havíamos deixado a plataforma. A Prosépina vinha do outro lado, sob o comando de Nixara, que alternava as comunicações com os controles de voo. Tinha ficado um pouco acima de nós, pronta pra acompanhar a região pelo ar. Narel mandara recolher os equipamentos externos da plataforma. Iara confirmou que ainda havia uma janela de lançamento no ponto escolhido, embora menor do que a prevista. Hardman ficou acompanhando as atualizações até chegarmos à região.
 
 No horizonte, onde antes havia uma faixa de nuvens brancas, começaram a surgir torres cinzentas. Eram tão altas que a parte superior se perdia atrás de outras nuvens. Vi uma descarga atravessar duas delas, iluminando uma extensão enorme do céu. A água embaixo tinha adquirido uma cor escura.
 
@@ -208,13 +204,13 @@ A voz de Kurt veio pelo comunicador.
 
 Nixara acrescentou que a segunda sonda já estava pronta pra entrar na água. Luna, que ainda estava conosco na cápsula, respondeu que voltaria à nave assim que as conexões fossem liberadas. A ideia era simples. A cápsula flutuaria, Grall recolheria a passagem de transferência e a Supernova ganharia altitude antes que a tempestade chegasse.
 
-A cápsula começou a descer. As ondas aumentaram enquanto Kurt tentava manter a Supernova sobre o ponto de lançamento. Ainda estávamos presos à nave quando uma delas atingiu nosso casco de lado e fez a estrutura de sustentação oscilar. Hardman pediu que Kurt interrompesse a operação. O piloto respondeu que não conseguia recolher o equipamento com aquela oscilação sem arriscar arrancar os suportes. Luna confirmou a liberação. Quando a cápsula se soltou, senti o casco bater na superfície e meu estômago subir até a garganta.
+A cápsula começou a descer. As ondas aumentaram enquanto Kurt tentava manter a Supernova sobre o ponto de lançamento. Ainda estávamos presos à nave quando uma delas atingiu nosso casco de lado e fez a estrutura de sustentação oscilar. Hardman pediu que Kurt interrompesse a operação. O piloto respondeu que não conseguia recolher o equipamento com aquela oscilação sem arriscar arrancar os suportes. Luna confirmou a liberação dos suportes. Quando a cápsula se soltou, senti o casco bater na superfície e meu estômago subir até a garganta.
 
 — PORRA, KURT!
 
 — Quer trocar de lugar comigo, Badrock? Porque daqui de cima também não tá muito agradável!
 
-Tessel verificou a recepção das sondas que Kurt e Grall haviam preparado para lançar. Hardman conferiu a pressão interna e pediu que eu não mexesse no controle de lastro enquanto Luna ainda estivesse usando a passagem de transferência.
+Tessel verificou a recepção das sondas que Kurt e Grall tinham acabado de lançar. Hardman conferiu a pressão interna e pediu que eu não mexesse no controle de lastro enquanto Luna ainda estivesse usando a passagem de transferência.
 
 Pelo visor, vi a Supernova erguer-se um pouco. A estrutura de transferência tava estendida entre a cápsula e o compartimento inferior da nave. Grall apareceu do outro lado e fez sinal pra Luna.
 
@@ -234,9 +230,7 @@ Luna fechou a escotilha e ficou apoiada junto à parede, respirando depressa.
 
 — PUTA MERDA! — gritou ela. — Meu casaco tá naquela nave!
 
-Vi o céu através do visor antes que uma onda cobrisse a janela. A luz da estrela havia desaparecido. Uma coluna escura descia de uma das nuvens até a água e levantava uma quantidade absurda de espuma. Mais longe, havia outra. Tessel mostrou o radar de superfície, cheio de interferência.
-
-Kurt chamou outra vez.
+Vi o céu através do visor antes que uma onda cobrisse a janela. A luz da estrela havia desaparecido. Uma coluna escura descia de uma das nuvens até a água e levantava uma quantidade absurda de espuma. Mais longe, havia outra. Tessel mostrou o radar de superfície, cheio de interferência. Kurt chamou outra vez.
 
 — Luna, consigo voltar quando passar essa corrente. Vocês tão inteiros aí?
 

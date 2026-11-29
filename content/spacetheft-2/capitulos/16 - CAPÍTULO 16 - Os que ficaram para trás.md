@@ -1,8 +1,6 @@
-Kord não conseguia esticar as pernas.
+Kord não conseguia esticar as pernas. O assento ficava entre duas caixas de ferramentas, junto à parede do compartimento de carga. A cada mudança de direção da nave, uma delas batia contra seu joelho. O’reilly havia pedido ao piloto que arranjasse um lugar melhor para Vivian, e o sujeito deixara que ela ocupasse uma cadeira dobrável perto da cabine.
 
-O assento ficava entre duas caixas de ferramentas, junto à parede do compartimento de carga. A cada mudança de direção da nave, uma delas batia contra seu joelho. O’reilly havia pedido ao piloto que arranjasse um lugar melhor para Vivian, e o sujeito deixara que ela ocupasse uma cadeira dobrável perto da cabine.
-
-Genrir estava sentado no chão, olhando para a caixa que insistia em bater no joelho de Kord. Tinha um sorriso tão desagradável que o careca arrastou o assento mais para perto da parede.
+Genrir estava sentado no chão, olhando para a caixa que insistia em bater no joelho de Kord. Tinha um sorriso tão desagradável que o careca empurrou a caixa com o pé.
 
 — Quer trocar comigo, caolho?
 
@@ -74,9 +72,7 @@ O piloto deixou os quatro junto a uma fila de trabalhadores.
 
 — O próximo transporte pro posto sai no fim da volta — avisou. — Se precisarem de passagem, procurem o terminal azul.
 
-O’reilly agradeceu.
-
-Genrir olhou para a multidão.
+O’reilly agradeceu. Genrir olhou para a multidão.
 
 — Se o grandão ainda tiver nesse lugar, vai ser uma beleza achar o desgraçado no meio dessa gente — disse Genrir.
 
@@ -92,9 +88,7 @@ Ela ergueu uma sobrancelha.
 
 — Tá, porra. Eu fico perto de você.
 
-Vivian sorriu.
-
-Seguiram pela rua mais larga. Os comerciantes expunham peças sobre mesas improvisadas com placas metálicas. Alguns vendiam roupas de proteção usadas, outros recipientes de comida que ainda traziam o símbolo das companhias que os haviam distribuído.
+Vivian sorriu. Seguiram pela rua mais larga. Os comerciantes expunham peças sobre mesas improvisadas com placas metálicas. Alguns vendiam roupas de proteção usadas, outros recipientes de comida que ainda traziam o símbolo das companhias que os haviam distribuído.
 
 Um menino ofereceu a Kord um par de botas.
 
@@ -114,9 +108,7 @@ Genrir colocou as botas debaixo do braço.
 
 — Vira pra lá, velho. Não vou ficar andando com um monte de coisa pendurada em mim.
 
-O’reilly riu.
-
-Mais adiante, encontraram uma senhora que servia refeições junto à entrada de um depósito. Kord descreveu Buni.
+O’reilly riu. Mais adiante, encontraram uma senhora que servia refeições junto à entrada de um depósito. Kord descreveu Buni.
 
 — Um grandão desse tamanho, cabelo enrolado, cavanhaque. Se falou contigo, deve ter pedido desculpa antes de fazer a pergunta.
 
@@ -130,9 +122,7 @@ Ela soltou uma risada.
 
 — E o senhor acha que vai diminuir a quantidade me falando isso?
 
-O’reilly mostrou o endereço.
-
-A expressão dela mudou.
+O’reilly mostrou o endereço. A expressão dela mudou.
 
 — Vão procurar emprego?
 
@@ -140,9 +130,7 @@ A expressão dela mudou.
 
 — Se forem procurar emprego, não deixem o comunicador com ninguém.
 
-Kord franziu a testa.
-
-Kord ia perguntar o que acontecia com os comunicadores, mas ela apontou para os recipientes sobre o balcão.
+Kord franziu a testa. Ia perguntar o que acontecia com os comunicadores, mas ela apontou para os recipientes sobre o balcão.
 
 — Compra alguma coisa e deixa eu trabalhar. Tem gente esperando.
 
@@ -202,15 +190,13 @@ A mulher estendeu a mão na direção de uma pequena tela.
 
 — Não precisa — respondeu Genrir.
 
-Saíram.
-
-Kord esperou que se afastassem da entrada.
+Saíram. Kord esperou que se afastassem da entrada.
 
 — Que foi, irmão?
 
 — A mulher trabalha num escritório de contratação e não sabe dizer nem quem contratou o pessoal. Vamos encontrar o Buni, mas não deixa ninguém separar a gente quando chegarmos lá.
 
-Genrir ajustou o cinturão. Kord já estava procurando o colete de Marn entre as pessoas que passavam.
+Genrir ajustou o cinturão. Kord já estava olhando para as pessoas que passavam na direção dos depósitos, tentando encontrar Buni.
 
 ***
 
@@ -224,21 +210,13 @@ O’reilly se aproximou da janela, mas ninguém reagiu à sua presença.
 
 — Vamos encontrar o Buni primeiro — disse ele.
 
-Kord continuou andando.
-
-Já tinha visto alojamentos suficientes daquele tipo. Não precisava entrar para saber como cheiravam. Na Fera, havia trabalhadores que escondiam comida sob as tábuas porque não sabiam quando receberiam outra porção. Os que adoeciam tentavam ficar de pé até que alguém mandasse que fossem para o alojamento.
-
-O pior era quando ninguém mandava.
+Kord continuou andando. Já tinha visto alojamentos suficientes daquele tipo. Não precisava entrar para saber como cheiravam. Na Fera, havia trabalhadores que escondiam comida sob as tábuas porque não sabiam quando receberiam outra porção. Os que adoeciam tentavam ficar de pé até que alguém mandasse que fossem para o alojamento. O pior era quando ninguém mandava.
 
 Vivian estava segurando sua mão. Quando Kord olhou para ela, a ruiva fez o mesmo sinal da viagem. Ele apertou-lhe os dedos.
 
 — Tô bem, querida. Vamos procurar o grandão.
 
-Genrir apontou para um homem que vinha andando perto de um dos depósitos.
-
-Era Buni.
-
-O grandalhão trazia a bolsa sobre o ombro e conversava com um sujeito magro, de pele escura e cabelo raspado. O homem usava um colete com a mesma identificação que havia na placa do escritório.
+Genrir apontou para um homem que vinha andando perto de um dos depósitos. Era Buni. O grandalhão trazia a bolsa sobre o ombro e conversava com um sujeito magro, de pele escura e cabelo raspado. O homem usava um colete com a mesma identificação que havia na placa do escritório.
 
 — BUNI! — gritou Kord.
 
@@ -258,11 +236,7 @@ Buni abraçou O’reilly, depois Vivian. Quando viu Genrir, ficou parado por um 
 
 — Não. Tô aqui vendendo bota.
 
-Genrir ergueu o par que carregava.
-
-Buni riu.
-
-O homem de colete se aproximou.
+Genrir ergueu o par que carregava. Buni riu. O homem de colete se aproximou.
 
 — São seus amigos?
 
@@ -276,7 +250,7 @@ Marn estendeu a mão.
 
 O’reilly apertou-a.
 
-— Boa viagem. O Buni nos mostrou o que recebeu de Geores. O senhor chegou a ver a mulher ou tem só o registro?
+— Boa viagem. A gente tem a mensagem que veio de Geores. O senhor chegou a ver a mulher ou tem só o registro?
 
 — Tenho os registros de quem chegou nos transportes. Estão no escritório do depósito.
 
@@ -298,9 +272,7 @@ Kord olhou para o sujeito de colete.
 
 — Dessa vez a gente entra contigo, tá?
 
-Marn fez sinal para que o acompanhassem.
-
-O’reilly ficou um instante parado. Vivian apontou para o comunicador e fez um sinal.
+Marn fez sinal para que o acompanhassem. O’reilly ficou um instante parado. Vivian apontou para o comunicador e fez um sinal.
 
 — Tem razão — disse ele. — Vamos avisar a Luna que encontramos o Buni.
 
@@ -308,21 +280,13 @@ Marn voltou a cabeça.
 
 — Podem usar o terminal do depósito. O sinal aqui é ruim.
 
-O’reilly enviou a mensagem mesmo assim.
-
-O aparelho não confirmou a entrega.
+O’reilly enviou a mensagem mesmo assim. O aparelho não confirmou a entrega.
 
 — Depois tento de novo.
 
 ***
 
-O interior do depósito tinha dois pisos.
-
-No primeiro, havia recipientes empilhados e uma mesa junto à parede. Uma porta larga levava a outro compartimento. O segundo piso era acessível por uma escada de metal.
-
-Marn chamou alguém.
-
-Uma mulher robusta desceu a escada. Tinha uma cicatriz grossa junto à boca e carregava um painel.
+O interior do depósito tinha dois pisos. No primeiro, havia recipientes empilhados e uma mesa junto à parede. Uma porta larga levava a outro compartimento. O segundo piso era acessível por uma escada de metal. Marn chamou alguém. Uma mulher robusta desceu a escada. Tinha uma cicatriz grossa junto à boca e carregava um painel.
 
 — Encontrou os outros? — perguntou.
 
@@ -348,17 +312,13 @@ Ele assentiu. A mulher abriu um registro e disse que tinha ali uma trabalhadora 
 
 — É ela, Kord!
 
-A mulher virou o painel.
-
-Havia uma fotografia pequena, de qualidade ruim. Mostrava uma mulher alta de costas, andando junto a uma embarcação.
+A mulher virou o painel. Havia uma fotografia pequena, de qualidade ruim. Mostrava uma mulher alta de costas, andando junto a uma embarcação.
 
 — Não dá pra ver o rosto — disse Genrir.
 
 — Foi o que recebemos do transporte.
 
-Vivian tocou no braço de O’reilly. Apontou para a parte inferior do registro.
-
-O’reilly aproximou o rosto.
+Vivian tocou no braço de O’reilly. Apontou para a parte inferior do registro. O’reilly aproximou o rosto.
 
 — A identificação da viagem é diferente daquela que nos enviaram.
 
@@ -374,17 +334,11 @@ Marn sorriu e começou a explicar por onde sairiam do depósito, mas não disse 
 
 — O endereço, por favor — insistiu O’reilly.
 
-A mulher fechou o painel.
-
-Kord viu Marn levar a mão para dentro do colete. Chamou Buni, que ainda tentava ver a fotografia. O grandalhão se virou no instante em que a porta do depósito começou a fechar.
-
-Genrir sacou a pistola.
+A mulher fechou o painel. Kord viu Marn levar a mão para dentro do colete. Chamou Buni, que ainda tentava ver a fotografia. O grandalhão se virou no instante em que a porta do depósito começou a fechar. Genrir sacou a pistola.
 
 — Que porra é essa?
 
-Marn ergueu as mãos. A mulher recuou para a escada.
-
-Do compartimento ao lado saíram três homens armados.
+Marn ergueu as mãos. A mulher recuou para a escada. Do compartimento ao lado saíram três homens armados.
 
 — Larga a arma — disse um deles.
 
@@ -396,9 +350,7 @@ O’reilly puxou Buni para trás da mesa.
 
 — Calma, irmão.
 
-Kord levou a mão ao cinturão.
-
-Viu mais dois sujeitos no piso superior.
+Kord levou a mão ao cinturão. Viu mais dois sujeitos no piso superior.
 
 — Merda.
 
@@ -406,19 +358,11 @@ O homem que estava mais perto apontou a arma para Vivian.
 
 — No chão.
 
-Kord sacou a pistola.
-
-Genrir disparou.
+Kord sacou a pistola. Genrir disparou.
 
 ***
 
-O primeiro disparo atingiu a proteção de metal junto à porta. O homem que ameaçara Vivian se abaixou. Kord puxou a ruiva para trás de um recipiente enquanto O’reilly empurrava a mesa de lado.
-
-Buni caiu junto à parede.
-
-Marn correu em direção à escada.
-
-Genrir atirou novamente e avançou até uma das estruturas de carga.
+O primeiro disparo atingiu a proteção de metal junto à porta. O homem que ameaçara Vivian se abaixou. Kord puxou a ruiva para trás de um recipiente enquanto O’reilly empurrava a mesa de lado. Buni caiu junto à parede. Marn correu em direção à escada. Genrir atirou novamente e avançou até uma das estruturas de carga.
 
 — VEM PRA CÁ, KORD!
 
@@ -448,19 +392,11 @@ Kord arrancou a bolsa do ombro do amigo e a empurrou pela abertura.
 
 Buni passou e recolheu a bolsa do outro lado. Vivian veio atrás.
 
-Genrir correu até a abertura, com Kord junto dele. Do outro lado, encontraram uma área onde havia veículos de transporte. Dois trabalhadores se assustaram quando viram as armas.
-
-O’reilly pediu que se afastassem.
-
-Genrir apontou para a saída.
+Genrir correu até a abertura, com Kord junto dele. Do outro lado, encontraram uma área onde havia veículos de transporte. Dois trabalhadores se assustaram quando viram as armas. O’reilly pediu que se afastassem. Genrir apontou para a saída.
 
 — Ali!
 
-Correram.
-
-Uma voz saiu dos alto-falantes. O veículo mais próximo começou a se mover, guiado por um operador que estava dentro da cabine. O’reilly puxou Vivian para longe do caminho.
-
-Buni parou.
+Correram. Uma voz saiu dos alto-falantes. O veículo mais próximo começou a se mover, guiado por um operador que estava dentro da cabine. O’reilly puxou Vivian para longe do caminho. Buni parou.
 
 — A PORTA! — gritou Buni.
 
@@ -476,13 +412,7 @@ O’reilly apontou para uma cabine elevada, onde se encontravam os controles de 
 
 — Por ali talvez dê pra chegar à rua!
 
-Genrir correu para a escada.
-
-Um disparo raspou seu lado, rasgando a roupa.
-
-O sujeito tropeçou.
-
-Kord o segurou antes que caísse.
+Genrir correu para a escada. Um disparo raspou seu lado, rasgando a roupa. O sujeito tropeçou. Kord o segurou antes que caísse.
 
 — GENRIR, QUE MERDA FOI ESSA?
 
@@ -494,11 +424,7 @@ Vivian correu até os dois. Abaixou-se e afastou o tecido. Genrir tentou impedir
 
 — Depois, ruiva!
 
-Ela segurou a mão dele com firmeza.
-
-Kord olhou para a entrada.
-
-O’reilly atirou contra uma estrutura de carga, fazendo os homens recuarem.
+Ela segurou a mão dele com firmeza. Kord olhou para a entrada. O’reilly atirou contra uma estrutura de carga, fazendo os homens recuarem.
 
 — Kord, tira ele daqui!
 
@@ -506,41 +432,25 @@ Kord ajudou Genrir a ficar de pé. Vivian apoiou-se junto ao ferimento e fechou 
 
 — Vivian, a gente precisa sair daqui!
 
-Ela fez sinal para que o ajudasse a segurar Genrir e continuou. Kord viu a pele em torno do corte começar a se unir. Genrir soltou o ar entre os dentes. A ruiva não chegou a recuperar toda a força que o sujeito precisava para andar sem ajuda.
+Ela fez sinal para que o ajudasse a segurar Genrir e continuou. Kord viu a pele em torno do corte começar a se unir. Genrir soltou o ar entre os dentes. O corte estava se fechando, mas Genrir ainda precisava de ajuda para se mover.
 
 Buni ficou perto deles, com a bolsa nas mãos. Kord olhou para o grandalhão.
 
 — Ajuda a carregar o sujeito!
 
-Buni pegou Genrir pelo outro lado.
-
-Vivian soltou a mão dele. Estava pálida.
+Buni pegou Genrir pelo outro lado. Vivian soltou a mão dele. Estava pálida.
 
 — Vem, querida.
 
-Kord passou um braço em torno dela.
-
-O’reilly subiu os primeiros degraus da escada. Parou.
-
-Dois homens apareceram na cabine elevada.
-
-Um deles apontou a arma diretamente para o rosto do barbudo.
-
-O’reilly levantou as mãos.
+Kord passou um braço em torno dela. O’reilly subiu os primeiros degraus da escada. Parou. Dois homens apareceram na cabine elevada. Um deles apontou a arma diretamente para o rosto do barbudo. O’reilly levantou as mãos.
 
 — Espera.
 
-Kord olhou para os outros lados.
-
-Os homens haviam cercado os veículos.
-
-Marn vinha atrás deles. A mulher de cicatriz carregava um pequeno comunicador.
+Kord olhou para os outros lados. Os homens haviam cercado os veículos. Marn vinha atrás deles. A mulher de cicatriz carregava um pequeno comunicador.
 
 — Acabou — disse ela.
 
-Genrir ergueu a pistola.
-
-Kord segurou-lhe o pulso.
+Genrir ergueu a pistola. Kord segurou-lhe o pulso.
 
 — Não atira, Genrir.
 
@@ -560,21 +470,15 @@ O homem ergueu a arma.
 
 — Tira a jaqueta.
 
-Kord obedeceu.
+Kord obedeceu. O sujeito jogou a jaqueta sobre uma pilha de pertences e empurrou Kord em direção aos outros.
 
-O sujeito a jogou sobre uma pilha de pertences e empurrou-o em direção aos outros.
-
-Vivian estava sentada no piso. Buni se ajoelhou junto dela. O’reilly tinha as mãos presas atrás do corpo, assim como Genrir, que respirava com dificuldade.
-
-Kord sentou-se ao lado da ruiva.
+Vivian estava sentada no piso. Buni se ajoelhou junto dela. O’reilly tinha as mãos presas atrás do corpo, assim como Genrir, que respirava com dificuldade. Kord sentou-se ao lado da ruiva.
 
 — Quer deitar um pouquinho, querida?
 
-Vivian negou com a cabeça e apontou para Genrir, que ainda respirava com dificuldade. Kord sabia o quanto custava à ruiva fazer aquilo. Passou o braço por trás dela para que pudesse se apoiar.
+Vivian negou com a cabeça e apontou para Genrir, que ainda respirava com dificuldade. Kord sabia o quanto custava à ruiva fazer aquilo. Passou o braço por trás dela para que pudesse se apoiar. Genrir ergueu a cabeça.
 
-Genrir ergueu a cabeça.
-
-— Valeu, ruiva. O filho da puta acertou bem onde eu guardava a bebida.
+— Valeu, ruiva. Quando a gente sair daqui, te pago uma bebida.
 
 Vivian sorriu de leve.
 
@@ -590,9 +494,7 @@ O grandalhão tentou falar de novo, mas O’reilly se aproximou o quanto pôde.
 
 — A gente veio porque quis, irmão. Todo mundo aqui sabia que podia ficar na nave.
 
-Buni olhou para as próprias mãos.
-
-Marn entrou acompanhado da mulher de cicatriz. Trazia os comunicadores que haviam tirado do grupo.
+Buni olhou para as próprias mãos. Marn entrou acompanhado da mulher de cicatriz. Trazia os comunicadores que haviam tirado do grupo.
 
 — Qual deles é o de Geores?
 
@@ -604,9 +506,7 @@ Marn olhou para ele.
 
 — Não sei.
 
-Buni ficou esperando que completasse a frase.
-
-A mulher soltou uma risada.
+Buni ficou esperando que completasse a frase. A mulher soltou uma risada.
 
 — Vocês apareceram nos cartazes em Velas, não foi? O sujeito de Geores reconheceu o grandão quando viu as imagens do pessoal que andava com vocês. A gente comprou a informação de um sujeito que trabalha com passageiros em Geores. Ele contou que você tinha feito uma confusão num bordel. Tinha gente lá que queria receber pela história.
 
@@ -616,17 +516,13 @@ Buni ficou olhando para ela.
 
 — Disseram que queria ir embora. Se foi, não faço ideia.
 
-Buni abriu a boca e tornou a fechá-la. Kord viu que ele ainda procurava alguma coisa verdadeira no que aqueles desgraçados tinham contado.
-
-O’reilly respirou fundo.
+Buni abriu a boca e tornou a fechá-la. Kord conhecia aquela expressão do amigo. Buni não parecia disposto a aceitar que a história toda sobre Madame era mentira. O’reilly respirou fundo.
 
 — Vocês estavam enviando as mensagens.
 
 — Pagamos pra encaminhar as respostas. O pessoal de Geores ganha uma parte quando manda alguém pra cá.
 
-Kord tentou se levantar.
-
-Um dos guardas o empurrou de volta.
+Kord tentou se levantar. Um dos guardas o empurrou de volta.
 
 — SEUS FILHOS DA PUTA!
 
@@ -638,9 +534,9 @@ A mulher abriu os registros dos comunicadores.
 
 — Mandem os cinco pro transporte de baixo. O comprador já pediu mais gente pra trabalhar nas máquinas.
 
-— O pessoal aqui tem direito de saber pra onde vocês tão levando a gente — disse O’reilly.
+— Que comprador? Pra onde vão levar esse pessoal? — perguntou O’reilly.
 
-A mulher ignorou a pergunta. Buni baixou a cabeça. Kord continuou olhando para Marn até que o sujeito saiu. Teria dado tudo para poder acertá-lo na cara.
+A mulher não respondeu. Buni baixou a cabeça. Kord continuou olhando para Marn até que o sujeito saiu. Teria dado tudo para poder acertá-lo na cara.
 
 ***
 
@@ -652,33 +548,17 @@ Kord viu um guarda jogar as roupas e os pertences dos prisioneiros dentro de uma
 
 — Vendem o que presta. O resto vai junto.
 
-O guarda retirou as armas e os comunicadores da caixa. Outro homem começou a examinar os objetos.
-
-Kord viu a própria jaqueta entre as roupas.
-
-O’reilly olhou para ele.
-
-Kord fez que não com a cabeça.
-
-Não dava para pedir nada sem que aqueles desgraçados começassem a procurar alguma coisa.
+O guarda retirou as armas e os comunicadores da caixa. Outro homem começou a examinar os objetos. Kord viu a própria jaqueta entre as roupas. O’reilly olhou para ele. Kord fez que não com a cabeça. Não dava para pedir nada sem que aqueles desgraçados começassem a procurar alguma coisa.
 
 O homem retirou da pilha o instrumento de Kord, examinou as cordas e o jogou de volta.
 
 — Isso aí não vale nada.
 
-Levou as armas.
-
-Um dos guardas apontou para a passagem.
+Levou as armas. Um dos guardas apontou para a passagem.
 
 — Levantem.
 
-Os prisioneiros começaram a andar. As roupas que sobraram foram entregues a um sujeito que as levava de um compartimento para outro.
-
-Kord acompanhou a caixa com os olhos.
-
-A mulher de cabelos curtos pediu que deixassem seu companheiro usar um casaco. O guarda resmungou, mandou que escolhesse um e continuou a contar as pessoas.
-
-O’reilly chamou Kord baixinho.
+Os prisioneiros começaram a andar. As roupas que sobraram foram entregues a um sujeito que as levava de um compartimento para outro. Kord acompanhou a caixa com os olhos. A mulher de cabelos curtos pediu que deixassem seu companheiro usar um casaco. O guarda resmungou, mandou que escolhesse um e continuou a contar as pessoas. O’reilly chamou Kord baixinho.
 
 — Tá frio aqui, Kord.
 
@@ -686,23 +566,17 @@ O careca olhou para ele e entendeu. Aproveitou que o guarda deixara o velho esco
 
 — Aquela ali. É a minha.
 
-O guarda puxou a jaqueta da caixa e a jogou na direção dele.
-
-Kord vestiu-a sem colocar a mão no bolso.
+O guarda puxou a jaqueta da caixa e a jogou na direção dele. Kord vestiu-a sem colocar a mão no bolso.
 
 ***
 
-A nave de transporte não tinha janelas.
-
-Os homens os dividiram em dois compartimentos, separando algumas pessoas que haviam sido compradas por contratantes diferentes. O’reilly pediu que os cinco permanecessem juntos, alegando que Genrir precisava de ajuda para se mover.
+A nave de transporte não tinha janelas. Os homens os dividiram em dois compartimentos, separando algumas pessoas que haviam sido compradas por contratantes diferentes. O’reilly pediu que os cinco permanecessem juntos, alegando que Genrir precisava de ajuda para se mover.
 
 O guarda olhou para a roupa rasgada e manchada de sangue na cintura de Genrir.
 
 — Se morrer, descontam do pagamento.
 
-Deixou que Buni o acompanhasse.
-
-Vivian sentou-se junto à parede. Kord se acomodou ao lado dela. O’reilly esperou até que o guarda saísse e a porta fechasse.
+Mandou os cinco para o mesmo compartimento. Vivian sentou-se junto à parede. Kord se acomodou ao lado dela. O’reilly esperou até que o guarda saísse e a porta fechasse.
 
 O’reilly chamou Kord baixinho. O careca afastou um pouco a gola da jaqueta para que ele pudesse ver o volume no bolso interno. Não retirou o cronógrafo. Havia uma câmera acima da porta.
 
@@ -720,19 +594,12 @@ Genrir fechou o olho.
 
 — Se pedir desculpa de novo, eu te dou um soco.
 
-Buni ficou quieto.
-
-Kord olhou para Vivian. A ruiva se aproximou e encostou a cabeça no ombro dele.
+Buni ficou quieto. Kord olhou para Vivian. A ruiva se aproximou e encostou a cabeça no ombro dele.
 
 Do outro lado do compartimento, uma mulher começou a perguntar para onde seriam levados. Ninguém sabia.
 
-O motor da nave ligou. Kord sentiu a vibração atravessar o piso, e por um instante teve vontade de se levantar para procurar de onde vinha aquele ruído. Passara tempo demais fazendo isso na Fera. Vivian encostou-se mais perto. Ele apertou-lhe a mão e começou a cantar bem baixo. Não lembrava toda a letra da canção que costumava cantar para Buni quando apagavam as luzes. Lembrava do começo.
+O motor da nave ligou. Kord sentiu a vibração atravessar o piso, e por um instante teve vontade de se levantar para procurar de onde vinha aquele ruído. Passara tempo demais fazendo isso na Fera. Ele apertou a mão de Vivian e começou a cantar bem baixo. Não lembrava toda a letra da canção que costumava cantar para Buni quando apagavam as luzes. Lembrava do começo.
 
 — Quero ser o dono do rumo que vou...
 
-Buni ergueu a cabeça.
-
-Kord repetiu o verso.
-
-O grandalhão acompanhou.
-
+Buni ergueu a cabeça. Kord repetiu o verso, e o grandalhão o acompanhou.
