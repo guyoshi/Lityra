@@ -34,21 +34,11 @@ Ele me mostrou os números. Nem deixei o sujeito terminar a explicação.
 
 O engenheiro vinha atravessando o salão da concessionária, acompanhado de O’reilly e Buni. Usava uma roupa nova, cinza-clara, com bolsos suficientes pra enfiar metade das ferramentas da Princesa. Ao olhar pro vendedor, apertou os lábios.
 
-— Não me diga que comprou outro.
+— Não me diga que comprou outro. Jasmey, nem sequer temos espaço na Princesa para transportar três veículos!
 
-— Comprei.
+— Mas eu não vou transportar porra nenhuma, Hardman. Vou andar neles. Quando a gente mudar de planeta eu compro outros.
 
-— O que fará com três veículos? Nem sequer temos espaço para transportá-los.
-
-— Não vou transportar. Vou andar neles.
-
-— E depois?
-
-— Compro outros.
-
-Genrir começou a rir.
-
-Buni se aproximou do carro preto e espiou o interior.
+Genrir começou a rir. Buni se aproximou do carro preto e espiou o interior.
 
 — Posso sentar?
 
@@ -56,9 +46,7 @@ Buni se aproximou do carro preto e espiou o interior.
 
 — Jasmey, por favor, não...
 
-Fechei a porta antes que Hardman terminasse.
-
-Abaixei o banco e procurei, junto aos pedais, o controle lateral de inclinação. O carro respondeu com um ronco grave, e as linhas da pista de demonstração apareceram projetadas sobre o vidro.
+Fechei a porta antes que Hardman terminasse. Abaixei o banco e procurei, junto aos pedais, o controle lateral de inclinação. O carro respondeu com um ronco grave, e as linhas da pista de demonstração apareceram projetadas sobre o vidro.
 
 Do outro lado do pátio, Genrir já tinha ligado o vermelho. Abaixou a janela.
 
@@ -70,15 +58,13 @@ Do outro lado do pátio, Genrir já tinha ligado o vermelho. Abaixou a janela.
 
 — Então não tem nada a perder.
 
-Ele mostrou os dentes.
+Ele mostrou os dentes. Buni olhou pra mim.
 
-Buni olhou pra mim.
-
-— A gente vai apostar esse aqui?
+— Mas eu vou dentro do carro, Jasmey. Se o Genrir ganhar, eu tenho que ir com ele?
 
 — Vai depender do Genrir.
 
-— Não gostei disso.
+Buni conferiu o cinto. Pelo visto, não tinha achado muita graça.
 
 O vendedor veio até a janela e explicou que a pista externa contornava a torre da concessionária, passava por três níveis de circulação e voltava ao ponto de partida. As duas primeiras voltas tinham limitação de velocidade para que os compradores se familiarizassem com os controles.
 
@@ -128,9 +114,7 @@ Acelerei, e o filho da puta acompanhou.
 
 — EU NÃO TÔ FAZENDO NADA!
 
-Genrir cortou pela parte de dentro da curva seguinte. O idiota tinha aprendido a pilotar as mesmas porcarias que eu na Lebargan, mas parecia achar que ainda tava dentro de uma subnave. Deixou o carro subir demais e precisou compensar a inclinação na saída. Aproveitei pra passar por baixo.
-
-Vi o vermelho desaparecer pelo retrovisor.
+Genrir cortou pela parte de dentro da curva seguinte. O idiota tinha aprendido a pilotar as mesmas porcarias que eu na Lebargan, mas parecia achar que ainda tava dentro de uma subnave. Deixou o carro subir demais e precisou compensar a inclinação na saída. Aproveitei pra passar por baixo. Vi o vermelho desaparecer pelo retrovisor.
 
 — Olha aí, Buni!
 
@@ -146,9 +130,7 @@ Vi uma abertura entre duas estruturas de vidro.
 
 — O QUÊ?
 
-Passei por cima da divisória.
-
-O carro subiu alguns metros, atravessou o espaço entre as torres e chegou ao terraço de um hotel vizinho. Onde eu imaginava que houvesse uma pista, havia uma piscina.
+Passei por cima da divisória. O carro subiu alguns metros, atravessou o espaço entre as torres e chegou ao terraço de um hotel vizinho. Onde eu imaginava que houvesse uma pista, havia uma piscina.
 
 Derrubei uma fileira de espreguiçadeiras, passei por cima de um sujeito que se jogou no chão e desliguei o impulso antes de acertar a parede. O carro desceu, raspou a borda da piscina e parou com a frente dentro da água.
 
@@ -164,9 +146,7 @@ Olhei pro Buni.
 
 — E você?
 
-Ele abriu a boca. Fechou de novo.
-
-Genrir surgiu sobre o terraço, passou devagar ao nosso lado e pousou perto da área de serviço. Desceu do carro e veio correndo.
+Ele abriu a boca. Fechou de novo. Genrir surgiu sobre o terraço, passou devagar ao nosso lado e pousou perto da área de serviço. Desceu do carro e veio correndo.
 
 — GANHEI! GANHEI, FILHO DA PUTA!
 
@@ -210,21 +190,13 @@ Pedi ao funcionário que trouxesse a maior cesta de pães que tivesse.
 
 ***
 
-Hardman apareceu no hotel antes da comida.
+Hardman apareceu no hotel antes da comida. Tava vermelho. Não sei se de raiva ou porque tinha corrido da concessionária até lá, mas gostei de imaginar que fosse pelas duas coisas.
 
-Tava vermelho.
+— Vocês têm ideia do que fizeram? A segurança já me perguntou de onde viemos e há gravações dessa corrida circulando nas redes locais!
 
-Não sei se de raiva ou porque tinha corrido da concessionária até lá, mas gostei de imaginar que fosse pelas duas coisas.
+— Calma, Hardman. Ganhamos um hotel. A parte que quebrou eu já mandei pagar.
 
-— Vocês estão completamente fora de si!
-
-— Ganhamos um hotel, Hardman.
-
-— Vocês destruíram uma parte dele!
-
-— E pagamos.
-
-— Isso não elimina o fato de que chamaram a atenção de toda a região. Há gravações circulando nas redes locais. A segurança já me perguntou de onde viemos.
+— Jasmey, o problema não é a piscina. É a quantidade de gente que acaba de descobrir onde estamos.
 
 Genrir abriu uma garrafa.
 
@@ -238,11 +210,11 @@ O’reilly chegou logo depois, com o braço sobre os ombros de Buni. Vivian e Am
 
 — Viu? — perguntei ao Hardman.
 
-— Isso aconteceu porque O’reilly resolveu a situação que vocês criaram.
+— Tenho visto O’reilly resolver os problemas que você cria desde que chegamos.
 
 O’reilly abriu um sorriso.
 
-— E porque o nosso capitão tem dinheiro pra pagar.
+— Também ajuda o nosso capitão ter dinheiro pra pagar, né, irmão?
 
 — Tenho pra caralho.
 
@@ -250,33 +222,29 @@ Hardman não sorriu.
 
 — O dinheiro não torna vocês invisíveis.
 
-— Ainda bem. Acabei de comprar uma roupa que custou os olhos do Genrir.
+— Ainda bem. Pra que gastar uma fortuna numa roupa se ninguém puder me ver?
 
 Genrir parou de girar a garrafa entre os dedos.
 
-— Fala do meu olho de novo, Badrock.
+— Devia ter gastado a minha parte daquela corrida comigo, Badrock. O carro agora é meu.
 
-— Qual deles?
+— E o meu tá na piscina. Quer levar os dois?
 
 Kord, que vinha saindo do elevador, caiu na gargalhada. Genrir apontou pro meu braço de metal.
 
-— Pelo menos não preciso de uma chave de fenda pra bater uma punheta.
+— Vou buscar teu carro e vender a porta pra comprar um tapa-olho novo. E não preciso de uma chave de fenda pra bater uma punheta, Badrock.
 
-Kord começou a rir ainda mais. Hardman continuou de braços cruzados.
+Kord caiu na gargalhada. Hardman continuou de braços cruzados. Genrir apontou a garrafa pra mim antes que eu respondesse:
 
-— Porra, Genrir. Não aguenta uma piadinha?
-
-Ele me encarou.
-
-— Aguento. Continua fazendo.
+— Da próxima vez, tu vai comigo até a linha de chegada.
 
 Kord se aproximou com dois pratos enormes, um em cada mão.
 
 — Ô, Badrock, o restaurante desse lugar serve o bicho inteiro se pedir. Olha o tamanho dessa perna!
 
-— Não vai comer isso no sofá — disse Hardman.
+— Kord, acabaram de limpar esse sofá.
 
-Kord sentou no sofá.
+O careca se sentou com os dois pratos no colo.
 
 Vivian pegou um guardanapo e colocou embaixo do prato dele. Kord olhou pra ela, depois pro engenheiro.
 
@@ -322,19 +290,13 @@ Em uma estação comercial, tínhamos trocado uma pequena parte do gerbe por cr�
 
 Enquanto ele fazia contas, eu descobri que havia lugares onde o rum era servido em copos que mudavam de temperatura conforme a bebida. Kord descobriu um mercado inteiro de carnes defumadas. O’reilly passou uma tarde numa feira comprando presentes pra mãe. Buni adquiriu um punhado de sementes de uma fruta que conhecia da época em que vivia na fazenda.
 
-— Não vai plantar isso dentro da nave, né? — perguntou Kord.
+— Vai plantar onde essa porra, Buni? Dentro da nave?
 
-— Não sei. Talvez dê.
+— Queria perguntar pro Hardman se dá pra fazer num vaso. Lá na fazenda a gente plantava direto no chão.
 
-— Pergunta pro Hardman.
+— Se é um vasinho, planta. Se perguntar pro Hardman, vai acabar tendo que apresentar o projeto de uma fazenda.
 
-— Ele vai dizer que não.
-
-— Então não pergunta.
-
-Vivian comprou roupas, alguns utensílios e uma maleta pequena de instrumentos. Passou um tempão examinando as coisas antes de escolher. Quando Kord tentou pagar por ela, Vivian afastou a mão dele e confirmou o pagamento no leitor.
-
-Kord ficou parado com o pagamento na mão.
+Vivian comprou roupas, alguns utensílios e uma maleta pequena de instrumentos. Passou um tempão examinando as coisas antes de escolher. Quando Kord tentou pagar por ela, Vivian afastou a mão dele e confirmou o pagamento no leitor. Kord ficou parado com a ficha na mão.
 
 — Tá bom, porra.
 
@@ -350,15 +312,11 @@ Genrir apareceu certa vez com três facas, uma jaqueta cheia de placas brilhante
 
 — Não sabe. É um botão.
 
-Ficou apertando o botão a tarde inteira.
+Ficou apertando o botão a tarde inteira. Quando a luz começou a falhar, apareceu na sala com o tapa-olho na mão. Hardman tava ajustando uma das ferramentas que tinha comprado.
 
-Quando a luz começou a falhar, apareceu na sala com o tapa-olho na mão. Hardman tava ajustando uma das ferramentas que tinha comprado.
+— Ô, baixinho. Arruma isso aqui pra mim, que a porra da luz fica apagando.
 
-— Ô, baixinho. Conserta isso aqui pra mim.
-
-— Meu nome é Hardman.
-
-— Ô, Hardman. Conserta isso aqui pra mim.
+— Meu nome é Hardman, Genrir. E não sou fabricante de tapa-olhos.
 
 Hardman abriu o compartimento do tapa-olho.
 
@@ -366,11 +324,7 @@ Hardman abriu o compartimento do tapa-olho.
 
 Genrir sentou-se ao lado dele. Hardman mostrou como abrir o compartimento e deixou que o próprio sujeito ajustasse o contato.
 
-— Já tá funcionando?
-
-— Experimente.
-
-Genrir apertou o botão e apontou a luz pra cara do engenheiro.
+Genrir apertou o botão pra testar o contato e apontou a luz pra cara do engenheiro.
 
 — Obrigado, baixinho.
 
@@ -384,13 +338,9 @@ Quando voltamos a pilotar a Prosépina separadamente, quase me deu vontade de ab
 
 Encontramos o sujeito na sala do hotel, com uma projeção ocupando metade da mesa. Puxei uma cadeira.
 
-— Ainda tá mexendo nisso?
-
-— Estou.
-
 Reconheci o disco brilhante, os valores que se acumulavam na tela e aquela região escura no centro.
 
-— Pensei que já tivesse terminado.
+— Porra, Hardman. Pensei que já tivesse terminado de mexer nisso.
 
 — Consegui recuperar as últimas medições dos sensores da Princesa.
 
@@ -404,21 +354,15 @@ Hardman aumentou a imagem. Vi uma parte do gráfico se deslocar.
 
 Kord colocou o prato na mesa.
 
-— Era aquele bicho?
+— Tem alguma coisa aí sobre aquele bicho? — perguntou Kord. — A porra do negócio saiu do chão bem na nossa frente.
 
-— Não sei.
-
-— Como não sabe? A gente viu a porra do bicho.
-
-— Vimos alguma coisa — corrigiu Hardman. — E logo depois os instrumentos registraram uma alteração que não deveria ocorrer daquela maneira. Isso não me permite concluir o que era, tampouco o que aconteceu com ela.
+— Tenho os registros da estrela, Kord. Vimos alguma coisa sair do planeta e logo depois os instrumentos registraram uma alteração que não deveria ocorrer daquela maneira. Não tenho como dizer se uma coisa provocou a outra.
 
 O’reilly ficou olhando pra projeção.
 
 — A Besta.
 
-Hardman não respondeu imediatamente.
-
-Buni se aproximou.
+Hardman não respondeu imediatamente. Buni se aproximou.
 
 — Será que ela vem atrás da gente?
 
@@ -428,9 +372,7 @@ Buni se aproximou.
 
 — Não, Buni. Mas por que ela viria atrás da gente?
 
-O grandalhão apertou as mãos.
-
-Hardman encerrou a projeção.
+O grandalhão apertou as mãos. Hardman encerrou a projeção.
 
 — Guardei uma cópia dos registros. Por enquanto, é o que podemos fazer.
 
@@ -462,17 +404,9 @@ Hardman mostrou a relação das vendas e dos pagamentos. Reconheci o valor das t
 
 — Temos, graças à carga que permanece na Princesa. Mas o Mestre Estelar conhece a quantidade registrada pelos sensores e espera receber metade do que encontramos.
 
-— Eu sei.
+— Eu sei, Hardman. É que eu acabei de comprar um quarto com toalha quente. Me dá umas voltas de sossego, porra. Já experimentou?
 
-— Então por que ainda não marcamos o retorno?
-
-— Porque acabei de comprar um quarto com toalha quente.
-
-Hardman fechou os olhos.
-
-— Não estou brincando, Jasmey.
-
-— Nem eu. Quer experimentar? É bom pra caralho.
+— Enquanto você experimentava as toalhas, eu estava calculando quanto ainda devíamos ao proprietário da nave.
 
 O’reilly se inclinou sobre a mesa.
 
@@ -492,15 +426,9 @@ Amanda me observou por alguns instantes.
 
 — Você também disse que ia tomar a Lebargan.
 
-— E vou.
+— E vou. Só preciso encontrar uma nave pra isso.
 
-— Com qual nave?
-
-Olhei pra ela.
-
-— Vou encontrar uma.
-
-— Então talvez fosse bom começar a procurar.
+— Então talvez fosse bom começar a procurar, Jasmey. A gente tá aqui faz um tempão.
 
 Ela se levantou e saiu. Vivian acompanhou-a com os olhos.
 
@@ -508,9 +436,7 @@ Não consegui pensar numa resposta que não fosse mandar todo mundo parar de est
 
 ***
 
-Descemos à praia na volta seguinte.
-
-A areia era avermelhada, e o mar, perto da margem, tinha faixas claras que apareciam quando o sol atravessava a água. Pequenos robôs circulavam entre as cadeiras, levando bebidas e frutas aos hóspedes.
+Descemos à praia na volta seguinte. A areia era avermelhada, e o mar, perto da margem, tinha faixas claras que apareciam quando o sol atravessava a água. Pequenos robôs circulavam entre as cadeiras, levando bebidas e frutas aos hóspedes.
 
 Buni entrou na água antes mesmo de tirar as botas. Voltou correndo pra deixá-las na areia e passou o resto do tempo tentando convencer Genrir a nadar com ele.
 
@@ -520,9 +446,9 @@ Kord deitou-se de barriga pra cima. Pediu quatro garrafas ao robô mais próximo
 
 — Uma pra cada mão.
 
-— Você tem duas.
+— Kord, até onde sei você só tem duas mãos.
 
-— As outras duas são pras próximas mãos.
+— É, irmão. Quando esvaziar uma, já tenho a próxima.
 
 O’reilly abriu a própria cadeira.
 
@@ -532,19 +458,15 @@ Genrir veio até mim carregando um copo de líquido escuro.
 
 — Experimenta isso.
 
-— O que é?
+— Que bebida é essa?
 
-— Uma bebida daqui.
+— Experimenta primeiro, porra.
 
-Tomei um gole. Era horrível.
-
-— Que merda é essa?
+Tomei um gole. Era horrível. Genrir tava se segurando pra não rir.
 
 — Pedi pro robô misturar todos os xaropes.
 
-Cuspi na areia.
-
-Genrir quase caiu de tanto rir.
+Cuspi na areia. Genrir quase caiu de tanto rir.
 
 — Vai tomar no cu.
 
@@ -574,9 +496,7 @@ Ele fingiu não ouvir.
 
 Vivian veio buscar uma toalha. Tinha molhado os pés e deixou marcas na areia até a cadeira de Amanda, um pouco mais afastada das nossas. Amanda estava sentada com os joelhos dobrados, olhando pro mar.
 
-Vivian sentou-se ao lado dela.
-
-Fui pegar outra bebida. Quando voltei, Amanda tentava imitar um dos sinais que Vivian fazia.
+Vivian sentou-se ao lado dela. Fui pegar outra bebida. Quando voltei, Amanda tentava imitar um dos sinais que Vivian fazia.
 
 — Assim?
 
@@ -594,9 +514,7 @@ Amanda olhou pra mim.
 
 — Já aprendeu a mandar o Genrir tomar no cu?
 
-Vivian fez um sinal com a mão.
-
-Amanda começou a rir.
+Vivian fez um sinal com a mão. Amanda começou a rir.
 
 — Esse eu aprendi primeiro.
 
@@ -608,13 +526,11 @@ Fez alguns sinais pra Amanda, que demorou um pouco pra entender.
 
 — Quando eu era pequena?
 
-Vivian assentiu.
-
-Amanda olhou pras crianças.
+Vivian assentiu. Amanda olhou pras crianças.
 
 — Não sei. Nem lembro direito dessa idade.
 
-— Você não lembra de nada engraçado que o Eric fazia quando vocês eram pequenos? — perguntei.
+— Nem de alguma das merdas que o Eric aprontava contigo quando vocês eram pequenos? — perguntei.
 
 Ela pensou.
 
@@ -626,33 +542,23 @@ Ri.
 
 — Mas de antes... — Ela mexeu na areia com o dedo. — Engraçado. Lembro de sair de lá com ele. De estar no corredor. Não lembro de como era a gente lá dentro.
 
-— Nem do Eric?
+Ela ficou um tempão mexendo na areia.
 
-— Não.
+— Do Eric lá dentro, não. Engraçado... deve fazer tempo demais.
 
-Ela franziu a testa, tentando lembrar de mais alguma coisa.
-
-— Deve fazer tempo demais.
-
-Vivian tocou seu braço.
-
-Amanda sorriu um pouco.
+Vivian tocou seu braço. Amanda sorriu um pouco.
 
 — Eu lembro dele tentando me ensinar a pilotar. Um porre. Explicava cada botão três vezes, mesmo quando eu já tinha entendido.
 
-— Ele fazia isso comigo.
+— Comigo também. O filho da puta queria me ensinar até a ligar a nave.
 
-— Porque você nunca escutava.
-
-— E precisava?
+— Porque você nunca escutava, Jasmey.
 
 Ela deu uma risada curta. Depois ficou olhando pro balde das crianças.
 
 — Queria que ele tivesse visto isso aqui.
 
-Não soube o que responder.
-
-Lembrei da cara do Eric quando viu a Princesa do Inverno pela primeira vez. Do jeito que ficou olhando os controles, querendo sentar no meu lugar. O desgraçado teria comprado um carro e passado a volta inteira me desafiando pra uma corrida.
+Não soube o que responder. Lembrei da cara do Eric quando viu a Princesa do Inverno pela primeira vez. Do jeito que ficou olhando os controles, querendo sentar no meu lugar. O desgraçado teria comprado um carro e passado a volta inteira me desafiando pra uma corrida.
 
 — Ia dizer que eu pilotei mal pra caralho — falei.
 
@@ -662,9 +568,7 @@ Amanda enxugou o canto do olho com o polegar.
 
 Ficamos ali mais um pouco. Vivian encostou a cabeça no ombro dela.
 
-Lá atrás, ouvi o Genrir berrar. Buni tinha conseguido derrubá-lo dentro da água e agora tentava sair correndo antes que o sujeito levantasse.
-
-Amanda olhou pros dois e sorriu.
+Lá atrás, ouvi o Genrir berrar. Buni tinha conseguido derrubá-lo dentro da água e agora tentava sair correndo antes que o sujeito levantasse. Amanda olhou pros dois e sorriu.
 
 ***
 
@@ -683,17 +587,9 @@ Kord ergueu a garrafa.
 
 A plateia caiu na risada.
 
-Buni começou a cantar o refrão sozinho, adiantado, e Kord mandou que esperasse a vez. O grandalhão ficou tão concentrado esperando o momento certo que acabou perdendo a entrada de novo.
+Buni começou a cantar o refrão sozinho, adiantado, e Kord mandou que esperasse a vez. O grandalhão ficou tão concentrado esperando o momento certo que acabou perdendo a entrada de novo. Vivian bateu palmas, marcando o ritmo pra ele.
 
-Vivian bateu palmas, marcando o ritmo pra ele.
-
-Fui até Hardman, que tinha desistido de consertar os robôs e agora segurava um copo de água.
-
-Bati a unha de metal na borda do copo.
-
-Ele passou o copo pra outra mão.
-
-Bati de novo.
+Fui até Hardman, que tinha desistido de consertar os robôs e agora segurava um copo de água. Bati a unha de metal na borda do copo. Ele passou o copo pra outra mão. Bati de novo.
 
 — Você tem dinheiro suficiente para comprar todos os copos deste estabelecimento — disse ele.
 
@@ -715,11 +611,7 @@ Alguns hóspedes começaram a gritar junto. Um deles perguntou qual era meu nome
 
 — Jasmey Badrock!
 
-O sujeito ergueu a garrafa. Outros repetiram meu nome.
-
-Adorei.
-
-Pedi mais uma rodada pra todo mundo.
+O sujeito ergueu a garrafa. Outros repetiram meu nome. Adorei. Pedi mais uma rodada pra todo mundo.
 
 Hardman veio atrás de mim de novo.
 
@@ -733,23 +625,17 @@ Hardman veio atrás de mim de novo.
 
 Ele segurou meu braço.
 
-— Jasmey.
+— Jasmey. Por favor, escute o que estou tentando lhe dizer.
 
-Dessa vez nem parecia irritado.
+Dessa vez nem parecia irritado. Nós acabamos de sair da Lebargan. Não sabemos se Nastácia enviou alguém atrás de vocês. Não sabemos quem está recebendo os registros da Princesa. Já deixamos rastros em vários sistemas. Uma hora alguém vai nos encontrar.
 
-— Estou falando sério. Nós acabamos de sair da Lebargan. Não sabemos se Nastácia enviou alguém atrás de vocês. Não sabemos quem está recebendo os registros da Princesa. Já deixamos rastros em vários sistemas. Uma hora alguém vai nos encontrar.
+— Se alguém encontrar a gente, a gente dá um jeito.
 
-— E aí?
-
-— E aí não será suficiente pagar os danos de uma piscina.
+— Não será suficiente pagar os danos de uma piscina, desta vez.
 
 Olhei pra fogueira. Kord tava cantando, O’reilly conversava com o sujeito de seis dedos e Buni tinha conseguido fazer Genrir rir de alguma coisa.
 
-— Hardman, olha pra esses caras. Faz quanto tempo que não podem fazer o que querem?
-
-— Sei perfeitamente há quanto tempo.
-
-— Então deixa eles aproveitarem.
+— Hardman, olha pra esses caras. Faz quanto tempo que não podem fazer o que querem? Deixa os caras aproveitarem um pouco.
 
 Ele me encarou.
 
@@ -769,11 +655,7 @@ Pedi outra garrafa.
 
 ***
 
-A nave prateada chegou quando ainda estávamos na praia.
-
-Veio do lado das torres, reduziu o impulso acima da água e pousou numa plataforma que dava acesso ao hotel. Tinha detalhes dourados e uma insígnia que reconheci no casco.
-
-O’reilly parou de cantar.
+A nave prateada chegou quando ainda estávamos na praia. Veio do lado das torres, reduziu o impulso acima da água e pousou numa plataforma que dava acesso ao hotel. Tinha detalhes dourados e uma insígnia que reconheci no casco. O’reilly parou de cantar.
 
 — Acho que encontraram a gente, irmão.
 
@@ -811,13 +693,9 @@ Kord abaixou a garrafa.
 
 — A gente sabe — respondi.
 
-— Ótimo. Nesse caso, podemos providenciar a transferência.
+— Ótimo. A Princesa encontra-se no estaleiro orbital. Podemos providenciar a transferência lá, ainda nesta volta.
 
 Olhei pra nave do sujeito.
-
-— Agora?
-
-— A Princesa encontra-se no estaleiro orbital. A transferência pode ser realizada lá.
 
 — Não vou sair correndo daqui porque o careca mandou um empregado me buscar.
 
@@ -845,13 +723,9 @@ Hardman olhou pra mim.
 
 — Eu vou entregar quando estiver pronto.
 
-— O senhor assinou um contrato — disse o representante.
+— O senhor assinou um contrato — disse o representante. — Preciso de uma data para informar ao Mestre.
 
-— E vou cumprir.
-
-— Quando?
-
-Não respondi.
+Eu ia cumprir aquela merda. Só não tava a fim de marcar a hora ali na frente de todo mundo.
 
 O’reilly aproximou-se do homem e indicou o painel.
 
@@ -883,11 +757,7 @@ O representante registrou alguma coisa no painel.
 
 — Boa noite, capitão Badrock.
 
-Voltou pra plataforma, com os seguranças atrás.
-
-Genrir imitou o jeito que ele andava.
-
-Kord não riu.
+Voltou pra plataforma, com os seguranças atrás. Genrir imitou o jeito que ele andava. Kord não riu.
 
 Hardman ficou olhando a nave decolar.
 
@@ -895,13 +765,9 @@ Hardman ficou olhando a nave decolar.
 
 — Não precisa começar.
 
-— Você compreendeu o que ele acabou de dizer?
+— Na próxima volta iremos ao estaleiro e organizaremos a entrega. Não temos mais tempo para adiar isso.
 
-— Três voltas. Sei contar.
-
-— Então, na próxima volta, vamos ao estaleiro e organizamos a entrega.
-
-— Primeiro vamos sair desse sistema.
+— Três voltas, Hardman. Sei contar. Primeiro vamos sair desse sistema.
 
 Amanda virou-se pra mim.
 
