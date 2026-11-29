@@ -62,8 +62,6 @@ Amanda apareceu junto à entrada da Prosépina.
 
 Soltei Luna, que começou a rir da minha cara, e fui até Amanda.
 
-***
-
 A garota tava examinando a relação das rotas que havíamos recebido no porto.
 
 — Vê se tu reconhece essa nave, Jasmey. Pedi os registros de chegada pra saber se tinha alguém da Sombra por aqui.
@@ -101,8 +99,6 @@ Amanda saiu. Fiz a verificação dos controles e descobri que Hardman havia reti
 — Espera aí. Vou contigo.
 
 Desliguei os controles e saí.
-
-***
 
 O terminal de manutenção ficava no outro extremo do hangar. Era separado das plataformas das naves por um conjunto de depósitos baixos, por onde passavam os veículos que transportavam as cargas.
 
@@ -171,8 +167,6 @@ Foi a primeira vez que ouvi aquela voz. Era bastante calma. Não parecia vir de 
 Ele avançou. Tirei a pistola. Amanda puxou Hardman pra trás de uma das estruturas de carga.
 
 Atirei. O androide moveu a cabeça e o disparo atingiu a proteção do ombro. O filho da puta nem diminuiu o passo. Corri pro lado oposto, tentando mantê-lo longe de Amanda e Hardman.
-
-***
 
 Havia gente saindo do terminal em todas as direções. O sujeito do balcão fechou a porta e se escondeu atrás da parede. Um veículo de carga parou no meio da passagem, e o motorista começou a gritar pra que saíssemos da frente. Amanda atirou contra o androide. Ele ergueu o braço pra proteger o rosto. Aproveitei pra passar por trás do veículo e avançar até um dos depósitos.
 
@@ -243,8 +237,6 @@ Amanda atirou. O impacto atingiu o androide nas costas. Ele soltou meu braço e 
 — VAI!
 
 Hardman conseguiu abrir a porta do depósito. Corremos.
-
-***
 
 Saímos numa área de movimentação de cargas. A plataforma da Prosépina ficava à esquerda, mas havia uma porrada de recipientes empilhados entre nós e a nave. Hardman olhou pro meu braço.
 
@@ -338,8 +330,6 @@ Ela chutou a perna do sujeito. Ele ergueu-a do chão e a levou pra trás da port
 
 A porta fechou.
 
-***
-
 O hangar tava cheio de alarmes. Os responsáveis pelo porto tinham começado a isolar as áreas onde havia disparos. Uma voz saía dos alto-falantes, mandando que os ocupantes das plataformas permanecessem junto às embarcações. Bati contra a porta com a mão esquerda.
 
 — ABRE ESSA PORRA, HARDMAN!
@@ -381,8 +371,6 @@ A nave passou por uma das estruturas externas do porto. Dois veículos da segura
 — VAMOS!
 
 Corremos de volta.
-
-***
 
 O’reilly já tinha soltado a Prosépina dos suportes. Entrei na cabine e me joguei no assento.
 
@@ -443,8 +431,6 @@ Ele retirou. O’reilly aproximou-se.
 — A gente precisa descobrir pra onde ela foi, irmão. Não vamos ajudar a Amanda indo pra qualquer lugar.
 
 Olhei pro painel. Tinha procurado aquela assinatura tantas vezes que continuava esperando vê-la aparecer no mesmo lugar. Não havia mais porra nenhuma. Reduzi a velocidade.
-
-***
 
 Passamos um bom tempo tentando encontrar alguma coisa nos registros do porto.
 
