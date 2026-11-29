@@ -160,8 +160,6 @@ Girei a Princesa. Uma das naves de Tzough mudou de posição imediatamente.
 
 — Segurem-se.
 
-***
-
 Aqueles filhos da puta sabiam pilotar. A primeira embarcação tentou alcançar nossa lateral. A segunda manteve distância, esperando que eu desviasse da primeira. Genrir pediu autorização pra disparar.
 
 — Ainda não, Genrir. Se o sujeito chegar mais perto, a Amanda indica pra você de que lado vai passar.
@@ -368,8 +366,6 @@ Não precisou responder. Kord leu a identificação no painel.
 
 — Sombra Cósmica.
 
-***
-
 Pelo jeito, nem o Tzough tava disposto a perder algumas naves por causa de uma inspeção. A Fera não se aproximou da rota. As embarcações menores receberam alguma ordem, porque começaram a mudar de direção quase ao mesmo tempo. Genrir bateu no painel.
 
 — Aê, CARALHO!
@@ -473,8 +469,6 @@ O’reilly não saiu de perto da cadeira.
 — Irmão, o Sargas tá esperando atendimento. A gente acabou de pedir ajuda pra esses caras. Se tu acelerar agora, quem vai explicar isso pra eles?
 
 Apertei o controle. Eu sabia que a Amanda podia desligar os motores pelo comando auxiliar, mas também sabia que ela não faria aquilo enquanto estivéssemos cercados de naves. Aproveitei. Quando acelerei, ouvi o barulho da mão dela batendo no painel.
-
-***
 
 — Embarcação Princesa do Inverno, reduza seu impulso imediatamente.
 
@@ -613,8 +607,6 @@ O cinto apertou meu peito. Amanda agarrou o painel. Hardman conseguiu desativar 
 Olhei pra frente. Uma nave maior aguardava perto de uma estrutura que parecia uma estação. As luzes marcavam as entradas dos hangares, e outras embarcações policiais circulavam ao redor.
 
 Puta merda. A Fera pelo menos tinha desistido de nos pegar.
-
-***
 
 A Princesa foi conduzida até uma baía de atracação do entreposto. Antes de entrar no hangar, recebemos instruções para liberar o acoplamento da Prosépina.
 
