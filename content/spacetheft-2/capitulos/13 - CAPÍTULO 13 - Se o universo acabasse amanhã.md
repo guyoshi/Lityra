@@ -218,7 +218,7 @@ Andamos até o outro lado da praia. Havia uma extensão de pedras escuras que en
 
 Ela me empurrou de leve e continuou andando.
 
-Acompanhamos as pedras até encontrar uma parte da praia que ficava escondida atrás de uma elevação. Tinha uma construção pequena, com o teto aberto de um lado e algumas mesas. Não havia ninguém lá, além de uma mulher que recolhia os copos. Luna comprou uma garrafa e dois copos. A mulher apontou pra uma passagem entre as pedras.
+Acompanhamos as pedras até encontrar uma parte da praia que ficava escondida atrás de uma elevação. Tinha uma construção pequena, com o teto aberto de um lado e algumas mesas. Não havia ninguém lá, além de uma mulher que recolhia os copos. Luna comprou uma garrafa e dois copos. Pedi um copo d'água pra levar. A mulher apontou pra uma passagem entre as pedras.
 
 — Se forem por ali, não pisem nas plantas escuras. Elas fecham quando a gente encosta.
 
