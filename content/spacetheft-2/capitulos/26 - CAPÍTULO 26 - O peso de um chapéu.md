@@ -1,6 +1,6 @@
 Seel não era particularmente bom em obedecer a ordens.
 
-Descobri isso assim que pedi que me acompanhasse até as máquinas. O sujeito olhou para a passagem de onde vinham os disparos e começou a andar naquela direção.
+Descobri isso assim que pedi que me acompanhasse até as máquinas. O sujeito olhou pra passagem de onde vinham os disparos e começou a andar naquela direção. Fazia um barulho desgraçado cada vez que apoiava a perna danificada no chão.
 
 — É pro outro lado, desgraçado!
 
@@ -18,7 +18,9 @@ Viu Seel atrás de mim e pegou a ferramenta mais próxima.
 
 — O que está fazendo aqui?
 
-— Não sei, Hardman. Pergunta pra ele.
+— O desgraçado quase arrancou meu braço em Lylac. Hoje resolveu pegar um pirata pelo braço. Pergunta pra ele.
+
+Hardman olhou de relance pra cobertura da minha prótese. Não fez mais perguntas.
 
 O androide examinou a ferramenta.
 
@@ -46,7 +48,7 @@ O’reilly explicou que alguns piratas tinham abandonado os postos junto às doc
 
 — E a Vivian?
 
-— Não quer sair enquanto o Kord não souber onde vão levá-la. Encontraram material médico no hall. O Genrir tá voltando com ele.
+— A Alekta vai sair com os primeiros feridos. O Kord quer ter certeza de que a Vivian vai pra uma unidade médica antes de embarcar com ela. Encontraram material médico no hall. O Genrir tá trazendo parte pra cá.
 
 Olhei pro Hardman.
 
@@ -78,7 +80,7 @@ Seel acompanhou o trabalho do engenheiro. Quando Hardman terminou, consegui mant
 
 Agradeci. Hardman voltou aos controles.
 
-O caminho até a proa tava cheio de gente.
+Deixamos Hardman com os controles e seguimos pelas passagens que os trabalhadores haviam recuperado. O caminho até a proa tava cheio de gente. Tivemos de abrir espaço pra uma mulher que descia com uma manta suja de sangue nos braços.
 
 O’reilly acompanhou a gente até o posto que os trabalhadores haviam ocupado perto de um dos elevadores. Genrir apareceu carregando a pistola e uma espada que parecia ter encontrado em algum lugar particularmente sujo. Tava com um pedaço de tecido amarrado em torno da cabeça.
 
@@ -88,21 +90,25 @@ O’reilly acompanhou a gente até o posto que os trabalhadores haviam ocupado p
 
 — Foi pra cima. Os homens dele tavam tentando tomar a passagem dos feridos.
 
-O’reilly pediu que o sujeito ajudasse os trabalhadores a manter o elevador. Genrir olhou pra Seel.
+O’reilly pediu que Genrir ajudasse os trabalhadores a manter o elevador. O sujeito olhou pra Seel.
 
 — Por que esse filho da puta tá aqui?
 
-— Pergunta pro Hardman. Já arranjei problema suficiente por uma volta.
+— Ele abriu caminho pra uns trabalhadores lá embaixo. E me ajudou a sair vivo de lá.
+
+— E a Amanda?
+
+— Não esqueci dela, porra.
 
 Genrir continuou olhando pro androide, com a mão no cabo da espada. O’reilly pediu que deixasse a discussão pra depois.
 
-O’reilly ficou junto ao elevador e pediu que lhe mandássemos notícias. Subi com Seel. O aparelho balançou durante a subida, e uma das luzes começou a piscar. Do outro lado da parede, conseguia ouvir o som dos canhões da Fera.
+Genrir tomou posição na entrada, e O’reilly ficou junto aos controles do elevador. Pediu que lhe mandássemos notícias. Subi com Seel. O aparelho balançou durante a subida, e uma das luzes começou a piscar. Do outro lado da parede, conseguia ouvir o som dos canhões da Fera.
 
 Quando a porta abriu, vi o espaço.
 
 A vela negra se estendia acima do convés, atravessada pelas linhas azuis que acompanhavam suas bordas. Parte da estrutura de uma das torres havia sido destruída. Uma subnave ardia perto de uma das plataformas, e vários piratas tentavam afastar os recipientes de combustível do fogo.
 
-As embarcações da Sombra permaneciam fora da barreira. Vi uma delas disparar contra uma proteção próxima à base do mastro. O impacto fez o chão vibrar. A gravidade diminuiu durante alguns ectons, e os homens que carregavam os recipientes tiveram de se agarrar ao piso.
+As embarcações da Sombra permaneciam fora da barreira. Vi uma delas disparar contra uma proteção próxima à base do mastro. O impacto fez o chão vibrar. Durante alguns ectons, os recipientes ficaram leves o suficiente pra escapar das mãos dos homens. Um deles agarrou uma das estruturas do piso e tentou impedir que o recipiente atingisse a subnave em chamas.
 
 — Hardman, a gente chegou ao convés — falei pelo comunicador.
 
@@ -144,7 +150,7 @@ Olhei pro comunicador.
 
 — Não tente...
 
-Soltei o botão de transmissão. O engenheiro ia ficar puto comigo.
+Soltei o botão de transmissão. O engenheiro ia ficar puto comigo, mas ainda mantive o comunicador ligado. Precisava que ele soubesse o que tava acontecendo no convés.
 
 Nosteratos saiu de trás de um dos suportes da torre. Trazia a espada curva numa mão e o chicote na outra. O nariz tava coberto de sangue.
 
@@ -162,7 +168,7 @@ Tzough soltou um assobio. A criatura avançou na direção de Seel. O androide l
 
 — BADROCK! — gritou Tzough.
 
-O velho veio pra cima de mim com o cutelo. Mal consegui afastar a arma antes que a lâmina passasse pelo meu peito. Guardei a pistola e saquei a espada.
+O velho veio pra cima de mim com o cutelo. Mal consegui sair da frente do cutelo. Tentei atirar quando o velho recuou a arma, mas a pistola não disparou. Tinha gastado munição demais nas máquinas. Guardei a porra da pistola no cinturão e saquei a espada.
 
 Tzough olhou pro meu braço.
 
@@ -182,7 +188,7 @@ O primeiro golpe quase arrancou a espada da minha mão. O segundo atingiu a prot
 
 Tentei acertá-lo antes que erguesse o cutelo. O sujeito desviou e me deu uma pancada com o cabo da arma. Caí de costas contra o piso. Tzough avançou, e tive de rolar pro lado pra escapar do golpe.
 
-O metal da perna dele bateu perto da minha cabeça. Apoiei a mão boa no chão e me levantei.
+O metal da perna dele bateu perto da minha cabeça. Tive de me levantar apoiando o joelho no degrau mais próximo e empurrando o chão com a mão boa. Quase perdi a espada de novo.
 
 Porra, o velho ainda era rápido.
 
@@ -216,7 +222,7 @@ A voz do Hardman saiu do comunicador.
 
 — Jasmey, conseguimos interromper a ligação com a unidade da proa. Os controles centrais já não podem alterar a gravidade deste setor. A alimentação será estabilizada.
 
-O velho ouviu a voz. Olhou para a torre. Um dos canhões parou de girar.
+O velho ouviu a voz. Soltou a proteção da escada assim que percebeu que já não precisava se agarrar a ela. Olhou pra torre. Um dos canhões parou de girar.
 
 — Quem desligou isso?
 
@@ -234,13 +240,11 @@ Aproveitei a distração pra recuperar a espada. Tzough voltou a olhar pra mim. 
 
 O velho ergueu o cutelo.
 
-Genrir apareceu do outro lado do convés acompanhado por alguns trabalhadores. Nosteratos correu na direção deles, ainda com o chicote. Vi Genrir se abaixar quando o sujeito tentou acertá-lo. Zekko e outros dois homens foram atrás do pirata. Não consegui acompanhar o restante. Tzough tava novamente perto de mim.
+Genrir apareceu do outro lado do convés acompanhado por Zekko e alguns trabalhadores. Pelo visto, o O’reilly havia conseguido manter o elevador aberto tempo suficiente pra que subissem. Nosteratos correu na direção deles, ainda com o chicote. Vi Genrir se abaixar quando o sujeito tentou acertá-lo. Zekko e outros dois homens foram atrás do pirata. Não consegui acompanhar o restante. Tzough tava novamente perto de mim.
 
 Seel tinha conseguido afastar Obscuro da escada, mas a criatura continuava tentando alcançá-lo. O androide não tinha condições de correr. Cada vez que precisava apoiar o peso na perna que havíamos danificado, a articulação cedia um pouco. Ainda assim, mantinha-se entre a criatura e os trabalhadores que tentavam descer do convés.
 
-Tzough assobiou outra vez.
-
-Obscuro virou a cabeça pra mim.
+Tzough levou os dedos à boca e assobiou outra vez. A criatura parou de avançar contra Seel, ergueu a cabeça e procurou de onde vinha o som. Quando o velho apontou o cutelo na minha direção, Obscuro virou-se pra mim.
 
 — Puta merda.
 
@@ -298,7 +302,7 @@ O velho avançou.
 
 Tinha esperado que fizesse o mesmo movimento que usara junto à escada. Dessa vez, o filho da puta atacou pelo outro lado. A lâmina rasgou a proteção da prótese. Senti uma dor que me fez soltar um grito. Consegui afastar o corpo antes que o corte atingisse o ombro.
 
-Tzough precisou mudar a posição do pé de metal pra recuperar o equilíbrio. Ergueu novamente o cutelo, mas a mão machucada demorou a acompanhar o movimento.
+Tzough precisou mudar a posição do pé de metal pra recuperar o equilíbrio. O velho tentou erguer novamente o cutelo. Vi os dedos machucados se abrirem um pouco no cabo. A lembrança da lição do Sr. Peron me veio à cabeça, e dessa vez consegui aproveitar o momento antes que o braço do desgraçado voltasse a descer.
 
 Acertei-o com a espada.
 
@@ -322,9 +326,7 @@ Fiquei olhando pra ele. Tinha imaginado matar aquele desgraçado tantas vezes en
 
 Aproximei-me. A lente vermelha já não brilhava.
 
-Recolhi o chapéu do velho.
-
-Obscuro continuava no convés.
+Abaixei-me pra recolher o chapéu. Tive de apertar a parte de trás da prótese contra o corpo pra conseguir me levantar. O tricórnio tinha uma das pontas amassada. Antes que pudesse limpá-lo, ouvi o grito de Obscuro do outro lado da plataforma.
 
 A criatura veio na direção do corpo de Tzough. Seel tentou se colocar entre nós, mas fiz sinal pra que se afastasse. Obscuro aproximou a cabeça do capitão e empurrou-o uma vez com o focinho. Depois ergueu a cabeça e soltou um grito que ouvi até por cima do barulho das máquinas.
 
@@ -396,4 +398,4 @@ O’reilly me estendeu o comunicador. A almirante aguardava.
 
 O barbudo assentiu.
 
-Pela primeira vez, quando alguém me perguntou o que faríamos com uma embarcação, não fiz questão de ser eu a responder.
+Afastei-me do painel com Genrir. Ainda havia um canhão disparando, gente pra tirar dos alojamentos e uma porrada de coisas quebradas naquela nave. Deixei o O’reilly falar com a almirante. O sujeito sabia muito melhor do que eu o que podia oferecer à Sombra.
