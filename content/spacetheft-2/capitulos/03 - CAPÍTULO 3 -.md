@@ -290,7 +290,7 @@ Genrir encontrou uma bota flutuando.
 
 Kord mandou a gente calar a boca.
 
-Passamos por uma cabine cujo interior tinha sido revirado. Havia marcas de disparos no batente da porta. No chão, encontrei um comunicador quebrado e um conjunto de pulseiras infantis. A seguinte estava vazia.
+Passamos por uma cabine cujo interior tinha sido revirado. Havia marcas de disparos no batente da porta. No chão, encontrei um comunicador quebrado e um conjunto de pulseiras infantis. A cabine seguinte estava vazia.
 
 — Senhor, consegue me ouvir? — O’reilly tentava alcançar o sobrevivente pelo canal local. — Estamos na seção de passageiros.
 
