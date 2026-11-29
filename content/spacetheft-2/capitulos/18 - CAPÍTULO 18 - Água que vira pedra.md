@@ -46,8 +46,6 @@ Luna se inclinou pro visor.
 
 Tessel afastou a câmera do casco e começou a observar uma região mais ampla. Aparentemente, a ideia de encontrar um bicho maior tinha deixado o sujeito bem mais interessado.
 
-***
-
 Hardman conseguiu estabelecer as condições de operação da cápsula depois de examinar os registros do lançamento. Os suportes externos estavam inteiros, a reserva continuava carregada e não havia sinal de entrada de água. A segunda sonda subiu pra estabelecer comunicação com as naves de apoio. Recebemos uma resposta do Kurt pouco antes de ela voltar a perder o contato acústico conosco.
 
 A Supernova havia saído da região da tempestade e a Prosépina permanecia próxima. Estavam acompanhando as informações meteorológicas de Iara. Kurt não sabia quando seria seguro recolher a cápsula. Luna pediu a Tessel que transmitisse nossa decisão.
@@ -81,8 +79,6 @@ Luna virou-se pro visor.
 — Não. Tava olhando pra frente.
 
 Tessel mostrou a direção do sinal e começou a explicar por que a quantidade de organismos naquela região favorecia a existência de animais maiores. Pedi que me avisasse antes que outro daqueles aparecesse. Não tava arrependido de ter entrado na cápsula, mas ia começar a prestar mais atenção nele.
-
-***
 
 Quando fizemos a primeira parada pra comer, não dava mais pra ver a superfície.
 
@@ -129,8 +125,6 @@ Ela começou a rir.
 Hardman voltou ao painel, vermelho. Tessel, que devia ter achado a conversa sobre gelo bem mais interessante que a do Kurt, pediu ao engenheiro que lhe mostrasse em que condições aquelas formas de água sólida poderiam existir.
 
 Deixei os dois discutirem. Ainda tava tentando imaginar um pedaço de gelo quente.
-
-***
 
 A profundidade era uma merda de número que não parava de aumentar.
 
@@ -184,8 +178,6 @@ Luna apontou pra frente.
 
 — Pois vamos descobrir antes que o negócio saia do alcance da gente.
 
-***
-
 A cápsula fez um barulho que eu não gostei nem um pouquinho.
 
 Hardman tava mexendo no controle de lastro quando ouvimos um estalo vindo de algum lugar atrás de nós. Parecia que alguém tinha acertado o casco com um pedaço de metal. Tessel parou de mexer no receptor. Luna olhou pro teto, e fiquei esperando que alguma coisa começasse a vazar.
@@ -219,8 +211,6 @@ O engenheiro olhou pra mim por cima dos óculos.
 — Gostaria muito que tivesse chegado à mesma conclusão antes de atacarmos a Sombra.
 
 Puta merda. Tinha acabado de prometer que não discutiria com o sujeito, e foi preciso um esforço do caralho pra cumprir a promessa.
-
-***
 
 Luna dormiu durante parte da descida. Tessel tava ocupado com a sonda, e o Hardman havia assumido os controles pra que eu pudesse descansar um pouco. Não consegui dormir. Fiquei sentado no assento ao lado do engenheiro, olhando pro visor.
 
@@ -273,8 +263,6 @@ Hardman olhou pra mim. Depois apontou para a garrafa de água que eu tinha deixa
 — Amanda precisa de nós, Jasmey. E, apesar de tudo, confio mais em você do que na pessoa que está no comando da Lebargan.
 
 Peguei a garrafa. Tinha vontade de perguntar se o sujeito acreditava mesmo naquela última parte, mas ele já havia voltado a conferir a posição da cápsula. Estendi a garrafa na direção dele antes de beber. O engenheiro aceitou.
-
-***
 
 Tessel acordou Luna quando o receptor começou a receber a sequência com mais regularidade.
 
