@@ -46,8 +46,6 @@ Hardman pegou o painel de despesas e mostrou a mim. Acho que nunca fiz tanta for
 
 Fiz outra. O engenheiro guardou o painel e saiu atrás de Amanda.
 
-***
-
 O interior de Nacar era muito mais bonito que o exterior.
 
 Os moradores tinham aproveitado parte dos velhos dutos de transferência de carga pra construir um mercado. As lojas ficavam dentro de cavidades na parede, iluminadas por lâmpadas redondas. Em alguns pontos, os comerciantes tinham pintado figuras enormes de animais, estrelas e embarcações sobre o revestimento original.
@@ -194,8 +192,6 @@ O’reilly olhou pra ele.
 
 O sujeito riu.
 
-***
-
 A entrada do cassino era cercada por duas figuras gigantescas que projetavam moedas de luz sobre as pessoas. Sempre que alguém atravessava a abertura, as moedas se partiam em pequenos pontos luminosos que desapareciam no chão. Genrir passou pela entrada três vezes.
 
 — OLHA ISSO!
@@ -260,8 +256,6 @@ Luna passou o braço pelo meu.
 
 — Vem, querido. Conheço um jogo que você vai gostar.
 
-***
-
 O jogo se chamava Queda. Havia uma plataforma circular debaixo de uma proteção transparente. No centro ficava uma esfera branca. O jogador escolhia uma das pequenas peças que apareciam na projeção, determinava a posição dela na plataforma e fazia a aposta. Quando a rodada começava, a esfera se movia de acordo com um campo gravitacional que mudava de direção. Se atingisse a peça escolhida, o jogador recebia de volta um valor determinado pela posição que havia selecionado.
 
 — Parece fácil — falei.
@@ -301,8 +295,6 @@ Luna ganhou outra vez. Pegou meu disco antes que eu fizesse a aposta seguinte.
 — Então aponta pra peça que tu ia escolher.
 
 Apontei. A esfera passou tão longe da minha peça que nem tive o que dizer. Luna me devolveu o disco, toda satisfeita. O pior era que o Genrir tinha visto. Guardei o que restava.
-
-***
 
 Encontramos O’reilly numa mesa onde seis jogadores discutiam sobre a posição de umas peças. Suri tava sentada de costas pra nós, com a faixa vermelha ainda amarrada na cabeça. Tinha um copo na mão e uma porrada de fichas sobre a mesa. O’reilly aproximou-se.
 
@@ -408,8 +400,6 @@ Ele olhou pra mim.
 
 — Não se atreva.
 
-***
-
 Tinha uma arqueriana atendendo no balcão. Pedi duas doses de rum e, quando a mulher colocou os copos na minha frente, resolvi testar o que tinha aprendido.
 
 — Obrigado, sua velha desgraçada.
@@ -464,8 +454,6 @@ Vivian abriu os olhos, surpresa, e Amanda empurrou a bandeja toda na direção d
 
 Vivian deu um tapa de leve no braço dele.
 
-***
-
 O’reilly não ganhou nenhuma fortuna no cassino. As fichas que conseguiu mal pagavam as bebidas que tinha tomado, e perdeu parte delas na última rodada. O negócio bom veio depois, quando ele e Hardman voltaram a conversar com Suri sobre o trabalho na oficina.
 
 A mulher foi até a doca com a gente e examinou a cápsula. Confirmou que podia substituir o suporte danificado, testar o manipulador e verificar o casco. Tinha uma câmara de pressão que permitia testar o equipamento sem precisar colocá-lo num planeta. O preço continuava alto. Hardman e Kord passaram boa parte do turno na oficina. Vivian ajudou os dois. Grall e Genrir carregaram as peças, enquanto Kurt e Nixara acertavam o valor dos materiais. O’reilly ficou acompanhando o serviço e negociando o combustível.
@@ -487,8 +475,6 @@ Hardman olhou pra mim.
 — De nada.
 
 Fui procurar Luna.
-
-***
 
 Buni recebeu a resposta do intermediário quando ainda estávamos na estação.
 
@@ -537,8 +523,6 @@ Soltou-me depressa, pediu desculpa e voltou a olhar pra declaração. Nunca tinh
 O’reilly pediu que o intermediário encaminhasse o restante dos dados assim que conseguisse obtê-los. Buni quis ficar perto do comunicador. Amanda convenceu-o a ir comer alguma coisa com ela, prometendo que o chamaria se chegasse resposta.
 
 Quando voltaram, trouxeram comida pra todos. O’reilly precisava levar os registros de abastecimento ao pessoal das docas e deixou o comunicador na cabine. Buni foi comer com Kord e Vivian. Fiquei ali por algum tempo, acertando com Nixara o horário em que poderíamos sair da estação.
-
-***
 
 Já era tarde quando Suri autorizou a transferência da cápsula de volta pra Supernova de Antares.
 
@@ -625,8 +609,6 @@ Comecei a rir. Hardman entrou no alojamento e fechou a porta. Kord apareceu no c
 — Sei lá, careca. Vai ver teve vergonha do vestido.
 
 Kord olhou pra minha garrafa e estendeu a mão. Vivian apareceu atrás dele, pegou-o pelo braço e puxou-o de volta pra cabine. O filho da puta nem teve tempo de pedir a bebida. Fechei a garrafa.
-
-***
 
 Luna me encontrou na passagem entre as docas. Tinha acabado de se despedir de Suri, que lhe dissera pra não voltar à oficina com outra máquina toda arrebentada.
 
