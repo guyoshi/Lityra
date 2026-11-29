@@ -60,8 +60,6 @@ Continuei mexendo os dedos, tentando descobrir se tinha perdido a força em algu
 
 Hardman esperou que eu dissesse mais alguma coisa. Depois fechou a caixa de ferramentas.
 
-***
-
 Buni tava colocando as bandejas de sementes perto da iluminação do alojamento quando entrei. Uma delas já tinha uns brotinhos verdes.
 
 — Olha aqui, Jasmey! Tá vendo essas duas? A Vivian disse que, quando crescerem um pouquinho mais, a gente vai ter que deixar um espacinho entre elas.
@@ -89,8 +87,6 @@ Voltou a mexer nas bandejas.
 — A gente não vai ficar procurando transporte em cada porra de planeta por onde passar.
 
 Buni baixou a cabeça e voltou a limpar a terra que tinha caído da bandeja. Saí do alojamento.
-
-***
 
 O’reilly estava verificando os comunicadores quando a voz de Nixara saiu do painel.
 
@@ -131,8 +127,6 @@ O careca se levantou.
 — Mas quem falou em voltar pra Lylac, porra?
 
 Vivian tocou no braço dele. Kord olhou pra ela, deixou o copo sobre a mesa e saiu da cabine. O’reilly continuou examinando os registros.
-
-***
 
 A primeira coisa que vimos quando chegamos ao sistema de Doldon foi uma instalação de comunicação. Ficava perto de uma lua acinzentada, cercada por pequenas plataformas onde as embarcações comerciais podiam aguardar a transmissão de dados.
 
@@ -236,8 +230,6 @@ O’reilly baixou o painel e tentou se aproximar do grandalhão. Buni não olhav
 
 — Se tu quer que eu finja que não ouvi essa merda toda, pode esquecer.
 
-***
-
 Buni voltou com uma bolsa. Tinha guardado duas mudas de roupa, um pouco de comida e o recipiente onde levava os créditos que ainda possuía.
 
 — Buni, que porra de bolsa é essa?
@@ -304,8 +296,6 @@ Não consegui pensar numa resposta que não fosse uma porrada de palavrões. Bun
 
 Deu um beijo na testa da ruiva e saiu.
 
-***
-
 Luna veio falar comigo enquanto Buni comprava a passagem no posto de comunicação.
 
 — Badrock, o Buni veio me pedir ajuda pra comprar uma passagem. Que aconteceu?
@@ -349,8 +339,6 @@ Não respondi. O grandalhão abraçou Hardman. O engenheiro demorou um instante,
 O’reilly foi com Buni até o acesso ao posto. Vivian acompanhou os dois. Kord veio atrás. Fiquei junto à escotilha. Vi Buni entrar no corredor de acoplamento com a bolsa sobre o ombro. Ele olhou pra trás uma última vez.
 
 Depois foi embora.
-
-***
 
 — A gente vai atrás dele.
 
@@ -460,8 +448,6 @@ Ele se aproximou.
 
 Genrir se virou pro Kord e perguntou se ainda tinha espaço naquele transporte. O careca disse que tinha. O idiota foi buscar as coisas dele.
 
-***
-
 Hardman ainda tava na cabine quando fui pegar a arma.
 
 — Jasmey, o que pretende fazer com essa arma?
@@ -527,8 +513,6 @@ Olhei pra Vivian.
 — Vou encontrar.
 
 Ela assentiu. Não me abraçou.
-
-***
 
 Quando o pessoal saiu, a nave ficou silenciosa pra caralho.
 
