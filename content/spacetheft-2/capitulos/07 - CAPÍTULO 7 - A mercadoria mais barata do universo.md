@@ -120,8 +120,6 @@ Genrir já tinha colocado o tapa-olho. O revestimento provisório que Hardman ar
 
 Ele sorriu. O buraco entre os dentes continuava engraçado. Amanda arrancou o chapéu da minha mão. Hardman aproveitou que eu tava olhando pra ela e pegou a bolsa de ferramentas. Disse que, se encontrássemos alguém vendendo registros, seria ele quem examinaria o material antes de fazermos qualquer pagamento. Amanda concordou tão depressa que nem tive oportunidade de reclamar.
 
-***
-
 As torres da cidade tinham um monte de passagens que ligavam um prédio ao outro, mas era embaixo delas que se encontrava a maior parte da merda que mantinha a cidade funcionando. Havia um sistema de transporte de carga por baixo das avenidas. Os veículos circulavam em trilhos, carregados de caixas e de peças que desciam de oficinas nos andares superiores.
 
 Hardman parou pra ver uma das máquinas que desmontavam motores. Aproveitei pra dar uma olhada nos chapéus de um vendedor.
@@ -283,8 +281,6 @@ A mulher olhou pro Hardman e depois pra tela.
 — Poxa, achei que ele fosse mais alto.
 
 Eu ri. Hardman não.
-
-***
 
 Levaram a gente pra um veículo de carga estacionado atrás da galeria. O homem gordo colocou fechos de contenção em nossos pulsos e nos empurrou pra dentro do compartimento traseiro.
 
@@ -454,8 +450,6 @@ O elevador começou a subir.
 
 — Eu tô levando vocês até o depósito — disse ela. — Se não gostarem do negócio, peguem os dois e atravessem a cidade a pé.
 
-***
-
 O depósito de Dersa ficava num dos andares de transbordo. Era um salão comprido, com plataformas de carga suspensas junto ao teto e uma porta enorme que dava acesso a uma via de serviço. Molt nos fez descer do veículo. Dersa apontou pra duas cadeiras numa área de embalagem. Ravel prendeu nossos fechos às estruturas das cadeiras e pediu que o gordo ficasse vigiando. Depois os dois entraram num escritório envidraçado. Vi Dersa falar com alguém através de uma tela.
 
 Molt arrastou uma caixa pra perto da gente e sentou nela. Era um sujeito enorme, mas parecia cansado. Tinha duas marcas vermelhas no pescoço, onde a gola da camisa roçava.
@@ -604,8 +598,6 @@ Ele apontou pra mão que eu ainda tinha presa ao fecho.
 
 — Vou agradecer quando você aprender a não pôr todos nós em situações como essa.
 
-***
-
 Um funcionário nos emprestou um comunicador depois que Hardman lhe explicou que tínhamos sido assaltados. Amanda atendeu. Não demorou muito pra perguntar por que nossa localização tava tão longe do endereço que ela havia recebido.
 
 — Mudança de planos, Amanda. A gente foi sequestrado.
@@ -671,8 +663,6 @@ Genrir fechou a boca. O’reilly olhou pra mim pelo espelho do veículo.
 — Tá bom, porra. Vale vinte.
 
 Amanda me acertou no ombro. Genrir ainda tava rindo quando viu a cara dela e resolveu olhar pela janela. Hardman ficou com as mãos sobre os joelhos. Passei o resto do trajeto tentando abrir e fechar a mão de metal. O filho da puta tinha consertado aquela articulação e, se não fosse ele, eu ainda estaria preso a uma cadeira no depósito. Não tava a fim de contar isso pro Genrir.
-
-***
 
 Voltamos à galeria pela outra entrada. Amanda e O’reilly ficaram no corredor enquanto Genrir foi conosco até a banca de Mera. Quando viu as nossas caras, a mulher largou a peça que estava examinando.
 
