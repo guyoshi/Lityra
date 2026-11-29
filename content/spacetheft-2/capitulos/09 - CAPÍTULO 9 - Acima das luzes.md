@@ -276,7 +276,7 @@ Soltamos os cintos. Passei por cima do console enquanto Luna se espremia no espa
 
 — Tô tentando, querido. Tira a perna daí.
 
-Luna se prendeu ao cinto do passageiro, e coloquei o meu.
+Luna fechou o cinto do passageiro e puxou a tira junto ao quadril pra conferir se tava presa. Coloquei o meu enquanto ela verificava de que lado vinha o carro preto.
 
 — O emissor de trás não responde direito quando inclina muito. Se você for fazer merda, faz devagar.
 
@@ -290,11 +290,11 @@ Apertei o controle e o carro subiu. Era uma maravilha. Mesmo com um dos emissore
 
 Acelerei. O corredor tinha várias aberturas laterais. Os veículos comerciais saíam delas pra entrar na avenida. Reduzi a altura o suficiente pra passar por baixo de um transporte, subi do outro lado e fiz uma curva em torno de uma passarela. O carro preto seguiu.
 
-— Qual é o limite de altura dessa coisa?
+— Luna, me diz até onde dá pra subir com essa porra.
 
-— O suficiente pra você morrer se cair.
+Ela olhou pros indicadores.
 
-— Ótimo.
+— Se tu tivesse perguntado antes de arrebentarem o emissor, eu saberia te responder. Olha aquela luz ali atrás. Se apagar, baixa o carro.
 
 Ergui a frente e passei por cima de uma fila de veículos em direção às coberturas das torres. O vento ficou mais forte. Luna guardou a arma e começou a examinar os indicadores do campo.
 
@@ -322,7 +322,7 @@ Eu podia tirar o carro da frente dele. Bastava virar de lado e acelerar. Mas Lun
 
 Soltei o controle com a mão esquerda pra agarrar a parte de trás da jaqueta dela, e o carro se inclinou.
 
-Luna conseguiu se apoiar no console e puxar a perna de volta. O androide ainda tava tão perto que vi a luz se refletir nas partes expostas do rosto dele.
+Luna conseguiu se apoiar no console e puxar a perna de volta. Segurei-a até ter certeza de que não ia cair quando soltasse a jaqueta. O androide ainda tava tão perto que vi a luz se refletir nas partes expostas do rosto dele.
 
 Ele olhou pra minha mão, que segurava a jaqueta, depois pro controle que eu tinha soltado. Estendeu o braço novamente. Luna me acertou no peito.
 
@@ -474,6 +474,8 @@ Ela sorriu.
 
 — Eu teria ficado.
 
+Olhei pra Luna. Não sabia se ela tava falando sério. Imaginei a desgraçada lá dentro, reclamando que eu tinha deixado o motor morrer enquanto ela tentava arrancar a porra da nave do chão. Comecei a rir. Ela perguntou o que tinha achado engraçado, mas não consegui explicar sem ter que contar outra parte daquela história.
+
 Peguei-a pela cintura e puxei-a pra cima de mim. Beijei-a com vontade, e a desgraçada agarrou minha nuca e me beijou de volta com a mesma força. Quando nos afastamos, ela pegou o chapéu da minha cabeça e colocou na própria.
 
 — Ficou melhor em mim.
@@ -502,9 +504,9 @@ Quando voltamos ao porto, Kurt e Nixara estavam esperando perto da plataforma. H
 
 — Ficou em algum lugar da cidade.
 
-Nixara olhou pra mim.
+Nixara olhou pro espaço onde deveria estar a porta, depois pra Luna.
 
-— Esse veículo é alugado, Luna. No meu nome.
+— Esse veículo é alugado. No meu nome, Luna.
 
 Luna desceu do carro e fechou os olhos. Hardman se ajoelhou junto ao emissor traseiro e examinou o revestimento enquanto Kurt segurava uma das lanternas.
 
@@ -522,9 +524,9 @@ Nixara começou a listar as despesas no painel.
 
 — Vou botar na conta dele.
 
-— Na minha, não — falei.
+— Na minha, não — falei. — Foi o outro desgraçado que arrancou a porta!
 
-Luna passou o braço pelos meus ombros.
+Nixara virou o painel na minha direção. Tinha uma imagem do carro inteiro, tirada no momento da entrega, e outra que acabara de fazer. Não consegui pensar em nenhuma coisa útil pra dizer. Luna passou o braço pelos meus ombros.
 
 — Querido, lembra dos artigos de bordo?
 
