@@ -18,19 +18,11 @@ A nave da almirante passou por nós, acompanhada de duas unidades menores. Uma s
 
 Desviei dos policiais. Hardman começou a procurar um lugar onde pudéssemos aguardar sem atrapalhar a operação.
 
-— Hardman, a gente não vai ficar esperando.
+— Hardman, vê se consegue descobrir onde podemos entrar. Não vim até aqui pra ficar olhando a polícia.
 
-— Imaginei.
+O engenheiro retirou o Astrolábio da proteção da minha prótese e conferiu a conexão com seu painel.
 
-— Preciso que descubra onde podemos entrar.
-
-O engenheiro olhou pra Fera. Depois olhou pra proteção da minha prótese, de onde havia retirado o Astrolábio.
-
-— Preciso de uma boa leitura da estrutura. E de alguma maneira de entrar sem sermos confundidos com uma embarcação inimiga.
-
-— Por quem?
-
-— Pelos dois lados, Jasmey.
+— Preciso de uma leitura da estrutura, Jasmey. E de uma maneira de nos aproximarmos sem levar um disparo de qualquer uma dessas duas frotas.
 
 A voz de Cyrus saiu do comunicador. A almirante exigia que as embarcações menores se afastassem do transporte comercial e que o capitão da Fera permitisse a inspeção. Tzough apareceu na tela. O velho trazia o chapéu de três pontas e uma das mãos apoiada sobre a mesa de seus aposentos.
 
@@ -52,8 +44,6 @@ Uma das subnaves que cercavam o transporte se afastou. Por um instante, achei qu
 
 Então as velas solares da Fera começaram a mudar de posição.
 
-***
-
 Na Lebargan, os instrutores nos ensinavam a identificar uma embarcação inimiga pelos movimentos que fazia antes do primeiro disparo. A inclinação das torres, a maneira como as proteções eram distribuídas e o comportamento das subnaves diziam bastante sobre o que o capitão pretendia fazer.
 
 Tzough não tinha disposto suas embarcações pra defender a Fera de todos os lados. Tinha concentrado boa parte delas perto do transporte comercial. A almirante percebeu o problema antes que a nave principal começasse a atirar. Mandou duas unidades em direção ao transporte, enquanto a segunda patrulha avançava pelo lado oposto.
@@ -64,7 +54,7 @@ As grandes estruturas escuras que se estendiam sobre o convés mudaram de inclin
 
 — Estão alterando a distribuição dos campos — disse Hardman.
 
-A patrulha que avançava pelo lado oposto disparou contra a Fera. O primeiro impacto iluminou uma extensão enorme da barreira. O segundo atingiu uma região próxima à base de um dos mastros. Tzough não respondeu imediatamente. Continuou girando a nave até que as estruturas mais altas ficassem entre o casco e a patrulha.
+A patrulha disparou contra a Fera, e uma extensão enorme da barreira se iluminou. O impacto seguinte atingiu a região próxima à base de um dos mastros. Tzough continuou girando a nave, sem responder ao ataque, até que as estruturas mais altas ficassem entre o casco e a patrulha.
 
 As subnaves do velho se dispersaram. Algumas deixaram a área do transporte e avançaram em direção às embarcações da Sombra. Outras recolheram-se ao abrigo da Fera. A nave policial que estava mais próxima do transporte precisou mudar de direção pra evitar atingir o casco comercial.
 
@@ -88,11 +78,13 @@ O velho não tentou persegui-la. Manteve a posição próxima ao transporte, vol
 
 Eu conhecia piratas que teriam avançado atrás da nave avariada pra terminar o serviço. Tzough nem precisou fazer isso. Tinha obrigado as duas patrulhas a mudar de posição sem abandonar a carga que pretendia roubar.
 
-— Puta merda, Hardman. Se aquele velho tivesse comandado a Lebargan, a gente nunca teria conseguido derrubar o Jelles.
+— Puta merda, Hardman. Ainda bem que o filho da puta que a gente enfrentou na Lebargan era o Jelles.
 
-— Não sei se isso é um elogio que gostaria de fazer, Jasmey.
+O engenheiro me olhou por cima dos óculos.
 
-— Não tô dizendo que gosto do filho da puta. Tô dizendo que ele sabe o que tá fazendo.
+— Tzough também tem bastante experiência em combate.
+
+— E ainda tem uma nave cheia de gente que não pode ir embora quando ele faz uma merda dessas. Olha o transporte ali.
 
 Cyrus reorganizou as unidades. Uma delas se afastou levando os feridos da primeira aproximação. As outras passaram a manter distância das torres principais. A almirante solicitou auxílio às embarcações que estavam ao alcance da rota e ordenou que uma equipe se aproximasse do transporte pelo lado protegido por seu próprio casco.
 
@@ -100,33 +92,29 @@ Tzough teria que escolher entre continuar junto à carga ou abandonar parte da v
 
 Enquanto os dois resolviam aquela merda, mais uma assinatura de saída surgiu perto do corredor. Não correspondia às patrulhas que Cyrus havia chamado. A nave era pequena e manteve distância das demais. Não me interessei muito por ela. Hardman abriu o arquivo do Astrolábio.
 
-***
-
 A imagem que apareceu no painel era muito diferente da Fera que eu conhecia.
 
 Havia uma estrutura central comprida, sustentando várias seções que se ligavam por corredores e elevadores. Uma parte da nave parecia ter sido construída pra transportar minério. Hardman apontou para as regiões em que a estrutura original correspondia à imagem que os sensores conseguiam obter.
 
 — O Vardek se referia a esta parte. Os suportes centrais distribuem energia e sustentam os compartimentos principais. Várias das estruturas externas foram acrescentadas depois.
 
-— Dá pra desligar tudo?
+— Hardman, se o pessoal conseguir chegar nessas máquinas aqui, dá pra desligar os canhões?
 
-— Talvez seja possível desligar determinados setores. A distribuição é descentralizada. Observe que cada uma destas regiões possui uma unidade auxiliar.
+Ele ampliou a representação. Cada uma das regiões que eu tinha apontado possuía uma unidade auxiliar. O engenheiro percorreu com o dedo os corredores que ligavam as máquinas às torres.
 
-O engenheiro ampliou a representação. Indicou um compartimento junto à base das torres.
+— Não sei quanto modificaram a distribuição, mas não será necessário passar pela sala de comando se conseguirmos chegar a um destes centros.
 
-— Se o registro corresponder à instalação atual, podemos chegar a um dos centros de distribuição sem atravessar a sala de comando.
-
-— E como chega lá?
-
-Hardman mostrou dois acessos. O primeiro terminava sob uma estrutura que os sensores indicavam estar coberta por blindagem. O outro ficava perto de uma das passagens que levavam às máquinas.
+Mostrou-me dois acessos. O primeiro terminava sob uma estrutura que os sensores indicavam estar coberta por blindagem. O outro ficava perto de uma das passagens que levavam às máquinas.
 
 — Este acesso de serviço aparece no registro antigo. Não sei se ainda existe.
 
 Aproximei a nave o suficiente pra observar a região. O revestimento da Fera apresentava tantas placas sobrepostas que o Hardman teve de mudar a imagem várias vezes antes de encontrar uma parte que correspondia ao arquivo.
 
-— Não vejo nenhuma porra de porta, Hardman.
+— Hardman, onde tá essa porra de porta?
 
-— Também não. Parece que incorporaram outro compartimento à estrutura.
+Ele ajustou a imagem mais uma vez e tirou a mão do painel.
+
+— Construíram outro compartimento sobre o acesso antigo. Precisamos procurar outra entrada.
 
 A vela negra virou um pouco mais. Vi uma embarcação menor passar perto de uma torre e descer em direção ao convés. O campo se alterou naquela região.
 
@@ -136,15 +124,11 @@ Lembrei-me do jeito como as subnaves retornavam à Fera. A barreira protegia o c
 
 O engenheiro acompanhou a trajetória da embarcação. A subnave tinha perdido parte da proteção e precisou corrigir a posição antes de atravessar o campo.
 
-— A abertura é temporária. Não conseguiremos passar se a fecharem antes de chegarmos.
+— Veja a abertura, Jasmey. Ela se fecha assim que as embarcações passam. E não temos proteção suficiente para suportar outro disparo como o que recebemos antes.
 
-— Então a gente não demora.
+Olhei para o aviso da lateral danificada, que continuava no painel.
 
-Hardman virou-se pra mim.
-
-— Nossa nave também está avariada. Se entrarmos no alcance das torres, talvez não consigamos sair.
-
-— Não vim até aqui pra sair com essa nave, Hardman. Vim buscar o pessoal.
+— Se a gente conseguir entrar, dá um jeito de sair depois. Eu não vim aqui buscar a nave do Rask.
 
 O engenheiro olhou novamente pro arquivo do Astrolábio. Guardou uma cópia dos registros no painel e desconectou o instrumento.
 
@@ -152,15 +136,15 @@ O engenheiro olhou novamente pro arquivo do Astrolábio. Guardou uma cópia dos 
 
 Guardei o aparelho na parte interna da jaqueta. Hardman começou a procurar a proteção de pressão que os caçadores mantinham junto aos compartimentos de serviço. Encontrou dois trajes de emergência. O meu tava tão apertado nos ombros que o sujeito precisou me ajudar a fechar a parte de cima.
 
-— Parece que foi feito pra ti, Hardman.
+— Rask e os filhos da puta dos caçadores devem ser tudo do teu tamanho, Hardman.
 
-— O senhor poderia agradecer por terem deixado equipamento suficiente para os dois.
+Ele puxou o último fecho do meu traje.
+
+— Agradeça por terem deixado um que ainda fecha em você.
 
 — Obrigado, Rask.
 
 O engenheiro me entregou o capacete.
-
-***
 
 A Sombra conseguiu retirar a tripulação do transporte pouco depois.
 
@@ -210,17 +194,15 @@ O primeiro impacto arrancou parte do suporte inferior. A nave deslizou pelo piso
 
 Olhei pra janela.
 
-— Tô. Mas acho que vou ter que devolver a nave do Rask com um pouquinho menos de dinheiro.
+— Tô. Dá uma olhada nos propulsores, Hardman.
 
-O sujeito soltou o cinto.
+O sujeito conferiu os avisos do painel. Desligou um dos controles, do qual começara a sair fumaça, e soltou o cinto.
 
 — Não acredito que voltaremos a utilizá-la.
 
 Tirei o meu. A nave não respondia aos controles e havia um cheiro de material queimado saindo de algum lugar perto do painel. Peguei a pistola.
 
 — Então vamos logo.
-
-***
 
 Não tinha esquecido o cheiro da Fera.
 
@@ -240,11 +222,11 @@ Hardman correu pra ajudá-lo. Segurou a mão do homem enquanto eu puxava a prote
 
 O trabalhador ficou olhando pra mim.
 
-— Badrock?
+— Badrock? Tu voltou?
 
 Eu não lembrava da cara do sujeito. Pelo jeito, ele lembrava da minha.
 
-— Onde fica o acesso às máquinas?
+— Voltei, meu amigo. Consegue me dizer se ainda dá pra descer pras máquinas?
 
 — O elevador daquele lado tá parado. O pessoal fechou as passagens. Disseram que ninguém desce sem autorização do capitão.
 
@@ -268,8 +250,6 @@ A embarcação bateu contra a proteção da torre. A escotilha se abriu antes qu
 
 Reconheci o filho da puta que saiu de dentro dela.
 
-***
-
 — Hardman, corre.
 
 O engenheiro olhou pra trás. O androide desceu da plataforma e veio em nossa direção. Um dos piratas tentou segurá-lo pelo ombro e foi jogado contra uma caixa.
@@ -282,25 +262,19 @@ O sujeito avançou. Atirei duas vezes. Ele ergueu o braço na frente do rosto, e
 
 Fui atrás. O androide entrou no corredor pouco depois de nós. Ouvi o metal dos pés do desgraçado bater no piso.
 
-— Como diabos tu encontrou a gente aqui?
+— COMO É QUE TU ME ACHOU AQUI, DESGRAÇADO?
 
-— A embarcação utilizada na fuga foi identificada no aviso da patrulha. Acompanhei sua assinatura de saída.
-
-— Tu podia arranjar um trabalho pra Sombra, desgraçado!
-
-Ele não respondeu. Aumentou a velocidade.
+O sujeito não respondeu. Aumentou a velocidade.
 
 Hardman abriu uma porta de serviço e entrou. Virei-me no corredor. O androide estendeu a mão e tentou agarrar minha jaqueta. Desviei e acertei o braço dele com o cano da pistola. O sujeito segurou a arma, arrancou-a da minha mão e jogou-a pro outro lado da passagem.
 
-— Onde está a chave?
+— Entregue a chave.
 
 Tentei acertar o rosto dele. O filho da puta pegou minha mão de metal e dobrou o cotovelo. A articulação travou. Senti a pressão do equipamento na parte superior do braço, e não consegui puxar a prótese de volta.
 
-— Cadê a Amanda, filho da puta?
+— CADÊ A AMANDA?
 
-O androide me empurrou contra a parede.
-
-— Entregue a chave.
+O androide me empurrou contra a parede e começou a examinar a proteção da articulação.
 
 Acertei um chute no joelho dele. Não fez muita diferença. O desgraçado me levantou pelo braço e eu tive que agarrar a estrutura que passava acima da porta pra não ser jogado no chão.
 
@@ -354,13 +328,11 @@ Olhei novamente pro androide. Se atirasse, talvez nunca mais descobrisse onde o 
 
 Abaixei a arma.
 
-— Fica aí pensando numa resposta melhor, desgraçado.
+— Quando conseguir sair daí, vê se aprende a falar outra coisa, desgraçado.
 
 O androide acompanhou meu movimento. Não tentou falar outra vez.
 
 Hardman desligou o mecanismo da plataforma no controle local. Disse que não havia maneira de libertar o sujeito utilizando o equipamento sem restabelecer a energia da unidade. Fomos até a outra passagem.
-
-***
 
 O compartimento de distribuição não ficava exatamente onde o Astrolábio indicava. Encontramos uma parede no lugar do acesso antigo e tivemos de contornar uma seção inteira pra chegar a uma sala menor. Havia dois homens deitados perto da entrada. Um deles ainda tava respirando.
 
@@ -370,9 +342,7 @@ Hardman se abaixou pra examiná-lo. O sujeito ergueu a cabeça e apontou pra den
 
 O engenheiro olhou pro painel. Algumas das unidades estavam desligadas, e havia avisos de falha em três setores diferentes.
 
-— Quem fez isso?
-
-Uma voz saiu do outro lado da sala.
+O engenheiro ia perguntar quem havia assumido os controles quando uma voz saiu do outro lado da sala.
 
 — QUEM TÁ AÍ?
 
@@ -396,15 +366,11 @@ Hardman soltou uma risada. Eu fiquei de braços abertos feito um idiota.
 
 — E eu, porra?
 
-Kord virou-se.
+Kord virou-se, pegou a barra de metal e deu uma olhada no corredor.
 
-— Tu veio fazer o quê aqui, desgraçado?
+— Se veio buscar a gente, vai ter que ajudar a tirar uns filhos da puta das máquinas primeiro, Badrock.
 
-— Buscar vocês!
-
-— Então ajuda a gente a tirar aqueles filhos da puta das máquinas!
-
-O engenheiro se aproximou dos controles. Kord explicou que O’reilly tinha reunido trabalhadores de outros setores. Alguns dos homens haviam conseguido soltar as correntes e tomar um dos postos de distribuição. A batalha do lado de fora tinha feito os guardas abandonarem parte das passagens, mas Nosteratos ainda controlava os elevadores principais.
+O engenheiro se aproximou dos controles. Kord apontou para as correntes que os trabalhadores haviam deixado junto à bancada e mostrou no mapa os setores que o O’reilly tinha conseguido reunir. Quando começaram os disparos lá fora, os guardas abandonaram parte das passagens. Os trabalhadores aproveitaram pra tomar aquela sala. Nosteratos ainda tinha homens nos elevadores principais.
 
 — Onde tá a Vivian? — perguntei.
 
