@@ -35,7 +35,6 @@ Luna olhou pra mim.
 — Porque, se já comeu faz tempo, a gente tá mais perto de sair pela outra ponta.
 
 Ela soltou uma risada tão alta que o Hardman virou o rosto. Antes que pudesse reclamar, a parede se aproximou devagar, pressionando os equipamentos externos. Ouvi um rangido horrível. Depois a parede se afastou e aquela sopa voltou a circular em torno de nós. Não consegui achar graça daquela vez.
-***
 Hardman conseguiu recuperar a imagem de três das câmeras. A quarta tinha perdido o sinal durante a passagem pelo esôfago. Tessel acionou o pequeno jato de limpeza de uma delas, mas a imagem ficou turva novamente assim que uma massa de muco passou pela lente. Um dos faróis permanecia parcialmente coberto. O engenheiro encontrou uma alteração nas leituras do sensor de acidez. Onde o revestimento dos suportes já havia sido raspado, apareciam manchas opacas.
 
 — Não vai dissolver essa porra, vai?
@@ -79,7 +78,6 @@ Luna pegou um dos trajes.
 — Lias, a gente vai até aquela abertura e volta. Se tu disser que a parede começou a se mexer, não esperamos terminar o que estivermos fazendo.
 
 Hardman ficou olhando para os indicadores. Pediu que Tessel monitorasse as duas câmeras voltadas para a reentrância enquanto ele mantinha a cápsula junto aos restos. Só tínhamos dois trajes, e alguém precisava ficar nos controles. O feniciniano nos entregou uma lanterna portátil além das que já estavam nos capacetes. Queria que registrássemos a identificação do casco e do que encontrássemos.
-***
 Nunca levei tanto tempo pra vestir um traje.
 
 O cotovelo da prótese emperrou na manga rígida. Luna precisou me ajudar a encaixar a proteção, e fiquei esperando Hardman terminar de conferir a vedação enquanto ela prendia o cabelo dentro do capacete. Os trajes de inspeção tinham um campo próprio nas articulações, independente dos sistemas da cápsula. O engenheiro conferiu a carga dos dois e conferiu os carretéis junto à escotilha e os engates dos cabos em nossos trajes.
@@ -191,7 +189,6 @@ Luna sorriu. Ainda tinha uma mancha de baba na lateral da bochecha, que tirei co
 — O velho valeu cada crédito, querido.
 
 Hardman desligou o instrumento, guardou-o no estojo e voltou aos controles. Tessel tinha começado a chamar o sujeito. A parede do compartimento voltava a se contrair.
-***
 Durante o tempo em que estivemos fora da cápsula, Tessel havia registrado outras estruturas rígidas percorrendo a passagem superior. Uma delas ficou presa por um instante numa dobra. Quando o tecido contraiu, a peça foi empurrada para cima. Já o material mole desaparecia por uma abertura mais abaixo, onde o líquido corria constantemente.
 
 — Vejam isto — pediu o feniciniano.
@@ -253,7 +250,6 @@ Peguei a mão de Luna. Tava gelada. Ainda havia uma porrada de sujeira debaixo d
 Ela virou o rosto pra mim.
 
 — Nunca mais vou reclamar do preço de uma porta, Jasmey.
-***
 
 A subida foi longa. Hardman controlou a flutuabilidade pra que não subíssemos depressa demais, e Tessel ficou tentando estabelecer contato com a sonda de comunicação. A reserva alimentava a circulação de ar, os controles essenciais e pouco mais. O engenheiro desligou até a luz sobre nossos assentos em determinados intervalos. Toda vez que ela acendia, descobria mais um lugar onde tinha deixado aquela baba. Minha roupa grudava nas costas. O cheiro havia se espalhado por toda a cabine, e o Hardman mandou guardar a comida antes que alguém resolvesse abrir uma embalagem.
 
