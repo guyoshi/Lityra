@@ -48,8 +48,6 @@ Acoplei a Prosépina. Hardman levantou-se e pegou a bolsa de ferramentas.
 
 Amanda passou por mim rindo.
 
-***
-
 Vardek morava dentro da parte dianteira de uma nave que havia sido cortada ao meio.
 
 Tivemos que andar por um corredor cheio de cabos até chegar à porta. Luna apertou um botão junto à entrada. Do outro lado, ouvimos o barulho de alguma coisa pesada sendo arrastada. A porta abriu. Vi um sujeito de ombros largos, com o cabelo branco tão curto que mal escondia as cicatrizes no couro cabeludo. Uma das mãos era de metal. Usava uma camisa sem mangas e tinha uma série de números tatuados na parte superior do braço esquerdo. Apontei pro Hardman.
@@ -200,8 +198,6 @@ Genrir apontou pra miniatura.
 
 — Vai pilotar tua nave, rapaz. Deixa a minha comigo.
 
-***
-
 Na volta, Hardman tava tão interessado nos registros que quase entrou na passagem errada. Kurt segurou-o pelo ombro.
 
 — Lias, a gente veio por aqui.
@@ -257,8 +253,6 @@ Não achei nada de útil pra dizer ao engenheiro. Kord voltou a andar, e Genrir 
 — Contar comigo, sim. Agora não vai começar com aquela merda de me dar ordem que tu fazia na Lebargan.
 
 O’reilly soltou uma risada.
-
-***
 
 Tivemos que aguardar a liberação dos registros de saída do entreposto. Nixara aproveitou o tempo pra procurar peças que servissem à cápsula. Luna foi com ela. Tessel apareceu carregando um pedaço de metal que, segundo ele, tinha feito parte de uma nave de pesquisa.
 
@@ -356,8 +350,6 @@ Ela apontou pra ele e imitou com as mãos o que o careca fazia quando afinava os
 
 Vivian fez uma careta e voltou a mexer no instrumento.
 
-***
-
 Encontrei Hardman perto da janela da Prosépina. Kurt tava sentado ao lado dele. Os dois olhavam pra uma imagem da cápsula.
 
 — Não tem jeito de reduzir esse peso? — perguntou Kurt.
@@ -417,8 +409,6 @@ Hardman voltou a olhar pro painel.
 — Quando a gente pegar a Fera, vai ser mais fácil entrar lá.
 
 Hardman ficou olhando a imagem da cápsula. Kurt sugeriu que deixassem as contas pra mais tarde, mas o engenheiro preferiu continuar. Os dois voltaram a discutir o peso do equipamento, e eu não tive mais vontade de ficar ali. Levantei-me.
-
-***
 
 Buni tava procurando O’reilly quando cheguei à cabine.
 
