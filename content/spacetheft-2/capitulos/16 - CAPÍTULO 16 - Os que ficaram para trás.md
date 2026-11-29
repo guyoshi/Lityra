@@ -506,9 +506,15 @@ Marn olhou para ele.
 
 — Não sei.
 
-Buni ficou esperando que completasse a frase. A mulher soltou uma risada.
+Buni ficou esperando que completasse a frase. A mulher abriu um registro no painel e colocou um dos comunicadores junto à tela.
 
-— Vocês apareceram nos cartazes em Velas, não foi? O sujeito de Geores reconheceu o grandão quando viu as imagens do pessoal que andava com vocês. A gente comprou a informação de um sujeito que trabalha com passageiros em Geores. Ele contou que você tinha feito uma confusão num bordel. Tinha gente lá que queria receber pela história.
+— Marn, confirma a parte do sujeito de Geores. Foi ele que conseguiu a informação do grandão.
+
+Kord reconheceu as fotografias de Badrock e Hardman nos anúncios de Velas. Havia uma imagem dos companheiros abaixo delas, ao lado de uma relação de pagamentos.
+
+— Foi por isso que falaram da Madame? — perguntou O’reilly.
+
+— O homem de Geores contou da confusão no bordel. Queria receber pela informação.
 
 Buni ficou olhando para ela.
 
@@ -518,9 +524,11 @@ Buni ficou olhando para ela.
 
 Buni abriu a boca e tornou a fechá-la. Kord conhecia aquela expressão do amigo. Buni não parecia disposto a aceitar que a história toda sobre Madame era mentira. O’reilly respirou fundo.
 
-— Vocês estavam enviando as mensagens.
+— E o intermediário que tava mandando mensagem pra gente?
 
-— Pagamos pra encaminhar as respostas. O pessoal de Geores ganha uma parte quando manda alguém pra cá.
+A mulher voltou a olhar pro registro.
+
+— Esse recebe a parte dele quando chega gente aqui. Já pode liberar o pagamento, Marn.
 
 Kord tentou se levantar. Um dos guardas o empurrou de volta.
 
