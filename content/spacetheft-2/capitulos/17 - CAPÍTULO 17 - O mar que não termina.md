@@ -42,8 +42,6 @@ Hardman consultou a Carta.
 
 Luna encaminhou o pedido. Aproximei a Prosépina da Supernova de Antares e acompanhei Kurt na entrada atmosférica.
 
-***
-
 A primeira coisa que me impressionou em Valon, depois da quantidade de água, foi a ausência de qualquer coisa que pudesse me ajudar a calcular a distância.
 
 A gente voava sobre o oceano, e o horizonte parecia não mudar nunca. Às vezes apareciam faixas de espuma que deviam ter uma extensão enorme, mas, sem uma construção ou uma árvore perto delas, não sabia dizer se tava olhando pra um pedaço de água do tamanho de uma sala ou do tamanho de uma cidade. Hardman teve de me mostrar a altura no painel quando comecei a descer demais. A porra das nuvens refletia no mar e dava a impressão de que havia outro céu debaixo da nave.
@@ -124,8 +122,6 @@ O feniciniano se aproximou. Ficou acompanhando o grupo até que desaparecesse de
 
 Era a segunda pessoa que me dava aquele conselho em dois planetas.
 
-***
-
 O plano era levar a cápsula até a região indicada nos registros, lançar duas sondas de superfície e fazer o mergulho quando Tessel encontrasse uma assinatura compatível com a do equipamento do projetista. Kurt e Nixara ficariam nas naves, acompanhando os dados recebidos pelas sondas. Grall ia ajudar no lançamento e no recolhimento da cápsula.
 
 Luna pretendia ficar na Supernova. Disse isso com a maior naturalidade enquanto o Hardman verificava os suprimentos.
@@ -183,8 +179,6 @@ A voz de Iara saiu do rádio antes que eu pudesse concordar.
 — Narel, temos formação convectiva a oeste. A última leitura tá muito diferente da anterior. Há uma janela de saída pro leste, mas recomendo que ninguém permaneça na água.
 
 Luna olhou pro painel. Hardman saiu da cápsula pra discutir a mudança das condições com Kurt. Quando voltou, explicou que ainda havia uma janela prevista para a aproximação ao ponto de lançamento, mas que não tentaríamos entrar na água se as condições piorassem antes da chegada. Se a janela fechasse, esperaríamos a tempestade passar nas naves. As duas sondas de comunicação já estavam preparadas na Supernova.
-
-***
 
 O primeiro raio apareceu quando estávamos a caminho da área de lançamento.
 
