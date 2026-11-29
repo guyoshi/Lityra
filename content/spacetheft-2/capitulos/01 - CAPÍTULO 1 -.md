@@ -48,7 +48,9 @@ Elenko engoliu o que tinha na boca e olhou para a mesa ao lado.
 
 — Poxa, Taryn. A gente veio comer. Por que você tá falando dessas coisas agora?
 
-— Porque nem todo mundo serve pra ser Dale, Taryn. Você sabe disso.
+Elenko olhou para os aprendizes.
+
+— Nem todo mundo serve pra ser Dale, Taryn. Você sabe disso.
 
 Ela encostou a garrafa na mesa.
 
@@ -263,8 +265,6 @@ Kole abriu a boca, mas Taryn continuou:
 Mavren soltou uma risada curta.
 
 — Explica isso pra um Dale.
-
-Taryn puxou uma cadeira.
 
 — É o que eu tô tentando fazer.
 
