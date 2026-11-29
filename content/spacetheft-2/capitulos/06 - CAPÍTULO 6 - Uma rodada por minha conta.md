@@ -74,7 +74,7 @@ Ele virou a cabeça na minha direção.
 
 — Se me pagarem pra arrancar teu outro braço, eu faço de graça.
 
-Kord soltou uma risada. Hardman desligou o terminal. Pediu que o Genrir se afastasse da tela e tentou localizar, entre os anúncios, o nome de quem pagaria as recompensas.
+Kord soltou uma risada. Hardman pediu que o Genrir se afastasse da tela, conferiu mais uma vez quem oferecia as recompensas e desligou o terminal.
 
 — Não precisamos ajudar essas pessoas a comparar as fotografias com os nossos rostos. Vamos sair daqui.
 
