@@ -50,8 +50,6 @@ Hardman guardou a ferramenta na bolsa e olhou pra mim antes de pegar a mão do s
 
 Fiquei vendo os dois se afastarem. Não fazia muito tempo que o Hardman ficava com uma puta cara de desespero toda vez que alguém tocava nele. Pelo jeito, o Kurt tinha descoberto como desligar aquela função do engenheiro.
 
-***
-
 Kord encontrou uma estrutura de madeira entre as pedras e conseguiu convencer o dono do estabelecimento a deixá-lo levar algumas cadeiras pra lá. A madeira tava tão quente que Genrir pulou quando se sentou.
 
 — CARALHO, MINHA BUNDA!
@@ -168,8 +166,6 @@ Ela voltou a andar. Genrir ficou perto de mim, tirando areia da perna.
 
 O sujeito nem se deu ao trabalho de responder. Foi atrás dela.
 
-***
-
 O’reilly tinha comprado um pequeno enfeite de vidro de uma senhora que vendia coisas perto da estrada. Dentro do vidro havia uma luz amarela que se movia quando a gente virava o recipiente. Ele colocou o enfeite no chão, junto à sua bolsa.
 
 — Que é isso? — perguntei.
@@ -211,8 +207,6 @@ O grandalhão se sentou perto de nós. O’reilly mostrou-lhe o enfeite. Buni fi
 — Se tiver bebida do outro lado, quero.
 
 Ela passou o braço pelo meu e me levou na direção das pedras.
-
-***
 
 Andamos até o outro lado da praia. Havia uma extensão de pedras escuras que entrava no mar. A água batia nelas e deixava uma espuma luminosa que se desfazia devagar. Luna tirou as botas e colocou os pés na água. O vento tinha soltado parte do cabelo dela, e a pequena trança se mexia junto ao rosto.
 
@@ -291,8 +285,6 @@ Ficamos ali até que uma onda bateu nas nossas pernas e quase nos derrubou de no
 — Vem, Badrock.
 
 Voltamos pra areia. Vesti a camisa, que tinha deixado junto das botas, e deitei perto dela.
-
-***
 
 Luna deitou a cabeça sobre meu peito. A música continuava tocando, e as primeiras estrelas apareciam por cima das nuvens.
 
@@ -412,8 +404,6 @@ Beijei-a. Ela correspondeu, puxando-me pela camisa, e me levou até a jaqueta es
 
 Fui.
 
-***
-
 Quando acordei, a estrela ainda não tinha aparecido. Luna tava deitada de lado, com o cabelo espalhado sobre minha camisa. A música tinha parado. O mar continuava brilhando perto das pedras. Passei a mão de leve pelo cabelo dela. Ela abriu os olhos.
 
 — Que foi, querido? Perdeu alguma coisa?
@@ -425,8 +415,6 @@ Luna sorriu e encostou a testa na minha.
 — E tu continua insuportável até quando acabei de acordar.
 
 Ela me beijou e voltou a fechar os olhos. Fiquei deitado mais um pouco. Não tava com a menor pressa de levantar.
-
-***
 
 Voltamos quando o pessoal já tava recolhendo as coisas. Nixara nos recebeu com um painel na mão.
 
