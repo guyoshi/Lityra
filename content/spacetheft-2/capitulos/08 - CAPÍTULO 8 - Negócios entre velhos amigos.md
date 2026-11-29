@@ -92,8 +92,6 @@ O’reilly soltou uma risada. Vivian bateu as mãos no ritmo da canção.
 
 Saí da cabine ouvindo o desgraçado cantar mais alto.
 
-***
-
 O leilão acontecia no interior de uma antiga estação de passageiros que tinha sido incorporada à cidade. A construção ficava apoiada entre três torres, bastante acima das avenidas que havíamos percorrido no turno anterior. Ainda tinha os painéis de embarque, mas os destinos tinham sido substituídos por símbolos de vários grupos de comerciantes.
 
 Subimos por um elevador externo. Do lado de fora, o céu tava ficando escuro e as nuvens mais baixas tinham a cor alaranjada da estrela. Dava pra ver o planeta vizinho por trás da estrutura das torres. Era enorme, amarelado, com faixas de tempestades escuras que se estendiam de uma extremidade à outra.
@@ -331,8 +329,6 @@ Levantei-me. Grall veio atrás.
 — Tu vai ficar atrás de mim o turno inteiro, Grall?
 
 — Se a conversa for boa, vou.
-
-***
 
 Havia um corredor junto ao salão, onde os convidados podiam comprar bebidas e negociar longe dos vendedores. Uma das antigas salas de espera tinha sido transformada num lugar cheio de sofás compridos e mesas baixas. A música vinha de alto-falantes embutidos nas paredes, e uma sequência de linhas azuis descia pelas colunas no ritmo das batidas.
 
@@ -622,8 +618,6 @@ Luna olhou pra mim.
 
 — Isso eu quero ver.
 
-***
-
 Enquanto voltávamos pro salão, um dos painéis começou a apresentar uma nova lista de lotes. Não havia máquinas nas imagens. Eram fotografias de gente. Parei diante do painel. Uma mulher aparecia de frente e de perfil. Ao lado de sua fotografia havia a descrição das habilidades e um prazo de disponibilidade. Abaixo, outros nomes, quase todos de trabalhadores de colônias industriais.
 
 — Que merda é essa? Tão vendendo gente? — perguntei.
@@ -677,8 +671,6 @@ Nixara olhou pro recipiente.
 Luna estendeu o recipiente.
 
 — Confere você.
-
-***
 
 Convidamos Luna e os quatro companheiros pra Prosépina. O’reilly pediu que aguardássemos perto da cabine de acesso até que ele confirmasse com Amanda a área em que poderiam receber os visitantes. Não queria que ninguém circulasse sozinho pela nave. Luna olhou em volta assim que entrou.
 
@@ -891,8 +883,6 @@ O’reilly assentiu.
 — Mas que fique bem claro, irmãos: a gente tá combinando recuperar um aparelho. Ninguém precisa voltar pra Fera por causa disso.
 
 Hardman assentiu. Olhei pros dois. Melhor guardar o resto do negócio pra outra volta.
-
-***
 
 Enquanto Nixara ainda anotava as condições, o aparelho de O’reilly vibrou sobre a mesa.
 
