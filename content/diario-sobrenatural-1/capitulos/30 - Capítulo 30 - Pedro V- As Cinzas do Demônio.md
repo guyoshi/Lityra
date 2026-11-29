@@ -60,7 +60,7 @@ O grupinho rachou na mesma hora, e a Paty, vendo as amigas entenderem que a cois
 
 — Não exatamente, quer dizer, mais ou menos. Enfim, o que houve?
 
-— Ontem eu vi essas meninas entrando no banheiro logo atrás da Priscila. Quando a Priscila saiu, depois das três, estava toda machucada, e rindo que é bom, ninguém estava. Acredito que bateram nela lá dentro.
+— Ontem à noite, no baile, eu vi essas meninas entrando no banheiro logo atrás da Priscila. Elas saíram rindo, e a Priscila só saiu bem depois, toda machucada. Acredito que bateram nela lá dentro.
 
 A voz da Letícia era tão doce que dava vontade de colocar num pote.
 
@@ -208,7 +208,7 @@ Meu sangue ferveu.
 
 — Que filhos duma… se eu encontrar esses dois, acabo com eles.
 
-— Na verdade, um deles morreu ontem. A questão é que a gente precisa destruir os Elos, e eu sei como. Quero que você me encontre na saída.
+— Na verdade, um deles morreu ontem. A questão é que a gente precisa destruir os Elos, e eu sei como. Quero que você me encontre hoje.
 
 — E vamos só eu e você, né? Você não chamou o Junior, chamou?
 
@@ -322,7 +322,7 @@ Ele começou a cavar.
 
 — Demorou — falei, tentando parecer corajoso enquanto olhava ao redor.
 
-Enquanto ele cavava, eu pensava em qual poderia ser o Elo na minha casa, a lente, o livro, qualquer coisa, e em tudo que ainda teríamos de fazer. Destruir a Entidade parece simples quando se fala. Passados uns vinte minutos, a pá bateu em algo duro. Vinicius quebrou a madeira e abriu um espaço até aparecer o caixão, depois quebrou o resto da tampa. Lá dentro dava para ver o esqueleto da Luiza, com os cabelos brancos grudados no crânio e as órbitas cheias de terra.
+Enquanto ele cavava, eu pensava em qual poderia ser o Elo na minha casa, o espelho do corredor, a caixa de fitas do meu pai, qualquer coisa, e em tudo que ainda teríamos de fazer. Destruir a Entidade parece simples quando se fala. Passados uns vinte minutos, a pá bateu em algo duro. Vinicius quebrou a madeira e abriu um espaço até aparecer o caixão, depois quebrou o resto da tampa. Lá dentro dava para ver o esqueleto da Luiza, com os cabelos brancos grudados no crânio e as órbitas cheias de terra.
 
 — É ela — murmurou Jennifer.
 
@@ -508,7 +508,7 @@ Vindo da Priscila, eu acreditava. Antes que eu respondesse, ouvimos um barulho f
 
 — Devem ser eles, vamos…
 
-— Shhh, não são eles — Kelly segurou meu braço e sussurrou. — É por isso que a gente tá escondida aqui. Quando estávamos na estrada, meus pais pararam o carro de repente. Descemos e percebemos que o Agouro não ia deixar a gente sair da cidade. Na volta, o cão começou a seguir o carro. Deve ter parado quando vocês destruíram a coleira, mas assim que chegamos em casa outra criatura veio. Achamos que era algum dos espíritos, ou demônios. Mas eu sabia que não era.
+— Shhh, não são eles — Kelly segurou meu braço e sussurrou. — É por isso que a gente tá escondida aqui. Quando estávamos na estrada, meus pais pararam o carro de repente. Descemos e percebemos que o Agouro não ia deixar a gente sair da cidade. Na volta, alguma coisa começou a seguir o carro pela estrada, e assim que chegamos em casa uma criatura veio. Achamos que era algum dos espíritos, ou demônios. Mas eu sabia que não era.
 
 — Você sabia? Como assim?
 

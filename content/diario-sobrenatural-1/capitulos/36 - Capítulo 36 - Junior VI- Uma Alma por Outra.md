@@ -210,7 +210,7 @@ Ela ergueu a cabeça, olhando pra todos nós.
 
 Pedro e eu a ajudamos a se levantar.
 
-— Onde tá jennifendo? — perguntou Pedro, já preocupado.
+— Onde tá a Jennifer? — perguntou Pedro, já preocupado.
 
 — Lá embaixo. O velho Francis apareceu com uma espingarda e atirou nela. Acertou a barriga; ela está consciente, mas sangrando. O velho foi atacado pelo Agouro e morreu.
 
@@ -224,7 +224,7 @@ Saímos do quarto. A última porta do corredor estava fechada, e Vinícius parou
 
 — A arma ainda funciona? Você botou fogo nela — disse Pedro.
 
-— Acho que sim. A chama pegou por fora, mas não sei se estragou alguma coisa por dentro. Só não podemos desperdiçar essa bala. Vou precisar de ajuda pra arrombar a porta.
+— Acho que sim. O fogo só queima o Elo, não o objeto. Com a coleira foi assim, lembra? Mas não sei se a chama estragou alguma coisa por dentro. Só não podemos desperdiçar essa bala. Vou precisar de ajuda pra arrombar a porta.
 
 — Você arrombou a outra sozinho — resmungou Pedro. — Agora precisa de ajuda?
 

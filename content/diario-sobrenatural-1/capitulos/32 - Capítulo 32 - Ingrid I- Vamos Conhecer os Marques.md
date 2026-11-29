@@ -532,7 +532,7 @@ Essa escolha teve um preço. Os homens que estavam com ele já tinham visto viol
 
 Foi ele quem começou tudo.
 
-Quando ele saiu do porão, achando que tinha apagado a história, o Meu Senhor já estava lá. Alimentou-se das almas da minha família inteira: a da minha avó, a da minha mãe, a do meu pai, a do meu irmão, a minha. Cada uma virou um pedaço de poder, um demônio dos sentidos. Nossos Elos foram criados, objetos que nos prendiam ali e nos impediam de ir embora deste mundo.
+Quando ele saiu do porão, achando que tinha apagado a história, o Meu Senhor já estava lá. Alimentou-se das almas da minha família inteira: a da minha avó, a da minha mãe, a do meu pai, a do meu irmão, a minha. Cada uma virou um pedaço de poder, um demônio dos sentidos. A minha foi a última, a que ele precisava para invocar o último deles. Nossos Elos foram criados, objetos que nos prendiam ali e nos impediam de ir embora deste mundo.
 
 E, como prometeu, o Meu Senhor me deu “liberdade”. Eu podia controlar os animais. Podia deslizar pelos pensamentos das pessoas. Podia mexer naquilo que os humanos chamam de “consciência”. Não era uma capacidade que tivesse nascido comigo. Entre os demônios dos sentidos, havia aquele que se agarrava à mente, e era por meio de mim que seu poder alcançava a cidade. Em troca, virei serva. Um fantasma acorrentado a um demônio.
 

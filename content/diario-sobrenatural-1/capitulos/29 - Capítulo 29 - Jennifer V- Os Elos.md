@@ -368,7 +368,7 @@ Ele não acrescentou mais nada. Não pediu desculpa, não tentou se explicar. O 
 
 — Não viemos aqui por causa do passado. Vamos destruir os Elos e acabar com tudo isso, os espíritos, os demônios, o Agouro. Já sabemos como.
 
-— Não — disse o velho, firme. — Se fizerem isso, eu nunca mais vou ver a minha mulher. Alex nunca mais vai ver a mãe. Anos depois que a perdi, descobri o demônio Agouro. Ele me ofereceu um pacto: um favor em troca de poder ver a Calêndula. Cumpriu, pelo menos uma vez por mês. Prometeu que, quando concluísse seus planos, não precisaríamos mais nos despedir dela.
+— Não — disse o velho, firme. — Se fizerem isso, eu nunca mais vou ver a minha mulher. Alex nunca mais vai ver a mãe. Perdi a Calêndula numa casa onde nunca devíamos ter entrado. Anos depois, descobri o demônio Agouro. Ele me ofereceu um pacto: um favor em troca de poder ver a Calêndula. Cumpriu, pelo menos uma vez por mês. Prometeu que, quando concluísse seus planos, não precisaríamos mais nos despedir dela.
 
 — E o que ele pediu em troca? — perguntou Vini.
 

@@ -24,11 +24,11 @@ Ri, daquele riso nervoso que não engana ninguém.
 
 — Ele não é meu pai.
 
-Um arrepio desceu pela minha coluna. Não foi o que ela disse, foi o jeito, simples e frio, como quem repete uma verdade óbvia. Forcei um sorriso, disse que era melhor ela sair dali porque o lugar era perigoso e me virei para ir embora.
+Estranhei o jeito, simples e frio demais para uma criança, mas deixei passar. Forcei um sorriso, disse que era melhor ela sair dali porque o lugar era perigoso e me virei para ir embora.
 
 — Ele disse que pode trazer o Enzo até você.
 
-Parei. O bairro sumiu, o cheiro de urina sumiu, o barulho da rua sumiu, e ficou só o nome dele ecoando na minha cabeça. Virei-me devagar. A menina estava de pé, mais perto, com os olhos brilhando numa luz que não vinha de lado nenhum.
+Parei. O bairro sumiu, o cheiro de urina sumiu, o barulho da rua sumiu, e ficou só o nome dele ecoando na minha cabeça. Um arrepio desceu pela minha coluna e não passou. Virei-me devagar. A menina estava de pé, mais perto, com os olhos brilhando numa luz que não vinha de lado nenhum.
 
 — De que Enzo você está falando? — minha voz falhou.
 
@@ -36,7 +36,15 @@ Parei. O bairro sumiu, o cheiro de urina sumiu, o barulho da rua sumiu, e ficou 
 
 Como ela sabia do Enzo? Alguém estava observando a minha família. Eu precisava contar à minha mãe, que era polícia e saberia o que fazer.
 
-“Não faça isso”, a voz da menina disse, e foi estranho, porque eu a ouvi primeiro dentro da cabeça e só depois pelo ouvido. Se contasse, o Senhor dela não me ajudaria. Eu não tinha dito nada em voz alta, só pensado. O frio da coluna agora estava em todos os ossos.
+— Não faça isso — disse a menina.
+
+— Não fazer o quê?
+
+— Contar pra sua mãe.
+
+Como é? Eu nem tinha dito nada em voz alta, só pensado. O frio da coluna agora estava em todos os ossos.
+
+— Se contar, o meu Senhor não vai te ajudar.
 
 Ela baixou o olhar; acompanhei o movimento. No chão estava o meu irmão bebê, com o sorriso que eu vira pela última vez antes de tudo dar errado, o sorriso que eu tentara esquecer para parar de doer. Pisquei, e ele se dissolveu como açúcar em água.
 
