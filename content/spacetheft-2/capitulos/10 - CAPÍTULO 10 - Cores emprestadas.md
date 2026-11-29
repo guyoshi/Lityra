@@ -576,9 +576,9 @@ Recolhi a bandeira emprestada. Nixara restaurou os registros originais da nave d
 
 A Prosépina se aproximou pelo lado esquerdo. Kurt confirmou que tinha uma rota livre, e as duas naves se afastaram do corredor antes de entrarem em dobra.
 
-Hardman não tava muito feliz quando fui ver nossa nova aquisição.
+Saímos da dobra longe do corredor e acoplamos as duas naves. Kurt e Tessel passaram pra Supernova de Antares pra ajudar a examinar a cápsula. Antes de voltar pra Prosépina, fui ver nossa nova aquisição. Hardman não tava muito feliz.
 
-A cápsula ocupava praticamente todo o centro do compartimento. O engenheiro estava sentado sobre uma caixa, com o painel apoiado no joelho. Vivian examinava um dos manipuladores. Tessel tinha voltado à Supernova de Antares e andava em torno do equipamento, fazendo perguntas que Hardman ainda não tinha conseguido responder.
+A cápsula ocupava praticamente todo o centro do compartimento. O engenheiro estava sentado sobre uma caixa, com o painel apoiado no joelho. Vivian examinava um dos manipuladores. Tessel andava em torno do equipamento, fazendo perguntas que Hardman ainda não tinha conseguido responder.
 
 — E aí, Hardman? Pelo menos a parte em que a gente vai sentar tá inteira?
 
