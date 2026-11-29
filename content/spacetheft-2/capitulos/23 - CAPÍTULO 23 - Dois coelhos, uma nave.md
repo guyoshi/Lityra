@@ -80,7 +80,7 @@ Rask xingou o companheiro pelo comunicador. A escolta acelerou na direção opos
 
 O sujeito do queixo de metal gritou que disparassem contra a unidade de abordagem.
 
-O homem do queixo de metal ainda tava berrando com o piloto quando a nave inteira deu um tranco.
+Rask ainda tava berrando com o piloto quando a nave inteira deu um tranco.
 
 O guarda correu pra cabine e voltou logo depois, berrando que tinham perdido parte da proteção lateral. O sujeito que estava sentado perto da entrada abriu um armário e distribuiu armas. Rask mandou que preparassem a escotilha pra impedir a abordagem.
 
@@ -352,9 +352,7 @@ Olhei praquela porra de metal. Se o Hardman quisesse, poderia entregá-la à pol
 
 — Porque tu precisa saber, Hardman.
 
-Ele guardou os óculos no lugar.
-
-Hardman ficou olhando para a chave. Não disse que tava tudo bem nem que tinha esquecido a conversa em Doldon. Pediu que guardasse a peça em outro lugar assim que tivéssemos condições de reparar o braço.
+Hardman recolocou os óculos e continuou olhando para a chave. Não disse que tava tudo bem nem que tinha esquecido a conversa em Doldon. Pediu que guardasse a peça em outro lugar assim que tivéssemos condições de reparar o braço.
 
 A nave começou a receber os sinais do farol de rota mais próximo. Guardei a peça, e Hardman voltou ao assento auxiliar. A trajetória que havíamos escolhido passava perto de uma região de trânsito de carga. Reduzi a dobra antes de chegarmos ao cruzamento.
 
