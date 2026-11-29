@@ -108,8 +108,6 @@ Genrir abriu a boca pra falar alguma coisa. Antes que tivesse a oportunidade de 
 
 — Você fica no assento do piloto, querido. Deixa alguém que não esteja estampado nas paredes fazer a inspeção.
 
-***
-
 A nave de Luna se chamava Supernova de Antares.
 
 Era um cargueiro de dimensões bastante modestas, embora fosse maior que a Prosépina. Tinha um casco central comprido, de cor cinza, e duas estruturas laterais que serviam de suporte a compartimentos de carga. A frente era pintada de branco. Perto da cabine, alguém tinha pintado uma estrela avermelhada se desfazendo numa explosão de riscos brancos e violetas.
@@ -153,8 +151,6 @@ Genrir se aproximou de mim.
 Amanda empurrou uma caixa na direção de Genrir.
 
 — Vai trabalhar.
-
-***
 
 Deixamos Velas em duas naves. A Supernova de Antares faria a inspeção. A Prosépina aguardaria fora do corredor de trânsito, com Kurt no comando e Tessel acompanhando os sensores. Kord não tinha gostado muito de ficar longe de Vivian, mas a ruiva fez questão de participar da equipe que verificaria o equipamento. Hardman precisava de alguém que conhecesse suas ferramentas e pudesse ajudá-lo quando chegasse à cápsula. Amanda distribuiu os comunicadores.
 
@@ -209,8 +205,6 @@ Sentei-me no assento.
 — Essa nave tem suspensão também?
 
 Ela me mostrou o dedo do meio.
-
-***
 
 Saímos da dobra a uma distância segura da rota de espera. A Prosépina apareceu nos sensores depois de alguns ectons. Kurt transmitiu uma confirmação pelo comunicador de curto alcance e tomou posição.
 
@@ -282,8 +276,6 @@ O mecanismo de acoplamento fechou-se, e Amanda apareceu na cabine assim que o pa
 
 — Vamos.
 
-***
-
 O homem que nos recebeu chamava-se Iven Sar. Tinha uma barba curta, os cabelos presos num rabo pequeno e um olho esquerdo de cor dourada. O outro era castanho. Usava uma roupa verde com diversos bolsos e carregava um painel no qual constavam as informações da carga. Olhou pra Amanda, Nixara, Hardman e Vivian.
 
 — São todos da inspeção?
@@ -353,8 +345,6 @@ A voz da comandante do transporte entrou no canal.
 Luna olhou pra mim.
 
 — Agora vai.
-
-***
 
 A voz de Amanda chegou primeiro.
 
@@ -447,8 +437,6 @@ Genrir começou a rir.
 — Tem que pedir licença pra tirar a roupa!
 
 O animal soltou a manga e avançou na direção dele. Genrir parou de rir. Correu.
-
-***
 
 Em poucos ectons, tinha gente dos dois lados da porta atirando e um bicho correndo entre as caixas. Iven tentava alcançar uma das jaulas. Amanda pediu que O’reilly o ajudasse a sair da linha de tiro. A criatura parou diante de Buni. O grandalhão ergueu as mãos.
 
@@ -556,8 +544,6 @@ Grall e Kord puxaram o suporte com toda a força. Genrir tentou ajudar e quase p
 
 A peça soltou. Buni empurrou a plataforma e a cápsula finalmente atravessou a abertura.
 
-***
-
 De volta à Supernova de Antares, Hardman e Vivian começaram a fixar a cápsula nos pontos de carga. Nixara levou o painel de inspeção à cabine. Grall ajudou Kord a recolher a conexão externa. Genrir veio atrás dos outros e começou a contar o pessoal. Amanda o interrompeu quando viu O’reilly chegando com Iven, que tava com um corte na testa.
 
 — Tem certeza de que não quer que a Vivian veja isso, meu amigo? — perguntou O’reilly.
@@ -589,8 +575,6 @@ Recolhi a bandeira emprestada. Nixara restaurou os registros originais da nave d
 — Vamos sair daqui — disse Luna.
 
 A Prosépina se aproximou pelo lado esquerdo. Kurt confirmou que tinha uma rota livre, e as duas naves se afastaram do corredor antes de entrarem em dobra.
-
-***
 
 Hardman não tava muito feliz quando fui ver nossa nova aquisição.
 
@@ -629,8 +613,6 @@ Kurt examinou a peça.
 Tessel virou a cabeça na direção do engenheiro, que nem precisou ouvir a pergunta. Fez sinal de que podia ficar com a peça.
 
 O feniciniano colocou a peça na bolsa com um cuidado extraordinário.
-
-***
 
 Genrir tava sentado perto da entrada do alojamento, tentando fazer Grall repetir a parte da canção que inventara durante a preparação.
 
