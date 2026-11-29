@@ -1,6 +1,6 @@
 Hardman retirou a proteção do meu braço e colocou-a sobre a mesa.
 
-Hardman pediu que mexesse os dedos e depois tentasse dobrar o cotovelo. Mal comecei a fazer força e o engenheiro segurou meu braço.
+Pediu que mexesse os dedos e depois tentasse dobrar o cotovelo. Mal comecei a fazer força e o engenheiro segurou meu braço.
 
 — Não force, Jasmey. Deixe-me ver o que aconteceu aqui.
 
@@ -198,7 +198,7 @@ O’reilly olhou pro registro e depois pra mim.
 
 — Foi.
 
-Buni ainda tava com a mão aberta, no lugar onde antes segurava meu ombro. Não falou nada. Buni olhou pra mensagem de novo.
+Buni ainda tava com a mão aberta, no lugar onde antes segurava meu ombro. Não falou nada. Olhou pra mensagem de novo.
 
 — Mas ela perguntou por mim.
 
