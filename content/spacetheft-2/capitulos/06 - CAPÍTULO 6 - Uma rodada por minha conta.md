@@ -82,8 +82,6 @@ Olhei em volta. Havia gente parada diante dos outros anúncios, veículos de car
 
 — Vamos.
 
-***
-
 Velas era uma desgraça de lugar pra procurar alguém que não quisesse ser encontrado. Gostei da cidade assim que saímos do porto.
 
 Prédios de metal colorido se estendiam dos dois lados de uma avenida suspensa. As lojas projetavam hologramas enormes sobre as vias, e algumas fachadas tinham tantos painéis luminosos que mal dava pra saber onde terminava uma construção e começava a outra. Veículos gravitacionais circulavam por diferentes alturas. De um estabelecimento acima de nós vinha uma música com um grave maravilhoso.
@@ -308,8 +306,6 @@ Peguei a garrafa de rum que ainda estava sobre uma das mesas. Hardman apareceu n
 
 Corri.
 
-***
-
 O proprietário nos alcançou no corredor de serviço. Trazia o atendente atrás dele e uma expressão que me lembrou a do dono do hotel.
 
 — Vocês não vão sair daqui sem pagar!
@@ -426,8 +422,6 @@ Hardman autorizou o pagamento depois que o proprietário confirmou o valor. Fiqu
 
 Olhei pra garrafa. O atendente arrancou-a da minha mão. Tive vontade de dizer que ainda não tinha tomado nem a metade daquela porra. Mas o Buni tava do outro lado, tentando ajudar Vivian a se levantar, e o proprietário já tava chamando o funcionário que cuidava das despesas.
 
-***
-
 Voltamos ao porto por uma via diferente. Kord queria que Vivian descansasse na Prosépina. Ela recusou a primeira vez, mas acabou aceitando quando Hardman explicou que a recuperação consumia recursos do próprio organismo. Buni ofereceu-se pra acompanhá-la e preparar alguma coisa pra comer.
 
 — Sem feijão — disse Genrir.
@@ -523,8 +517,6 @@ Amanda mostrou o painel.
 — Menos do que eu queria ter.
 
 Continuei andando enquanto os dois discutiam.
-
-***
 
 Um sujeito de roupa escura, sem marcas, veio na minha direção. Tinha o rosto parcialmente coberto por uma proteção rígida. Andava no meio do corredor, desviando das pessoas sem olhar pra nenhuma delas. Parei e o sujeito fez o mesmo.
 
