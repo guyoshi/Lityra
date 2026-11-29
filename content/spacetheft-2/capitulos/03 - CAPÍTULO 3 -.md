@@ -20,7 +20,7 @@ Buni pegou a tigela e se levantou.
 
 — Eu posso comer no meu quarto.
 
-— Pode comer onde quiser, irmão — falou Kord. — Só não fica depois.
+— Buni, tu pode comer até no meu quarto. Agora, pelo amor do Cosmos, depois de comer vai ficar um pouco lá perto dos motores.
 
 Hardman ergueu a cabeça do painel que tinha colocado sobre a mesa.
 
@@ -34,29 +34,17 @@ Genrir olhou pra ele.
 
 O engenheiro voltou às contas. Buni olhou pra nós sem entender a risada e acabou sentando de novo, bem longe do Kord.
 
-Saímos do planeta na volta seguinte à visita do representante do Mestre. Tinha deixado os carros na concessionária, vendido um deles por menos da metade do que paguei e recebido uma promessa de venda dos outros dois. O vendedor ainda tentou me convencer a comprar um veículo próprio para passageiros com enjoo.
-
-Mandei entregar o catálogo ao Buni.
+Saímos do planeta na volta seguinte à visita do representante do Mestre. Tinha deixado os carros na concessionária, vendido um deles por menos da metade do que paguei e recebido uma promessa de venda dos outros dois. O vendedor ainda tentou me convencer a comprar um veículo próprio para passageiros com enjoo. Mandei entregar o catálogo ao Buni.
 
 Agora estávamos a bordo da Princesa do Inverno, com a Prosépina acoplada ao seu módulo de transporte. Hardman tinha conferido as duas naves antes da partida. O casco reparado da Prosépina estava em condições de voo, mas preferimos viajar juntos para economizar combustível.
 
 Kord limpou a boca e apontou pra projeção que o engenheiro examinava.
 
-— E aí, quanto sobrou?
+— E aí, Hardman, quanto sobrou daquele gerbe? Porque se ainda tiver bastante, não sei por que o Badrock não paga logo o desgraçado.
 
-— Do gerbe? Praticamente toda a carga continua conosco. Vendemos uma fração pequena.
+— Vendemos uma fração pequena. Praticamente toda a carga continua conosco. Eu também gostaria de saber a resposta à sua pergunta, Kord.
 
-— Então por que o Badrock não paga logo o desgraçado?
-
-— Ótima pergunta — disse Hardman.
-
-Pus os pés na cadeira vazia.
-
-— Tô pensando.
-
-— No quê?
-
-— Na nossa rota.
+Pus os pés na cadeira vazia. Tava pensando na rota, porra. Não era só pegar a nave e sair voando em direção ao Mestre.
 
 Amanda puxou a cadeira que eu tava usando de apoio. Meus pés caíram.
 
@@ -68,27 +56,15 @@ Amanda puxou a cadeira que eu tava usando de apoio. Meus pés caíram.
 
 Hardman me mostrou a rota.
 
-— Se não fizermos desvios, temos tempo suficiente para chegar.
+— Se não fizermos desvios, temos tempo suficiente para chegar. E antes que sugira outra vez aquela parada em Lalacosto...
 
-— E quem falou em desviar?
+— Dizem que fazem umas lutas boas por lá, Hardman.
 
 Genrir levantou o dedo.
 
-— Você. Queria parar em Lalacosto.
+— Se for daquelas em que a gente pode apostar, eu vou contigo.
 
-— Era uma possibilidade.
-
-— Pra quê? — perguntou Kord.
-
-— Dizem que fazem umas lutas boas por lá.
-
-Hardman deixou a cabeça pender pra trás.
-
-— Não.
-
-— Merda, Hardman. Você nem sabe que tipo de luta é.
-
-— E faço questão de continuar sem saber.
+— Senhores, estamos tentando chegar a Sumatram — disse Hardman. — Não tenho interesse algum em saber que espécie de luta promovem em Lalacosto.
 
 O’reilly puxou a projeção pra perto.
 
@@ -108,47 +84,29 @@ Hardman fechou o painel.
 
 Buni voltou a encher a tigela.
 
-— Em Sumatram será que tem notícia da Madame?
+— Em Sumatram será que tem notícia da Madame? Talvez tenha alguém que veio de Geores, né?
 
-Kord olhou pro grandalhão.
+— Quando a gente chegar, eu vou contigo perguntar por ela, Buni — disse Kord.
 
-— Talvez.
-
-— A gente pode ir lá?
-
-— Se for preciso, eu vou contigo.
-
-Buni sorriu. O’reilly também ofereceu ajuda.
+Buni sorriu, e O’reilly se ofereceu pra ir junto.
 
 Amanda olhou pro lugar onde Hardman tinha projetado o mapa.
 
-— E depois de Sumatram?
-
-— A gente vê.
-
-— Você sabe do que eu tô falando.
+— E depois de Sumatram, Jasmey? A gente vai fazer o quê com o resto do dinheiro? Você sabe do que eu tô falando.
 
 Sabia. Olhei pro Hardman, depois pros outros.
 
 — Antes de procurar a Lebargan, precisamos de uma nave que consiga enfrentar aquela coisa.
 
-— Finalmente — disse Amanda.
-
 Genrir empurrou o prato vazio.
 
-— Compra uma.
-
-— É o que pretendo fazer.
+— Compra uma antes que o Hardman descubra quanto mais a gente deve a alguém.
 
 Kord soltou uma risada.
 
-— Quero ver onde você vai encontrar uma igual àquela merda.
+— Quero ver onde tu vai encontrar uma igual à Lebargan. Não é um dos teus carrinhos, Badrock.
 
-— Com dinheiro?
-
-— Não tô falando de comprar mais um dos teus carrinhos, Badrock.
-
-— Eu sei, porra.
+— Eu sei, porra. Mas com a quantidade de dinheiro que temos, alguém vai querer vender alguma coisa que preste.
 
 Hardman juntou os recipientes da refeição.
 
@@ -160,37 +118,23 @@ Amanda se levantou.
 
 — Quando encontrar uma nave, me chama.
 
-Ela foi pra cabine. Vivian recolheu a tigela de Kord e apontou pros pés dele, que estavam sobre a cadeira, antes de seguir com os pratos.
-
-Kord esperou que ela se afastasse.
+Ela foi pra cabine. Vivian recolheu a tigela de Kord e apontou pros pés dele, que estavam sobre a cadeira, antes de seguir com os pratos. Kord esperou que ela se afastasse.
 
 — Desde quando você manda em mim?
 
-Vivian virou-se, apontou pra cadeira e arqueou as sobrancelhas.
-
-Ele tirou os pés.
-
-Genrir começou a rir.
+Vivian virou-se, apontou pra cadeira e arqueou as sobrancelhas. Ele tirou os pés. Genrir começou a rir.
 
 ***
 
-Eu tava na cabine de comando quando o receptor de comunicações emitiu um sinal estranho.
+Eu tava na cabine de comando quando o receptor de comunicações emitiu um sinal estranho. Não reconheci o aviso. O receptor soltou três notas curtas, fez uma pausa e repetiu as mesmas três notas. Amanda se aproximou do painel auxiliar.
 
-Não reconheci o aviso. O receptor soltou três notas curtas, fez uma pausa e repetiu as mesmas três notas.
-
-Amanda se aproximou do painel auxiliar.
-
-— Pedido de socorro.
-
-— De onde?
+— Parece um pedido de socorro. Deixa eu ver de onde veio.
 
 Ela ampliou o mapa. A mensagem vinha de um relé comercial que operava na parte externa de um sistema pouco adiante da nossa rota. O registro indicava uma embarcação danificada e incluía a posição em que a transmissão fora originada.
 
 — Tem imagem — disse ela.
 
-O visor abriu uma gravação.
-
-Um homem apareceu sentado no chão, dentro de um compartimento escuro. Tinha o rosto comprido, uma faixa de sangue seca na testa e uma máscara de respiração pendurada de um lado da cabeça. Atrás dele, alguma coisa piscava a intervalos irregulares.
+O visor abriu uma gravação. Um homem apareceu sentado no chão, dentro de um compartimento escuro. Tinha o rosto comprido, uma faixa de sangue seca na testa e uma máscara de respiração pendurada de um lado da cabeça. Atrás dele, alguma coisa piscava a intervalos irregulares.
 
 — Se alguém receber isto, não se aproxime pela entrada principal. O compartimento de carga está aberto pro espaço. Estou na seção de passageiros, junto às cabines de emergência. Ainda tenho ar. Por favor.
 
@@ -226,9 +170,7 @@ Hardman abriu a Carta Estelar e consultou as informações do sistema. Não havi
 
 — Vamos lá.
 
-Ajustei a rota.
-
-Hardman me encarou.
+Ajustei a rota. Hardman me encarou.
 
 — Sem entrar na embarcação antes de analisarmos o casco e sem levar ninguém que precise de tratamento para uma seção que não possa ser isolada.
 
@@ -240,11 +182,9 @@ Amanda abriu a comunicação interna.
 
 Ouvi a voz de Genrir sair do alto-falante.
 
-— Tem briga?
+— Se tiver briga, me espera pra sair, hein? — berrou Genrir.
 
-— Não sei.
-
-— Então prepara o meu também!
+— Genrir, a gente vai buscar um ferido. Pega teu traje — respondeu Amanda.
 
 Desacelerei a dobra antes de entrar na região de detritos indicada no mapa. A luz azul diminuiu junto ao vidro, os instrumentos recuperaram as leituras locais e a estrela apareceu à nossa direita. Era pequena e distante. Um planeta gigantesco, cercado por faixas de poeira e gelo, ocupava boa parte da imagem ampliada.
 
@@ -254,17 +194,15 @@ Encontrei a embarcação quando Amanda aumentou a sensibilidade do radar.
 
 — Ali.
 
-De longe, a nave até parecia inteira. Só quando nos aproximamos vi o rombo que tinham aberto no costado. Havia placas de metal separadas do casco, contêineres girando lentamente e uma estrutura que parecia ter sido arrancada de uma das docas. As luzes de emergência ainda funcionavam em algumas janelas.
-
-Reduzi o impulso.
+De longe, a nave até parecia inteira. Só quando nos aproximamos vi o rombo que tinham aberto no costado. Havia placas de metal separadas do casco, contêineres girando lentamente e uma estrutura que parecia ter sido arrancada de uma das docas. As luzes de emergência ainda funcionavam em algumas janelas. Reduzi o impulso.
 
 — Vamos ver se o sujeito ainda tá lá.
 
 Amanda apontou pra outra leitura.
 
-— Tem corpos.
+— Jasmey, olha ali. Perto daquela placa.
 
-Olhei na direção indicada. Um deles passou girando diante da janela, com o traje aberto junto ao ombro. Não consegui distinguir o rosto.
+Um corpo passou girando diante da janela, com o traje aberto junto ao ombro. Não consegui distinguir o rosto. Na Lebargan, quando alguém morria no espaço, o bracelete pelo menos servia pra gente saber onde procurar. Não via nenhuma nave procurando aquele sujeito.
 
 Genrir entrou na cabine ajustando o capacete.
 
@@ -274,9 +212,7 @@ Hardman verificou as fontes de energia.
 
 — Ainda há pressão em parte da seção de passageiros. O restante está exposto ao vácuo. Não vamos acoplar nossas naves a um casco nessa condição.
 
-— A gente vai de traje.
-
-— Exatamente.
+— Tá bom. A gente vai de traje. Conheço uma entrada dessas, deve ter uma câmara de emergência em algum lugar.
 
 Kord chegou atrás dele. Quando viu a embarcação, ficou parado no meio da entrada.
 
@@ -330,7 +266,7 @@ O idiota recolheu a mão no último instante.
 
 — Eu vi!
 
-— Viu porra nenhuma!
+— Viu depois que eu mandei tirar, porra!
 
 Aproximei-me da lateral da nave e agarrei uma barra de sustentação. A entrada principal realmente estava destruída. Uma das portas tinha sido arrancada das dobradiças, e os compartimentos atrás dela estavam cheios de objetos flutuando.
 
@@ -338,17 +274,13 @@ Amanda indicou o acesso alternativo.
 
 — Mais acima. Próximo às cabines. O registro da mensagem mostra uma abertura de emergência nessa seção.
 
-Acionamos os propulsores dos trajes.
-
-Passei por uma janela rachada, alcancei a passagem e encontrei a alavanca de abertura. O indicador ainda tinha energia.
+Acionamos os propulsores dos trajes. Passei por uma janela rachada, alcancei a passagem e encontrei a alavanca de abertura. O indicador ainda tinha energia.
 
 — Tem pressão do outro lado — avisou Hardman.
 
 Usamos a pequena câmara de emergência. Quando a porta interna abriu, acendemos as luzes dos capacetes.
 
-O corredor tava uma merda.
-
-Uma cadeira permanecia encostada no teto, presa por um dos pés a um pedaço de revestimento. Roupas, bolsas e pedaços de embalagem tinham se acumulado perto das entradas de ventilação. A gravidade artificial não funcionava direito. A cada trecho, precisávamos nos segurar nas paredes pra não continuar seguindo depois de parar de impulsionar o corpo.
+O corredor tava uma merda. Uma cadeira permanecia encostada no teto, presa por um dos pés a um pedaço de revestimento. Roupas, bolsas e pedaços de embalagem tinham se acumulado perto das entradas de ventilação. A gravidade artificial não funcionava direito. A cada trecho, precisávamos nos segurar nas paredes pra não continuar seguindo depois de parar de impulsionar o corpo.
 
 Genrir encontrou uma bota flutuando.
 
@@ -360,9 +292,7 @@ Genrir encontrou uma bota flutuando.
 
 Kord mandou a gente calar a boca.
 
-Passamos por uma cabine cujo interior tinha sido revirado. Havia marcas de disparos no batente da porta. No chão, encontrei um comunicador quebrado e um conjunto de pulseiras infantis.
-
-A seguinte estava vazia.
+Passamos por uma cabine cujo interior tinha sido revirado. Havia marcas de disparos no batente da porta. No chão, encontrei um comunicador quebrado e um conjunto de pulseiras infantis. A seguinte estava vazia.
 
 — Senhor, consegue me ouvir? — O’reilly tentava alcançar o sobrevivente pelo canal local. — Estamos na seção de passageiros.
 
@@ -374,9 +304,7 @@ O sinal entrou com interferência, mas deu pra ouvir uma voz bem baixa.
 
 — Atrás... da divisória. A porta pequena.
 
-Kord chegou antes de mim. Indicou uma cabine no fim do corredor, perto de um compartimento com a marca de emergência.
-
-Bati duas vezes na porta.
+Kord chegou antes de mim. Indicou uma cabine no fim do corredor, perto de um compartimento com a marca de emergência. Bati duas vezes na porta.
 
 — A gente veio te buscar.
 
@@ -384,13 +312,11 @@ Bati duas vezes na porta.
 
 — Jasmey Badrock.
 
-Não houve resposta.
+O sujeito ficou quieto. Na Lebargan, eu tava acostumado a ouvir uma porrada de gente gritar meu nome. Aparentemente, a notícia ainda não tinha chegado àquele pedaço de nave.
 
-— Não ajudou em nada — disse Genrir.
+— Diz de onde a gente veio, imbecil — resmungou Genrir.
 
-A voz voltou.
-
-— Não são eles?
+— Não são eles? — perguntou o homem.
 
 — Não, senhor — respondeu O’reilly. — Recebemos seu pedido de socorro.
 
@@ -398,9 +324,7 @@ A porta abriu alguns centímetros. O homem que vimos na gravação apareceu atr�
 
 — Apaga isso. Por favor.
 
-Reduzi a intensidade da minha luz.
-
-Kord segurou a porta enquanto Genrir entrava.
+Reduzi a intensidade da minha luz. Kord segurou a porta enquanto Genrir entrava.
 
 — Tem mais alguém vivo? — perguntei.
 
@@ -410,15 +334,9 @@ O homem negou.
 
 Ele não terminou.
 
-Cheguei mais perto pra examinar a faixa na perna dele. Hardman pediu que verificássemos a respiração e os sinais vitais antes de mover o homem. O traje que trazia estava danificado junto à cintura, mas havia uma roupa de emergência no armário da cabine.
+Cheguei mais perto pra examinar a faixa na perna dele. Hardman pediu que verificássemos a respiração e os sinais vitais antes de mover o homem. O traje que trazia estava danificado junto à cintura, mas havia uma roupa de emergência no armário da cabine. Genrir pegou a roupa.
 
-Genrir pegou a roupa.
-
-— Consegue vestir?
-
-— Não sei.
-
-— Então vamos descobrir.
+— Vamos botar essa porra em você. Consegue levantar um pouquinho? — Genrir abriu o traje e fez sinal pra Kord ajudá-lo.
 
 O sujeito tentou se apoiar em mim e soltou um gemido. Kord ajudou a erguê-lo.
 
@@ -472,9 +390,7 @@ Ele ficou quieto.
 
 — Amigo — insistiu O’reilly. — Precisamos saber se os responsáveis ainda estão perto.
 
-O homem abriu outro registro do cronógrafo.
-
-A gravação estava cheia de interferência. Uma voz dava ordens, alguém chorava e a imagem se movia depressa demais. Por um instante, enxerguei uma parte enorme de uma embarcação do lado de fora da janela, seguida de um holograma que se estendia sobre o casco.
+O homem abriu outro registro do cronógrafo. A gravação estava cheia de interferência. Uma voz dava ordens, alguém chorava e a imagem se movia depressa demais. Por um instante, enxerguei uma parte enorme de uma embarcação do lado de fora da janela, seguida de um holograma que se estendia sobre o casco.
 
 Kord agarrou o meu braço.
 
@@ -482,13 +398,7 @@ Kord agarrou o meu braço.
 
 O sujeito obedeceu.
 
-— A Fera — disse Kord.
-
-Genrir virou-se pra ele.
-
-— Que fera?
-
-— A Fera Sideral, porra.
+— A Fera Sideral. Puta que pariu, eu conheço aquela doca — disse Kord, sem tirar os olhos do aparelho.
 
 Meu estômago embrulhou. Mesmo com parte do casco encoberta pelo brilho das armas, reconheci as torres, as velas e aquelas docas onde cabia uma quantidade absurda de subnaves.
 
@@ -500,11 +410,7 @@ O homem consultou o relógio.
 
 Kord empurrou a unidade de respiração pra perto dele.
 
-— Vamos embora.
-
-— Calma, Kord.
-
-— Não, Badrock. Vamos embora agora.
+— Vamos embora. Badrock, se aquela porra de nave tiver aqui perto, não vai sobrar ninguém pra vir buscar a gente.
 
 O’reilly não discordou.
 
@@ -520,7 +426,7 @@ O homem segurou o cronógrafo contra o próprio peito.
 
 — Meu nome.
 
-— Certo, Sargas. Segura no Kord.
+— Certo, Sargas. O careca é o Kord, segura nele.
 
 Quando abrimos a porta da cabine, parte do corredor já tava sem energia. Hardman avisou que a pressão diminuía naquela seção. Conferimos a vedação dos visores e seguimos pelas luzes dos nossos trajes.
 
@@ -534,11 +440,7 @@ O homem continuou olhando pras portas das cabines.
 
 Kord segurou o ombro dele.
 
-— Eu sei.
-
-— Se a gente tentasse voltar, eles...
-
-— Eu sei, irmão. Vamos sair daqui.
+— Eu sei o que fazem com a gente, Sargas. Não precisa me contar. Segura aqui, vamos sair dessa merda.
 
 O compartimento de emergência ficava a poucos metros quando o casco sofreu uma vibração. Uma placa se desprendeu perto da entrada. Genrir empurrou Sargas pro lado e recebeu a placa no ombro. Bateu contra a parede e soltou um palavrão.
 
@@ -556,13 +458,9 @@ Agarrei a alavanca com o braço de metal e consegui movê-la um pouco. Genrir ag
 
 — Mais um pouco!
 
-O indicador acendeu. A porta abriu aos poucos.
+O indicador acendeu. A porta abriu aos poucos. Passamos Sargas primeiro.
 
-Passamos Sargas primeiro.
-
-Buni aguardava na câmara de acesso da Princesa com uma linha de segurança preparada. Amanda aproximou a nave o suficiente pra facilitar a travessia, sem tocar o casco danificado. Kord levou o sobrevivente até a abertura externa, e Buni o recebeu.
-
-Genrir saiu atrás deles.
+Buni aguardava na câmara de acesso da Princesa com uma linha de segurança preparada. Amanda aproximou a nave o suficiente pra facilitar a travessia, sem tocar o casco danificado. Kord levou o sobrevivente até a abertura externa, e Buni o recebeu. Genrir saiu atrás deles.
 
 Eu ainda tava agarrado à borda da entrada quando vi uma caixa de carga passar girando perto de mim.
 
@@ -600,45 +498,43 @@ Sargas bebeu devagar. Depois tirou o cronógrafo do peito e abriu o registro. Pe
 
 — Vamos preservar tudo — respondeu o engenheiro.
 
-Ele copiou os arquivos e verificou se estavam legíveis. O homem observou o procedimento até o fim.
-
-Então estendeu o cronógrafo pra mim.
+Ele copiou os arquivos e verificou se estavam legíveis. O homem observou o procedimento até o fim. Então estendeu o cronógrafo pra mim.
 
 — Fica com ele.
 
 Olhei pro sujeito.
 
-— Quê?
+— Pra mim?
 
 — Você veio me buscar. Eu não tenho nada pra pagar.
 
-— Não te cobrei nada.
+— Não te cobrei nada, Sargas. Nem sabia que tinha essa porra de aparelho contigo.
 
 Ele insistiu.
 
-— Sei disso. Mas não quero voltar a navegar tão cedo. E meu pai provavelmente me daria um soco se soubesse que saí daquele lugar graças a isto e deixei o aparelho guardado numa gaveta.
+— Eu sei. Não quero voltar a navegar tão cedo. E meu pai provavelmente me daria um soco se soubesse que saí daquele lugar graças a isto e deixei o aparelho guardado numa gaveta.
 
 Hardman olhou pra mim, mas eu tava de olho no cronógrafo. Era um troço bonito. Tinha uma tampa com riscos fundos, um desenho de estrela gravado no metal e os dois anéis que se ajustavam quando o homem alterava a posição do mapa.
 
-— Tem certeza?
+— Se mudar de ideia, fala logo, que eu gostei pra caralho desse troço.
 
-— Tenho. Só não perde os registros.
+Sargas riu baixinho.
 
-— Não vou perder.
+— Só não perde os registros, Badrock. Por favor.
+
+— Pode deixar.
 
 Entreguei o aparelho ao Hardman pra que conferisse a alimentação e fizesse uma segunda cópia das gravações.
 
 — Guarda aí, professor. Depois me ensina a mexer nessa coisa.
 
-Genrir apareceu na entrada com o ombro ainda marcado pelo impacto da placa.
-
-Hardman indicou a cadeira vazia.
+Genrir apareceu na entrada com o ombro ainda marcado pelo impacto da placa. Hardman indicou a cadeira vazia.
 
 — Deixe-me ver isso.
 
-— Não foi nada.
+— Não foi nada, baixinho. Foi só uma placa que bateu.
 
-— Então não deveria doer quando levanta o braço.
+— Pois levante o braço, Genrir. Devagar, por favor.
 
 Genrir tentou erguer o braço. Fez uma careta.
 
@@ -652,11 +548,7 @@ Kord apontou pra cadeira ao lado.
 
 — Ganha um lugar pra sentar e ficar calado.
 
-O’reilly riu.
-
-Foi quando o aviso de proximidade soou.
-
-Hardman levantou a cabeça.
+O’reilly riu. Foi quando o aviso de proximidade soou. Hardman levantou a cabeça.
 
 — Amanda?
 
@@ -664,15 +556,11 @@ A voz dela veio pelo comunicador interno.
 
 — Jasmey, vem pro comando.
 
-Corri.
-
-Amanda tinha ampliado o setor externo do sistema no radar. Uma assinatura de saída de dobra acabara de aparecer, acompanhada de várias outras menores. A leitura principal aumentava a cada atualização.
+Corri. Amanda tinha ampliado o setor externo do sistema no radar. Uma assinatura de saída de dobra acabara de aparecer, acompanhada de várias outras menores. A leitura principal aumentava a cada atualização.
 
 — Olha o tamanho disso — disse ela.
 
-Apertei os controles e preparei a Princesa pra se afastar do destroço.
-
-Kord chegou à cabine e viu a imagem.
+Apertei os controles e preparei a Princesa pra se afastar do destroço. Kord chegou à cabine e viu a imagem.
 
 — Não.
 
