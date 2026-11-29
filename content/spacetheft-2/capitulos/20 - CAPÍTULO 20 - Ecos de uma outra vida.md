@@ -212,7 +212,7 @@ Amanda aproximou-se da tela. O pessoal abandonava os postos enquanto Vek se afas
 
 — Tu pegou isso antes de Belzetar cair?
 
-— Tive sorte. A parte em que eu tava cedeu logo depois que saí.
+— Tive sorte de chegar lá antes do impacto.
 
 A gravação terminou. Amanda tocou a identificação da enfermaria, e Vek abriu o arquivo correspondente. A imagem era de qualidade pior. Mostrava uma mulher deitada dentro da câmara de cura e dois médicos discutindo com um homem que Amanda identificou pela roupa.
 
@@ -438,9 +438,9 @@ Amanda parou na entrada. Nastácia atravessou o quarto para pegar a pequena emba
 
 Ela o segurou sem pensar. Tinha uma parte áspera junto à extremidade. Passou o polegar sobre aquela região. Havia pequenas marcas, feitas provavelmente por alguém que insistira em encaixar a peça do lado errado.
 
-O polegar de Amanda encontrou uma pequena ranhura atrás da peça. Sem pensar, pressionou-a e a embarcação se abriu. Ficou olhando para o brinquedo. Não lembrava de ter aprendido a fazer aquilo.
+O polegar de Amanda encontrou uma pequena ranhura atrás da peça. Sem pensar, pressionou-a e uma das peças laterais se soltou. Ficou olhando para o brinquedo. Não lembrava de ter aprendido a fazer aquilo.
 
-— Onde conseguiu isso?
+— O que é isso?
 
 Nastácia permaneceu perto da janela.
 
