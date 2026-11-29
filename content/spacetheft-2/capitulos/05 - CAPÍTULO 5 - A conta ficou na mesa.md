@@ -10,7 +10,7 @@ O sujeito tava deitado de bruços a pouco mais de um braço de distância de mim
 
 Amanda soltou uma risada. Eu teria dado um soco nele se não estivesse ocupado tentando levantar a cabeça.
 
-Aquelas celas eram umas porcarias. As paredes transparentes permitiam que víssemos os prisioneiros do outro lado do corredor, mas a gravidade lá dentro era tão forte que mal conseguíamos nos arrastar. Meu braço de metal pesava uma barbaridade. Eu tinha conseguido apoiar o queixo sobre ela antes de o campo aumentar. Agora não sabia como tirá-la dali.
+Aquelas celas eram umas porcarias. As paredes transparentes permitiam que víssemos os prisioneiros do outro lado do corredor, mas a gravidade lá dentro era tão forte que mal conseguíamos nos arrastar. Meu braço de metal pesava uma barbaridade. Eu tinha conseguido apoiar o queixo no antebraço antes de o campo aumentar. Agora não sabia como tirá-lo dali.
 
 Hardman estava sentado junto à parede, com as pernas esticadas e os braços sobre os joelhos.
 
@@ -368,7 +368,7 @@ Hardman percebeu o que ela tinha feito.
 
 Genrir segurou a porta da nossa cela antes que fechasse. Amanda puxou o guarda pra dentro quando ele tentou afastar Genrir.
 
-A garota derrubou o oficial. Eu agarrei o braço dele e Genrir ajudou a retirar sua arma. Hardman tomou a ferramenta que Vivian tinha conseguido passar pela abertura entre as duas portas durante a confusão.
+A garota derrubou o oficial. Eu agarrei o braço dele e Genrir ajudou a retirar sua arma. Vivian passou o Hack-talon pela entrada da nossa cela durante a confusão. Hardman apanhou a ferramenta do chão.
 
 O Custodiante tentou elevar a gravidade. O’reilly e Kord puxaram Buni para fora da cápsula antes que o campo atingisse a intensidade anterior. Vivian ficou junto à parede, fazendo sinais desesperados.
 
@@ -400,7 +400,7 @@ Hardman examinou a baía.
 
 — As travas da Princesa continuam fechadas. E mesmo que consigamos sair com ela, o Mestre receberá nossa trajetória assim que nos conectarmos à Carta.
 
-Olhei pro casco. Dava pra ver os veículos de serviço alinhados junto ao compartimento de carga. Eu tinha imaginado que bastaria chegar ali com o Hardman e ligar a porra da nave. Ele já tava procurando outra saída.
+Olhei pro casco. Dava pra ver os veículos de serviço alinhados junto ao compartimento de carga. Um deles ainda trabalhava junto ao suporte lateral da Prosépina. Eu tinha imaginado que bastaria chegar ali com o Hardman e ligar a porra da nave. Ele já tava procurando outra saída.
 
 Uma porta enorme começou a descer entre os hangares.
 
