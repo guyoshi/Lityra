@@ -188,8 +188,6 @@ Buni enfim conseguiu soltar o cinto. Saiu de dentro do carro com as pernas moles
 
 Pedi ao funcionário que trouxesse a maior cesta de pães que tivesse.
 
-***
-
 Hardman apareceu no hotel antes da comida. Tava vermelho. Não sei se de raiva ou porque tinha corrido da concessionária até lá, mas gostei de imaginar que fosse pelas duas coisas.
 
 — Vocês têm ideia do que fizeram? A segurança já me perguntou de onde viemos e há gravações dessa corrida circulando nas redes locais!
@@ -279,8 +277,6 @@ Ela olhou pro meu braço de metal.
 Amanda pegou uma das toalhas e jogou na minha cara.
 
 — Vem comer.
-
-***
 
 Não era a primeira volta que passávamos gastando daquele jeito.
 
@@ -432,8 +428,6 @@ Ela se levantou e saiu. Vivian acompanhou-a com os olhos.
 
 Não consegui pensar numa resposta que não fosse mandar todo mundo parar de estragar meu dia.
 
-***
-
 Descemos à praia na volta seguinte. A areia era avermelhada, e o mar, perto da margem, tinha faixas claras que apareciam quando o sol atravessava a água. Pequenos robôs circulavam entre as cadeiras, levando bebidas e frutas aos hóspedes.
 
 Buni entrou na água antes mesmo de tirar as botas. Voltou correndo pra deixá-las na areia e passou o resto do tempo tentando convencer Genrir a nadar com ele.
@@ -568,8 +562,6 @@ Ficamos ali mais um pouco. Vivian encostou a cabeça no ombro dela.
 
 Lá atrás, ouvi o Genrir berrar. Buni tinha conseguido derrubá-lo dentro da água e agora tentava sair correndo antes que o sujeito levantasse. Amanda olhou pros dois e sorriu.
 
-***
-
 Quando o sol começou a baixar, Kord já tinha arranjado uma fogueira e convencido metade dos hóspedes a ouvir suas canções. Um sujeito de seis dedos acompanhava o ritmo numa caixa de madeira. O’reilly cantava junto, e Buni tentava decorar a letra.
 
 "Se o pirata perde o rumo,
@@ -644,8 +636,6 @@ Não gostei daquela resposta. Principalmente porque eu sabia que ele não tava f
 — Tá bom. Na próxima volta a gente sai daqui.
 
 Hardman pediu que eu avisasse o resto do pessoal. Fui até a fogueira, mas Kord tava no meio de uma canção e O’reilly tinha acabado de arranjar outra cadeira pro Buni. Deixei pra avisar depois. Pedi outra garrafa.
-
-***
 
 A nave prateada chegou quando ainda estávamos na praia. Veio do lado das torres, reduziu o impulso acima da água e pousou numa plataforma que dava acesso ao hotel. Tinha detalhes dourados e uma insígnia que reconheci no casco. O’reilly parou de cantar.
 
