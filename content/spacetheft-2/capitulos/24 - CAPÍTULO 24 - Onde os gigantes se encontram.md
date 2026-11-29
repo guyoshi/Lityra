@@ -342,7 +342,7 @@ Hardman se abaixou pra examiná-lo. O sujeito ergueu a cabeça e apontou pra den
 
 O engenheiro olhou pro painel. Algumas das unidades estavam desligadas, e havia avisos de falha em três setores diferentes.
 
-O engenheiro ia perguntar quem havia assumido os controles quando uma voz saiu do outro lado da sala.
+Ele ia perguntar quem havia assumido os controles quando uma voz saiu do outro lado da sala.
 
 — QUEM TÁ AÍ?
 
