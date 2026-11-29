@@ -1,4 +1,4 @@
-O primeiro sujeito que apareceu na passagem tomou um golpe do Kord antes de conseguir erguer a arma. O careca apanhou a pistola que caiu no chão, e eu atirei contra o segundo homem, que se escondeu atrás da proteção da porta.
+O primeiro sujeito que apareceu na passagem tomou um golpe do Kord antes de conseguir erguer a arma. O careca apanhou a pistola que caiu no chão. Atirei contra o segundo homem, mas o desgraçado conseguiu se esconder atrás da proteção da porta.
 
 — Tem outro ali, Badrock!
 
@@ -46,7 +46,7 @@ O’reilly apareceu com Genrir enquanto Hardman verificava os últimos controles
 
 — Pois manda teus amigos pararem de atirar nessa merda de nave.
 
-O sujeito me abraçou com tanta força que quase bateu a proteção da prótese no meu queixo. O’reilly apertou minha mão boa. Tinha um monte de coisa que eu queria dizer a ele. Principalmente sobre a mensagem que apagara em Nacar.
+Genrir me abraçou com tanta força que quase bateu a proteção da prótese no meu queixo. O’reilly apertou minha mão boa. Segurei a dele por um instante a mais. Queria perguntar por que não tinha me contado antes que apagara aquela mensagem em Nacar, mas a mão do sujeito tava tremendo. Devia ter deixado pra depois.
 
 — Irmão, vamos conversar depois. Tem gente esperando a gente abrir os elevadores.
 
@@ -60,7 +60,7 @@ O barbudo pediu que Hardman mostrasse o mapa. Já tinha conversado com trabalhad
 
 O engenheiro abriu a representação das máquinas. O careca apontou pra um trecho em que o desenho não correspondia mais à estrutura atual. O’reilly chamou dois trabalhadores que conheciam os postos seguintes. Em pouco tempo, tinha tanta gente dando informação que Hardman pediu que falassem um de cada vez.
 
-Gostei de ver aquilo. Gostei menos de perceber que os filhos da puta tinham feito tudo sem precisar de mim.
+Comecei a apontar uma passagem no mapa, mas um dos trabalhadores me avisou que ela tinha sido fechada fazia tempo. Tirei o dedo dali. Os filhos da puta tinham aprendido a tomar conta daquelas máquinas sem precisar de mim. Eu tinha vindo buscar meus amigos e agora precisava que eles me dissessem o que fazer.
 
 — E o Tzough? — perguntei.
 
@@ -70,7 +70,7 @@ O’reilly olhou pra passagem.
 
 Tava certo. Não tinha adiantado praticamente porra nenhuma matar o Jelles e deixar a Lebargan nas mãos da Nastácia.
 
-Encontramos Buni perto das fornalhas.
+Assim que os trabalhadores assumiram a entrada da sala, O’reilly nos levou pelas passagens de manutenção até as fornalhas. Foi lá que encontramos Buni.
 
 O grandalhão ajudava Zekko a afastar uma das proteções que tinham caído sobre a passagem. Tinha tirado a corrente de um dos braços, mas a outra ainda pendia junto ao punho. Quando me viu, largou a proteção e veio correndo.
 
@@ -96,7 +96,7 @@ O grandalhão baixou a cabeça.
 
 — E eu devia ter te contado daquela porra de mensagem.
 
-Ele olhou pra mim. Não sabia o que dizer depois disso. Por sorte, Zekko chamou o Buni pra ajudar a retirar a proteção da passagem. Fui junto. A última pessoa que devia estar carregando aquela merda com eles era eu, mas o Buni pareceu bastante satisfeito quando consegui segurar uma das pontas com a mão de metal.
+Ele olhou pra mim. Não sabia o que dizer depois disso. Por sorte, Zekko chamou o Buni pra ajudar a retirar a proteção da passagem. Fui junto. Enfiei os dedos de metal sob uma das pontas e tentei erguê-la. A dor subiu até o ombro. Buni tomou o peso de mim sem dizer nada, e Zekko conseguiu arrastar a proteção o suficiente pra abrir espaço. Fiquei segurando a ponta enquanto os dois terminavam.
 
 Vivian apareceu trazendo um recipiente de água. Havia manchas de sangue seco na roupa dela. Fez um sinal pra que olhasse na direção de uma das bancadas, onde estavam alguns trabalhadores feridos.
 
@@ -136,7 +136,7 @@ Não deu tempo. Ouvi o estalo de um chicote, seguido por um grito. Um dos trabal
 
 — Tão descendo!
 
-Genrir empurrou duas caixas pra junto da entrada. O’reilly começou a mandar o pessoal recuar pelas passagens que ainda controlávamos. Nosteratos apareceu acompanhado de uma porrada de homens armados. O desgraçado tinha arranjado um jeito de chegar às máquinas pelo acesso que havíamos acabado de liberar para os trabalhadores.
+Genrir empurrou duas caixas pra junto da entrada. O’reilly começou a mandar o pessoal recuar pelas passagens que ainda controlávamos. Nosteratos apareceu acompanhado de uma porrada de homens armados. Tinham descido pelo elevador principal e atravessado uma das ligações com o corredor de serviço. Os trabalhadores que ainda vinham por ali começaram a voltar correndo.
 
 — Bonita reunião, vermes! O capitão mandou buscar vocês!
 
@@ -154,7 +154,7 @@ Olhei pro lado. A ruiva tinha acabado de empurrar um trabalhador ferido pra trá
 
 — Já devia ter virado comida, vadia.
 
-Vivian tentou afastá-lo com uma das ferramentas que carregava. O sujeito bateu na mão dela e acertou-lhe um golpe com a espada curva. A ruiva caiu junto à parede.
+Vivian acertou a ferramenta no pulso do desgraçado e conseguiu se livrar da mão que a segurava. Fez sinal pro trabalhador continuar rastejando. Antes que pudesse alcançar a proteção, Nosteratos bateu na ferramenta e a espada curva atingiu o lado do corpo dela. A ruiva caiu junto à parede.
 
 Kord passou por mim berrando. Atirei contra o pirata que tentou interceptá-lo. O careca chegou perto do Nosteratos, acertou-o no rosto e recebeu uma pancada no estômago. Tentei ir atrás dele, mas outro homem apareceu entre nós.
 
@@ -182,7 +182,7 @@ Perdemos as fornalhas e parte das máquinas naquela confusão. O capitão havia 
 
 Hardman manteve o controle da unidade que havíamos ocupado. Precisou desligar a ligação do elevador de serviço antes que os piratas a utilizassem pra vir atrás de nós. O’reilly ficou tentando receber notícias dos outros setores. Genrir ajudava a proteger a entrada.
 
-Kord sentou-se ao lado de Vivian. A ruiva tentou colocar a mão sobre o ferimento e fechou os olhos. O sangue diminuiu um pouco, mas, quando tentou se erguer, não conseguiu. Hardman pediu que parasse de utilizar o poder. Tinha encontrado uma maneira de manter a compressão e queria levá-la a uma instalação médica.
+Kord sentou-se ao lado de Vivian. A ruiva tentou colocar a mão sobre o ferimento e fechou os olhos. O sangue diminuiu um pouco, mas, quando tentou se erguer, não conseguiu. Hardman pediu que parasse de utilizar o poder. Ajustou a compressa e pediu a Kord que mantivesse a pressão. O poder dela podia ter diminuído o sangramento, mas não parecia capaz de devolver o sangue que já tinha perdido. Precisávamos de uma instalação médica.
 
 — Eu vou matar aquele filho da puta — disse Kord.
 
@@ -222,7 +222,7 @@ Hardman baixou os olhos. Kord tava com a mão sobre o ombro de Vivian.
 
 — A gente vai ter que arranjar um jeito de tirar ela daqui — disse o careca.
 
-— Vai — respondi.
+— Vai. E tu vai com ela, se quiser. Ninguém vai te cobrar essa merda depois.
 
 Olhei novamente pro mapa. Lembrei daquela vez em que Tzough tinha mandado jogar os homens da outra nave no espaço. O desgraçado podia ter voltado pros aposentos assim que terminaram de saquear o transporte. Ficou lá olhando até que não sobrasse mais ninguém na prancha.
 
@@ -250,9 +250,9 @@ Olhei pra Genrir.
 
 O sujeito fez uma careta.
 
-— Eu te conheço, Badrock. Que merda tá querendo fazer?
+— Eu te conheço, Badrock. Que merda tu tá querendo fazer?
 
-— Fica a teu critério, cara. Tem gente precisando daquela nave.
+— Preciso que ajude a tirar os feridos daqui. Se achar outro piloto e quiser voltar, volta. Se quiser ir embora, vai.
 
 Genrir olhou pra Vivian. Depois colocou a espada na mão de Zekko.
 
@@ -272,7 +272,7 @@ Kord soltou o ar pelo nariz.
 
 — Então vê se não morre, filho da puta. Ainda não terminei de brigar contigo.
 
-Buni e Genrir levaram Vivian, Kord e os primeiros feridos até o hall. O’reilly ficou com os trabalhadores que decidiram permanecer. Hardman abriu o canal interno. Uma luz acendeu no painel.
+Buni e Genrir ajudaram Kord a levar Vivian e os primeiros feridos até o hall. O’reilly avisou pelo comunicador quais passagens ainda estavam livres e ficou com os trabalhadores que decidiram permanecer. Hardman abriu o canal interno. Uma luz acendeu no painel.
 
 — Pode falar, Jasmey.
 
@@ -302,7 +302,7 @@ Desliguei o comunicador. Hardman ficou olhando pro painel. Não aconteceu porra 
 
 Uma voz surgiu pelo canal de serviço. Era um homem que dizia trabalhar na manutenção das torres. Perguntou se conseguíamos liberar a passagem do piso inferior. O’reilly pegou o comunicador. Outra voz pediu ajuda pra abrir os alojamentos. Hardman começou a distribuir instruções de acordo com os setores que ainda podíamos alcançar.
 
-Não ouvi ninguém gritar meu nome. O pessoal só começou a trabalhar.
+Uma mulher quis saber se podia levar os filhos de outra trabalhadora até o hall. O’reilly perguntou em que piso ela tava e anotou a posição. Ninguém gritou meu nome. O pessoal tinha coisa mais importante pra fazer.
 
 Uma explosão transmitida pela estrutura fez as lâmpadas se apagarem. Hardman avisou que havíamos perdido a ligação com uma das unidades auxiliares. O’reilly foi verificar os trabalhadores que ocupavam o corredor.
 
@@ -322,7 +322,7 @@ Olhei pro sujeito. Tava com a arma na mão boa. Se quisesse deixá-lo ali, teria
 
 — Quando eu levantar essa merda, vai ter um monte de gente passando aqui. Se tentar fazer alguma coisa com eles, eu acabo contigo.
 
-— Minha instrução não diz respeito a esses indivíduos.
+— Esses indivíduos não fazem parte da minha instrução.
 
 — Ótimo. Então sai da porra do caminho.
 
@@ -354,7 +354,7 @@ O sujeito levantou-se com dificuldade. Pegou do chão uma peça de metal que hav
 
 Ouvi o impacto da peça de metal no piso. O androide segurava o braço do pirata. Tirou-lhe a espada e jogou o sujeito contra a proteção da plataforma. O homem caiu e não se levantou.
 
-Seel olhou pra arma que segurava. O aparelho voltou a solicitar a confirmação. O sujeito cancelou o registro de execução e desligou o comunicador.
+Seel olhou pra arma que segurava. O aparelho voltou a solicitar a confirmação. O sujeito levou a mão ao comunicador. A solicitação desapareceu do visor sem que ele a confirmasse. Depois desligou o aparelho.
 
 Fiquei olhando pra ele. Podia ter me acertado com aquela espada antes que eu recuperasse a pistola.
 
@@ -362,4 +362,4 @@ Estendi a mão boa. Ele entregou-me a espada pelo cabo. Abaixei-me pra apanhar a
 
 — Há outros indivíduos se aproximando.
 
-Dessa vez, ficou do meu lado.
+Olhei pra passagem e depois pra espada. Não pedi que viesse comigo. Quando avancei, ouvi a perna danificada do desgraçado arrastando no chão, logo atrás de mim.
