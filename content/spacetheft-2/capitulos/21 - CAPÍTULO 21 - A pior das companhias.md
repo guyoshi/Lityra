@@ -262,8 +262,6 @@ Peguei o pano que ainda tava no bolso e estendi pro sujeito. Hardman não pegou.
 
 — Somos todos piratas, lembra? Não confiamos uns nos outros.
 
-Hardman colocou os óculos.
-
 — Você é um pirata. Eu não sou, Jasmey.
 
 Porra.
