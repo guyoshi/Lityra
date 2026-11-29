@@ -40,7 +40,7 @@ O’reilly agachou-se ao lado dele, abriu a tampa e mostrou os dois anéis que H
 
 — E se eu precisar mandar alguma coisa e o negócio não chegar?
 
-O’reilly mostrou-lhe o pequeno indicador. Explicou que a mensagem ficava guardada até que o aparelho encontrasse outro relé. Kord apertou um botão antes que ele terminasse de falar e apareceu a imagem de seu próprio rosto.
+O barbudo mostrou-lhe o pequeno indicador. Explicou que a mensagem ficava guardada até que o aparelho encontrasse outro relé. Kord apertou um botão antes que ele terminasse de falar e apareceu a imagem de seu próprio rosto.
 
 — Puta merda!
 
@@ -286,7 +286,7 @@ Marn olhou para ela.
 
 — São os amigos dele.
 
-A mulher examinou o grupo, detendo-se na bolsa de Genrir.
+A funcionária examinou o grupo, detendo-se na bolsa de Genrir.
 
 — Todos vão viajar?
 
@@ -296,25 +296,25 @@ Buni aproximou-se da mesa.
 
 — A Madame.
 
-A mulher olhou para Marn.
+Ela olhou para Marn.
 
 — A de Geores, Marn?
 
-Ele assentiu. A mulher abriu um registro e disse que tinha ali uma trabalhadora que usava o nome de Madame. Buni inclinou-se tanto sobre a mesa que Kord teve de puxá-lo pela manga.
+Ele assentiu. A funcionária abriu um registro e disse que tinha ali uma trabalhadora que usava o nome de Madame. Buni inclinou-se tanto sobre a mesa que Kord teve de puxá-lo pela manga.
 
 — É ela, Kord!
 
-A mulher virou o painel. Havia uma fotografia pequena, de qualidade ruim. Mostrava uma mulher alta de costas, andando junto a uma embarcação.
+Ela virou o painel. Havia uma fotografia pequena, de qualidade ruim. Mostrava uma mulher alta de costas, andando junto a uma embarcação.
 
 — Não dá pra ver o rosto — disse Genrir.
 
 — Foi o que recebemos do transporte.
 
-Vivian tocou no braço de O’reilly. Apontou para a parte inferior do registro. O’reilly aproximou o rosto.
+Vivian tocou no braço de O’reilly. Apontou para a parte inferior do registro. O barbudo aproximou o rosto.
 
 — A identificação da viagem é diferente daquela que nos enviaram.
 
-A mulher olhou para ele.
+A funcionária olhou para ele.
 
 — Mudou de embarcação no caminho. Tá num dos outros alojamentos, podemos levá-los até lá.
 
