@@ -342,9 +342,9 @@ Kurt ergueu os olhos do painel.
 
 — Foi desse aqui que você roubou a nave? Pelas histórias, pensei que fosse maior, Luna.
 
-— O da nave sou eu. O que você tá pensando é aquele ali.
+— Sou eu. A nave que ela roubou é que era grande.
 
-Apontei pro Hardman. O engenheiro respirou fundo.
+O engenheiro respirou fundo.
 
 — Lias Hardman.
 
