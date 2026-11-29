@@ -420,6 +420,8 @@ Amanda olhou pra ele.
 
 — Puta merda. Vai entregar a história do tesouro também? — perguntou Genrir.
 
+— Não vou dizer onde fica a Aurora sem saber o que eles pretendem fazer com a carga. Temos os registros, Genrir. Não precisamos entregar tudo de uma vez.
+
 Eu continuei olhando pro visor. A embarcação da Sombra se aproximava. Uma segunda nave surgiu perto do farol, acompanhada por dois aparelhos menores.
 
 — Jasmey — chamou Hardman. — Reduza o impulso.
