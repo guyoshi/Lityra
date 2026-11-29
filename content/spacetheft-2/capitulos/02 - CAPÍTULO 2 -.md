@@ -82,9 +82,7 @@ Ele olhou pro painel que segurava. Depois olhou pros carros.
 
 Hardman levou as duas mãos à cabeça.
 
-Fecharam a pista ao público. Kord apareceu na varanda de observação com uma garrafa de necroriano e começou a berrar que apostava no carro vermelho. Amanda encostou-se no parapeito ao lado de Vivian. A ruiva fez alguns sinais.
-
-Hardman respondeu alguma coisa que não consegui ouvir.
+Fecharam a pista ao público. Kord apareceu na varanda de observação com uma garrafa de necroriano e começou a berrar que apostava no carro vermelho. Amanda encostou-se no parapeito ao lado de Vivian. A ruiva fez alguns sinais. Hardman respondeu alguma coisa que não consegui ouvir.
 
 — O que ela disse? — perguntei.
 
@@ -232,7 +230,7 @@ Kord, que vinha saindo do elevador, caiu na gargalhada. Genrir apontou pro meu b
 
 — Vou buscar teu carro e vender a porta pra comprar um tapa-olho novo. E não preciso de uma chave de fenda pra bater uma punheta, Badrock.
 
-Kord caiu na gargalhada. Hardman continuou de braços cruzados. Genrir apontou a garrafa pra mim antes que eu respondesse:
+Hardman continuou de braços cruzados. Genrir apontou a garrafa pra mim antes que eu respondesse:
 
 — Da próxima vez, tu vai comigo até a linha de chegada.
 
@@ -617,7 +615,9 @@ Ele segurou meu braço.
 
 — Jasmey. Por favor, escute o que estou tentando lhe dizer.
 
-Dessa vez nem parecia irritado. Nós acabamos de sair da Lebargan. Não sabemos se Nastácia enviou alguém atrás de vocês. Não sabemos quem está recebendo os registros da Princesa. Já deixamos rastros em vários sistemas. Uma hora alguém vai nos encontrar.
+Dessa vez nem parecia irritado.
+
+— Nós acabamos de sair da Lebargan. Não sabemos se Nastácia enviou alguém atrás de vocês. Não sabemos quem está recebendo os registros da Princesa. Já deixamos rastros em vários sistemas. Uma hora alguém vai nos encontrar.
 
 — Se alguém encontrar a gente, a gente dá um jeito.
 
