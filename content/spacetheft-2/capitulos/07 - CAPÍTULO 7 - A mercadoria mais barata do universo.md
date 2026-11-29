@@ -118,7 +118,7 @@ Genrir já tinha colocado o tapa-olho. O revestimento provisório que Hardman ar
 
 — Você tá com um pedaço de forro de cadeira na cara — falei.
 
-Ele sorriu. O buraco entre os dentes continuava engraçado. Amanda arrancou o chapéu da minha mão.
+Ele sorriu. O buraco entre os dentes continuava engraçado. Amanda arrancou o chapéu da minha mão. Hardman aproveitou que eu tava olhando pra ela e pegou a bolsa de ferramentas. Disse que, se encontrássemos alguém vendendo registros, seria ele quem examinaria o material antes de fazermos qualquer pagamento. Amanda concordou tão depressa que nem tive oportunidade de reclamar.
 
 ***
 
@@ -267,6 +267,8 @@ Hardman olhou pra mim.
 — Jasmey.
 
 — Não fui eu que achei o endereço.
+
+Hardman olhou pros fechos que o gordo trazia. Reconheci aquela cara. Era a mesma que fazia quando eu começava a discutir com alguém em vez de olhar pro painel da nave.
 
 O gordo tirou minha pistola e a faca do cinto. A mulher recolheu os pertences de Hardman e mandou que deixássemos as mãos pra cima.
 
@@ -668,7 +670,7 @@ Genrir fechou a boca. O’reilly olhou pra mim pelo espelho do veículo.
 
 — Tá bom, porra. Vale vinte.
 
-Amanda me acertou no ombro. Hardman não disse mais nada.
+Amanda me acertou no ombro. Genrir ainda tava rindo quando viu a cara dela e resolveu olhar pela janela. Hardman ficou com as mãos sobre os joelhos. Passei o resto do trajeto tentando abrir e fechar a mão de metal. O filho da puta tinha consertado aquela articulação e, se não fosse ele, eu ainda estaria preso a uma cadeira no depósito. Não tava a fim de contar isso pro Genrir.
 
 ***
 
@@ -730,9 +732,9 @@ Ela abriu uma mensagem comercial e virou o painel.
 
 Hardman aproximou-se da tela.
 
-— É essa pessoa?
+— É essa pessoa que negocia com você? — perguntou Hardman.
 
-— É. Especialista em arranjar o que ninguém consegue comprar. Se tiver alguém vendendo projeto de nave, ela sabe.
+— É. Se quiser comprar uma máquina que tem em qualquer oficina, fala comigo. Se quiser uma coisa que não deveria estar à venda, fala com ela. Se tiver alguém vendendo projeto de nave, ela sabe.
 
 Olhei pra fotografia. Tinha cabelo preto ondulado, uma trança fina de um lado e dois braceletes largos de metal. Conhecia muito bem aqueles olhos verdes.
 
