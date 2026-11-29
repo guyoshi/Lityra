@@ -8,7 +8,7 @@ A projeção da Lebargan ocupava a parte central do salão. As seções que aind
 
 — Quatro? Devia ter ido tomar banho no teu. No meu foram seis. — O companheiro ergueu a garrafa para o holograma. — Viva a capitã!
 
-Taryn afastou-se para permitir que os dois enxergassem melhor. O homem da tala havia perdido parte do movimento dos dedos na explosão de Belzetar. Ela o vira tentando fechar a mão durante um turno inteiro. Não lhe faltavam motivos para comemorar a volta de alguém que finalmente mandara consertar os alojamentos.
+Taryn afastou-se para permitir que os dois enxergassem melhor. Ela se lembrava do esforço que fizera para arrastá-lo até um lugar seguro. Não lhe faltavam motivos para comemorar a volta de alguém que finalmente mandara consertar os alojamentos.
 
 A imagem da capitã apareceu acima da nave. Vestia branco e mantinha os cabelos compridos, negros e brancos, afastados do lado queimado do rosto. O olho direito permanecia imóvel, enquanto o esquerdo percorria os indicadores que alguém projetava diante dela.
 
