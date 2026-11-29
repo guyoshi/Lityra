@@ -1,42 +1,40 @@
-— Isso é uma perna?
-
-— É uma nave — respondeu Hardman.
-
-— Eu sei que é uma nave. Tô falando daquela porra ali embaixo.
+— Hardman, tu tá vendo uma perna naquela porra ali ou sou só eu?
 
 O engenheiro aproximou a imagem no visor da Prosépina.
 
-A estrutura parecia um osso enorme, com um encaixe arredondado de cada lado. Havia duas embarcações menores presas a ela. Mais acima, vi outra estrutura parecida, ligada a um casco que devia ter pertencido a uma nave de guerra.
+— Deve ser parte da estrutura de uma nave. Aquela peça embaixo, não é?
+
+Parecia um osso enorme, com um encaixe arredondado de cada lado. Havia duas embarcações menores presas a ela. Mais acima, vi outra estrutura parecida, ligada a um casco que devia ter pertencido a uma nave de guerra.
 
 O entreposto ficava no meio de um campo de destroços. Tinham aproveitado os pedaços maiores das embarcações para construir plataformas de embarque e alojamentos. Algumas partes ainda conservavam as cores das antigas frotas. Outras tinham sido pintadas de um amarelo tão forte que dava pra enxergar através da janela mesmo sem aumentar a imagem.
 
 A Supernova de Antares seguia à nossa frente.
 
-— Eles vendem as peças? — perguntou Genrir.
+— Será que aquele negócio todo tá à venda? — perguntou Genrir, praticamente debruçado sobre o assento.
 
-— Vendem, recuperam e armazenam — explicou O'reilly. — Mandaram ao Daven o número de uma das docas. A Luna já conseguiu autorização de entrada pras duas naves.
+— Algumas peças, outras tão aí pra reparo — explicou O’reilly. — O Daven mandou o número da doca, irmão. A Luna já acertou a entrada das duas naves. Melhor não arranjar problema antes de falar com o velho.
 
 Buni tava junto à janela, tentando identificar uma embarcação que trazia uma figura enorme pintada na lateral.
 
-— Parece um tersário.
+— Parece um tersário, Jasmey.
 
-Olhei.
+Olhei pra figura. Parecia mesmo, só que o sujeito que tinha feito a pintura arranjara seis tentáculos pra porra do bicho.
 
-— Parece mesmo. Só que esse tem seis tentáculos.
+— Alguns têm mais que isso — explicou Buni quando comentei. — Tem no meu livro. Quer que eu mostre depois?
 
-— Alguns têm mais. Tem no meu livro.
+Tinha passado boa parte da viagem anterior tentando me livrar de um tersário dentro da Lebargan. Agora o grandalhão queria me ensinar sobre eles.
 
 Genrir apontou para uma das naves estacionadas.
 
 — Olha aquela ali, Badrock. Dá pra botar um monte de canhão na frente.
 
-— E vai comprar com o quê?
+— Genrir, a gente acabou de roubar uma cápsula porque não tinha dinheiro.
 
-— Não falei em comprar.
+— E desde quando te pedi dinheiro, Badrock?
 
 Hardman ergueu a cabeça.
 
-— Nem pense nisso.
+— Senhores, por favor, não me façam desembarcar aqui para verificar outra embarcação que pretendem roubar.
 
 O sujeito voltou a olhar pela janela.
 
@@ -52,13 +50,9 @@ Acoplei a Prosépina.
 
 Hardman levantou-se e pegou a bolsa de ferramentas.
 
-— Você não vai precisar consertar o velho — falei.
+— Vai levar tudo isso pra conversar com um velho, Hardman? Se ele tiver um braço igual ao meu, depois tu conserta o desgraçado.
 
-— Pretendo examinar o material que ele tem.
-
-— E se o velho tiver um braço igual ao meu?
-
-— Posso examinar o braço dele também, se isso fizer com que você pare de falar.
+— Pretendo examinar o material que ele tem. Quanto ao braço, seria um prazer examinar uma prótese que o proprietário não tivesse destruído na volta anterior.
 
 Amanda passou por mim rindo.
 
@@ -74,25 +68,13 @@ Vi um sujeito de ombros largos, com o cabelo branco tão curto que mal escondia 
 
 Apontei pro Hardman.
 
-— Tá vendo?
+— Tá vendo? — sussurrei pro Hardman, mostrando a mão de metal do velho.
 
-— Não — respondeu o engenheiro.
+O engenheiro fingiu que nem tinha ouvido. Vardek olhou de um pro outro até Luna estender a mão.
 
-O velho olhou pra gente.
+— Sou a Luna. O Daven disse que talvez pudesse nos ajudar com o Astrolábio de Arcturus.
 
-— Quem é a Luna?
-
-Ela estendeu a mão.
-
-— Eu.
-
-Ele apertou.
-
-— Daven disse que queriam falar de Arcturus.
-
-— Do Astrolábio.
-
-— Eu sei.
+— Disse, sim. Entrem, mas cuidado com o que pisam.
 
 Vardek abriu espaço pra entrarmos. Hardman foi o primeiro a passar. Tessel veio atrás, com a bolsa cheia das merdas que carregava de uma nave pra outra.
 
@@ -100,9 +82,11 @@ O alojamento tinha uma janela comprida que dava vista pro campo de destroços. H
 
 Genrir se abaixou pra examinar o modelo.
 
-— Dá pra tirar essa parte?
+— Ô, velho, aquela parte do casco abre?
 
-— Dá — respondeu Vardek. — Mas se tirar, vou pedir que vá embora.
+Vardek ficou olhando pros dedos de Genrir.
+
+— Abre. Tô há três voltas tentando fazer ela encaixar direito, rapaz. Se quiser continuar dentro da minha casa, não mexe.
 
 Genrir tirou a mão.
 
@@ -112,33 +96,23 @@ Luna colocou o registro de Daven sobre a mesa.
 
 O velho olhou a imagem da cápsula.
 
-— Possuía.
+— Possuía. Foi ele mesmo que me mostrou.
 
-Hardman tirou o painel da bolsa.
-
-— O senhor conheceu o aparelho pessoalmente?
-
-Vardek olhou pra ele.
+Hardman tirou o painel da bolsa e perguntou o que o projetista costumava analisar com o instrumento. Vardek puxou uma cadeira.
 
 — Comandei embarcações de guerra por mais de um tempo. Conheci muito engenheiro que sabia me dizer quanto custava um canhão. Aquele velho era capaz de me dizer quanto tempo o canhão ia continuar funcionando depois que uma nave inimiga atingisse o compartimento que fornecia energia pra ele.
 
-— Por análise da estrutura?
+— Imagino que analisasse a estrutura e os sistemas de energia. Mas a análise ficava no próprio instrumento ou precisava de algum equipamento da nave para armazená-la?
 
-— Da estrutura, das máquinas, dos campos. Dependia do que conseguia examinar.
-
-Hardman aproximou a cadeira.
-
-— E o aparelho conservava os registros?
-
-— Ele conservava tudo. Tinha análise de embarcação que já não existia fazia uma vida.
+— Ficava no aparelho, rapaz. Estrutura, máquinas, campos... Dependia do que o velho conseguia examinar. Tinha análise de embarcação que já não existia fazia uma vida.
 
 Vardek pegou a miniatura e ergueu o casco.
 
-— Vê aqui?
+— Olha o lugar onde pus os canhões.
 
-O engenheiro assentiu.
+Hardman inclinou-se sobre a miniatura.
 
-— A distribuição interna não corresponde ao modelo de fabricação desse tipo de embarcação.
+— Interessante. A distribuição interna não corresponde ao modelo de fabricação desse tipo de embarcação.
 
 Vardek abriu um sorriso.
 
@@ -152,31 +126,13 @@ Genrir se inclinou.
 
 Hardman perguntou se poderia examinar a peça. Vardek a entregou.
 
-— E a Fera Sideral? — falei.
+— E da Fera Sideral, Vardek? O velho chegou a examinar aquela belezinha com o Astrolábio?
 
-O sorriso desapareceu.
+O sorriso do comandante desapareceu. Pegou o copo junto à janela, bebeu e voltou à mesa. Por um instante achei que tivesse acabado de estragar a conversa.
 
-— Que tem ela?
+— Naquela época, a Fera tinha outro capitão. Eu ainda tava em serviço quando vi o registro. O velho tinha examinado a nave com o aparelho, sim.
 
-— O velho já viu?
-
-Vardek não respondeu imediatamente. Pegou um copo que tava junto à janela, bebeu e voltou à mesa.
-
-— Vi os registros de uma embarcação de dimensões bastante impressionantes quando ainda tava em serviço. A Fera era uma delas. Naquela época, tinha outro capitão.
-
-— E o velho examinou a nave?
-
-— Examinou.
-
-Aproximei minha cadeira.
-
-— Com o Astrolábio?
-
-— Com o Astrolábio.
-
-Olhei pro Hardman.
-
-— Porra, Hardman!
+Puta merda! Tinha vontade de pegar Hardman pelos ombros e sacudir o sujeito, mas ele continuava examinando a miniatura.
 
 O engenheiro continuava examinando a miniatura.
 
@@ -190,25 +146,19 @@ Kord tava parado perto da porta. Aproximou-se devagar.
 
 Vardek olhou pra ele.
 
-— Trabalhou na Fera?
+— Você era da manutenção?
 
-— Trabalhei.
+Kord soltou o ar pelo nariz.
 
-— Quanto tempo?
+— Dez momentos naquela merda, velho. Consertei máquina que nem sabia pra que servia. Se uma parasse, tinha que descobrir o problema antes que alguém viesse perguntar por que ainda tava parado.
 
-— Dez momentos.
+Vardek ficou olhando pro rosto do careca. Ia perguntar alguma coisa, mas Kord apontou pra nós.
 
-Vardek ficou olhando pro rosto do careca.
+— Esses desgraçados me tiraram de lá.
 
-— Como saiu de lá?
+O comandante deixou o assunto morrer.
 
-Kord apontou pra gente.
-
-— Com esses desgraçados.
-
-O velho assentiu. Não fez outra pergunta.
-
-O'reilly aproximou-se da mesa.
+O’reilly aproximou-se da mesa.
 
 — A nave passou por muitas alterações desde que foi construída. A gente mesmo viu o pessoal instalando equipamento novo.
 
@@ -222,17 +172,11 @@ Hardman recolocou a miniatura sobre a mesa.
 
 Luna passou o dedo sobre a imagem da cápsula.
 
-— E Valon?
+Luna afastou a miniatura com cuidado pra mostrar de novo a imagem da cápsula.
 
-Vardek sentou-se.
+— E o que ele foi fazer em Valon, Vardek?
 
-— Eu mandei aquele idiota não ir.
-
-Tessel abriu a bolsa.
-
-— Por causa das expedições que desapareceram?
-
-— Por causa das expedições que desapareceram, do equipamento que ele tinha e da idade dele. Um homem pode passar a vida inteira construindo naves e ainda assim fazer uma escolha estúpida.
+— Eu mandei aquele idiota não ir. — O velho se sentou. — Um monte de expedição desapareceu por lá. O sujeito tinha uma cápsula que ele mesmo preparou e já não tinha idade pra certas merdas. Não é porque passou a vida construindo nave que deixou de ser teimoso.
 
 — Ele tava procurando alguma coisa? — perguntei.
 
@@ -240,19 +184,15 @@ Tessel abriu a bolsa.
 
 Hardman ergueu o olhar.
 
-— Teve notícias depois da partida?
+— Ele conseguiu transmitir alguma coisa de Valon? — perguntou Hardman.
 
-— Não.
+Vardek puxou uma pequena caixa de dentro de um compartimento da mesa e retirou um cartão.
 
-Vardek puxou uma pequena caixa de dentro de um compartimento da mesa. Retirou um cartão e colocou-o na frente de Luna.
+— Isto chegou por um relé comercial quando ele entrou no sistema. Depois disso, nunca mais ouvi a voz daquele desgraçado.
 
-— Essa foi a última mensagem que recebi dele. Veio de um relé comercial. Tinha acabado de chegar ao sistema de Valon.
+Tessel examinou o cartão e pediu autorização pra copiar o registro.
 
-Tessel pegou o cartão e examinou-o.
-
-— Podemos copiar?
-
-— Podem. Não tem nenhuma coordenada de descida aí. Só a identificação do sistema e a data em que chegou.
+— Podem copiar. Não tem coordenada de descida aí, já procurei. Só a identificação do sistema e a data de chegada.
 
 Hardman conectou o cartão ao painel.
 
@@ -268,25 +208,17 @@ O homem da gravação também riu.
 
 A gravação terminou.
 
-Vardek pegou o cartão.
+ Vardek pegou o cartão assim que Hardman terminou de copiar o registro.
 
-— É só isso.
+— A comunicação com o posto era ruim mesmo quando estavam na superfície. Se eu soubesse onde desceram, não estaria sentado aqui esperando notícia do homem. Comecem por onde a expedição chegou.
 
-Hardman guardou a cópia.
+— E se encontrarmos só a cápsula? — perguntei. — O aparelho deve estar lá dentro.
 
-— O senhor tem algum registro da região que pretendiam explorar?
+O velho olhou pra miniatura antes de me responder.
 
-— Não. A comunicação com o posto era ruim mesmo quando estavam na superfície. Se quiserem procurar alguma coisa, comecem por onde a expedição chegou. Não vou dizer que encontrarão o homem.
+— Se encontrarem o aparelho, procurem o homem também, rapaz.
 
-— E o aparelho? — perguntei.
-
-O velho olhou pra mim.
-
-— Se encontrarem o aparelho, procurem o homem também.
-
-Luna assentiu.
-
-— Claro.
+Luna prometeu que procuraríamos. Eu não sabia se o velho tinha sobrevivido, mas reconheci o jeito que Vardek segurava aquele cartão. Tinha guardado o presente do Sr. Peron comigo por muito tempo antes de descobrir pra que servia.
 
 Vardek se levantou.
 
@@ -294,9 +226,9 @@ Vardek se levantou.
 
 Genrir apontou pra miniatura.
 
-— Posso ajudar?
+— Se quiser, consigo encaixar aquela peça aí, velho.
 
-— Não.
+— Vai pilotar tua nave, rapaz. Deixa a minha comigo.
 
 ***
 
@@ -304,35 +236,31 @@ Na volta, Hardman tava tão interessado nos registros que quase entrou na passag
 
 Kurt segurou-o pelo ombro.
 
-— Pra cá.
+— Lias, a gente veio por aqui.
 
-— Obrigado.
-
-O engenheiro voltou a olhar pro painel.
+Hardman agradeceu sem sequer erguer os olhos do painel.
 
 — É extraordinário. Se realmente houver análises completas de embarcações antigas, poderemos estudar tecnologias que não existem mais nas instalações atuais.
 
-— E destruir a Fera — falei.
+— Imagina o que dá pra fazer com os registros da Fera, Hardman. Se aquele aparelho mostrar de onde a nave tira energia...
 
-— Não quero destruir a Fera, Jasmey.
+— Jasmey, não quero passar o resto da vida procurando maneiras de destruir embarcações.
 
-— Nem eu. Só quero tomar aquela porra.
+— Nem eu quero destruir a Fera. Quero aquela porra inteira.
 
 Kord parou no meio do corredor.
 
-— Badrock.
+— Badrock, presta atenção no que vou te falar.
 
-Virei.
+Kord parou no meio do corredor e tive que voltar até ele.
 
-O careca olhou pra mim.
+— Eu vim buscar a máquina porque tu disse que era só isso. Se for pra tu começar a escolher quem vai trabalhar naquela merda de nave depois que tomar, já tira meu nome da lista.
 
-— Quando eu disse que ajudava a buscar a máquina, era isso. Buscar a máquina. Não falei que ia voltar pra Fera.
+— Porra, Kord, agora a gente pelo menos sabe que pode ter um jeito de entrar lá.
 
-— Mas agora a gente sabe que tem um jeito.
+— A gente sabe que um velho viu a nave faz um tempão! Tu não tava lá nas fornalhas comigo quando mandavam a gente consertar os tubos queimando a porra da mão.
 
-— A gente sabe que tem um velho que viu a nave há um tempão.
-
-O'reilly aproximou-se.
+O’reilly aproximou-se.
 
 — O registro pode ser útil. Mas o Tzough tem homens, armas e gente que conhece a nave melhor que nós. Não adianta saber onde fica uma passagem se tem cinquenta homens esperando do outro lado.
 
@@ -352,59 +280,41 @@ Ele guardou o painel.
 
 — Estou interessado no Astrolábio. E continuo querendo encontrar uma maneira de impedir a Lebargan de fazer o que fez a Kaséia. Isso não significa que todas as suas decisões me pareçam sensatas.
 
-— Tá bom.
+Não achei nada de útil pra dizer ao engenheiro. Kord voltou a andar, e Genrir esperou que o careca se afastasse antes de me dar um tapa nas costas.
 
-Kord voltou a andar.
-
-Genrir me deu um tapa nas costas.
-
-— Eu iria.
-
-— Tá vendo?
-
-— Só pra ver a cara daquele filho da puta quando descobrir que você tá dentro da nave dele outra vez.
+— Eu iria contigo. Queria ver a cara do Tzough quando descobrisse que o Badrock voltou pra pegar a porra da nave dele.
 
 — Sabia que podia contar contigo.
 
-— Não falei que ia obedecer você.
+— Contar comigo, sim. Agora não vai começar com aquela merda de me dar ordem que tu fazia na Lebargan.
 
-O'reilly soltou uma risada.
+O’reilly soltou uma risada.
 
 ***
 
 Tivemos que aguardar a liberação dos registros de saída do entreposto. Nixara aproveitou o tempo pra procurar peças que servissem à cápsula. Luna foi com ela. Tessel apareceu carregando um pedaço de metal que, segundo ele, tinha feito parte de uma nave de pesquisa.
 
-— Quanto custou? — perguntou Kurt.
+— Tessel, pelo amor do Cosmos, me diz que não pagou por isso — pediu Kurt.
 
-— Ganhei.
+— O homem que estava desmontando a nave me deu. Ia jogar fora.
 
-— Ganhou de quem?
+— Se tu trouxer pra Supernova tudo que os outros jogam fora, daqui a pouco vão cobrar da gente por recolher lixo.
 
-— Do homem que tava desmontando a nave.
+Tessel apertou a peça contra a bolsa.
 
-— Você não pode pegar tudo que os outros jogam fora.
-
-Tessel olhou pra peça.
-
-— Mas ele ia jogar fora.
+— É uma peça de pesquisa. Ainda tem o número de identificação!
 
 Kurt desistiu de discutir.
 
 Kord e Buni voltaram da área de abastecimento trazendo dois sacos de comida. Vivian veio atrás, carregando uma embalagem bem menor.
 
-— Que compraram? — perguntei.
-
-— Comida — respondeu Buni.
-
-— Percebi.
+— Buni, tu trouxe comida pra gente ou resolveu montar uma fazenda?
 
 Kord colocou os sacos no chão.
 
 — O grandão achou umas sementes que reconheceu. Comprou uma porrada.
 
-— Dá pra plantar — disse Buni.
-
-— Onde, Buni? No meio do espaço?
+— Essas aqui não são pra comer agora, Jasmey. Se plantar direitinho, depois a gente tem mais.
 
 Ele apontou pra embalagem de Vivian. A ruiva abriu o recipiente e mostrou umas pequenas bandejas com terra escura.
 
@@ -416,49 +326,31 @@ Kord pegou uma das bandejas.
 
 Vivian pegou a bandeja da mão dele e apontou pra prateleira acima da mesa. O careca olhou pro espaço, depois pras coisas que tinha deixado ali.
 
-— Mas aí vou ter que tirar tudo.
+— Mas aí vou ter que tirar tudo que deixei nessa porra de prateleira.
 
-Ela assentiu.
-
-— Puta merda.
-
-Buni sorriu.
-
-O careca começou a recolher as coisas.
+Vivian estendeu uma das bandejas pra Buni e ficou esperando. O grandalhão sorriu tanto que o careca começou a recolher as coisas sem reclamar de novo.
 
 Sentei-me junto à mesa enquanto Amanda ajudava Vivian a arrumar as bandejas. Kord tirou de uma caixa um pequeno instrumento de cordas. Tinha uma parte do revestimento lascada.
 
 Grall, que acabara de entrar, apontou pra ele.
 
-— Esse é outro?
+— Arranjou outro instrumento, careca? Deixa eu ouvir isso.
 
-— É.
+Kord entregou o instrumento. Grall tocou duas notas, franziu a testa e tentou mais uma.
 
-— Deixa eu ver.
+— Tem alguma corda aí que tu afinou?
 
-Kord entregou o instrumento.
-
-Grall tocou duas notas.
-
-— Tá desafinado.
-
-— Eu sei.
-
-— Por que guarda?
-
-Kord pegou o instrumento de volta.
-
-— Porque gosto dele, porra.
+— Não enche o saco, Grall. Gosto desse negócio. Dá aqui.
 
 Buni sentou-se.
 
-— Você tocava quando morava em Sajir?
+— Era esse que você tocava lá em Sajir? — perguntou Buni.
 
-— Tocava. Fazia umas canções pra quem trabalhava comigo. Tinha gente que pagava bebida só pra gente continuar tocando.
+— Não, grandão. Tinha outro. Fazia umas canções pro pessoal que trabalhava comigo. Tinha desgraçado que me pagava bebida só pra eu não parar.
 
-— Trabalhava com música? — perguntou Grall.
+Grall perguntou se ele vivia de tocar.
 
-— Trabalhava com máquina. Música era pra quando não tava trabalhando.
+— Trabalhava com máquina, porra. Música era pra quando ninguém tava me mandando fazer nada.
 
 Grall assentiu.
 
@@ -472,25 +364,17 @@ Buni olhou pra ele.
 
 — Você cantava quando eu cheguei.
 
-— Cantava.
+— Eu tinha medo de dormir lá, lembra? Quando apagavam as luzes eu achava que iam entrar de novo. Você cantava até eu dormir.
 
-— Eu tinha medo de dormir. Você cantava até eu dormir.
+Kord ficou mexendo numa das cordas. Não olhou pro grandalhão.
 
-Kord ficou mexendo numa das cordas.
-
-— Tu roncava tanto que eu tinha que cantar pra não ouvir.
+— E depois eu é que não conseguia dormir. Tu roncava pra caralho, Buni.
 
 Buni começou a rir. Vivian sentou-se junto ao careca e fez um sinal que ele não entendeu.
 
-— O quê?
+Kord tentou imitar o movimento da mão dela. Vivian apontou pra corda e mostrou o gesto de girar uma das peças.
 
-Ela apontou pra corda, repetiu o movimento e mostrou o dedo indicador.
-
-— Afinar?
-
-Vivian assentiu.
-
-Kord entregou-lhe o instrumento.
+— Quer afinar? Toma aí.
 
 Ela puxou uma das cordas, virou uma das pequenas peças e tornou a puxá-la. Grall inclinou-se pra ouvir.
 
@@ -498,13 +382,9 @@ Ela puxou uma das cordas, virou uma das pequenas peças e tornou a puxá-la. Gra
 
 Kord olhou pra Vivian.
 
-— Desde quando sabe fazer isso?
+— Desde quando tu sabe fazer isso, Vivian?
 
-Ela apontou pra ele.
-
-— Eu?
-
-Assentiu. Depois mostrou com as mãos o que ele fazia quando afinava os instrumentos.
+Ela apontou pra ele e imitou com as mãos o que o careca fazia quando afinava os instrumentos. Pelo jeito, Kord tinha arranjado uma aluna sem saber.
 
 O careca abriu um sorriso.
 
@@ -522,33 +402,31 @@ Encontrei Hardman perto da janela da Prosépina. Kurt tava sentado ao lado dele.
 
 Kurt sorriu.
 
-— Seu pai pilotava?
+— Teu pai era piloto?
 
-— Pilotava. Era engenheiro de energia. Aprendi bastante com ele.
+— Era engenheiro de energia, mas pilotava também. Foi com ele que aprendi boa parte do que sei.
 
-Sentei na cadeira à frente dos dois.
+Sentei na cadeira à frente dos dois. Lembrava de Hardman me contando das viagens com o pai e a irmã.
 
-— O pai do Hardman levou ele pra conhecer a galáxia.
+— O sujeito levou o Hardman pra conhecer a galáxia. Imagina ter esse cara do lado o tempo inteiro perguntando como funciona cada porra da nave.
 
-Kurt olhou pro engenheiro.
+Kurt sorriu pro engenheiro.
 
-— Deve ter sido bom.
+— Eu teria gostado de viajar com meu pai.
 
-— Foi. Minha irmã também viajava conosco.
+Hardman não respondeu à minha provocação.
+
+— Minha irmã viajava conosco também.
 
 Hardman ficou olhando a imagem da cápsula. Kurt não disse nada.
 
 — Ela queria voltar pra Kaséia — continuou o engenheiro. — Eu pretendia estudar em Venar. Naquela época, achava que nos veríamos quando eu terminasse os estudos.
 
-— Vocês não se viram mais?
+Kurt baixou o painel. Pelo jeito, já tinha entendido que o engenheiro não tava contando uma história com um final muito feliz.
 
-Hardman negou.
+— Lias... sinto muito.
 
-Kurt baixou o painel.
-
-— Sinto muito.
-
-Fiquei olhando pro visor.
+Fiquei olhando pro visor. Eu tinha acabado de fazer uma piada sobre as viagens que o sujeito fizera com a família. Porra.
 
 O engenheiro virou-se pra mim.
 
@@ -556,27 +434,15 @@ O engenheiro virou-se pra mim.
 
 Demorei um pouco pra perceber de que missão falava.
 
-— Não tava nela.
+— Não tava naquela missão, Hardman. Eu já te contei o que sabia.
 
-— Sei disso.
+— Contou depois de atravessarmos a galáxia juntos. Estou perguntando se ouviu algum nome na Lebargan.
 
-— Eu já te contei o que sabia.
+Kurt fez menção de se levantar, mas o engenheiro pediu que ficasse.
 
-— Contou depois.
+— Porra, você sabe que eu não fiz aquilo.
 
-Kurt olhou de um pro outro.
-
-— Querem que eu saia?
-
-Hardman balançou a cabeça.
-
-— Não precisa.
-
-Olhei pra ele.
-
-— Você sabe que eu não fiz aquilo.
-
-— Sei, Jasmey. Não foi isso que perguntei.
+— Sei, Jasmey. E, se soubesse quem fez, estaria disposto a me contar?
 
 Tentei me lembrar de algum nome. Kaséia era uma das histórias que ouvíamos na Lebargan. Os sujeitos que voltavam das missões gostavam de contar o que tinham feito, mas nem sempre falavam de quem tinha dado as ordens ou de quem pilotava as embarcações.
 
@@ -588,69 +454,45 @@ Hardman voltou a olhar pro painel.
 
 — Quando a gente pegar a Fera, vai ser mais fácil entrar lá.
 
-— Talvez.
-
-Kurt estendeu a mão pra pegar o painel.
-
-— A gente pode terminar isso depois.
-
-Hardman segurou o aparelho.
-
-— Não. Podemos continuar.
-
-Kurt assentiu. Os dois voltaram a discutir o peso do equipamento.
+Hardman ficou olhando a imagem da cápsula. Kurt sugeriu que deixassem as contas pra mais tarde, mas o engenheiro preferiu continuar. Os dois voltaram a discutir o peso do equipamento, e eu não tive mais vontade de ficar ali.
 
 Levantei-me.
 
 ***
 
-Buni tava procurando O'reilly quando cheguei à cabine.
+Buni tava procurando O’reilly quando cheguei à cabine.
 
-— Chegou outra mensagem — disse ele.
+— Chegou outra mensagem, Jasmey! O O’reilly tá lendo.
 
-O'reilly veio atrás, com o comunicador na mão.
+O’reilly veio atrás, com o comunicador na mão.
 
-— Ainda não sabemos se é dela.
-
-— Mas lê pra ele, O'reilly.
+— Ainda não sabemos se é dela, Buni. Deixa eu mostrar pro Jasmey.
 
 Amanda pegou uma cadeira. Vivian tava perto de Buni e fez um sinal pra que ele se sentasse.
 
 O grandalhão sentou.
 
-O'reilly abriu o registro.
+O’reilly abriu o registro.
 
 — O intermediário diz que a mulher trabalhava num estabelecimento perto da rua dos tecidos. Diz que houve uma confusão com dois homens que tentaram impedir que ela fosse embora com um cliente.
 
 Buni levantou-se de novo.
 
-— ERA ELA!
+— ERA ELA! Era eu, O’reilly! Os dois tinham faca!
 
-— Calma, irmão.
-
-— Era eu! Os dois tinham faca!
-
-O'reilly assentiu.
-
-— Lembro do que vocês me contaram. Mas ainda não disseram onde ela está.
-
-— Pergunta!
-
-— Já perguntei. Vou pedir uma identificação do transporte e algum registro da viagem.
+— Eu lembro do que você contou, irmão. É por isso que já perguntei onde ela foi parar. Preciso de alguma coisa que ajude a gente a descobrir por onde saiu de Geores, se saiu.
 
 Buni olhou pra mim.
 
-— Jasmey, a gente pode voltar pra Geores?
+— Jasmey, se ela ainda tiver lá, a gente pode voltar? Eu sei chegar naquele lugar.
 
-— Agora?
+Porra, tinha acabado de conseguir o endereço do único sujeito que talvez pudesse nos ajudar com a Fera.
 
-— Se ela tiver lá.
-
-— Mas nem sabe se tá lá.
+— Mas a gente nem sabe se ela tá lá, Buni.
 
 Amanda apontou pro comunicador.
 
-— Deixa o O'reilly descobrir primeiro. Se ela saiu de Geores, não adianta voltar pra lá.
+— Deixa o O’reilly descobrir primeiro. Se ela saiu de Geores, não adianta voltar pra lá.
 
 Buni ficou quieto.
 
@@ -672,31 +514,17 @@ Hardman examinou a localização.
 
 Nixara mostrou o orçamento preliminar.
 
-— Tem. E tem um problema.
+— Tem. Veja quanto custa colocar aquela cápsula dentro dela.
 
-Olhei pro valor.
-
-— Caralho.
-
-— Pois é.
+Olhei pro valor. Porra, a tal da porta começava a parecer barata.
 
 Buni tornou a sentar-se. Vivian olhou pra mim, fez alguns sinais e apontou pro compartimento onde guardávamos nossos pertences.
 
-— O que foi?
+Não entendi de primeira. Hardman acompanhou o sinal que ela repetiu.
 
-Ela fez outro sinal.
+— Está se referindo ao Olho de Domongo?
 
-Hardman olhou pra ela.
-
-— O Olho de Domongo?
-
-Vivian assentiu.
-
-Luna aproximou-se.
-
-— Aquele que encontrou a Aurora?
-
-— Esse mesmo — respondi.
+Vivian assentiu. Luna, que já tinha me ouvido falar daquela coisa, se aproximou.
 
 A ruiva fez uma sequência de sinais. Hardman acompanhou, depois olhou pra nós.
 
@@ -710,39 +538,29 @@ Hardman continuou:
 
 — Por isso mesmo. Pelo que sabemos, a maior concentração restante é aquela que deixamos na Princesa do Inverno.
 
-— Então aponta pra prisão — falei.
+— Então, se a gente mandar o Olho procurar outra vez, vai apontar praquela porra de prisão.
 
-— Apontaria para o gerbe. Se o tiverem transferido, apontaria para onde estiver agora.
+— Para o gerbe, Jasmey. Se o tiverem transferido, apontará para onde estiver agora.
 
 Luna cruzou os braços.
 
-— E precisariam voltar à região onde encontraram a Aurora?
+— Mas vocês não precisam fazer isso perto da Aurora? Não entendi de onde aquele negócio tira a localização.
 
-Vivian negou.
+Vivian negou e fez mais alguns sinais.
 
-— Não — traduziu Hardman. — Só a Vivian consegue ativá-lo, mas pode fazê-lo de qualquer lugar da galáxia.
+— Só Vivian consegue ativá-lo, mas pode fazê-lo de qualquer lugar da galáxia — explicou Hardman.
 
 A ruiva apontou pro orçamento que Nixara segurava.
 
-— É, Vivian, eu sei — falei. — A gente podia ficar rico de novo.
+— Porra, Vivian, imagina se a gente conseguisse recuperar aquela carga.
 
-Ela assentiu.
+Ela apontou novamente pro orçamento. O’reilly se inclinou sobre a mesa.
 
-O'reilly olhou pra mim.
-
-— E como pretende entrar na prisão?
+— Ainda vamos precisar entrar no lugar em que guardaram aquilo, irmão. E sair, de preferência.
 
 — Com uma nave que não possam prender daquele jeito.
 
-Kord soltou o ar.
-
-— Lá vem ele de novo.
-
-Luna olhou pro Hardman.
-
-— Vocês não precisam procurar o gerbe agora, então.
-
-— Não — respondeu ele. — E saber em que direção ele se encontra não nos dá os meios para recuperá-lo.
+Kord soltou o ar. Hardman já tava explicando a Luna que não tinham motivo pra ativar o Olho naquela volta. Saber em que direção ficava o tesouro não nos dava meios de recuperá-lo.
 
 Nixara colocou o orçamento sobre a mesa.
 
@@ -770,22 +588,8 @@ Comecei a rir.
 
 Hardman ergueu a cabeça.
 
-— Como?
+— E pretende conseguir o dinheiro de que maneira, Jasmey?
 
-— Sei lá. Deve ter alguma coisa interessante pra fazer por lá.
+O’reilly pegou o painel de navegação. Começou a ler a relação de serviços do porto até chegar ao cassino. Hardman pediu que parasse de ler. Tarde demais.
 
-O'reilly pegou o painel de navegação.
-
-— Tem um cassino.
-
-Hardman fechou os olhos.
-
-— Não diga isso a ele.
-
-— Tem um cassino?
-
-O'reilly olhou pra mim.
-
-— Tem.
-
-— VAMOS PRA PORRA DO CASSINO!
+— Irmão, tu tinha que ter começado por aí! VAMOS PRA PORRA DO CASSINO!
