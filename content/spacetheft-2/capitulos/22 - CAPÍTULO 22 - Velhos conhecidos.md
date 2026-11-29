@@ -226,7 +226,7 @@ O’reilly voltou o rosto para ele.
 
 O homem se afastou. Zekko terminou de comer e olhou para Genrir.
 
-— Não conheço teu amigo — disse Zekko, olhando para Genrir.
+— Não conheço teu amigo — disse Zekko.
 
 O sujeito se apresentou. Quando Zekko perguntou de onde vinha, Genrir demorou um pouco para responder.
 
@@ -344,9 +344,7 @@ Mais tarde, enquanto empurravam uma das alavancas, Kord perguntou ao barbudo o q
 
 — Eu sei. Por isso não tô pedindo a ninguém que faça nada agora.
 
-O’reilly esperou que Buni terminasse de encaixar uma peça.
-
-O’reilly esperou o arquimestre se afastar de uma das bancadas.
+O’reilly esperou que Buni terminasse de encaixar uma peça e que o arquimestre se afastasse de uma das bancadas.
 
 — O Zekko me falou de uns caras que trabalham nas docas. Tem dois que perderam os companheiros depois que a gente saiu daqui. Quero conversar com eles.
 
@@ -476,7 +474,7 @@ O barbudo aproximou o rosto e conferiu a indicação antes de sorrir.
 
 Kord fechou a mão em torno do aparelho. Tinha passado o turno inteiro esperando ver aquela merda de luz mudar.
 
-Kord fechou a tampa. Olhou para Vivian, que estava sentada do outro lado da bancada. A ruiva sorriu quando ele fez o sinal que O’reilly acabara de lhe mostrar.
+Kord fechou a tampa e olhou para Vivian, que estava sentada do outro lado da bancada. A ruiva sorriu quando ele fez o sinal que O’reilly acabara de lhe mostrar.
 
 Zekko aproximou-se com sua comida. Buni fez espaço para que se sentasse. Genrir vinha atrás, reclamando que o filho da puta do arquimestre tinha mandado transportar a mesma caixa três vezes.
 
