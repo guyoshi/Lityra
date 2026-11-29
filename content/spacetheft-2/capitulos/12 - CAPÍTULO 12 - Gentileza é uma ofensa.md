@@ -1,6 +1,4 @@
-Nunca tinha visto uma estação espacial tão feia.
-
-Dava pra ver que tinham tentado deixar a porra bonita. Havia uma faixa de luzes amarelas acompanhando a estrutura externa, mas em alguns lugares a faixa desaparecia e voltava com luzes de outra cor. Uma das torres tinha sido substituída por um conjunto de módulos esféricos. A outra tava tão torta que cheguei a perguntar pro Hardman se tinha batido em alguma coisa.
+Nunca tinha visto uma estação espacial tão feia. Dava pra ver que tinham tentado deixar a porra bonita. Havia uma faixa de luzes amarelas acompanhando a estrutura externa, mas em alguns lugares a faixa desaparecia e voltava com luzes de outra cor. Uma das torres tinha sido substituída por um conjunto de módulos esféricos. A outra tava tão torta que cheguei a perguntar pro Hardman se tinha batido em alguma coisa.
 
 — Provavelmente. Não sei se vale a pena substituir toda a torre só pra endireitá-la, Jasmey. Talvez tenham outras prioridades.
 
@@ -62,11 +60,7 @@ Genrir perguntou o preço. Bastou o comerciante erguer três dedos e mostrar a u
 
 — Vai à merda. Pelo menos esse negócio não precisa de manutenção a cada volta, igual ao teu braço.
 
-Mais adiante, uma mulher tinha pendurado dezenas de pequenos frascos numa rede. Cada frasco continha um líquido de cor diferente. Buni parou pra ver um deles.
-
-A mulher ergueu a cabeça.
-
-Tinha um rosto estreito, dois pares de olhos e pequenas escamas escuras junto à boca.
+Mais adiante, uma mulher tinha pendurado dezenas de pequenos frascos numa rede. Cada frasco continha um líquido de cor diferente. Buni parou pra ver um deles. A mulher ergueu a cabeça. Tinha um rosto estreito, dois pares de olhos e pequenas escamas escuras junto à boca.
 
 — Quer beber, gordo? Chega pra cá que eu te mostro um negócio bom.
 
@@ -78,9 +72,7 @@ Buni se afastou depressa.
 
 — Que mulher mal-educada — resmungou.
 
-A mulher mandou um beijo na direção dele.
-
-Comecei a rir.
+A mulher mandou um beijo na direção dele. Comecei a rir.
 
 O’reilly parou numa loja de alimentos e pediu o preço de algumas frutas. O vendedor respondeu que era um sujeito de cara desagradável, mas que podia lhe arranjar um desconto.
 
@@ -90,13 +82,9 @@ O vendedor fez uma careta.
 
 — Amigo? Mal chegou aqui, homem.
 
-O’reilly olhou pra mim.
+O’reilly olhou pra mim. Dei de ombros.
 
-Dei de ombros.
-
-Quando chegamos à oficina que Nixara havia encontrado, descobrimos que a dona era da mesma espécie da mulher dos frascos. Tinha os quatro olhos de cor amarela, uma faixa vermelha amarrada em torno da cabeça e um avental que chegava quase até o chão. Dois sujeitos trabalhavam atrás dela, desmontando um emissor de campo.
-
-Nixara mostrou a confirmação do orçamento.
+Quando chegamos à oficina que Nixara havia encontrado, descobrimos que a dona era da mesma espécie da mulher dos frascos. Tinha os quatro olhos de cor amarela, uma faixa vermelha amarrada em torno da cabeça e um avental que chegava quase até o chão. Dois sujeitos trabalhavam atrás dela, desmontando um emissor de campo. Nixara mostrou a confirmação do orçamento.
 
 — Procuro a Suri. Mandei um orçamento pra ela pelo comunicador.
 
@@ -120,17 +108,11 @@ Suri olhou pra ele.
 
 Hardman abriu o painel. Suri aproximou o rosto da imagem que ele mostrava. O’reilly permaneceu ao lado dos dois enquanto discutiam as dimensões da cápsula e os instrumentos de que precisavam.
 
-A mulher concordou em ir até a doca pra examinar o equipamento. Antes de sairmos, ofereceu-nos uma bebida de cor branca que um dos funcionários trouxe numa jarra.
-
-O’reilly aceitou.
+A mulher concordou em ir até a doca pra examinar o equipamento. Antes de sairmos, ofereceu-nos uma bebida de cor branca que um dos funcionários trouxe numa jarra. O’reilly aceitou.
 
 — A senhora tem um estabelecimento admirável. Pelo que vi, deve possuir bastante experiência no que faz.
 
-Suri ficou imóvel.
-
-Um dos funcionários largou a ferramenta.
-
-O outro olhou pro O’reilly.
+Suri ficou imóvel. Um dos funcionários largou a ferramenta. O outro olhou pro O’reilly.
 
 — E trabalha com o quê, senhor? — perguntou a mulher.
 
@@ -156,7 +138,7 @@ Do outro lado da passagem, Amanda começou a rir.
 
 — O’reilly, irmão, vou mandar tu negociar com a Lebargan. Se der certo, a Nastácia ainda expulsa a gente de lá sem atirar.
 
-Amanda começou a rir de novo. O’reilly olhou pra oficina.
+Amanda riu ainda mais. O’reilly olhou pra oficina.
 
 — Pelo amor do Divino Sacerdote, Amanda, só disse que gostava do lugar. Nem falei do preço.
 
@@ -190,9 +172,7 @@ Olhei pro O’reilly.
 
 — Volta lá, irmão. Chama a mulher de puta.
 
-O’reilly nem olhou na minha direção.
-
-O vendedor começou a rir.
+O’reilly nem olhou na minha direção. O vendedor começou a rir.
 
 — Não chama de puta, pelo amor do Cosmos. Tem coisa que a gente fala brincando e tem coisa que é ofensa mesmo.
 
@@ -204,9 +184,7 @@ O homem apontou pro outro lado do mercado.
 
 — A Suri costuma ir ao salão de jogos depois que fecha a oficina. Se quiser resolver a situação, conversa com ela lá. De preferência sem avaliar o trabalho dela.
 
-O’reilly agradeceu.
-
-O vendedor ergueu as mãos.
+O’reilly agradeceu. O vendedor ergueu as mãos.
 
 — Sai da frente, seu traste.
 
@@ -218,9 +196,7 @@ O sujeito riu.
 
 ***
 
-A entrada do cassino era cercada por duas figuras gigantescas que projetavam moedas de luz sobre as pessoas. Sempre que alguém atravessava a abertura, as moedas se partiam em pequenos pontos luminosos que desapareciam no chão.
-
-Genrir passou pela entrada três vezes.
+A entrada do cassino era cercada por duas figuras gigantescas que projetavam moedas de luz sobre as pessoas. Sempre que alguém atravessava a abertura, as moedas se partiam em pequenos pontos luminosos que desapareciam no chão. Genrir passou pela entrada três vezes.
 
 — OLHA ISSO!
 
@@ -286,9 +262,7 @@ Luna passou o braço pelo meu.
 
 ***
 
-O jogo se chamava Queda.
-
-Havia uma plataforma circular debaixo de uma proteção transparente. No centro ficava uma esfera branca. O jogador escolhia uma das pequenas peças que apareciam na projeção, determinava a posição dela na plataforma e fazia a aposta. Quando a rodada começava, a esfera se movia de acordo com um campo gravitacional que mudava de direção. Se atingisse a peça escolhida, o jogador recebia de volta um valor determinado pela posição que havia selecionado.
+O jogo se chamava Queda. Havia uma plataforma circular debaixo de uma proteção transparente. No centro ficava uma esfera branca. O jogador escolhia uma das pequenas peças que apareciam na projeção, determinava a posição dela na plataforma e fazia a aposta. Quando a rodada começava, a esfera se movia de acordo com um campo gravitacional que mudava de direção. Se atingisse a peça escolhida, o jogador recebia de volta um valor determinado pela posição que havia selecionado.
 
 — Parece fácil — falei.
 
@@ -296,21 +270,11 @@ Luna escolheu uma peça na extremidade.
 
 — Então joga.
 
-Escolhi uma que ficava perto da esfera.
-
-O campo mudou.
-
-A esfera começou a se mover.
-
-Passou ao lado da minha peça e desceu pra outra extremidade da plataforma. Luna colocou as mãos sobre a mesa.
+Escolhi uma que ficava perto da esfera. O campo mudou. A esfera começou a se mover. Passou ao lado da minha peça e desceu pra outra extremidade da plataforma. Luna colocou as mãos sobre a mesa.
 
 — Vai, vai, vai...
 
-A esfera acertou a peça dela.
-
-A mesa acendeu.
-
-Luna começou a rir.
+A esfera acertou a peça dela. A mesa acendeu. Luna começou a rir.
 
 — Olha aí! — Luna recolheu o crédito que ganhou.
 
@@ -320,9 +284,7 @@ Luna começou a rir.
 
 Escolhi outra posição. Dessa vez, a esfera nem chegou perto.
 
-Na terceira rodada, Genrir apareceu atrás de mim e começou a apontar pras peças que eu deveria escolher. Escolhi uma diferente da que ele indicava.
-
-Perdi.
+Na terceira rodada, Genrir apareceu atrás de mim e começou a apontar pras peças que eu deveria escolher. Escolhi uma diferente da que ele indicava. Perdi.
 
 — Porra, Badrock, até o Buni joga melhor que tu!
 
@@ -338,15 +300,11 @@ Luna ganhou outra vez. Pegou meu disco antes que eu fizesse a aposta seguinte.
 
 — Então aponta pra peça que tu ia escolher.
 
-Apontei. A esfera passou tão longe da minha peça que nem tive o que dizer. Luna me devolveu o disco, toda satisfeita. O pior era que o Genrir tinha visto.
-
-Guardei o que restava.
+Apontei. A esfera passou tão longe da minha peça que nem tive o que dizer. Luna me devolveu o disco, toda satisfeita. O pior era que o Genrir tinha visto. Guardei o que restava.
 
 ***
 
-Encontramos O’reilly numa mesa onde seis jogadores discutiam sobre a posição de umas peças. Suri tava sentada de costas pra nós, com a faixa vermelha ainda amarrada na cabeça. Tinha um copo na mão e uma porrada de fichas sobre a mesa.
-
-O’reilly aproximou-se.
+Encontramos O’reilly numa mesa onde seis jogadores discutiam sobre a posição de umas peças. Suri tava sentada de costas pra nós, com a faixa vermelha ainda amarrada na cabeça. Tinha um copo na mão e uma porrada de fichas sobre a mesa. O’reilly aproximou-se.
 
 — Boa... — começou O’reilly, mas desistiu de completar a saudação quando a mulher virou os quatro olhos na direção dele.
 
@@ -366,9 +324,7 @@ Ele sentou.
 
 A mesa projetava uma série de pequenos módulos coloridos. Cada jogador tinha três embarcações, representadas por peças que se deslocavam entre os módulos. As peças carregavam quantidades diferentes de recursos e só podiam avançar se encontrassem uma rota que tivesse espaço suficiente pra recebê-las.
 
-O objetivo era chegar a um dos depósitos com o maior valor de carga.
-
-O’reilly examinou as posições.
+O objetivo era chegar a um dos depósitos com o maior valor de carga. O’reilly examinou as posições.
 
 — Já joguei uma versão disso em Nebora Prime.
 
@@ -386,9 +342,7 @@ Kurt aproximou-se junto de Hardman. Ficaram olhando a mesa enquanto a rodada com
 
 Um homem de pescoço grosso pediu autorização pra passar por uma delas. O’reilly mostrou o valor da taxa e ainda se ofereceu pra deixar o sujeito pagar depois. O homem xingou, pagou na hora e ficou olhando pro tabuleiro, provavelmente procurando um jeito de foder o O’reilly na volta seguinte.
 
-Na rodada seguinte, Suri moveu uma de suas peças por uma rota diferente. O’reilly aceitou trocar uma carga pequena por espaço no depósito dela.
-
-Hardman inclinou-se pra perto de Kurt.
+Na rodada seguinte, Suri moveu uma de suas peças por uma rota diferente. O’reilly aceitou trocar uma carga pequena por espaço no depósito dela. Hardman inclinou-se pra perto de Kurt.
 
 — Ele está reduzindo a quantidade de recursos que precisa transportar. A pontuação considera o valor das trocas também.
 
@@ -402,9 +356,7 @@ Hardman sorriu.
 
 Suri chegou ao depósito antes de todos. Tinha mais carga que O’reilly, mas havia gastado uma quantidade considerável de fichas durante a partida.
 
-Quando a mesa apresentou os resultados, O’reilly ficou em segundo lugar por uma diferença pequena.
-
-Suri deu uma gargalhada.
+Quando a mesa apresentou os resultados, O’reilly ficou em segundo lugar por uma diferença pequena. Suri deu uma gargalhada.
 
 — Seu filho da puta!
 
@@ -458,9 +410,7 @@ Ele olhou pra mim.
 
 ***
 
-Tinha uma arqueriana atendendo no balcão.
-
-Pedi duas doses de rum e, quando a mulher colocou os copos na minha frente, resolvi testar o que tinha aprendido.
+Tinha uma arqueriana atendendo no balcão. Pedi duas doses de rum e, quando a mulher colocou os copos na minha frente, resolvi testar o que tinha aprendido.
 
 — Obrigado, sua velha desgraçada.
 
@@ -474,7 +424,7 @@ Luna levou a mão à boca. Tentei lembrar o que o desgraçado do mercado tinha m
 
 A mulher apontou pra outra extremidade do balcão. Nem me deixou terminar. Tive que atravessar metade do salão carregando os dois copos enquanto Luna ria atrás de mim.
 
- — Seu imbecil.
+— Seu imbecil.
 
 — Porra, foi o cara que mandou falar assim.
 
@@ -482,13 +432,7 @@ A mulher apontou pra outra extremidade do balcão. Nem me deixou terminar. Tive 
 
 — E eu vou saber a idade dessa gente?
 
-Entreguei um dos copos a ela.
-
-Amanda e Vivian estavam sentadas perto de um painel que exibia imagens de embarcações antigas. Vivian tinha uma bandeja de pequenas coisas coloridas sobre a mesa. Amanda pegou uma delas e mordeu.
-
-Fez uma careta.
-
-A ruiva começou a rir.
+Entreguei um dos copos a ela. Amanda e Vivian estavam sentadas perto de um painel que exibia imagens de embarcações antigas. Vivian tinha uma bandeja de pequenas coisas coloridas sobre a mesa. Amanda pegou uma delas e mordeu. Fez uma careta. A ruiva começou a rir.
 
 — Isso é horrível — disse Amanda.
 
@@ -504,31 +448,17 @@ Amanda me ofereceu uma das coisas da bandeja. Devia ter desconfiado da cara da V
 
 — Suas filhas da puta.
 
-Vivian fez alguns sinais.
-
-Amanda sorriu.
+Vivian fez alguns sinais. Amanda sorriu.
 
 — Ela disse que você devia agradecer. É um cumprimento por aqui.
 
 — Ah, engraçadinha.
 
-Luna se sentou ao meu lado. Kord apareceu com uma garrafa e perguntou se podia experimentar alguma coisa da bandeja.
-
-Vivian fez que sim.
-
-Amanda começou a rir antes mesmo que o sujeito pegasse uma.
-
-Kord mastigou.
-
-Parou.
-
-Engoliu.
+Luna se sentou ao meu lado. Kord apareceu com uma garrafa e perguntou se podia experimentar alguma coisa da bandeja. Vivian fez que sim. Amanda começou a rir antes mesmo que o sujeito pegasse uma. Kord mastigou. Parou. Engoliu.
 
 — Porra, isso aqui lembra uma fruta que tinha em Sajir! Dá mais uma aí.
 
-Vivian abriu os olhos, surpresa, e Amanda empurrou a bandeja toda na direção dele.
-
-Kord sorriu.
+Vivian abriu os olhos, surpresa, e Amanda empurrou a bandeja toda na direção dele. Kord sorriu.
 
 — Obrigado, suas desgraçadas.
 
@@ -538,17 +468,13 @@ Vivian deu um tapa de leve no braço dele.
 
 O’reilly não ganhou nenhuma fortuna no cassino. As fichas que conseguiu mal pagavam as bebidas que tinha tomado, e perdeu parte delas na última rodada. O negócio bom veio depois, quando ele e Hardman voltaram a conversar com Suri sobre o trabalho na oficina.
 
-A mulher foi até a doca com a gente e examinou a cápsula. Confirmou que podia substituir o suporte danificado, testar o manipulador e verificar o casco. Tinha uma câmara de pressão que permitia testar o equipamento sem precisar colocá-lo num planeta.
-
-O preço continuava alto.
-
-Hardman e Kord passaram boa parte do turno na oficina. Vivian ajudou os dois. Grall e Genrir carregaram as peças, enquanto Kurt e Nixara acertavam o valor dos materiais. O’reilly ficou acompanhando o serviço e negociando o combustível.
+A mulher foi até a doca com a gente e examinou a cápsula. Confirmou que podia substituir o suporte danificado, testar o manipulador e verificar o casco. Tinha uma câmara de pressão que permitia testar o equipamento sem precisar colocá-lo num planeta. O preço continuava alto. Hardman e Kord passaram boa parte do turno na oficina. Vivian ajudou os dois. Grall e Genrir carregaram as peças, enquanto Kurt e Nixara acertavam o valor dos materiais. O’reilly ficou acompanhando o serviço e negociando o combustível.
 
 Eu também ajudei. Fiquei segurando uma lanterna por quase quarenta ectons, o que provavelmente foi a parte mais difícil do trabalho.
 
 — Um pouco mais para a esquerda, Jasmey. Minha esquerda, por favor.
 
-— Porra, Hardman, se tu virar de frente pra mim, a gente fica com a esquerda do mesmo lado!
+— Porra, Hardman, tu tá com a cabeça dentro da máquina! De que lado eu tenho que iluminar?
 
 O engenheiro ergueu a cabeça de dentro da máquina, indignado. Kurt se aproximou rindo e ofereceu-se pra segurar a lanterna.
 
@@ -570,13 +496,11 @@ Encontrei o grandalhão sentado perto da entrada da Prosépina. O’reilly tava 
 
 — Jasmey, olha isso!
 
-Sentei.
-
-O’reilly aumentou a imagem. Entre os nomes registrados, havia um que o intermediário tinha marcado. Abaixo, constavam a identificação de um transporte de passageiros e a indicação de saída de Geores.
+Sentei. O’reilly aumentou a imagem. Entre os nomes registrados, havia um que o intermediário tinha marcado. Abaixo, constavam a identificação de um transporte de passageiros e a indicação de saída de Geores.
 
 — É ela, Jasmey. Olha o que o homem escreveu aqui!
 
-— Buni, tu sabe se Madame era o nome dela mesmo? Porque aqui tem outro nome.
+— Buni, tu sabe se Madame era o nome dela mesmo?
 
 Ele ficou olhando pra imagem.
 
@@ -648,15 +572,11 @@ O engenheiro foi trocar de roupa na Prosépina. Kurt ficou perto da entrada, esp
 
 Acompanhei Hardman até a outra nave. Queria pegar uma garrafa que havia deixado no alojamento.
 
-Kord tava sentado junto à mesa com Vivian. O careca fazia um movimento estranho com as mãos. A ruiva balançava a cabeça e corrigia a posição dos dedos.
-
-Kord repetiu o movimento, mas Vivian negou.
+Kord tava sentado junto à mesa com Vivian. O careca fazia um movimento estranho com as mãos. A ruiva balançava a cabeça e corrigia a posição dos dedos. Kord repetiu o movimento, mas Vivian negou.
 
 — Porra, mulher, tu acabou de fazer desse jeito! Deixa eu ver devagar.
 
-Ela tornou a mostrar o sinal, segurou o pulso do careca e corrigiu a posição de dois dedos. Dessa vez, quando ele tentou sozinho, Vivian levantou o polegar. Kord comemorou.
-
-Olhei pros dois.
+Ela tornou a mostrar o sinal, segurou o pulso do careca e corrigiu a posição de dois dedos. Dessa vez, quando ele tentou sozinho, Vivian levantou o polegar. Kord comemorou. Olhei pros dois.
 
 — Que porra de sinal tu tá aprendendo, careca?
 
@@ -664,19 +584,9 @@ Kord fez o gesto na minha direção. Fiquei esperando que traduzisse. Vivian com
 
 — Aprende, Badrock. Aí tu vai descobrir.
 
-Fui buscar a garrafa.
+Fui buscar a garrafa. Quando voltei ao corredor, os dois já tinham saído da mesa. Estavam sentados num dos bancos junto ao visor, bem perto um do outro. Kord mostrava outro sinal. Vivian pegou a mão dele, ajeitou os dedos e depois encostou a cabeça em seu ombro. O careca ficou quieto. Ela ergueu o rosto. Kord passou a mão por trás da cabeça dela e a beijou.
 
-Quando voltei ao corredor, os dois já tinham saído da mesa. Estavam sentados num dos bancos junto ao visor, bem perto um do outro. Kord mostrava outro sinal. Vivian pegou a mão dele, ajeitou os dedos e depois encostou a cabeça em seu ombro.
-
-O careca ficou quieto.
-
-Ela ergueu o rosto.
-
-Kord passou a mão por trás da cabeça dela e a beijou.
-
-Parei perto da entrada da cabine.
-
-Não sabia se voltava pro alojamento ou se passava pelos dois. Acabei passando.
+Parei perto da entrada da cabine. Não sabia se voltava pro alojamento ou se passava pelos dois. Acabei passando.
 
 — Boa noite, seus desgraçados. Não vou nem oferecer rum, que pelo visto tão ocupados.
 
@@ -684,9 +594,7 @@ Kord virou a cabeça.
 
 — Se tu contar isso pro Genrir, Badrock, enfio essa garrafa no teu cu.
 
-Levantei a garrafa e continuei andando.
-
-Encontrei Hardman no corredor, usando um roupão que eu não sabia de onde tinha tirado.
+Levantei a garrafa e continuei andando. Encontrei Hardman no corredor, usando um roupão que eu não sabia de onde tinha tirado.
 
 — Porra, Hardman, tu comprou um vestido?
 
@@ -696,17 +604,11 @@ Apontei pra cabine.
 
 — Vai lá.
 
-Hardman passou por mim.
-
-Abri a garrafa.
+Hardman passou por mim. Abri a garrafa.
 
 — Kord, poderia me informar onde deixou a...
 
-Silêncio.
-
-Olhei pro corredor.
-
-Hardman voltou andando depressa. O sujeito tava vermelho até nas orelhas.
+Silêncio. Olhei pro corredor. Hardman voltou andando depressa. O sujeito tava vermelho até nas orelhas.
 
 — Ué, não achou o Kord? Ele tá ali no banco.
 
@@ -716,19 +618,13 @@ Hardman voltou andando depressa. O sujeito tava vermelho até nas orelhas.
 
 — Jasmey, por favor.
 
-Comecei a rir.
-
-Hardman entrou no alojamento e fechou a porta.
-
-Kord apareceu no corredor.
+Comecei a rir. Hardman entrou no alojamento e fechou a porta. Kord apareceu no corredor.
 
 — O que foi que tu fez com o Hardman, Badrock? O sujeito entrou ali, falou meu nome e saiu quase correndo.
 
 — Sei lá, careca. Vai ver teve vergonha do vestido.
 
-Kord olhou pra minha garrafa e estendeu a mão. Vivian apareceu atrás dele, pegou-o pelo braço e puxou-o de volta pra cabine. O filho da puta nem teve tempo de pedir a bebida.
-
-Fechei a garrafa.
+Kord olhou pra minha garrafa e estendeu a mão. Vivian apareceu atrás dele, pegou-o pelo braço e puxou-o de volta pra cabine. O filho da puta nem teve tempo de pedir a bebida. Fechei a garrafa.
 
 ***
 
@@ -736,13 +632,11 @@ Luna me encontrou na passagem entre as docas. Tinha acabado de se despedir de Su
 
 — A velha desgraçada gostou de você — falei.
 
-— Depois que o Hardman consertou a unidade dela, até me deu um abraço.
+— Depois do trabalho que o Hardman fez na oficina, até me deu um abraço.
 
-— Só não elogia o trabalho dele perto da mulher, senão vão mandar a gente devolver o dinheiro.
+— Só não elogia o trabalho dele perto da mulher, senão vão cobrar o desconto de volta.
 
-Luna riu.
-
-A estação tava mais silenciosa. Algumas das lojas haviam desligado as luzes. Do outro lado do visor, uma nave de transporte começava a se afastar das docas.
+Luna riu. A estação tava mais silenciosa. Algumas das lojas haviam desligado as luzes. Do outro lado do visor, uma nave de transporte começava a se afastar das docas.
 
 — A Nixara conseguiu uma rota boa — disse ela. — Tem um planeta antes de Valon onde dá pra abastecer sem pagar uma fortuna.
 
@@ -764,6 +658,6 @@ Luna sorriu.
 
 — Vai arriscar?
 
-Aproximei-me dela.
+Aproximei-me dela e segurei sua cintura.
 
-— Vou.
+— Se der merda, dessa vez tu vai ter que me levar junto.
