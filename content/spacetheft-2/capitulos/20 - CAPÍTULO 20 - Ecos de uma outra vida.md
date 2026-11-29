@@ -34,8 +34,6 @@ O corredor que levava ao núcleo estava diferente. As paredes haviam recebido um
 
 Amanda odiou perceber o quanto aquilo lhe trouxe alívio.
 
-***
-
 O homem que a recebeu no Salão de Conselho tinha uma armadura escura que lhe cobria o corpo até o pescoço. Amanda se lembrava vagamente dele de antes do ataque à Lebargan. O outro, que trazia as insígnias do Major nos ombros, tinha um sorriso desagradável e andava em torno da mesa central, batendo a ponta dos dedos sobre o metal.
 
 — Olha só quem voltou — disse ele. — Tava começando a achar que os amigos do Badrock não gostavam mais da nossa companhia.
@@ -148,8 +146,6 @@ Nastácia fechou os registros.
 
 Amanda olhou para os pulsos feridos. Gostaria muito que a capitã tivesse se preocupado com Eric daquela maneira.
 
-***
-
 Vek apareceu no corredor dos alojamentos enquanto o médico examinava as marcas nos pulsos de Amanda.
 
 Ela o viu pela abertura da porta e sentiu uma vontade quase infantil de chamá-lo. Tinha passado tantas voltas da vida ao lado daquele desgraçado que, por um instante, esperou que entrasse sorrindo, perguntando por que havia resolvido voltar.
@@ -258,8 +254,6 @@ O sujeito se levantou. Parecia querer dizer alguma coisa, mas acabou entregando 
 
 Vek saiu.
 
-***
-
 Os alojamentos de observação não eram celas. Amanda tinha uma cama, um lugar para lavar-se e um terminal que permitia solicitar refeições ou chamar os responsáveis pelo setor. Não podia abrir a porta sem autorização. Também não conseguia acessar a Unidale pelo terminal.
 
 Durante as primeiras horas, ocupou-se de examinar tudo que havia no quarto. O painel junto à cama continha apenas informações sobre o procedimento médico. A janela não abria e dava para uma seção interna do casco. Seel aparecia toda vez que alguém entrava.
@@ -317,8 +311,6 @@ Sira pegou a roupa que Amanda havia tirado.
 Amanda prometeu. A mulher saiu levando as roupas para lavar.
 
 Naquela hora, pela primeira vez desde que entrara na Lebargan, Amanda conseguiu pensar em alguma coisa além de Eric.
-
-***
 
 Nastácia veio buscá-la na volta seguinte.
 
@@ -427,8 +419,6 @@ Amanda não se levantou.
 Nastácia afastou-se do terminal.
 
 — O quarto ainda existe, Amanda.
-
-***
 
 O quarto ficava numa área que Amanda não conhecia.
 
