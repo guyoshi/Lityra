@@ -146,8 +146,6 @@ Hardman recolocou a miniatura sobre a mesa.
 
 — É pra isso que o velho usava o aparelho.
 
-Luna passou o dedo sobre a imagem da cápsula.
-
 Luna afastou a miniatura com cuidado pra mostrar de novo a imagem da cápsula.
 
 — E o que ele foi fazer em Valon, Vardek?
@@ -212,11 +210,9 @@ Hardman agradeceu sem sequer erguer os olhos do painel.
 
 — Nem eu quero destruir a Fera. Quero aquela porra inteira.
 
-Kord parou no meio do corredor.
+Kord parou no meio do corredor e tive que voltar até ele.
 
 — Badrock, presta atenção no que vou te falar.
-
-Kord parou no meio do corredor e tive que voltar até ele.
 
 — Eu vim buscar a máquina porque tu disse que era só isso. Se for pra tu começar a escolher quem vai trabalhar naquela merda de nave depois que tomar, já tira meu nome da lista.
 
