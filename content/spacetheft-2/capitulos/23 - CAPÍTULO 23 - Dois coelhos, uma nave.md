@@ -268,7 +268,7 @@ Desliguei a transmissão.
 
 — Se a gente parar, vai ficar preso de novo, Hardman. Tu acha que aquela mulher esqueceu a porra da prisão?
 
-O engenheiro abriu os registros de navegação da nave. O piloto de Rask havia mantido os dados do pedido de emergência no painel. Hardman copiou o arquivo enquanto eu tentava manter distância da unidade que nos acompanhava. Comparou a gravação com uma das imagens que Sargas havia nos entregado. Reconheci a estrutura dos suportes de energia, aquela mesma porra de metal atravessando o teto das máquinas. O Hardman tinha trabalhado perto dali.
+O engenheiro abriu os registros de navegação da nave. O piloto de Rask havia mantido os dados do pedido de emergência no painel. Hardman copiou o arquivo enquanto eu tentava manter distância da unidade que nos acompanhava. Pedi que voltasse a gravação até o momento em que o O’reilly apareceu. Reconheci a estrutura dos suportes de energia atrás do barbudo, aquela mesma porra de metal atravessando o teto das máquinas. O Hardman tinha trabalhado perto dali. Ele abriu também os registros da Fera que Sargas havia nos entregado, com a imagem externa da embarcação e a identificação do ataque.
 
 — Temos três posições registradas e um trecho de rota enviado junto à mensagem. É o mesmo tipo de registro que Sargas nos entregou.
 

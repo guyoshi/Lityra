@@ -1,14 +1,12 @@
-Amanda reconheceu o som antes de ver a nave.
-
-Havia uma frequência baixa que sempre acompanhava a abertura das grandes docas da Lebargan. Quando era mais nova, gostava de ficar perto da passagem entre as embarcações para observar as subnaves que retornavam de suas missões. Eric costumava adivinhar o modelo de cada uma antes mesmo de elas aparecerem. Tinha um orgulho ridículo quando acertava.
+Amanda reconheceu o som antes de ver a nave. Havia uma frequência baixa que sempre acompanhava a abertura das grandes docas da Lebargan. Quando era mais nova, gostava de ficar perto da passagem entre as embarcações para observar as subnaves que retornavam de suas missões. Eric costumava adivinhar o modelo de cada uma antes mesmo de elas aparecerem. Tinha um orgulho ridículo quando acertava.
 
 O mesmo som atravessou o casco da embarcação em que estava presa.
 
 O androide levantou-se do assento e veio até ela. Amanda já havia tentado soltar os fechos que prendiam seus pulsos. Conseguiu machucar a pele da mão direita e pouco mais que isso. Assim que o sujeito se aproximou, tentou acertá-lo com os pés. Ele se afastou o suficiente para evitar o golpe, soltou a contenção que prendia Amanda ao assento e a colocou de pé.
 
-— Pode me dizer onde estamos indo? Ou só sabe perguntar de chave?
+— Se tivesse me dito que era pra voltar pra casa, eu tinha arranjado uma roupa melhor.
 
-Ele não respondeu.
+O androide não respondeu.
 
 Quando a escotilha abriu, Amanda viu os Dales que aguardavam do outro lado. Dois deles usavam as insígnias do conselho. Atrás dos homens, havia uma equipe instalando placas novas no teto da doca. O cheiro de metal aquecido, o uniforme dos mecânicos e até as marcas de identificação no piso eram familiares.
 
@@ -26,11 +24,11 @@ Um dos guardas avançou para prendê-la pelo braço. O androide impediu o movime
 
 — A gente sabe, Seel. É pra lá que vamos levar ela.
 
-O androide permaneceu junto de Amanda enquanto o guarda consultava as ordens no bracelete. Seel. Era a primeira vez que ouvia o nome do sujeito.
+O androide permaneceu junto de Amanda enquanto o guarda consultava as ordens no bracelete. Ela repetiu o nome mentalmente. Pelo menos agora sabia como perguntar por ele.
 
 Atravessaram a doca. Alguns dos Dales que trabalhavam ali pararam para observá-la. Amanda reconheceu uma moça da origem oeste, que virou o rosto assim que seus olhares se encontraram. Mais adiante, um homem apontou na sua direção e falou alguma coisa que não conseguiu ouvir.
 
-Queria perguntar por que estavam olhando daquele jeito, mas sabia a resposta. Tinha ajudado a destruir parte da nave que lhes ensinaram a amar desde pequenos. Para aquelas pessoas, Eric merecera morrer.
+Teve vontade de chamar a moça pelo nome. Lembrou-se de quando as duas esperavam a liberação das subnaves, depois dos exercícios, e a garota reclamava do cheiro de óleo que ficava nas roupas. Talvez tivesse perdido alguém em Belzetar. Amanda preferiu continuar andando.
 
 O corredor que levava ao núcleo estava diferente. As paredes haviam recebido um revestimento novo e os antigos sinais de emergência tinham sido substituídos por projeções azuis. Em vários lugares ainda havia trabalhadores instalando cabos. A Lebargan parecia estar se recuperando bem.
 
@@ -54,15 +52,11 @@ O Major puxou uma cadeira. Amanda permaneceu de pé.
 
 Seel aguardava perto da porta. Nastácia fez um gesto para que se aproximasse.
 
-— Encontrou a chave?
+— Badrock estava com a chave?
 
-— Não, capitã. Badrock não informou sua localização.
+— Não consegui determinar, capitã. Cumpri a segunda instrução.
 
-— E a mulher?
-
-— Foi trazida conforme a segunda instrução.
-
-Nastácia assentiu. O Major abriu um painel e começou a examinar os dados que haviam sido recolhidos durante a captura.
+Nastácia olhou para Amanda. O Major abriu um painel e começou a examinar os dados que haviam sido recolhidos durante a captura.
 
 — Podíamos ter trazido os dois, capitã. O Badrock anda acompanhado de uma meia dúzia de idiotas. Não deve ser tão complicado pegar o resto.
 
@@ -70,11 +64,11 @@ Nastácia assentiu. O Major abriu um painel e começou a examinar os dados que h
 
 O Major largou o painel sobre a mesa.
 
-— Bom, pelo menos essa aqui sabe onde ele tá.
+— Pelo menos essa aqui pode dizer onde encontrar o resto do pessoal.
 
 Amanda sorriu para o sujeito.
 
-— Tava em Lylac quando teu amigo me pegou. Quer ir até lá conferir?
+— Tava em Lylac quando teu amigo me pegou. Se tu chegar lá depressa, ainda consegue pegar meu quarto.
 
 — Posso fazer você pensar um pouquinho melhor na resposta.
 
@@ -84,47 +78,39 @@ Nastácia não olhou para ele.
 
 O homem recuou. A capitã abriu um registro diante de Amanda. Era uma imagem antiga de Belzetar, com a posição dos depósitos inferiores indicada na projeção.
 
-— O Sr. Peron frequentava este setor antes de seu retiro. Os registros de manutenção foram parcialmente recuperados. Ele teve acesso a um lote de equipamentos que já não era utilizado pela tripulação.
+— Conhecia o Sr. Peron, Amanda?
 
-Amanda tentou compreender por que Nastácia estava falando de Peron. Não se lembrava de ter conversado com ele nas últimas voltas de sua vida. Lembrava-se de Jasmey chegar ao dormitório falando do sujeito e de Eric pedir que se apressasse para o rito de retiro.
+A capitã destacou um dos depósitos inferiores. Amanda não se lembrava de ter conversado com o velho nas últimas voltas de sua vida. Lembrava-se de Jasmey chegar ao dormitório falando dele e de Eric pedir que se apressasse para o rito de retiro.
 
-— E o que isso tem a ver comigo?
+— Conhecia. Todo mundo conhecia o Peron.
 
-— Peron entregou alguma coisa a Jasmey antes de morrer.
+— Ele procurou Badrock antes do retiro. Sabe por quê?
 
-Amanda sentiu o coração acelerar. Lembrou-se do orbe na mão de Jasmey, da palavra que ele havia pronunciado e da pequena chave que apareceu diante dos dois. Naquele momento, não tivera tempo de perguntar direito de onde vinha a peça. Estavam ocupados demais tentando compreender o que acontecera com a Lebargan e a Aurora.
+Amanda olhou para o depósito que a mulher havia destacado. Lembrou-se do orbe na mão de Jasmey e da chave que aparecera diante dos dois. Não tinha feito muitas perguntas naquela ocasião. Estavam ocupados demais tentando entender o que acontecera com a Aurora.
 
 — Não sei. O Jasmey conversava muito com o Peron. Tinha um carinho enorme pelo velho.
 
-— Badrock também tinha um motivo para retornar à Lebargan. Acreditava que conseguiria me retirar do comando?
+Nastácia abriu uma gravação recuperada dos arquivos de manutenção. Peron saía de um dos depósitos com uma pequena caixa aberta nas mãos. A imagem tremia toda vez que um dos equipamentos passava diante da câmera.
 
-— Acho que ele tinha outros motivos. A senhora podia começar perguntando ao Jelles, mas não vai dar muito certo.
+— Jelles conservava os registros de retirada de equipamento. Este não consta entre eles.
 
-O Major soltou uma risada. Nastácia permaneceu olhando para ela.
+A capitã deteve a imagem no momento em que Peron aproximou a mão do rosto para examinar o que encontrara. Amanda distinguiu o contorno de uma peça de metal entre os dedos do velho. A gravação não era nítida o suficiente para ler as letras, mas não precisava delas para reconhecer o arpão.
 
-— Peron encontrou naquele depósito uma peça cuja existência Jelles desconhecia. — A capitã abriu uma imagem recuperada dos arquivos. Era uma gravação do corredor de manutenção. O velho saía de um dos depósitos com uma pequena caixa aberta nas mãos. Nastácia ampliou a imagem até que Amanda conseguisse distinguir o contorno de uma peça de metal entre os dedos dele. — Temos registros de que procurou Badrock antes do retiro. E não há registro de que tenha devolvido a peça.
+— Não vi o Peron entregar nada ao Jasmey.
 
-Amanda baixou os olhos para o painel. A imagem não era nítida o suficiente para que lesse as letras no metal, mas não precisava delas para reconhecer o arpão.
+Nastácia deixou a imagem aberta.
 
-— Não vi o Peron entregar chave nenhuma ao Jasmey.
+— Onde está a chave que ele encontrou?
 
-Nastácia observou-a por um instante e fechou a projeção.
+O Major se aproximou. Amanda continuou olhando para a capitã.
 
-— Onde está a chave de Peron?
+— Antes de falar da chave, quero saber onde tá o corpo do meu irmão.
 
-Amanda não respondeu. O Major se aproximou, mas ela continuou olhando para a capitã.
-
-— Posso perguntar uma coisa?
-
-— Pode.
-
-— Onde tá o corpo do meu irmão?
-
-O silêncio que se seguiu foi breve. Nastácia recostou-se na cadeira.
+Nastácia recostou-se na cadeira.
 
 — Não foi recolhido.
 
-Amanda sentiu vontade de atravessar a mesa e arrancar o outro olho daquela mulher. A imagem de Eric ainda era tão nítida em sua memória que precisou desviar o rosto para não começar a chorar diante do Major.
+Amanda apertou a borda da mesa. Havia imaginado Eric numa das câmaras da enfermaria, ou pelo menos numa cápsula de transporte, esperando pelo rito que faziam quando um Dale morria. Precisou desviar o rosto para não começar a chorar diante do Major.
 
 — Então não tenho mais nada pra conversar com a senhora.
 
@@ -154,13 +140,13 @@ Seel aproximou-se da prisioneira. Antes de tocá-la, voltou o rosto para a capit
 
 O androide soltou os fechos dos pulsos de Amanda. Ela esfregou a pele ferida e olhou para a capitã, tentando entender que tipo de jogo a mulher pretendia fazer.
 
-— Pode me matar aqui mesmo, se é isso que tá querendo.
+— Se não vai deixar o teu amigo me bater, o que a senhora quer de mim?
 
 Nastácia fechou os registros.
 
-— Não quero matá-la.
+— Por enquanto, quero que se recupere.
 
-Amanda não conseguiu achar nada reconfortante naquelas palavras.
+Amanda olhou para os pulsos feridos. Gostaria muito que a capitã tivesse se preocupado com Eric daquela maneira.
 
 ***
 
@@ -178,27 +164,25 @@ Amanda esperou que ele olhasse na sua direção.
 
 Ele dispensou o médico e entrou no quarto. Seel permaneceu junto à porta.
 
-— Achei que você nunca mais fosse voltar pra Lebargan, Amanda.
+— Achei que nunca mais fosse te ver por aqui, Amanda.
 
-— Também achei. Pelo jeito, você arranjou uma promoção.
+— Também achei. Bonitas essas insígnias.
 
-Vek puxou uma cadeira para perto do leito.
+Vek puxou uma cadeira para perto do leito. Antes que pudesse se sentar, Amanda olhou para o símbolo dos Nove em seu uniforme.
 
-— Muita coisa aconteceu enquanto vocês estavam fora.
-
-— Eu vi. Inclusive a capitã cortando a garganta do Eric.
+— Tu tava lá quando ela matou o Eric, Vek?
 
 Ele baixou os olhos.
 
 — Sinto muito pelo Eric.
 
-— Sentiu muito quando perdeu a Saezi também. Não lembro de você ficar tão calmo daquela vez.
+— Não foi isso que perguntei. Quando a Saezi morreu, tu não quis ouvir nem o nome do Jasmey. Agora tá sentado aqui com essas insígnias e quer me dizer que sente muito?
 
 Vek ergueu a cabeça.
 
-— Não começa, Amanda.
+— Amanda, por favor.
 
-— Por quê? Você culpou o Jasmey por tudo que aconteceu com ela. Até quando descobriu o que o Jelles tava fazendo, continuou obedecendo ao filho da puta.
+— Tu continuou fazendo o que o Jelles mandava até depois de descobrir o que ele tinha feito!
 
 — E eu vi gente morrer quando o Badrock voltou com a brilhante ideia de jogar uma nave contra Belzetar. Tinha gente nossa naquela torre, Amanda.
 
@@ -206,17 +190,15 @@ Vek ergueu a cabeça.
 
 Vek ficou em silêncio. Amanda viu que ele trazia um painel com o registro que Nastácia havia solicitado. O símbolo da enfermaria blindada aparecia junto a uma relação de autorizações de comando que haviam sido recuperadas para a investigação da capitã.
 
+— Que negócio é esse, Vek?
+
+Ele seguiu o olhar de Amanda até a tela. Havia uma autorização associada à enfermaria blindada e, mais abaixo, o nome dele. Amanda estendeu a mão para o painel.
+
 — Foi você que acordou ela?
 
-Ele seguiu o olhar de Amanda até a tela. Não tentou escondê-la.
+Vek olhou para a porta e depois voltou a olhar para Amanda.
 
-— O que te faz pensar isso?
-
-— Você nunca ia conseguir essa posição com a Nastácia se tivesse ficado esperando ela acordar.
-
-Vek soltou uma risada curta.
-
-— Continua achando que todo mundo só faz as coisas pra conseguir um lugar melhor na nave.
+— Olha você mesma.
 
 Abriu o registro. A imagem mostrava o compartimento de controle de Belzetar durante os alarmes. Amanda reconheceu a cadeira de Jelles, embora parte da estrutura estivesse fora do enquadramento. Um homem entrou correndo e se aproximou do pequeno alojamento de segurança junto ao posto de comando.
 
@@ -224,31 +206,43 @@ Era Vek.
 
 Ele aproximou o bracelete do painel e conseguiu abrir a proteção. Retirou alguma coisa de dentro do compartimento. Amanda reconheceu a forma da chave antes mesmo que o sujeito fechasse a mão.
 
-— O Jelles tinha autorizado meu acesso aos controles quando me mandou atrás de vocês — explicou Vek. — Voltei à doca assim que percebi que o Badrock tava levando a nave pra cima da torre. O pessoal já tava abandonando os postos. Consegui chegar lá antes do impacto.
+— O Jelles tinha liberado meu acesso quando me mandou atrás de vocês. Voltei assim que vi pra onde o Badrock tava levando aquela nave.
 
-A gravação terminou. Vek abriu outra, obtida dos registros da enfermaria blindada. A imagem era de qualidade pior. Mostrava uma mulher deitada dentro da câmara de cura e dois médicos discutindo com um homem que Amanda identificou pela roupa.
+Amanda aproximou-se da tela. O pessoal abandonava os postos enquanto Vek se afastava com a chave.
+
+— Tu pegou isso antes de Belzetar cair?
+
+— Tive sorte. A parte em que eu tava cedeu logo depois que saí.
+
+A gravação terminou. Amanda tocou a identificação da enfermaria, e Vek abriu o arquivo correspondente. A imagem era de qualidade pior. Mostrava uma mulher deitada dentro da câmara de cura e dois médicos discutindo com um homem que Amanda identificou pela roupa.
 
 Vek inseriu a chave no posto de autorização médica.
 
-— Os médicos diziam que ela precisava de mais tempo. Tavam esperando uma ordem do Jelles pra iniciar o próximo estágio de recuperação. Só que o capitão não tava mais respondendo e a gente tava perdendo o controle dos sistemas.
+Na gravação, um dos médicos afastou Vek do posto. Discutiram alguma coisa que o áudio ruim não permitia ouvir. O médico apontou para os indicadores da câmara, consultou o outro profissional e tornou a verificar a autorização. A proteção começou a se abrir.
 
-A imagem mostrou um dos médicos se aproximando da câmara e verificando as leituras. Vek ficou ao lado dele. A proteção da câmara começou a se abrir.
+— Disseram que preferiam deixar ela mais um tempo na câmara — explicou Vek. — Tavam esperando a autorização do Jelles. Com a chave, puderam iniciar a recuperação sem ele.
 
-— Não foi a chave que curou a capitã, Amanda. Ela já tava em condições de despertar. Eu só devolvi aos médicos a autorização que precisavam.
+Amanda olhou para a mulher deitada dentro do equipamento.
 
-Amanda observou a mulher dentro da câmara. Nastácia movia a cabeça devagar. Um dos médicos tentou ajustar o equipamento, e Vek se inclinou na direção dela. A capitã abriu o olho esquerdo.
+— E tu sabia que ela ia acordar?
+
+— Os médicos disseram que tinha condição. Não sabia nem se ainda ia ter uma nave quando ela conseguisse falar.
+
+Nastácia movia a cabeça devagar. Um dos médicos tentou ajustar o equipamento, e Vek se inclinou na direção dela. A capitã abriu o olho esquerdo.
 
 A gravação terminou. Amanda lembrou-se de Vek brincando sobre desligar os aparelhos da capitã, no dormitório, quando Jasmey lhes contara da proposta de Jelles. Naquela época, os três ainda conseguiam rir de quase tudo.
 
-— Você tinha tanto medo do Jelles que achou que qualquer coisa seria melhor que ele.
+— Tu sabia o que o Jelles tinha feito e continuou obedecendo a ele. Aí pegou a chave e acordou a Nastácia.
 
 Vek desligou o painel.
 
-— A Lebargan ia acabar, Amanda. Eu não tinha tempo pra ficar discutindo quem era a melhor pessoa da galáxia.
+— A Lebargan ia acabar, Amanda. O pessoal tava morrendo naquela torre. Fiz o que consegui pra não perder a nave inteira.
 
-— E o Eric tava vivo quando ela acordou?
+Amanda lembrou-se do convés, das ordens de Nastácia e de Eric de joelhos.
 
-Ele demorou a responder.
+— O Eric ainda tava vivo quando tu fez isso?
+
+Vek demorou a responder.
 
 — Tava.
 
@@ -288,13 +282,15 @@ Sira esperou que a porta se fechasse.
 
 Amanda pegou o uniforme.
 
-— O que aconteceu aqui depois que a gente saiu? Vi um monte de gente comemorando a volta da Nastácia.
+— Vi o pessoal comemorando quando cheguei. A Nastácia conseguiu recuperar tudo isso mesmo?
 
-— O pessoal gosta dela. Principalmente agora que tem nave pra pilotar de novo e os alojamentos tão funcionando.
+— Muita coisa. Agora tem nave pra pilotar de novo, os alojamentos tão funcionando. O pessoal tá contente.
 
-— E quem não gosta?
+Amanda lembrou-se da moça que desviara o rosto na doca.
 
-Sira abriu o armário de roupas. Tirou uma toalha e colocou-a sobre a cama.
+— E o pessoal que ajudou a gente a sair?
+
+Sira abriu o armário de roupas, tirou uma toalha e colocou-a sobre a cama. Ficou de costas para a porta.
 
 — Você lembra do Kole, da manutenção? Ele abriu uma das saídas pra vocês naquela volta.
 
@@ -304,15 +300,15 @@ Amanda assentiu. Não tinha falado diretamente com todos os que colaboraram com 
 
 A mulher falava tão baixo que Amanda teve de se aproximar.
 
-— Ainda tem gente tentando ajudar?
+— E não tem ninguém procurando eles?
 
-Sira olhou para a porta.
+Sira olhou para a porta. Abaixou-se para recolher uma das peças de roupa que Amanda deixara sobre o leito.
 
-— Tem gente tentando entender o que aconteceu com os outros. Não sei quem tá falando com quem. Mas, se quiser procurar, não olha as conversas que tão abertas na Unidale. O pessoal deixa umas mensagens nos avisos de manutenção da origem oeste. Procura os avisos que o Kole costumava atualizar.
+— Lembra dos avisos que a manutenção mandava pra origem oeste? A gente tinha que ler aquilo toda vez que mudavam uma passagem. Eu vi umas mensagens estranhas nos que o Kole costumava atualizar, mesmo depois de prenderem ele. Tenta procurar por lá se conseguir usar o arquivo da seção.
 
-— Você consegue acessar esses registros?
+Amanda olhou para o terminal junto à cama. Sira negou com a cabeça.
 
-— No terminal daqui, não. A gente usa o arquivo da seção quando precisa conferir uma autorização antiga.
+— Esse daqui não tem acesso, não. Só no arquivo.
 
 Sira pegou a roupa que Amanda havia tirado.
 
@@ -328,15 +324,15 @@ Nastácia veio buscá-la na volta seguinte.
 
 Não trouxe o Major nem o Magistrate. Seel acompanhava a capitã, mas permaneceu a certa distância enquanto as duas atravessavam o corredor. Amanda não sabia para onde estavam indo. Tinha vestido a roupa que Sira lhe dera, sem colocar as insígnias que a acompanhavam.
 
-— Ainda está com dor nos pulsos? — perguntou Nastácia.
+Nastácia olhou para as mãos de Amanda durante o caminho.
 
-— Não preciso que a senhora se preocupe com isso.
+— O médico disse que não precisará voltar à enfermaria.
 
-A capitã continuou andando.
+— Que bom. Então pode me deixar ir embora.
 
-— Pedi que recuperassem seu registro de ingresso na Ala 66. Há informações que gostaria de conferir com você.
+— Solicitei ao arquivo seu registro de ingresso na Ala 66. Gostaria que o examinasse.
 
-— Sobre a minha infância? Não vai encontrar o Jasmey lá, capitã.
+— Se tá procurando o Jasmey, não vai encontrar ele na minha ficha, capitã.
 
 Nastácia não respondeu. Parou diante de uma sala de arquivos junto à origem oeste e autorizou a entrada. Havia dois terminais de consulta, algumas caixas antigas e um painel que mostrava os registros disponíveis. A capitã chamou um dos responsáveis pelo setor.
 
@@ -386,7 +382,7 @@ Abriu a relação e mostrou a Amanda onde encontrar os registros.
 
 Ela esperou que se afastasse antes de abrir o primeiro arquivo. Era uma imagem de uma menina sentada no chão de um quarto. Tinha um brinquedo nas mãos, uma pequena embarcação de cor azul. Atrás dela havia uma parede clara, com um desenho de estrelas e círculos feitos com tinta de várias cores.
 
-Amanda aproximou o rosto da tela. A menina era parecida com ela. Muito parecida.
+Amanda aproximou o rosto da tela. Reconheceu o corte do cabelo que os instrutores a obrigavam a manter quando era pequena. Só que a garota da imagem não usava a roupa da ala.
 
 Abriu outra imagem. A garota estava deitada sobre uma cama, segurando o mesmo brinquedo. Uma mulher de cabelos negros, com alguns fios brancos, inclinava-se sobre ela. O rosto da mulher aparecia apenas de lado.
 
@@ -400,7 +396,7 @@ Na gravação seguinte, a capitã estava sentada no chão. A menina tentava enca
 
 A criança tentou novamente. Quando conseguiu, ergueu o brinquedo acima da cabeça e começou a rir. Nastácia sorriu, afastou os cabelos do rosto da menina e lhe deu um beijo na testa.
 
-Amanda interrompeu a gravação. Não lembrava de nada daquilo. A voz da criança parecia estranha. O quarto, não. Havia alguma coisa nas paredes, na posição dos móveis e na forma como a janela deixava entrar a luz azul que lhe era familiar de um jeito que não conseguia explicar.
+Amanda interrompeu a gravação. Não reconheceu a voz da criança. Voltou alguns quadros e ficou olhando para o armário junto à janela. Tinha procurado os mesmos círculos coloridos em outros alojamentos, quando era pequena, sem nunca encontrá-los. Não lembrava por quê.
 
 Voltou ao início da gravação. A pequena embarcação azul passou outra vez pela tela. Amanda tentou lembrar-se de alguma coisa semelhante nos alojamentos da Ala 66. Não tinham brinquedos ali. Pelo menos não lembrava de ter visto nenhum.
 
@@ -410,7 +406,7 @@ Amanda procurou Eric nas imagens. Não o encontrou.
 
 — Que porra é essa?
 
-Abriu a ficha de ingresso na ala novamente. A imagem da menina e a fotografia do registro tinham diferenças na roupa e no comprimento dos cabelos. O rosto, porém, era o mesmo.
+Abriu a ficha de ingresso na ala novamente. Colocou a fotografia de ingresso ao lado da imagem da menina. Afastou um pouco os cabelos do próprio rosto e olhou novamente para as duas.
 
 A voz de Nastácia veio de trás dela.
 
@@ -418,23 +414,19 @@ A voz de Nastácia veio de trás dela.
 
 Amanda virou-se. A capitã estava sozinha. O responsável pelos arquivos não estava mais na sala.
 
-— Quem é essa garota?
+— De onde a senhora tirou essas imagens?
 
-Nastácia aproximou-se da tela.
-
-— Você não se lembra?
-
-— Se lembrasse, não tava perguntando.
-
-A mulher observou a fotografia. Tocou a borda do terminal com os dedos.
+Nastácia aproximou-se da tela. Ficou olhando para a gravação pausada, para a criança que erguia a nave azul.
 
 — Venha comigo.
 
-Amanda permaneceu sentada.
+Amanda não se levantou.
 
-— Quero saber quem é ela.
+— Não vou pra lugar nenhum enquanto a senhora não me disser quem é essa garota.
 
-— E eu pretendo lhe mostrar.
+Nastácia afastou-se do terminal.
+
+— O quarto ainda existe, Amanda.
 
 ***
 
@@ -446,53 +438,45 @@ Amanda parou na entrada. Nastácia atravessou o quarto para pegar a pequena emba
 
 Ela o segurou sem pensar. Tinha uma parte áspera junto à extremidade. Passou o polegar sobre aquela região. Havia pequenas marcas, feitas provavelmente por alguém que insistira em encaixar a peça do lado errado.
 
-Uma sensação estranha percorreu seu corpo. Não era uma lembrança. Era a certeza de que já havia feito aquele movimento antes.
+O polegar de Amanda encontrou uma pequena ranhura atrás da peça. Sem pensar, pressionou-a e a embarcação se abriu. Ficou olhando para o brinquedo. Não lembrava de ter aprendido a fazer aquilo.
 
-— Por que eu não lembro disso?
+— Onde conseguiu isso?
 
-Nastácia ficou perto da janela.
+Nastácia permaneceu perto da janela.
 
-— Há muitas coisas de que não se lembra, Amanda.
+— Você gostava muito dele.
 
-— E por que a senhora tava com aquela menina?
+Amanda ergueu a cabeça.
 
-A capitã olhou para o brinquedo.
-
-— Não é necessário que continue falando dela como se fosse outra pessoa.
+— Por que eu tava aqui?
 
 Amanda sentiu um frio no estômago. Devolveu a pequena embarcação à prateleira.
 
-— O Eric nunca falou desse lugar.
+— O Eric nunca falou desse lugar. Nem uma vez. Ele conhecia a senhora?
 
-— O que gostaria que ele lhe dissesse?
+Nastácia aproximou-se e Amanda colocou o brinquedo na prateleira.
 
-— Que eu vivi aqui. Que conhecia a senhora antes de entrar na ala. Qualquer coisa!
+— Sempre teve grande afeição por ele.
 
-Nastácia aproximou-se.
+— Era meu irmão, porra! Se ele soubesse que eu...
 
-— Gostava muito dele.
-
-— Era meu irmão.
-
-A capitã não respondeu. Amanda odiou o silêncio daquela mulher.
+Amanda parou. Não queria discutir o que Eric sabia com a mulher que o havia matado.
 
 — A senhora matou ele. Eu vi o que fez. E agora quer me trazer aqui e mostrar um monte de fotografia como se isso mudasse alguma coisa?
 
 Nastácia olhou para a janela.
 
-— Eric tomou decisões que colocaram a Lebargan em risco. Não foi o único.
+— Eric sabia o que estava fazendo quando ajudou Badrock a sair da Lebargan.
 
-— Ele salvou a gente!
+— Ele salvou a gente! Se a senhora tivesse me encontrado naquele dia, eu teria feito a mesma coisa que ele!
 
-— Sim. Salvou vocês.
+Nastácia voltou-se para ela. Amanda limpou o rosto com a manga.
 
-Amanda sentiu as lágrimas escorrerem. Limpou o rosto com a manga.
+— Então por que não me matou também?
 
-— Então por que eu tô viva?
+A capitã olhou para os pulsos de Amanda.
 
-Nastácia voltou-se para ela.
-
-— Porque não vou permitir que continue destruindo a própria vida por decisões que não compreende.
+— Não pretendo perdê-la.
 
 — Não é a senhora que vai decidir isso.
 
@@ -500,13 +484,13 @@ Amanda caminhou para a porta. Antes que chegasse à saída, ouviu o mecanismo de
 
 Virou-se para a capitã.
 
-— Abre.
+— Abre essa porta.
 
 Nastácia caminhou em sua direção.
 
-— Preciso que escute o que tenho a lhe dizer.
+— Amanda, afaste-se da saída.
 
-— Não quero mais ouvir porra nenhuma!
+— ABRE ESSA PORRA!
 
 Amanda tentou passar pela mulher. Nastácia segurou-lhe o pulso, desviou do golpe que veio em seguida e a empurrou contra a parede. Amanda bateu o ombro no revestimento. Tentou acertar a capitã com o joelho, mas Nastácia bloqueou o movimento e prendeu seu braço atrás do corpo.
 
@@ -518,13 +502,9 @@ Conseguiu libertar uma das mãos e acertar a mulher perto da face queimada. Nast
 
 Amanda tentou levantar-se. A mulher a segurou pelos ombros.
 
-— Você não faz ideia de quem é, Amanda.
+Nastácia passou a mão pelos cabelos de Amanda, afastando-os de seu rosto. Amanda reconheceu o gesto que vira na gravação. Tentou se afastar, mas a capitã não soltou seus ombros.
 
-— E a senhora faz?
-
-Nastácia passou a mão pelos cabelos dela, afastando-os de seu rosto. O gesto a assustou mais que o golpe que recebera.
-
-— Melhor do que você imagina.
+— Não toca em mim.
 
 Amanda viu a capitã alcançar um pequeno aparelho que estava guardado junto à cama. Tentou afastar o braço dela, mas não conseguiu. Sentiu o contato frio de uma das extremidades do equipamento junto à cabeça.
 
