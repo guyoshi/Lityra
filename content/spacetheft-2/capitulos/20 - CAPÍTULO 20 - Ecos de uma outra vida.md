@@ -42,9 +42,7 @@ O homem que a recebeu no Salão de Conselho tinha uma armadura escura que lhe co
 
 — Olha só quem voltou — disse ele. — Tava começando a achar que os amigos do Badrock não gostavam mais da nossa companhia.
 
-Amanda olhou para a mulher sentada ao fundo.
-
-Nastácia vestia branco. Os cabelos compridos, atravessados por mechas da mesma cor, estavam presos atrás da cabeça. A queimadura que cobria o lado direito de seu rosto deixava à mostra parte dos dentes. Amanda se lembrava das transmissões da capitã antes do ataque. Quando era pequena, tinha medo de vê-la durante os exercícios. Depois passou a admirar aquela mulher.
+Amanda olhou para a mulher sentada ao fundo. Nastácia vestia branco. Os cabelos compridos, atravessados por mechas da mesma cor, estavam presos atrás da cabeça. A queimadura que cobria o lado direito de seu rosto deixava à mostra parte dos dentes. Amanda se lembrava das transmissões da capitã antes do ataque. Quando era pequena, tinha medo de vê-la durante os exercícios. Depois passou a admirar aquela mulher.
 
 Não havia mais nada daquela admiração quando olhou para o olho esquerdo de Nastácia.
 
@@ -240,9 +238,7 @@ A imagem mostrou um dos médicos se aproximando da câmara e verificando as leit
 
 Amanda observou a mulher dentro da câmara. Nastácia movia a cabeça devagar. Um dos médicos tentou ajustar o equipamento, e Vek se inclinou na direção dela. A capitã abriu o olho esquerdo.
 
-A gravação terminou.
-
-Amanda lembrou-se de Vek brincando sobre desligar os aparelhos da capitã, no dormitório, quando Jasmey lhes contara da proposta de Jelles. Naquela época, os três ainda conseguiam rir de quase tudo.
+A gravação terminou. Amanda lembrou-se de Vek brincando sobre desligar os aparelhos da capitã, no dormitório, quando Jasmey lhes contara da proposta de Jelles. Naquela época, os três ainda conseguiam rir de quase tudo.
 
 — Você tinha tanto medo do Jelles que achou que qualquer coisa seria melhor que ele.
 
@@ -346,9 +342,7 @@ Nastácia não respondeu. Parou diante de uma sala de arquivos junto à origem o
 
 — Libere os documentos referentes à Amanda. Quero que ela possa examiná-los.
 
-O homem confirmou a autorização.
-
-Nastácia olhou para Amanda.
+O homem confirmou a autorização, e Nastácia voltou-se para Amanda.
 
 — Voltarei depois de terminar uma reunião. Não será necessário que permaneça no alojamento enquanto estiver aqui.
 
@@ -390,19 +384,13 @@ Abriu a relação e mostrou a Amanda onde encontrar os registros.
 
 — Se precisar de mim, tô na outra sala.
 
-Ela esperou que se afastasse.
+Ela esperou que se afastasse antes de abrir o primeiro arquivo. Era uma imagem de uma menina sentada no chão de um quarto. Tinha um brinquedo nas mãos, uma pequena embarcação de cor azul. Atrás dela havia uma parede clara, com um desenho de estrelas e círculos feitos com tinta de várias cores.
 
-O primeiro arquivo era uma imagem de uma menina sentada no chão de um quarto. Tinha um brinquedo nas mãos, uma pequena embarcação de cor azul. Atrás dela havia uma parede clara, com um desenho de estrelas e círculos feitos com tinta de várias cores.
-
-Amanda aproximou o rosto da tela.
-
-A menina era parecida com ela. Muito parecida.
+Amanda aproximou o rosto da tela. A menina era parecida com ela. Muito parecida.
 
 Abriu outra imagem. A garota estava deitada sobre uma cama, segurando o mesmo brinquedo. Uma mulher de cabelos negros, com alguns fios brancos, inclinava-se sobre ela. O rosto da mulher aparecia apenas de lado.
 
-Amanda reconheceu Nastácia.
-
-Não havia queimadura em seu rosto.
+Amanda reconheceu Nastácia, embora ainda não houvesse queimadura em seu rosto.
 
 Na gravação seguinte, a capitã estava sentada no chão. A menina tentava encaixar uma peça na pequena embarcação azul. Nastácia segurava outra peça e esperava que a garota percebesse que a estava colocando do lado errado.
 
@@ -412,13 +400,9 @@ Na gravação seguinte, a capitã estava sentada no chão. A menina tentava enca
 
 A criança tentou novamente. Quando conseguiu, ergueu o brinquedo acima da cabeça e começou a rir. Nastácia sorriu, afastou os cabelos do rosto da menina e lhe deu um beijo na testa.
 
-Amanda interrompeu a gravação.
+Amanda interrompeu a gravação. Não lembrava de nada daquilo. A voz da criança parecia estranha. O quarto, não. Havia alguma coisa nas paredes, na posição dos móveis e na forma como a janela deixava entrar a luz azul que lhe era familiar de um jeito que não conseguia explicar.
 
-Não lembrava de nada daquilo. A voz da criança parecia estranha. O quarto, não. Havia alguma coisa nas paredes, na posição dos móveis e na forma como a janela deixava entrar a luz azul que lhe era familiar de um jeito que não conseguia explicar.
-
-Voltou ao início da gravação.
-
-A pequena embarcação azul passou outra vez pela tela. Amanda tentou lembrar-se de alguma coisa semelhante nos alojamentos da Ala 66. Não tinham brinquedos ali. Pelo menos não lembrava de ter visto nenhum.
+Voltou ao início da gravação. A pequena embarcação azul passou outra vez pela tela. Amanda tentou lembrar-se de alguma coisa semelhante nos alojamentos da Ala 66. Não tinham brinquedos ali. Pelo menos não lembrava de ter visto nenhum.
 
 Encontrou mais duas imagens. Em uma delas, a menina dormia encostada no braço de Nastácia. Na outra, as duas estavam junto à janela do quarto. A capitã apontava para alguma coisa do lado de fora.
 
@@ -458,13 +442,9 @@ O quarto ficava numa área que Amanda não conhecia.
 
 Havia uma janela comprida junto à parede, uma cama baixa e um armário com algumas prateleiras abertas. Os desenhos de estrelas ainda estavam na parede, embora tivessem perdido parte da cor. O brinquedo azul descansava sobre uma das prateleiras.
 
-Amanda parou na entrada.
+Amanda parou na entrada. Nastácia atravessou o quarto para pegar a pequena embarcação. Uma das peças que aparecia nas gravações tinha se soltado. A capitã encaixou-a e entregou o brinquedo a Amanda.
 
-Nastácia atravessou o quarto e pegou a pequena embarcação. Uma das peças que aparecia nas gravações tinha se soltado. A capitã encaixou-a e entregou o brinquedo a Amanda.
-
-Ela o segurou sem pensar.
-
-Tinha uma parte áspera junto à extremidade. Passou o polegar sobre aquela região. Havia pequenas marcas, feitas provavelmente por alguém que insistira em encaixar a peça do lado errado.
+Ela o segurou sem pensar. Tinha uma parte áspera junto à extremidade. Passou o polegar sobre aquela região. Havia pequenas marcas, feitas provavelmente por alguém que insistira em encaixar a peça do lado errado.
 
 Uma sensação estranha percorreu seu corpo. Não era uma lembrança. Era a certeza de que já havia feito aquele movimento antes.
 

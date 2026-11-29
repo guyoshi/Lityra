@@ -14,7 +14,7 @@ Soltei os controles. A cápsula girou, bateu novamente contra a superfície que 
 
 Quando o movimento diminuiu, a luz externa revelou uma parede de cor avermelhada. Havia dobras enormes naquela superfície, algumas cobertas por uma camada esbranquiçada que se desprendia em pedaços. Um dos pedaços passou diante do visor e ficou preso a um dos suportes.
 
-Luna soltou a perna debaixo da caixa.
+Luna soltou a perna debaixo da caixa, com os olhos fixos no material que se desprendia da parede.
 
 — Que nojo, querido.
 
@@ -272,7 +272,7 @@ A água tava cheia de organismos que brilhavam em azul. Uma massa escura se afas
 
 — Estamos fora! — gritou Tessel.
 
-Tentei levar a cápsula na direção contrária à criatura. O propulsor restante respondeu durante alguns segundos e parou. As luzes externas se apagaram, seguidas por parte dos instrumentos.
+Tentei levar a cápsula na direção contrária à criatura. O propulsor restante respondeu durante alguns segundos e parou. As luzes externas se apagaram, seguidas por parte dos instrumentos. Tessel ainda conseguiu gravar os últimos quadros da câmera, nos quais apareciam as estruturas laterais da criatura. Pela forma delas, disse que provavelmente era uma fêmea. Não tive vontade de pedir que acendesse a luz pra ter certeza.
 
 — Que porra é essa?
 
