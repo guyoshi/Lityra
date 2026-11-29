@@ -8,7 +8,7 @@ A projeção da Lebargan ocupava a parte central do salão. As seções que aind
 
 — Quatro? Devia ter ido tomar banho no teu. No meu foram seis. — O companheiro ergueu a garrafa para o holograma. — Viva a capitã!
 
-Taryn afastou-se para permitir que os dois enxergassem melhor.
+Taryn afastou-se para permitir que os dois enxergassem melhor. O homem da tala havia perdido parte do movimento dos dedos na explosão de Belzetar. Ela o vira tentando fechar a mão durante um turno inteiro. Não lhe faltavam motivos para comemorar a volta de alguém que finalmente mandara consertar os alojamentos.
 
 A imagem da capitã apareceu acima da nave. Vestia branco e mantinha os cabelos compridos, negros e brancos, afastados do lado queimado do rosto. O olho direito permanecia imóvel, enquanto o esquerdo percorria os indicadores que alguém projetava diante dela.
 
@@ -210,11 +210,15 @@ Mavren se sentou com o pão na mão.
 
 Taryn tinha atravessado o salão inteiro e mal encontrara alguém que não estivesse sorrindo.
 
-— Com quatro pessoas, nem chegaríamos à ponte.
+— Ninguém falou em tomar a ponte, Mavren. Se tiver alguém pensando nisso aqui, prefiro saber agora.
 
-— Nem com quarenta.
+Kole olhou para Elara. Nenhum dos dois respondeu. Mavren arrancou um pedaço do pão.
 
-— Então arranjamos mais.
+— Ainda bem. Porque com quatro pessoas nem chegaríamos lá. Nem com quarenta, provavelmente.
+
+Taryn aproximou a cadeira da mesa.
+
+— Então vamos começar pelo que quatro conseguem fazer.
 
 Elara abriu um registro no visor.
 
@@ -226,17 +230,15 @@ Kole projetou uma tabela com horários e códigos de transmissão.
 
 — Dá pra mandar pacotes de dados pelos equipamentos das subnaves quando fazem contato com relés externos. É pouca coisa. Não dá pra conversar, mas dá pra enviar uma posição ou um aviso.
 
-— Pra quem?
+Mavren parou de mastigar quando viu a coluna destinada à posição da nave.
 
-— Pra Amanda, pro Badrock, pra qualquer um que consiga receber do lado de fora — explicou Elara. — Se estiverem vivos.
+— Kole, se eu pegar esse negócio do lado de fora, vou saber onde estamos?
 
-— E vocês sabem onde estão?
+— Só se conseguir ler os pacotes. Nem mandamos nada ainda, Mavren.
 
-— Não.
+— A ideia era encontrar a Amanda ou o Badrock — explicou Elara. — Mas não sabemos nem se continuam vivos.
 
-— Então tão mandando a posição da Lebargan sem saber quem vai receber?
-
-— Os pacotes são codificados — disse Kole. — A gente ainda precisa estabelecer contato.
+— Pois tratem de descobrir com quem estão falando antes de entregar a posição de todos nós. Tem gente aqui dentro que não faz ideia do que vocês estão fazendo.
 
 Mavren passou a mão pela barba.
 
@@ -272,7 +274,7 @@ Taryn puxou uma cadeira.
 
 Durante o resto do turno, discutiram onde poderiam encontrar pessoas dispostas a conversar. Elara queria falar primeiro com os Dales que haviam perdido companheiros nas últimas missões de Jelles. Kole preferia os trabalhadores que conheciam os registros de manutenção. Mavren insistiu que não incluíssem aprendizes nem usassem os braceletes para registrar nomes.
 
-Quando terminaram, Taryn foi a última a sair.
+Quando terminaram, Elara recolheu os pães que sobraram. Kole apagou a tabela do visor sob o olhar de Mavren. Taryn ajudou a recolocar as ferramentas nos lugares em que as haviam encontrado. Um turno de trabalho começaria naquela sala dali a pouco, e nenhum dos mecânicos que entrassem teria motivo para imaginar que quatro Dales tinham passado parte da volta discutindo quem poderia mandar na Lebargan.
 
 ***
 
@@ -354,9 +356,9 @@ Vek devolveu o bracelete a ele.
 
 Elenko passou por Taryn sem tocá-la.
 
-— Eu gosto de viver aqui.
+— Eu gosto de viver aqui, Taryn. Minha casa tá aqui. Não vou deixar ninguém destruir isso de novo.
 
-A porta fechou-se atrás dele. Só então Taryn percebeu a mulher sentada à mesa central. Nastácia não usava a capa que aparecia nas transmissões. Tinha as mangas brancas dobradas junto aos pulsos e observava um conjunto de registros de manutenção. Uma mecha escura, atravessada por fios brancos, caía perto do olho que ainda enxergava.
+Ela tentou responder, mas o guarda apertou-lhe o braço. A porta fechou-se atrás de Elenko. Só então Taryn percebeu a mulher sentada à mesa central. Nastácia não usava a capa que aparecia nas transmissões. Tinha as mangas brancas dobradas junto aos pulsos e observava um conjunto de registros de manutenção. Uma mecha escura, atravessada por fios brancos, caía perto do olho que ainda enxergava.
 
 Ao lado dela estava o Magistrate. A armadura escura cobria quase todo seu corpo. A lança que trazia na mão tinha uma extremidade elétrica apagada. Não se moveu quando o Major empurrou Taryn para o centro.
 

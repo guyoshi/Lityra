@@ -114,7 +114,9 @@ Hardman juntou os recipientes da refeição.
 
 — Quando encontrar uma nave, eu consulto.
 
-Amanda se levantou.
+— Antes de comprar, de preferência — disse O’reilly. — Ainda tem gente nessa mesa que não sabe o que quer fazer quando a dívida acabar.
+
+Eu sabia muito bem o que queria fazer. Não entendi por que os outros precisavam de tanto tempo pra decidir. Amanda se levantou.
 
 — Quando encontrar uma nave, me chama.
 
@@ -154,11 +156,11 @@ Hardman entrou na cabine quando o sinal se repetiu. Observou a gravação e conf
 
 — É uma gravação. Por enquanto, não temos um canal direto com a embarcação.
 
-— Quanto tempo a gente leva pra chegar? — perguntei.
+— Hardman, calcula quanto a gente demora pra chegar naquele lugar.
 
-Ele calculou o desvio.
+O engenheiro mostrou o desvio no mapa, mas deixou a gravação aberta no outro painel.
 
-— Podemos alcançar a posição com uma breve correção de rota. Mas não sabemos o que aconteceu ali.
+— É perto da nossa rota. O problema é que não sabemos o que aconteceu à embarcação. Se foi atacada, talvez ainda haja alguém nas proximidades.
 
 — Hardman, ele ainda pode estar vivo — disse Amanda.
 
@@ -224,13 +226,13 @@ Amanda ampliou o destroço.
 
 Kord apontou pra uma das aberturas laterais. Junto à borda destruída havia marcas de fixação, os restos de uma passagem de abordagem e uma fileira de compartimentos vazios.
 
-— Já vi isso antes.
+— Já vi isso antes. Olha onde arrancaram a passagem. A gente tinha que recuperar umas peças parecidas depois das abordagens.
 
-O’reilly se aproximou. Examinou os registros do radar, depois o rosto de Kord.
+O’reilly se aproximou. Examinou os registros do radar e pediu a Amanda que verificasse novamente as assinaturas nas proximidades.
 
-— Pode ter sido qualquer pirata.
+— Não tem mais nenhuma nave aqui, Kord. Pelo menos nada que os instrumentos estejam registrando.
 
-Kord não respondeu.
+O careca continuou olhando pro rombo.
 
 — Vamos logo — falei. — Se o sujeito ainda tiver vivo, não deve tá querendo esperar mais.
 
@@ -240,9 +242,9 @@ O’reilly ficou responsável por nos orientar através das comunicações. Vivi
 
 Buni apareceu carregando a unidade de respiração.
 
-— Posso ajudar a trazer o homem?
+— Posso ajudar a trazer o homem? Se ele não conseguir andar, eu consigo carregar.
 
-— Pode. Fica perto da escotilha e não sai antes de eu mandar.
+— Pode, Buni. Fica perto da escotilha com a unidade. Quando a gente chegar com ele, tu ajuda a trazer pra dentro.
 
 Kord pegou o próprio capacete.
 
@@ -486,9 +488,9 @@ Sargas assentiu.
 
 Kord puxou uma cadeira e se sentou ao lado dele.
 
-— Vai sair.
+— Vai sair, irmão. Já saiu da pior parte.
 
-O’reilly trouxe água.
+Kord puxou a cadeira mais perto do homem. O’reilly trouxe água.
 
 — Assim que encontrarmos um posto de resgate, deixamos você lá. Pode confiar.
 

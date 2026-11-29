@@ -194,7 +194,7 @@ Hardman apareceu no hotel antes da comida. Tava vermelho. Não sei se de raiva o
 
 — Vocês têm ideia do que fizeram? A segurança já me perguntou de onde viemos e há gravações dessa corrida circulando nas redes locais!
 
-— Calma, Hardman. Ganhamos um hotel. A parte que quebrou eu já mandei pagar.
+— Calma, Hardman. Arranjei um andar inteiro pra gente. A parte que quebrou eu já mandei pagar.
 
 — Jasmey, o problema não é a piscina. É a quantidade de gente que acaba de descobrir onde estamos.
 
@@ -254,9 +254,7 @@ Hardman abriu a boca, pensou melhor e foi até o painel da parede.
 
 O andar tinha quartos suficientes pra todo mundo, uma sala com vista pro mar e um terraço menor que ainda não havíamos destruído. A água da piscina principal escorria por canais de vidro junto à fachada. À noite, as luzes das outras torres acendiam uma após a outra, e dava pra ver veículos passando por vias suspensas até bem longe.
 
-Eu tinha dormido em celas, no chão de naves fedidas e em lugares onde precisava conferir se a comida ainda tava viva antes de botar na boca. Agora havia um painel perto da cama que me perguntava qual temperatura eu preferia pra toalha.
-
-Fiquei um bom tempo testando aquilo.
+Eu tinha dormido em celas, no chão de naves fedidas e em lugares onde precisava conferir se a comida ainda tava viva antes de botar na boca. Agora havia um painel perto da cama que me perguntava qual temperatura eu preferia pra toalha. Testei uma porrada de temperaturas. Quando descobri que podia pedir outra sem devolver a primeira, enchi o encosto da cadeira. Na Lebargan, até pra trocar uma roupa rasgada a gente tinha que explicar o que tinha feito com a anterior.
 
 — Jasmey! — chamou Amanda, do corredor.
 
@@ -424,11 +422,11 @@ Kord limpou os dedos no guardanapo.
 
 Amanda me observou por alguns instantes.
 
-— Você também disse que ia tomar a Lebargan.
+— Tu ainda quer tomar a Lebargan, Jasmey? Porque perguntei pro pessoal da doca se conhecia alguém vendendo embarcação grande. Disseram que era melhor perguntar nos estaleiros.
 
-— E vou. Só preciso encontrar uma nave pra isso.
+— Porra, Amanda, não precisa ir atrás disso agora. Quando chegar a hora, a gente encontra uma.
 
-— Então talvez fosse bom começar a procurar, Jasmey. A gente tá aqui faz um tempão.
+— Então me diz quando é essa hora. Tô esperando faz um tempão.
 
 Ela se levantou e saiu. Vivian acompanhou-a com os olhos.
 
@@ -645,13 +643,7 @@ Não gostei daquela resposta. Principalmente porque eu sabia que ele não tava f
 
 — Tá bom. Na próxima volta a gente sai daqui.
 
-— Promete?
-
-— Caralho, Hardman, sim.
-
-Ele assentiu e voltou pra cadeira.
-
-Pedi outra garrafa.
+Hardman pediu que eu avisasse o resto do pessoal. Fui até a fogueira, mas Kord tava no meio de uma canção e O’reilly tinha acabado de arranjar outra cadeira pro Buni. Deixei pra avisar depois. Pedi outra garrafa.
 
 ***
 

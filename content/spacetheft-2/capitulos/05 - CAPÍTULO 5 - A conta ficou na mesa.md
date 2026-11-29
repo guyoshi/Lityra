@@ -408,9 +408,11 @@ Hardman examinou a baía.
 
 — As travas da Princesa continuam fechadas. E mesmo que consigamos sair com ela, o Mestre receberá nossa trajetória assim que nos conectarmos à Carta.
 
+Olhei pro casco. Dava pra ver os veículos de serviço alinhados junto ao compartimento de carga. Eu tinha imaginado que bastaria chegar ali com o Hardman e ligar a porra da nave. Ele já tava procurando outra saída.
+
 Uma porta enorme começou a descer entre os hangares.
 
-— A Prosépina! — gritou Amanda. — A trava dela tá sendo recolhida!
+— JASMEY, OLHA A PROSÉPINA! — gritou Amanda. — A trava tá sendo recolhida!
 
 Um dos veículos de serviço tinha acabado de se afastar da subnave. A Prosépina ainda tava ligada ao suporte lateral, mas a plataforma por onde a trouxeram permanecia aberta. Hardman apontou pro acesso.
 
@@ -420,7 +422,7 @@ Os guardas apareceram na varanda acima de nós.
 
 — Puta merda. Vai!
 
-Corremos pra Prosépina. Genrir atirou contra o piso próximo aos oficiais. Os homens recuaram atrás da proteção da varanda e responderam. Um disparo atingiu a caixa que Kord carregava, espalhando parte do conteúdo pela plataforma. Kord deixou a caixa cair e agarrou Vivian. Buni recolheu um dos recipientes. Amanda abriu a escotilha.
+Tive vontade de correr na outra direção. A Princesa tinha custado uma porrada de trabalho, e o pessoal da Sombra ainda tava com tudo lá dentro. Mas os guardas já tinham chegado à varanda. Corri pra Prosépina atrás de Amanda. Genrir atirou contra o piso próximo aos oficiais. Os homens recuaram atrás da proteção da varanda e responderam. Um disparo atingiu a caixa que Kord carregava, espalhando parte do conteúdo pela plataforma. Kord deixou a caixa cair e agarrou Vivian. Buni recolheu um dos recipientes. Amanda abriu a escotilha.
 
 — Entra!
 
@@ -486,11 +488,11 @@ O’reilly abriu o registro de horários.
 
 — Já passaram as três voltas.
 
-— Já? Puta merda, a gente ainda tem que chegar a Sumatram com aquela carga.
+— Já? Puta merda.
+
+Pensei no sujeito do Mestre esperando a entrega em Sumatram. Durante a fuga, tinha pensado em voltar pra buscar a Princesa assim que encontrasse outra maneira de entrar no entreposto. Agora nem sabia por onde começaria a pagar o desgraçado.
 
 Hardman olhou pro painel, depois pro corredor. Ficou me olhando de um jeito que não gostei nem um pouco.
-
-— Jasmey...
 
 Kord parou na entrada do compartimento de carga e virou a cabeça bem devagar depois de olhar lá dentro.
 
@@ -502,4 +504,6 @@ Amanda levantou-se.
 
 O careca abriu a outra porta. Não havia nada além de equipamentos, alguns recipientes de suprimentos e a caixa que Buni tinha conseguido trazer. Hardman esfregou a testa.
 
-— Jasmey... o gerbe estava na Princesa.
+— Jasmey... todo o gerbe estava na Princesa.
+
+Tinha saído daquele hotel com dinheiro suficiente pra comprar uma porrada de naves. Fiquei olhando pras caixas de suprimentos até o Kord fechar a porta.

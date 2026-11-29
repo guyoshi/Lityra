@@ -146,9 +146,9 @@ Amanda interrompeu a transmissão.
 
 — Jasmey.
 
-— Eu ouvi.
+— Eu ouvi. Só não sei por que aquele velho ainda tá tão interessado em conversar comigo.
 
-Hardman apontou uma região do mapa.
+Amanda deixou a transmissão encerrada. Hardman apontou uma região do mapa.
 
 — O planeta com anéis. Se contornarmos o setor externo, podemos usar as leituras dos detritos para dificultar a aproximação das naves menores. Depois disso, alcançamos uma trajetória de saída.
 
@@ -468,11 +468,11 @@ Olhei pra ele.
 
 — Relaxa. Vou tirar a gente daqui.
 
-— Não foi isso que eu pedi.
+O’reilly não saiu de perto da cadeira.
 
-Acelerei.
+— Irmão, o Sargas tá esperando atendimento. A gente acabou de pedir ajuda pra esses caras. Se tu acelerar agora, quem vai explicar isso pra eles?
 
-Amanda fechou os olhos.
+Apertei o controle. Eu sabia que a Amanda podia desligar os motores pelo comando auxiliar, mas também sabia que ela não faria aquilo enquanto estivéssemos cercados de naves. Aproveitei. Quando acelerei, ouvi o barulho da mão dela batendo no painel.
 
 ***
 
@@ -628,15 +628,13 @@ A voz policial repetiu a instrução. Amanda foi até o comando auxiliar. Olhou 
 
 A Prosépina se afastou lentamente da Princesa. Dois veículos de serviço a conduziram para uma baía vizinha. Kord observou a separação.
 
-— O gerbe tá aqui com a gente, né?
+— O gerbe ficou todo aqui, não foi, Hardman?
 
-— Tá — respondeu Hardman.
+— Sim. Nos compartimentos que eles estão prestes a inspecionar.
 
-— Então ninguém fala nada daquela carga.
+Kord bateu com os dedos no vidro. Do outro lado, a Prosépina desaparecia atrás da estrutura da baía vizinha.
 
-— Eles irão inspecioná-la.
-
-— Eu sei, porra. Mas ninguém precisa explicar o que é.
+— Se alguém perguntar o que tem nas caixas, manda falar com o Badrock. Já falou merda suficiente pra uma volta inteira mesmo.
 
 Amanda olhou pro corredor.
 
@@ -708,7 +706,7 @@ Ela consultou o painel de um dos oficiais.
 
 — A unidade era não tripulada. Não houve mortes.
 
-Hardman soltou o ar.
+Hardman soltou o ar. Olhei pro engenheiro. Só então me dei conta de que não tinha conferido se havia alguém naquela nave antes de disparar. Pelo jeito, também não tinha sido a primeira coisa que me preocupara depois.
 
 — Ótimo — falei. — Então podemos ir?
 

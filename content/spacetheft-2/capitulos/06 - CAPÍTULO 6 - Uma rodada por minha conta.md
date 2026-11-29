@@ -74,9 +74,9 @@ Ele virou a cabeça na minha direção.
 
 — Se me pagarem pra arrancar teu outro braço, eu faço de graça.
 
-Kord soltou uma risada. Hardman desligou o terminal.
+Kord soltou uma risada. Hardman desligou o terminal. Pediu que o Genrir se afastasse da tela e tentou localizar, entre os anúncios, o nome de quem pagaria as recompensas.
 
-— Talvez devêssemos discutir isso em um lugar onde não haja centenas de pessoas passando.
+— Não precisamos ajudar essas pessoas a comparar as fotografias com os nossos rostos. Vamos sair daqui.
 
 Olhei em volta. Havia gente parada diante dos outros anúncios, veículos de carga circulando pelo salão e comerciantes esperando que as portas de embarque se abrissem. Um sujeito de pescoço comprido olhou pro terminal apagado e depois pra gente. Ajeitei o chapéu.
 
@@ -424,7 +424,7 @@ Hardman autorizou o pagamento depois que o proprietário confirmou o valor. Fiqu
 
 — No hotel tínhamos dinheiro para pagar pelos seus caprichos, Jasmey. Aqui mal conseguimos pagar pelos danos que não foram inteiramente culpa nossa.
 
-Olhei pra garrafa. O atendente arrancou-a da minha mão.
+Olhei pra garrafa. O atendente arrancou-a da minha mão. Tive vontade de dizer que ainda não tinha tomado nem a metade daquela porra. Mas o Buni tava do outro lado, tentando ajudar Vivian a se levantar, e o proprietário já tava chamando o funcionário que cuidava das despesas.
 
 ***
 
@@ -444,7 +444,7 @@ O’reilly ficou com eles. Pretendia procurar informações sobre as recompensas
 
 — Então a outra metade pode contratar a gente.
 
-Ele abriu a boca, fechou-a e respirou fundo.
+Hardman virou o painel de despesas e mostrou a parte que tinha reservado pro combustível. Disse que, se fôssemos aceitar algum trabalho, não contaríamos com um crédito daquela reserva. Tive que concordar. Nem eu tava a fim de ficar parado em Velas esperando alguém receber dinheiro pra me entregar.
 
 — Vou procurar alguém que compre ou venda equipamentos de navegação. Talvez consiga alguma informação sobre embarcações disponíveis.
 
@@ -498,13 +498,13 @@ Vivian tocou o braço dele. Fez alguns sinais. Kord olhou pra ela e baixou a mã
 
 — Posso procurar informações. Isso não significa que estou concordando com uma abordagem.
 
-— Ótimo.
+— Ótimo. Então começa a procurar alguém que venda as plantas daquela nave.
 
 O’reilly olhou pra mim por um tempo.
 
-— Não confunde ajudar a pensar com aceitar teu plano, irmão.
+— Eu posso ajudar a descobrir o que existe, irmão. Só não vai sair por aí dizendo que já arranjou tripulação pra esse serviço.
 
-Assenti.
+Assenti. Tava pensando em quem conhecia o Tzough o suficiente pra saber onde procurar as plantas.
 
 Genrir se aproximou de Amanda.
 
@@ -626,6 +626,6 @@ Hardman examinou a articulação da prótese e fez uma careta.
 
 — Conserta depois.
 
-Peguei o painel de navegação.
+Peguei o painel de navegação com a mão esquerda. Tinha acabado de apanhar de um sujeito que nem se deu ao trabalho de falar comigo. Não gostava da ideia de passar o resto da vida desviando de gente que queria receber a minha recompensa.
 
 — Primeiro quero descobrir como a gente toma a porra da Fera Sideral.
