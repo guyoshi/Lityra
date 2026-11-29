@@ -490,7 +490,7 @@ Kord puxou uma cadeira e se sentou ao lado dele.
 
 — Vai sair, irmão. Já saiu da pior parte.
 
-Kord puxou a cadeira mais perto do homem. O’reilly trouxe água.
+O’reilly trouxe água.
 
 — Assim que encontrarmos um posto de resgate, deixamos você lá. Pode confiar.
 
