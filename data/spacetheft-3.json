@@ -1,5 +1,224 @@
 {
   "id": "spacetheft-3",
   "title": "O Império Prateado",
-  "chapters": []
+  "chapters": [
+    {
+      "n": 1,
+      "title": "Antes da queda",
+      "text": "content/spacetheft-3/capitulos/01 - Capítulo 1.md"
+    },
+    {
+      "n": 2,
+      "title": "O custo da liberdade",
+      "text": "content/spacetheft-3/capitulos/02 - Capítulo 2 - O custo da liberdade.md"
+    },
+    {
+      "n": 3,
+      "title": "Ordens do capitão",
+      "text": "content/spacetheft-3/capitulos/03 - Capítulo 3 - Ordens do capitão.md"
+    },
+    {
+      "n": 4,
+      "title": "Até que a morte nos separe",
+      "text": "content/spacetheft-3/capitulos/04 - Capítulo 4 - Até que a morte nos separe.md"
+    },
+    {
+      "n": 5,
+      "title": "O que sobrou da festa",
+      "text": "content/spacetheft-3/capitulos/05 - Capítulo 5 - O que sobrou da festa.md",
+      "pending": true
+    },
+    {
+      "n": 6,
+      "title": "Em nome da ordem",
+      "text": "content/spacetheft-3/capitulos/06 - Capítulo 6 - Em nome da ordem.md",
+      "pending": true
+    },
+    {
+      "n": 7,
+      "title": "Uma surpresa a bordo",
+      "text": "content/spacetheft-3/capitulos/07 - Capítulo 7 - Uma surpresa a bordo.md",
+      "pending": true
+    },
+    {
+      "n": 8,
+      "title": "O luxo tem seu preço",
+      "text": "content/spacetheft-3/capitulos/08 - Capítulo 8 - O luxo tem seu preço.md",
+      "pending": true
+    },
+    {
+      "n": 9,
+      "title": "Felicidade à venda",
+      "text": "content/spacetheft-3/capitulos/09 - Capítulo 9 - Felicidade à venda.md",
+      "pending": true
+    },
+    {
+      "n": 10,
+      "title": "Acima de todos",
+      "text": "content/spacetheft-3/capitulos/10 - Capítulo 10 - Acima de todos.md",
+      "pending": true
+    },
+    {
+      "n": 11,
+      "title": "Gente de segunda mão",
+      "text": "content/spacetheft-3/capitulos/11 - Capítulo 11 - Gente de segunda mão.md",
+      "pending": true
+    },
+    {
+      "n": 12,
+      "title": "Fora de catálogo",
+      "text": "content/spacetheft-3/capitulos/12 - Capítulo 12 - Fora de catálogo.md",
+      "pending": true
+    },
+    {
+      "n": 13,
+      "title": "Uma questão de obediência",
+      "text": "content/spacetheft-3/capitulos/13 - Capítulo 13 - Uma questão de obediência.md",
+      "pending": true
+    },
+    {
+      "n": 14,
+      "title": "A sorte favorece os ladrões",
+      "text": "content/spacetheft-3/capitulos/14 - Capítulo 14 - A sorte favorece os ladrões.md",
+      "pending": true
+    },
+    {
+      "n": 15,
+      "title": "Tudo sob controle",
+      "text": "content/spacetheft-3/capitulos/15 - Capítulo 15 - Tudo sob controle.md",
+      "pending": true
+    },
+    {
+      "n": 16,
+      "title": "Relíquias sem dono",
+      "text": "content/spacetheft-3/capitulos/16 - Capítulo 16 - Relíquias sem dono.md",
+      "pending": true
+    },
+    {
+      "n": 17,
+      "title": "Onde nem as estrelas brilham",
+      "text": "content/spacetheft-3/capitulos/17 - Capítulo 17 - Onde nem as estrelas brilham.md",
+      "pending": true
+    },
+    {
+      "n": 18,
+      "title": "Não estava no acordo",
+      "text": "content/spacetheft-3/capitulos/18 - Capítulo 18 - Não estava no acordo.md",
+      "pending": true
+    },
+    {
+      "n": 19,
+      "title": "O preço da sorte",
+      "text": "content/spacetheft-3/capitulos/19 - Capítulo 19 - O preço da sorte.md",
+      "pending": true
+    },
+    {
+      "n": 20,
+      "title": "E agora, capitão?",
+      "text": "content/spacetheft-3/capitulos/20 - Capítulo 20 - E agora, capitão?.md",
+      "pending": true
+    },
+    {
+      "n": 21,
+      "title": "Capitão de coisa nenhuma",
+      "text": "content/spacetheft-3/capitulos/21 - Capítulo 21 - Capitão de coisa nenhuma.md",
+      "pending": true
+    },
+    {
+      "n": 22,
+      "title": "A conta dos inocentes",
+      "text": "content/spacetheft-3/capitulos/22 - Capítulo 22 - A conta dos inocentes.md",
+      "pending": true
+    },
+    {
+      "n": 23,
+      "title": "Os filhos de ninguém",
+      "text": "content/spacetheft-3/capitulos/23 - Capítulo 23 - Os filhos de ninguém.md",
+      "pending": true
+    },
+    {
+      "n": 24,
+      "title": "Até o último canhão",
+      "text": "content/spacetheft-3/capitulos/24 - Capítulo 24 - Até o último canhão.md",
+      "pending": true
+    },
+    {
+      "n": 25,
+      "title": "Sem o capitão",
+      "text": "content/spacetheft-3/capitulos/25 - Capítulo 25 - Sem o capitão.md",
+      "pending": true
+    },
+    {
+      "n": 26,
+      "title": "A Supernova de Antares",
+      "text": "content/spacetheft-3/capitulos/26 - Capítulo 26 - A Supernova de Antares.md",
+      "pending": true
+    },
+    {
+      "n": 27,
+      "title": "Um anjo dormindo",
+      "text": "content/spacetheft-3/capitulos/27 - Capítulo 27 - Um anjo dormindo.md",
+      "pending": true
+    },
+    {
+      "n": 28,
+      "title": "Ainda há tempo",
+      "text": "content/spacetheft-3/capitulos/28 - Capítulo 28 - Ainda há tempo.md",
+      "pending": true
+    },
+    {
+      "n": 29,
+      "title": "Cláusulas de silêncio",
+      "text": "content/spacetheft-3/capitulos/29 - Capítulo 29 - Cláusulas de silêncio.md",
+      "pending": true
+    },
+    {
+      "n": 30,
+      "title": "A última aposta",
+      "text": "content/spacetheft-3/capitulos/30 - Capítulo 30 - A última aposta.md",
+      "pending": true
+    },
+    {
+      "n": 31,
+      "title": "Contra o impossível",
+      "text": "content/spacetheft-3/capitulos/31 - Capítulo 31 - Contra o impossível.md",
+      "pending": true
+    },
+    {
+      "n": 32,
+      "title": "Os mortos não dão ordens",
+      "text": "content/spacetheft-3/capitulos/32 - Capítulo 32 - Os mortos não dão ordens.md",
+      "pending": true
+    },
+    {
+      "n": 33,
+      "title": "A verdade não tem capitão",
+      "text": "content/spacetheft-3/capitulos/33 - Capítulo 33 - A verdade não tem capitão.md",
+      "pending": true
+    },
+    {
+      "n": 34,
+      "title": "Contra toda ordem",
+      "text": "content/spacetheft-3/capitulos/34 - Capítulo 34 - Contra toda ordem.md",
+      "pending": true
+    },
+    {
+      "n": 35,
+      "title": "Desacorrentar",
+      "text": "content/spacetheft-3/capitulos/35 - Capítulo 35 - Desacorrentar.md",
+      "pending": true
+    },
+    {
+      "n": 36,
+      "title": "Meu amor",
+      "text": "content/spacetheft-3/capitulos/36 - Capítulo 36 - Meu amor.md",
+      "pending": true
+    },
+    {
+      "n": 37,
+      "title": "Um lar entre as estrelas",
+      "text": "content/spacetheft-3/capitulos/37 - Capítulo 37 - Um lar entre as estrelas.md",
+      "pending": true
+    }
+  ]
 }

@@ -1,0 +1,533 @@
+— Tu quer ficar com o meu chapéu?
+
+Hardman olhou pra mim por cima dos óculos.
+
+— Pra quê?
+
+— Vai ficar no comando da Fera.
+
+— Pode levar o chapéu, Jasmey.
+
+Buni, que havia nos acompanhado até a doca, pediu que eu entregasse o chapéu a ele. Colocou-o na cabeça. Uma das pontas ficou em cima da orelha, e as outras duas quase desapareceram no meio daquela cabeleira. O grandalhão tentou ajeitá-lo, mas desistiu quando começou a cair.
+
+— Eu posso ficar no comando também, Hardman?
+
+— Pode me ajudar a organizar o pessoal que vai trabalhar nas plataformas. Precisamos recolher as ferramentas antes de testar as conexões.
+
+Buni me devolveu o tricórnio.
+
+Tínhamos levado mais de uma volta pra chegar à região indicada pelos contratantes da Arca do Poente. O acesso por onde Luna havia entrado na Fera continuava fechado. Zekko e Hardman queriam aproveitar o tempo em que ficaríamos ali pra substituir algumas conexões da doca e terminar o teste que começara naquela porra de confusão.
+
+O’reilly havia recebido uma relação dos volumes que deveríamos procurar. O pessoal do comando localizou alguns destroços perto da última posição informada, mas nenhuma embarcação que correspondesse às dimensões do transporte. Teríamos de examinar a região com uma das subnaves.
+
+Buni tinha pedido pra ficar. Havia combinado com a mulher das máquinas que transportaria algumas peças pra ela, desde que pudesse voltar à estufa antes de desligarem a iluminação. Hardman também precisava concluir o serviço na Fera.
+
+— A gente não vai demorar, grandalhão. Quem sabe volto com um monte de coisa pra tu plantar.
+
+— Se achar um saco de terra...
+
+— Eu sei.
+
+O sujeito sorriu e começou a subir com Hardman. Antes de desaparecer pela passagem, o engenheiro ergueu um dos painéis que carregava.
+
+— Jasmey, mantenha o canal de comunicação aberto enquanto estiver ao alcance. E, por favor, informe antes de se afastar da região que combinamos.
+
+— Sim, capitão.
+
+Hardman não achou graça.
+
+A subnave que arranjamos era uma das que tinham permanecido nas docas depois da operação da Sombra. Tinha duas faixas de metal sobre a cabine, de cores diferentes do resto do casco, e um compartimento de carga que dava pra acessar sem passar pelos assentos. O antigo piloto a chamava de Costurada. Descobri o motivo quando tentei abrir o compartimento de armazenamento e percebi que até a porra da alça tinha sido presa com um arame.
+
+Genrir tava sentado no lugar do copiloto.
+
+— Sai daí.
+
+— Eu cheguei primeiro.
+
+— Chegou primeiro numa nave que eu vou pilotar.
+
+— Então senta do outro lado.
+
+O’reilly passou entre nós com um recipiente de comida e pediu que resolvêssemos aquela merda antes de Seel chegar. O androide apareceu carregando duas caixas de ferramentas que Hardman havia separado. Colocou-as junto à parede do compartimento de carga e prendeu as duas com as correias do piso.
+
+— O compartimento traseiro pode acomodar oito dos recipientes descritos no manifesto — informou ele.
+
+— Por viagem? — perguntou O’reilly.
+
+— Dependendo das dimensões dos volumes, sim.
+
+Genrir largou o assento quando viu Vivian e Kord subirem. A ruiva tinha decidido vir conosco depois de passar pela instalação médica. Trazia a bolsa presa ao cinturão e uma manta fina que Kord lhe emprestara. O careca colocou o Cronógrafo no painel e passou a verificar o fecho do próprio assento.
+
+— Ô, Badrock, se tiver gente nessa porra, deixa o O’reilly conversar antes de tu dizer que é dono da carga.
+
+— Eu sei conversar, Kord.
+
+— A gente sabe.
+
+Vivian deu um tapinha no ombro dele e apontou pro cinturão que ainda tava solto. O careca obedeceu. Assumi os controles e pedi autorização de saída. A Costurada desceu pela doca que ainda estava em funcionamento. Hardman confirmou pelo comunicador que a plataforma havia sido recolhida, e o piloto da Fera nos liberou pra atravessar a barreira.
+
+Fazia algumas voltas que não pilotava uma nave daquele tamanho. A primeira mudança de direção foi suficiente pra fazer Genrir parar de reclamar do assento e segurar uma das alças acima da cabeça.
+
+— BADROCK!
+
+— Relaxa, cara. Tô testando.
+
+— Testa essa porra com a tua cabeça do lado de fora!
+
+Reduzi a aceleração. A Costurada respondeu bem melhor do que eu esperava, embora precisasse compensar um pouco o impulso de um dos lados. Deixamos a Fera pra trás e começamos a examinar os destroços. Havia pedaços de embarcações de vários tamanhos, espalhados numa região em que o radar tinha dificuldade pra distinguir o metal das rochas.
+
+O’reilly encontrou a identificação de uma das chapas. Não pertencia à Arca. Kord passou a registrar os sinais de emergência que apareciam no Cronógrafo, mas nenhum correspondia ao transporte. Encontramos dois emissores automáticos ainda funcionando junto aos destroços de uma embarcação menor. Seel verificou as leituras e não conseguiu identificar nenhum compartimento que conservasse pressão interna.
+
+Depois de quase duas horas, já tava pensando em voltar à Fera e pedir que mudasse de posição. Vivian tocou no ombro de Kord e apontou pro visor lateral. Havia uma luz fraca entre dois fragmentos grandes de rocha.
+
+— Que porra é aquela? — perguntou o careca.
+
+Mudei a orientação da subnave. A luz desapareceu atrás de uma das pedras e voltou a surgir do outro lado. Demorei um pouco pra perceber que vinha de uma fileira de janelas.
+
+— É uma nave, senhores.
+
+Aproximei a Costurada pelo lado em que havia menos destroços. O casco amarelo apareceu aos poucos. Faltava parte da cobertura de um dos reservatórios externos, e uma estrutura larga de armazenamento pendia da popa. Reconheci a embarcação da fotografia que O’reilly havia mostrado.
+
+— Arca do Poente!
+
+O barbudo levantou-se do assento pra enxergar melhor. Kord tentou localizar a identificação do transporte entre os registros recentes. Nenhum sinal correspondente aparecia no Cronógrafo.
+
+— Não tão transmitindo nem pedido de socorro.
+
+Seel examinou os indicadores da Costurada. Havia pressão em parte da embarcação, e algumas unidades de energia continuavam funcionando.
+
+— Não detecto respostas de organismos vivos na região que conseguimos examinar — disse ele.
+
+— E a luz?
+
+— Há sistemas ativos.
+
+O’reilly abriu o canal de comunicação. Informou a identificação da nossa subnave, explicou que havíamos sido contratados pra verificar o estado da carga e pediu que confirmassem as condições de aproximação. Esperamos alguns ectons. O barbudo repetiu o pedido.
+
+Uma voz saiu do comunicador.
+
+— Pois venham!
+
+Kord levantou a cabeça.
+
+— Que foi isso?
+
+— Estão nos ouvindo? — perguntou O’reilly.
+
+— Desde a primeira vez, meu caro. A doca da frente tá ocupada. Podem vir pela outra.
+
+O barbudo olhou pro Seel. O androide continuava examinando as leituras.
+
+— Há uma abertura compatível com nosso sistema de acoplamento na lateral — informou ele.
+
+Pedi que O’reilly avisasse à Fera que tínhamos encontrado a Arca. Hardman respondeu antes que começássemos a manobra.
+
+— Não entrem em nenhum setor sem verificar a pressão. Se houver gente a bordo, descubram por que não estão transmitindo a identificação da embarcação.
+
+— Já estamos conversando com eles, Hardman.
+
+— Com quem?
+
+— Ainda não perguntei o nome do sujeito.
+
+O engenheiro ficou quieto durante alguns instantes.
+
+— Mantenham a Costurada pronta para partir.
+
+Terminei a aproximação. A unidade de acoplamento da Arca respondeu quando Seel enviou a solicitação pelo painel. A abertura permanecia torta junto à parte inferior, mas o anel de vedação conseguiu se ajustar. Conferimos a pressão dos dois lados antes de abrir a passagem.
+
+Tinha um sujeito esperando por nós.
+
+Usava um casaco azul, todo sujo nas mangas, com uma porrada de botões dourados. O tecido perto do peito estava rasgado. Demorei um pouco pra perceber que não havia carne por baixo daquela merda. Entre as duas partes do casaco dava pra enxergar umas costelas.
+
+O sujeito tirou o chapéu.
+
+— Boas voltas, senhores!
+
+Genrir bateu com a mão no meu braço.
+
+— Tá vendo isso, Badrock?
+
+— Tô vendo, porra.
+
+O homem colocou o chapéu novamente. Faltava-lhe parte de uma das bochechas, e o que restava da pele tinha uma cor meio acinzentada. Abaixei os olhos. O filho da puta usava uma espada no cinturão.
+
+— Jasmey Badrock, capitão da Fera Sideral — apresentei-me, sem sair da Costurada.
+
+— Malvo Riss, primeiro imediato do capitão. Vieram pra festa?
+
+— Viemos buscar uma carga.
+
+— Também temos carga. Venham conversar com o capitão.
+
+O sujeito virou-se e entrou na Arca. Uma das botas fazia um barulho estranho no piso.
+
+Kord segurou a minha jaqueta.
+
+— Não vai entrar nessa merda, né?
+
+— Espera um pouquinho.
+
+Seel passou pela abertura e examinou o corredor. Malvo tinha parado alguns passos adiante.
+
+— Há alguma instalação médica a bordo? — perguntou o androide.
+
+— Lá no fundo. O doutor tá jogando cartas.
+
+Seel aproximou-se do homem e pediu que permanecesse parado. O sujeito estendeu os braços, aparentemente acostumado a ser revistado. O androide levou dois dedos ao pulso dele. Malvo esperou.
+
+— Já acabou, rapaz?
+
+— Não identifico circulação.
+
+— Ah, sim. Já me disseram.
+
+O sujeito ajeitou a manga do casaco e continuou andando.
+
+O’reilly fez um sinal junto ao peito e atravessou a passagem. Genrir foi logo atrás.
+
+— Quero ver a porra do capitão dessa nave.
+
+Vivian segurou a mão de Kord. Apontou pro corredor e ergueu as sobrancelhas. O careca olhou pra mim.
+
+— Se essa merda começar a andar sem cabeça, eu vou embora.
+
+Pedi ao pessoal que levasse os equipamentos de emergência e mantivesse a comunicação com a Costurada. Seel permaneceu próximo ao acoplamento até todos atravessarem. Depois fechou a escotilha da nossa subnave pelo controle portátil, deixando a ligação vedada e pronta pra ser aberta quando retornássemos.
+
+A Arca tinha corredores largos, próprios pra transportar mercadoria. Alguns estavam parcialmente bloqueados por caixas que haviam se deslocado do lugar. Havia um cheiro de tecido úmido e metal velho. As luzes de emergência davam ao teto uma cor alaranjada. O curioso era que ouvíamos música mais adiante.
+
+Malvo empurrou uma das portas e abriu os braços.
+
+— Capitão! Temos visita!
+
+Havia uns quinze sujeitos naquela sala. Dois disputavam alguma coisa sobre uma mesa. Um homem dormia sentado no chão, com a cabeça encostada num recipiente de metal. Uma mulher tinha os pés sobre uma cadeira e passava uma pedra na lâmina de uma espada. Não consegui encontrar um único filho da puta que parecesse vivo.
+
+O sujeito que ocupava o lugar mais afastado da mesa tinha uma barba comprida, preta, quase toda presa por argolas. Parte do couro cabeludo aparecia acima da orelha. Levantou-se e afastou uma cadeira.
+
+— Sentem-se!
+
+Genrir puxou uma cadeira antes mesmo que o sujeito terminasse de falar.
+
+— Tem bebida?
+
+— Malvo, traz a garrafa dos convidados.
+
+O primeiro imediato foi buscar alguma coisa junto à parede. Kord continuava de pé, e Vivian observava uma mulher que tentava costurar um pedaço do próprio casaco. A agulha passou por um buraco perto do ombro e saiu do outro lado. A ruiva fez sinal pra Kord olhar. O careca fechou os olhos.
+
+— Porra, Vivian.
+
+O’reilly aproximou-se da mesa.
+
+— Meu nome é O’reilly. Encontramos a embarcação através de um pedido de recuperação de carga. Os responsáveis pelo transporte estão procurando vocês.
+
+— Responsáveis? — O capitão puxou um dos recipientes de bebida que estavam sobre a mesa. — Eu sou responsável por esta nave, meu caro. Capitão Evar Noll.
+
+— Evar Noll? — O barbudo consultou o painel. — Na relação que recebemos consta outro capitão.
+
+O homem estalou a língua.
+
+— Aquele merda do Vardo não é mais capitão de coisa nenhuma.
+
+Um dos sujeitos que jogavam cartas começou a rir.
+
+— Entregou o posto, capitão!
+
+— Entregou, porra nenhuma. Saiu correndo.
+
+Evar tomou um gole. Genrir recebeu uma caneca de Malvo e cheirou o conteúdo. Fez uma careta tão feia que comecei a rir.
+
+— Que merda é essa?
+
+— A melhor que temos.
+
+O caolho tomou um gole mesmo assim. Cuspiu parte da bebida de volta na caneca.
+
+— É água!
+
+— Pois é. Acabou o resto.
+
+O capitão abriu uma gargalhada, e o pessoal da mesa acompanhou. Uma das argolas da barba bateu contra a caneca quando ele voltou a beber.
+
+O’reilly colocou o manifesto sobre a mesa.
+
+— Precisamos encontrar estes volumes. Os donos autorizaram o pagamento de uma parte da carga, desde que apresentemos o registro de recuperação.
+
+Evar puxou o painel. Tentou ampliá-lo com dois dedos, mas um deles tinha uma proteção metálica presa na ponta e não conseguiu fazer a porra da tela responder.
+
+— Malvo, vê aí.
+
+O imediato examinou o registro.
+
+— Tem coisa da popa nessa lista, capitão.
+
+— A popa tá fechada.
+
+— Eu sei.
+
+— Por que me traz uma lista de coisas que estão numa porra de lugar fechado?
+
+O’reilly explicou que tínhamos ferramentas e poderíamos avaliar as condições do compartimento. Evar pediu que lhe mostrasse a parte da carga que pretendíamos receber. Ficou discutindo com o barbudo enquanto Genrir tentava convencer um dos piratas a lhe emprestar o baralho.
+
+Kord aproximou-se de mim.
+
+— Badrock, esse cara aí tá sem metade da porra da barriga.
+
+Olhei. Um dos jogadores tinha deixado o casaco aberto quando se inclinou sobre a mesa. O careca tava certo.
+
+— Não fica encarando, cara.
+
+— NÃO FICA ENCARANDO?
+
+A mulher que costurava a roupa levantou a cabeça.
+
+— Algum problema?
+
+— Nenhum, senhora — respondeu Kord.
+
+Vivian cobriu a boca pra rir. A mulher pediu que ela se aproximasse, mostrou-lhe a agulha e o pedaço de tecido que tentava prender. A ruiva examinou o trabalho e indicou o lado por onde a linha devia passar. As duas ficaram ali até que a mulher conseguiu fechar o rasgo.
+
+Evar acabou concordando em nos levar até o compartimento de carga, desde que ajudássemos a trazer de lá um recipiente que pertencia à tripulação. Queria também que O’reilly entregasse uma mensagem aos contratantes. O barbudo pediu que a gravasse no painel.
+
+— Posso gravar depois. Primeiro vamos buscar a porra das coisas.
+
+Seguimos o capitão por uma passagem que descia em direção à popa. Malvo ficou na sala com os outros. Genrir veio atrás carregando o baralho que havia conseguido ganhar num jogo que eu nem sequer vira começar.
+
+Quando chegamos à escotilha, Seel pediu que todos aguardassem. Verificou a diferença de pressão e abriu a tampa de um dos controles locais. O mecanismo de vedação ainda funcionava, mas o compartimento do outro lado não conservava atmosfera.
+
+— Precisaremos utilizar trajes de proteção — disse ele.
+
+Evar soltou um resmungo.
+
+— A gente entra por aqui toda volta.
+
+— Sem traje?
+
+— O doutor perdeu o dele.
+
+Kord virou-se pra mim.
+
+— Vou voltar pra nave.
+
+— Vai buscar os trajes, então. O Genrir te ajuda.
+
+O careca ficou tão feliz com a porra da tarefa que saiu imediatamente. O’reilly pediu que Evar mostrasse o registro dos compartimentos. O capitão conhecia bem a Arca, embora não soubesse operar o painel que o barbudo lhe entregou. Indicou a disposição das bancadas de armazenamento e explicou onde ficava a caixa que procurava.
+
+Seel encontrou uma passagem de manutenção que permitiria transferir a carga até a região pressurizada sem abrir a escotilha principal. Tínhamos de liberar espaço e usar a pequena plataforma que corria por um trilho junto à parede. O motor da plataforma ainda recebia energia, mas o controle não respondia.
+
+O capitão chutou o suporte.
+
+— Vardo trouxe um monte de coisas pra essa porra e não arranjou um sujeito que soubesse consertar nada.
+
+— Quem é Vardo? — perguntei.
+
+— O homem que tomou a nave antes de nós.
+
+— Ah. Então roubaram essa merda também.
+
+Evar abriu um sorriso.
+
+— Gosto de você, Badrock.
+
+O’reilly pediu que não começássemos a comparar as embarcações. Quando Kord e Genrir retornaram, trouxeram os trajes, as ferramentas e dois suportes de carga. O careca pediu que Vivian ficasse com a manta e começou a vestir o traje. A ruiva permaneceu na região pressurizada com O’reilly. Seel verificou os fechos de todos antes de entrar conosco na pequena câmara de transferência. O capitão ficou junto aos controles do lado de fora.
+
+Do outro lado, havia uma porrada de coisas flutuando. A gravidade artificial daquela seção tava inoperante. Prendemos os cabos de segurança aos pontos de fixação junto à entrada e começamos a retirar os volumes que obstruíam o trilho. Kord localizou a primeira identificação correspondente ao manifesto. Genrir encontrou outras duas perto da parede oposta.
+
+Seel chegou à plataforma e retirou a proteção do motor. Mandou que ninguém tentasse movimentá-la enquanto examinava a ligação.
+
+— Badrock, olha isso aqui — chamou Genrir.
+
+O sujeito havia encontrado um recipiente com duas marcas fundas na tampa. O número pertencia à relação de O’reilly. Aproximei-me, segurando a alça de um dos suportes, e ajudei a prendê-lo. O careca começou a empurrar o primeiro volume na direção da câmara de transferência.
+
+Foi quando a nave se moveu.
+
+Tive de recolher a perna antes que uma das caixas passasse por ela. O cabo de segurança esticou. Genrir agarrou uma das barras, e Kord ficou preso entre o recipiente que empurrava e a parede.
+
+— KORD!
+
+Seel abandonou o motor e alcançou o volume. Conseguiu afastá-lo do careca antes que outra caixa atingisse a estrutura.
+
+A voz de O’reilly saiu do comunicador.
+
+— A nave tá girando, irmãos!
+
+Pela abertura no casco vi uma das rochas mudar de posição. A Arca estava começando a se afastar dos destroços que a cercavam. O’reilly disse que havia gente gritando no corredor. Evar respondeu pelo canal local.
+
+— Malvo! Desliga a porra do motor!
+
+Ouvi outro sujeito berrar que não tinha ligado motor nenhum.
+
+O cabo que mantinha nosso suporte preso à parede começou a se esticar. Seel empurrou Kord até a entrada e pediu que os outros se afastassem dos volumes soltos. O androide tentou manter a plataforma no trilho, mas um dos recipientes bateu na lateral do equipamento e entortou a proteção.
+
+— Tem como tirar a gente daqui, Seel?
+
+— Sim. Devemos retornar à câmara.
+
+— E a carga?
+
+— A menos que queira permanecer aqui, sugiro que solte o suporte.
+
+Genrir conseguiu prender um dos recipientes menores ao cabo que carregava. Empurrei o que tava mais perto da entrada. O’reilly abriu a câmara pelo controle do outro lado. Kord entrou primeiro, seguido por Genrir, e Seel ajudou a passar os dois volumes. Uma das caixas maiores bateu na parede atrás de mim. O cabo puxou meu corpo, e consegui me apoiar na moldura da escotilha. Seel segurou a parte traseira do meu traje e me empurrou pra dentro.
+
+Quando o indicador permitiu abrir a porta interna, Evar tava esperando por nós. Tinha uma porrada de gente atrás dele, alguns com armas, outros tentando descobrir o que havia acontecido. Vivian se aproximou de Kord assim que o careca tirou o capacete. O sujeito tava com a respiração pesada, mas conseguiu se levantar sozinho.
+
+— Algum idiota ligou os propulsores? — perguntei.
+
+— O leme tá solto desde a última batalha — respondeu Evar. — Tem uma unidade que dispara quando tentamos recuperar a energia da popa. Mandei desligar aquela merda.
+
+O’reilly mostrou-me a imagem que recebera das câmeras externas da Costurada. Uma parte da estrutura externa da Arca havia se deslocado e batido numa das rochas. A embarcação continuava girando lentamente. O acoplamento ainda permanecia estável, mas não devia suportar outra pancada daquela.
+
+— Temos que sair, Jasmey.
+
+Olhei pros dois volumes que tínhamos conseguido tirar do compartimento. Genrir colocou o baralho no bolso e começou a soltar a correia que prendia um deles ao suporte.
+
+— Porra, Evar. Que tal a gente parar essa merda antes que perca a tua nave?
+
+— O Malvo conhece os controles.
+
+— E onde tá o Malvo?
+
+O capitão chamou pelo comunicador. Recebeu uma resposta tão ruim que não consegui entender metade do que o sujeito disse.
+
+Seel examinou a projeção da Arca. Indicou os setores que ainda recebiam energia e perguntou se havia controles de propulsão independentes. Evar apontou uma passagem. Fui com Seel e Genrir até lá, enquanto O’reilly e os outros levavam a carga pra Costurada.
+
+Encontramos Malvo junto a um painel que tinha parte da cobertura arrancada. Um dos piratas tentava mover uma alavanca que não respondia. Seel examinou o equipamento e pediu que soltasse o controle. O sujeito se afastou reclamando.
+
+Aproximei-me do visor. A orientação da nave mudava a cada ecton. Não tínhamos como corrigir o giro utilizando apenas aquele painel. Malvo explicou que havia outros controles na cabine, mas a unidade auxiliar tinha sido isolada durante a batalha. O androide pediu que mostrasse a ligação correspondente.
+
+O pirata abriu uma tampa. Seel verificou o registro do circuito e encontrou a unidade que permanecia ativa. Com a ajuda de Malvo, isolou a alimentação do propulsor avariado. O giro continuou. Pedi que me mostrassem a cabine.
+
+Tinha uma cadeira enorme diante de um painel estreito. A proteção do assento havia sido remendada com pedaços de tecido. O lugar me lembrou um pouco as porcarias que os Dales faziam nas embarcações que precisavam consertar longe da Lebargan.
+
+— Dá pra usar os propulsores laterais? — perguntei.
+
+Malvo apontou dois controles. Seel confirmou que uma das unidades ainda respondia. Sentei-me e pedi que Genrir mantivesse contato com O’reilly pra acompanhar as condições do acoplamento.
+
+Fizemos uma correção pequena primeiro. A Arca demorou a responder, e precisei interromper o impulso antes que o giro se invertesse. Repeti a operação. O radar mostrou que continuávamos nos afastando dos destroços mais próximos, mas a rotação diminuiu o suficiente pra que O’reilly informasse que a Costurada já podia se soltar sem arriscar a estrutura.
+
+Malvo bateu a mão no meu ombro.
+
+— Belo trabalho, capitão!
+
+— Pois é, meu caro. Agora quero ver tu me ajudar a tirar o resto da carga.
+
+— Badrock — chamou Genrir. — O O’reilly tá dizendo que não vai entrar lá de novo.
+
+O barbudo tinha razão. A plataforma estava avariada, as caixas continuavam soltas e não tínhamos equipamento suficiente pra recuperar o restante sem arriscar outra pancada. Tirei as mãos dos controles. Seel conferiu a alimentação dos propulsores.
+
+— A unidade defeituosa permanece isolada. A embarcação está em trajetória estável neste momento.
+
+Evar entrou na cabine acompanhado de dois homens. Malvo contou o que havíamos feito. O capitão me ofereceu a cadeira, dizendo que podia ficar com ela se quisesse pilotar a Arca até o próximo porto.
+
+— Já tenho uma merda maior pra consertar, cara.
+
+Ele caiu na risada.
+
+— Pois fique com os volumes que tiraram. E leva uma coisa pra mim.
+
+Evar abriu o compartimento junto ao assento. Tirou um pequeno registro de navegação, com uma proteção de couro escurecida, e procurou entre os arquivos. Mostrou-me um conjunto de imagens de embarcações que haviam cruzado a região.
+
+— Se for encontrar o Vardo, diz que o capitão Evar Noll ainda tá procurando ele.
+
+— Onde esse cara tá?
+
+— Se soubesse, ia buscar o filho da puta.
+
+O capitão me mostrou uma das imagens. Havia uma subnave de casco comprido, com duas estruturas na parte inferior. Aproximei o registro do rosto. Reconheci uma marca parcialmente encoberta pelo brilho de um dos propulsores.
+
+— Espera aí. Volta nessa aqui.
+
+Seel veio até meu lado. Evar ampliou a imagem. A identificação não estava completa, mas o androide reconheceu a configuração do transponder registrado junto à passagem.
+
+— Esse formato de identificação corresponde ao utilizado pelas unidades auxiliares da Lebargan.
+
+— Tem certeza?
+
+— Há elementos compatíveis. Preciso comparar com meus registros.
+
+O capitão me olhou.
+
+— Conhece aquela nave?
+
+— Talvez. Quando ela passou aqui?
+
+Evar procurou a data. Havia registros repetidos em várias partes do arquivo, alguns sem identificação de origem. Malvo encontrou a sequência de navegação associada à imagem. A passagem fora registrada antes que a Arca deixasse de responder aos contratantes.
+
+— Posso levar uma cópia disso?
+
+— Se encontrar o Vardo, leva até a porra do Vardo.
+
+Seel transferiu os dados para o equipamento portátil. O registro continha uma trajetória parcial e a referência de uma transmissão intermediária. Não indicava onde a embarcação se encontrava agora, mas eu tava bastante feliz por ter alguma coisa pra mostrar ao Hardman.
+
+O’reilly chamou de novo pelo comunicador.
+
+— Irmão, vamos sair.
+
+— Já tô indo.
+
+Evar pediu que esperássemos enquanto gravava a mensagem. Disse aos contratantes que a Arca do Poente estava sob seu comando e que não pretendia devolver o transporte a Vardo. Pediu também que mandassem mais bebida. O’reilly ouviu a gravação quando chegamos à passagem e perguntou se o capitão queria acrescentar alguma informação sobre o estado da nave.
+
+— Tá maravilhosa, meu caro.
+
+O barbudo olhou pra mim.
+
+— Vou mandar o nosso relatório junto.
+
+Malvo nos acompanhou até a Costurada. Atrás dele, os piratas começavam a voltar pra sala onde os encontramos. Um deles trazia uma cadeira quebrada na mão. A mulher que costurara o casaco veio entregar a Vivian uma pequena tira de tecido que havia sobrado. A ruiva amarrou-a junto à alça da bolsa e fez um gesto de agradecimento.
+
+Genrir apertou a mão do primeiro imediato.
+
+— Da próxima vez eu trago uma bebida que presta.
+
+— Vou esperar, rapaz.
+
+Kord entrou na Costurada antes de nós. Ajudei O’reilly a verificar as correias dos dois volumes e pedi que Seel conferisse a vedação. Quando fechamos a passagem, Malvo permaneceu do outro lado da escotilha, acenando pelo visor.
+
+Afastamo-nos da Arca com cuidado. As luzes das janelas ainda brilhavam. Evar abriu uma comunicação pelo canal local.
+
+— Boa viagem, capitão Badrock!
+
+— Boa viagem, seus desgraçados!
+
+Desliguei o canal. Genrir começou a rir. O’reilly manteve os olhos voltados pro visor e fez novamente o sinal junto ao peito.
+
+— Que o Divino Sacerdote encontre um lugar pra esses irmãos.
+
+Kord olhou pra ele.
+
+— Tu vai me explicar que porra de gente era aquela?
+
+— Não sei te explicar, irmão.
+
+— O cara não tinha nem barriga, O’reilly!
+
+— Eu vi.
+
+Vivian fez alguns sinais. Kord ficou olhando pras mãos dela durante um instante e começou a rir.
+
+— A Vivian disse que tu bebeu junto com eles, Genrir.
+
+— Bebi. E ganhei o baralho.
+
+O caolho tirou as cartas do bolso. Duas estavam grudadas. Tentou separá-las com a unha e acabou arrancando metade da figura de uma delas.
+
+— Puta merda.
+
+O’reilly conferiu os números dos volumes recuperados e preparou o relatório. Seel verificou o arquivo de navegação que havia copiado. Pedi que o guardasse até encontrarmos Hardman. Tinha vontade de ligar imediatamente pro engenheiro e contar sobre a subnave da Lebargan, mas ainda estávamos longe da Fera.
+
+A imagem da Arca desapareceu atrás dos destroços. Kord examinou o Cronógrafo mais uma vez e guardou-o na jaqueta. Não havia nenhuma nova transmissão registrada.
+
+Quando conseguimos alcançar a região em que o pessoal da Fera deveria receber nosso sinal, pedi a O’reilly que abrisse o canal.
+
+— Aqui é a Costurada. Estamos retornando.
+
+O barbudo aguardou. Repetiu a mensagem.
+
+— Hardman?
+
+Aumentei a velocidade. Podia enxergar uma parte da Fera entre as estrelas, com as velas negras recolhidas e algumas das luzes do convés acesas.
+
+— Tenta de novo, irmão.
+
+O’reilly chamou o comando.
+
+Ninguém respondeu.

@@ -1,0 +1,545 @@
+Acordei com o meu tricórnio debaixo da barriga. Tava com uma das pontas enfiada na calça, e o resto do chapéu tinha passado o tempo em que dormi esmagado contra o colchão.
+
+Merda.
+
+Ajeitei as três pontas e coloquei o chapéu na cabeça. A luz do dormitório acendeu quando me levantei. Pelo menos o Zekko tinha conseguido consertar aquela merda. Até a volta anterior, precisava enfiar a mão no meio das minhas coisas no escuro toda vez que queria vestir uma calça. Tinha descoberto que o capitão anterior gostava de guardar umas facas junto das próprias roupas.
+
+Consegui encontrar uma garrafa de água, bebi metade e fui atrás de mais alguma coisa pra botar no estômago.
+
+Encontrei O’reilly no refeitório. Tinha uma tigela de comida à sua frente e um painel apoiado no recipiente de água.
+
+— Recebemos a resposta do pessoal da Arca do Poente, irmão.
+
+— Já?
+
+— Chegou durante o último turno. Aceitaram pagar uma parte em componentes, desde que a gente traga a carga identificada e apresente o registro do que encontrar na nave. Também mandaram uma posição mais recente do que a que tínhamos.
+
+Peguei um dos pedaços de pão que tava na tigela do barbudo. Ele aproximou a tigela de mim.
+
+— Se tudo correr bem, podemos sair daqui depois de terminar o serviço nas docas.
+
+— Maravilha. Ainda tem alguma coisa pra beber?
+
+— Água.
+
+— Que merda de tripulação.
+
+O’reilly começou a rir. Abriu a projeção da rota e mostrou-me a região indicada pelos contratantes. Tínhamos uma área enorme pra examinar, mas já era muito melhor do que sair procurando a Lebargan entre todas as estrelas que conseguíssemos enxergar. Pedi que mandasse as informações pro pessoal do comando.
+
+Buni apareceu carregando duas tigelas. Uma delas tava cheia de feijões.
+
+— Que cara é essa, Jasmey?
+
+— Tô com fome, Buni.
+
+— Quer feijão?
+
+— Tem carne?
+
+O grandalhão olhou pras duas tigelas que segurava. Entregou-me a que tinha menos feijões.
+
+— Nessa tem um pouquinho.
+
+Comecei a comer. Buni sentou-se ao lado de O’reilly e perguntou se havia alguma coisa nova sobre a Madame. O barbudo largou o painel pra conversar com ele. Eu já sabia qual seria a resposta e fiquei olhando pra minha comida. Tinha encontrado uns pedaços de carne no meio daquela merda, mas não era o que mais me preocupava naquele momento.
+
+— Buni, tu lembra de alguma coisa que a Madame falou sobre as naves dela? Algum nome, um sujeito que trabalhava com ela, alguma porra que ajude o O’reilly a procurar?
+
+O grandalhão coçou uma das costeletas.
+
+— Ela falava de muita gente, Jasmey. Mas tinha um cara que levava as coisas pra casa dela. Não sei se ainda trabalha lá.
+
+O’reilly pediu que tentasse se lembrar do nome. Buni começou a descrever o sujeito. Deixei os dois conversando enquanto levava a tigela vazia até o lugar onde recolhiam os recipientes.
+
+A luz se apagou quando atravessei a passagem.
+
+Parei com a tigela na mão. Do outro lado do refeitório, Buni perguntou se tinha feito alguma coisa. Uma faixa alaranjada de emergência acendeu rente ao chão. Os equipamentos da cozinha continuavam funcionando.
+
+— Alguém avisa o Zekko dessa merda! — gritei.
+
+— Já deve saber, irmão — respondeu O’reilly.
+
+Deixei a tigela na bancada. A iluminação voltou antes que chegasse à porta, mas a faixa de emergência permaneceu acesa na passagem que levava aos níveis inferiores.
+
+Fui até o comando. Um dos pilotos discutia com Hardman pelo comunicador. Havia duas regiões da nave sem alimentação normal, ambas perto das docas de manutenção. O engenheiro pediu que mantivessem a propulsão estável enquanto conferia a distribuição.
+
+— E a gente vai sair quando? — perguntei.
+
+O piloto indicou a projeção do casco.
+
+— Precisamos esperar que termine o teste. O Zekko tá lá embaixo com o pessoal.
+
+— Pois avisa que eu tô com vontade de viajar.
+
+Ele assentiu. Hardman pediu que eu não ordenasse nenhuma mudança de trajetória enquanto uma das plataformas estivesse em serviço. Deixei que o sujeito terminasse de falar e fui procurar Genrir. Se ainda não podíamos sair, pelo menos ia fazer aquele desgraçado me ensinar a utilizar os controles das torres que ainda funcionavam.
+
+Encontrei o caolho descendo do convés, com uma espada pendurada no cinturão e a cara de quem não tinha dormido.
+
+— Me ensina a mexer nos canhões.
+
+— Agora?
+
+— Não, depois que morrer.
+
+— Então vai ter que esperar mais um pouquinho. O Hardman mandou esperar voltar a energia daquela merda. Tô tentando arranjar um idiota pra ficar na torre da popa.
+
+Subimos juntos. O posto de comando da torre ficava numa pequena cabine junto à base de um dos mastros. Genrir abriu o acesso, empurrou um banco na minha direção e mostrou os controles que havia utilizado durante a batalha contra Tzough. O sujeito sabia muito mais do que eu sobre aquelas armas, embora tivesse uma maneira bastante particular de explicar o funcionamento das coisas.
+
+— Tu não mexe nessa porra aqui enquanto tiver aquela merda acesa ali.
+
+— E que merda é aquela?
+
+— Sei lá. O Hardman disse que não era pra mexer.
+
+Fiquei imaginando a cara do engenheiro se ouvisse aquilo. Genrir abriu o simulador de treinamento, apontou um dos indicadores e me mostrou como deslocar a torre sem acionar o canhão. Passei alguns ectons tentando acompanhar um alvo que se movia devagar na projeção. O desgraçado conseguiu acertá-lo na primeira tentativa.
+
+— Olha aí, Badrock. Só com um olho.
+
+— Com dois tu não conseguia nem acertar minha cara.
+
+— Vai tomar no cu.
+
+O comunicador do posto interrompeu a conversa. Um dos trabalhadores das máquinas pedia que verificássemos se a alimentação da torre havia voltado. Genrir consultou o indicador e informou que continuava inoperante. O homem disse que entraria em contato assim que pudesse.
+
+Deixei o caolho no posto e desci. Tinha prometido ao Hardman que ia passar a mão na porra de um painel de manutenção antes de voltar a fazer qualquer esforço com a prótese. Queria descobrir se o serviço no ombro tinha sido suficiente pra que conseguisse usar uma espada sem sentir dor.
+
+A porta da oficina tava aberta. A luz sobre a bancada piscava, e o engenheiro tinha acabado de retirar os suportes que prendiam a perna de Seel. O androide levantou-se, caminhou até a parede e retornou sem arrastar o pé.
+
+— Olha só! — exclamei. — Até parece que nunca te arrebentei essa perna.
+
+— Houve participação de outros indivíduos — respondeu Seel.
+
+— Porra, Seel. Deixa pelo menos essa pra mim.
+
+Hardman pediu que o sujeito andasse mais um pouco. Seel flexionou o joelho, apoiou o peso na perna reparada e repetiu a operação. O engenheiro verificou os indicadores.
+
+— A articulação está respondendo adequadamente. Ainda quero conferir a temperatura do componente depois de um período maior de utilização.
+
+Apontei pra bancada.
+
+— E meu braço?
+
+— Sente-se.
+
+Seel se afastou pra liberar a cadeira. Hardman tirou o chapéu da minha cabeça, colocou-o sobre a mesa e abriu a proteção junto ao ombro. Tinha começado a examinar uma das conexões quando ouvimos um estrondo no corredor. Parecia uma caixa de ferramentas caindo de uma altura considerável.
+
+O engenheiro levantou a cabeça.
+
+— Seel, pode verificar o que aconteceu?
+
+O androide saiu. Hardman continuou examinando meu braço. Tava me dizendo que podia voltar a fazer força gradualmente quando Seel apareceu na entrada.
+
+— Há indivíduos armados nas passagens de manutenção.
+
+Levantei antes que o Hardman terminasse de fechar a proteção.
+
+— Que indivíduos?
+
+— Não constam na relação dos trabalhadores deste setor. Um deles tentou me impedir de seguir pelo corredor.
+
+O engenheiro pegou o próprio comunicador.
+
+— Zekko, alguém mais deveria estar trabalhando nessa passagem?
+
+Não recebeu resposta. Chamou o comando. A comunicação funcionava, mas o piloto disse que não havia recebido nenhum pedido de acesso à nave. A última informação que tinham era a de que a doca permanecia isolada durante o serviço.
+
+Seel indicou a direção de onde tinha vindo.
+
+— Há três pessoas se aproximando.
+
+Peguei a pistola. Hardman largou a ferramenta e tentou alcançar a arma que guardava numa das gavetas. Antes que chegasse lá, um sujeito apareceu na porta com uma pistola apontada pra oficina.
+
+— Fiquem onde estão.
+
+Reconheci o filho da puta. Era Grall.
+
+— Tu tá de sacanagem comigo!
+
+Grall olhou pro Seel. O androide permaneceu junto à passagem, suficientemente perto pra alcançar a arma que o sujeito segurava.
+
+— Não quero arranjar problema contigo, grandão — disse Grall.
+
+— Então afaste a arma — respondeu Seel.
+
+Outra pessoa surgiu atrás do pirata. Hardman parou de mexer na gaveta.
+
+Kurt tava de pé junto à entrada, com uma arma baixa na mão. Olhou direto pro engenheiro. Tinha um corte já fechado perto da sobrancelha e os cabelos meio desgrenhados. Parecia ter corrido até ali.
+
+— Lias.
+
+Hardman afastou a mão da gaveta. Ficou olhando pro sujeito por alguns instantes.
+
+— Você sabia que viria para cá?
+
+— Soube pra onde a gente vinha antes de sair da nave. Não sabia o que ela pretendia fazer aqui dentro. Juro por...
+
+— Ela está aqui?
+
+Kurt baixou os olhos.
+
+Grall olhou de um pro outro e pediu que permanecêssemos na oficina. O Seel deu um passo na direção dele.
+
+— Porra, Grall. Sai da minha frente — falei.
+
+— Badrock, se fosse por mim, a gente nem tinha vindo. Quero sair daqui inteiro.
+
+— Então me diz onde tá aquela filha da puta.
+
+O sujeito apontou a arma um pouco mais alto. Seel agarrou-lhe o pulso, desviando o cano antes que Grall conseguisse disparar na nossa direção. A pistola bateu contra a lateral da porta. O androide segurou o braço do homem até que a arma caísse. Grall tentou se afastar, mas o Seel o manteve contra a parede.
+
+Kurt levantou a própria pistola. Hardman ficou entre os dois.
+
+— Não faça isso.
+
+O piloto olhou pro engenheiro. Depois abaixou a arma.
+
+— Não vou atirar em você, Lias.
+
+— Então deixe-nos passar.
+
+Kurt afastou-se da entrada. Grall continuava com a cara pressionada contra a parede.
+
+— Jasmey, porra! Não precisa quebrar meu braço!
+
+Pedi ao Seel que o soltasse e tomei a pistola do chão. Entreguei-a ao Hardman.
+
+— Onde tá a Luna?
+
+Grall esfregou o pulso. Kurt olhou pra passagem.
+
+— Ela queria encontrar a moça que ficava com o Kord.
+
+Vivian.
+
+Saí correndo.
+
+O careca tinha me dito que ia ajudar Buni a movimentar umas bancadas na estufa naquela volta. A Vivian pretendia ir depois de passar pela instalação médica. Não sabia se os dois já tinham se encontrado. Chamei Kord pelo comunicador enquanto atravessava o corredor.
+
+— KORD! Onde tá a Vivian?
+
+— Tava indo pra cá. Que foi?
+
+— Procura ela!
+
+O careca começou a perguntar alguma coisa. Desliguei antes que terminasse. Seel vinha atrás de mim. Hardman apareceu na passagem quando chegamos à escada. Kurt e Grall não estavam mais com ele.
+
+Desci o mais depressa que consegui. A iluminação da passagem voltou a piscar. Quando chegamos ao nível dos alojamentos, encontramos um trabalhador sentado no chão, segurando o braço. Tinha tentado impedir uma mulher de atravessar o corredor e levara uma coronhada. A mulher que cuidava dele apontou pra direção da instalação médica.
+
+— Foi pra lá com outro sujeito. Tavam perguntando pelos alojamentos.
+
+Mandei que chamassem o pessoal do comando. Hardman parou pra verificar se o homem precisava de assistência imediata. Pedi ao Seel que viesse comigo.
+
+A porta da instalação médica estava entreaberta. Ouvi uma voz que conhecia bem.
+
+— Querida, não precisa fazer nada com ele. Só quero que me mostre uma coisa.
+
+Entrei.
+
+Luna tava de pé junto a uma das camas. Tinha uma pistola na mão e segurava um pequeno painel com a outra. A roupa parecia um pouco mais larga nela do que da última vez que a vi. Vivian estava encostada à bancada, com as mãos erguidas. Tessel permanecia perto da outra porta, junto ao equipamento de comunicação, com uma pistola no cinturão.
+
+A bolsa de Vivian tava aberta sobre a bancada. O Olho de Domongo permanecia ao lado dela.
+
+— LUNA!
+
+A mulher virou a cabeça.
+
+— Jasmey, querido.
+
+Puta que pariu. A desgraçada ainda me chamava de querido.
+
+Ergui a pistola.
+
+— Tira essa porra da mão.
+
+Ela manteve a arma na direção de Vivian. Estavam tão próximas que não tive coragem de puxar o gatilho.
+
+— Não vim atrás de ti, querido. Tô precisando da ajuda da tua amiga.
+
+— Tu vendeu o Hardman e eu pra uns filhos da puta. Roubou minha nave. E agora vem pedir ajuda?
+
+— É uma bela nave que arranjou, aliás. Pensei que demoraria um pouco mais pra conseguir matar o Tzough.
+
+— VEM CÁ, SUA FILHA DA PUTA!
+
+Vivian fez um movimento rápido com a mão. Reconheci o sinal que mandava que eu esperasse. Ela olhou pro Seel, depois pra pistola de Luna. Tessel afastou-se da porta quando o androide entrou.
+
+— Capitã, precisamos voltar — disse ele.
+
+Luna olhou para a ruiva.
+
+— A gente já conversou, querida. É só acender a luz.
+
+Vivian fez um sinal que Luna não compreendeu. A mulher apontou pro Olho.
+
+— Quero saber onde tá aquele metal. O Jasmey me contou o que aconteceu na Aurora. Passei tempo suficiente na Prosépina pra descobrir quem conseguia usar o Olho.
+
+Olhei pro pequeno objeto. Tinha sido por causa daquela porra de luz que havíamos encontrado a Aurora. Luna sabia o que procurávamos desde que nos conhecera em Velas. Só não tinha conseguido colocar as mãos no Olho quando nos entregou aos caçadores.
+
+— O gerbe tá com a Sombra — falei.
+
+— Eu sei, querido.
+
+— Então vai pedir pra almirante. Vai adorar conversar contigo.
+
+— A almirante não vai me dizer pra onde levou o metal.
+
+Seel avançou mais um passo. Luna deslocou a mão que segurava a pistola. Vivian recuou até esbarrar na bancada.
+
+— Jasmey, pede pro teu amigo parar aí. Eu não quero machucar a menina.
+
+— Então larga a arma, porra!
+
+Ela me olhou durante uns ectons. Tava tão perto da Vivian que podia atingi-la antes que o Seel conseguisse fazer alguma coisa. O androide virou a cabeça na minha direção.
+
+— Seel, espera.
+
+O sujeito parou. Vivian me observava. Baixei a arma devagar, embora continuasse com uma vontade do caralho de atirar na desgraçada.
+
+Luna colocou o painel junto ao Olho. Tessel examinou os indicadores da instalação médica.
+
+— O referencial da nave tá variando. Preciso da orientação atual.
+
+— Pega o que der, querido. Depois a gente confere.
+
+Vivian pegou o Olho do Domongo. Olhou pra mim e apontou pra porta, onde Hardman acabava de aparecer. O engenheiro viu a arma de Luna. Parou junto ao Seel.
+
+A ruiva fez alguns sinais.
+
+— Ela quer saber se pode fazer o que a Luna está pedindo — disse Hardman.
+
+Assenti. Não sabia se a médica teria autorizado aquilo naquela volta, mas não gostava nem um pouquinho da alternativa.
+
+Vivian aproximou as mãos do objeto. O brilho começou no centro do Olho e se intensificou até que o feixe apareceu. A luz atravessou o espaço junto à bancada, apontando obliquamente na direção de uma das paredes.
+
+Tessel levantou o painel. Acompanhou a direção do feixe, consultou a orientação que havia conseguido obter e pediu a Luna que aguardasse mais alguns ectons. A mulher continuava observando Vivian. A ruiva precisou apoiar um dos cotovelos na bancada.
+
+— Já chega — disse Hardman.
+
+— Mais um pouquinho — respondeu Tessel.
+
+— Ela ainda está se recuperando de um ferimento. Já tem a informação que veio buscar.
+
+Luna olhou pro companheiro. Ele assentiu.
+
+Vivian afastou as mãos. A luz desapareceu. A ruiva empurrou o Olho pra dentro da bolsa e puxou-a contra o corpo. Luna pegou o painel.
+
+— Muito obrigada, querida.
+
+Kord apareceu no corredor.
+
+— VIVIAN!
+
+A ruiva virou a cabeça quando me viu fazer sinal pra que olhasse na direção da porta. Kord tentou entrar, mas Hardman segurou-lhe o braço. O careca percebeu a pistola de Luna.
+
+— Se tu encostar nessa garota, eu vou enfiar essa porra de arma na tua garganta!
+
+Luna recuou até ficar perto de Tessel.
+
+— Calma, Kord. Ela já tá bem.
+
+— E tu não vai sair bem, desgraçada!
+
+O careca tentou se soltar. Vivian ergueu a mão e fez sinal pra que parasse. O sujeito viu a bolsa junto ao peito dela e ficou onde estava, respirando pela boca.
+
+Um aviso saiu do comunicador de Tessel. A voz de Nixara pediu que retornassem à doca. Os sistemas de alimentação estavam voltando ao serviço.
+
+Luna virou o rosto na minha direção.
+
+— Foi bom te ver, querido.
+
+— Tu vai me devolver a Prosépina.
+
+A mulher deu um sorriso pequeno.
+
+— Precisamos conversar sobre isso.
+
+— A GENTE TÁ CONVERSANDO, PORRA!
+
+Ela começou a se afastar pela passagem lateral, com Tessel. O sujeito manteve a arma entre eles e o resto de nós. Seel deu um passo, mas Vivian tava no meio do caminho. Kord conseguiu finalmente se aproximar da ruiva.
+
+Luna olhou pra mim uma última vez.
+
+— Cuida bem dos teus amigos, Jasmey.
+
+— VAI SE FODER!
+
+Corri atrás dela assim que o careca tirou Vivian da frente. Seel me acompanhou. Tessel e Luna haviam passado por uma porta de serviço e conseguiram fechá-la antes que chegássemos. Bati com a mão boa no painel. O indicador de alimentação tava apagado.
+
+— Seel!
+
+O androide examinou a junção da porta e tentou deslocá-la. A estrutura cedeu um pouco, mas o mecanismo permanecia preso. Seel me mandou afastar. Conseguiu abrir espaço suficiente pra passarmos, deixando parte da proteção torcida contra a parede.
+
+A passagem se dividia em duas. Tessel e Luna já tinham desaparecido. Ouvi a voz de O’reilly no comunicador, perguntando o que tava acontecendo.
+
+— TEM GENTE INVADINDO A PORRA DA MINHA NAVE!
+
+— Quem, irmão?
+
+— A LUNA TÁ AQUI!
+
+O barbudo pediu que eu repetisse. Hardman tomou a comunicação antes que eu começasse a berrar outra vez. Explicou que havia intrusos e que devíamos fechar os acessos às docas. O piloto respondeu que não conseguia estabelecer comunicação com um dos postos inferiores. Zekko tinha interrompido o serviço e tava tentando restabelecer a alimentação.
+
+Pedi ao Seel que me acompanhasse até a doca de manutenção. O androide conhecia as passagens melhor do que eu, porque tinha ajudado Hardman a transportar equipamentos durante os reparos. Indicou a escada que dava acesso ao setor. Encontramos dois trabalhadores vindo na direção contrária. Um deles disse que havia visto homens armados descendo pela plataforma.
+
+Quando chegamos, a passagem de acesso ao posto de atracação estava fechada. Zekko tava junto ao painel com uma mulher das máquinas. Tinha um pano manchado de graxa pendurado no ombro.
+
+— ABRE ESSA PORRA, ZEKKO!
+
+— Capitão, tô tentando recuperar a alimentação!
+
+O painel voltou a funcionar. A mulher conferiu o indicador da plataforma e abriu a imagem externa.
+
+— Tem uma nave saindo!
+
+Aproximei o rosto do visor. Reconheci a Supernova de Antares. A embarcação que Kurt pilotava tava se afastando da estrutura inferior da Fera. Tinha uma proteção de casco diferente junto à popa, mas conhecia aquela porra de nave melhor do que queria admitir.
+
+— Comando, prepara os canhões da popa!
+
+A voz de Hardman saiu do comunicador.
+
+— Jasmey, aguarde. Ainda não sabemos se os emissores de campo estão funcionando corretamente. E há trabalhadores na plataforma.
+
+O’reilly entrou no canal.
+
+— Tô tentando falar com a Supernova, irmão.
+
+Subi pela escada mais próxima. Enquanto corria, pedi que o careca trouxesse o Cronógrafo. O sujeito respondeu que tava com a Vivian e que ia mandar o instrumento com Buni.
+
+Quando cheguei ao comando, O’reilly já tinha ampliado a imagem da Supernova. A embarcação se afastava depressa. O piloto calculava uma mudança de trajetória que permitiria acompanhá-la sem colocar em risco a plataforma inferior.
+
+— Luna, sua filha da puta! — gritei pro painel de comunicação.
+
+O barbudo informou que o canal não tava sendo atendido.
+
+— Então manda a porra da nave atrás dela!
+
+— Ainda precisamos recolher a plataforma — disse o piloto. — Se iniciar uma manobra agora, podemos danificar a estrutura.
+
+Genrir chegou pelo corredor, com a espada na mão. Buni vinha atrás dele segurando o Cronógrafo.
+
+— O Kord mandou isso aqui, Jasmey.
+
+Peguei o instrumento e abri a relação dos sinais. O Hardman chegou quando tentei localizar a Supernova. O engenheiro aproximou-se, pediu que selecionasse a identificação e verificou o registro enquanto o piloto continuava a acompanhar a embarcação pelo radar.
+
+— Registre enquanto ainda estiver ao alcance — disse ele.
+
+Consegui guardar a trajetória de saída. A Supernova começou a mudar de posição em relação às estrelas. A imagem diminuiu até que o radar deixou de mostrar a embarcação. A indicação no Cronógrafo desapareceu pouco depois.
+
+— Perdi.
+
+— Temos a última trajetória — respondeu Hardman. — Não temos como determinar o que farão depois de iniciar a dobra.
+
+Dei um soco no encosto da cadeira com a mão boa. Tinha conseguido perder aquela desgraçada duas vezes.
+
+Buni olhou pra mim.
+
+— Era a Luna mesmo?
+
+— Era, Buni.
+
+— Tu perguntou das minhas plantas?
+
+Olhei pra cara dele. Abri a boca pra responder, mas o sujeito já tinha percebido que não.
+
+— Depois a gente pergunta, cara.
+
+Entreguei o Cronógrafo ao grandalhão e pedi que o devolvesse ao Kord. O engenheiro consultou a comunicação com as máquinas. A plataforma já podia ser recolhida, mas um dos emissores daquele setor ainda não tinha voltado a operar.
+
+— Quero saber que merda aconteceu aqui — falei. — Como uma porra de nave chegou até a minha sem que alguém percebesse?
+
+O piloto mostrou a relação dos postos que haviam ficado inativos. A doca inferior tinha recebido autorização pra iniciar o teste. Durante a interrupção, o setor perdeu a cobertura de um dos emissores e parte da vigilância externa. A plataforma de serviço permaneceu disponível pra equipe das máquinas. O trabalhador que deveria acompanhar a passagem tava ajudando a restabelecer a alimentação do setor vizinho.
+
+— Mas eles entraram na nave! — berrei.
+
+Hardman abriu o registro do acesso.
+
+— Sim. A equipe de manutenção informou que encontrou uma das portas de serviço aberta quando retornou ao posto. O Zekko está vindo para cá.
+
+Genrir olhou pra projeção.
+
+— Pelo menos não roubaram o canhão.
+
+— CALA A BOCA, GENRIR!
+
+O caolho começou a rir. O’reilly pediu que deixasse o sujeito falar quando chegasse. Hardman continuou examinando os registros, procurando descobrir de que maneira a nave de Luna tinha conseguido se aproximar. Eu só queria saber quem havia tido a ideia de deixar aquela merda desprotegida.
+
+Zekko entrou no comando com o painel de serviço debaixo do braço.
+
+— Quem foi o idiota que mandou desativar as defesas? — perguntei.
+
+O sujeito olhou pra mim.
+
+— Foi o senhor, capitão.
+
+Genrir soltou uma gargalhada. O’reilly tentou disfarçar a cara que fez. Fiquei olhando pro Zekko.
+
+— Como é?
+
+Ele abriu o registro da solicitação.
+
+— Na volta passada, capitão. Eu fui lá na sala onde o senhor tava com o pessoal. Pedi autorização pra fazer o teste na doca. O senhor confirmou.
+
+A imagem da solicitação apareceu sobre o painel. Reconheci o número do setor e, logo abaixo, a minha autorização. Tinha uma porrada de informações que não me lembrava de ter lido.
+
+Genrir se inclinou sobre meu ombro.
+
+— Foi entre os feijões e a segunda garrafa, capitão.
+
+— Eu sei, porra!
+
+— O senhor pediu que eu fizesse o serviço assim que pudesse — continuou Zekko. — Eu consegui dois homens pra ajudar. Só que o pessoal que devia ficar no acesso foi chamado quando faltou energia no outro lado. Quando voltei, já tinha gente na passagem.
+
+Hardman pegou o painel.
+
+— Temos que reorganizar o procedimento. Não podemos perder a cobertura desse setor e deixar de verificar as embarcações que se aproximam ao mesmo tempo.
+
+— Então bota alguém pra verificar.
+
+Zekko olhou pra mim.
+
+Lembrei da conversa que tivemos perto da doca na volta anterior.
+
+— Tá bom, Zekko. Vou ajudar a arranjar alguém.
+
+O sujeito assentiu. Pedi que fechasse o acesso de manutenção até termos condições de voltar a utilizá-lo em segurança. Hardman foi com ele pra verificar as unidades danificadas. O’reilly permaneceu ao meu lado.
+
+— E o pessoal lá embaixo, irmão? — perguntou ele.
+
+Porra. Tinha tanta raiva da Luna que quase me esqueci do sujeito que levara a coronhada.
+
+Fomos até a instalação médica. O trabalhador tava sentado numa das cadeiras, com uma proteção junto ao braço. A mulher que o acompanhava disse que não havia ferimento grave. Pedi desculpas pelo que tinha acontecido. O homem perguntou se ainda precisaria voltar à doca naquela volta. Disse que podia descansar.
+
+Encontrei Kord sentado perto da Vivian. A ruiva ainda segurava a bolsa. Ela me viu, fez alguns sinais e mostrou o Olho.
+
+— Tá tudo bem, Vivian. Guarda essa porra.
+
+Kord puxou uma cadeira pra mim.
+
+— Que merda aquela mulher queria?
+
+Expliquei o que Tessel havia registrado. A ruiva olhou pro objeto e fez mais alguns sinais. Kord acompanhou as mãos dela.
+
+— Tá perguntando se fez alguma coisa errada.
+
+— Não, Vivian. Tu fez certo. Eu é que fiz merda.
+
+Ela me olhou. Estendeu a mão e apertou meu braço esquerdo.
+
+Kord abriu a boca pra falar, mas acabou ficando quieto. Buni apareceu na entrada com um recipiente de água e o Cronógrafo. Entregou o instrumento ao careca e deixou a água sobre a bancada.
+
+Ficamos com Vivian até que a mulher da instalação médica confirmou que ela podia voltar aos alojamentos. Kord foi acompanhá-la. O’reilly me esperava na passagem.
+
+— Ainda podemos ir atrás daquela carga, irmão. É um trabalho que talvez ajude a resolver parte do que aconteceu aqui.
+
+Olhei pela janela da passagem. A Supernova já tava longe pra caralho. Podia passar o resto das nossas reservas procurando a Luna e ainda acabar voltando com as mãos vazias.
+
+— Vamos pegar a carga.
+
+O barbudo assentiu.
+
+— Primeiro termina de fechar as docas, irmão. Depois disso, eu quero que o Zekko me mostre tudo que tô autorizando. Mesmo que eu esteja bebendo.
+
+— Inclusive quando tiver bebendo?
+
+— PRINCIPALMENTE quando eu tiver bebendo, porra.
+
+O’reilly riu e foi comigo até o comando. Dessa vez, quando o piloto perguntou se podia preparar a partida, li a porra do painel inteiro.

@@ -350,10 +350,11 @@ function renderBookView(){
     const pos = readPos(book.id, c.n);
     const readPct = readChapterPct(book.id, c.n);
     const isLast = i===lastCh;
-    const done = isChapterDone(book.id, c.n);
-    const hasPartial = !done && readPct > 0 && readPct < 100;
+    const done = !c.pending && isChapterDone(book.id, c.n);
+    const hasPartial = !c.pending && !done && readPct > 0 && readPct < 100;
     let statusTxt = "";
-    if(done) statusTxt = "concluído";
+    if(c.pending) statusTxt = "Em escrita";
+    else if(done) statusTxt = "concluído";
     else if(hasPartial) statusTxt = "continuar";
     else if(pos) statusTxt = "continuar · "+fmtTime(pos.t||0);
     else if(isLast) statusTxt = "última lida";
@@ -600,6 +601,10 @@ async function openChapter(idx,{autoplay=false}={}){
 }
 
 function renderChapterText(ch, raw){
+  if(ch.pending && !raw.trim()){
+    $("#chapterText").innerHTML = `<p class="cap-title">${escapeHtml(ch.title)}</p><p class="empty-hint">Este capítulo ainda está em escrita.</p>`;
+    return;
+  }
   const paras = raw.replace(/\r\n/g,"\n").trim().split(/\n{2,}/).filter(Boolean);
   const html = [`<p class="cap-title">${ch.title}</p>`]
     .concat(paras.map((p, i) => `
@@ -639,6 +644,11 @@ function resetReaderProgress(){
   $("#readerProgressLabel").textContent = readerProgressFloor + "%";
 }
 function updateReaderProgressBar(){
+  if(state.currentBook?.chapters[state.currentChapterIdx]?.pending){
+    $("#readerProgressFill").style.width = "0%";
+    $("#readerProgressLabel").textContent = "0%";
+    return;
+  }
   const scroller = $("#readerScroll");
   const max = scroller.scrollHeight - scroller.clientHeight;
   const rawPct = max > 0 ? Math.min(100, Math.max(0, Math.round((scroller.scrollTop / max) * 100))) : 100;
@@ -691,7 +701,7 @@ function isChapterDone(bookId, n){
 function setChapterDone(done, opts={}){
   const book = state.currentBook;
   const ch = book && book.chapters[state.currentChapterIdx];
-  if(!book || !ch) return;
+  if(!book || !ch || ch.pending) return;
   const already = isChapterDone(book.id, ch.n);
   if(already === done) { if(!opts.silent) updateCompleteUI(); return; }
   if(done){
@@ -712,14 +722,15 @@ function updateCompleteUI(){
   if(!book || !ch) return;
   const done = isChapterDone(book.id, ch.n);
   const btn = $("#btnCompleteChapter");
-  btn.classList.toggle("done", done);
-  $("#completeBtnLabel").textContent = done ? "Capítulo concluído" : "Concluir capítulo";
+  btn.disabled = !!ch.pending;
+  btn.classList.toggle("done", !ch.pending && done);
+  $("#completeBtnLabel").textContent = ch.pending ? "Em escrita" : done ? "Capítulo concluído" : "Concluir capítulo";
   const prog = bookProgress(book);
   $("#bookProgressEnd").textContent = prog.total ? `${prog.done}/${prog.total} capítulos lidos · ${prog.pct}% do livro` : "";
 }
 function bookProgress(book){
   const total = book.chapters.length;
-  const done = book.chapters.filter(c => isChapterDone(book.id, c.n)).length;
+  const done = book.chapters.filter(c => !c.pending && isChapterDone(book.id, c.n)).length;
   const pct = total ? Math.round((done/total)*100) : 0;
   return { total, done, pct };
 }

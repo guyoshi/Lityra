@@ -1,0 +1,550 @@
+— Capitão!
+
+Gostava bastante quando me chamavam assim. Depois de quase três heptons no comando da Fera Sideral, ainda fazia questão de ajeitar o chapéu antes de responder, principalmente se houvesse mais alguém por perto.
+
+— Pois não, meu caro.
+
+— O banheiro da doca tá transbordando de novo.
+
+Olhei pro sujeito. Tinha vindo até o comando com as botas molhadas.
+
+— E por que diabos veio falar comigo?
+
+— O Zekko mandou pedir autorização pra desligar o abastecimento.
+
+— Pelo amor do Divino Sacerdote, Jasmey, autoriza logo — disse O’reilly, que tava sentado do outro lado do painel. — Tem gente trabalhando lá embaixo.
+
+Autorizei. O homem agradeceu e saiu. Voltei a me acomodar no assento de Tzough. Tinha levado duas voltas pra tirar aquela porra de cheiro de bebida velha do estofamento. Ainda encontrava umas pedrinhas turquesa entre a almofada e o encosto. Deviam ter caído da barba do velho.
+
+— Irmão, aproveitando que tá sentado...
+
+O’reilly colocou um painel diante de mim.
+
+— Ah, porra.
+
+— É a última relação do porto. Preciso conferir contigo antes de pagar.
+
+Na primeira vez que paramos pra abastecer, achei que o sujeito estivesse brincando quando me trouxe a conta. Perguntei quanto o resto da frota costumava gastar. Ele me explicou, com uma paciência desgraçada, que aquela era a conta de uma única nave. Desde então, toda vez que recebia um pedido de autorização, sentia vontade de conferir se o chapéu branco ainda tava guardado no compartimento ao lado do assento.
+
+Aproximei o painel. Tinha uma porrada de números, quase todos precedidos por um sinal negativo.
+
+— O cara tá cobrando até pelo ar, O’reilly?
+
+— Pelos recipientes de gás que a gente pegou emprestados. Podemos devolver os vazios na próxima vez que passarmos por lá. O resto é o combustível das subnaves, a comida e as peças que o Hardman encomendou.
+
+— Ele não tava usando peças das máquinas do Tzough?
+
+— Tá usando tudo que consegue. Passei parte da volta procurando alguém que quisesse comprar aquelas duas unidades de refrigeração que tiramos do depósito. O Zekko veio me buscar antes que eu terminasse de falar com o comprador. Precisamos de uma delas.
+
+— Vende a outra.
+
+— Já vendi. É com esse dinheiro que vamos pagar o pessoal do porto.
+
+Abri a relação dos créditos. Ainda havia uma dívida com o Mestre Estelar e uma fortuna em gerbe que uma certa filha da puta de uniforme preto havia decidido apreender. De tudo que roubáramos na Aurora, eu tinha conseguido conservar a porra do chapéu. E aquele nem era o mesmo chapéu.
+
+— Daqui a pouco a gente vai ter que cobrar ingresso pra visitar a Fera.
+
+O barbudo puxou o painel pra si.
+
+— Tem mais quatro pessoas querendo sair no próximo porto. Já conversei com dois pilotos que podem assumir os turnos deles.
+
+— Quatro?
+
+— Uma mulher conseguiu falar com a família. Os outros querem procurar trabalho por conta própria. Um deles me perguntou se podia levar as ferramentas que usa nas máquinas.
+
+— Se forem dele, pode levar até as malditas botas.
+
+— São dele. O que me preocupa é que ainda temos trabalho pra mais gente do que temos a bordo. E alguns dos homens que ficaram com a gente desde a morte do Tzough tão querendo receber uma parte do que encontraram nos depósitos.
+
+— Encontraram enquanto trabalhavam aqui?
+
+— Sim. Antes de nós chegarmos. Têm coisas deles misturadas com a carga que o velho tomou de outras naves. Tô tentando separar o que pode ser devolvido do que ainda precisa ser identificado.
+
+Esfreguei a testa. A maioria dos trabalhadores havia partido com a Sombra. Dos que resolveram ficar, um monte aproveitara as nossas primeiras paradas pra ir embora. Tinha até um sujeito que me abraçou antes de sair da nave. Jurou que nunca ia se esquecer do dia em que matei o Tzough. Pensei que o desgraçado quisesse me oferecer algum presente. Pediu que lhe arranjasse uma passagem pra outro sistema.
+
+O O’reilly conseguiu a passagem.
+
+— Deixa os quatro saírem, irmão. Só vê se querem levar mais alguma coisa antes da gente partir.
+
+O barbudo assentiu e fechou os registros. Aproveitei que ele tava ali pra perguntar se havia recebido alguma notícia de Doldon. A última mensagem que o O’reilly enviara a respeito da Madame ainda aguardava uma resposta útil. Tínhamos recebido a confirmação de que o pedido fora encaminhado, mas ninguém sabia onde a mulher estava.
+
+— E a Lebargan?
+
+— O Hardman disse que o Seel encontrou uns registros. Vai conversar com os dois. Talvez já tenham alguma coisa.
+
+Encontrei Hardman numa sala que havia sido utilizada pra manutenção de armas. Mandara retirar quase tudo que tinha lá dentro e transformara a porra do lugar numa oficina. Um dos equipamentos que ocupava a bancada era a minha antiga proteção de ombro, cortada pelo Tzough. O engenheiro havia substituído as conexões danificadas da prótese nas primeiras voltas de viagem. Eu conseguia mexer o braço outra vez, embora ainda sentisse dor quando fazia muita força.
+
+Seel estava sentado junto à bancada, com a perna apoiada num suporte. As placas de proteção tinham sido retiradas, expondo parte das estruturas internas. Hardman examinava uma peça retirada de uma das máquinas da nave.
+
+— E aí, senhores? Descobriram onde tá aquela porra?
+
+— Bom saber que está interessado em nosso trabalho — respondeu Hardman, sem levantar a cabeça.
+
+— Tô falando da Lebargan.
+
+— Eu sei. Segure isto.
+
+Entregou-me a peça. Era pesada pra caralho. Quase a deixei cair quando tentei sustentá-la só com a mão de metal.
+
+— Não faça força com esse braço, Jasmey. Use o outro.
+
+Passei a peça pra mão esquerda. O engenheiro voltou a trabalhar na perna do Seel. O androide acompanhava o serviço com bastante interesse. De vez em quando indicava alguma conexão e sugeria que Hardman verificasse uma determinada medida.
+
+— Encontrei registros de dezenove deslocamentos — informou Seel. — Alguns correspondem ao período em que permaneci na Lebargan. Outros estão associados às minhas missões.
+
+— E por que diabos não me chamaram?
+
+Hardman apontou pro painel que tava encostado junto à parede.
+
+— Porque ainda não encontrei uma maneira de obter uma posição atual a partir deles. O Seel reconhece alguns procedimentos que eram utilizados quando precisava retornar à nave. Entretanto, todos dependem de informações que a Lebargan fornecia.
+
+— Se a gente for a algum desses lugares, pode encontrar alguém que viu a nave passar.
+
+— É uma possibilidade. São dezenove deslocamentos em regiões diferentes. Pretende pagar o combustível?
+
+Porra. Até aquele baixinho já tava começando a falar igual ao O’reilly.
+
+Seel explicou que havia tentado identificar as transmissões antigas que recebia quando estava a serviço de Nastácia. Parte dos registros conservava a identificação das embarcações que faziam a comunicação intermediária. Nenhuma delas transmitira nas frequências que havíamos examinado durante a viagem.
+
+Hardman pegou a peça que eu segurava e a aproximou da articulação.
+
+— Preciso que flexione um pouco a perna, Seel.
+
+O androide fez o que ele pediu. O componente encaixou entre as duas estruturas, mas bateu na parte superior quando Seel tentou esticar o membro.
+
+— Entendi — disse Hardman. — A proteção externa não terá as mesmas dimensões da original.
+
+— A proteção poderá ser modificada.
+
+— Poderá, desde que permaneça longe da articulação. Vamos testar sem ela primeiro.
+
+Tinha sido muito mais divertido assistir àquele sujeito dar porrada nos homens do Tzough do que vê-lo sentado enquanto Hardman mexia na sua perna. Perguntei ao engenheiro quanto tempo ainda precisava pra colocar o androide de pé.
+
+— Ele já consegue caminhar. Estou substituindo um componente que apresenta desgaste e que pode falhar se a perna for submetida a um esforço maior. Gostaria que não o levasse para outra batalha antes de terminarmos o serviço.
+
+Seel indicou uma segunda bancada. Havia ali um conjunto de peças desmontadas, duas unidades de energia e uma proteção que parecia ter pertencido a uma das armas do convés.
+
+— Também estamos examinando a possibilidade de ampliar minha capacidade de combate a distância.
+
+— Pra quê? Tu já consegue jogar um homem de um lado da nave pro outro.
+
+— O homem precisa estar próximo de mim para que eu possa fazer isso.
+
+— Excelente observação.
+
+Hardman pegou uma das unidades de energia e mostrou ao Seel uma ligação que ainda precisava ser refeita.
+
+— Enquanto não conseguirmos limitar o consumo, não vou conectá-la ao seu corpo. Se exigir mais energia do que você consegue fornecer, poderá comprometer sistemas que utiliza para se movimentar.
+
+— Posso utilizar uma fonte independente.
+
+— É o que estou tentando construir.
+
+Olhei pro sujeito de metal. Começava a gostar bastante da ideia de enfrentar a Lebargan com ele do meu lado. Fiz menção de pegar a proteção que tava na bancada, e Hardman bateu com os dedos na minha mão.
+
+— Deixe isso aí.
+
+— Só queria ver.
+
+— Veja daí.
+
+O engenheiro abriu uma gaveta pra buscar uma ferramenta. Reconheci o Astrolábio dentro de um estojo acolchoado junto aos equipamentos portáteis.
+
+— E essa belezinha aí? Não encontrou mais nada?
+
+— Encontrei uma maneira de aproveitar as unidades de refrigeração das armas que estão desmontando no convés. Também encontrei registros de mecanismos que não tenho a menor ideia de como fabricar. Posso estudar o que temos, Jasmey. Continuo precisando de material.
+
+Pensei em quanto custara conseguir aquele negócio em Valon. Se tivesse um sujeito lá fora disposto a pagar uma fortuna por ele, certamente teria arranjado uma maneira de fazer o Hardman sair da oficina durante algumas horas. Mas precisaríamos do Astrolábio quando encontrássemos a Lebargan. E o baixinho provavelmente me mataria antes que eu conseguisse chegar à doca.
+
+— Vou arranjar material pra ti.
+
+— Seria ótimo. Enquanto estiver fazendo isso, veja se encontra o Zekko. Preciso que alguém verifique a distribuição de energia perto das docas de manutenção.
+
+Saí da oficina. Tava começando a conhecer as passagens da Fera, principalmente as que tinham uma porra de porta fechada no fim. Mandáramos desativar uma série de alojamentos, depósitos e áreas de trabalho. O Hardman dizia que economizávamos bastante energia quando isolávamos os setores desocupados. Pelo menos agora os indicadores avisavam antes que entrássemos numa passagem onde não havia ar suficiente pra respirar.
+
+Encontrei Zekko num corredor perto das docas inferiores. Tinha uma caixa de ferramentas aberta no chão e discutia com uma mulher que trabalhava junto aos painéis.
+
+— Se ligar o outro, cê vai tirar energia daqui também. Espera até terminar o serviço.
+
+A mulher indicou uma das leituras e voltou pra dentro da sala. Zekko percebeu minha presença.
+
+— Capitão, ia pedir pro senhor dar uma olhada nisso.
+
+Eu já tava começando a odiar aquela palavra.
+
+Ele me mostrou os postos de atracação que tinham ficado disponíveis depois da retirada de várias subnaves. A maioria permanecia isolada da atmosfera interna. Um dos acessos de manutenção ainda funcionava, mas precisava de uma intervenção nos circuitos de alimentação.
+
+— O emissor que devia proteger esse lado tá ligado na mesma unidade que usamos pra movimentar as plataformas. A gente precisa testar a ligação alternativa antes de trocar a peça.
+
+— Então troca a peça.
+
+— Preciso de autorização pra fazer o teste quando a doca estiver vazia. Se tiver alguém querendo embarcar, temos que remarcar. Tô esperando o pessoal confirmar o horário de saída das últimas naves.
+
+Um aviso soou do outro lado da passagem. A mulher pediu que Zekko fosse até o painel. Ele me entregou a relação dos turnos enquanto verificava o equipamento.
+
+Havia dois espaços em branco no turno seguinte. Um deles correspondia ao posto de vigilância daquele lado da nave.
+
+— Cadê o resto do pessoal?
+
+— O cara que fazia a ronda já tá trabalhando na torre de trás. E a Nera perdeu os dois ajudantes que carregavam comida pro bicho do Tzough. Pediu que deixassem um sujeito com ela pelo menos quando precisar abrir o recinto.
+
+— Põe outro cara na ronda.
+
+— Qual cara, capitão? — Zekko fechou a caixa de ferramentas. — Tô fazendo o serviço de três sujeitos aqui. Se quiser que eu suba pro convés, até subo. Só não reclama quando parar de funcionar alguma coisa lá embaixo.
+
+Examinei a projeção da Fera. Era bonita pra caralho quando todas as luzes acendiam. Daquele jeito, metade da nave aparecia apagada.
+
+— Fala com o Hardman. Vê se tem como fechar outra parte das docas sem comprometer o restante.
+
+— Já falei. Ele quer que a gente faça justamente esse teste.
+
+— Pois faz assim que puder, Zekko. Depois acertamos o horário com os pilotos.
+
+O homem disse que me mandaria a solicitação quando organizasse tudo. Aproveitei pra perguntar onde ficava o recinto do Obscuro. Pelo jeito que me olhou, acho que o sujeito preferia que eu fosse embora da nave.
+
+Subi alguns níveis e encontrei Buni no caminho. Carregava um recipiente cheio de pequenas embalagens, que apoiava sobre a barriga pra conseguir abrir as portas.
+
+— Jasmey! Vem ver uma coisa.
+
+Segui o grandalhão. Ele me levou até um compartimento que tinha pertencido ao pessoal responsável pelo armazenamento de alimentos. Havia uma fileira de recipientes vazios junto à parede. A iluminação era bastante forte perto de uma das bancadas, onde tinham instalado algumas bandejas.
+
+Buni deixou o que carregava sobre a mesa.
+
+— Olha o que eu consegui lá no porto.
+
+Abriu uma das embalagens. Tinha umas sementes bem pequenas dentro dela.
+
+— Essas aqui dão umas folhas grandonas. O cara disse que dá pra comer até o talo.
+
+— E são boas?
+
+— Não sei. Ainda não cresceu nenhuma.
+
+Tinha comprado também sementes de feijões verdes e de outras duas plantas que conhecia. Mostrou-me uma bandeja onde havia uma porrada de pontinhos claros na superfície úmida. Aproximei a cabeça. Eram uns bichinhos? Buni quase me arrancou o braço quando tentei tocar num deles.
+
+— NÃO, JASMEY!
+
+Afastei a mão.
+
+— Calma, porra!
+
+— Acabaram de sair da semente! Se tu quebrar, não cresce.
+
+O grandalhão ficou examinando a bandeja até ter certeza de que eu não havia estragado nada. Depois mostrou como conseguira aproveitar os recipientes da antiga cozinha. Hardman havia autorizado a utilização daquele compartimento porque ficava próximo da área que ainda recebia água e energia. Por enquanto, só podia manter duas bancadas iluminadas. Buni queria montar mais algumas depois que consertassem a distribuição de energia.
+
+— Dá pra alimentar o pessoal todo com isso aí?
+
+Buni olhou pra bandeja.
+
+— Não tudo de uma vez, Jasmey.
+
+— Tava pensando mais pra frente, cara.
+
+— Se eu conseguir mais espaço, dá pra fazer bastante comida. Mas tem umas que vão demorar um bocado. E preciso de mais terra.
+
+— Não tem um jeito de fazer crescer só na água?
+
+— Tem. Só que essas aqui eu sei fazer crescer na terra. O Hardman disse que depois vai me ajudar a testar outras.
+
+Ele separou duas embalagens e guardou-as num recipiente que permanecia fechado sobre a bancada. Perguntei se não queria plantar aquelas também.
+
+— Vou guardar um pouco pra Madame.
+
+Deixei que terminasse o que tava fazendo. O sujeito tinha deixado todas as suas plantas na Prosépina e agora conservava parte das sementes como se pudesse levá-las a outro lugar a qualquer momento. Tive vontade de contar que ainda não tínhamos recebido uma resposta sobre Geores, mas ele parecia bastante feliz naquela volta.
+
+— Se precisar de alguma coisa, fala comigo, Buni.
+
+— Preciso de terra.
+
+— Tá bom, porra. Vou procurar terra.
+
+Antes de sair, ajudei-o a transportar um dos recipientes vazios pro canto da sala. O grandalhão reclamou que eu tinha colocado a porra do recipiente na frente da saída de água. Tivemos que carregar aquilo de novo.
+
+Quando cheguei ao convés, ainda tava tentando imaginar como conseguir terra suficiente pra alimentar uma tripulação inteira. A Fera tinha os mastros negros, as velas estendidas parcialmente e uma porrada de placas de proteção que ainda esperavam substituição. Do lado de fora da barreira, as estrelas se estendiam por todo o céu. Era um espetáculo e tanto, especialmente quando conseguíamos olhar pra nave de longe o suficiente pra não enxergar as partes quebradas.
+
+Nera tava junto à entrada de um dos compartimentos que ocupavam a base das estruturas de proa. Reconheci a mulher que tinha conseguido tirar Obscuro de perto do corpo de Tzough. Estava puxando um carrinho com um recipiente grande em cima. Dois homens das docas, que ela havia conseguido trazer pra ajudar na alimentação, verificavam a passagem que levava ao recinto.
+
+— Boa volta, Nera!
+
+Ela examinou meu chapéu.
+
+— Veio ajudar?
+
+— Vim conhecer melhor o nosso amigo.
+
+— O senhor já conhece.
+
+— Quero dizer, agora que ele tá sob os meus cuidados.
+
+Nera apontou pro carrinho.
+
+— Então puxa isso aqui.
+
+Peguei a alça com a mão boa. Tive de fazer uma força do caralho pra movimentar o recipiente. Quando chegamos à área de alimentação, senti um cheiro de carne crua tão forte que comecei a me perguntar se era realmente a melhor volta pra fazer amizade com Obscuro.
+
+Havia marcas profundas nas proteções da parede e uma abertura alta, voltada pro convés, por onde a criatura costumava sair. As luzes da parte de dentro estavam reduzidas. Demorei um pouco pra distinguir o bicho no fundo do compartimento.
+
+— Obscuro!
+
+A cabeça negra ergueu-se. Os tentáculos luminosos no centro do rosto começaram a se mexer.
+
+— Vem cá, rapaz. Olha o que eu trouxe pra ti.
+
+Nera me segurou pelo ombro.
+
+— Deixa o carrinho aqui.
+
+— Eu sei o que tô fazendo.
+
+— O senhor trouxe carne. É melhor que ele perceba a diferença entre as duas coisas antes que se aproxime.
+
+O bicho caminhou até a abertura, apoiando-se nas extremidades das asas. Os chifres passaram por cima da proteção que separava o compartimento da área onde estávamos. Nera abriu o recipiente e pegou um pedaço de carne com uma ferramenta comprida. Atirou-o pra dentro.
+
+Obscuro abocanhou a carne antes que ela atingisse o chão. Porra. Nem sequer tinha olhos.
+
+— Me dá isso aqui.
+
+Nera não me entregou a ferramenta. Explicou que precisava colocar o restante da comida no compartimento de alimentação sem abrir a passagem principal. Ajudamos a posicionar o carrinho junto ao acesso inferior. Um dos homens afastou a proteção, e a mulher empurrou o recipiente até a extremidade interna.
+
+Obscuro abaixou a cabeça pra comer. Fiquei admirando aquela merda. Tinha visto Tzough voar sobre o convés montado no bicho. Imaginava o que os Dales pensariam se eu aparecesse na Lebargan daquele jeito.
+
+— Como é que o velho fazia pra montar nele?
+
+Nera apontou pra um suporte junto à parede. Havia uma estrutura que parecia uma porrada de correias presas a duas placas curvas. Reconheci parte do equipamento que Tzough utilizava no dorso da criatura.
+
+— O capitão fazia o bicho baixar o corpo. Só ele conseguia colocar isso aí. Eu ajudava a limpar quando precisava.
+
+— Ele assobiava, né?
+
+— Assobiava.
+
+Coloquei dois dedos na boca e fiz o mesmo barulho que lembrava ter ouvido durante a luta contra Tzough.
+
+Obscuro parou de comer.
+
+— Capitão, não faça isso.
+
+O bicho levantou a cabeça e veio depressa em nossa direção. Dei um passo pra trás. Nera mandou que os ajudantes se afastassem da abertura inferior. A criatura bateu com o focinho na proteção, e uma das peças metálicas soltou-se do encaixe.
+
+— PUTA MERDA!
+
+Saí de perto da grade. Obscuro abriu as asas e acertou a parede de um lado. A outra extremidade atingiu o recipiente de comida, que virou. Os pedaços de carne se espalharam pelo chão.
+
+Nera me puxou pelo casaco e mandou que esperasse do lado de fora. Um dos ajudantes utilizou o controle do acesso pra fechar a abertura inferior. Só depois de alguns instantes a criatura voltou a se interessar pela comida.
+
+— Tá bom, tá bom. Eu vou embora.
+
+— Ainda tem que me ajudar a tirar o carrinho.
+
+Passei a porra do resto do turno ajudando a mulher a limpar o que havia caído do recipiente do lado de fora. Obscuro nem sequer virou a cabeça na minha direção.
+
+Quando retornava ao comando, ouvi uma cantoria vindo de uma sala próxima aos alojamentos. Kord tava sentado sobre um banco, batendo a sola da bota contra o piso. Genrir tinha uma garrafa e tentava acompanhar o sujeito, embora não conhecesse a letra. Vivian tava sentada ao lado do careca, com os pés apoiados sobre outro banco.
+
+— Que porra de música é essa?
+
+— Tô fazendo uma canção pro capitão — respondeu Kord.
+
+— Finalmente.
+
+O desgraçado começou de novo.
+
+— Nosso capitão tem uma bela nau,
+Mas falta comida e o banheiro tá mal.
+Vendeu o canhão pra comprar feijão,
+E agora tá devendo até o próprio calção.
+
+Genrir começou a rir antes de chegar ao fim da canção. Vivian acompanhava a batida tocando os dedos na perna de Kord. Quando o careca terminou, ela apontou pro meu chapéu e fez alguns sinais que eu não consegui entender.
+
+— Que foi?
+
+Kord olhou pra ela e deu uma gargalhada.
+
+— Quer saber se tu já vendeu essa merda aí também.
+
+— Vai tomar no cu, Vivian.
+
+Ela abriu um sorriso. Tava andando muito melhor desde que havíamos saído da região onde enfrentamos Tzough. Hardman continuava pedindo que evitasse esforços maiores. Kord tinha arranjado um jeito de trabalhar nos turnos que permitiam que passasse parte da volta com ela.
+
+Peguei a garrafa do Genrir e bebi um gole. Era uma das poucas garrafas de necroriano que tínhamos conseguido comprar no porto.
+
+— E tu, seu merda? Não tem nada pra fazer?
+
+— Tenho. Tô aproveitando que já fiz. Passei quatro horas ensinando uns idiotas a mexer nos canhões.
+
+— Aprenderam?
+
+— O primeiro quase acertou a torre do outro lado.
+
+— Maravilha.
+
+Kord tirou o Cronógrafo do bolso da jaqueta. Tava tentando descobrir como apagar uma das posições que havia registrado durante a viagem.
+
+— Hardman disse pra não mexer nas rotas antigas. Essa aqui foi quando a gente parou no porto. O desgraçado me ensinou a guardar os sinais das naves que passaram perto de nós, mas eu ainda tô tentando separar essa porra toda.
+
+Aproximei-me. Reconheci algumas das trajetórias registradas. O instrumento havia guardado as passagens que Kord identificara enquanto ajudava O’reilly a acompanhar as embarcações nas docas. Não indicava onde aqueles sujeitos estavam naquele momento. O careca mostrou uma leitura que tinha desaparecido quando a nave correspondente se afastara.
+
+— A gente devia registrar o sinal de todo filho da puta que chegar perto da Fera — disse ele.
+
+— Vai passar a volta inteira fazendo isso?
+
+— Se tu me pagar.
+
+— Esquece.
+
+Kord fechou a tampa do Cronógrafo e guardou-o na jaqueta. Vivian fez outro sinal. Dessa vez entendi que queria saber se o Buni havia conseguido começar a plantar. Contei que tinha acabado de ser proibido de tocar nas plantas do grandalhão.
+
+Ela se levantou com cuidado, indicou a porta e apontou pra Kord. O careca perguntou se queria ir até lá. Vivian assentiu e pegou o próprio casaco, que tinha deixado dobrado sobre o banco. Reconheci a pequena bolsa que trazia presa ao cinturão quando ela o ajeitou. Continuava guardando o Olho de Domongo consigo.
+
+Kord terminou de beber e foi com ela. Genrir tomou a garrafa da minha mão.
+
+— E o bicho do Tzough?
+
+— Que tem?
+
+— O Zekko disse que tu foi lá ver ele.
+
+— Foi tudo muito bem.
+
+— Tem carne grudada na tua bota.
+
+Olhei pra baixo. Merda.
+
+O alerta do comando soou antes que eu pudesse pensar numa resposta. O piloto anunciou que havia três assinaturas de embarcações se aproximando pela popa. Pedi que identificasse as naves e subi com Genrir.
+
+O’reilly já tava junto ao painel de comunicação quando chegamos. Uma das assinaturas correspondia a um modelo de nave bastante utilizado pelos caçadores de recompensa. As três tinham alterado a trajetória depois que saímos da última rota comercial.
+
+— Tão vindo atrás de mim, irmão?
+
+— Se tivessem nos reconhecido no porto, podiam ter enviado a posição pras outras naves. Ainda não abriram comunicação.
+
+Hardman chegou pouco depois. O piloto mostrou as leituras dos emissores de campo. As unidades principais permaneciam estáveis. Ainda tínhamos algumas torres de armamento em condições de uso, embora não fosse uma boa ideia gastar o que nos restava de munição.
+
+— Genrir, vai lá ver teus amigos dos canhões.
+
+— Agora tu quer que eles atirem?
+
+— Quero que estejam preparados, porra.
+
+O sujeito saiu. O piloto pediu que eu assumisse o assento principal. Tínhamos levado um bom tempo pra aprender a trabalhar juntos. Eu conseguia comandar as mudanças de trajetória da Fera, mas precisava que os outros cuidassem da distribuição de energia, das velas e de uma porrada de sistemas que não existiam nas naves menores que costumava pilotar.
+
+Virei a Fera devagar na direção das embarcações. O piloto auxiliar transferiu parte da energia aos emissores e pediu que aguardássemos até que a nave completasse o movimento. Lá estavam os três desgraçados, pequenos pra caralho no visor.
+
+— Abre uma comunicação, O’reilly.
+
+— Ainda não sabemos se são caçadores.
+
+— Quero conversar com eles.
+
+O barbudo abriu o canal. A primeira nave demorou um pouco pra responder. A imagem mostrava um sujeito com a barba cheia de enfeites e um companheiro que parecia estar verificando alguma coisa junto aos controles.
+
+— Quem fala?
+
+Ajeitei o tricórnio.
+
+— Capitão Jasmey Badrock, da Fera Sideral. A que devo o prazer?
+
+O homem virou o rosto pro companheiro. Ouvi parte do que dizia antes que interrompesse a comunicação.
+
+— É a porra da Fera mesmo?
+
+A imagem desapareceu. A nave mais próxima modificou a trajetória. As outras duas começaram a se afastar também.
+
+— OLHA ESSA MERDA! — gritei.
+
+O’reilly acompanhou as novas posições no radar. Os três sujeitos continuaram se afastando até que a imagem da primeira nave deixou de aparecer na projeção de proximidade.
+
+— Quer que tente estabelecer comunicação novamente? — perguntou ele.
+
+— Deixa os filhos da puta irem embora. Viu só, Hardman? Nem precisamos atirar.
+
+— Ainda bem. Acabou de anunciar seu nome para três embarcações que podem transmitir nossa posição.
+
+— E elas vão dizer que eu tô na Fera Sideral!
+
+Genrir voltou ao comando reclamando que o sujeito encarregado da torre da proa não conseguira chegar ao posto antes que os caçadores fossem embora.
+
+— Tinha um cara sozinho tentando ligar a porra do canhão. O outro tava ajudando a carregar uns materiais na doca.
+
+Hardman olhou pra mim.
+
+— Isso é justamente o que venho tentando explicar desde que deixamos o último porto.
+
+Tirei o chapéu e coloquei-o sobre o painel. Lembrei da cara de Tzough quando o velho me perguntou como ia mover aquela maravilha sem os vermes nas máquinas. Filho da puta. Tinha morrido fazia alguns heptons e ainda conseguia me encher o saco.
+
+— A gente vai conseguir, Hardman.
+
+— Espero que sim. Antes, precisamos descobrir como vamos pagar os reparos.
+
+O’reilly voltou aos registros do último porto. Tinha consultado uma série de anúncios de transporte e recuperação de carga enquanto procurávamos peças. Havia um pedido que havia deixado de lado porque ainda estávamos tentando estabelecer a condição da Fera.
+
+Mostrou-me uma fotografia de uma embarcação chamada Arca do Poente. Tinha o casco de um amarelo meio desbotado e umas estruturas largas de armazenamento junto à popa. A última comunicação conhecida fora registrada perto de uma rota que podíamos alcançar sem fazer um desvio muito grande.
+
+— O pessoal que contratou o transporte tá oferecendo uma parte do valor da mercadoria a quem conseguir recuperá-la. Tem um registro de passagem e uma região onde perderam contato com a nave. Não receberam nenhum aviso de chegada ao destino.
+
+— Que mercadoria?
+
+O barbudo abriu o manifesto disponível. A maior parte consistia em componentes destinados à manutenção de equipamentos industriais e embalagens de material que podiam ser vendidas legalmente em outros portos, caso os proprietários autorizassem.
+
+Hardman tomou o painel.
+
+— Tem unidades de armazenamento de energia nesta relação.
+
+— Eu disse que ia arranjar material pra ti.
+
+— Precisamos saber se a carga continua lá e qual a condição da embarcação.
+
+O’reilly explicou que enviaria um pedido de confirmação das condições de pagamento antes de aceitarmos o trabalho. A mensagem teria de passar pelo próximo relé. Se a carga ainda estivesse intacta e os proprietários aceitassem, talvez conseguíssemos receber parte do pagamento em componentes que o Hardman utilizaria na Fera. O engenheiro pediu que calculassem o consumo estimado pra chegar à região e retornar a uma rota de abastecimento.
+
+— E se o pessoal da nave ainda estiver lá? — perguntei.
+
+— O anúncio também pede informações sobre a tripulação. Não houve confirmação de sobreviventes.
+
+Olhei novamente pra fotografia. Não gostava muito de ter que procurar uma embarcação desaparecida quando já tava há uma porrada de tempo procurando outra. Mas aquela, pelo menos, tinha uma última posição conhecida. E o Hardman parecia interessado naquelas merdas que carregava.
+
+— Manda a mensagem, irmão.
+
+Passamos o restante da volta preparando a rota. O O’reilly ficou esperando que o pedido entrasse na fila de transmissão do relé. Hardman voltou à oficina pra terminar o serviço na perna de Seel. Quando o sujeito saiu, Genrir veio me perguntar se tinha autorização pra abrir uma garrafa que encontrara nos antigos aposentos dos oficiais.
+
+— E desde quando tu pede autorização pra beber?
+
+— Desde que o maldito do O’reilly começou a fazer conta de tudo.
+
+O barbudo ouviu.
+
+— Se comprou a garrafa com o teu dinheiro, pode beber à vontade. Se encontrou nos depósitos, vê primeiro se pertence a alguém.
+
+— Pertencia ao cara que dormia naquela cabine.
+
+— E cadê ele?
+
+— Não faço ideia.
+
+Descemos até a sala onde costumávamos comer e encontramos o sujeito que havia ocupado a cabine. Ele ficou bastante feliz quando Genrir lhe mostrou a garrafa. Disse que tinha escondido aquilo antes de Tzough mandar revistar os aposentos dos oficiais. Ofereceu-nos um pouco da bebida e acabou ficando com a gente.
+
+Buni chegou carregando um recipiente de comida que havia preparado na cozinha. Kord e Vivian vieram logo depois. O grandalhão tava mostrando à ruiva o tamanho que pretendia dar às bancadas da estufa. Ela pediu que Kord traduzisse uma sugestão sua, e os dois passaram um bom tempo discutindo onde colocariam os recipientes sem atrapalhar a passagem de água.
+
+Quando Zekko entrou na sala, eu já tinha bebido o suficiente pra achar que a Fera precisava de uma canção muito melhor do que aquela merda que o Kord havia inventado.
+
+— Capitão, consegui organizar a troca lá na doca. Preciso que confirme o serviço no painel antes do próximo turno.
+
+O sujeito me mostrou a solicitação. Reconheci o número do setor que tínhamos discutido mais cedo e pressionei o campo de autorização. Buni acabava de perguntar se a gente podia dedicar uma parte do convés ao plantio.
+
+— Terra, Buni! Eu sei, porra!
+
+Genrir encheu meu copo. O Zekko recolheu o painel, agradeceu e foi embora.
+
+— Quando pegarmos aquela carga, meus amigos, vai sobrar dinheiro até pra comprar um planeta pro grandalhão plantar os feijões dele.
+
+— Por mim, podia ser um pequeno — disse Buni.
+
+Kord começou a cantar a porra da música outra vez. Dessa vez o sujeito da garrafa acompanhou. Vivian bateu os dedos na mesa, Genrir errou a letra e O’reilly tentou terminar de comer no meio daquela barulheira.
+
+Ergui meu copo.
+
+— À Fera Sideral!
+
+O careca ergueu o dele.
+
+— E ao banheiro da doca!
+
+O filho da puta.
