@@ -122,7 +122,7 @@ Era uma pequena embalagem com uns pedaços de fruta. Peguei um deles.
 
 — Ajudando o Buni. O cara tava tentando fazer comida pra ti e quase botou fogo numa porra de panela. A Vivian mandou ele sair da cozinha.
 
-Comecei a rir e me arrependi imediatamente. O careca percebeu a cara que fiz e ficou rindo sozinho.
+Comecei a rir e me arrependi imediatamente. O careca percebeu a cara que fiz e ficou rindo sozinho. Antes de sair, recolheu o Cronógrafo da cadeira e guardou-o na jaqueta.
 
 Passei duas voltas na instalação médica. Na segunda, já conseguia caminhar até a entrada da sala, desde que não tentasse carregar nada nem fizesse movimentos bruscos. O’reilly veio buscar minha autorização pra entregar a carga que ainda tínhamos da Arca do Poente. Havia um posto de transporte nas proximidades da rota que tínhamos utilizado pra nos afastar da Lebargan.
 
@@ -324,7 +324,7 @@ Se aquela coisa pudesse dar à Nastácia mais poder do que já tinha, queria enc
 
 Levamos a Fera pra longe das plataformas depois que o transporte dos nossos antigos companheiros partiu. Zekko e Hardman continuaram trabalhando nas máquinas. A iluminação dos corredores inferiores foi desligada, e os trabalhadores transferiram suas coisas pros alojamentos que ficariam em funcionamento. Pela primeira vez desde que havia tomado a Fera, conseguia atravessar alguns daqueles corredores sem encontrar ninguém.
 
-Tava descansando no comando quando O’reilly recebeu uma nova comunicação do posto. O intermediário dos passageiros havia respondido. A pessoa que procurava nosso tripulante estava numa embarcação que já tinha deixado a instalação e queria se aproximar da Fera. O nome informado ao posto era de uma mulher.
+Tava descansando no comando quando O’reilly recebeu uma nova comunicação do posto. O intermediário dos passageiros havia respondido. A pessoa que procurava nosso tripulante estava numa embarcação que já tinha deixado a instalação e queria se aproximar da Fera. O intermediário confirmou que se tratava de uma mulher.
 
 — Conseguiu a identificação? — perguntei.
 
