@@ -116,7 +116,19 @@ Hardman apontou pro painel.
 
 Tzough voltou a olhar pra câmera.
 
-— Espero que tenha aprendido a cuidar de sua tripulação. É desagradável descobrir que os próprios homens preferem partir sem você.
+— Espero que tenha aprendido a cuidar de sua tripulação. É desagradável descobrir que os próprios homens preferem partir sem você. Por falar nisso, como ficou a Lebargan depois da minha última visita?
+
+— Visita?
+
+Tzough ergueu o copo.
+
+— Encontrei aquela maravilha de vocês por acaso, meu caro. A barreira cedeu antes que pudessem reagir. Até hoje me pergunto por que não voltaram para retribuir a gentileza.
+
+Olhei pra Amanda. Ela tinha parado de mexer no painel. Quando atacaram a Lebargan, nenhum de nós tinha visto quem disparara. Só soubemos dos estragos e de que Nastácia não acordava mais. E aquele velho tava brindando à merda que tinha feito.
+
+— Então foi você.
+
+— Ora, Badrock, não me diga que seus superiores nunca lhes contaram.
 
 Kord apertou o encosto da minha cadeira.
 

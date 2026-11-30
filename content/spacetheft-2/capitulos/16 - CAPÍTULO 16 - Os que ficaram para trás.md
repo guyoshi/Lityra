@@ -32,6 +32,8 @@ A ruiva assentiu e voltou a olhar para a pequena janela do compartimento.
 
 Kord estendeu a mão para pegar a jaqueta que havia colocado sobre uma das caixas. Encontrou o cronógrafo no bolso interno.
 
+Abriu a tampa e procurou o sinal que Hardman havia registrado. Nada. Buni podia estar longe demais ou com o comunicador desligado. Kord fechou o aparelho e tornou a guardá-lo.
+
 — Ô, O’reilly. Como é que mexe nessa porra?
 
 O’reilly agachou-se ao lado dele, abriu a tampa e mostrou os dois anéis que Hardman havia ajustado.

@@ -528,7 +528,7 @@ Luna tomou mais um gole.
 
 Hardman ficou observando a imagem.
 
-— Seria necessário que os sensores tivessem acesso à embarcação. Um aparelho desses não permite localizar uma nave a qualquer distância.
+— Seria necessário que os sensores tivessem acesso à embarcação. O cronógrafo indica onde está um sinal. Um aparelho desses faria outra coisa: mostraria o que existe naquela nave, inclusive atrás do casco, se a blindagem permitir. Não serve para encontrá-la a qualquer distância.
 
 — Mas permite saber onde atirar — falei.
 

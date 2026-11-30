@@ -484,7 +484,11 @@ O’reilly assentiu.
 
 — Certo.
 
-Hardman mostrou-lhe os comandos essenciais. Kord veio chamar o barbudo. Trazia uma jaqueta velha, que Vivian havia retirado da bolsa dele por causa de um rasgo no bolso.
+Hardman mostrou-lhe os comandos essenciais. Pediu que registrasse o sinal do comunicador de Buni no aparelho, enquanto ainda tinham os dados disponíveis. Se estivessem perto dele, o cronógrafo poderia ajudá-los a encontrá-lo mesmo dentro de uma construção.
+
+— Não espere que indique em que rua ele está se for parar do outro lado da cidade — acrescentou o engenheiro. — Nem que encontre o Buni caso ele deixe o comunicador em algum lugar.
+
+Kord veio chamar o barbudo. Trazia uma jaqueta velha, que Vivian havia retirado da bolsa dele por causa de um rasgo no bolso.
 
 — Me dá isso aí, irmão. Tem um bolso aqui dentro que não rasgou.
 

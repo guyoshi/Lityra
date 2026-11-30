@@ -372,6 +372,18 @@ O sujeito deslizou os dedos sobre o mostrador. Um conjunto de linhas apareceu no
 
 — Só quem estiver dentro do alcance recebe. Ele continua guardando a gravação até conseguir enviar.
 
+— Também tem um localizador — disse o homem. — Usava pra achar equipamentos que perdíamos durante as manutenções.
+
+Ele girou o anel menor. Apareceram alguns pontos no visor. Um deles se deslocou quando Genrir mudou de posição.
+
+— Esse aí sou eu? — perguntou Genrir.
+
+— Provavelmente. Não sabe o seu nome. Se eu procurar uma pessoa específica, preciso ter registrado o sinal dela antes. E depende da distância e do que tiver entre nós.
+
+O homem destacou outro ponto e apontou para a divisória. Kord abriu o pequeno armário ao lado da porta e tirou de lá uma unidade de respiração. O ponto se moveu junto com o equipamento.
+
+— É útil quando se perde alguma coisa atrás de um revestimento — comentou Hardman. — Mas não mostra por onde chegar até ela.
+
 Pelo jeito, Hardman queria examinar o aparelho inteiro. A porra daquele troço tinha sobrevivido melhor do que a nave.
 
 Kord ajudou o homem a fechar o traje.

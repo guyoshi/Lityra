@@ -432,6 +432,8 @@ Kord olhou para a porta.
 
 — Não fala muito, porra. Se entrar alguém aqui...
 
+O’reilly girou o anel menor. Um ponto se aproximava do compartimento, ainda separado deles por uma parede. Mostrou-o a Kord, sem saber se era alguém do grupo ou um dos homens do arquimestre.
+
 Genrir bateu duas vezes na estrutura do lado de fora. O’reilly fechou a tampa, mas Vivian fez sinal de que aguardasse. Um homem passou pela porta carregando uma caixa vazia. Genrir perguntou onde deveria levar as peças que separava. O sujeito respondeu e continuou andando.
 
 Vivian voltou a apontar para o aparelho.

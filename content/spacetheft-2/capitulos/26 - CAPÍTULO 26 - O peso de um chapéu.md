@@ -312,7 +312,7 @@ Tzough recuou um passo, depois outro. Levou a mão ao ferimento no peito. Ajoelh
 
 O velho olhou pro chapéu, depois pra mim.
 
-— Espero que tenha aprendido a cuidar de uma embarcação tão magnífica, rapaz.
+— Deixe-os ir, rapaz. Quero ver como vai mover esta maravilha quando não houver mais vermes nas máquinas.
 
 Ainda tinha um sorriso no rosto.
 
