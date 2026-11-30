@@ -254,9 +254,11 @@ Fomos terminar a entrega da carga. O’reilly ficou no comando enquanto os traba
 
 — Se ele ainda estiver lá.
 
-O’reilly abriu outra mensagem. Vinha de um intermediário que trabalhava com transporte de passageiros e mercadorias. O sujeito perguntava se a Fera Sideral aceitava embarcações de visitantes. Havia recebido uma consulta a respeito de um dos nossos tripulantes, mas não informava o nome de quem havia perguntado.
+O’reilly abriu outra mensagem. Vinha de um intermediário que trabalhava com transporte de passageiros e mercadorias. O sujeito perguntava se a Fera Sideral aceitava embarcações de visitantes. O pedido vinha de uma mulher que havia recebido uma consulta antiga a respeito de Geores, encaminhada por outro posto. Ela perguntava por Buni e queria confirmar se ele continuava a bordo. O intermediário não informava o nome da mulher.
 
-— Diz que depende de quem quer visitar.
+— Perguntou pelo Buni?
+
+— Pelo nome, irmão. Vou confirmar que ele tá bem, mas sem informar a posição da Fera.
 
 — Já pedi a identificação. Não vou mandar a posição da nave sem saber com quem estamos falando.
 
@@ -332,7 +334,7 @@ Se aquela coisa pudesse dar à Nastácia mais poder do que já tinha, queria enc
 
 Levamos a Fera pra longe das plataformas depois que o transporte dos nossos antigos companheiros partiu. Zekko e Hardman continuaram trabalhando nas máquinas. A iluminação dos corredores inferiores foi desligada, e os trabalhadores transferiram suas coisas pros alojamentos que ficariam em funcionamento. Pela primeira vez desde que havia tomado a Fera, conseguia atravessar alguns daqueles corredores sem encontrar ninguém.
 
-Tava descansando no comando quando O’reilly recebeu uma nova comunicação do posto. O intermediário dos passageiros havia respondido. A pessoa que procurava nosso tripulante estava numa embarcação que já tinha deixado a instalação e queria se aproximar da Fera. O intermediário confirmou que se tratava de uma mulher.
+Tava descansando no comando quando O’reilly recebeu uma nova comunicação do posto. O intermediário dos passageiros havia respondido. O intermediário havia conferido a documentação de um transporte particular e encaminhado a solicitação de encontro pelo canal do posto. O piloto auxiliar confirmou que a embarcação poderia aguardar na área de tráfego da instalação. O’reilly autorizou que o posto transmitisse apenas a posição de espera externa da Fera, sem liberar a entrada.
 
 — Conseguiu a identificação? — perguntei.
 
@@ -356,13 +358,13 @@ Uma voz masculina respondeu. Disse que havia sido contratado pra transportar uma
 
 — Quem contratou você, meu irmão?
 
-— A senhora que está aqui comigo. Ela disse que conhece um tripulante da Fera.
+— A senhora que está aqui comigo. Ela trouxe a nave até a região do posto. Tô ajudando com os controles e os pequenos.
 
 Genrir olhou pra mim.
 
 — Pode ser caçador.
 
-Pedi ao piloto que mantivesse a nave sob vigilância. O’reilly solicitou uma comunicação com imagem, mas o piloto informou que a unidade de vídeo da cabine estava inoperante. Conseguiu enviar a relação das pessoas a bordo, com a identificação do transporte. O nome da passageira estava registrado apenas pelas iniciais, junto à indicação de dois bebês. O’reilly pediu que o piloto confirmasse a informação.
+Pedi ao piloto que mantivesse a nave sob vigilância. O’reilly solicitou uma comunicação com imagem, mas o piloto informou que a unidade de vídeo da cabine estava inoperante. Conseguiu enviar a relação das pessoas a bordo, com a identificação do transporte. A identificação civil da mulher não me dizia nada. Junto ao registro havia a indicação de dois bebês. O’reilly pediu que o piloto confirmasse a informação.
 
 — E o sujeito trouxe criança pra cá? — resmunguei.
 
@@ -466,7 +468,7 @@ A mulher colocou um dos bebês nos braços do grandalhão. Buni ficou tão quiet
 
 — Que que eu faço?
 
-— Segura a cabecinha dele.
+— Segura a cabecinha do Tavi. O outro é o Lumo, querido.
 
 O grandalhão ajeitou a mão. Começou a rir e a chorar ao mesmo tempo.
 
@@ -476,7 +478,7 @@ O grandalhão ajeitou a mão. Começou a rir e a chorar ao mesmo tempo.
 
 — OLHA, HARDMAN!
 
-O engenheiro se aproximou. Madame mostrou-lhe o segundo bebê. Vivian pediu licença com um gesto e estendeu os braços. A mulher entregou-lhe a criança depois que Kord explicou o que a ruiva queria. Vivian ficou observando o rosto do pequeno, com um sorriso que eu não via fazia algumas voltas.
+O engenheiro se aproximou. Madame mostrou-lhe o segundo bebê. Vivian pediu licença com um gesto e estendeu os braços. A mulher entregou-lhe o Lumo depois que Kord explicou o que a ruiva queria. Vivian ficou observando o rosto do pequeno, com um sorriso que eu não via fazia algumas voltas.
 
 Genrir veio até o meu lado.
 
@@ -504,7 +506,7 @@ O caolho começou a rir. Madame me olhou e apontou pra proteção que aparecia p
 
 Kord soltou uma gargalhada. Eu teria rido também, se não doesse tanto.
 
-O’reilly perguntou ao piloto se Madame ainda lhe devia alguma coisa e acertou o pagamento restante do transporte com ela. Madame explicou que ainda precisava recolher duas bolsas que estavam no compartimento traseiro. Seel foi ajudá-la. Buni tentou ir atrás dos dois, mas a mulher pediu que permanecesse onde estava, com o pequeno nos braços.
+O’reilly perguntou ao piloto se Madame ainda lhe devia alguma coisa e acertou com ela a parte restante do serviço de acompanhamento. Madame explicou que ainda precisava recolher duas bolsas que estavam no compartimento traseiro. Seel foi ajudá-la. Buni tentou ir atrás dos dois, mas a mulher pediu que permanecesse onde estava, com o pequeno nos braços.
 
 — A gente tem que mostrar a estufa pra ela, Jasmey!
 
@@ -520,7 +522,7 @@ Mais tarde, encontramos Madame no refeitório. Buni tinha colocado duas tigelas 
 
 O’reilly perguntou como havia nos encontrado.
 
-— Depois que saí daquele lugar em Geores, consegui trabalho com uma mulher que conhecia os transportes da cidade. Passei por mais de um porto. Tive de parar quando descobri que estava grávida. Não tinha dinheiro pra ficar procurando o Buni naquela porra de universo.
+— Depois que saí daquele lugar em Geores, fui atrás de uma mulher que conhecia dos cais. Antes de trabalhar no bordel, eu pilotava cargueiros pequenos entre os portos de Sumatram. Tive que largar aquilo quando o dono da nave vendeu a embarcação e me deixou sem trabalho. A mulher conseguiu me arranjar uns serviços de transporte outra vez. Passei por mais de um porto até descobrir que estava grávida. Parei de viajar quando ficou difícil continuar trabalhando.
 
 Buni segurou a mão dela.
 
@@ -532,13 +534,23 @@ Olhei pro O’reilly. Aquele maldito anúncio tinha circulado por uma porrada de
 
 — E a Fera? — perguntou o barbudo.
 
-— Fui deixando meu contato com o pessoal dos transportes. Um piloto me contou que o Badrock tinha tomado a nave de Tzough. Não acreditei de primeira. Depois me mostraram uma comunicação em que ele dizia ser o capitão.
+— Pedi a uma conhecida que deixasse meu contato nos postos onde trabalhava. Quando os pequenos nasceram, uma mulher de um dos terminais me mostrou uma consulta que o O’reilly tinha feito procurando por mim. Tinha sido encaminhada por mais de um posto. Ela não sabia onde vocês estavam, mas anotou o nome da embarcação. Fera Sideral. Fui perguntar aos pilotos que faziam aquelas rotas. Um deles tinha recebido uma comunicação de outros sujeitos que encontraram a Fera. Disse que o Badrock agora era capitão.
 
 Lembrei dos três sujeitos que haviam saído correndo quando anunciei meu nome. Hardman me olhou por cima dos óculos.
 
 — Afinal, alguém ficou sabendo da sua apresentação, Jasmey.
 
-Madame explicou que havia pedido ajuda ao intermediário dos passageiros no último posto. Só decidiu contratar o piloto depois que o pessoal da instalação confirmou que a Fera estava negociando o abastecimento por ali. Tinha insistido em falar com alguém que pudesse confirmar que Buni continuava vivo.
+Madame tinha conseguido um serviço de transporte numa rota comercial que passava por alguns postos onde a Fera poderia abastecer. Quando terminou a entrega, deixou o pedido de contato com o intermediário de passageiros. O sujeito encaminhou a mensagem assim que recebeu a identificação da Fera no terminal. Ela esperou a confirmação do O’reilly de que Buni estava vivo antes de combinar o encontro. A pequena nave, que se chamava Alvorada de Cobre, pertencia à mulher que lhe arranjara o serviço. O outro piloto havia vindo junto porque Madame precisava de alguém nos controles enquanto cuidava dos pequenos.
+
+— Então tu pilotava, Madame? — perguntei.
+
+— Pilotava antes de conhecer você, querido. Não nas porras de naves que vocês vivem arranjando briga, mas consigo levar um carregamento de um porto a outro.
+
+Buni abriu um sorriso.
+
+— Ela pode pilotar a Fera, Jasmey!
+
+— Porra, Buni. Acabou de chegar!
 
 — E agora quero conhecer a porra da estufa que ele tá me falando desde que entrei aqui.
 

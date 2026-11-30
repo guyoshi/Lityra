@@ -4,7 +4,7 @@ Tinha acabado de me vestir quando o grandalhão apareceu com o pequeno nos braç
 
 — Buni, que porra é essa?
 
-— Ele faz isso quando come muito, Jasmey.
+— O Tavi faz isso quando come muito, Jasmey.
 
 — E por que tu não me avisou antes?
 
@@ -396,7 +396,7 @@ Passamos o restante da volta examinando lojas e conversando com comerciantes. Ne
 
 Quando voltamos ao hotel, Buni tava sentado no chão do quarto. Madame dormia numa das camas. Os pequenos estavam nos berços, e Vivian havia acabado de pendurar algumas roupas que lavara.
 
-Buni ergueu a mão, pedindo silêncio. Mostrou-me um recipiente de água que conseguira esquentar sem utilizar o equipamento oferecido pelo hotel. Tinha pedido a um funcionário da cozinha que o ajudasse.
+Buni ergueu a mão, pedindo silêncio. Lumo dormia no berço mais próximo da entrada. Mostrou-me um recipiente de água que conseguira esquentar sem utilizar o equipamento oferecido pelo hotel. Tinha pedido a um funcionário da cozinha que o ajudasse.
 
 — Não paguei nada, Jasmey — cochichou.
 
