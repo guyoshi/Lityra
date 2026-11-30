@@ -168,9 +168,15 @@ O homem demorou a responder.
 
 — Os senhores são meus convidados. A bebida é por minha conta.
 
-Peguei o recipiente.
+Peguei o recipiente e cheirei a bebida.
 
-— Finalmente uma porra de coisa de graça nessa lua.
+— Tem necroriano aqui, meu caro?
+
+— Posso mandar buscar, se preferir.
+
+— Se for de graça, bebo até essa merda.
+
+O Lorde riu.
 
 O Lorde riu novamente. Quis saber o que acháramos de Neonópolis. Contei da chuva, dos veículos e do preço do pano que Madame havia utilizado pra lavar a roupa dos meninos.
 

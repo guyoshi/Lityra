@@ -40,7 +40,7 @@ Uma mulher trouxe seis copos e um recipiente para Seel. O androide devolveu o qu
 
 — Aproveite a experiência, então.
 
-Ela colocou a garrafa na mesa. Genrir foi o primeiro a encher os copos.
+Ela colocou a garrafa na mesa. Genrir foi o primeiro a encher os copos. O rum era necroriano, embora tivesse um cheiro mais doce do que o que costumávamos comprar em Geores.
 
 A música mudou. Kord acompanhava com os dedos sobre a madeira, e Vivian começou a repetir o ritmo dele. Mais adiante, dois sujeitos discutiam diante de uma pequena mesa que tinha uma projeção própria. Um deles apontava pra imagem de uma criatura enorme, com uma fileira de dentes que saía da parte inferior da boca.
 

@@ -521,11 +521,35 @@ O barbudo ouviu.
 
 — Não faço ideia.
 
-Descemos até a sala onde costumávamos comer e encontramos o sujeito que havia ocupado a cabine. Ele ficou bastante feliz quando Genrir lhe mostrou a garrafa. Disse que tinha escondido aquilo antes de Tzough mandar revistar os aposentos dos oficiais. Ofereceu-nos um pouco da bebida e acabou ficando com a gente.
+Descemos até a sala onde costumávamos comer e encontramos o sujeito que havia ocupado a cabine. Ele ficou bastante feliz quando Genrir lhe mostrou a garrafa. Disse que tinha escondido aquilo antes de Tzough mandar revistar os aposentos dos oficiais. Era necroriano. O sujeito abriu a garrafa ali mesmo e ofereceu-nos um pouco. Acabou ficando com a gente.
 
 Buni chegou carregando um recipiente de comida que havia preparado na cozinha. Kord e Vivian vieram logo depois. O grandalhão tava mostrando à ruiva o tamanho que pretendia dar às bancadas da estufa. Ela pediu que Kord traduzisse uma sugestão sua, e os dois passaram um bom tempo discutindo onde colocariam os recipientes sem atrapalhar a passagem de água.
 
-Quando Zekko entrou na sala, eu já tinha bebido o suficiente pra achar que a Fera precisava de uma canção muito melhor do que aquela merda que o Kord havia inventado.
+Kord arrastou uma cadeira pro meio da sala, pegou o instrumento e começou a tocar. Dois homens que tinham acabado de sair das máquinas apareceram na porta. O sujeito da garrafa chamou os dois pra dentro. Um deles trouxe outra debaixo do braço.
+
+— Essa aqui é minha, capitão. Pode beber.
+
+— Entra, meu caro! Senta aí!
+
+O careca começou uma canção de Geores. Conhecia a porra do refrão desde a época em que fazia missões com o Eric. Ergui o copo e comecei a cantar junto. Genrir bateu o pé, e um dos homens acompanhou a música batendo as mãos sobre a mesa.
+
+— Se o céu nos negar abrigo, a gente rouba outro céu! — cantei.
+
+— E o capitão paga o rum! — respondeu Kord, mudando a letra.
+
+— PAGA PORRA NENHUMA!
+
+O pessoal começou a rir. Tentei subir no banco pra cantar a segunda parte. O’reilly segurou o copo que eu ainda trazia na mão, e Buni agarrou minha cintura quando o banco começou a virar.
+
+— Jasmey, tu vai cair!
+
+— ME BOTA NO CHÃO, BUNI!
+
+— Mas tu já tá no chão!
+
+Olhei pras minhas botas. O grandalhão tinha razão. Genrir quase caiu da cadeira de tanto rir. Peguei o copo de volta e fui cantar perto do careca. A Vivian batia palmas, e o sujeito das máquinas tocava o fundo de uma tigela com uma colher.
+
+Quando Zekko entrou na sala, eu tava tentando convencer Kord a me deixar tocar o instrumento.
 
 — Capitão, consegui organizar a troca lá na doca. Preciso que confirme o serviço no painel antes do próximo turno.
 

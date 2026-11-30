@@ -306,7 +306,7 @@ A comida era maravilhosa. Peguei um pedaço de carne que quase se desfazia quand
 
 — Espero que sim.
 
-Hardman foi buscar a relação de pratos antes que o caolho começasse a comer. Encontrou três categorias de refeição. A nossa reserva incluía apenas a primeira. Por sorte, a carne fazia parte dela. A bebida que Genrir havia pegado, não.
+Hardman foi buscar a relação de pratos antes que o caolho começasse a comer. Encontrou três categorias de refeição. A nossa reserva incluía apenas a primeira. Por sorte, a carne fazia parte dela. O rum necroriano que Genrir havia pegado, não.
 
 O caolho colocou o recipiente na mesa.
 

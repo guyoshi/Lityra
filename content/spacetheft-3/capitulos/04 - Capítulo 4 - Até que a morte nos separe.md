@@ -476,7 +476,7 @@ Malvo nos acompanhou até a Costurada. Atrás dele, os piratas começavam a volt
 
 Genrir apertou a mão do primeiro imediato.
 
-— Da próxima vez eu trago uma bebida que presta.
+— Da próxima vez eu trago uma garrafa de necroriano.
 
 — Vou esperar, rapaz.
 
