@@ -266,7 +266,7 @@ Hardman queria examinar outra estrutura que o Astrolábio havia identificado na 
 
 — Só se valer mais que o teu troço.
 
-Depois de fecharmos o compartimento de carga e recuperarmos a ancoragem, pilotei a Costurada até a segunda embarcação. Havia uma abertura longa junto à parte inferior do casco. Dessa vez encontramos uma estrutura praticamente intacta por onde poderíamos acessar o interior, e Seel repetiu a fixação do cabo.
+Depois de fecharmos o compartimento de carga, Seel voltou à abertura do casco, recuperou o cabo de ancoragem e regressou à Costurada. Pilotei até a segunda embarcação. Havia uma abertura longa junto à parte inferior do casco. Dessa vez encontramos uma estrutura praticamente intacta por onde poderíamos acessar o interior, e Seel repetiu a fixação do cabo.
 
 O piloto assumiu novamente os controles. Vivian e Kord permaneceram a bordo. O careca avisou que havia vários fragmentos passando perto de nós e que o piloto precisaria mudar a posição da subnave caso se aproximassem demais.
 
@@ -444,7 +444,7 @@ Genrir ficou quieto.
 
 — Eu sei, cara.
 
-— E eu não devia ter falado aquela merda pra ti em Noxara.
+— E eu não devia ter falado aquela merda pra ti em Noxara. Nem ter te acertado. Foi mal.
 
 O sujeito apoiou o capacete na perna.
 
