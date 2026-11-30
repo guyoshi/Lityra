@@ -108,6 +108,14 @@ Tinha esperado tanto tempo pra encontrar a Amanda. Nas primeiras voltas depois q
 
 — Tava lá quando ela falou isso. E a Nastácia matou o irmão dela, porra!
 
+Lembrei da Amanda em Lylac, agarrada ao meu braço enquanto o Seel tentava me levar. Ela tinha me mandado sair dali. A última coisa que aquela mulher quis fazer foi me tirar de perto daquele sujeito.
+
+— Kord, ela podia ter deixado o Seel me levar. Era só ficar olhando. Por que ia se arriscar daquele jeito pra depois me chamar de traidor?
+
+— Tem alguma coisa que a gente não sabe, Badrock.
+
+— Pois é. E ela quase me matou antes que eu conseguisse perguntar.
+
 O careca deixou que eu continuasse falando. Só me interrompeu quando tentei sentar.
 
 — Fica aí, desgraçado. Se a mulher voltar e te encontrar fora dessa cama, vai pensar que fui eu que te tirei daí.
@@ -472,9 +480,19 @@ O engenheiro se aproximou. Madame mostrou-lhe o segundo bebê. Vivian pediu lice
 
 Genrir veio até o meu lado.
 
-— O filho da puta fez dois, Badrock.
+— O filho da puta transou uma vez e fez dois, Badrock.
 
-— Eu tô vendo, porra!
+— Uma vez, porra! Tem sujeito que passa a vida inteira tentando fazer um.
+
+Buni virou a cabeça na nossa direção.
+
+— Mas foi só uma mesmo, Jasmey.
+
+— EU SEI, BUNI!
+
+Madame olhou pro grandalhão.
+
+— E foi uma muito boa, querido.
 
 O caolho começou a rir. Madame me olhou e apontou pra proteção que aparecia por baixo da minha camisa.
 
