@@ -1,1 +1,569 @@
+A mulher da instalação médica cortou a minha camisa. Buni ainda tava perguntando pela Amanda quando O’reilly pediu que o ajudasse a levar o suporte até a cama. O grandalhão obedeceu. Quando viu a quantidade de sangue que tinha na minha roupa, ficou tão branco que a mulher mandou que fosse buscar água.
 
+— Ele vai morrer? — perguntou Buni.
+
+— Se me deixar trabalhar, talvez não.
+
+Buni saiu depressa. Vivian ficou ao lado da mulher e abriu uma das embalagens que ela lhe entregou. O’reilly tirou minha pistola do cinturão dele e deixou-a sobre uma bancada, longe dos instrumentos. Tentei pedir que chamasse Hardman.
+
+— O engenheiro tá no comando, irmão. Precisamos sair daqui.
+
+A mulher examinou o ferimento e colocou um aparelho perto do meu lado esquerdo. Pedi que me dissesse se conseguiria levantar depois que terminasse.
+
+— Se tentar levantar agora, eu mando o seu amigo sentar em cima de você.
+
+Olhei pra entrada. Buni havia voltado com um recipiente de água que precisava carregar com as duas mãos.
+
+— Não precisa, não.
+
+A mulher mandou que o grandalhão deixasse a água junto à bancada. Percebi que tava começando a sentir frio. Vivian puxou uma cobertura sobre minhas pernas e ficou segurando minha mão enquanto a mulher trabalhava.
+
+A última coisa que me lembro de ouvir naquela sala foi a voz do Genrir pelo comunicador, pedindo ao pessoal das máquinas que se preparasse pra acelerar a Fera.
+
+Quando acordei, a primeira merda que vi foi o tricórnio. Tava sobre uma cadeira perto da cama. Alguém tinha deixado minha jaqueta dobrada embaixo dele. A luz da instalação médica me incomodou pra caralho. Tentei me virar e senti uma dor que me fez agarrar a lateral do colchão.
+
+— Jasmey.
+
+Hardman levantou-se da cadeira do outro lado da cama. Tinha os óculos na mão e parecia não ter dormido.
+
+— A Fera? — perguntei.
+
+— Estamos afastados da Lebargan. O piloto conseguiu iniciar a dobra sem que nos alcançassem.
+
+— Mandaram alguém atrás da gente?
+
+— Uma embarcação saiu da barreira, mas não nos acompanhou por muito tempo. Genrir ainda está verificando as leituras.
+
+Passei a mão esquerda sobre a proteção que cobria meu ferimento. O engenheiro explicou que a mulher havia conseguido controlar o sangramento. A ponta da espada tinha atingido tecido muscular, e a avaliação não mostrava lesão nos órgãos internos. Ainda precisaria permanecer sob observação.
+
+— Quanto tempo fiquei aqui?
+
+— Parte da volta. Você perdeu bastante sangue, Jasmey.
+
+Olhei pra jaqueta.
+
+— Mexeram nas minhas coisas?
+
+— O O’reilly trouxe sua roupa. Não sei se retirou alguma coisa dos bolsos.
+
+Pedi que me entregasse a jaqueta. Encontrei a chave no bolso interno e fechei o tecido sobre ela.
+
+Hardman puxou a cadeira pra perto.
+
+— O Iven está bem?
+
+— Fisicamente, sim. Seel está com ele.
+
+Tinha pensado no Rovan durante a fuga. O sujeito tinha me agarrado pelo braço pouco antes de receber a pancada do Major. Lembrei da arma que Sarek conseguira tomar. Se tivéssemos ido embora quando O’reilly pediu...
+
+— Hardman, a gente deixou dois homens lá.
+
+— Eu sei.
+
+— E se o Rovan ainda tava vivo?
+
+O engenheiro colocou os óculos.
+
+— Seel examinou os sinais dele quando tentou retirá-lo. Não conseguiu detectar atividade vital. O Sarek também não teria sobrevivido àquele ferimento sem assistência imediata. O Iven viu o que aconteceu.
+
+Fiquei olhando pra parede. Tinha convidado aqueles três sujeitos pra uma aventura. Lembrei do Iven tentando arrumar a porra da bainha antes de entrarmos na Costurada.
+
+— A gente devia ter trazido os corpos.
+
+Hardman não respondeu imediatamente.
+
+— Gostaria que tivéssemos conseguido.
+
+O sujeito ficou ali mais algum tempo. Quando saiu, pediu que eu chamasse alguém caso precisasse de qualquer coisa. A mulher da instalação médica voltou pouco depois e me deu um recipiente de comida. Tinha um gosto horrível, mas consegui comer quase tudo.
+
+Kord apareceu no fim da volta. Sentou-se perto do tricórnio, pegou o chapéu e examinou uma das pontas.
+
+— Tua cabeça continua inteira, pelo menos.
+
+— Devolve essa porra.
+
+Ele colocou o chapéu sobre a minha barriga. Tirei-o de lá e deixei junto à cama.
+
+— Kord, tu viu a Amanda?
+
+O careca encostou-se na cadeira.
+
+— Vi.
+
+— Aquela mulher sabia quem eu era.
+
+— Sabia.
+
+— E por que caralho fez aquilo?
+
+Kord abriu a boca, pensou um pouco e coçou a cabeça.
+
+— Não sei, Badrock.
+
+Tinha esperado tanto tempo pra encontrar a Amanda. Nas primeiras voltas depois que o Seel a levou, pensava nela presa em algum lugar, tentando descobrir uma maneira de sair. Depois comecei a imaginar que estaria morta. Em nenhuma daquelas merdas que inventava na cabeça tinha pensado que ela iria me receber com uma espada.
+
+— Foi ela que me disse pra tomar a Lebargan, Kord.
+
+— Eu lembro.
+
+— Tava lá quando ela falou isso. E a Nastácia matou o irmão dela, porra!
+
+O careca deixou que eu continuasse falando. Só me interrompeu quando tentei sentar.
+
+— Fica aí, desgraçado. Se a mulher voltar e te encontrar fora dessa cama, vai pensar que fui eu que te tirei daí.
+
+Ajeitou a cobertura sobre minhas pernas. Tirou o Cronógrafo da jaqueta e colocou-o na cadeira enquanto procurava alguma coisa no outro bolso.
+
+— A Vivian mandou isso aqui.
+
+Era uma pequena embalagem com uns pedaços de fruta. Peguei um deles.
+
+— E cadê ela?
+
+— Ajudando o Buni. O cara tava tentando fazer comida pra ti e quase botou fogo numa porra de panela. A Vivian mandou ele sair da cozinha.
+
+Comecei a rir e me arrependi imediatamente. O careca percebeu a cara que fiz e ficou rindo sozinho.
+
+Passei duas voltas na instalação médica. Na segunda, já conseguia caminhar até a entrada da sala, desde que não tentasse carregar nada nem fizesse movimentos bruscos. O’reilly veio buscar minha autorização pra entregar a carga que ainda tínhamos da Arca do Poente. Havia um posto de transporte nas proximidades da rota que tínhamos utilizado pra nos afastar da Lebargan.
+
+— A gente vai ter que parar por lá — disse ele. — Precisa abastecer e ver se consegue arranjar alguma coisa pra Costurada.
+
+— Quanto temos?
+
+O barbudo mostrou o painel. Ainda havia dinheiro nas reservas que encontramos na Fera, mas não podíamos sair comprando tudo que precisava ser substituído. Tivemos que escolher os reparos mais urgentes.
+
+— E tem outra coisa, irmão. Tem gente querendo sair.
+
+Devolvi-lhe o painel.
+
+— Quantos?
+
+— Até agora, onze me procuraram. Outros ainda tão conversando entre si.
+
+— E o Iven?
+
+— Pediu pra falar contigo.
+
+O rapaz veio à instalação médica acompanhado de Genrir. Tinha deixado a espada nos alojamentos. O caolho puxou uma cadeira e perguntou se queria sentar. Iven preferiu ficar de pé.
+
+— Capitão, eu queria sair no posto.
+
+— Tá bom, cara.
+
+O rapaz olhou pro Genrir.
+
+— Não vou levar nada da nave. Só as minhas coisas.
+
+— Tu pode levar o que é teu. O O’reilly vai conferir o que temos que te pagar.
+
+Iven baixou os olhos.
+
+— Eu não ajudei o Sarek.
+
+Olhei pro Genrir. O caolho parou de mexer na ponta da espada que trazia no cinturão.
+
+— Tu fez o que tinha que fazer, Iven — falei.
+
+— Ele tava perto de mim. Eu podia ter pegado a arma antes daquele cara...
+
+— Se tivesse feito isso, a gente ia ter deixado três homens naquela merda.
+
+Iven passou a mão pela nuca. A voz saiu tão baixa que precisei me inclinar pra ouvir.
+
+— O Rovan tinha me ensinado a trabalhar nos canhões. Falou que ia me levar pra conhecer um lugar onde os caras pagavam bem pra gente que sabia fazer aquilo.
+
+Não conhecia aquele lugar. Queria ter perguntado ao Rovan de onde ele vinha enquanto ainda tinha a oportunidade.
+
+— Sinto muito, cara.
+
+Iven assentiu. Genrir acompanhou-o até a porta. Antes de sair, o rapaz se virou.
+
+— Espero que consiga trazer a sua amiga, capitão.
+
+Na volta seguinte, chegamos ao posto. A Fera permaneceu afastada das plataformas comerciais. O’reilly negociou a transferência da carga e o abastecimento por meio das embarcações de serviço da instalação. Pedi que o barbudo arranjasse também lugares pros sujeitos que pretendiam partir. Tivemos de pagar parte dos transportes, porque nem todos tinham dinheiro suficiente pra chegar onde queriam.
+
+Consegui descer até a doca com a ajuda do Buni. O grandalhão insistiu em andar com a mão perto das minhas costas. Toda vez que parava, ele parava junto.
+
+— Buni, tu não precisa ficar me seguindo.
+
+— A mulher disse que era pra eu ficar perto de você.
+
+— Eu sei andar, porra.
+
+Ele continuou me seguindo.
+
+O piloto auxiliar estava conferindo os últimos volumes que seriam levados ao posto. Iven aguardava com outros trabalhadores perto da plataforma. Uma mulher que cuidava dos alojamentos me entregou as chaves de dois compartimentos que utilizava. Disse que havia deixado algumas roupas limpas numa das bancadas.
+
+— Não quero continuar viajando numa nave que vai entrar em guerra, capitão.
+
+— Eu entendo, senhora.
+
+O’reilly entregou a ela o registro do pagamento. Um dos homens que a acompanhava perguntou se podia levar um pequeno equipamento que havia consertado durante o tempo em que trabalhara na Fera. Hardman verificou se o aparelho pertencia a alguma das unidades de manutenção. Era uma ferramenta pessoal do sujeito. O homem agradeceu quando pôde guardá-la.
+
+Dezesseis pessoas partiram naquela volta. Fiquei olhando a embarcação de transporte se afastar da plataforma até que Buni me pediu pra sentar numa caixa. Tinha começado a sentir uma dor no lado esquerdo.
+
+O’reilly veio até nós com o registro dos que haviam ficado.
+
+— Irmão, ainda tem gente suficiente pra levar a Fera a outro porto. Mas não pra fazer tudo que fazíamos antes.
+
+— Eu sei.
+
+Hardman se aproximou, trazendo uma projeção da nave. Tinha marcado os setores que deveriam ser isolados. A maior parte das cabines do nível inferior ficaria sem iluminação normal. O engenheiro também queria interromper a alimentação de algumas torres que não tínhamos condição de operar.
+
+— Poderíamos recuperar parte das unidades se tivéssemos mais gente trabalhando nas máquinas.
+
+Zekko, que havia acabado de descarregar um recipiente de combustível, ouviu.
+
+— Eu consigo cuidar do setor inferior, Hardman. Se fechar os dois alojamentos do fundo, não preciso mandar ninguém conferir aquela parte toda volta.
+
+— Precisamos manter o acesso de emergência.
+
+— Vou deixar funcionando.
+
+O engenheiro ampliou a projeção e os dois começaram a conversar. Buni apontou pra uma das regiões marcadas.
+
+— E a estufa?
+
+— A estufa fica — disse Hardman.
+
+O grandalhão abriu um sorriso.
+
+Ainda conservávamos a Costurada, a embarcação que havia ficado atravessada na doca durante o motim e algumas outras que não estavam em condições de viajar. O Hardman pretendia tirar peças de uma delas pra recuperar o apoio da Costurada. Pedi que o sujeito fizesse o que precisava.
+
+— Não vamos vender a Fera, Hardman.
+
+— Não sugeri que a vendesse.
+
+— Só tô avisando.
+
+Ele voltou a mexer no painel.
+
+Fomos terminar a entrega da carga. O’reilly ficou no comando enquanto os trabalhadores do posto transferiam os volumes. Aproveitou a conexão com a instalação pra recuperar as mensagens que haviam ficado pendentes durante a viagem. Quando me encontrei com ele, estava examinando um aviso de pagamento da Arca.
+
+— O nosso amigo Evar não vai ficar feliz quando descobrir que não mandaram bebida pra ele — disse o barbudo.
+
+— Manda uma garrafa quando a gente tiver dinheiro.
+
+— Se ele ainda estiver lá.
+
+O’reilly abriu outra mensagem. Vinha de um intermediário que trabalhava com transporte de passageiros e mercadorias. O sujeito perguntava se a Fera Sideral aceitava embarcações de visitantes. Havia recebido uma consulta a respeito de um dos nossos tripulantes, mas não informava o nome de quem havia perguntado.
+
+— Diz que depende de quem quer visitar.
+
+— Já pedi a identificação. Não vou mandar a posição da nave sem saber com quem estamos falando.
+
+Assenti. Tínhamos aprendido alguma coisa em Doldon, pelo menos.
+
+O barbudo recuperou os outros registros. Um deles havia entrado na fila do posto por meio de uma embarcação comercial, e estava identificado com o meu nome. O remetente usara uma frequência de contato que havíamos informado aos vigias da Lebargan quando solicitamos entrada.
+
+— Abre isso aí.
+
+Não havia imagem. Era uma gravação curta, feita num lugar onde dava pra ouvir alguém falando mais longe.
+
+— Badrock, sou o Teren. Não sei se essa porra vai chegar até você. Tô trabalhando com as cargas que mandam pras subnaves. Ouvi o pessoal da capitã falando de Vésper. Tão enviando gente pra procurar uma coisa que chamam de Estrela Silver. Não sei o que é. Se quiser enfrentar aquela mulher, talvez seja melhor descobrir por que tá gastando tanta coisa atrás disso. Não volta pra cá agora.
+
+A gravação terminou. O’reilly olhou pra mim.
+
+— É o rapaz do salão?
+
+— É.
+
+Pedi que reproduzisse a mensagem outra vez. A voz parecia mesmo a do sujeito que havia discutido com o guarda. A gravação não dizia onde ele estava nem como tinha conseguido encaminhá-la pra fora da Lebargan. Não sabíamos se o desgraçado havia deixado a nave.
+
+— Pode ser uma armadilha — disse O’reilly.
+
+— Eu sei.
+
+— E a gente não vai responder por esse mesmo caminho, irmão. Não sabemos quem pode receber a mensagem.
+
+Chamei Seel e Hardman. O androide ouviu a gravação e pediu que o barbudo lhe mostrasse os dados que acompanhavam a mensagem. Havia uma identificação de transporte comercial, mas nada que provasse que Teren era o remetente.
+
+Hardman abriu a representação das rotas próximas à Lebargan.
+
+— Vésper é um sistema, Jasmey. Não uma posição precisa.
+
+— Se a Nastácia tá mandando gente pra lá, quero saber o que tá procurando.
+
+Seel consultou os próprios registros. Encontrou duas missões em que havia recebido instruções por meio de unidades que utilizavam rotas comerciais naquela direção. Nenhuma delas mencionava a Estrela Silver.
+
+— Eu não participei de uma operação com essa identificação — disse ele. — Entretanto, algumas das embarcações que transmitiam instruções para mim realizavam deslocamentos frequentes nessa região.
+
+Hardman mostrou o sistema na projeção. Havia um gigante gasoso e uma série de corpos menores em torno dele. A rota comercial mais utilizada levava a Luméria.
+
+— É onde se concentra boa parte do comércio do Império Prateado — disse O’reilly. — Já ouvi falar de gente que vai pra lá só pra gastar dinheiro.
+
+— Um império?
+
+— O pessoal dos transportes chama assim. Posso verificar as condições de entrada.
+
+Passei o dedo sobre a representação da lua. Não fazia ideia do que a Nastácia poderia querer num lugar daqueles.
+
+— Estrela Silver. Que porra de nome é esse pra uma arma?
+
+— Quem disse que é uma arma? — perguntou Hardman.
+
+— Por que mais a Nastácia ia mandar um monte de gente procurar essa merda?
+
+— Poderia ser uma fonte de energia. Um material, uma instalação, um equipamento de navegação. Até uma embarcação.
+
+Seel ampliou a relação dos corpos celestes.
+
+— Não há uma estrela com essa denominação no registro do sistema.
+
+— Então não é uma porra de estrela.
+
+Hardman tirou os óculos.
+
+— Antes de fazermos outra viagem, gostaria que investigássemos as condições de abastecimento e o que teremos de pagar para permanecer lá.
+
+— A gente não vai voltar pra Lebargan assim, Hardman. Não tenho mais gente pra perder naquela merda.
+
+O engenheiro recolocou os óculos. Pedi ao O’reilly que guardasse uma cópia da gravação fora do painel de comunicação e verificasse se conseguia encontrar alguma referência pública à Estrela Silver. O barbudo concordou.
+
+Se aquela coisa pudesse dar à Nastácia mais poder do que já tinha, queria encontrá-la antes dela. E, porra, precisava de alguma vantagem quando voltasse à Lebargan. A chave de Peron continuava comigo, mas tinha acabado de descobrir o quanto ela valia quando havia dois desgraçados armados entre mim e a capitã.
+
+Levamos a Fera pra longe das plataformas depois que o transporte dos nossos antigos companheiros partiu. Zekko e Hardman continuaram trabalhando nas máquinas. A iluminação dos corredores inferiores foi desligada, e os trabalhadores transferiram suas coisas pros alojamentos que ficariam em funcionamento. Pela primeira vez desde que havia tomado a Fera, conseguia atravessar alguns daqueles corredores sem encontrar ninguém.
+
+Tava descansando no comando quando O’reilly recebeu uma nova comunicação do posto. O intermediário dos passageiros havia respondido. A pessoa que procurava nosso tripulante estava numa embarcação que já tinha deixado a instalação e queria se aproximar da Fera. O nome informado ao posto era de uma mulher.
+
+— Conseguiu a identificação? — perguntei.
+
+— A nave tá registrada como transporte particular. Mandaram um código válido, mas ainda não sabemos quem tá dentro dela.
+
+A embarcação apareceu no radar antes que O’reilly terminasse de falar. Era pequena, com um compartimento mais comprido na parte traseira. Vinha devagar, na direção da Fera.
+
+Genrir entrou no comando com uma porrada de pressa.
+
+— Tem um desgraçado vindo pra cá.
+
+— Tô vendo, cara.
+
+— E o cara sabe que a gente tá aqui?
+
+O’reilly abriu a comunicação.
+
+— Embarcação de transporte, aqui é a Fera Sideral. Identifique-se e informe o motivo da aproximação.
+
+Uma voz masculina respondeu. Disse que havia sido contratado pra transportar uma passageira e solicitou autorização de pouso.
+
+— Quem contratou você, meu irmão?
+
+— A senhora que está aqui comigo. Ela disse que conhece um tripulante da Fera.
+
+Genrir olhou pra mim.
+
+— Pode ser caçador.
+
+Pedi ao piloto que mantivesse a nave sob vigilância. O’reilly solicitou uma comunicação com imagem, mas o piloto informou que a unidade de vídeo da cabine estava inoperante. Conseguiu enviar a relação das pessoas a bordo, com a identificação do transporte. O nome da passageira estava registrado apenas pelas iniciais, junto à indicação de dois bebês. O’reilly pediu que o piloto confirmasse a informação.
+
+— E o sujeito trouxe criança pra cá? — resmunguei.
+
+Hardman chegou ao comando. O engenheiro verificou as leituras e disse que não havia indicação de armamento pesado, embora não pudesse determinar o que carregavam dentro da nave.
+
+— Podemos recebê-los na plataforma externa, sem abrir os acessos internos. Quero uma equipe no posto antes de autorizar a aproximação.
+
+— E eu quero ver a cara desse filho da puta.
+
+Genrir foi buscar as armas. Hardman me mandou ficar no comando. Acabei descendo com os outros, embora precisasse parar perto da escada quando senti a dor no lado esquerdo.
+
+— Eu avisei — disse o engenheiro.
+
+— Tô bem, porra.
+
+Kord nos encontrou perto da plataforma, trazendo a pistola. Seel veio atrás dele. O’reilly pediu que ninguém disparasse sem necessidade. O piloto da Fera autorizou a entrada da embarcação no setor externo da doca, e Zekko manteve fechada a passagem que dava acesso aos alojamentos.
+
+Buni apareceu do outro lado da porta interna. Vivian tava com ele. O grandalhão queria saber se precisava ajudar a movimentar alguma carga. Kord fez sinal pra que aguardasse.
+
+A pequena nave entrou devagar. Tinha um risco comprido junto a uma das janelas e umas letras desbotadas sobre a proteção do casco. Quando pousou, a unidade de propulsão demorou um pouquinho pra desligar.
+
+Genrir ergueu a pistola.
+
+— Se o filho da puta sair correndo...
+
+— Ninguém sai atirando — falei.
+
+O’reilly ficou perto do comunicador. Pedi ao Seel que se aproximasse da escotilha, mantendo-se fora do caminho dos outros.
+
+A porta abriu.
+
+Saiu um homem com uma jaqueta de piloto. Ergueu as mãos assim que viu as armas.
+
+— Calma, meus amigos! Só vim fazer um transporte!
+
+— Cadê a passageira? — perguntei.
+
+Ele se afastou da abertura.
+
+Uma mulher apareceu na escotilha. Trazia dois pequenos embrulhos de tecido junto ao peito. Tinha os cabelos presos e a roupa meio amarrotada. Demorei alguns ectons pra reconhecer aquele sorriso.
+
+— Mas que porra...
+
+Kord baixou a arma.
+
+— MADAME?
+
+Ela olhou pro careca.
+
+— Pelo menos alguém ainda se lembra de mim.
+
+O’reilly deixou escapar uma risada. Genrir ficou olhando pros embrulhos, depois pra cara da mulher. Pedi ao Zekko que terminasse a verificação do transporte e liberasse a passagem interna.
+
+Vivian começou a bater com a mão no braço de Buni. O grandalhão tava olhando pro outro lado da doca, tentando descobrir o que havia acontecido. Quando virou a cabeça, Madame deu um passo na direção da porta.
+
+— Meu amor!
+
+Buni ficou parado.
+
+A porta interna abriu, e o sujeito atravessou a passagem tão depressa que Kord precisou sair da frente dele.
+
+— MADAME!
+
+Ela riu.
+
+— Devagar, Buni! Devagar!
+
+O grandalhão parou diante dela. Tinha as mãos erguidas, sem saber onde encostar. Madame se aproximou e beijou-o. Buni começou a chorar antes mesmo de conseguir abraçá-la.
+
+— Eu fui te procurar! Eu fui, Madame! Eu fui lá...
+
+— Eu sei, meu amor.
+
+— Disseram que você tava lá e depois falaram que não...
+
+— Olha o que eu trouxe pra você.
+
+Ela afastou um pouco o tecido que cobria um dos embrulhos. Tinha um bebê ali dentro.
+
+Olhei pro Genrir.
+
+O caolho olhou pra mim.
+
+Madame mostrou o outro embrulho. Buni abriu a boca. O sujeito olhava de um bebê pro outro, com as mãos ainda erguidas.
+
+— São meus?
+
+— Nossos, meu amor.
+
+— OS DOIS?
+
+A mulher começou a rir. O piloto do transporte encostou-se ao casco da própria nave, com um sorriso. Vivian cobriu a boca com as mãos. Kord guardou a pistola e foi ajudar Madame a ajeitar um dos tecidos.
+
+— Quer pegar um deles, Buni? — perguntou ela.
+
+— Vou machucar.
+
+— Não vai, meu amor. Vem cá.
+
+A mulher colocou um dos bebês nos braços do grandalhão. Buni ficou tão quieto que precisei me aproximar pra saber se o sujeito ainda tava respirando. O pequeno abriu a boca e começou a fazer um barulhinho. Buni olhou pra Madame.
+
+— Que que eu faço?
+
+— Segura a cabecinha dele.
+
+O grandalhão ajeitou a mão. Começou a rir e a chorar ao mesmo tempo.
+
+— Jasmey, olha!
+
+— Tô vendo, cara.
+
+— OLHA, HARDMAN!
+
+O engenheiro se aproximou. Madame mostrou-lhe o segundo bebê. Vivian pediu licença com um gesto e estendeu os braços. A mulher entregou-lhe a criança depois que Kord explicou o que a ruiva queria. Vivian ficou observando o rosto do pequeno, com um sorriso que eu não via fazia algumas voltas.
+
+Genrir veio até o meu lado.
+
+— O filho da puta fez dois, Badrock.
+
+— Eu tô vendo, porra!
+
+O caolho começou a rir. Madame me olhou e apontou pra proteção que aparecia por baixo da minha camisa.
+
+— Que aconteceu contigo, querido?
+
+— Tive uma discussão com uma mulher.
+
+— Pelo jeito perdeu.
+
+Kord soltou uma gargalhada. Eu teria rido também, se não doesse tanto.
+
+O’reilly perguntou ao piloto se Madame ainda lhe devia alguma coisa e acertou o pagamento restante do transporte com ela. Madame explicou que ainda precisava recolher duas bolsas que estavam no compartimento traseiro. Seel foi ajudá-la. Buni tentou ir atrás dos dois, mas a mulher pediu que permanecesse onde estava, com o pequeno nos braços.
+
+— A gente tem que mostrar a estufa pra ela, Jasmey!
+
+— Primeiro arranja um lugar pros teus filhos dormirem, cara.
+
+— ELA TEM QUE VER AS PLANTAS!
+
+— Vai ver, porra!
+
+Hardman levou Madame e os pequenos à instalação médica. A mulher que tinha cuidado de mim examinou os bebês e perguntou se havia algum registro do atendimento que receberam depois do nascimento. Madame trouxe um pequeno painel de uma das bolsas. Os dois haviam nascido antes da viagem final. Estavam bem, embora precisassem descansar depois de tanto tempo passando de um transporte a outro.
+
+Mais tarde, encontramos Madame no refeitório. Buni tinha colocado duas tigelas de comida diante dela e sentado tão perto que a mulher mal conseguia mexer o braço.
+
+O’reilly perguntou como havia nos encontrado.
+
+— Depois que saí daquele lugar em Geores, consegui trabalho com uma mulher que conhecia os transportes da cidade. Passei por mais de um porto. Tive de parar quando descobri que estava grávida. Não tinha dinheiro pra ficar procurando o Buni naquela porra de universo.
+
+Buni segurou a mão dela.
+
+— Eu tinha dinheiro, Madame. Eu ia te buscar.
+
+— Eu sei. Uma mulher me mostrou um anúncio daqueles caçadores que procuravam seus amigos. Tinha uma fotografia de vocês no registro. Foi assim que descobri que ainda estava com eles.
+
+Olhei pro O’reilly. Aquele maldito anúncio tinha circulado por uma porrada de sistemas.
+
+— E a Fera? — perguntou o barbudo.
+
+— Fui deixando meu contato com o pessoal dos transportes. Um piloto me contou que o Badrock tinha tomado a nave de Tzough. Não acreditei de primeira. Depois me mostraram uma comunicação em que ele dizia ser o capitão.
+
+Lembrei dos três sujeitos que haviam saído correndo quando anunciei meu nome. Hardman me olhou por cima dos óculos.
+
+— Afinal, alguém ficou sabendo da sua apresentação, Jasmey.
+
+Madame explicou que havia pedido ajuda ao intermediário dos passageiros no último posto. Só decidiu contratar o piloto depois que o pessoal da instalação confirmou que a Fera estava negociando o abastecimento por ali. Tinha insistido em falar com alguém que pudesse confirmar que Buni continuava vivo.
+
+— E agora quero conhecer a porra da estufa que ele tá me falando desde que entrei aqui.
+
+Buni levantou-se tão depressa que bateu o joelho na mesa.
+
+Fomos até lá depois que os pequenos adormeceram nos braços de Madame e Vivian. O grandalhão mostrou cada uma das bancadas. Explicou que as primeiras plantas tinham ficado na Prosépina e contou o que aconteceu com o balde durante o motim. Tirou de uma prateleira o recipiente em que guardava as sementes.
+
+— Essas aqui eu guardei pra você.
+
+Madame abriu a tampa. Havia umas sementes escuras no fundo. Ela olhou pro Buni e beijou-o. O grandalhão passou a mão pelo rosto e começou a mostrar as outras plantas.
+
+Deixei os dois ali. Kord veio comigo até a passagem. Tava sorrindo.
+
+— Até que enfim alguma coisa boa nessa porra de nave.
+
+Olhei pra Vivian. A ruiva continuava com um dos pequenos nos braços. Tinha sentado perto de Madame, e Buni tentava explicar a ela por que não podia molhar demais uma das plantas. Não havia muito espaço naquela estufa, mas nenhum dos três parecia com vontade de sair.
+
+Voltamos ao comando. O’reilly tinha conseguido as informações preliminares da rota até Vésper. O posto de Luméria permitia a chegada de embarcações comerciais, embora exigisse registro e inspeção. Hardman calculou que poderíamos chegar até lá com o combustível que havíamos adquirido, desde que mantivéssemos parte dos sistemas desativados.
+
+— Encontrou alguma coisa sobre a Estrela Silver? — perguntei ao barbudo.
+
+— Nada que eu consiga confirmar. A gente vai ter que perguntar por lá.
+
+— Então prepara a rota.
+
+O piloto abriu a projeção. Kord colocou o Cronógrafo sobre o painel e me ajudou a sentar no assento principal. Tinha começado a sentir aquela porra de dor outra vez.
+
+Antes de partirmos, mandei que procurassem um alojamento decente pro Buni e pra Madame. Pedi também que arranjassem dois lugares pros pequenos dormirem, de preferência longe das máquinas. O’reilly disse que já havia conversado com os trabalhadores a respeito disso.
+
+Ouvi Buni no corredor.
+
+— JASMEY!
+
+— Que foi, porra?
+
+O sujeito apareceu no comando, segurando um dos bebês.
+
+— Tu viu que ele tem minha mão?
+
+Ergueu a mão enorme ao lado da mãozinha que saía do tecido. O pequeno fechou os dedos em torno de um dos dedos dele.
+
+— Vi, grandalhão.
+
+Buni ficou ali, olhando pro filho.
+
+— Vou ensinar ele a plantar.
