@@ -440,7 +440,7 @@ Quando chegamos ao hotel, Genrir tava sentado no refeitório com uma tigela de c
 
 — Não.
 
-O caolho voltou a comer. Buni veio atrás de Madame, carregando Tavi, que insistia em tocar nas luzes da parede. Lumo tava no colo da mãe, observando o movimento do irmão. Quando Kord começou a cantarolar, o pequeno virou a cabeça na direção dele. Quando o grandalhão se aproximou de mim, o pequeno estendeu a mão pro tricórnio.
+O caolho voltou a comer. Buni veio atrás de Madame, carregando Tavi, que insistia em tocar nas luzes da parede. Lumo tava no colo da mãe, observando o movimento do irmão. Quando Kord começou a cantarolar, o pequeno virou a cabeça na direção dele. Quando Buni se aproximou de mim, Tavi estendeu a mão pro tricórnio.
 
 Tirei-o da cabeça e coloquei-o sobre a mesa, longe do alcance dele.
 
@@ -448,7 +448,7 @@ Tirei-o da cabeça e coloquei-o sobre a mesa, longe do alcance dele.
 
 Madame perguntou como havia sido a visita. O’reilly explicou o que acontecera com o homem no palácio. Ela perdeu o sorriso e se sentou ao lado de Vivian.
 
-Seel ficou no refeitório enquanto o restante de nós discutia o que fazer. O Lorde não nos daria nenhuma informação a respeito da Estrela Silver. Não sabia o que a Nastácia pagava àquele desgraçado, mas tinha certeza de que o sujeito não queria conversar sobre os Dales.
+Seel ficou no refeitório enquanto o restante de nós discutia o que fazer.
 
 — A gente não tem dinheiro pra continuar fazendo pergunta nessa cidade — disse O’reilly. — Já acertei a última volta com o hotel. Precisamos organizar a saída.
 

@@ -94,15 +94,11 @@ Vivian ajudou a preparar as coisas dos pequenos. Buni carregou as duas bolsas, u
 
 — Então veste tudo de uma vez.
 
-O caolho colocou a bolsa debaixo do assento. Hardman levou o Astrolábio no estojo junto às suas ferramentas, e Kord guardou o Cronógrafo no bolso da jaqueta. O’reilly confirmou a autorização para todos nós, inclusive Seel, que constava na relação dos passageiros como androide independente. Tivemos que registrar essa informação duas vezes porque o primeiro formulário exigia o nome do proprietário.
+O caolho colocou a bolsa debaixo do assento. Hardman levou o Astrolábio no estojo junto às suas ferramentas, e Kord guardou o Cronógrafo no bolso da jaqueta. O’reilly confirmou a autorização dos passageiros. No registro do Seel, o campo destinado ao proprietário permanecia vazio.
 
-— E o que tu colocou? — perguntei ao barbudo.
+— E aceitaram deixar essa merda em branco? — perguntei ao barbudo.
 
-— Que não tem proprietário.
-
-— E aceitaram?
-
-— Aceitaram depois que falei com o funcionário. Vamos ver se aceitam lá embaixo.
+— Depois que falei com o funcionário. Vamos ver se aceitam lá embaixo.
 
 A Costurada deixou a Fera e seguiu pela trajetória que nos enviaram. A quantidade de naves aumentou quando começamos a descer. Algumas transportavam mercadorias em compartimentos externos. Outras eram tão bonitas que tive vontade de saber quanto custava uma daquelas.
 

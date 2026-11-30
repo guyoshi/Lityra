@@ -230,7 +230,9 @@ Afastei a mão.
 
 — Acabaram de sair da semente! Se tu quebrar, não cresce.
 
-O grandalhão ficou examinando a bandeja até ter certeza de que eu não havia estragado nada. Depois mostrou como conseguira aproveitar os recipientes da antiga cozinha. Hardman havia autorizado a utilização daquele compartimento porque ficava próximo da área que ainda recebia água e energia. Por enquanto, só podia manter duas bancadas iluminadas. Buni queria montar mais algumas depois que consertassem a distribuição de energia.
+O grandalhão examinou a bandeja e mostrou os recipientes que aproveitara da antiga cozinha. As lâmpadas de duas bancadas estavam acesas. Um tubo levava água da cozinha até o compartimento.
+
+— Quando o Hardman arrumar a energia, posso botar mais umas aqui, Jasmey.
 
 — Dá pra alimentar o pessoal todo com isso aí?
 

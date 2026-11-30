@@ -190,7 +190,7 @@ Olhou pro estabelecimento.
 
 Hardman veio atrás de nós. Ouviu a última parte do que eu disse.
 
-— A possibilidade de adquirir uma experiência não demonstra que tenham feito isso com Amanda, Jasmey. Há diferenças entre acrescentar informações, alterar uma lembrança e retirar uma experiência anterior. Ainda não sabemos o que esses equipamentos são capazes de fazer.
+— O homem comprou uma lembrança, Jasmey. Não sabemos se conseguiram alterar as da Amanda.
 
 — Mas dá pra fazer alguma coisa.
 

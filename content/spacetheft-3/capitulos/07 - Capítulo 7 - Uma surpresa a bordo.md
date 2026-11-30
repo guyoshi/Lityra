@@ -540,7 +540,15 @@ Lembrei dos três sujeitos que haviam saído correndo quando anunciei meu nome. 
 
 — Afinal, alguém ficou sabendo da sua apresentação, Jasmey.
 
-Madame tinha conseguido um serviço de transporte numa rota comercial que passava por alguns postos onde a Fera poderia abastecer. Quando terminou a entrega, deixou o pedido de contato com o intermediário de passageiros. O sujeito encaminhou a mensagem assim que recebeu a identificação da Fera no terminal. Ela esperou a confirmação do O’reilly de que Buni estava vivo antes de combinar o encontro. A pequena nave, que se chamava Alvorada de Cobre, pertencia à mulher que lhe arranjara o serviço. O outro piloto havia vindo junto porque Madame precisava de alguém nos controles enquanto cuidava dos pequenos.
+— A dona da Alvorada de Cobre me arranjou uma entrega nessa rota. Deixei meu contato no posto. Quando o homem me avisou que a Fera tinha chegado, pedi que perguntasse pelo Buni.
+
+— Fui eu que respondi — disse O’reilly.
+
+— Pois foi a tua resposta que me fez vir até aqui, querido.
+
+Buni apertou a mão dela. Perguntei se a Alvorada de Cobre era dela.
+
+— É da mulher que me contratou. Pedi a um dos pilotos dela que viesse comigo. Tenta cuidar de dois bebês e pousar uma nave ao mesmo tempo, Badrock.
 
 — Então tu pilotava, Madame? — perguntei.
 

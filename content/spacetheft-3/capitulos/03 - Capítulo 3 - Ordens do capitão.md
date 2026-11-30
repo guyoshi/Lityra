@@ -378,7 +378,7 @@ A passagem se dividia em duas. Tessel e Luna já tinham desaparecido. Ouvi a voz
 
 O barbudo pediu que eu repetisse. Hardman tomou a comunicação antes que eu começasse a berrar outra vez. Explicou que havia intrusos e que devíamos fechar os acessos às docas. O piloto respondeu que não conseguia estabelecer comunicação com um dos postos inferiores. Zekko tinha interrompido o serviço e tava tentando restabelecer a alimentação.
 
-Pedi ao Seel que me acompanhasse até a doca de manutenção. O androide conhecia as passagens melhor do que eu, porque tinha ajudado Hardman a transportar equipamentos durante os reparos. Indicou a escada que dava acesso ao setor. Encontramos dois trabalhadores vindo na direção contrária. Um deles disse que havia visto homens armados descendo pela plataforma.
+Pedi ao Seel que me acompanhasse até a doca de manutenção. Seel indicou a escada que dava acesso ao setor. Tinha carregado tanta coisa por aquelas passagens durante os reparos que já conhecia a Fera melhor que eu. Encontramos dois trabalhadores vindo na direção contrária. Um deles disse que havia visto homens armados descendo pela plataforma.
 
 Quando chegamos, a passagem de acesso ao posto de atracação estava fechada. Zekko tava junto ao painel com uma mulher das máquinas. Tinha um pano manchado de graxa pendurado no ombro.
 
