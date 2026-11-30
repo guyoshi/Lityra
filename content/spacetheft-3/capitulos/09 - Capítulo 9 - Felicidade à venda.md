@@ -292,7 +292,7 @@ O’reilly explicou que estávamos procurando um equipamento ou alguma informaç
 
 Kord fez um gesto pra que eu não insistisse. Pediu a Nemi que nos avisasse caso descobrisse alguma coisa. Ela aceitou e voltou pro palco.
 
-A mulher que veio cantar depois dela tinha um vestido escuro, atravessado por umas linhas luminosas que se acendiam devagar. Os músicos começaram a tocar antes que ela chegasse ao centro. Havia uma parte da melodia que se repetia, com pequenas mudanças toda vez que ela voltava a cantar. Kord parou de conversar com Genrir e ficou ouvindo.
+A mulher que veio cantar depois dela tinha um vestido escuro, atravessado por umas linhas luminosas que se acendiam devagar. Carregava um pequeno instrumento de cordas junto ao peito. Os músicos começaram a tocar antes que ela chegasse ao centro. Havia uma parte da melodia que se repetia, com pequenas mudanças toda vez que ela voltava a cantar. Kord parou de conversar com Genrir e ficou ouvindo.
 
 A mulher caminhou até a borda da plataforma. Olhou pras mesas enquanto cantava. Quando chegou perto de nós, parou de andar.
 

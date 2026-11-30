@@ -46,9 +46,9 @@ Comecei a comer. Buni sentou-se ao lado de O’reilly e perguntou se havia algum
 
 O grandalhão coçou uma das costeletas.
 
-— Ela falava de muita gente, Jasmey. Mas tinha um cara que levava as coisas pra casa dela. Não sei se ainda trabalha lá.
+— Ela disse que conhecia gente dos cais. Tinha um cara que levava as coisas pra casa dela. Não sei se ainda trabalha lá.
 
-O’reilly pediu que tentasse se lembrar do nome. Buni começou a descrever o sujeito. Deixei os dois conversando enquanto levava a tigela vazia até o lugar onde recolhiam os recipientes.
+O’reilly pediu que tentasse se lembrar do nome. Queria encaminhar a consulta aos transportadores de Geores e de Sumatram, com um contato que pudesse receber mensagens destinadas à Fera. Buni começou a descrever o sujeito. Deixei os dois conversando enquanto levava a tigela vazia até o lugar onde recolhiam os recipientes.
 
 A luz se apagou quando atravessei a passagem.
 

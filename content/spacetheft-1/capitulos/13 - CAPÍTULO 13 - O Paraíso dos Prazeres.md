@@ -482,7 +482,7 @@ Buni saiu de trás de mim e foi até ela. Ainda tava tremendo, mas se colocou en
 
 — Não vou deixar você aqui.
 
-— Buni, escute. Não quero que morra por causa disso. Podemos encontrar outra saída.
+— Buni, escute. Ainda conheço gente dos cais. Se conseguir sair daqui, posso voltar a trabalhar nos cargueiros. Não quero que morra por minha causa.
 
 — E qual seria essa outra saída? — Madame olhou pro Hardman. — Você não entende. Nunca nenhum homem me tratou como o Buni. Nunca me senti tão querida na cama.
 

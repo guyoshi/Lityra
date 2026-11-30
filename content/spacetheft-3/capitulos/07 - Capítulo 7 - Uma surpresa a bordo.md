@@ -260,7 +260,7 @@ O’reilly abriu outra mensagem. Vinha de um intermediário que trabalhava com t
 
 — Pelo nome, irmão. Vou confirmar que ele tá bem, mas sem informar a posição da Fera.
 
-— Já pedi a identificação. Não vou mandar a posição da nave sem saber com quem estamos falando.
+— E pede a identificação antes de autorizar qualquer aproximação, irmão.
 
 Assenti. Tínhamos aprendido alguma coisa em Doldon, pelo menos.
 
@@ -334,7 +334,7 @@ Se aquela coisa pudesse dar à Nastácia mais poder do que já tinha, queria enc
 
 Levamos a Fera pra longe das plataformas depois que o transporte dos nossos antigos companheiros partiu. Zekko e Hardman continuaram trabalhando nas máquinas. A iluminação dos corredores inferiores foi desligada, e os trabalhadores transferiram suas coisas pros alojamentos que ficariam em funcionamento. Pela primeira vez desde que havia tomado a Fera, conseguia atravessar alguns daqueles corredores sem encontrar ninguém.
 
-Tava descansando no comando quando O’reilly recebeu uma nova comunicação do posto. O intermediário dos passageiros havia respondido. O intermediário havia conferido a documentação de um transporte particular e encaminhado a solicitação de encontro pelo canal do posto. O piloto auxiliar confirmou que a embarcação poderia aguardar na área de tráfego da instalação. O’reilly autorizou que o posto transmitisse apenas a posição de espera externa da Fera, sem liberar a entrada.
+Tava descansando no comando quando O’reilly recebeu uma nova comunicação do posto. O intermediário dos passageiros havia respondido. Conferira a documentação de um transporte particular e encaminhara a solicitação de encontro pelo canal do posto. O piloto auxiliar confirmou que a embarcação poderia aguardar na área de tráfego da instalação. O’reilly autorizou que o posto transmitisse apenas a posição de espera externa da Fera, sem liberar a entrada.
 
 — Conseguiu a identificação? — perguntei.
 
