@@ -134,7 +134,7 @@ O androide libertou-o. Hardman tirou os óculos, examinou as lentes e tornou a c
 
 O grandalhão começou a imitar o barulho que havia feito. Hardman fechou os olhos.
 
-Seel desatou os pés do Buni. O sujeito se levantou e precisou se apoiar na moldura da porta. Tinha uma marca vermelha no pulso e a calça toda suja. Genrir parou de rir quando percebeu que o grandalhão tava tremendo.
+Seel desatou as mãos e os pés do Buni. O sujeito se levantou e precisou se apoiar na moldura da porta. Tinha uma marca vermelha no pulso e a calça toda suja. Genrir parou de rir quando percebeu que o grandalhão tava tremendo.
 
 — Vem cá, cara.
 
