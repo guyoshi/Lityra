@@ -64,11 +64,43 @@ Kurt veio com o trabalhador que descarregava os recipientes. Hardman indicou a b
 
 — Por enquanto, tenho tudo de que preciso.
 
-Kurt apertou-lhe o ombro.
+Kurt olhou pro comunicador. A Hex havia mandado outra mensagem a respeito dos transportes que os esperavam fora da região de Vésper.
 
-— Me avisa se precisar.
+— Preciso voltar pra Andrômeda, Lias. A gente vai acompanhar um grupo de cargueiros até outro sistema. A Luna tinha acertado o serviço antes de...
 
-O engenheiro assentiu. Acompanhei o rapaz até a entrada.
+Ele guardou o comunicador.
+
+— Já recebemos parte do pagamento. Tem gente esperando pela gente lá.
+
+Hardman olhou pro material que ainda estavam descarregando.
+
+— Quanto tempo ficarão fora?
+
+— Não sei. A Hex tá acertando o resto da viagem com os pilotos. Vamos ficar bem longe daqui.
+
+O rapaz passou a mão pelo ombro do engenheiro.
+
+— Vê se cuida dessa perna, tá bom?
+
+Hardman segurou a mão dele.
+
+— Fica.
+
+Kurt olhou pra mão do engenheiro. O sujeito pareceu ter ficado tão surpreso quanto eu.
+
+— Queria poder ficar, Lias.
+
+Hardman soltou a mão dele devagar.
+
+— Eu compreendo.
+
+Kurt abaixou-se e abraçou-o. O engenheiro passou os braços pelas costas do rapaz e ficou um tempinho segurando-o. Quando se afastaram, Kurt ajeitou os óculos dele.
+
+— A gente se fala quando eu conseguir chegar perto de um relé.
+
+— Boa viagem, Kurt.
+
+O rapaz sorriu e pegou a bolsa que havia deixado junto à bancada. Acompanhei-o até a entrada.
 
 — Obrigado, Kurt.
 
@@ -114,9 +146,7 @@ Nox abriu a relação das solicitações.
 
 O homem que estava com ela saiu pra falar com Ulysses. Nox pediu que encaminhasse as solicitações aos responsáveis pelas plataformas mais afastadas.
 
-Hardman fechou a projeção de Luméria. Colocou o painel sobre as pernas.
-
-Hardman perguntou a Stellar se havia como conseguir mais recipientes de ar para os transportes que ainda não tinham encontrado lugar pra pousar. A mulher pediu que lhe mostrasse as solicitações.
+Hardman fechou a projeção de Luméria, colocou o painel sobre as pernas e perguntou a Stellar se havia como conseguir mais recipientes de ar para os transportes que ainda não tinham encontrado lugar pra pousar. A mulher pediu que lhe mostrasse as solicitações.
 
 Deixei os dois trabalhando e fui com Kord procurar os outros.
 
