@@ -28,15 +28,17 @@ O’reilly começou a rir. Abriu a projeção da rota e mostrou-me a região ind
 
 Buni apareceu carregando duas tigelas. Uma delas tava cheia de feijões.
 
-— Que cara é essa, Jasmey?
+— Tu dormiu com o chapéu de novo, Jasmey? Tá todo torto.
 
-— Tô com fome, Buni.
+— Buni, pelo amor do Divino Sacerdote, me dá alguma coisa pra comer.
 
-— Quer feijão?
+O grandalhão examinou as duas tigelas que segurava.
+
+— Se tu comer essa aqui, depois eu pego mais feijão pra mim.
 
 — Tem carne?
 
-O grandalhão olhou pras duas tigelas que segurava. Entregou-me a que tinha menos feijões.
+Entregou-me a que tinha menos feijões.
 
 — Nessa tem um pouquinho.
 
@@ -74,13 +76,11 @@ Ele assentiu. Hardman pediu que eu não ordenasse nenhuma mudança de trajetóri
 
 Encontrei o caolho descendo do convés, com uma espada pendurada no cinturão e a cara de quem não tinha dormido.
 
-— Me ensina a mexer nos canhões.
+— Aproveita que tu tá aqui e me ensina a mexer nos canhões.
 
-— Agora?
+Genrir passou por mim e olhou na direção da torre da popa.
 
-— Não, depois que morrer.
-
-— Então vai ter que esperar mais um pouquinho. O Hardman mandou esperar voltar a energia daquela merda. Tô tentando arranjar um idiota pra ficar na torre da popa.
+— Se me arranjar um idiota pra ficar lá em cima, eu te ensino. O Hardman mandou esperar voltar a energia daquela merda.
 
 Subimos juntos. O posto de comando da torre ficava numa pequena cabine junto à base de um dos mastros. Genrir abriu o acesso, empurrou um banco na minha direção e mostrou os controles que havia utilizado durante a batalha contra Tzough. O sujeito sabia muito mais do que eu sobre aquelas armas, embora tivesse uma maneira bastante particular de explicar o funcionamento das coisas.
 
@@ -88,7 +88,9 @@ Subimos juntos. O posto de comando da torre ficava numa pequena cabine junto à 
 
 — E que merda é aquela?
 
-— Sei lá. O Hardman disse que não era pra mexer.
+Genrir inclinou-se e examinou o indicador.
+
+— O Hardman me explicou. Se acender enquanto tu tá girando a torre, para de girar. Já teve dois desgraçados tentando forçar o mecanismo.
 
 Fiquei imaginando a cara do engenheiro se ouvisse aquilo. Genrir abriu o simulador de treinamento, apontou um dos indicadores e me mostrou como deslocar a torre sem acionar o canhão. Passei alguns ectons tentando acompanhar um alvo que se movia devagar na projeção. O desgraçado conseguiu acertá-lo na primeira tentativa.
 
@@ -156,9 +158,11 @@ Reconheci o filho da puta. Era Grall.
 
 Grall olhou pro Seel. O androide permaneceu junto à passagem, suficientemente perto pra alcançar a arma que o sujeito segurava.
 
-— Não quero arranjar problema contigo, grandão — disse Grall.
+— Não quero arranjar problema contigo, grandão — disse Grall, deslocando o cano na direção do androide.
 
-— Então afaste a arma — respondeu Seel.
+Seel acompanhou o movimento.
+
+— Recomendo que não aponte essa arma para mim.
 
 Outra pessoa surgiu atrás do pirata. Hardman parou de mexer na gaveta.
 
@@ -168,19 +172,19 @@ Kurt tava de pé junto à entrada, com uma arma baixa na mão. Olhou direto pro 
 
 Hardman afastou a mão da gaveta, sem tirar os olhos do sujeito.
 
-— Você sabia que viria para cá?
+— Kurt? Você veio com ela?
 
-— Soube pra onde a gente vinha antes de sair da nave. Não sabia o que ela ia fazer aqui dentro. Depois de Valon, fui atrás dos caçadores, Lias. Eles já tinham partido.
+— Soube pra onde a gente vinha antes de sair da nave. Não sabia o que ela ia fazer aqui dentro. Lias, depois de Valon eu fui atrás daqueles caçadores. Quando cheguei, já tinham partido.
 
-Hardman continuou olhando pro sujeito.
+Hardman olhou para a pistola na mão dele.
 
-— E agora está aqui com uma arma.
+— E agora é você quem entra na minha oficina armado.
 
-Kurt olhou pra pistola na própria mão.
+Kurt baixou a mão.
 
-— Lias...
+— Eu queria falar contigo desde aquela volta.
 
-— A Luna está aqui?
+— Onde está a Luna, Kurt?
 
 Kurt baixou os olhos.
 
@@ -282,13 +286,9 @@ Vivian fez um sinal que Luna não compreendeu. A mulher apontou pro Olho.
 
 Olhei pro pequeno objeto. Tinha sido por causa daquela porra de luz que havíamos encontrado a Aurora. Luna sabia o que procurávamos desde que nos conhecera em Velas. Aquela filha da puta tinha achado o Olho na Prosépina.
 
-— O gerbe tá com a Sombra — falei.
+— Porra, Luna, se quer o gerbe vai conversar com a Sombra. A almirante vai adorar te receber.
 
-— Eu sei, querido.
-
-— Então vai pedir pra almirante. Vai adorar conversar contigo.
-
-— A almirante não vai me dizer pra onde levou o metal.
+— Se ela estivesse disposta a me dizer pra onde levou o metal, querido, eu não teria vindo até aqui.
 
 Seel avançou mais um passo. Luna deslocou a mão que segurava a pistola. Vivian recuou até esbarrar na bancada.
 
@@ -320,11 +320,13 @@ Vivian aproximou as mãos do objeto. O brilho começou no centro do Olho e se in
 
 Tessel pegou o painel que Luna havia deixado na bancada. Acompanhou a direção do feixe, consultou a orientação que havia conseguido obter e pediu à capitã que aguardasse mais alguns ectons. A mulher continuava observando Vivian. A ruiva precisou apoiar um dos cotovelos na bancada.
 
-— Já chega — disse Hardman.
+Hardman deu um passo na direção da bancada.
 
-— Só preciso conferir a direção — respondeu Tessel.
+— Tessel, olhe para a mão dela. Ainda está se recuperando de um ferimento.
 
-— Ela ainda está se recuperando de um ferimento. Já tem a informação que veio buscar.
+Tessel baixou o painel por um instante.
+
+— Capitã, já tenho a direção. Só preciso conferir o registro.
 
 Tessel viu que a mão da ruiva começava a tremer e encerrou a leitura.
 
@@ -448,13 +450,9 @@ Dei um soco no encosto da cadeira com a mão boa. Tinha conseguido perder aquela
 
 Buni olhou pra mim.
 
-— Era a Luna mesmo?
+— Jasmey, se a Luna tava aqui... Ela deixou minhas plantas na Prosépina?
 
-— Era, Buni.
-
-— Tu perguntou das minhas plantas?
-
-Olhei pra cara dele. Abri a boca pra responder, mas o sujeito já tinha percebido que não.
+Olhei pra cara do grandalhão. Abri a boca pra responder, mas o sujeito já tinha percebido que não.
 
 — Depois a gente pergunta, cara.
 
@@ -468,7 +466,7 @@ O piloto mostrou a relação dos postos que haviam ficado inativos. A doca infer
 
 Hardman abriu o registro do acesso.
 
-— Sim. A equipe de manutenção informou que encontrou uma das portas de serviço aberta quando retornou ao posto. O Zekko está vindo para cá.
+— Encontraram uma porta de serviço aberta quando voltaram ao posto. O Zekko está vindo para cá. Deixe que ele nos conte o que aconteceu.
 
 Genrir olhou pra projeção.
 
@@ -508,11 +506,7 @@ Hardman pegou o painel.
 
 — Precisamos mudar esse procedimento. Se desligarmos o emissor, alguém tem que vigiar as embarcações que se aproximam.
 
-— Então bota alguém pra verificar.
-
-Zekko olhou pra mim.
-
-Lembrei da conversa que tivemos perto da doca na volta anterior.
+Já ia mandar o Zekko pôr outro sujeito no posto quando lembrei da conversa que tivemos perto da doca. O homem abriu a boca, provavelmente pra me mandar escolher um dos trabalhadores imaginários que tínhamos.
 
 — Tá bom, Zekko. Vou ajudar a arranjar alguém.
 
@@ -522,7 +516,15 @@ O sujeito assentiu. Pedi que fechasse o acesso de manutenção até termos condi
 
 Porra. Tinha tanta raiva da Luna que quase me esqueci do sujeito que levara a coronhada.
 
-Fomos até a instalação médica. O trabalhador tava sentado numa das cadeiras, com uma proteção junto ao braço. A mulher que o acompanhava disse que não havia ferimento grave. Pedi desculpas pelo que tinha acontecido. O homem perguntou se ainda precisaria voltar à doca naquela volta. Disse que podia descansar.
+Fomos até a instalação médica. O trabalhador tava sentado numa das cadeiras, com uma proteção junto ao braço. A mulher que o acompanhava disse que não havia ferimento grave. Pedi desculpas pelo que tinha acontecido.
+
+— A gente vai fechar aquela passagem até conseguir pôr alguém lá de novo, meu caro.
+
+O homem tentou se levantar.
+
+— O Zekko vai precisar de ajuda quando ligar as máquinas.
+
+— Vai precisar mais de ti com esse braço funcionando. Descansa. Eu falo com ele.
 
 Encontrei Kord sentado perto da Vivian. A ruiva ainda segurava a bolsa. Ela me viu, fez alguns sinais e mostrou o Olho.
 
@@ -536,9 +538,9 @@ Expliquei o que Tessel havia registrado. A ruiva olhou pro objeto e fez mais alg
 
 — Tá perguntando se fez alguma coisa errada.
 
-— Não, Vivian. Tu fez certo. Eu é que fiz merda.
+— Tu fez o que tinha que fazer, Vivian. Se não fosse por ti, alguém podia ter atirado naquela sala. Eu é que fiz merda.
 
-Ela me olhou. Estendeu a mão e apertou meu braço esquerdo.
+Ela estendeu a mão e apertou meu braço esquerdo. Depois indicou a cadeira que Kord havia puxado. Sentei.
 
 Kord abriu a boca pra falar, mas acabou ficando quieto. Buni apareceu na entrada com um recipiente de água e o Cronógrafo. Entregou o instrumento ao careca e deixou a água sobre a bancada.
 
