@@ -480,6 +480,8 @@ Hardman trouxe uma relação dos problemas da nave. Antes de abrir os registros,
 
 — E não podemos contar com tudo que está nos depósitos. Ainda estão examinando parte da carga.
 
+Zekko abriu o registro das ferramentas. O gravitador que usáramos nas fornalhas ainda funcionava, mas precisava de uma unidade de energia. Havia um segundo aparelho danificado no depósito. Hardman também conferiu a relação das armas. A maior parte dos canhões de prótons não tinha alimentação estável, e algumas torres de choque tinham sido desativadas durante a luta. Pedi que conservassem os registros da manutenção antes de desmontar o que não conseguíamos reparar.
+
 Genrir olhou pra mim.
 
 — O grandioso capitão Badrock conquistou uma nave e não tem dinheiro pra consertar ela.
