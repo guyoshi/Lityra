@@ -80,13 +80,13 @@ Coloquei o tricórnio na cabeça.
 
 Stellar apontou pra ele.
 
-— Com esse chapéu vai ser difícil convencer alguém de que tu trabalha numa oficina.
+— Com esse chapéu vai ser difícil convencer alguém de que você trabalha numa oficina.
 
 — Nem fodendo que vou deixar ele aqui.
 
 Stellar apontou pra minha bolsa.
 
-— Então guarda aí dentro. Tu pode vestir de novo quando chegarmos.
+— Então guarda aí dentro. Pode vestir de novo quando chegarmos.
 
 A mulher me ofereceu uma cobertura de tecido que os trabalhadores usavam pra proteger a cabeça durante as viagens. Guardei o tricórnio dentro da minha bolsa.
 
@@ -94,7 +94,7 @@ Kord começou a rir quando coloquei aquela merda.
 
 — Tá bonito, Badrock.
 
-— Tu vai usar uma também, careca.
+— Vai usar uma também, careca.
 
 O sujeito parou de rir.
 
@@ -318,7 +318,7 @@ Ulysses sustentou o olhar do barbudo por um instante.
 
 Stellar apontou pros pequenos.
 
-— Tem lugar pra família ou vou ter que discutir contigo aqui?
+— Tem lugar pra família ou vou ter que discutir com você aqui?
 
 Ulysses baixou a arma que carregava e pediu à mulher do comunicador que nos acompanhasse. Os guardas abriram espaço. O sujeito permaneceu perto da entrada, esperando que passássemos.
 
@@ -332,7 +332,7 @@ Buni parou junto a um recipiente onde cresciam algumas folhas.
 
 O grandalhão se aproximou da mulher que cuidava das plantas e apontou para o fundo do recipiente.
 
-— Tu consegue molhar todas essas aqui com a água que sai desse cano?
+— Dá pra molhar todas essas aqui com a água que sai desse cano?
 
 A mulher levantou o recipiente pra mostrar uma abertura na parte inferior. Buni agachou-se ao lado dela. Madame teve de chamá-lo duas vezes antes que seguisse conosco.
 
@@ -368,7 +368,7 @@ Mais adiante, um homem tava sentado diante de uma bancada cheia de pequenos pain
 
 — Porra, Stellar, achei que não voltava mais.
 
-— Consegui duas das peças que tu queria.
+— Consegui duas das peças que você queria.
 
 Ele abriu a embalagem e examinou os pequenos componentes.
 
@@ -400,7 +400,7 @@ Stellar me puxou pelo braço.
 
 — Vem.
 
-— É essa porra que aqueles sujeitos queriam descobrir de ti em Luméria?
+— É essa porra que aqueles sujeitos queriam descobrir de você em Luméria?
 
 Stellar olhou por cima do ombro, na direção da bancada.
 
@@ -410,7 +410,7 @@ Ela passou por uma porta aberta e cumprimentou um sujeito que tava consertando u
 
 — E tem gente que rouba — disse ele.
 
-— Vai cuidar da tua vida, Clutcher.
+— Vai cuidar da sua vida, Clutcher.
 
 O homem ergueu as mãos. Uma mulher sentada perto dele riu. Tinha uma cobertura de tecido sobre uma das mãos, e o outro braço repousava junto ao corpo. Clutcher voltou a examinar a pequena peça que havia retirado de um aparelho.
 
@@ -448,7 +448,7 @@ A porta da oficina abriu antes que entrássemos. Um homem de cabelos grisalhos a
 
 — Stellar, se veio buscar aquela merda de painel, não terminei.
 
-— Guarda o painel pra depois, querido. Tem alguém querendo falar contigo.
+— Guarda o painel pra depois, querido. Tem alguém querendo falar com você.
 
 O sujeito olhou pro Hardman, depois pro Seel.
 
