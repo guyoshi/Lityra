@@ -18,8 +18,6 @@ Olhei praquela porra de banco.
 
 — Ô, Zekko, não vai fazendo buraco em tudo aí. Vai que o sujeito quer que a gente compre a nave depois.
 
-— Deixa eu ver o que já tava quebrado quando entramos, capitão.
-
 — Deixa eu ver se consigo consertar a porta do banheiro primeiro, capitão. Depois a gente fala do resto.
 
 O Hardman começou a rir. Deixei os dois trabalhando e voltei pra cabine.
@@ -700,7 +698,7 @@ Houve uma pausa.
 
 Reconheci o nome do cara que havia discutido com os guardas quando voltei à Lebargan com a Fera.
 
-— Ô, Finch. Não vou pedir que faça nada com os Dales aí dentro. Só preciso que deixe a gente entrar.
+— Ô, Finch. Tem gente minha lá dentro. Preciso entrar, cara.
 
 — O Klest mandou que não recebesse mais ninguém.
 
