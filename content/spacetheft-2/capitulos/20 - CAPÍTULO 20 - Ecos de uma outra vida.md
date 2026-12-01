@@ -16,7 +16,7 @@ Durante a viagem, havia imaginado que o androide pudesse estar trabalhando para 
 
 Olhando para aqueles uniformes, Amanda voltou a ver a imagem de Eric no convés, com a mão da capitã agarrada aos seus cabelos.
 
-— Nunca pensei que fosse ficar tão feliz por voltar pra casa — disse.
+Amanda fechou as mãos. A pele ferida começou a arder.
 
 Um dos guardas avançou para prendê-la pelo braço. O androide impediu o movimento.
 
@@ -66,7 +66,7 @@ O Major largou o painel sobre a mesa.
 
 Amanda sorriu para o sujeito.
 
-— Tava em Lylac quando teu amigo me pegou. Se tu chegar lá depressa, ainda consegue pegar meu quarto.
+— Tava em Lylac quando seu amigo me pegou. Se correr, ainda consegue pegar meu quarto.
 
 — Posso fazer você pensar um pouquinho melhor na resposta.
 
@@ -80,7 +80,7 @@ O homem recuou. A capitã abriu um registro diante de Amanda. Era uma imagem ant
 
 A capitã destacou um dos depósitos inferiores. Amanda não se lembrava de ter conversado com o velho nas últimas voltas de sua vida. Lembrava-se de Jasmey chegar ao dormitório falando dele e de Eric pedir que se apressasse para o rito de retiro.
 
-— Conhecia. Todo mundo conhecia o Peron.
+— Conhecia, capitã.
 
 — Ele procurou Badrock antes do retiro. Sabe por quê?
 
@@ -138,7 +138,7 @@ Seel aproximou-se da prisioneira. Antes de tocá-la, voltou o rosto para a capit
 
 O androide soltou os fechos dos pulsos de Amanda. Ela esfregou a pele ferida e olhou para a capitã, tentando entender que tipo de jogo a mulher pretendia fazer.
 
-— Se não vai deixar o teu amigo me bater, o que a senhora quer de mim?
+— Se não vai deixar seu amigo me bater, o que a senhora quer de mim?
 
 Nastácia fechou os registros.
 
@@ -162,23 +162,23 @@ Ele dispensou o médico e entrou no quarto. Seel permaneceu junto à porta.
 
 — Achei que nunca mais fosse te ver por aqui, Amanda.
 
-— Também achei. Bonitas essas insígnias.
+Ela continuou olhando para as insígnias.
 
 Vek puxou uma cadeira para perto do leito. Antes que pudesse se sentar, Amanda olhou para o símbolo dos Nove em seu uniforme.
 
-— Tu tava lá quando ela matou o Eric, Vek?
+— Você tava lá quando ela matou o Eric, Vek?
 
 Ele baixou os olhos.
 
 — Sinto muito pelo Eric.
 
-— Não foi isso que perguntei. Quando a Saezi morreu, tu não quis ouvir nem o nome do Jasmey. Agora tá sentado aqui com essas insígnias e quer me dizer que sente muito?
+— Não foi isso que perguntei. Quando a Saezi morreu, você nem queria ouvir o nome do Jasmey. E agora vem me dizer que sente muito?
 
 Vek ergueu a cabeça.
 
 — Amanda, por favor.
 
-— Tu continuou fazendo o que o Jelles mandava até depois de descobrir o que ele tinha feito!
+— Você continuou obedecendo ao Jelles mesmo depois de descobrir o que ele fez!
 
 — E eu vi gente morrer quando o Badrock voltou com a brilhante ideia de jogar uma nave contra Belzetar. Tinha gente nossa naquela torre, Amanda.
 
@@ -206,7 +206,7 @@ Ele aproximou o bracelete do painel e conseguiu abrir a proteção. Retirou algu
 
 Amanda aproximou-se da tela. O pessoal abandonava os postos enquanto Vek se afastava com a chave.
 
-— Tu pegou isso antes de Belzetar cair?
+— Pegou isso antes de Belzetar cair?
 
 — Tive sorte de chegar lá antes do impacto.
 
@@ -220,7 +220,7 @@ Na gravação, um dos médicos afastou Vek do posto. Discutiram alguma coisa que
 
 Amanda olhou para a mulher deitada dentro do equipamento.
 
-— E tu sabia que ela ia acordar?
+— E sabia que ela ia acordar?
 
 — Os médicos disseram que tinha condição. Não sabia nem se ainda ia ter uma nave quando ela conseguisse falar.
 
@@ -228,7 +228,7 @@ Nastácia movia a cabeça devagar. Um dos médicos tentou ajustar o equipamento,
 
 A gravação terminou. Amanda lembrou-se de Vek brincando sobre desligar os aparelhos da capitã, no dormitório, quando Jasmey lhes contara da proposta de Jelles. Naquela época, os três ainda conseguiam rir de quase tudo.
 
-— Tu sabia o que o Jelles tinha feito e continuou obedecendo a ele. Aí pegou a chave e acordou a Nastácia.
+Amanda olhou para o painel. Vek tinha ido buscar aquela chave mesmo sabendo quem era Jelles.
 
 Vek desligou o painel.
 
@@ -236,7 +236,7 @@ Vek desligou o painel.
 
 Amanda lembrou-se do convés, das ordens de Nastácia e de Eric de joelhos.
 
-— O Eric ainda tava vivo quando tu fez isso?
+— O Eric ainda tava vivo quando você fez isso?
 
 Vek demorou a responder.
 
@@ -248,19 +248,19 @@ Amanda virou o rosto para a janela.
 
 O sujeito se levantou. Parecia querer dizer alguma coisa, mas acabou entregando o painel ao médico que aguardava junto à porta.
 
-— Se precisar de alguma coisa, pede ao pessoal daqui.
+— Se precisar de alguma coisa...
 
-— Eu preciso que você vá embora.
+— Vai embora.
 
 Vek saiu.
 
 Os alojamentos de observação não eram celas. Amanda tinha uma cama, um lugar para lavar-se e um terminal que permitia solicitar refeições ou chamar os responsáveis pelo setor. Não podia abrir a porta sem autorização. Também não conseguia acessar a Unidale pelo terminal.
 
-Durante as primeiras horas, ocupou-se de examinar tudo que havia no quarto. O painel junto à cama continha apenas informações sobre o procedimento médico. A janela não abria e dava para uma seção interna do casco. Seel aparecia toda vez que alguém entrava.
+Antes que trouxessem a primeira refeição, já havia examinado tudo que havia no quarto. O painel junto à cama continha apenas informações sobre o procedimento médico. A janela não abria e dava para uma seção interna do casco. Seel aparecia toda vez que alguém entrava.
 
 Uma mulher chamada Sira trouxe o uniforme que Amanda deveria vestir depois do banho. Tinha sido aprendiz na origem oeste quando Amanda ainda trabalhava naquela seção. Lembrava-se dela porque a garota sempre tentava esconder as marcas que os instrutores deixavam em seus braços.
 
-— Não precisa trocar se não quiser — disse Sira, colocando a roupa na cama. — Trouxe porque aquela tua blusa tá rasgada.
+— Não precisa trocar se não quiser — disse Sira, colocando a roupa na cama. — Vi que sua blusa rasgou.
 
 Amanda olhou para Seel, que aguardava junto à porta.
 
@@ -276,7 +276,7 @@ Sira esperou que a porta se fechasse.
 
 Amanda pegou o uniforme.
 
-— Vi o pessoal comemorando quando cheguei. A Nastácia conseguiu recuperar tudo isso mesmo?
+— Vi o pessoal comemorando lá na doca. Tá tão bom assim?
 
 — Muita coisa. Agora tem nave pra pilotar de novo, os alojamentos tão funcionando. O pessoal tá contente.
 
@@ -286,7 +286,7 @@ Amanda lembrou-se da moça que desviara o rosto na doca.
 
 Sira abriu o armário de roupas, tirou uma toalha e colocou-a sobre a cama. Ficou de costas para a porta.
 
-— Você lembra do Kole, da manutenção? Ele abriu uma das saídas pra vocês naquela volta.
+— Lembra do Kole, da manutenção? Foi ele que abriu uma das saídas pra vocês.
 
 Amanda assentiu. Não tinha falado diretamente com todos os que colaboraram com a fuga, mas conhecia alguns dos nomes.
 
@@ -298,7 +298,7 @@ A mulher falava tão baixo que Amanda teve de se aproximar.
 
 Sira olhou para a porta. Abaixou-se para recolher uma das peças de roupa que Amanda deixara sobre o leito.
 
-— Lembra dos avisos que a manutenção mandava pra origem oeste? A gente tinha que ler aquilo toda vez que mudavam uma passagem. Eu vi umas mensagens estranhas nos que o Kole costumava atualizar, mesmo depois de prenderem ele. Tenta procurar por lá se conseguir usar o arquivo da seção.
+— Nos avisos da manutenção, lá da origem oeste... Tem umas mensagens estranhas nos que o Kole atualizava. Continuaram aparecendo depois que prenderam ele. Dá uma olhada se conseguir entrar no arquivo.
 
 Amanda olhou para o terminal junto à cama. Sira negou com a cabeça.
 
@@ -366,7 +366,7 @@ Amanda fechou os avisos.
 
 O homem examinou a autorização.
 
-— Tem uma referência a um arquivo associado. É um conjunto que veio do acervo particular da capitã. Acho que foi incluído no teu acesso.
+— Tem outro arquivo aqui. Veio do acervo particular da capitã. Parece que liberaram pra você.
 
 Abriu a relação e mostrou a Amanda onde encontrar os registros.
 
@@ -440,7 +440,7 @@ Amanda ergueu a cabeça.
 
 — Por que eu tava aqui?
 
-Amanda sentiu um frio no estômago. Devolveu a pequena embarcação à prateleira.
+Devolveu a pequena embarcação à prateleira.
 
 — O Eric nunca falou desse lugar. Nem uma vez. Ele conhecia a senhora?
 
@@ -452,13 +452,13 @@ Nastácia aproximou-se.
 
 Amanda parou. Não queria discutir o que Eric sabia com a mulher que o havia matado.
 
-— A senhora matou ele. Eu vi o que fez. E agora quer me trazer aqui e mostrar um monte de fotografia como se isso mudasse alguma coisa?
+— Eu vi a senhora matar ele. EU VI! Pra que tá me mostrando essas fotos?
 
 Nastácia olhou para a janela.
 
 — Eric sabia o que estava fazendo quando ajudou Badrock a sair da Lebargan.
 
-— Ele salvou a gente! Se a senhora tivesse me encontrado naquele dia, eu teria feito a mesma coisa que ele!
+— Ele salvou a gente! Eu ia fazer a mesma coisa se tivesse no lugar dele!
 
 Nastácia voltou-se para ela. Amanda limpou o rosto com a manga.
 

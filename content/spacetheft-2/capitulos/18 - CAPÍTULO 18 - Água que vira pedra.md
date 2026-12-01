@@ -2,17 +2,17 @@ Se não fosse o indicador de profundidade, eu teria jurado que ainda estávamos 
 
 A cápsula girava devagar, empurrada pela água. Bolhas passavam pelo visor e desapareciam numa escuridão azulada. Hardman tinha desligado parte dos instrumentos externos pra evitar que algum componente avariado consumisse a energia de que precisaríamos durante o mergulho. Eu me agarrava aos controles, tentando manter o equipamento na posição em que ele queria, embora ainda não tivesse descoberto que porra de posição era aquela.
 
-— Reduza a inclinação, Jasmey. Não precisamos descer tão depressa.
+— Menos inclinação, Jasmey. Vá devagar.
 
 — Porra, Hardman, tô virando o controle pra esquerda e essa merda ainda tá indo pra direita!
 
-— Está corrigindo antes de a cápsula terminar de responder. O movimento da água e a resistência que ela oferece alteram a resposta dos controles. Alivie o comando e espere.
+— Está corrigindo antes de ela responder. A água oferece resistência. Solte um pouco o controle e espere.
 
 Fiz o que mandou. Tinha aprendido a pilotar uma porrada de embarcações que respondiam de maneiras diferentes, mas nunca tinha precisado esperar tanto pra descobrir se a porra da curva que começara a fazer ia dar certo. A cápsula começou a endireitar-se, e Hardman pediu que eu não mexesse mais.
 
 Luna tava tentando falar com Kurt pelo rádio. Não conseguiu ouvir nada além de interferência. Tessel apontou pro equipamento acústico, que havia começado a receber o sinal da sonda que ainda nos acompanhava.
 
-— Utilize este canal, Luna. A sonda pode encaminhar a mensagem quando voltar à superfície.
+— Por aqui, Luna. Quando a sonda subir, pode encaminhar a mensagem.
 
 Ela gravou um aviso dizendo que estávamos inteiros e que não deveriam tentar nos recolher enquanto a tempestade estivesse sobre a região. Tessel encaminhou a gravação à sonda. O aparelho indicou que tinha recebido o arquivo, mas ainda não havia confirmação de que ele chegara à Supernova de Antares.
 
@@ -30,7 +30,7 @@ Voltou a se prender ao assento. Tessel acompanhava as leituras da água. A veloc
 
 Hardman fechou a entrada dos tanques e aguardou até que o movimento vertical se reduzisse. Uma lâmpada verde acendeu junto ao controle. O engenheiro aproveitou pra soltar o cinto e examinar as proteções da escotilha.
 
-— Estamos abaixo da região de maior agitação. Vamos verificar se houve algum dano durante o lançamento antes de decidir o que fazer.
+— Já saímos da parte mais agitada. Preciso conferir se houve algum dano.
 
 Acendi as luzes externas. Um monte de partículas brancas passou pelo visor. Achei que fosse areia, mas algumas se moviam em direções diferentes. Uma delas veio até o vidro, abriu uma espécie de membrana e desapareceu quando a cápsula se moveu.
 
@@ -38,25 +38,35 @@ Acendi as luzes externas. Um monte de partículas brancas passou pelo visor. Ach
 
 O feniciniano aproximou a imagem da câmera lateral. Havia outras criaturas daquelas junto ao casco. Algumas tinham pequenos órgãos escuros no interior de uma bolsa praticamente transparente. Outras eram tão finas que só conseguia enxergá-las quando mudavam de direção e refletiam a luz.
 
-— Olhe aquela membrana, Badrock. A criatura acabou de mudar de direção sem mover o resto do corpo.
+— Olha aquela membrana, Badrock. Viu como ela virou sem mexer o resto do corpo?
 
 Luna se inclinou pro visor.
 
-— Por enquanto, só tô vendo comida de bicho maior. Quero ver o que aparece quando começar a faltar comida pra esses pequenininhos.
+— Quero ver o tamanho do bicho que come esses aí.
 
 Tessel afastou a câmera do casco e começou a observar uma região mais ampla. Aparentemente, a ideia de encontrar um bicho maior tinha deixado o sujeito bem mais interessado.
 
 Hardman conseguiu estabelecer as condições de operação da cápsula depois de examinar os registros do lançamento. Os suportes externos estavam inteiros, a reserva continuava carregada e não havia sinal de entrada de água. A segunda sonda subiu pra estabelecer comunicação com as naves de apoio. Recebemos uma resposta do Kurt pouco antes de ela voltar a perder o contato acústico conosco.
 
-A Supernova havia saído da região da tempestade e a Prosépina permanecia próxima. Estavam acompanhando as informações meteorológicas de Iara. Kurt não sabia quando seria seguro recolher a cápsula. Luna pediu a Tessel que transmitisse nossa decisão.
+A Supernova havia saído da região da tempestade e a Prosépina permanecia próxima. Estavam acompanhando as informações meteorológicas de Iara. Kurt não sabia quando seria seguro recolher a cápsula. Luna chamou Tessel e pediu que preparasse outra mensagem. Antes de gravá-la, puxou o painel de Hardman pra perto.
 
 — Se a gente ficar aqui esperando, vai gastar energia do mesmo jeito, Hardman. Dá pra continuar a busca e ainda voltar com segurança?
 
 O engenheiro mostrou a reserva e os limites de operação no painel.
 
-— Por enquanto, sim. Mas precisamos considerar que talvez não consigam nos recolher imediatamente quando voltarmos à superfície. Se houver alteração na margem de retorno, interromperemos a exploração.
+— Por enquanto, sim. Só precisamos guardar energia pra esperar na superfície, caso o Kurt não consiga nos recolher. Se perdermos essa margem, subimos.
 
-— Então vamos procurar a máquina enquanto o Kurt espera o céu parar de cair.
+— Certo. Tessel, avisa o Kurt. Se o tempo abrir, ele não precisa vir atrás da gente antes de receber nossa posição.
+
+Apontei pro mapa.
+
+— Posso levar essa porra pra cá, capitã?
+
+Luna olhou pro Tessel, que conferiu a região e assentiu.
+
+— Pode, querido.
+
+Fiz uma pequena reverência sem sair do assento.
 
 Tessel recuperou a região em que o equipamento do projetista havia sido detectado pela última vez. Precisávamos percorrer uma boa distância antes de chegar ao ponto mais provável de busca. Hardman ajustou a flutuabilidade, e fui conduzindo a cápsula pra lá.
 
@@ -70,15 +80,15 @@ Alguma coisa enorme passou na frente do visor. Apertei o controle de subida. O e
 
 O feniciniano examinou o sinal nos instrumentos.
 
-— Era um único indivíduo. Se o restante do corpo tiver as mesmas proporções da parte que vimos, é maior que a Prosépina.
+— Era um só. Pelo tamanho dessa parte, deve ser maior que a Prosépina.
 
 Luna virou-se pro visor.
 
-— Tu conseguiu ver por onde ele veio, querido?
+— Você viu de onde ele veio, querido?
 
 — Não. Tava olhando pra frente.
 
-Tessel mostrou a direção do sinal e começou a explicar por que a quantidade de organismos naquela região favorecia a existência de animais maiores. Pedi que me avisasse antes que outro daqueles aparecesse. Não tava arrependido de ter entrado na cápsula, mas ia começar a prestar mais atenção nele.
+Tessel mostrou de onde viera o sinal. Deixei o mapa de navegação aberto e pedi que me avisasse antes que outro daqueles aparecesse. Não tava arrependido de ter entrado na cápsula, mas ia começar a prestar mais atenção nele.
 
 Quando fizemos a primeira parada pra comer, não dava mais pra ver a superfície.
 
@@ -102,7 +112,7 @@ Hardman se serviu de água e voltou aos controles. Tinha ficado particularmente 
 
 O engenheiro abriu uma imagem do planeta. Havia uma série de faixas desenhadas em torno de uma esfera.
 
-— Seria interessante conhecer a estrutura interna. Um oceano deste tamanho pode atingir pressões suficientes para que a água se solidifique mesmo em regiões quentes.
+— Veja até onde vai essa faixa, Tessel. Num oceano desse tamanho, a pressão lá embaixo pode ser suficiente para solidificar água quente.
 
 Olhei pro visor.
 
@@ -110,19 +120,17 @@ Olhei pro visor.
 
 Ele afastou o recipiente de comida pra abrir espaço no painel e mostrou um diagrama a Tessel.
 
-— O frio não é a única maneira de solidificar a água. Sob pressões muito altas, as moléculas podem se organizar em estruturas sólidas que não existiriam na superfície, mesmo em temperaturas nas quais o gelo comum derreteria.
+— Não precisa ser fria, Jasmey. Se apertar as moléculas de água com pressão suficiente, elas podem formar um sólido mesmo numa temperatura em que o gelo comum derrete.
 
 Tentei entender a imagem. As linhas coloridas passavam umas por cima das outras e o engenheiro continuava aumentando a porra do diagrama. Luna ergueu a cabeça.
 
 — E isso significa que, se a gente descer o suficiente, vai bater numa porra de montanha de gelo quente?
 
-— Não temos dados para afirmar que exista uma camada assim ao alcance desta cápsula. E certamente não vamos descer até lá apenas para descobrir. Temos uma missão, senhora Luna.
+— Talvez exista uma camada assim, mas não sabemos a que profundidade. E não vou testar os limites desta cápsula para descobrir.
 
-Ela começou a rir.
+— Nem pensar, Lias. Já tá bom de água pra mim.
 
-— Senhora Luna? Pelo amor do Cosmos, Lias, se o Kurt te ouvir me chamando assim vai achar que envelheci umas dez voltas.
-
-Hardman voltou ao painel, vermelho. Tessel, que devia ter achado a conversa sobre gelo bem mais interessante que a do Kurt, pediu ao engenheiro que lhe mostrasse em que condições aquelas formas de água sólida poderiam existir.
+Hardman voltou ao painel. Tessel, que devia ter achado a conversa sobre gelo bem mais interessante que a do Kurt, pediu ao engenheiro que lhe mostrasse em que condições aquelas formas de água sólida poderiam existir.
 
 Deixei os dois discutirem. Ainda tava tentando imaginar um pedaço de gelo quente.
 
@@ -148,19 +156,19 @@ Acendi parte dos instrumentos de navegação. O feniciniano ajustou o receptor e
 
 — Puta merda, Tessel, é aquele negócio que a gente tá procurando?
 
-— Ainda não tenho a identificação inteira. Espere um pouco, por favor. Se for o aparelho, a sequência vai se repetir.
+— Ainda falta um pedaço do sinal. Espera. Se for ele, vai repetir.
 
 Hardman aproximou-se e observou as leituras. A cápsula havia se deslocado um pouco para o lado durante a parada. Tessel pediu que a mantivesse naquela posição. Após algum tempo, o mesmo som saiu da caixa, seguido de outros dois.
 
-— Este é o intervalo que aparece nos registros de Iara — disse ele.
+— É o intervalo que a Iara registrou.
 
 Hardman ajustou a visualização dos sinais.
 
-— A sequência também corresponde à identificação da unidade. Não podemos determinar a distância com uma única recepção, mas podemos tentar comparar a direção em posições diferentes.
+— E o código bate. Ainda não sabemos a distância. Vamos comparar a direção do sinal de outro ponto.
 
 Olhei pra Luna. A desgraçada tava sorrindo.
 
-— Parece que a gente encontrou o velho, querido.
+— Parece que a gente achou o equipamento do velho, querido.
 
 Tava quase tão animado quanto ela. Lembrei da imagem que Vardek nos mostrara e da última mensagem do projetista.
 
@@ -168,11 +176,11 @@ Tava quase tão animado quanto ela. Lembrei da imagem que Vardek nos mostrara e 
 
 Hardman indicou a direção em que desejava que levasse a cápsula e comecei a me mover. Tessel anotava as leituras conforme recebia novos sinais. Quando paramos novamente, a direção indicada pelo receptor havia mudado bastante. O engenheiro examinou o mapa.
 
-— A direção mudou mais do que eu esperava — disse Hardman. — A fonte do sinal talvez esteja se deslocando.
+— Mudou mais do que eu esperava. Pode estar se movendo.
 
 — Porra, se aquele velho ainda tá pilotando a cápsula, pode pedir que pare?
 
-— Não sabemos sequer se o emissor continua junto à cápsula. Precisamos comparar as leituras e considerar as correntes antes de tirar qualquer conclusão.
+— Nem sabemos se o emissor ainda está na cápsula. Pode estar sendo levado pela corrente.
 
 Luna apontou pra frente.
 
@@ -186,39 +194,41 @@ Hardman tava mexendo no controle de lastro quando ouvimos um estalo vindo de alg
 
 Hardman examinou as leituras da estrutura antes de responder.
 
-— O casco está se deformando elasticamente sob a pressão. Algum ruído é esperado. Mas vamos interromper a descida enquanto verifico os sensores.
+— O casco pode ceder um pouco sob a pressão. É normal fazer algum barulho, mas pare a descida. Quero conferir os sensores.
 
 — Como assim, deformando, Hardman? Tá dizendo que o casco tá amassando?
 
-— Há uma pequena alteração de forma dentro da margem prevista pelo fabricante. Quero confirmar que continua dentro dessa margem antes de prosseguirmos.
+— Um pouco, sim. Foi projetado para aguentar isso. Só preciso conferir se ainda está dentro do limite.
 
 Puxei a cápsula para uma posição estável. O engenheiro soltou o cinto e foi examinar uma conexão atrás do assento de Tessel. Tinha começado a aparecer uma diferença entre duas leituras do sistema de monitoramento do casco. Depois de conferir os registros, Hardman pediu que eu mantivesse a profundidade até que ele conseguisse determinar se a diferença continuava aumentando. Luna se inclinou na direção dele.
 
 — Tem como descobrir de onde veio o barulho?
 
-— Não com precisão. Poderia ser uma peça do equipamento externo se acomodando sob a carga. Os sensores da estrutura principal não indicam deformação fora do limite, mas eu gostaria de observar por algum tempo.
+— Não sei. Pode ter sido uma peça do suporte. O casco ainda está dentro do limite, mas quero observar mais um pouco.
 
-Ninguém discutiu. Até eu tava bastante interessado em deixar o baixinho observar o que quisesse.
+— Então a gente espera — disse Luna, voltando pro assento.
+
+Olhei pro mapa. Tava doido pra seguir aquele sinal, mas tirei a mão do controle de descida.
 
 Tessel aproveitou a parada para soltar a pequena sonda de exploração que havia instalado na parte externa da cápsula. O equipamento percorreu uma região à nossa frente, enviando informações acústicas e imagens de pouca definição. Uma câmera mostrou um grupo de organismos luminosos que se afastou depressa quando a sonda acendeu as luzes. Hardman sentou-se ao meu lado.
 
-— A diferença estabilizou. Vamos continuar em menor velocidade. Quero que esteja atento à indicação de pressão e, se eu pedir que pare, pare.
+— A diferença parou de aumentar. Pode descer devagar, Jasmey. Olhe a pressão e pare quando eu pedir.
 
-— Se pedir que eu pare, paro. Se pedir que volte pra superfície, volto, Hardman.
+— Pode deixar. Se mandar subir, subo.
 
 O engenheiro olhou pra mim por cima dos óculos.
 
-— Gostaria muito que tivesse chegado à mesma conclusão antes de atacarmos a Sombra.
+— Pena que não pensou assim quando encontrou a Sombra.
 
 Puta merda. Tinha acabado de prometer que não discutiria com o sujeito, e foi preciso um esforço do caralho pra cumprir a promessa.
 
 Luna dormiu durante parte da descida. Tessel tava ocupado com a sonda, e o Hardman havia assumido os controles pra que eu pudesse descansar um pouco. Não consegui dormir. Fiquei sentado no assento ao lado do engenheiro, olhando pro visor.
 
-— Hardman, quando a gente conseguir entrar na Lebargan, vou te mostrar onde ficam os registros das missões. Talvez tenha alguma coisa da tua irmã lá.
+— Hardman, quando a gente entrar na Lebargan, vou te mostrar onde ficam os registros das missões. Pode ter alguma coisa sobre sua irmã lá.
 
 O engenheiro levou algum tempo pra perceber que eu tava falando com ele.
 
-— Gostaria muito de encontrar os registros de Kaséia. Não sei se conservaram o material que procuro, Jasmey.
+— Quero encontrar os registros de Kaséia. Só não sei se ainda estão lá, Jasmey.
 
 — Devem ter guardado alguma coisa.
 
@@ -230,29 +240,29 @@ Lembrei da conversa que tivemos na Princesa do Inverno. Quando o sujeito me cont
 
 Hardman ajustou a posição da cápsula.
 
-— Gostaria que tivesse.
+— Devia ter contado, Jasmey.
 
 — Porra, Hardman, na Princesa eu nem sabia como começar a falar daquela merda.
 
-— Você me perguntou sobre a minha irmã, Jasmey. Lembro-me bem da conversa. Eu lhe disse quanto tempo havia passado procurando uma explicação. — Ele conferiu um dos indicadores. — Se não me contou naquela ocasião, foi porque temia que eu não continuasse a ajudá-lo.
+— Você me perguntou sobre a minha irmã. Lembro bem. Contei tudo que tinha feito para descobrir o que aconteceu em Kaséia. — Ele conferiu um dos indicadores. — Tinha medo de que eu parasse de ajudá-lo, não tinha?
 
 Não consegui discutir com ele. Era exatamente o que tinha pensado na Princesa.
 
 Hardman examinou o indicador de profundidade. Por um instante, achei que ia terminar a conversa ali.
 
-— Pensei bastante naquela conversa quando encontrei Buni com a bolsa em Doldon.
+— Quando vi o Buni com a bolsa em Doldon, lembrei daquela conversa.
 
 Virei a cabeça pro engenheiro.
 
 — Hardman, a mulher dele podia nem tá naquele lugar. Não é a mesma coisa.
 
-— Ele não teria precisado partir sozinho de Doldon se tivesse recebido a mensagem em Nacar. Poderíamos ter investigado juntos, antes de Amanda desaparecer.
+— Se o Buni tivesse recebido a mensagem em Nacar, podíamos ter investigado juntos. Amanda ainda estava conosco.
 
 Olhei pro sujeito. Tava com vontade de falar que o Buni provavelmente já tinha encontrado a mulher e que, quando voltasse, a gente podia discutir aquilo. Mas eu não tinha recebido nenhuma mensagem do O’reilly, e já tinha começado a me perguntar se aqueles desgraçados estavam bem.
 
 — Se eu tivesse parado em Doldon, talvez a gente ainda estivesse procurando a mulher junto com eles, Hardman. E a Amanda?
 
-— Amanda ainda estava conosco em Nacar, Jasmey. Ela poderia ter ajudado Buni a investigar aquela mensagem.
+— Você apagou a mensagem antes de perdermos Amanda, Jasmey.
 
 Fiquei mexendo nos dedos da prótese. Tinha vontade de falar que, se a Amanda estivesse ali, estaria me ajudando a encontrar aquela máquina. Não sabia o que ela teria dito se tivesse visto o Buni sair da nave. O Hardman tinha consertado aquela porra tantas vezes que já devia conhecer melhor o braço que a Engenheira.
 
@@ -260,7 +270,7 @@ Fiquei mexendo nos dedos da prótese. Tinha vontade de falar que, se a Amanda es
 
 Hardman olhou pra mim. Depois apontou para a garrafa de água que eu tinha deixado junto ao controle, onde não deveria ter colocado coisa alguma.
 
-— Amanda precisa de nós, Jasmey. E, apesar de tudo, confio mais em você do que na pessoa que está no comando da Lebargan.
+— Amanda precisa de nós. E ainda confio mais em você do que na Nastácia, Jasmey.
 
 Peguei a garrafa. Tinha vontade de perguntar se o sujeito acreditava mesmo naquela última parte, mas ele já havia voltado a conferir a posição da cápsula. Estendi a garrafa na direção dele antes de beber. O engenheiro aceitou.
 
@@ -268,11 +278,11 @@ Tessel acordou Luna quando o receptor começou a receber a sequência com mais r
 
 A direção da emissão havia mudado outra vez. O feniciniano comparou os dados da sonda com as últimas posições da cápsula. O aparelho emissor parecia estar se deslocando por uma região mais profunda, embora em determinados momentos o sinal chegasse tão fraco que não era possível determinar com segurança de onde vinha.
 
-— A velocidade estimada mudou — disse Tessel. — Não parece estar seguindo a corrente que medimos aqui.
+— Olha a velocidade. Mudou de novo. Não parece acompanhar a corrente daqui.
 
 Hardman examinou o perfil.
 
-— Pode haver uma corrente diferente na profundidade em que o emissor se encontra. Não sabemos se o movimento é realmente do aparelho ou se estamos recebendo reflexões do sinal.
+— Pode ter outra corrente lá embaixo. Ou estamos recebendo o eco do sinal.
 
 Luna se espreguiçou e veio olhar o mapa.
 
@@ -298,7 +308,7 @@ Obedeci. Tessel girou a sonda. Na imagem seguinte, apareceu uma abertura enorme 
 
 O feniciniano aproximou a câmera de uma das estruturas. Havia marcas profundas na pele. Algumas ainda tinham pedaços de tecido soltos, que se moviam com a corrente. A criatura permanecia de lado, sem apresentar movimento perceptível.
 
-— Está morta — disse Tessel. — Veja as bolsas junto ao dorso. Não há atividade aparente, e a pele apresenta deterioração em algumas regiões.
+— Tá morta. Olha as bolsas no dorso. Não se mexem, e a pele já tá se desfazendo aqui.
 
 A cápsula iluminava apenas uma pequena parte do animal. Tessel guiou a sonda pra mais longe, até que pudéssemos distinguir um pouco melhor a forma do corpo. O bicho era comprido, com duas estruturas laterais que se abriam a partir do que parecia ser a cabeça. A cauda desaparecia na escuridão.
 
@@ -306,7 +316,7 @@ A cápsula iluminava apenas uma pequena parte do animal. Tessel guiou a sonda pr
 
 Tessel procurou um registro de fauna no material que tinha recebido na superfície.
 
-— Há relatos de criaturas desse tipo. Chamam-nas de leviatãs. A estrutura lateral e a coloração parecem corresponder aos registros de um macho adulto.
+— Achei. Chamam esses bichos de leviatãs. Pela cor e por essas estruturas dos lados, parece um macho adulto.
 
 Luna apontou para as marcas.
 
@@ -314,7 +324,7 @@ Luna apontou para as marcas.
 
 O feniciniano ficou observando a imagem. Consultou outro registro e mostrou a Luna as diferenças entre as criaturas fotografadas pelas expedições.
 
-— Os maiores indivíduos identificados eram fêmeas. Esta estrutura aqui, por exemplo, tem proporções diferentes das que vemos neste corpo. Não posso afirmar o que o matou, mas as marcas são extensas.
+— As maiores que fotografaram eram fêmeas. Olha a diferença dessas estruturas aqui. — Tessel tornou a olhar as feridas. — Agora, se foi uma delas que matou esse bicho, não sei.
 
 Hardman pediu que não aproximássemos a cápsula do cadáver. O corpo poderia se mover com a corrente, e a sonda já havia encontrado diversos organismos menores se alimentando do tecido. Conduzi a cápsula para o lado oposto.
 

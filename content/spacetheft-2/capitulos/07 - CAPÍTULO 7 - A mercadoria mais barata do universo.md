@@ -1,6 +1,6 @@
-Hardman mandou que fechasse e abrisse a mão umas três vezes. Eu tava tentando descobrir se aquela articulação ainda fazia barulho quando o sujeito perguntou se sentia alguma resistência.
+Hardman mandou que eu fechasse e abrisse a mão umas três vezes. Eu tava tentando descobrir se a articulação ainda fazia barulho quando ele perguntou se sentia alguma resistência.
 
-— Sinto vontade de arrancar o teu outro braço — disse Genrir.
+— Se não tiver boa, eu arranco o outro braço dele pra você testar — disse Genrir.
 
 Hardman ergueu a cabeça. Tava ajoelhado na minha frente, com metade das ferramentas espalhadas pelo chão da Prosépina.
 
@@ -14,15 +14,15 @@ O idiota se sentou ao meu lado. Tinha tirado o tapa-olho e tava passando um pano
 
 — Ô, Hardman, cabe uma arma aí dentro? Não precisa ser grande. Uma merdinha que dê pra acertar a cara de alguém.
 
-— Não cabe. Faça o favor de me passar a chave que está à sua esquerda.
+— Não cabe. Passe-me a chave que está à esquerda.
 
 Genrir entregou a ferramenta. Hardman apertou a última peça e pediu que eu movesse o braço de novo. O desgraçado do androide tinha entortado o alojamento de um dos pinos. Não tínhamos dinheiro pra substituir a articulação inteira, mas Hardman conseguira aproveitar uma peça de um dos mecanismos de carga da Prosépina.
 
-Ergui a mão de metal e fiz força contra a esquerda.
+Ergui a mão de metal e pressionei a palma contra a minha mão esquerda.
 
 — Tá boa.
 
-— Evite impactos laterais até que possamos substituir a peça. E, por favor, não me faça ter que retirar outro componente da nave.
+— Evite bater com o braço de lado até trocarmos a peça. Não quero desmontar mais nada da nave.
 
 — Mas cê viu o que aquele filho da puta fez com o braço? — perguntou Genrir. — Eu atirei nele e o sujeito nem caiu.
 
@@ -46,11 +46,13 @@ Fui pra cabine, onde Amanda tinha projetado a imagem da Fera Sideral sobre a mes
 
 Amanda aumentou a imagem até que os pixels começassem a aparecer.
 
-— E a distribuição de energia?
+Amanda pediu que Kord identificasse a seção das máquinas na imagem.
 
-Kord olhou pro O’reilly.
+— Se tirar a energia daqui, dá pra impedir que fechem aquela entrada?
 
-— Eu ficava na porra de uma máquina o turno inteiro. Sei onde botavam a gente pra trabalhar, não sei onde enfiavam a energia da nave.
+Kord afastou a mão dela do holograma.
+
+— Eu ficava na porra de uma máquina o turno inteiro, Amanda. Sei onde botavam a gente pra trabalhar. Desenha o resto com o Hardman.
 
 — Precisamos de um projeto — disse Hardman, entrando. — Ou de alguém que conheça embarcações desse porte.
 
@@ -74,27 +76,21 @@ Amanda me entregou um comunicador portátil.
 
 Buni apareceu trazendo uma cesta de roupas. Vivian vinha atrás dele, com duas tiras de tecido nas mãos.
 
-— Jasmey, você pode perguntar se eles conhecem gente de Geores?
+— Jasmey, se encontrar alguém que veio de Geores, pergunta da Madame pra mim? Ela queria sair de lá. Vai que alguém levou ela numa nave.
 
-— Posso. Tá pensando na Madame?
-
-— Vai que alguém viu ela por aí.
-
-— Buni, vamos atrás de gente que trabalha com nave. Não sei se vão conhecer a Madame.
-
-— Mas ela queria sair de Geores, Jasmey. Ela pode ter entrado numa nave.
+— Pergunto, Buni. Mas vamos atrás de gente que vende peça.
 
 O’reilly puxou uma cadeira para o grandalhão.
 
-— Deixei uma consulta com a mulher do posto de mensagens, irmão. Quando tiver resposta, ela manda pra gente.
+— Deixei a descrição dela e o que tu me contou lá no posto, irmão. Se chegar notícia, te chamo.
 
 Buni colocou a cesta no chão.
 
-— Você mostrou o nome dela? A mulher do posto sabe como ela é?
+Buni sorriu pro sujeito. Vivian pegou uma das camisas de Buni e apontou pra manga rasgada. Buni tentou vestir a camisa por cima da que já usava, mas Vivian ainda segurava a ponta do tecido. Kord foi ajudá-los e acabou levando a cesta. A ruiva fez um sinal, e o careca imitou o movimento com a mão livre.
 
-— Passei tudo que você me contou, irmão. Assim que receber alguma coisa, venho te procurar.
+— Isso é pra dizer que tá rasgada?
 
-Buni sorriu pro sujeito. Vivian pegou uma das camisas de Buni e apontou pra manga rasgada. Buni tentou vestir a camisa por cima da que já usava, mas Vivian ainda segurava a ponta do tecido. Kord foi ajudá-los e acabou levando a cesta.
+Ela negou e apontou pra cesta. Fez o movimento de novo. O careca repetiu. Deu uma risada quando ela assentiu e levou a cesta pra mesa.
 
 Quando Hardman voltou com o tapa-olho, entregou-o ao Genrir e me chamou.
 
@@ -106,7 +102,7 @@ Peguei o chapéu. Amanda me segurou pelo ombro.
 
 — Você quer que eu saia pelado?
 
-— Quero que não anuncie quem é a cada pessoa que passar por você.
+— Quero que o pessoal pare de te reconhecer, porra.
 
 Olhei pro chapéu.
 
@@ -136,7 +132,7 @@ O vendedor ergueu um chapéu cor de vinho. Tinha umas abas que se abriam dos lad
 
 Colocou-o na minha cabeça e apertou um botão. A aba ficou verde. Hardman olhou pra mim.
 
-— Se pretende passar despercebido, talvez não devesse escolher um chapéu que emita luz.
+— Jasmey, esse chapéu acende.
 
 Devolvi a mercadoria ao vendedor.
 
@@ -164,21 +160,21 @@ Ele aceitou e saiu. A mulher olhou pra gente.
 
 Hardman me olhou. A mulher se apoiou no balcão.
 
-— Quanto de grande porte?
+— Grande feito o da Fera Sideral.
 
-— Já ouviu falar da Fera Sideral?
+A mulher soltou uma risada.
 
-— Já. Todo idiota que tem uma subnave vem aqui querendo montar uma Fera Sideral. Aí descobre quanto custa manter uma subnave e volta pra vender o motor.
+— Todo idiota que tem uma subnave vem aqui querendo montar uma Fera Sideral. Aí descobre quanto custa manter uma subnave e volta pra vender o motor.
 
 Hardman se adiantou antes que eu respondesse.
 
-— Estamos interessados no projeto original de uma nave dessa categoria. Existem colecionadores de esquemas antigos? Projetistas aposentados, talvez?
+— Procuramos um projeto original. A senhora conhece alguém que colecione esquemas antigos? Algum projetista aposentado?
 
 Ela olhou pros dois lados do corredor.
 
 — Não fica falando alto disso. Tem registro que vale mais que a nave.
 
-— É justamente esse tipo de material que procuramos.
+— É desse material que precisamos.
 
 — Eu sou Merda.
 
@@ -203,8 +199,6 @@ Hardman conseguiu voltar a falar.
 Ela perguntou quanto a gente tinha. Mostrei uma ficha de lastro. Mera olhou a ficha, depois a minha cara.
 
 — Com isso vocês compram o endereço.
-
-— De quem?
 
 — De gente que vende informação. Não dou garantia de que vão gostar do preço.
 
@@ -232,11 +226,9 @@ A cabine ficava num canto da galeria, entre uma casa de câmbio e uma oficina fe
 
 Quando Hardman mostrou o cartão, o homem desligou o aparelho.
 
-— Quem recomendou?
+Ele conferiu a assinatura no cartão.
 
-— A Mera.
-
-— Certo. Entrem, por favor. Aqui fora não dá pra falar.
+— Entrem, por favor. Aqui fora não dá pra falar.
 
 Abriu uma porta lateral. Entrei com Hardman numa sala com uma mesa, um painel de comunicação e algumas caixas de registros. O homem fechou a porta atrás de nós.
 
@@ -248,9 +240,7 @@ Abriu uma porta lateral. Entrei com Hardman numa sala com uma mesa, um painel de
 
 — E pra que diabos precisa do meu comunicador?
 
-O sujeito apontou pra placa que proibia gravações. Hardman já tava tirando o dele do bolso.
-
-Hardman colocou o aparelho sobre a mesa. Eu tava tirando o meu do bolso quando vi o reflexo de uma pessoa no painel desligado e virei.
+O sujeito apontou pra placa que proibia gravações. Hardman tirou o aparelho do bolso e colocou-o sobre a mesa. Eu tava tirando o meu do bolso quando vi o reflexo de uma pessoa no painel desligado e virei.
 
 Uma mulher de pele escura e cabelo raspado dos lados apontava uma pistola pra gente. Tinha uma placa de proteção presa no peito e outra no queixo. Um homem gordo, com a roupa manchada de óleo, entrou atrás dela e fechou a outra saída.
 
@@ -292,7 +282,7 @@ Tava cheio de caixas e cheirava a fluido de motor. Havia duas cadeiras presas ao
 
 Hardman examinou os fechos.
 
-— Onde pretendem nos levar? — perguntou Hardman.
+— Para onde vão nos levar?
 
 — Temos uma nave fretada. Primeiro vamos passar no depósito.
 
@@ -312,7 +302,7 @@ Hardman passou boa parte do trajeto examinando os fechos. Tentei fazer a mesma c
 
 — Tá frouxa essa merda.
 
-— A articulação não foi feita para suportar essa carga.
+— Não force, Jasmey. Vai danificar a articulação.
 
 Ravel ergueu a arma e parei de forçar o pulso. A mulher abriu a pequena janela da cabine.
 
@@ -370,13 +360,7 @@ Ravel olhou pra mim. Estiquei as pernas o quanto os fechos permitiam e fiquei qu
 
 — Vocês receberam a confirmação de que o Mestre paga isso mesmo? Por esse aí?
 
-— Jasmey — disse Hardman.
-
-— É que eu conheço o homem. Negociei pessoalmente com ele. Se ele descobre que vocês trouxeram o Hardman sem nada do que quer, vão receber uma merreca.
-
-— Ele quer o homem vivo — respondeu Ravel.
-
-— Sim, o problema é o que ele sabe.
+— É que eu conheço o homem. Negociei pessoalmente com ele. Olha o anúncio de novo, Ravel. Tá pedindo o engenheiro vivo pra prestar esclarecimentos, né? E se ele não souber esclarecer porra nenhuma?
 
 Hardman apertou os lábios.
 
@@ -388,11 +372,7 @@ Hardman respirou fundo.
 
 — Jasmey, por gentileza.
 
-— Quem você acha que descobriu a Aurora?
-
-— Você — respondeu Ravel.
-
-— Exatamente.
+— Fui eu que negociei a viagem até a Aurora. O baixinho só foi junto.
 
 O homem gordo abriu a janela de novo.
 
@@ -424,19 +404,7 @@ Dersa começou a rir na cabine. Hardman ficou vermelho. Até Ravel começou a ri
 
 — Continue. Estou interessado em descobrir por quanto mais pretende vender a minha dignidade.
 
-— Quer ver? Pergunta uma coisa de nave pra ele.
-
-Ravel apontou pra uma das caixas.
-
-— E o que tem aí?
-
-Hardman olhou pra caixa.
-
-— Pelo cheiro, algum tipo de lubrificante industrial.
-
-— Tá vendo? Precisou cheirar.
-
-Hardman fechou os olhos. Molt olhou pra Dersa.
+Hardman virou o rosto pro lado. Molt parou de rir quando viu o painel de despesas preso à cabine e olhou pra Dersa.
 
 — A gente devia falar com o agente. Se o cara que paga não é o mesmo que fez o anúncio, pode ter condição que não tão contando pra nós.
 
@@ -590,13 +558,13 @@ Desviei dos cilindros. Uma das rodas do carrinho subiu no ressalto do trilho. A 
 
 A via terminava numa plataforma de desembarque. Havia vários funcionários esperando a chegada de um elevador. Joguei o carrinho pra área vazia ao lado da passagem, pisei no freio e ouvi o barulho de uma caixa sendo esmagada. Assim que o veículo parou, Hardman desceu.
 
-— Nunca mais faça isso, Jasmey. Quase fomos parar debaixo de um transporte.
+— Quase fomos parar debaixo daquele transporte, Jasmey!
 
 — Se preferir voltar lá pro Molt, eu te levo. Acho que ele ainda tá discutindo o preço da nave.
 
 Ele apontou pra mão que eu ainda tinha presa ao fecho.
 
-— Vou agradecer quando você aprender a não pôr todos nós em situações como essa.
+— Da próxima vez, não nos meta numa situação dessas.
 
 Um funcionário nos emprestou um comunicador depois que Hardman lhe explicou que tínhamos sido assaltados. Amanda atendeu. Não demorou muito pra perguntar por que nossa localização tava tão longe do endereço que ela havia recebido.
 
@@ -608,7 +576,7 @@ Houve um silêncio do outro lado.
 
 — Estão machucados?
 
-— Estamos inteiros, Amanda — respondeu Hardman, tomando o comunicador. — Estamos no terminal de transbordo. Levaram nossos pertences e precisamos de ajuda para recuperá-los.
+— Estamos inteiros, Amanda. — Hardman tomou o comunicador. — Estamos no transbordo, sem os nossos equipamentos. Venham nos buscar.
 
 O’reilly chegou com Amanda e Genrir num veículo de serviço que haviam alugado no porto. Amanda disse que Buni tinha ficado na nave pra ajudar Vivian a organizar os suprimentos. Genrir me entregou o chapéu.
 
@@ -638,13 +606,9 @@ Genrir explodiu numa gargalhada.
 
 Hardman entrou no veículo. Amanda olhou pra mim.
 
-— O que você fez?
+— Que história é essa?
 
-— Tentei desvalorizar a mercadoria.
-
-— E tu acha que foi isso que fez vocês saírem de lá?
-
-— Amanda, olha pra mim. Tô aqui, não tô?
+— Tentei fazer aqueles idiotas brigarem pelo dinheiro. Funcionou até demais.
 
 Hardman sentou-se perto da janela.
 
@@ -654,15 +618,13 @@ Entrei atrás dele.
 
 — Porra, Hardman, os caras nem estavam olhando pra gente.
 
-— E reconheço que você os distraiu. Mas não precisa continuar me ridicularizando agora que conseguimos sair.
+— Sim, você os distraiu. Já acabou, Jasmey. Não precisa continuar com isso.
 
 Genrir fechou a boca. O’reilly olhou pra mim pelo espelho do veículo.
 
 — Ele tem razão, irmão.
 
-— Tá bom, porra. Vale vinte.
-
-Amanda me acertou no ombro. Genrir ainda tava rindo quando viu a cara dela e resolveu olhar pela janela. Hardman ficou com as mãos sobre os joelhos. Passei o resto do trajeto tentando abrir e fechar a mão de metal. O filho da puta tinha consertado aquela articulação e, se não fosse ele, eu ainda estaria preso a uma cadeira no depósito. Não tava a fim de contar isso pro Genrir.
+Abri a boca pra dizer que valia vinte, mas Amanda tava olhando pra mim. Deixei pra outra hora. Genrir virou-se pra janela. Hardman ficou com as mãos sobre os joelhos. Passei o resto do trajeto tentando abrir e fechar a mão de metal. O filho da puta tinha consertado aquela articulação e, se não fosse ele, eu ainda estaria preso a uma cadeira no depósito. Não tava a fim de contar isso pro Genrir.
 
 Voltamos à galeria pela outra entrada. Amanda e O’reilly ficaram no corredor enquanto Genrir foi conosco até a banca de Mera. Quando viu as nossas caras, a mulher largou a peça que estava examinando.
 
@@ -710,7 +672,7 @@ Genrir olhou pra mim.
 
 Hardman levantou o dedo.
 
-— Em relação à informação que viemos procurar, há outra maneira de obter esse contato?
+— Mera, conhece outra pessoa que venda os projetos?
 
 Mera passou o dedo por alguns anúncios antigos.
 
@@ -722,9 +684,7 @@ Ela abriu uma mensagem comercial e virou o painel.
 
 Hardman aproximou-se da tela.
 
-— É essa pessoa que negocia com você? — perguntou Hardman.
-
-— É. Se quiser comprar uma máquina que tem em qualquer oficina, fala comigo. Se quiser uma coisa que não deveria estar à venda, fala com ela. Se tiver alguém vendendo projeto de nave, ela sabe.
+— Se tiver alguém vendendo projeto de nave, ela sabe — disse Mera. — Negocia um monte de coisa que eu nem aceito aqui na banca.
 
 Olhei pra fotografia. Tinha cabelo preto ondulado, uma trança fina de um lado e dois braceletes largos de metal. Conhecia muito bem aqueles olhos verdes.
 

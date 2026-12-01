@@ -12,7 +12,7 @@ Tínhamos abastecido as duas naves, mas faltava transferir as reservas para a Su
 
 O sujeito me mostrou o dedo do meio. Hardman veio da nave de Luna acompanhado de Kurt. Trazia um painel com os registros das unidades de energia da cápsula.
 
-— Os testes da reserva foram satisfatórios — disse ele. — Entretanto, gostaria de verificar o sistema de liberação do lastro mais uma vez.
+— A reserva está funcionando. Só quero conferir a liberação do lastro mais uma vez.
 
 — Porra, Hardman, a gente nem chegou perto de Valon ainda.
 
@@ -20,13 +20,9 @@ Kurt apontou pro compartimento.
 
 — O Tessel tá preparando as sondas. Vem, eu te ajudo a conferir isso.
 
-— E a carga da sua nave, Kurt?
+Nixara ergueu a cabeça.
 
-— A Nixara tá vendo.
-
-A mulher ergueu a cabeça.
-
-— Tô vendo porque tu largou a porra do painel na minha mão. — Apontou pro Hardman. — Faz o favor de devolver ele antes da partida.
+— Kurt, eu ainda tô com a porra do teu serviço aqui. — Apontou pro Hardman. — Me devolve o piloto antes da partida, engenheiro.
 
 O engenheiro ficou vermelho. Luna apareceu atrás dos dois, carregando uma sacola.
 
@@ -44,13 +40,9 @@ O sujeito entregou a sacola a Buni.
 
 Buni abriu a embalagem, e Vivian se aproximou pra ajudá-lo. Luna veio até mim.
 
-— E aí, capitão? Vai demorar muito pra tirar a gente daqui?
+— E aí, capitão? Bora sair daqui antes que tu me arranje outra conta pra pagar?
 
-— Por mim, já tava pilotando a porra da nave.
-
-— Engraçado, ontem não te vi com essa pressa toda.
-
-— Tinha coisa bem melhor pra fazer.
+— Tô esperando o povo acabar lá.
 
 Ela me beijou, e eu passei a mão pela cintura dela, puxando-a contra mim. Luna agarrou minha gola e correspondeu antes de se afastar.
 
@@ -78,9 +70,13 @@ A identificação não me dizia porra nenhuma. Era uma subnave comercial, de um 
 
 — Pode ser. Só não quero que tu invente mais nada pra fazer na cidade depois que o pessoal terminar.
 
-Amanda desligou o painel. Disse que também queria sair dali, e a desgraçada até levantou as sobrancelhas.
+Desliguei o painel.
 
-— Porra, Jasmey, nunca pensei que ia ouvir isso de você.
+— Tô doido pra sair daqui também, Amanda.
+
+Ela levantou as sobrancelhas.
+
+— Até que enfim.
 
 Puxei a cadeira da cabine.
 
@@ -90,11 +86,7 @@ Amanda saiu. Fiz a verificação dos controles e descobri que Hardman havia reti
 
 — Ô, Hardman, cadê a porra da unidade de comunicação?
 
-— Pedi que substituíssem uma conexão danificada. Está no terminal de manutenção. Pretendia buscá-la assim que terminasse a verificação da cápsula.
-
-— Porra, o pessoal já tá quase pronto pra sair.
-
-— Então vou buscá-la agora, Jasmey.
+— Está no terminal. Mandei trocar uma conexão. Já vou buscar.
 
 — Espera aí. Vou contigo.
 
@@ -126,7 +118,7 @@ Amanda me cutucou assim que Hardman terminou de examinar a unidade. O engenheiro
 
 Amanda olhou pra ele.
 
-— Quem pediu? — perguntou Amanda.
+— Quem foi?
 
 O funcionário disse que não sabia. Virou a tela pra que ela pudesse conferir a informação que recebera pelo painel de serviço.
 
@@ -136,11 +128,13 @@ Havia uma solicitação de comparecimento de um responsável pela embarcação. 
 
 Hardman aproximou-se.
 
-— Deve ser o registro de encerramento.
+— Pode ser o registro de encerramento.
 
-— A gente resolve isso pelo comunicador.
+Amanda nem tirou os olhos do painel.
 
-Ela pediu ao funcionário que encaminhasse a solicitação diretamente à nossa nave. O homem concordou. Saímos. Hardman carregava a embalagem e eu tava tentando descobrir quanto espaço ainda tínhamos no compartimento de carga da Prosépina quando Amanda me segurou pelo braço.
+— Manda pra nossa nave, por favor.
+
+O homem concordou. Saímos. Hardman carregava a embalagem e eu tava tentando descobrir quanto espaço ainda tínhamos no compartimento de carga da Prosépina quando Amanda me segurou pelo braço.
 
 — Jasmey.
 
@@ -154,7 +148,7 @@ O androide veio andando na nossa direção. Amanda pegou o comunicador.
 
 Hardman olhou pra figura.
 
-— Novamente?
+— Outra vez?
 
 O sujeito parou.
 
@@ -162,7 +156,7 @@ O sujeito parou.
 
 Foi a primeira vez que ouvi aquela voz. Era bastante calma. Não parecia vir de um sujeito que tinha tentado arrancar a porra do meu braço duas vezes.
 
-— Olha só. E eu achando que tu não tinha aprendido a falar, desgraçado.
+— Tu fala? Que porra tu quer comigo?
 
 Ele avançou. Tirei a pistola. Amanda puxou Hardman pra trás de uma das estruturas de carga.
 
@@ -176,13 +170,13 @@ O engenheiro tinha se abaixado junto à parede, ainda segurando a embalagem da u
 
 — LARGA ESSA PORRA, HARDMAN!
 
-— Precisamos disto para sair daqui!
+— Sem isto, ficamos sem comunicação!
 
 O androide atravessou a passagem. Amanda puxou Hardman pelo braço, e os dois correram pro depósito. Entrei atrás deles. Era um salão comprido, com fileiras de recipientes presos a estruturas de metal. Havia outra saída do lado oposto, mas a porta tava fechada. Hardman correu até o controle. Amanda apontou a arma pra entrada.
 
-— O’reilly, tá me ouvindo? Já botou o pessoal pra dentro?
+— O’reilly, tá todo mundo aí?
 
-— O Buni e a Vivian tão a bordo, irmã. O Genrir e o Kord tão aqui comigo. Onde vocês tão?
+— Tá, irmã. Cadê vocês?
 
 — Depósito junto ao terminal de manutenção. O cara tá atrás do Jasmey.
 
@@ -197,8 +191,6 @@ O androide apareceu na entrada. Amanda atirou. A proteção do peito dele soltou
 — Vem cá, filho da puta!
 
 O desgraçado virou-se pra mim. Agarrei um recipiente vazio e o arremessei contra ele. O sujeito afastou a caixa com o braço. Atirei de novo, dessa vez quando ele não tinha a proteção diante do rosto. O disparo atingiu a lateral da cabeça. Ele cambaleou.
-
-— AÍ, FILHO DA PUTA!
 
 Achei que finalmente tivesse encontrado um lugar naquela porra de armadura que desse pra danificar. Avancei com a faca antes que ele recuperasse o equilíbrio.
 
@@ -240,7 +232,7 @@ Hardman conseguiu abrir a porta do depósito. Corremos.
 
 Saímos numa área de movimentação de cargas. A plataforma da Prosépina ficava à esquerda, mas havia uma porrada de recipientes empilhados entre nós e a nave. Hardman olhou pro meu braço.
 
-— Jasmey, consegue mover o braço?
+— O braço, Jasmey! Consegue mexer?
 
 Tentei dobrá-lo enquanto corria. Os dedos ainda respondiam, mas o cotovelo não saía do lugar.
 
@@ -316,7 +308,7 @@ Ela tentou se soltar. O androide prendeu-lhe os braços. O’reilly apareceu na 
 
 Hardman olhou pra plataforma.
 
-— Não podemos atirar sem atingi-la!
+— Não atirem! Ela está na frente!
 
 Amanda conseguiu virar o rosto na nossa direção.
 
@@ -336,7 +328,7 @@ O hangar tava cheio de alarmes. Os responsáveis pelo porto tinham começado a i
 
 O engenheiro tentou olhar através da fresta junto ao chão.
 
-— O controle fica do outro lado. Precisamos encontrar outra passagem, Jasmey.
+— O controle está do outro lado. Por aqui não dá, Jasmey.
 
 Tive vontade de mandar que arrebentasse aquela merda de porta, mas nem conseguia bater nela com o braço direito.
 
@@ -362,9 +354,11 @@ Corri. Demos a volta pelo corredor de manutenção. A porta da área de carga ha
 
 Chegamos à janela que dava vista pras plataformas inferiores. Uma subnave escura tava se afastando do hangar.
 
-— Nixara, é a nave que tá saindo agora? — perguntou Genrir pelo comunicador.
+Genrir pegou o comunicador.
 
-— É da plataforma doze. O pessoal do porto não autorizou a saída, mas não conseguiu segurar o sujeito.
+— Nixara, tá vendo aquela subnave?
+
+— É ela. Saiu sem autorização. A segurança não conseguiu segurar.
 
 A nave passou por uma das estruturas externas do porto. Dois veículos da segurança tentaram aproximar-se, mas ela acelerou em direção ao mar.
 
@@ -410,7 +404,7 @@ Puxei o controle.
 
 — Calcula a rota naquela direção, Hardman. A gente alcança o filho da puta!
 
-— A direção não é a rota, Jasmey! Ele pode sair da dobra e mudar de trajetória antes que consigamos alcançá-lo. Não temos como saber pra onde foi!
+— Jasmey, só temos a direção! Ele pode mudar de rota assim que sair da dobra!
 
 Kurt falou pelo comunicador.
 
@@ -428,7 +422,7 @@ Continuei acelerando. Hardman colocou a mão sobre o controle.
 
 Ele retirou. O’reilly aproximou-se.
 
-— A gente precisa descobrir pra onde ela foi, irmão. Não vamos ajudar a Amanda indo pra qualquer lugar.
+— Irmão, para um pouco. A gente nem sabe pra onde tá indo.
 
 Olhei pro painel. Tinha procurado aquela assinatura tantas vezes que continuava esperando vê-la aparecer no mesmo lugar. Não havia mais porra nenhuma. Reduzi a velocidade.
 
@@ -440,11 +434,7 @@ Tessel examinou os dados da última trajetória. Encontrou três sistemas que po
 
 Luna acoplou a Supernova de Antares à Prosépina. Kurt veio pra nossa cabine com o painel de navegação. Grall sentou-se perto da entrada. Tinha uma dor no peito, mas conseguia respirar melhor. Vivian examinou-o com a ajuda de Hardman. Não encontrou sinais de ferimento grave. O engenheiro recomendou que permanecesse sentado. Genrir tava andando de um lado pro outro.
 
-— Badrock, o Hardman tá falando que o filho da puta perguntou por outra chave. Que merda é essa?
-
-— A chave da Lebargan, Genrir.
-
-— Eu sei de que chave tô falando, porra! A OUTRA.
+— Badrock, que porra de chave é essa que o Hardman tá falando? Tem outra chave da Lebargan?
 
 Hardman virou-se pra mim. Tinha ouvido a mesma coisa no depósito.
 
@@ -456,7 +446,7 @@ Luna tava encostada junto ao visor. Olhou pra mim, mas não disse nada. O’reil
 
 Hardman assentiu.
 
-— Não há razão para que o Mestre Estelar se interesse especificamente por uma chave da Lebargan. Pelo menos não uma que conheçamos.
+— Não consigo imaginar por que o Mestre teria interesse nessa chave.
 
 — Aquela filha da puta da Nastácia.
 
@@ -474,7 +464,7 @@ Fiquei olhando pro painel.
 
 Hardman tirou os óculos e esfregou o rosto.
 
-— Jasmey, é uma possibilidade. Não sabemos se a nave está sequer a caminho da Lebargan.
+— Jasmey, nem sabemos se ele foi para a Lebargan.
 
 Olhei pra imagem da Fera que ainda tínhamos nos registros. Se a Amanda estivesse lá, aquela porra era a única coisa que eu conseguia imaginar chegando perto da Lebargan sem ser destruída.
 
@@ -488,9 +478,9 @@ Kord levantou a cabeça.
 
 Genrir parou de andar. Hardman olhou pro chão. O’reilly colocou uma mão sobre a mesa.
 
-— Irmão, ninguém tá dizendo pra deixar a Amanda lá. Só não toma uma decisão dessas no meio de uma briga.
+— Ninguém quer deixar a Amanda lá, irmão. Mas olha pra tua cara. Respira um pouco.
 
-— TÔ PENSANDO, PORRA!
+— NÃO ME PEDE PRA ESPERAR, PORRA!
 
 Bati com a mão esquerda no painel. Tinha tentado bater com as duas, mas o braço de metal não se mexeu.
 
@@ -498,7 +488,7 @@ Bati com a mão esquerda no painel. Tinha tentado bater com as duas, mas o braç
 
 Luna aproximou-se.
 
-— Podemos procurar o sujeito enquanto seguimos pra Valon. Nixara consegue consultar os registros dos postos da rota. Se houver alguma informação, a gente avalia.
+— A Nixara pode ir consultando os postos enquanto a gente segue pra Valon. Se acharmos alguma coisa, paramos e conversamos.
 
 Kurt assentiu.
 
@@ -506,7 +496,7 @@ Kurt assentiu.
 
 Hardman voltou a colocar os óculos.
 
-— Certo. Mas não temos como garantir que a informação chegará a tempo.
+— Está bem. Só não sabemos quanto isso vai demorar.
 
 Buni olhou pra mim.
 

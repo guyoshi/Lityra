@@ -432,17 +432,11 @@ Tzough me olhou por um instante e começou a sorrir. Foi até o armário junto �
 
 Estendeu o copo com a mão aberta por baixo, como se estivesse me oferecendo uma joia. Peguei e virei de uma vez. O velho ficou olhando pro copo vazio. Depois pra garrafa, que ainda segurava na outra mão. Puta merda, aquilo era bom. Tinha valido a pena sair de Dekraaz só por aquele gole.
 
-— E como vai a Lebargan depois do ataque?
-
-Parei de olhar pra garrafa. Ataque?
-
-— Ah! Essa cara! — Tzough se inclinou na cadeira, satisfeito. — Lembro-me muito bem de tê-la na mira. Uma barreira de proteção, só isso? Podia tê-la abordado com a maior facilidade. Não teria sido muito divertido, confesso. Como sobreviveram tanto tempo?
-
-Então tinha sido ele. O filho da puta tinha atingido a Lebargan e deixado a Nastácia em coma. Pelo jeito, nem sabia que tinha acertado a capitã.
+— Nunca entendi o fascínio de vocês pela Lebargan. A nave fica escondida enquanto seus homens se aventuram em meu território. O que há de tão especial nela?
 
 — Você não conhece as armas da Lebargan.
 
-— E vocês conhecem as minhas? A sua nave ficou parada no tempo. Meus homens trabalham a cada volta, a cada hora, a cada ecton. O que faço em voltas, vocês levam momentos para fazer. É por isso que a Fera cresce. Agora, diga-me: por que serve à Lebargan?
+— E vocês conhecem as minhas? Meus homens trabalham a cada volta, a cada hora, a cada ecton. O que faço em voltas, vocês levam momentos para fazer. É por isso que a Fera cresce. Agora, diga-me: por que serve à Lebargan?
 
 — Não sirvo mais. Sou livre.
 
@@ -480,7 +474,7 @@ Tzough ficou quieto por um tempo. Aí começou a rir.
 
 Fui até a mesa dos mapas.
 
-— A Lebargan é enorme. Por isso você conseguiu encontrar ela. Mas o teu ataque não fez estrago nenhum na estrutura da nave. Ela se esconde porque as pessoas têm medo do que não conhecem. Já vi aquela porra destruir estações espaciais inteiras com um disparo. Já vi planetas serem consumidos por ela. Você gosta de troféus, não gosta?
+— A Lebargan é enorme, mas boa sorte pra encontrar aquela porra sem alguém que conheça as rotas dela. Ela se esconde porque as pessoas têm medo do que não conhecem. Já vi aquela porra destruir estações espaciais inteiras com um disparo. Já vi planetas serem consumidos por ela. Você gosta de troféus, não gosta?
 
 Tzough se levantou e veio pro outro lado da mesa.
 

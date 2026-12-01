@@ -18,7 +18,7 @@ Virei a cabeça. Ela tava com a mão apoiada no encosto da cadeira do piloto e o
 
 Achei que a desgraçada estivesse tentando fazer uma piada. Esperei que Kurt começasse a rir. O sujeito largou o controle que segurava.
 
-— Luna, avisei pra não mandar a rota da cápsula pra ninguém. Que merda foi essa que tu fez?
+— Luna, eu pedi pra não mandar a rota pra ninguém. Que merda você fez?
 
 Ela olhou pra ele.
 
@@ -38,7 +38,7 @@ Luna respirou fundo.
 
 O sujeito ficou olhando pra ela. Hardman parou junto à passagem.
 
-— Poderia explicar o que está acontecendo?
+— O que está acontecendo?
 
 Luna olhou para os dois cartazes que haviam aparecido na tela.
 
@@ -46,7 +46,7 @@ Luna olhou para os dois cartazes que haviam aparecido na tela.
 
 Dei uma risada. Queria muito que alguém naquela nave me explicasse por que a mulher tava falando do Mestre Estelar.
 
-— Quanto te ofereceram, Luna?
+— Quanto, Luna?
 
 Ela desviou o olhar.
 
@@ -56,11 +56,11 @@ Hardman aproximou-se da tela de comunicação. Havia duas imagens dos cartazes q
 
 Kurt virou o painel na direção de Luna.
 
-— Essa mensagem aqui... Tu mandou isso enquanto a gente tava conferindo os trajes? Lias tava do meu lado, Luna. Trabalhou na nossa nave, quase morreu junto contigo!
+— Foi enquanto a gente tava conferindo os trajes? O Lias tava do meu lado, Luna!
 
 — Kurt, ninguém precisa se meter. Eles vão deixar a Supernova partir.
 
-— E como é que vou pilotar essa porra de nave depois de deixar os caras levarem ele?
+— Não vou deixar levarem ele, Luna.
 
 Nixara se afastou dos controles. Grall olhou pro Kurt, depois pra Luna.
 
@@ -70,7 +70,7 @@ Nixara se afastou dos controles. Grall olhou pro Kurt, depois pra Luna.
 
 Tessel colocou o painel que carregava sobre uma bancada. O feniciniano parecia tão desconfortável quanto o Hardman.
 
-— Nós assinamos aquele acordo em Velas — disse Tessel. — O projetista, os registros, a divisão...
+— E o acordo que a gente assinou em Velas, Luna?
 
 Luna olhou para o feniciniano.
 
@@ -92,7 +92,7 @@ Fui atrás das armas que Grall guardava no compartimento de carga. O sujeito me 
 
 — Badrock, se quiser me acertar, acerta. Mas não abre esse negócio.
 
-— Sai da frente, Grall. Não tô atrás de ti.
+— Sai da frente, Grall. Não tô atrás de você.
 
 — Tem gente minha nesta nave.
 
@@ -118,23 +118,23 @@ Grall se afastou o suficiente pra nos deixar conversar, mas não tirou os olhos 
 
 — E da máquina, né? Que bela maneira de não ter que dividir o que a gente encontrou.
 
-— Não conseguiria fazer a expedição sozinha. Tu sabe o que custou chegar até aqui.
+— Não dava pra fazer a expedição sozinha. Você sabe quanto a gente gastou.
 
 — EU TAVA LÁ, LUNA! Tava lá quando a gente precisou entrar naquela porra de cápsula, quando o bicho quase te esmagou...
 
-— Eu sei, querido. Tava contigo.
+Luna baixou a cabeça.
 
 Não sabia se tava mais puto com a mulher ou comigo. Tinha passado a viagem inteira dizendo ao Hardman que precisávamos tomar cuidado com as pessoas que encontrávamos. E a única pessoa que tinha me feito esquecer disso tava bem na minha frente.
 
-— Quando tu começou a falar com esses caras? Foi em Velas? Antes de me chamar pra sair?
+— Começou quando? Em Velas? Antes de me chamar pra sair?
 
 Ela demorou a responder.
 
 — Vi os cartazes antes de te encontrar. O resto... fui acertando durante a viagem.
 
-— Que maravilha. Arranjou um idiota pra fazer o mergulho e ainda vai receber pela porra do idiota.
+— Porra, Luna. Precisava mesmo ter me levado pra aquela praia?
 
-— Badrock, eu não precisava ficar contigo pra fazer aquele negócio. Quis ficar.
+— Aquilo não fazia parte do negócio, Jasmey. Eu quis ir com você.
 
 Puta merda. Preferia que a mulher tivesse dito que tudo fora parte do acordo.
 
@@ -176,11 +176,11 @@ Hardman segurou o pulso de Kurt.
 
 — Lias, eu juro que não...
 
-— Kurt, por favor. Se você fizer alguma coisa agora, eles terão um motivo para atirar em todos nós.
+— Kurt, por favor. Vão atirar em todo mundo se você fizer isso.
 
 Kurt olhou pro engenheiro. Queria terminar de dizer alguma coisa, mas Hardman soltou-lhe a mão e se aproximou de mim.
 
-— Jasmey, não temos acesso à Prosépina sem atravessar aquela passagem. E não conseguiríamos manobrar antes que disparassem.
+— Jasmey, não dá para chegar à Prosépina. Mesmo que conseguíssemos, eles atirariam antes de sairmos.
 
 Pensei em agarrar o sujeito do queixo e jogá-lo contra os guardas. Kurt tava a poucos passos de mim. Quando olhei pra porta, lembrei da Amanda me ajudando a subir naquela porra de plataforma, pouco antes de o androide levá-la. Não queria assistir o Kurt fazendo a mesma coisa.
 
@@ -192,7 +192,7 @@ Revistaram nossas roupas, recolheram os comunicadores e a bolsa de Hardman. O ho
 
 Hardman aproximou-se.
 
-— É uma prótese antiga que foi reparada com componentes inadequados. Pode examinar a superfície, mas sugiro que não a desmonte sem uma bancada de manutenção.
+— É uma prótese antiga, reparada com peças de outra máquina. Se precisar desmontá-la, vai ter que arranjar uma bancada de manutenção.
 
 O homem apertou a proteção, tentou dobrar o cotovelo e me fez sentir uma dor do caralho. Depois passou um aparelho de inspeção por cima da cobertura. O indicador acusou metal em toda a extensão da prótese. Hardman mostrou as peças metálicas expostas junto ao cotovelo. O caçador afastou a proteção o suficiente pra olhar a parte danificada, praguejou quando a articulação não respondeu e deixou a cobertura no lugar.
 
@@ -216,11 +216,11 @@ Ela abaixou o aparelho.
 
 O sujeito olhou pra ela. Depois de tudo que a mulher tinha feito, ainda parecia esperar que mudasse de ideia.
 
-O sujeito virou-se pro Hardman.
+Kurt virou-se pro Hardman.
 
-— Eu vou encontrar um jeito de tirar você dessa merda.
+— Lias, eu não sabia. Vou achar um jeito de tirar vocês dessa merda.
 
-O engenheiro ficou olhando pra ele. Tentou erguer as mãos, mas a contenção não permitia que o abraçasse. Kurt o abraçou mesmo assim.
+O engenheiro abriu a boca, mas não respondeu. Kurt estendeu a mão. Hardman olhou pros dedos do sujeito e acabou encostando os seus neles, até o guarda puxá-lo pelo braço.
 
 O homem do queixo de metal fez sinal aos guardas.
 
@@ -254,11 +254,11 @@ Sentei no banco da cela.
 
 O engenheiro tirou os óculos. Começou a limpá-los na parte menos suja da camisa, até perceber que tinha deixado uma mancha numa das lentes.
 
-— Eu gostaria muito de acreditar que não sabia, Jasmey.
+— Queria acreditar nisso.
 
 Peguei o pano que ainda tava no bolso e estendi pro sujeito. Hardman não pegou.
 
-— Antes de descermos, pediu que eu não me arriscasse por causa do instrumento. Fiquei pensando no que poderia fazer quando voltássemos... — Ele interrompeu a frase e colocou os óculos. — Não sei o que foi combinado naquela nave sem nossa presença.
+— Antes de descermos, ele me pediu que voltasse mesmo sem o instrumento. Eu tinha pensado em convidá-lo para viajar na Prosépina depois de Valon... — Ele colocou os óculos. — Agora nem sei com quem estava conversando.
 
 — Somos todos piratas, lembra? Não confiamos uns nos outros.
 
@@ -280,7 +280,7 @@ Ele olhou pra prótese.
 
 Mostrei a proteção da articulação. O engenheiro examinou-a, preocupado com o estado em que o caçador tinha deixado o braço. Pedi que afastasse apenas a cobertura flexível que envolvia a parte superior.
 
-— Que está tentando fazer?
+— O que está fazendo?
 
 Retirei um pequeno volume que havia prendido entre a cobertura e o revestimento externo da prótese. Tinha recolhido os anéis e envolvido a peça numa tira de material de proteção que sobrara do mergulho. O engenheiro segurou a cobertura acolchoada enquanto puxava o volume com a mão esquerda.
 
@@ -298,13 +298,13 @@ Hardman olhou na direção da grade. Pegou o instrumento e o examinou debaixo da
 
 — Já sabia que ela pretendia nos entregar?
 
-— Porra, Hardman, se soubesse, tu acha que ainda estaria aqui? Só queria ficar com o aparelho na Prosépina. Se a Luna resolvesse ir embora com a Supernova, a gente tinha como continuar procurando a Amanda.
+— Porra, Hardman, se eu soubesse, ainda tava aqui? Queria levar o aparelho pra Prosépina. Se a Luna fosse embora, a gente ainda podia procurar a Amanda.
 
 O engenheiro devolveu a peça. Reconheci aquela cara. Era a mesma que tinha feito quando viu a mensagem do Buni no posto.
 
-— Havíamos concordado em decidir juntos o que fazer com isto, Jasmey.
+— Tínhamos um acordo, Jasmey. Você também escondeu isso dela.
 
-— Sei. Também queria ter conversado com ela antes de o filho da puta do queixo entrar na nave.
+Não respondi. O sujeito tinha razão. Tive vontade de dizer que pelo menos não tinha vendido ninguém.
 
 Hardman fechou os olhos por um instante.
 
@@ -312,17 +312,7 @@ Hardman fechou os olhos por um instante.
 
 Consegui prender o Astrolábio novamente. Tinha sido uma puta sorte aquele caçador não arrancar a cobertura inteira. O pulso esquerdo ainda ardia, e a mão de metal demorava a fechar. Hardman ajustou a proteção de maneira que a peça não encostasse na articulação.
 
-Hardman se levantou e examinou a grade. Perguntou se eu havia reparado no tipo de trava que Rask utilizou. Não tinha reparado. O engenheiro começou a observar o painel externo sem tocar em nada.
-
-— Se descobrirmos como sair desta cela, não gostaria que a primeira coisa que fizesse fosse destruir o sistema de propulsão.
-
-— Porra, Hardman, na última vez foi a cápsula que parou de funcionar sozinha.
-
-O engenheiro olhou pro meu braço.
-
-— Na última vez, sim.
-
-Voltou a examinar o painel. Fiquei tentando lembrar quantos outros propulsores já havia estragado desde que conheci o sujeito.
+Hardman se levantou e examinou a grade. Perguntou se eu tinha reparado no tipo de trava que Rask utilizou. Não tinha. Fui olhar o painel com ele.
 
 A nave já havia deixado a atmosfera quando ouvimos os primeiros gritos vindos da cabine.
 
@@ -356,7 +346,7 @@ A transmissão terminou. Um conjunto de dados apareceu junto à imagem. Rask ped
 
 Hardman segurou a grade.
 
-— Jasmey, são os registros do cronógrafo! O aparelho que entregamos ao O’reilly em Doldon!
+— Jasmey, é o cronógrafo que demos ao O’reilly! Veja as posições.
 
 O piloto exibiu os dados que acompanhavam a mensagem. Havia posições registradas em momentos diferentes e uma indicação de rumo. Rask chamou o responsável pela outra embarcação.
 

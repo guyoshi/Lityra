@@ -28,13 +28,13 @@ O’reilly entrou na cabine com o painel que continha as informações do sobrev
 
 — Não fala da Fera pra ele — disse Kord. — O cara acabou de sair daquela merda.
 
-— Irmão, daqui a pouco ele vai sentir a nave mudar de curso. Eu explico pra ele, não se preocupa.
+— Ele vai perceber que a gente tá fugindo, irmão. Deixa que eu falo com ele.
 
 A Fera continuava se aproximando. A ampliação do visor permitia distinguir as estruturas dos conveses e as velas que se estendiam dos mastros. As torres pareciam pequenas construções sobre o casco até que uma das subnaves passou junto a elas e me deu uma ideia do tamanho daquela porcaria.
 
 Na última vez que vi aquela embarcação por fora, acabara de escapar dela. A Princesa era uma nave muito melhor que a que tínhamos naquela ocasião, mas ainda seria uma estupidez enfrentar o Tzough. Hardman verificou a rota de saída.
 
-— Não podemos iniciar a dobra nesta região. Há detritos demais e as naves deles estão interferindo na nossa trajetória.
+— Não dá para iniciar a dobra aqui. Tem detritos demais, e as naves estão interferindo na trajetória.
 
 — Dá pra chegar até a rota comercial?
 
@@ -124,7 +124,7 @@ Tzough ergueu o copo.
 
 — Encontrei aquela maravilha de vocês por acaso, meu caro. A barreira cedeu antes que pudessem reagir. Até hoje me pergunto por que não voltaram para retribuir a gentileza.
 
-Olhei pra Amanda. Ela tinha parado de mexer no painel. Quando atacaram a Lebargan, nenhum de nós tinha visto quem disparara. Só soubemos dos estragos e de que Nastácia não acordava mais. E aquele velho tava brindando à merda que tinha feito.
+Olhei pra Amanda. Ela tinha parado de mexer no painel. Lembrei da capitã desacordada e da porra de nave que o Jelles herdou. E aquele velho tava brindando.
 
 — Então foi você.
 
@@ -162,11 +162,11 @@ Amanda interrompeu a transmissão.
 
 Amanda deixou a transmissão encerrada. Hardman apontou uma região do mapa.
 
-— O planeta com anéis. Se contornarmos o setor externo, podemos usar as leituras dos detritos para dificultar a aproximação das naves menores. Depois disso, alcançamos uma trajetória de saída.
+— Vê os anéis? Se contornar por fora, dá pra usar os detritos pra dificultar a aproximação das naves menores. Depois a gente sai pelo outro lado.
 
 Hardman destacou a posição da Fera, exatamente no caminho mais curto que eu tinha em mente.
 
-— Precisamos de distância para escapar antes que consigam nos imobilizar, Jasmey. Não adianta tentar a rota direta.
+— Precisamos ganhar distância, Jasmey. Se for direto, eles nos cercam.
 
 Girei a Princesa. Uma das naves de Tzough mudou de posição imediatamente.
 
@@ -188,7 +188,7 @@ O escudo absorveu parte do impacto. Os instrumentos acusaram uma oscilação na 
 
 — Lembro disso toda vez que você fala. O problema é fazer a curva com aqueles desgraçados atrás de mim e a Prosépina pendurada na bunda.
 
-— Pois não podemos nos dar ao luxo de perder a Prosépina.
+— E não podemos perder a Prosépina.
 
 Outro disparo atingiu o escudo.
 
@@ -204,9 +204,7 @@ O segundo passou mais perto. O piloto inimigo recuou e consegui mudar de trajet�
 
 — Temos mais duas à frente.
 
-— Estão tentando nos cercar — disse Hardman.
-
-— Eu sei o que estão tentando fazer!
+Hardman ampliou a leitura da nave que vinha pela popa.
 
 Puxei a Princesa pra baixo em relação ao plano dos anéis. As outras naves acompanharam a mudança, mas precisaram corrigir a formação.
 
@@ -214,11 +212,9 @@ O planeta começou a ocupar uma parte cada vez maior do visor. Tinha faixas amar
 
 De longe, pareciam uma superfície sobre a qual dava pra caminhar. De perto, dava pra distinguir os pedaços de gelo e pedra em órbita. Algumas regiões tinham partículas pequenas, outras, fragmentos capazes de arrebentar a Princesa.
 
-— Não entre na faixa mais densa — disse Hardman.
+— Jasmey, a proteção do módulo traseiro ainda não se recuperou do primeiro impacto. Se entrar na faixa mais densa, a Prosépina vai receber boa parte deles.
 
-— Tô vendo os fragmentos, Hardman. Já pilotei no meio de coisa pior.
-
-— Também já vi o estado em que você devolve as naves depois dessas viagens.
+Inclinei a Princesa pra deixar o módulo longe da região de maior concentração de fragmentos.
 
 Amanda ampliou o radar e indicou uma região menos carregada perto da borda dos anéis.
 
@@ -228,17 +224,11 @@ Ajustei a rota. O planeta se estendia pra esquerda, e a luz da estrela atingia o
 
 Genrir continuava atirando. O’reilly, ao lado dele, transmitia as posições que Amanda indicava.
 
-— O da esquerda tá mudando de direção — disse O’reilly.
+— O da esquerda tá mudando de direção. O outro também — avisou O’reilly.
 
-— Eu vi!
+Genrir acompanhou o segundo alvo com a mira. O’reilly afastou a mão do painel quando o sujeito começou a girar o canhão.
 
-— O outro também.
-
-— Quer assumir os controles também?
-
-— Tô tentando evitar que sobre alguma coisa pra você desviar, irmão.
-
-— Dá um desconto, O’reilly — falei. — O Genrir já tem que fazer o trabalho de dois olhos com um só.
+— Cuidado com o lado cego do Genrir, O’reilly.
 
 Ouvi O’reilly soltar uma risada.
 
@@ -282,7 +272,7 @@ O terceiro pirata apareceu por baixo da faixa de gelo. Tive de corrigir a inclin
 
 Uma nova pancada fez o grandalhão gritar. Hardman conferiu a integridade dos escudos.
 
-— A proteção frontal ainda está funcionando. Temos de sair antes que a energia acumulada pelos impactos ultrapasse nossa capacidade de dissipação.
+— O escudo frontal ainda aguenta. Mas não por muito tempo, se continuar recebendo impactos assim.
 
 — Tô tentando.
 
@@ -292,17 +282,9 @@ As naves de Tzough ficaram espalhadas em torno de nós.
 
 Achei que tínhamos conseguido até Amanda apontar pra leitura maior no mapa. A Fera Sideral tava contornando o anel por fora.
 
-— Como é que aquele troço anda tão depressa?
-
-Hardman calculou uma nova rota.
-
-— Ela não está tentando seguir cada uma de nossas manobras. Está antecipando o ponto em que precisaremos sair.
-
-Olhei pro mapa.
+Hardman destacou a trajetória da Fera. O desgraçado tava cortando caminho por fora do anel pra nos pegar quando saíssemos.
 
 — Filho da puta.
-
-— Ele sabe que nossa nave não pode atravessar o restante dos anéis sem sofrer danos.
 
 A Princesa recebeu outra transmissão. Tzough apareceu novamente.
 
@@ -318,21 +300,15 @@ Amanda desligou o áudio de saída.
 
 — Temos uma abertura mais adiante.
 
-— Onde?
-
 Ela projetou a trajetória.
 
-— Se mudarmos de plano agora, antes de chegar à região que ele tá bloqueando, podemos nos afastar pelo lado oposto.
+— Vira antes que ele feche a passagem. A gente sai pelo outro lado.
 
 Hardman verificou o espaço disponível.
 
-— Há uma rota de fuga. Mas não poderemos acelerar muito até nos afastarmos dos fragmentos.
+— Dá para sair por ali. Só não acelere antes de passarmos pelos fragmentos.
 
-— E as naves menores?
-
-— Continuarão atrás de nós.
-
-Olhei pra posição da Fera. Tzough esperava que eu seguisse a curva em direção à região mais limpa. Era o que qualquer pessoa que quisesse continuar com a nave inteira faria.
+As naves menores ainda poderiam nos acompanhar. Olhei pra posição da Fera. Tzough esperava que eu seguisse a curva em direção à região mais limpa. Era o que qualquer pessoa que quisesse continuar com a nave inteira faria.
 
 — Certo. Vamos sair pelo lado oposto.
 
@@ -404,7 +380,7 @@ Olhei pra Amanda. Ela abriu o painel de identificação da Princesa. O código c
 
 — Tem certeza?
 
-— Sim. Recebemos um pedido de socorro, recuperamos um sobrevivente e fomos perseguidos por piratas. Podemos explicar nossa presença.
+— Sim. Resgatamos um homem e fugimos dos piratas. Podemos explicar isso.
 
 Amanda iniciou a transmissão.
 
@@ -440,7 +416,7 @@ Eu continuei olhando pro visor. A embarcação da Sombra se aproximava. Uma segu
 
 — E se resolverem apreender a carga? E se quiserem ficar com a Princesa?
 
-— Podemos apresentar o contrato do Mestre, Jasmey. Não sabemos se pretendem apreender alguma coisa.
+— Temos o contrato do Mestre, Jasmey. Ainda nem sabemos se vão apreender a carga.
 
 — A Prosépina não tem registro civil — disse Amanda. — Vão querer saber de onde tiramos.
 
@@ -470,11 +446,9 @@ Afastei a mão dela do meu braço.
 
 — Se a gente ficar aqui, esses caras vão descobrir tudo que tem nos nossos compartimentos. Não atravessamos aquela merda de estrela pra entregar a fortuna pra um sujeito de uniforme.
 
-— Não atravessamos a estrela — corrigiu Hardman. — E não sabemos se pretendem apreender alguma coisa.
+— Não atravessamos a estrela — corrigiu Hardman. — Pare de presumir que vão confiscar tudo.
 
-— Badrock — chamou O’reilly. — Para a nave.
-
-Olhei pra ele.
+— Badrock — chamou O’reilly, sem tirar os olhos do aviso de inspeção. — Para a nave.
 
 — Relaxa. Vou tirar a gente daqui.
 
@@ -590,7 +564,7 @@ A Princesa sofreu outro pulso. As luzes da cabine oscilaram. Perdi a resposta do
 
 O engenheiro abriu o painel de diagnóstico.
 
-— O campo deles está interferindo nos nossos sistemas. Reduza a potência, ou podemos comprometer os motores.
+— O campo deles está interferindo nos sistemas. Reduza a potência, Jasmey. Vai danificar os motores.
 
 — Nem pensar.
 

@@ -194,7 +194,11 @@ Peron me encarou.
 
 Não sabia bem o que dizer. Eu tinha ouvido aquelas histórias desde pequeno.
 
-— Pelas histórias que o senhor conta, até parece que era melhor mesmo. Mas, Sr. Peron, olha o que a gente tem aqui. Tá faltando o quê?
+— Pelas histórias que o senhor conta, até parece que era melhor mesmo. Mas o senhor conheceu a Belin. A Nastácia precisou matar a própria mãe pra tomar o comando. Não podia ser lá grande coisa naquela época.
+
+— Com a Belin, rapaz, ninguém tinha escolha. Estou falando de antes dela.
+
+— Mas olha o que a gente tem aqui, Sr. Peron. Tá faltando o quê?
 
 — Você é um bom homem, Jasmey. Sempre foi respeitoso comigo e aprendeu a se virar melhor que muito Dale por aí. Mas você e muitos outros acham que tão lutando pela liberdade. E eu acho que vocês tão perdidos.
 

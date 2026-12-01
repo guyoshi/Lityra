@@ -8,7 +8,7 @@ A projeção da Lebargan ocupava a parte central do salão. As seções que aind
 
 — Quatro? Devia ter ido tomar banho no teu. No meu foram seis. — O companheiro ergueu a garrafa para o holograma. — Viva a capitã!
 
-Taryn afastou-se para permitir que os dois enxergassem melhor. Ela se lembrava do esforço que fizera para arrastá-lo até um lugar seguro. Não lhe faltavam motivos para comemorar a volta de alguém que finalmente mandara consertar os alojamentos.
+Taryn afastou-se para permitir que os dois enxergassem melhor. O homem da tala assobiou, e ela reconheceu o mesmo assobio que ele costumava dar quando os emissores finalmente funcionavam.
 
 A imagem da capitã apareceu acima da nave. Vestia branco e mantinha os cabelos compridos, negros e brancos, afastados do lado queimado do rosto. O olho direito permanecia imóvel, enquanto o esquerdo percorria os indicadores que alguém projetava diante dela.
 
@@ -42,13 +42,17 @@ Os outros aprendizes riram. Dock apressou o passo. Elenko acompanhou o grupo com
 
 Taryn abriu a garrafa. Na primeira noite fora da ala, também deixara a luz do quarto acesa. Passara parte da volta andando pelos corredores só porque agora podia.
 
-— A gente teve sorte, né? Sempre achei que sim. Mas e os outros, Elenko? Os que não saíram de lá? Eram igual à gente. Por que tiveram que morrer pra gente poder dormir num quarto?
+— Você lembra daquele garoto que dormia do teu lado na ala? O que roubava a nossa comida?
 
-Elenko engoliu o que tinha na boca e olhou para a mesa ao lado.
+Elenko sorriu com a boca cheia.
 
-— Poxa, Taryn. A gente veio comer. Por que você tá falando dessas coisas agora?
+— Eu roubava a dele também.
 
-Elenko olhou para os aprendizes.
+— Nem chegou a ver os dormitórios daqui de cima, né?
+
+O sorriso de Elenko desapareceu. Ele olhou para a mesa ao lado.
+
+— Poxa, Taryn. A gente veio comer.
 
 — Nem todo mundo serve pra ser Dale, Taryn. Você sabe disso.
 
@@ -80,7 +84,7 @@ Alguém havia respondido com uma imagem de um bebê chorando.
 
 Ela terminou de beber.
 
-— Talvez seja justamente agora que a gente precise.
+— E os garotos da ala, Elenko? Isso também acabou?
 
 Do outro lado do salão, uma nova leva de Dales começou a cantar. Era uma das canções que ouviam ainda pequenos, quando os instrutores contavam as conquistas dos antigos capitães. Elenko acompanhou o refrão com os dedos sobre a mesa.
 
@@ -88,9 +92,9 @@ Taryn se levantou.
 
 — Se quiser conversar mais tarde, vou estar no setor de exercícios.
 
-— Sobre o Badrock?
+— Você vai treinar?
 
-— Sobre a gente.
+— Vou. Aparece lá.
 
 Ele ficou olhando para ela até que se afastasse.
 
@@ -130,31 +134,27 @@ Kole pegou uma chave de ajuste e voltou para baixo do motor.
 
 — Vai me dizer que se arrepende?
 
-O ruído da ferramenta cessou. Taryn não precisou explicar a pergunta. Kole havia liberado uma das saídas durante a fuga de Jasmey e dos companheiros. Não fizera aquilo por dinheiro e nem sabia se Badrock conseguiria alcançar a doca.
+O ruído da ferramenta cessou.
 
-— Se eu soubesse o que ia acontecer depois, talvez não tivesse aberto — respondeu ele.
+— Se eu soubesse o que ia acontecer depois, talvez nem tivesse aberto aquela saída.
 
-— E ia deixar os caras morrerem lá?
+— Ia deixar os caras morrerem lá?
 
-Ele demorou um pouco.
-
-— Não sei, Taryn. Eu tava trabalhando, tinha gente nossa presa lá. Não tive tempo de pensar no resto.
+— Tinha gente nossa presa naquela passagem, Taryn. Abri por causa deles. Nem sabia se o Badrock ia conseguir chegar à doca. Não tive tempo de pensar no resto.
 
 Taryn se sentou no chão.
 
-— O Badrock passou a vida fazendo o que mandavam. Você lembra dele. Se alguém falasse mal da Lebargan na frente daquele idiota, arranjaria uma briga.
+— O Badrock fazia tudo que mandavam, Kole. Vai dizer que não lembra? Era só falar mal da Lebargan que o idiota arranjava briga.
 
-— Ainda arranjaria uma briga se falassem mal do chapéu dele.
+— Ainda arranja se falar mal daquele chapéu.
 
 Ela sorriu.
 
-— Pois é. E o que fez ele mudar de ideia?
-
 Kole saiu novamente debaixo da nave. Tinha uma mancha de graxa no nariz.
 
-— O Jelles tentou matar ele.
+— O Jelles tentou matar o cara. Até eu mudava de ideia.
 
-— O Jelles mandou a gente matar um monte de gente. Nunca deixamos de obedecer por isso.
+— E quando era a gente que matava? — perguntou ela.
 
 — Você quer que eu faça o quê? Vá lá na frente do salão e pergunte pra todo mundo se já matou uma criança?
 
@@ -196,7 +196,7 @@ Mavren fechou a porta ao entrar.
 
 — Tem alguma sugestão? — perguntou Elara.
 
-— O meu quarto. Desde que me deixem dormir e não apareçam lá.
+— No meu quarto. Só não vão aparecer lá, que eu quero dormir.
 
 Kole empurrou um pão na direção do veterano.
 
@@ -212,31 +212,31 @@ Taryn tinha atravessado o salão inteiro e mal encontrara alguém que não estiv
 
 Kole olhou para Elara. Nenhum dos dois respondeu. Mavren arrancou um pedaço do pão.
 
-— Ainda bem. Porque com quatro pessoas nem chegaríamos lá. Nem com quarenta, provavelmente.
+— Ainda bem. Com quatro a gente nem chega perto da ponte. Acho que nem com quarenta.
 
 Taryn aproximou a cadeira da mesa.
 
-— Então vamos começar pelo que quatro conseguem fazer.
+— Elara, conseguiu falar com mais alguém da origem oeste?
 
 Elara abriu um registro no visor.
 
 — Temos gente na doca, na manutenção dos campos e nas comunicações. Não são muitos. E metade dos que disseram que viriam desistiu quando soube que a capitã tinha começado a rever os registros.
 
-— E os avisos que vocês queriam mandar pra fora? — perguntou Mavren.
+Kole projetou uma tabela com os horários em que as subnaves entravam no alcance dos relés externos. Elara indicou a próxima transmissão.
 
-Kole projetou uma tabela com horários e códigos de transmissão.
+— E se a gente aproveitar essa aqui pra procurar a Amanda?
 
-— Dá pra mandar pacotes de dados pelos equipamentos das subnaves quando fazem contato com relés externos. É pouca coisa. Não dá pra conversar, mas dá pra enviar uma posição ou um aviso.
+— Só cabe um pacote pequeno. Uma posição, um aviso. Nada de ficar conversando com ela.
 
-Mavren parou de mastigar quando viu a coluna destinada à posição da nave.
+Mavren parou de mastigar.
 
-— Kole, se eu pegar esse negócio do lado de fora, vou saber onde estamos?
+— Posição de quem, Kole? Da nossa nave?
 
-— Só se conseguir ler os pacotes. Nem mandamos nada ainda, Mavren.
+— Nem mandei nada ainda. E pra ler o pacote o sujeito precisa saber o que tá procurando.
 
-— A ideia era encontrar a Amanda ou o Badrock — explicou Elara. — Mas não sabemos nem se continuam vivos.
+— Se a Amanda ou o Badrock ainda estiverem vivos, né? — disse Elara.
 
-— Pois tratem de descobrir com quem estão falando antes de entregar a posição de todos nós. Tem gente aqui dentro que não faz ideia do que vocês estão fazendo.
+— Vê lá pra quem vocês vão mandar isso. Tem gente aqui que nem sabe dessas reuniões. Não mete todo mundo nessa merda.
 
 Mavren passou a mão pela barba.
 
@@ -244,13 +244,13 @@ Mavren passou a mão pela barba.
 
 Taryn partiu um pão ao meio.
 
-— Ninguém aqui tá esperando o Jasmey voltar com uma frota.
+— Até lá, a gente conversa com o pessoal daqui.
 
-Elara olhou para ela.
+— Queria ver a cara da capitã se o Badrock voltasse com uma frota — disse Elara.
 
-— Não seria ruim.
+Taryn deixou o pão sobre a mesa.
 
-— Seria ótimo. Mas e se não voltar? E se tiver morrido naquela estrela? A gente vai fingir que tudo tá certo porque o sujeito que resolveu enfrentar o Jelles não tá mais aqui?
+— Tomara que esteja vivo. Mas não dá pra ficar esperando por ele.
 
 Kole fechou o visor.
 
@@ -298,7 +298,7 @@ Taryn olhou o horário no bracelete.
 
 Ela tomou o caminho da origem oeste. Passou por uma equipe que transportava placas de revestimento e por dois Dales disputando quem conseguiria erguer mais peso sem auxílio gravitacional. Perto de uma escada, um instrutor repreendia aprendizes por terem deixado as espadas no chão.
 
-Tudo parecia mais organizado do que antes da destruição de Belzetar. Até a sinalização dos corredores havia sido restaurada. A Lebargan estava se recuperando com uma velocidade que Taryn não imaginara possível.
+Até a sinalização dos corredores havia sido restaurada. Taryn passou por uma seta recém-pintada que indicava o caminho de volta ao refeitório.
 
 Pensou em voltar para o refeitório. Podia continuar treinando, aceitar missões, beber com Elenko e esperar que a capitã fosse melhor do que Jelles, como quase todos estavam fazendo. Mas os rostos dos companheiros que não tinham saído da ala vieram à sua memória e ela continuou andando.
 
@@ -340,7 +340,7 @@ Elenko franziu a testa ao olhar para ela.
 
 — Você podia ter ficado quieto!
 
-— E esperar até que vocês destruíssem o que sobrou da nave?
+— Pra quê? Pra vocês acabarem com o resto da nave?
 
 Vek devolveu o bracelete a ele.
 
@@ -410,15 +410,15 @@ A capitã passou o olhar para Mavren.
 
 Mavren baixou os olhos. Nastácia abriu o registro seguinte.
 
-— Gostaria de compreender uma coisa. Jelles perdeu Belzetar, danificou a Lebargan e colocou a tripulação em risco. Vocês acreditam que desejo repetir o trabalho dele?
+— Jelles perdeu Belzetar. Por que continuam organizando esses encontros depois da morte dele?
 
 Taryn olhou para Kole. Ninguém respondeu.
 
-— Não, capitã. A gente não tá falando só do Jelles. — Taryn olhou para os outros antes de continuar. — É de como vivemos aqui. Do que a gente faz quando mandam. De tudo que aprendemos antes mesmo de conseguir sair da ala.
+— Não era só por causa do Jelles, capitã. Tem coisa aqui que a gente faz desde pequeno e nunca pôde nem perguntar por quê.
 
-— Você lamenta ter se tornado uma Dale?
+— Na ala?
 
-— Lamento ter acreditado que não existia outra coisa.
+Taryn assentiu.
 
 O Major soltou uma gargalhada. Nastácia não olhou para ele.
 
@@ -434,7 +434,7 @@ Nastácia recostou-se na cadeira.
 
 — Você o conhecia bem?
 
-— O suficiente pra saber que ele não queria morrer em Dekraaz, capitã.
+— Não muito, capitã. Mas sei que ele não queria morrer em Dekraaz.
 
 — E a quantos Dales ele consultou antes de destruir minha torre?
 
@@ -448,13 +448,7 @@ Taryn abriu a boca, mas não encontrou resposta.
 
 A capitã levantou-se. Taryn acompanhou seus passos até a projeção da nave. Nastácia ampliou uma seção do casco. Uma fileira de compartimentos ainda aparecia em vermelho.
 
-— Há Dales trabalhando nessas passagens desde que despertei. Alguns perderam os companheiros. Outros, partes do corpo. Não me pediram liberdade. Pediram que eu consertasse a nave.
-
-Taryn apertou os dedos.
-
-— Porque é a única coisa que conhecem.
-
-— E é uma excelente coisa para conhecer.
+— Os homens que trabalham nessas passagens ainda estão retirando os destroços de Belzetar. Preciso deles em seus postos, não discutindo se devem obedecer às ordens.
 
 Nastácia desativou a projeção.
 
@@ -470,13 +464,9 @@ A capitã parou.
 
 Nastácia fitou o bracelete de Taryn.
 
-— O que é seu?
+— Nem mesmo o uniforme que está vestindo lhe pertence.
 
-Taryn ergueu o pulso preso.
-
-— A minha vida.
-
-Por um instante, só se ouviu o funcionamento dos equipamentos do salão.
+— Então eu deixo o uniforme também.
 
 — Magistrate.
 
@@ -496,7 +486,7 @@ Ela assentiu.
 
 — Antes, quero que diga diante dos seus companheiros que os trouxe a esta situação.
 
-— Eles pensam por conta própria.
+— Eles sabem pensar sozinhos.
 
 — Foi você quem organizou os encontros e convidou os outros.
 
@@ -504,7 +494,7 @@ Ela assentiu.
 
 — E continuará fazendo isso se eu permitir que volte aos dormitórios.
 
-— Continuarei.
+— Vou.
 
 Nastácia aproximou-se sem pressa. Taryn percebeu que a mulher era pouco mais alta que ela. Alguns dentes apareciam no canto queimado da boca, mesmo quando a mantinha fechada.
 

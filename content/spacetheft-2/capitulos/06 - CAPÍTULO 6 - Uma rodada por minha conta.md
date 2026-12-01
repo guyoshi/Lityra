@@ -2,7 +2,7 @@
 
 Hardman olhou pro painel que eu segurava.
 
-— Jasmey, se pretende comprar alguma coisa, já lhe digo que não temos duzentos e oitenta mil créditos.
+— Se quer comprar alguma coisa, Jasmey, não temos nem perto disso.
 
 Virei o painel na direção dele.
 
@@ -20,7 +20,7 @@ Tirou o painel da minha mão.
 
 — Puta que pariu, Hardman! Parece que tá tentando cagar!
 
-Kord pegou o aparelho e mostrou a fotografia ao O’reilly. Os dois riram. Hardman recuperou o painel.
+Kord espiou a fotografia por cima do ombro de Genrir. Hardman tomou o painel da mão dele.
 
 — Posso saber de onde tiraram isso?
 
@@ -44,7 +44,7 @@ No meu, nem se deram ao trabalho de colocar aquilo.
 
 — Isso é um absurdo. Com tudo que fiz na Aurora, devia valer pelo menos o dobro.
 
-— O que me incomoda é haver um anúncio, Jasmey, não o valor que ofereceram por você.
+— Temos uma recompensa pela cabeça, Jasmey. Esqueça o valor.
 
 Genrir começou a procurar o próprio anúncio.
 
@@ -52,9 +52,7 @@ Genrir começou a procurar o próprio anúncio.
 
 O terminal mostrou as fotografias de Amanda, Kord e O’reilly. Depois Buni, que tinha sido fotografado com um pão na mão.
 
-— Essa foto ficou boa — disse Buni.
-
-— Ficou mesmo, irmão — respondeu O’reilly.
+— Essa foto ficou boa — disse Buni, inclinando-se pra ler o valor.
 
 Quando apareceu Vivian, Kord parou de rir.
 
@@ -62,7 +60,7 @@ Quando apareceu Vivian, Kord parou de rir.
 
 Ela examinou a imagem e fez alguns sinais. Hardman traduziu:
 
-— Diz que escolheram uma fotografia na qual ela estava de olhos fechados.
+— Disse que escolheram logo a foto em que estava de olhos fechados.
 
 Genrir enfim encontrou a própria recompensa e ficou olhando pro valor.
 
@@ -76,7 +74,7 @@ Ele virou a cabeça na minha direção.
 
 Kord soltou uma risada. Hardman pediu que o Genrir se afastasse da tela, conferiu mais uma vez quem oferecia as recompensas e desligou o terminal.
 
-— Não precisamos ajudar essas pessoas a comparar as fotografias com os nossos rostos. Vamos sair daqui.
+— Vamos sair daqui antes que alguém reconheça vocês.
 
 Olhei em volta. Havia gente parada diante dos outros anúncios, veículos de carga circulando pelo salão e comerciantes esperando que as portas de embarque se abrissem. Um sujeito de pescoço comprido olhou pro terminal apagado e depois pra gente. Ajeitei o chapéu.
 
@@ -96,11 +94,11 @@ Genrir parou diante de uma vitrine cheia de armas.
 
 Hardman mostrou o painel de despesas.
 
-— O combustível, as taxas de atracação e os reparos no acoplamento consumiram boa parte de nossas reservas. Ainda temos créditos, mas não devemos fazer compras desnecessárias.
+— Já gastamos boa parte das reservas com combustível, atracação e reparos. Não comprem nada de que não precisem.
 
 — Mas dá pra gente comer alguma coisa com esses créditos, né?
 
-— Alimentação está entre as despesas necessárias, Buni. Podemos procurar um restaurante.
+— Claro, Buni. Podemos procurar um restaurante.
 
 O grandalhão sorriu. Amanda aproximou-se de O’reilly.
 
@@ -114,21 +112,17 @@ O grandalhão sorriu. Amanda aproximou-se de O’reilly.
 
 Ela assentiu.
 
-Passamos por uma tela que transmitia notícias locais. Uma mulher de pele acinzentada falava sobre o desaparecimento de trabalhadores de uma estação comercial. A imagem mostrava o rosto de algumas pessoas e uma advertência para que não aceitassem propostas de transporte de intermediários sem registro. O’reilly reduziu o passo.
+Passamos por uma tela que transmitia notícias locais. Uma mulher de pele acinzentada falava sobre o desaparecimento de trabalhadores de uma estação comercial. A imagem mostrava o rosto de algumas pessoas e uma advertência para que não aceitassem propostas de transporte de intermediários sem registro. O’reilly parou pra ler o nome da estação. Kord cuspiu pro lado.
 
-— Outra dessas, Buni. Olha aí. Prometem trabalho, põem o pessoal dentro de uma nave e vendem pra piratas. Já vi muita notícia assim.
+— Cambada de filhos da puta. Devia botar esses intermediários nas próprias minas.
 
-Kord fez um muxoxo.
+Buni aproximou o rosto da fotografia de um dos desaparecidos.
 
-— Deviam pegar esses desgraçados e pôr pra trabalhar nas próprias minas.
+— O’reilly, tem algum lugar onde avisam quando encontram o pessoal?
 
-Buni ficou olhando a fotografia de um dos desaparecidos.
+O barbudo apontou pro contato que aparecia junto às fotografias. Buni anotou o endereço.
 
-— Eles encontram as pessoas?
-
-— Às vezes, meu amigo — respondeu O’reilly.
-
-Buni ainda olhava pra tela quando os outros voltaram a andar.
+Buni ficou pra trás até O’reilly chamá-lo.
 
 Encontramos um restaurante num dos níveis inferiores de uma torre comercial. Tinha uma varanda fechada com vista pra avenida e algumas mesas instaladas junto às janelas. A música vinha de um conjunto de caixas suspensas sobre o balcão. Havia poucas pessoas no salão e nenhuma tela transmitindo nossas fotografias. Hardman aprovou o lugar e nos sentamos. O’reilly examinou o cardápio e descobriu um prato que podia ser dividido por várias pessoas. Buni pediu outro. Kord pediu duas garrafas de necroriano. Amanda escolheu uma bebida de cor amarela, e Vivian apontou pra uma travessa de frutas que o atendente carregava.
 
@@ -136,7 +130,7 @@ Encontramos um restaurante num dos níveis inferiores de uma torre comercial. Ti
 
 Hardman abaixou o cardápio.
 
-— Jasmey, além de não termos dinheiro para o melhor rum da casa, não quero rum.
+— Não quero rum, Jasmey. E veja quanto custa antes de pedir.
 
 — Água pra ele, então. O melhor rum pode ficar comigo.
 
@@ -144,29 +138,15 @@ O atendente registrou o pedido. Genrir olhou pela janela e apontou pra um veícu
 
 — Olha ali, Badrock. Com um daqueles eu dava duas voltas na tua frente.
 
-— Tu mal conseguiu me acompanhar com o carro que eu comprei.
+— E desde quando piscina faz parte da porra de uma pista? — continuou Genrir, antes que eu pudesse responder.
 
-— E desde quando piscina faz parte da porra de uma pista?
-
-— Tentei uma manobra que você não teria coragem de fazer, Genrir.
-
-— Porra, Badrock. Você errou a curva.
-
-Amanda tomou um gole da bebida.
-
-— Errou duas, na verdade.
-
-Kord começou a rir.
-
-— Que bom que tão se divertindo — falei.
+— Tu não ia ter coragem de fazer aquela curva.
 
 Buni pegou um pedaço de pão da cesta.
 
-— Eu não queria ir de novo naquele carro.
+— O Genrir chegou primeiro, Jasmey. Eu tava lá.
 
-— Você não foi convidado.
-
-— Ainda bem.
+Amanda engasgou com a bebida. Preferi mudar de assunto.
 
 Vivian empurrou a travessa de frutas na direção dele. Buni aceitou uma e ofereceu outra a Genrir. O sujeito apertou o negócio redondo entre os dedos e, assim que deu uma mordida, o líquido espirrou na camisa. Vivian cobriu a boca com a mão. Genrir olhou pra Vivian, que já tava rindo.
 
@@ -276,11 +256,7 @@ Ela assentiu e apontou pro braço do careca. Um pedaço da manga tinha sido quei
 
 Uma das garrafas caiu perto de um equipamento de aquecimento danificado e vi uma chama subir junto à prateleira.
 
-— Hardman! Tá pegando fogo!
-
-— Eu percebi!
-
-Ele apertou um dos botões do painel de serviço. A saída dos funcionários abriu, e um alarme começou a tocar.
+Hardman protegeu o rosto do calor e apertou um dos botões do painel de serviço. A saída dos funcionários abriu, e um alarme começou a tocar.
 
 O atendente puxou uma alavanca. Uma espuma azul caiu do teto sobre a área do balcão. Buni estendeu a mão pro Hardman.
 
@@ -292,19 +268,7 @@ O último caçador ainda na entrada apontou a arma pra mim. Joguei a cadeira na 
 
 — AGORA GANHEI!
 
-O homem caiu.
-
-— Corre, Genrir!
-
-Peguei a garrafa de rum que ainda estava sobre uma das mesas. Hardman apareceu na saída.
-
-— Deixe isso!
-
-— Ainda não paguei!
-
-— É precisamente esse o problema!
-
-Corri.
+O homem caiu. Peguei a garrafa de rum que ainda estava sobre uma das mesas e corri atrás do Genrir. Hardman me viu com a garrafa e fez uma cara que me deu vontade de rir.
 
 O proprietário nos alcançou no corredor de serviço. Trazia o atendente atrás dele e uma expressão que me lembrou a do dono do hotel.
 
@@ -330,15 +294,9 @@ Genrir abriu um sorriso.
 
 Fiquei olhando pra cara dele. Faltava um dos dentes da frente, na parte de cima.
 
-— Puta merda, Genrir. Ri de novo.
+— Puta merda, Genrir. Arrancaram teu dente!
 
-— Pra quê?
-
-— Quero ver uma coisa.
-
-Amanda olhou pra ele e começou a rir. Kord se aproximou.
-
-— Caralho, arrancaram teu dente!
+Amanda levou a mão à boca, e Kord se inclinou pra ver.
 
 Genrir passou a língua pelo buraco.
 
@@ -352,9 +310,9 @@ Genrir deu um passo na minha direção.
 
 Hardman pediu que Genrir abrisse a boca, examinou a gengiva e entregou uma gaze ao sujeito.
 
-— Precisará de atendimento quando voltarmos à nave.
+— Quando voltarmos, preciso examinar isso.
 
-Genrir apertou a gaze contra a gengiva. Amanda mandou que todos parassem de rir.
+Genrir apertou a gaze contra a gengiva. Amanda pediu que Genrir mantivesse a gaze no lugar.
 
 Hardman examinou a manga de Kord, verificou que não havia ferimento importante e apontou pro braço de Genrir.
 
@@ -364,9 +322,7 @@ Genrir olhou. Um pedaço de vidro havia cortado sua pele perto do cotovelo. O sa
 
 — Ah.
 
-— Como não percebeu? — perguntou Hardman.
-
-— Nem senti, baixinho.
+— Fique parado, por favor. — Hardman afastou a manga do ferimento.
 
 Buni entregou-lhe um pano. Vivian pegou o braço de Genrir e examinou o corte. Ele tentou afastá-lo.
 
@@ -402,7 +358,9 @@ Genrir deu de ombros. Hardman pediu que Buni lhe desse água. O grandalhão trou
 
 — O que foi aquilo?
 
-— Nada que quebre outra mesa — respondi.
+Kord se colocou entre ele e Vivian.
+
+— Ela tá cansada. Dá licença.
 
 O’reilly aproximou-se dele.
 
@@ -418,23 +376,19 @@ Hardman autorizou o pagamento depois que o proprietário confirmou o valor. Fiqu
 
 — Caralho. Tinha sido mais barato comer no hotel.
 
-— No hotel tínhamos dinheiro para pagar pelos seus caprichos, Jasmey. Aqui mal conseguimos pagar pelos danos que não foram inteiramente culpa nossa.
+— No hotel ainda tínhamos dinheiro, Jasmey. Agora mal pagamos os estragos.
 
 Olhei pra garrafa. O atendente arrancou-a da minha mão. Tive vontade de dizer que ainda não tinha tomado nem a metade daquela porra. Mas o Buni tava do outro lado, tentando ajudar Vivian a se levantar, e o proprietário já tava chamando o funcionário que cuidava das despesas.
 
-Voltamos ao porto por uma via diferente. Kord queria que Vivian descansasse na Prosépina. Ela recusou a primeira vez, mas acabou aceitando quando Hardman explicou que a recuperação consumia recursos do próprio organismo. Buni ofereceu-se pra acompanhá-la e preparar alguma coisa pra comer.
-
-— Sem feijão — disse Genrir.
-
-Buni não achou graça.
+Voltamos ao porto por uma via diferente. Kord queria que Vivian descansasse na Prosépina. Ela recusou a primeira vez, mas acabou aceitando quando Hardman explicou que a recuperação consumia recursos do próprio organismo. Buni ofereceu-se pra acompanhá-la e preparar alguma coisa pra comer. Pediu ao Kord que separasse água e alguma fruta dos suprimentos.
 
 O’reilly ficou com eles. Pretendia procurar informações sobre as recompensas através dos comerciantes do porto, sem utilizar os terminais públicos. Hardman me chamou pra conversar antes de sair.
 
-— Precisamos de uma maneira de financiar os reparos e a viagem.
+— Precisamos de dinheiro para os reparos e a viagem.
 
 — Arranjamos trabalho. Somos piratas, Hardman. Alguém sempre precisa de alguém pra roubar alguma coisa.
 
-— Jasmey, metade desta cidade aparentemente deseja entregar-nos ao Mestre Estelar.
+— Metade desta cidade quer nos entregar ao Mestre, Jasmey.
 
 — Então a outra metade pode contratar a gente.
 
@@ -444,7 +398,7 @@ Hardman virou o painel de despesas e mostrou a parte que tinha reservado pro com
 
 — Se encontrar alguma coisa, tem que ser grande, Hardman. Uma subnave não vai fazer merda nenhuma contra a Lebargan.
 
-— Infelizmente, não temos recursos para adquirir uma nave desse porte.
+— Não temos dinheiro para uma nave desse tamanho.
 
 Amanda olhou pra mim.
 
@@ -476,9 +430,11 @@ O’reilly também se aproximou.
 
 — Jasmey, a gente passou muitos momentos preso lá.
 
-— Eu sei. Por isso vocês conhecem a nave.
+— Vocês conhecem aquela nave melhor que ninguém.
 
-— E sabemos o que acontece com quem tenta tomar o lugar do Tzough — respondeu ele.
+O’reilly olhou pra entrada da doca.
+
+— É justamente por isso que eu não quero entrar lá de novo, irmão.
 
 Amanda observou os dois.
 
@@ -490,7 +446,7 @@ Kord apontou o dedo pra mim.
 
 Vivian tocou o braço dele. Fez alguns sinais. Kord olhou pra ela e baixou a mão. Hardman guardou o painel.
 
-— Posso procurar informações. Isso não significa que estou concordando com uma abordagem.
+— Posso procurar o projeto. Não disse que vou ajudar a tomar a nave.
 
 — Ótimo. Então começa a procurar alguém que venda as plantas daquela nave.
 
@@ -504,7 +460,7 @@ Genrir se aproximou de Amanda.
 
 — E nós?
 
-— Precisamos comprar suprimentos antes que fechem o acesso às docas.
+— Vamos comprar o que falta antes que fechem as docas.
 
 Acompanhei os dois por uma passagem que dava acesso a um mercado de peças e equipamentos. O lugar ficava num nível abaixo do porto principal, longe das avenidas mais movimentadas. Havia oficinas pequenas, depósitos, vendedores de peças usadas e veículos de serviço passando de um lado pro outro. Genrir parou diante de uma prateleira de munições.
 
@@ -588,7 +544,7 @@ Genrir passou por ele. Amanda entrou atrás. Olhei pra passagem. O homem de roup
 
 Amanda fechou a escotilha. Hardman foi até o painel de segurança.
 
-— Conseguiram identificar o agressor? — perguntou Hardman.
+— Viram quem era?
 
 — Não. O filho da puta passou direto por mim e pela Amanda pra pegar o Badrock — respondeu Genrir.
 
@@ -604,13 +560,7 @@ Amanda examinou o dano no meu braço.
 
 — Ele podia ter acabado com o Genrir quando o derrubou. Podia ter me atacado antes. Mas voltava sempre pra você.
 
-Genrir jogou-se numa cadeira.
-
-— Também não precisava falar desse jeito.
-
-Ela olhou pra ele.
-
-— Desculpa.
+Genrir jogou-se numa cadeira e passou a língua pelo buraco do dente. Pela primeira vez desde a briga do restaurante, não tinha nenhuma piada pra fazer.
 
 Hardman examinou a articulação da prótese e fez uma careta.
 

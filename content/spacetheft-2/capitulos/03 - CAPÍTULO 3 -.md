@@ -14,8 +14,6 @@ Kord largou a colher.
 
 O’reilly começou a rir. Até Vivian, que tinha acabado de entrar na sala, cobriu o nariz com a manga da roupa e apontou pro corredor.
 
-— É uma arma biológica — disse Amanda.
-
 Buni pegou a tigela e se levantou.
 
 — Eu posso comer no meu quarto.
@@ -24,15 +22,11 @@ Buni pegou a tigela e se levantou.
 
 Hardman ergueu a cabeça do painel que tinha colocado sobre a mesa.
 
-— O sistema de ventilação é o mesmo para todos os compartimentos desta seção.
+— A ventilação é a mesma aqui e lá, Jasmey.
 
-Genrir olhou pra ele.
+Buni voltou a se sentar, bem longe do Kord, e puxou a tigela pra perto.
 
-— Então constrói uma nave pro Buni.
-
-— Construímos uma cápsula de contenção para o tersário. Talvez ainda tenhamos alguma aplicação para esse projeto.
-
-O engenheiro voltou às contas. Buni olhou pra nós sem entender a risada e acabou sentando de novo, bem longe do Kord.
+— Da próxima vez vocês fazem a própria comida.
 
 Saímos do planeta na volta seguinte à visita do representante do Mestre. Tinha deixado os carros na concessionária, vendido um deles por menos da metade do que paguei e recebido uma promessa de venda dos outros dois. O vendedor ainda tentou me convencer a comprar um veículo próprio para passageiros com enjoo. Mandei entregar o catálogo ao Buni.
 
@@ -40,9 +34,7 @@ Agora estávamos a bordo da Princesa do Inverno, com a Prosépina acoplada ao se
 
 Kord limpou a boca e apontou pra projeção que o engenheiro examinava.
 
-— E aí, Hardman, quanto sobrou daquele gerbe? Porque se ainda tiver bastante, não sei por que o Badrock não paga logo o desgraçado.
-
-— Vendemos uma fração pequena. Praticamente toda a carga continua conosco. Eu também gostaria de saber a resposta à sua pergunta, Kord.
+— E aí, Hardman, já sabe onde a gente vai descarregar a parte do Mestre? — perguntou Kord. — Quero resolver essa merda antes que mandem outro sujeito atrás da gente.
 
 Pus os pés na cadeira vazia. Tava pensando na rota, porra. Não era só pegar a nave e sair voando em direção ao Mestre.
 
@@ -50,13 +42,13 @@ Amanda puxou a cadeira que eu tava usando de apoio. Meus pés caíram.
 
 — Sumatram — disse ela. — O’reilly encontrou um representante do Mestre por lá.
 
-— Encontrei dois, na verdade. Um deles aceita receber cargas no porto sem que a gente precise descarregar pessoalmente.
+— Dois, irmão. Um deles recebe a carga no porto, sem a gente ter que descarregar.
 
 — Tá vendo? Resolvido.
 
 Hardman me mostrou a rota.
 
-— Se não fizermos desvios, temos tempo suficiente para chegar. E antes que sugira outra vez aquela parada em Lalacosto...
+— Dá tempo de chegar se não fizermos desvios. E nem pense em Lalacosto, Jasmey.
 
 — Dizem que fazem umas lutas boas por lá, Hardman.
 
@@ -64,7 +56,7 @@ Genrir levantou o dedo.
 
 — Se for daquelas em que a gente pode apostar, eu vou contigo.
 
-— Senhores, estamos tentando chegar a Sumatram — disse Hardman. — Não tenho interesse algum em saber que espécie de luta promovem em Lalacosto.
+— Vamos a Sumatram, senhores. Não quero saber dessas lutas.
 
 O’reilly puxou a projeção pra perto.
 
@@ -72,15 +64,9 @@ O’reilly puxou a projeção pra perto.
 
 Ele tinha razão. Olhei pras linhas que atravessavam o mapa e reconheci parte do caminho. Geores, o eterno crepúsculo e aquele monte de gente tentando arrancar dinheiro de quem passava pela cidade. Talvez encontrasse um lugar decente pra beber enquanto descarregavam o gerbe.
 
-— Certo. Sumatram.
+— Certo. Sumatram. Guarda Lalacosto aí pra depois, Hardman.
 
-Hardman fechou o painel.
-
-— Excelente.
-
-— Mas quero ver as lutas de Lalacosto em outra oportunidade.
-
-— Naturalmente.
+Ele fechou o painel.
 
 Buni voltou a encher a tigela.
 
@@ -110,7 +96,7 @@ Kord soltou uma risada.
 
 Hardman juntou os recipientes da refeição.
 
-— Podemos estudar essa possibilidade depois de cumprir nossas obrigações. E seria prudente consultar a opinião de todos antes de comprometer o restante da fortuna.
+— Primeiro pagamos o Mestre. Depois, antes de gastar o resto, pergunte o que os outros querem fazer.
 
 — Quando encontrar uma nave, eu consulto.
 
@@ -152,7 +138,7 @@ Esperamos um pouco, mas o homem não respondeu.
 
 Hardman entrou na cabine quando o sinal se repetiu. Observou a gravação e conferiu os dados.
 
-— É uma gravação. Por enquanto, não temos um canal direto com a embarcação.
+— É uma gravação. Ainda não conseguimos falar com ele.
 
 — Hardman, calcula quanto a gente demora pra chegar naquele lugar.
 
@@ -172,7 +158,7 @@ Hardman abriu a Carta Estelar e consultou as informações do sistema. Não havi
 
 Ajustei a rota. Hardman me encarou.
 
-— Sem entrar na embarcação antes de analisarmos o casco e sem levar ninguém que precise de tratamento para uma seção que não possa ser isolada.
+— Primeiro verificamos o casco. E preparem uma cabine que possamos isolar para receber o ferido.
 
 — Tá bom.
 
@@ -346,47 +332,13 @@ Ele assentiu.
 
 — Meu cronógrafo.
 
-— Essa porcaria grava vídeo?
+— O comunicador da nave foi destruído. Tive que esperar o sinal de um relé. Achei que ninguém fosse receber.
 
-— E transmite.
+Hardman pediu que aproximasse o objeto da câmera, mas o homem gemeu quando Kord tentou acomodar a perna dele no traje.
 
-Hardman pediu uma imagem melhor. Aproximei o objeto da câmera do meu capacete.
+— Depois tu olha isso, Hardman. Kord, segura ele aqui.
 
-— É um modelo antigo — disse Hardman. — Tem receptor próprio. Consegue mostrar a lente?
-
-O homem abriu uma das abas do cronógrafo. Apareceu o rosto dele, o mesmo da gravação que recebemos.
-
-— O comunicador da nave foi destruído. Consegui mandar isto quando o cronógrafo entrou no alcance de um relé de navegação.
-
-Hardman examinou a projeção.
-
-— Também registrou a trajetória?
-
-— Desde que partimos do último porto.
-
-O sujeito deslizou os dedos sobre o mostrador. Um conjunto de linhas apareceu no visor, com horários associados aos pontos marcados. Havia uma posição destacada, a do naufrágio.
-
-— Meu pai usava pra navegar. Se perder o mapa, ainda tem o caminho por onde veio.
-
-— E se não houver um relé por perto? — perguntou Hardman.
-
-— Só quem estiver dentro do alcance recebe. Ele continua guardando a gravação até conseguir enviar.
-
-— Também tem um localizador — disse o homem. — Usava pra achar equipamentos que perdíamos durante as manutenções.
-
-Ele girou o anel menor. Apareceram alguns pontos no visor. Um deles se deslocou quando Genrir mudou de posição.
-
-— Esse aí sou eu? — perguntou Genrir.
-
-— Provavelmente. Não sabe o seu nome. Se eu procurar uma pessoa específica, preciso ter registrado o sinal dela antes. E depende da distância e do que tiver entre nós.
-
-O homem destacou outro ponto e apontou para a divisória. Kord abriu o pequeno armário ao lado da porta e tirou de lá uma unidade de respiração. O ponto se moveu junto com o equipamento.
-
-— É útil quando se perde alguma coisa atrás de um revestimento — comentou Hardman. — Mas não mostra por onde chegar até ela.
-
-Pelo jeito, Hardman queria examinar o aparelho inteiro. A porra daquele troço tinha sobrevivido melhor do que a nave.
-
-Kord ajudou o homem a fechar o traje.
+Terminamos de ajustar a roupa.
 
 — Quem atacou vocês?
 
@@ -398,7 +350,7 @@ O sujeito olhou pra ele.
 
 Ele ficou quieto.
 
-— Amigo — insistiu O’reilly. — Precisamos saber se os responsáveis ainda estão perto.
+— Amigo, só preciso saber se esses caras ainda tão por aqui.
 
 O homem abriu outro registro do cronógrafo. A gravação estava cheia de interferência. Uma voz dava ordens, alguém chorava e a imagem se movia depressa demais. Por um instante, enxerguei uma parte enorme de uma embarcação do lado de fora da janela, seguida de um holograma que se estendia sobre o casco.
 
@@ -424,7 +376,7 @@ Kord empurrou a unidade de respiração pra perto dele.
 
 O’reilly não discordou.
 
-— Jasmey, não vale a pena permanecer nessa região. Tragam o homem.
+— Tragam o homem, Jasmey. Vamos sair daqui.
 
 Fechamos o traje do sobrevivente e conectamos a unidade adicional. Genrir passou uma correia em volta do peito dele, para que pudéssemos ajudar a movê-lo sem pressionar a perna.
 
@@ -486,7 +438,7 @@ Vivian já tinha preparado um lugar para Sargas na enfermaria improvisada da Pri
 
 Hardman conferiu os sinais dele, ajudou a tratar o ferimento e deixou Vivian cuidar do restante. Ela examinou a perna do homem, fez alguns sinais pro engenheiro e esperou que ele confirmasse o que tinha entendido.
 
-— Ele vai precisar de repouso e atendimento apropriado. Não devemos mantê-lo aqui mais tempo do que o necessário.
+— Ele precisa descansar e receber atendimento. Vamos deixá-lo num posto assim que possível.
 
 Sargas assentiu.
 
@@ -502,11 +454,15 @@ O’reilly trouxe água.
 
 Sargas bebeu devagar. Depois tirou o cronógrafo do peito e abriu o registro. Pediu ao Hardman que copiasse as informações da viagem e as gravações do ataque.
 
-— Quero entregar isto a alguém que possa procurar os outros.
+— Quero que alguém use isso pra procurar os outros.
 
 — Vamos preservar tudo — respondeu o engenheiro.
 
-Ele copiou os arquivos e verificou se estavam legíveis. O homem observou o procedimento até o fim. Então estendeu o cronógrafo pra mim.
+Hardman abriu o mapa do cronógrafo. O percurso inteiro desde o último porto aparecia no mostrador, com a posição e o horário do ataque destacados. Enquanto copiava os registros, o engenheiro tentou enviar uma das gravações para o terminal da enfermaria. A transmissão ficou pendente.
+
+— Ele guarda a gravação até encontrar um receptor ao alcance — explicou Sargas. — Se estiver longe, precisa de um relé. Foi assim que consegui chamar vocês.
+
+Hardman aproximou o terminal do aparelho e concluiu a cópia. Sargas recolheu o cronógrafo e o estendeu pra mim.
 
 — Fica com ele.
 
@@ -520,7 +476,7 @@ Olhei pro sujeito.
 
 Ele insistiu.
 
-— Eu sei. Não quero voltar a navegar tão cedo. E meu pai provavelmente me daria um soco se soubesse que saí daquele lugar graças a isto e deixei o aparelho guardado numa gaveta.
+— Eu sei. Nem quero voltar a navegar tão cedo. Meu pai me dava um soco se soubesse que isso me tirou de lá e eu deixei o troço numa gaveta.
 
 Hardman olhou pra mim, mas eu tava de olho no cronógrafo. Era um troço bonito. Tinha uma tampa com riscos fundos, um desenho de estrela gravado no metal e os dois anéis que se ajustavam quando o homem alterava a posição do mapa.
 
@@ -535,6 +491,12 @@ Sargas riu baixinho.
 Entreguei o aparelho ao Hardman pra que conferisse a alimentação e fizesse uma segunda cópia das gravações.
 
 — Guarda aí, professor. Depois me ensina a mexer nessa coisa.
+
+Hardman girou um dos anéis, e alguns pontos apareceram no visor. Sargas indicou o mais próximo da cama. O engenheiro abriu a gaveta ao lado e encontrou uma unidade de respiração.
+
+— Meu pai usava isso pra encontrar equipamento perdido. — Sargas mostrou como registrar o sinal da unidade. — Se quiser procurar uma coisa específica, precisa cadastrar o sinal antes. Nem sempre funciona através de tudo.
+
+Hardman levou a unidade até o outro lado da divisória. O ponto acompanhou a unidade mesmo atrás da divisória. Não aparecia nenhum mapa dos corredores da Princesa.
 
 Genrir apareceu na entrada com o ombro ainda marcado pelo impacto da placa. Hardman indicou a cadeira vazia.
 

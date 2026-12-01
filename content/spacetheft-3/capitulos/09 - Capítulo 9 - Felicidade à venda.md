@@ -488,7 +488,7 @@ O’reilly começou a rir.
 
 O barbudo iniciou a solicitação. Hardman foi conversar com Seel, que havia voltado a examinar os arquivos disponíveis no próprio painel.
 
-Saí do quarto e encontrei Kord sentado perto dos berços. Buni tava deitado na cama, com Madame apoiada no ombro dele. Vivian acompanhava a música do careca, passando os dedos devagar pela mão de um dos pequenos.
+Saí do quarto e encontrei Kord sentado perto dos berços. Buni tava deitado na cama, com Madame apoiada no ombro dele. Vivian acompanhava a música do careca, passando os dedos devagar pela mão de um dos pequenos. Quando o menino adormeceu, ela tocou o joelho de Kord e fez um sinal. O careca parou de tocar e respondeu com as mãos. A ruiva sorriu, inclinou-se e beijou-o. O desgraçado quase deixou cair o instrumento quando tentou abraçá-la.
 
 Fiquei junto à porta.
 

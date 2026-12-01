@@ -6,7 +6,7 @@ Abri a porta do motorista.
 
 — Quer que eu dirija? Deixa eu experimentar essa belezinha.
 
-— Teus amigos me contaram da piscina, querido. Dá a volta.
+— Teus amigos me contaram da piscina. Dá a volta.
 
 Dei a volta e entrei pelo lado do passageiro.
 
@@ -16,43 +16,35 @@ Luna tava com os cabelos presos atrás da cabeça. Tinha deixado a jaqueta sobre
 
 — Suspensão pra quê, porra? A gente vai voar.
 
-— Senta aí que eu te ensino a andar de carro, querido.
+— Senta direito e coloca o cinto. Quero ver se tu aprende alguma coisa hoje.
 
-Coloquei o cinto.
-
-— Você vai me ensinar?
-
-Ela puxou o veículo pra cima. Os outros carros que circulavam pelo porto pareciam parados quando passamos por eles. Luna inclinou a frente do veículo, entrou numa das faixas de trânsito e aumentou a intensidade do som.
+Mal terminei de prender o cinto e ela puxou o veículo pra cima. Os outros carros que circulavam pelo porto pareciam parados quando passamos por eles. Luna inclinou a frente do veículo, entrou numa das faixas de trânsito e aumentou a intensidade do som.
 
 Gostei dela um pouco mais naquele instante. Tava tocando uma música com um grave bastante pesado. Por cima das batidas, uma voz repetia as mesmas palavras, cada vez mais distorcida. Uma sequência de luzes corria pelo painel, acompanhando o som.
 
 — Que música é essa? Gostei dessa porra.
 
-— Chama Vazia.
-
-Luna aumentou o volume. Tive a impressão de que, se pedisse pra ouvir de novo, ela ia aumentar mais ainda.
+— Vazia. — Luna aumentou o volume e bateu os dedos no controle, acompanhando o ritmo.
 
 Passamos por baixo de uma estrutura enorme, sustentada entre dois prédios. As lojas instaladas na parte de baixo projetavam seus nomes de cabeça pra baixo, de maneira que os ocupantes dos veículos que passavam por ali pudessem ler os anúncios através do teto.
 
 Tinha um sujeito anunciando passeios por um dos satélites de Velas. Mais adiante, uma mulher de três metros de altura fazia propaganda de roupas que mudavam de cor conforme a música. A mulher era uma projeção, mas havia uma dúzia de clientes dançando dentro da vitrine.
 
-— Bonito, né? — perguntou Luna.
+Uma das avenidas desaparecia entre as lojas, bem acima de nós. Apontei pra uma faixa de trânsito ainda mais alta.
 
-— É. Só queria entender por que construíram tanta coisa uma em cima da outra. Na Lebargan a gente pelo menos sabia de que lado ficava o chão.
+— Tem gente dirigindo lá em cima também?
 
-Ela apontou pro céu.
-
-— Lá embaixo não tem mais espaço. E o que você chama de céu tá virando rua.
+— Tem. Lá embaixo já não cabe mais nada, querido. Quando cheguei aqui, fiquei um tempão procurando a rua em que devia pousar.
 
 Luna deixou a faixa principal por uma passagem que atravessava o interior de uma torre. Havia veículos estacionados dos dois lados, com os campos desligados, e uma mulher de uniforme indicava os lugares vagos.
 
 Luna estacionou numa das vagas e me mostrou a mensagem que tinha recebido.
 
-— O sujeito não quis falar comigo no lugar em que tínhamos combinado. Disse que tinha gente fazendo perguntas no estabelecimento dele. Pediu que o encontrasse aqui.
+— O cara mudou o lugar. Tinha gente fazendo pergunta lá no estabelecimento dele e mandou a gente vir pra cá.
 
-— Tavam perguntando do projetista também?
+— Tavam atrás do projetista?
 
-— Ele só falou de cargas que saíram do porto. Não faço ideia de quem tá perguntando.
+— Perguntaram de cargas que saíram do porto. Foi só o que ele me contou.
 
 Tiramos os cintos. Luna pegou a jaqueta.
 
@@ -64,7 +56,7 @@ Tinha o cabelo grisalho cortado rente à cabeça, um bigode fino e uma barriga b
 
 — Trouxe companhia, Luna. Esse aqui também tá pagando?
 
-— Ele tá interessado na viagem. As fichas são comigo.
+— Ele veio comigo. Eu pago.
 
 Luna colocou algumas fichas sobre a mesa. Daven contou as fichas uma por uma.
 
@@ -74,45 +66,37 @@ Luna colocou algumas fichas sobre a mesa. Daven contou as fichas uma por uma.
 
 O sujeito guardou as fichas e olhou pra mim.
 
-— Já trabalhou em transporte?
+— Que tipo de transporte tu faz? — perguntou Daven, olhando pro meu braço.
 
-— Já fiz muita gente transportar coisas que não queria transportar.
+— O que pagar melhor.
 
-Luna me acertou com o joelho por baixo da mesa.
+Luna encostou o joelho no meu por baixo da mesa.
 
-— Ele pilota — disse ela.
+— Ele pilota. O negócio aqui é comigo, Daven.
 
 Daven colocou um painel entre nós. Havia uma imagem de uma nave comercial, bastante feia, com dois compartimentos cilíndricos presos ao casco.
 
 — Levei material dessa expedição até o último posto de abastecimento. Não fui a Valon. Eles descarregaram parte dos suprimentos e abasteceram a própria nave. O velho ficou lá dentro a maior parte do tempo.
 
-— Tinha o Astrolábio? — perguntou Luna.
+Luna indicou o compartimento da nave na imagem.
 
-— Vi o recipiente. O filho da puta nem deixou o pessoal da carga tocar nele. Mandou trazer tudo que precisava na porta do alojamento e foi ele mesmo buscar.
+— Mostra onde tava o Astrolábio.
 
-— E como sabe que o Astrolábio tava dentro?
+— O velho levou pro alojamento. Nem deixou o pessoal da carga tocar no recipiente. — Daven abriu a relação de equipamentos declarados no embarque. — Tá registrado aqui. Se sumisse alguma coisa, iam querer receber de mim.
 
-Daven deslizou o dedo pelo painel. Apareceu uma cópia da relação de equipamentos declarados no embarque.
+Luna estendeu o próprio aparelho pra receber o arquivo. Daven segurou o painel.
 
-— Porque meu nome tá nessa merda de papel. Se sumisse alguma coisa, iam querer receber de mim.
-
-Luna aproximou o rosto da tela.
-
-— Consegue me passar isso?
-
-— Consigo passar a parte em que não tem o meu nome.
+— Só te mando depois de tirar o meu nome dessa merda.
 
 Daven retirou um cartão do bolso. Antes de entregá-lo, olhou pro corredor.
 
 — Tem um velho militar que conhecia o projetista. O Vardek. Já ouvi os dois falando de inspeção de nave. Ele ficava enchendo o saco do pessoal do porto porque sabia mais sobre as embarcações do que os donos delas.
 
-— Onde tá esse velho? — perguntei.
+— Onde a gente encontra o Vardek? — perguntei.
 
-— Num entreposto fora de Velas. Tenho um contato que faz entrega pra ele. Não tenho certeza de que ainda esteja lá.
+Daven virou o cartão entre os dedos.
 
-— Você consegue falar com o contato?
-
-— Consigo encaminhar uma mensagem. Não vou sair procurando o Vardek pra vocês.
+— Tenho um contato que faz entrega num entreposto fora de Velas. Posso mandar uma mensagem, mas não sei se o velho ainda tá lá. Não vou sair procurando ele pra vocês.
 
 Luna aceitou o cartão.
 
@@ -122,13 +106,13 @@ Daven deu uma risadinha.
 
 — Cê acha que eu transportava isso todo turno? Aquela cápsula custava mais que minha nave. Tem um carregamento de material de exploração saindo de Velas no próximo turno. Vi a relação quando ofereceram o serviço de transporte. Mas não fui eu quem pegou o trabalho.
 
-— E pra qual nave entregaram o serviço?
+Daven abriu outro registro comercial. Uma transportadora de pesquisa chamada Larex levaria o equipamento até uma colônia de extração.
 
-— A Larex. Transportadora de pesquisa. O equipamento vai pra uma colônia de extração. Se a compradora aceitar vender, vocês podem tentar negociar com ela.
+— Se quiserem comprar, procurem quem encomendou a cápsula. Não tenho nada a ver com essa carga.
 
 Luna tirou mais duas fichas do bolso. Daven pegou a primeira e olhou pra segunda.
 
-— Só não me procurem se decidirem fazer outra coisa com essa informação.
+— Se forem fazer outra merda com isso, esqueçam meu nome.
 
 Guardou também a segunda ficha.
 
@@ -142,13 +126,11 @@ Comprei duas bebidas numa máquina perto da saída. Luna andava devagar pelo cor
 
 Ela ergueu a cabeça.
 
-— Você sempre fez negócio desse jeito?
+— Me paga a bebida antes de sair comprando uma expedição inteira.
 
-— Depende. Se for com mulher bonita, às vezes nem discuto o preço.
+Entreguei-lhe uma das garrafas.
 
-— É por isso que eu gosto de negociar com você.
-
-Entreguei-lhe uma das bebidas.
+— Pra você eu pago duas.
 
 Na plataforma de estacionamento, vi uma mulher tentando colocar uma caixa enorme no banco traseiro de um carro. O motorista estava do outro lado, pedindo que ela empurrasse com mais força. Enquanto Luna destrancava o veículo, a caixa escapou das mãos da mulher e se abriu.
 
@@ -164,23 +146,21 @@ O androide começou a andar na nossa direção. Luna viu o sujeito se aproximand
 
 — VAI!
 
-Luna acelerou. O androide continuou agarrado à porta por alguns metros. Tentei puxá-la, mas o desgraçado tinha muito mais força do que eu.
+Luna acelerou. O androide continuou agarrado à porta. Tentei puxá-la com o braço de metal, mas senti a articulação estalar e soltei.
 
-— Quem é esse? — gritou Luna.
+— É o sujeito que tentou me pegar no porto!
 
-— UM FILHO DA PUTA!
-
-Ela jogou o veículo de lado. A porta aberta atingiu uma das colunas da saída. Ouvi o estrondo e senti um pedaço do revestimento cair sobre minhas pernas. O androide soltou a porta. Luna saiu da plataforma com a lateral do carro completamente aberta.
+Luna jogou o veículo de lado. A porta aberta atingiu uma das colunas da saída, e as dobradiças cederam. Ouvi o estrondo e senti um pedaço do revestimento cair sobre minhas pernas. O androide ficou pra trás com a porta enquanto Luna saía da plataforma.
 
 Olhei pra trás. O sujeito ainda tava de pé.
 
 — Puta merda.
 
-— Quem é esse desgraçado, Jasmey? Um caçador?
+— Um caçador?
 
-— Não sei! O cara tentou me pegar perto do porto e não quis nem falar comigo!
+— Não sei! O cara nem fala!
 
-— E tu não podia ter me contado isso antes de a gente sair do porto?
+— Custava avisar antes de me meter nessa merda, Jasmey?
 
 Ela apontou pro cinto.
 
@@ -220,11 +200,7 @@ Luna fez uma curva apertada em torno de uma torre, mas o sujeito continuou atrá
 
 O carro preto se aproximou pela direita. Luna acelerou até que o veículo da frente praticamente preenchesse nosso campo de visão, então subiu por cima dele. O androide também subiu, mas teve que esperar a passagem de outro veículo.
 
-— Agora desce! — falei.
-
-— Eu sei!
-
-Ela desceu. Passamos por uma avenida onde as lojas projetavam figuras luminosas por cima do trânsito. A imagem de uma mulher gigantesca atravessou o capô. Por um instante só vi uma porrada de pernas cor-de-rosa. Luna riu.
+Vi a abertura por baixo da faixa de trânsito e apontei. Luna já tava descendo. Passamos por uma avenida onde as lojas projetavam figuras luminosas por cima do trânsito. A imagem de uma mulher gigantesca atravessou o capô. Por um instante só vi uma porrada de pernas cor-de-rosa. Luna riu.
 
 — Olha essa bunda!
 
@@ -242,9 +218,7 @@ Luna mudou de altura. O outro carro subiu junto e bateu na parte traseira do nos
 
 O veículo inclinou-se de lado.
 
-— Consegue manter o carro reto?
-
-— Se você parar de me fazer pergunta, consigo!
+Luna compensou a inclinação com o controle lateral, sem tirar os olhos do veículo preto.
 
 O androide aproximou-se outra vez. Luna tentou afastar a traseira, mas a resposta do campo demorou. O sujeito encostou na lateral esquerda, empurrando o veículo na direção de uma das estruturas da avenida.
 
@@ -252,15 +226,11 @@ Ela virou o controle e nosso carro subiu de repente. O outro ficou abaixo.
 
 Luna soltou o controle por um instante e apertou dois botões no painel. Vi os indicadores de campo se reorganizarem. O veículo voltou a responder, embora continuasse puxando um pouco pra direita.
 
-— Deixa eu dirigir, Luna!
+— Me passa os controles. Tu conhece o carro e sabe onde a gente tá. Fica de olho no filho da puta enquanto eu piloto.
 
-— Tá com inveja agora, querido?
+Luna olhou pro espelho.
 
-— Tô vendo que você tá ocupada. Se eu ficar nos controles, tu pode olhar pra trás e ver de onde vem aquela porra.
-
-Ela olhou pra mim.
-
-— Tá bem. Quando eu disser.
+— Na próxima plataforma. Não solta o cinto ainda.
 
 Luna desviou pra uma plataforma de manutenção que ficava atrás de uma torre. O veículo preto passou pela entrada e teve que dar a volta. Encostamos os apoios do carro no piso por alguns ectons.
 
@@ -288,7 +258,7 @@ Acelerei. O corredor tinha várias aberturas laterais. Os veículos comerciais s
 
 Ela olhou pros indicadores.
 
-— Se tu tivesse perguntado antes de arrebentarem o emissor, eu saberia te responder. Olha aquela luz ali atrás. Se apagar, baixa o carro.
+— Com o emissor fodido, não sei. Tá vendo aquela luz? Se apagar, baixa o carro.
 
 Ergui a frente e passei por cima de uma fila de veículos em direção às coberturas das torres. O vento ficou mais forte. Luna guardou a arma e começou a examinar os indicadores do campo.
 
@@ -314,19 +284,19 @@ Ela tentou se agarrar ao painel enquanto o androide estendia a outra mão na min
 
 Eu podia tirar o carro da frente dele. Bastava virar de lado e acelerar. Mas Luna tava com um dos braços pra fora e o cinto tinha ficado torcido sob seu corpo.
 
-Soltei o controle com a mão esquerda pra agarrar a parte de trás da jaqueta dela, e o carro se inclinou.
+Mantive o controle com a mão de metal e agarrei a parte de trás da jaqueta dela com a esquerda. O carro se inclinou quando a articulação da prótese cedeu um pouco.
 
 Luna conseguiu se apoiar no console e puxar a perna de volta. Segurei-a até ter certeza de que não ia cair quando soltasse a jaqueta. O androide ainda tava tão perto que vi a luz se refletir nas partes expostas do rosto dele.
 
-Ele olhou pra minha mão, que segurava a jaqueta, depois pro controle que eu tinha soltado. Estendeu o braço novamente. Luna me acertou no peito.
+Ele olhou pra minha mão, que segurava a jaqueta, depois pra prótese no controle. Estendeu o braço novamente. Luna me acertou no peito.
 
 — DIRIGE!
 
-Voltei a segurar o controle. Ela ergueu a pistola e atirou no revestimento que o sujeito segurava. A peça, já deformada, se soltou inteira. O carro preto afastou-se com o pedaço de metal preso à mão do androide. Puxei nosso veículo pra baixo.
+Firmei as duas mãos no controle. Ela ergueu a pistola e atirou no revestimento que o sujeito segurava. A peça, já deformada, se soltou inteira. O carro preto afastou-se com o pedaço de metal preso à mão do androide. Puxei nosso veículo pra baixo.
 
-— Se machucou, Luna?
+— Luna, teu braço!
 
-— Tô inteira, Jasmey. Olha pra frente, porra!
+— Tô inteira. Olha pra frente!
 
 Atravessamos uma passagem entre duas torres. Uma estrutura de manutenção ocupava metade da abertura. Passei pelo espaço que restava, raspando a parte inferior do carro.
 
@@ -338,9 +308,7 @@ Havia uma fileira de elevadores externos que transportavam cargas até os nívei
 
 — Tem uma passagem depois da terceira. Entra por baixo e sai do outro lado.
 
-— Cabe?
-
-— Se não tiver engordado desde ontem.
+— Se passar rente à terceira, cabe — acrescentou ela.
 
 Fiz o que ela disse. Descemos entre as estruturas, atravessamos a passagem e entramos num estacionamento coberto. Virei à esquerda, depois à direita. Luna indicou outra saída, que dava pra uma via bem menos movimentada.
 
@@ -394,13 +362,13 @@ Contei onde havíamos encontrado o sujeito, que estávamos inteiros e que ele n�
 
 Desliguei.
 
-Luna tava sentada sobre uma das bobinas, examinando um corte pequeno perto do punho. Tirei um pano limpo do bolso e entreguei pra ela.
+Luna tava sentada sobre uma das bobinas, examinando um corte pequeno perto do punho. Tirei um pano limpo do bolso.
 
 — Deixa eu fazer um curativo aí, Luna.
 
 — Me dá o pano, querido. Ainda tenho as duas mãos.
 
-Ela limpou a pele. Sentei ao lado dela.
+Entreguei o pano. Ela limpou a pele. Sentei ao lado dela.
 
 — E aí? Já posso dirigir teu carro sem ter que perguntar?
 
@@ -420,11 +388,11 @@ Peguei a mão dela.
 
 Ela olhou pra mão que eu segurava e sorriu.
 
-— Então, quanto vai me cobrar por ter perdido a porta do teu carro?
+— Então, quanto vai me cobrar pela porta do teu carro?
 
-— A porta é mais barata que a nave que eu roubei de você. Dá pra descontar, né?
+— Menos do que vale a nave que roubei de você. Pode ficar tranquilo.
 
-— Porra, Luna. Se a conta for essa, vou ter que acabar com mais uns vinte carros teus.
+— Porra, Luna. Ainda tenho crédito pra acabar com mais uns vinte carros teus.
 
 Ela riu. Ficamos sentados um pouco. Lá embaixo, as luzes dos veículos passavam entre as torres, em faixas tão próximas que mal dava pra distinguir uma da outra. A cidade ocupava as duas encostas de uma enorme depressão no terreno. Nos lugares onde não havia construções, a pedra tinha uma cor quase branca.
 
@@ -432,33 +400,27 @@ Uma faixa verde apareceu no céu, bem acima do planeta amarelado. Foi se abrindo
 
 — Dá pra ver isso todo turno? — perguntei.
 
-— Não. Depende da atividade da estrela. Vi uma quando cheguei em Velas, mas era bem menor.
+— Nem sempre. Depende da estrela. Vi uma bem menor quando cheguei aqui.
 
 Luna tirou um pequeno aparelho da jaqueta e ligou a música que ouvimos no carro. Dessa vez, o som tava baixo. Ela encostou a cabeça no meu ombro.
 
-— Me conta uma coisa, Badrock.
+— Depois de Geores, ouvi dizer que tu tinha encontrado a Aurora — disse Luna. — E agora encontro o sujeito com um cartaz de recompensa e sem dinheiro pra comprar uma porta.
 
-— Duas, se quiser.
+— Porra, Luna. Tinha tanto gerbe naquele planeta que nem dava pra carregar tudo. A maior parte do que tiramos de lá tá com a Sombra agora.
 
-— A Aurora existia mesmo? Ouvi cada história sobre o que vocês encontraram lá, Badrock.
+Ela ergueu a cabeça.
 
-— Existia. Vi tanta porra de gerbe que nem sabia onde botar. O Hardman ia calcular quanto tinha, mas a maior parte tá com a Sombra agora.
+— A Sombra? Que desperdício.
 
-Luna ergueu a cabeça.
+— Pois é. A gente arranja o Olho de Domongo, segue aquela porra até onde ninguém conseguia chegar e, no fim, os filhos da puta ficam com o gerbe.
 
-— Que desperdício, querido.
+— Olho de Domongo?
 
-— Como conseguiram achar um planeta que ninguém encontrava?
-
-— Com uma coisa que pegamos antes de chegar em Geores. O Olho de Domongo. Apontou pra onde tinha aquela quantidade de gerbe.
-
-— Um olho? Que negócio é esse, querido?
-
-— É uma puta história. — Olhei pro planeta acima das torres. — Não sobrou nada da Aurora, Luna. Quando conseguimos sair, aquela porra de estrela também não tava lá do mesmo jeito. O Hardman tem os registros. Nem ele sabe explicar direito.
+— Um troço que apontou pra onde tinha a maior quantidade de gerbe. — Olhei pro planeta acima das torres. — Nem sei como saímos vivos dali. Não sobrou nada da Aurora. Aquela porra de estrela também não tava lá do mesmo jeito quando fomos embora. O Hardman tem os registros. Nem ele sabe explicar direito.
 
 Ela passou o dedo pela borda do meu chapéu.
 
-— Você deve ter ficado assustado.
+— Deu medo, né?
 
 — Eu? — Dei uma risada. Ainda lembrava da sensação de tentar agarrar a mão que vinha me buscar antes de apagar. — Tá bom. Tava cagado de medo, Luna. Pra caralho.
 
@@ -466,7 +428,11 @@ Ela sorriu.
 
 — Eu teria ficado.
 
-Olhei pra Luna. Não sabia se ela tava falando sério. Imaginei a desgraçada lá dentro, reclamando que eu tinha deixado o motor morrer enquanto ela tentava arrancar a porra da nave do chão. Comecei a rir. Ela perguntou o que tinha achado engraçado, mas não consegui explicar sem ter que contar outra parte daquela história.
+Olhei pra Luna. Não sabia se ela tava falando sério. Imaginei a desgraçada lá dentro, reclamando que eu tinha deixado o motor morrer enquanto ela tentava arrancar a porra da nave do chão. Comecei a rir.
+
+— Que foi? — perguntou ela, já sorrindo.
+
+Balancei a cabeça. Teria que contar outra parte daquela história.
 
 Peguei-a pela cintura e puxei-a pra cima de mim. Beijei-a com vontade, e a desgraçada agarrou minha nuca e me beijou de volta com a mesma força. Quando nos afastamos, ela pegou o chapéu da minha cabeça e colocou na própria.
 
@@ -486,7 +452,7 @@ Corri atrás dela, que desviou por trás de uma das bobinas. Consegui agarrá-la
 
 — Insuportável.
 
-Ela me puxou pela gola. Prendi-a junto ao meu peito e correspondi ao beijo. A música continuava tocando sobre a bobina.
+Ela me puxou pela gola. Abracei-a pela cintura e correspondi ao beijo. A música continuava tocando sobre a bobina.
 
 Quando voltamos ao porto, Kurt e Nixara estavam esperando perto da plataforma. Hardman veio atrás deles, carregando uma bolsa de ferramentas. Luna estacionou com cuidado. Kurt examinou a lateral do veículo.
 
@@ -500,7 +466,7 @@ Nixara olhou pro espaço onde deveria estar a porta, depois pra Luna.
 
 Luna desceu do carro e fechou os olhos. Hardman se ajoelhou junto ao emissor traseiro e examinou o revestimento enquanto Kurt segurava uma das lanternas.
 
-— Não recomendo outro voo nessas condições. Precisará de assistência pra levá-lo à oficina.
+— Não voem mais com isto. Chamem alguém da oficina para buscar.
 
 Kurt olhou pra Luna.
 

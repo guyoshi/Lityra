@@ -8,7 +8,7 @@ O careca abriu a projeção do Cronógrafo. O movimento chamou a atenção da me
 
 — Mas olha aqui. É a mesma coisa que tava aparecendo lá fora.
 
-O engenheiro aproximou-se do careca, que diminuiu a iluminação do painel em vez de fechá-lo. Consegui ver a indicação da assinatura registrada em Silens. O Hardman ficou comparando as duas sequências enquanto eu procurava alguma coisa atrás da menina que pudesse estar emitindo aquela porra de sinal.
+O engenheiro aproximou-se do careca e pediu que diminuísse a iluminação do painel. Consegui ver a indicação da assinatura registrada em Silens. O Hardman ficou comparando as duas sequências enquanto eu procurava alguma coisa atrás da menina que pudesse estar emitindo aquela porra de sinal.
 
 — Tem algum aparelho ligado aí atrás, garota?
 
@@ -24,7 +24,7 @@ A menina olhou pro careca.
 
 — Vi... vi... an.
 
-A voz era baixinha. Ela repetiu a última sílaba até conseguir dizer o nome inteiro sem parar. Vivian assentiu e apontou pra ela.
+A voz era baixinha. Tinha um jeito bastante peculiar de pronunciar cada parte do nome. Vivian assentiu e apontou pra ela.
 
 — Silver.
 
@@ -100,13 +100,13 @@ A menina se afastou um pouquinho da abertura. Vivian fez outro sinal, pedindo ao
 
 — O nome e a transmissão coincidem, Jasmey.
 
-— Tá me dizendo que a tal Estrela Silver é essa garota?
+— Tá me dizendo que a porra da arma é essa garota?
 
 Silver olhou na minha direção.
 
 — Arma?
 
-— A gente tá procurando um negócio que tem o mesmo nome que tu.
+— Não, menina. A gente tá procurando um negócio que tem o mesmo nome que tu.
 
 — Só eu tenho esse nome aqui.
 
@@ -122,7 +122,7 @@ Seel pediu licença à Vivian e aproximou-se da menina. A ruiva olhou pra Silver
 
 — Você me permite examinar sua mão?
 
-Silver estendeu a dela imediatamente. Seel observou os dedos e aproximou a outra mão, sem apertá-la. A pequena luz que víamos antes tornou-se mais forte, e consegui enxergar umas linhas claras debaixo da pele da menina, na região do pulso. Kord virou o painel na direção de Hardman, mostrando que a indicação acompanhara o aumento de intensidade.
+Silver estendeu a dela imediatamente. Seel observou os dedos e aproximou a outra mão, sem apertá-la. A pequena luz que víamos antes tornou-se mais forte, e consegui enxergar umas linhas claras debaixo da pele da menina, na região do pulso.
 
 Ela retirou a mão.
 
@@ -216,7 +216,7 @@ Ela aproximou-se do pão. Buni estendeu-o, e a menina tocou a superfície com a 
 
 — Eu embrulhei. Mas você pode comer, não tá queimando.
 
-Silver olhou pra Vivian. A ruiva sorriu e indicou o pão, sem tentar levá-lo à boca da menina. A menina tirou um pedacinho do pão e levou-o à boca. Ficou algum tempo mastigando.
+Silver olhou pra Vivian. A ruiva fez sinal pra que ela experimentasse se quisesse. A menina tirou um pedacinho do pão e levou-o à boca. Ficou algum tempo mastigando.
 
 Buni se inclinou.
 
@@ -310,7 +310,7 @@ Vivian apontou pra bolsa médica. Tirou o aparelho que costumava utilizar pra ac
 
 Ela apontou novamente pra menina, depois pro aparelho. Hardman examinou a projeção.
 
-— Sim, eu também vejo. Mas não sei dizer do que são feitos esses componentes.
+— Sim, eu também vejo. Mas não sei dizer do que são feitos estes componentes.
 
 Silver aproximou o rosto da leitura.
 
@@ -348,7 +348,7 @@ O’reilly sentou-se perto do grandalhão.
 
 Olhei pras paredes. A menina tinha feito um negócio que parecia uma bolsa com as tiras de material que havíamos encontrado sobre o apoio. Havia pequenas peças dentro dela. Perguntei se tinha alguma nave por ali.
 
-— Tem uma — disse ela. — Mas não pode sair daqui.
+— Eu tinha uma — disse ela. — Mas não pode sair daqui.
 
 — Por quê?
 
@@ -364,7 +364,7 @@ Buni perguntou à menina se ela tinha mais comida. Silver apontou pra um recipie
 
 — Às vezes. Aprendi que posso esperar mais do que ele esperava.
 
-Buni olhou pra mim. Tinha um pedaço do pão na mão e colocou-o de volta no recipiente.
+O sujeito olhou pra mim. Tinha um pedaço do pão na mão e colocou-o de volta no recipiente.
 
 — Tem mais lá na nave, Silver.
 
@@ -400,7 +400,7 @@ Não respondi. O sujeito foi ajudar Buni a guardar as coisas.
 
 Hardman retornou pouco depois. Havia encontrado parte de uma embarcação alojada numa cavidade próxima ao abrigo. A estrutura tava comprometida, e faltavam unidades que provavelmente tinham sido retiradas pra alimentar os aparelhos que ainda funcionavam.
 
-— Não temos como tirar aquela nave daqui com os recursos que trouxemos — disse ele.
+— Não temos como tirá-la daqui com os recursos que trouxemos — disse ele.
 
 — E a menina?
 
@@ -452,7 +452,7 @@ Vivian virou-se pra mim com uma cara que eu conhecia bastante bem.
 
 Afastei-me e fui ajudar Genrir a conferir a saída. O caolho falou que a chuva continuava forte. Seel havia registrado o caminho e poderia nos guiar mesmo se as luzes que deixáramos junto à entrada não estivessem mais funcionando.
 
-Fiquei esperando a Vivian. A ruiva tinha aberto um compartimento da bolsa e retirado uma embalagem dobrável que estava vazia. Mostrou a Silver, apontou pros objetos da menina e depois pra entrada.
+Fiquei esperando a Vivian. A ruiva tinha aberto um compartimento da bolsa e retirado uma pequena embalagem vazia. Mostrou a Silver, apontou pros objetos da menina e depois pra entrada.
 
 Silver segurou a manta contra o corpo.
 
@@ -516,7 +516,7 @@ O engenheiro examinou o material.
 
 Silver balançou a cabeça.
 
-Vivian fez sinal de que ficaria perto dela durante o caminho. Hardman concordou em deixá-la utilizar a cobertura, mantendo o aparelho médico disponível e pedindo que avisasse se percebesse qualquer alteração. Buni se ofereceu pra carregar a embalagem. A menina entregou-a depois de Vivian indicar o grandalhão e fazer o sinal de guardar. Ele saiu com O’reilly pra verificar o acesso enquanto terminávamos de preparar a garota.
+Vivian fez sinal de que ficaria perto dela durante o caminho. Hardman concordou em deixá-la utilizar a cobertura, mantendo o aparelho médico disponível e pedindo que avisasse se percebesse qualquer alteração. Buni se ofereceu pra carregar a embalagem. A menina entregou-a depois de Vivian confirmar que o grandalhão iria guardá-la.
 
 Saímos juntos. Buni e O’reilly nos esperavam perto da passagem. Genrir entregou a lanterna ao grandalhão e ajudou Seel a sustentar a placa de metal enquanto atravessávamos a abertura.
 
@@ -560,7 +560,7 @@ Silver olhou pro Buni.
 
 Genrir começou a rir.
 
-O piloto abriu a escotilha externa assim que recebeu a confirmação de que estávamos junto à câmara. Ajudamos Silver a subir. Vivian entrou com ela e o grandalhão passou a embalagem pra dentro. Hardman pediu que aguardássemos até que a câmara terminasse o processo de equalização e a unidade de limpeza retirasse boa parte do material que trazíamos nos trajes.
+O piloto abriu a escotilha assim que recebeu a confirmação de que estávamos junto à câmara. Ajudamos Silver a subir. Vivian entrou com ela e o grandalhão passou a embalagem pra dentro. Hardman pediu que aguardássemos até que a câmara terminasse o processo de equalização e a unidade de limpeza retirasse boa parte do material que trazíamos nos trajes.
 
 Silver ficou olhando o indicador mudar de cor. Quando a porta interna abriu, acompanhou a Vivian sem que precisássemos chamá-la.
 
@@ -578,13 +578,13 @@ Fui até o comando e encontrei o piloto conferindo os propulsores. A proteção 
 
 Peguei o tricórnio no compartimento e coloquei-o sobre a cabeça. O piloto me mostrou a indicação de posição da Fera. Ainda não conseguíamos comunicação direta com a nave, mas a trajetória prevista permitia calcular onde encontrá-la após a subida.
 
-Genrir veio até o meu assento antes de se prender à própria cadeira.
+Genrir apareceu junto ao assento.
 
 — Achou a porra da arma, Badrock?
 
 Olhei pra trás. Silver tava passando os dedos pela correia do assento, e Vivian tinha se sentado do lado dela. Buni explicava alguma coisa a respeito da estufa. A garota ouvia o grandalhão com os olhos bem abertos.
 
-— Tu sabe muito bem o que eu tava procurando.
+— Não era bem o que eu tava procurando.
 
 — Quer que eu volte lá pra pegar outra?
 

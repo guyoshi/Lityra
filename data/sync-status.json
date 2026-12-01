@@ -1,7 +1,6 @@
 {
-  "lastPublishedAt": "2026-11-22T12:21:59Z",
-  "method": "direct-github-connector",
+  "lastPublishedAt": "2026-12-01T00:11:31Z",
+  "method": "github-actions",
   "sourceRepository": "guyoshi/dimensoesinfinitas",
-  "sourceCommit": "50b4a987baaee8711e7865d1b76e78257a094e1f",
-  "note": "Publicação autorizada de Herdeiros das Cinzas, capítulos 1–7, 10–11. Áudios preservados."
+  "sourceCommit": "0b5befecee07150c9512a2915e74017cb71d3134"
 }

@@ -198,9 +198,15 @@ Examinei a projeção da Fera. Era bonita pra caralho quando todas as luzes acen
 
 — Já falei. Ele quer que a gente faça justamente esse teste.
 
-— Pois faz assim que puder, Zekko. Depois acertamos o horário com os pilotos.
+— Então combina com os pilotos e faz o teste assim que der, Zekko.
 
-O homem disse que me mandaria a solicitação quando organizasse tudo. Aproveitei pra perguntar onde ficava o recinto do Obscuro. Pelo jeito que me olhou, acho que o sujeito preferia que eu fosse embora da nave.
+— Mando o pedido de autorização quando tiver o horário, capitão.
+
+Já ia dizer que sim quando lembrei do Kurt em Valon, esperando a plataforma confirmar o corredor de entrada sem precisar perguntar pra Luna que botão devia apertar. Eu tinha ficado puto naquela viagem porque a mulher conseguia pôr todo mundo pra trabalhar enquanto eu mal conseguia mandar alguém carregar uma caixa.
+
+— Pra esse teste não precisa me mandar pedido. Se o Hardman disser que tá seguro e os pilotos liberarem a doca, faz. Só me avisa se der alguma merda.
+
+Zekko olhou pro painel e chamou a mulher de volta pra discutir os horários. Aproveitei pra perguntar onde ficava o recinto do Obscuro. Pelo jeito que me olhou, acho que o sujeito preferia que eu fosse embora da nave.
 
 Subi alguns níveis e encontrei Buni no caminho. Carregava um recipiente cheio de pequenas embalagens, que apoiava sobre a barriga pra conseguir abrir as portas.
 
@@ -365,7 +371,7 @@ Kord olhou pra ela e deu uma gargalhada.
 
 — Vai tomar no cu, Vivian.
 
-Ela abriu um sorriso. Tava andando muito melhor desde que havíamos saído da região onde enfrentamos Tzough. Hardman continuava pedindo que evitasse esforços maiores. Kord tinha arranjado um jeito de trabalhar nos turnos que permitiam que passasse parte da volta com ela.
+Ela abriu um sorriso. Tava andando muito melhor desde que havíamos saído da região onde enfrentamos Tzough. Hardman continuava pedindo que evitasse esforços maiores. Kord tinha arranjado um quarto pros dois perto da instalação médica e trocado alguns turnos pra ficar mais tempo com ela. Quando cheguei lá pra entregar um recipiente de comida do Buni, Vivian apontou pra camisa que o careca tinha largado sobre a cama e fez um sinal. O desgraçado entendeu de primeira. Recolheu a camisa e me mandou embora antes que eu começasse a rir.
 
 Peguei a garrafa do Genrir e bebi um gole. Era uma das poucas garrafas de necroriano que tínhamos conseguido comprar no porto.
 

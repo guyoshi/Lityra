@@ -1,20 +1,16 @@
 O mar de Lylac era violeta. Eu achava que fosse alguma merda que tinham colocado na água até Hardman explicar que a cor vinha de organismos que viviam perto da superfície. Quanto mais perto das pedras, mais escura ficava a água. A areia era fina e quase branca. Quando o vento levantava os grãos, eles brilhavam um pouco sob a luz da estrela.
 
-— Se for entrar na água, evite engoli-la, Jasmey. Não faço ideia de quantas espécies de organismos vivem ali.
+— Não engula essa água, Jasmey. Nem sei o que vive nela.
 
 Eu tinha acabado de decidir que ia tomar banho de mar e o filho da puta já tava me dando instruções de sobrevivência.
 
-Olhei pro Buni. O grandalhão já tava com água até a cintura, segurando uma coisa que parecia uma planta.
+O Buni tava com água até a cintura, tentando soltar uma coisa que parecia uma planta de uma pedra branca.
 
-— BUNI!
+— HARDMAN! ISSO AQUI É UMA PLANTA?
 
-Ele se virou, erguendo a coisa acima da água.
+— Não sei, Buni. Melhor deixar onde estava.
 
-— Não come isso!
-
-— EU TAVA PROCURANDO UMA PEDRA!
-
-Hardman fechou os olhos. Aparentemente, não tinha sido o único a imaginar que o grandalhão ia comer aquilo.
+O grandalhão examinou a planta mais um pouco antes de devolvê-la à água.
 
 Luna tinha escolhido um lugar longe do porto, onde havia umas construções baixas erguidas entre as pedras. Os proprietários alugavam mesas e assentos, forneciam bebidas e deixavam que os visitantes utilizassem a praia. Uma estrada de carga passava atrás das construções. Foi por ela que o pessoal da Supernova de Antares mandou transportar os recipientes de combustível até as naves.
 
@@ -22,7 +18,7 @@ Não tínhamos dinheiro pra passar muito tempo ali, mas as duas embarcações pr
 
 — Porra, Hardman, se tá olhando pra mim desse jeito é porque descobriu alguma merda.
 
-— A proteção da articulação está se soltando. Deixe-me ver.
+— A proteção está se soltando. Deixe-me ver.
 
 Olhei pro braço. Tava mesmo. Nem na praia conseguia me livrar de oficina.
 
@@ -30,17 +26,13 @@ Hardman pegou uma ferramenta e apertou a peça. Kurt apareceu com duas bebidas e
 
 — O pessoal da doca disse que pode terminar o abastecimento no próximo turno.
 
-— Ótimo. Precisarei verificar a carga antes de partirmos.
+— Ótimo. Vou conferir a carga antes de partirmos.
 
 Kurt olhou pra ferramenta e depois pras bebidas.
 
-— Tu vai levar essa bolsa até pra dentro d'água, Lias?
+— O abastecimento tá encaminhado, Lias. Deixa pelo menos a bolsa aqui.
 
-— Se Jasmey resolver entrar nela, talvez seja necessário.
-
-Hardman terminou de apertar a peça. Mexi o braço.
-
-— Tá bom. Agora vai lá aproveitar.
+Hardman terminou de apertar a peça. Mexi o braço e fiz um sinal de que tava bom.
 
 Kurt estendeu a mão pro engenheiro.
 
@@ -48,7 +40,7 @@ Kurt estendeu a mão pro engenheiro.
 
 Hardman guardou a ferramenta na bolsa e olhou pra mim antes de pegar a mão do sujeito. Não falei nada. Até porque queria ver até onde ia aquela porra.
 
-Fiquei vendo os dois se afastarem. Não fazia muito tempo que o Hardman ficava com uma puta cara de desespero toda vez que alguém tocava nele. Pelo jeito, o Kurt tinha descoberto como desligar aquela função do engenheiro.
+Fiquei vendo os dois se afastarem. Eu já tinha visto o Hardman se afastar de gente que só queria lhe dar um abraço. Dessa vez, foi ele que apertou a mão do Kurt antes de atravessarem as pedras.
 
 Kord encontrou uma estrutura de madeira entre as pedras e conseguiu convencer o dono do estabelecimento a deixá-lo levar algumas cadeiras pra lá. A madeira tava tão quente que Genrir pulou quando se sentou.
 
@@ -62,27 +54,23 @@ Grall colocou uma toalha sobre a cadeira e fez uma reverência pro sujeito.
 
 — Pronto, princesa.
 
-Genrir sentou e ainda teve a cara de pau de pedir que arranjasse uma bebida pra ele.
+Genrir sentou e estendeu a mão na direção da bandeja que vinha chegando.
 
 Kord pegou o instrumento e começou a tocar. Tessel tinha se acomodado perto da água, segurando um pequeno recipiente onde observava alguma coisa se mexer. Nixara chegou com uma bandeja.
 
 — Não derrubem nada nas minhas roupas.
 
-Grall pegou um dos copos.
-
-— Pode deixar, mulher.
-
-Grall conseguiu derramar parte da bebida na cadeira antes mesmo de tirar o copo da bandeja. Nixara afastou o resto das bebidas. O sujeito olhou pro líquido escorrendo e procurou a toalha que acabara de dar ao Genrir.
+Grall estendeu a mão pra pegar um copo e derramou parte da bebida na cadeira. Nixara afastou a bandeja sem dizer nada. O sujeito procurou a toalha que acabara de dar ao Genrir.
 
 Vivian e Amanda estavam sentadas na areia, mexendo numa caixa que a ruiva trouxera da nave. De dentro dela, Vivian retirou um pequeno recipiente com as sementes que Buni havia comprado. Amanda mostrou à ruiva onde a sombra da construção alcançava a areia e as duas colocaram o recipiente ali.
 
-— Amanda, tu saiu da nave pra cuidar de planta na praia?
+Buni voltou da água carregando três pedras brancas. Amanda tinha separado um espaço pra ele ao lado das bandejas.
 
-— O Buni queria saber se a luz daqui fazia bem pras sementes. Não enche, Jasmey.
+— A luz aqui parece mais forte do que na nave. Melhor deixar um pouco na sombra, Buni.
 
-— Daqui a pouco o grandalhão vai querer levar a praia pra dentro da nave.
+— Na nave dá pra mudar a luz de lugar — respondeu ele, colocando uma das pedras junto ao recipiente.
 
-Buni apareceu carregando três pedras brancas e veio me mostrar a maior delas. Puta merda. Colocou uma junto às bandejas. Vivian examinou-a e fez um sinal pra que ele a deixasse do outro lado. Kord começou a cantar.
+Vivian examinou a pedra e apontou pra extremidade da bandeja. O grandalhão mudou-a de lugar. Kord começou a cantar.
 
 — Eu tinha uma nave, eu tinha um canhão...
 
@@ -90,7 +78,7 @@ Grall acompanhou batendo na lateral da cadeira.
 
 — Perdi minha nave num jogo de mão...
 
-— E a mulher? — perguntou Genrir.
+Genrir bateu na mesa, acompanhando o ritmo.
 
 Kord continuou:
 
@@ -108,25 +96,17 @@ Grall começou a rir antes de terminar o verso.
 
 Vivian bateu as mãos no ritmo da música. O careca começou de novo, bem mais alto. Saí de perto deles.
 
-Amanda tava andando junto à água com Genrir. O sujeito tinha tirado o tapa-olho e colocado sobre a toalha, deixando o rosto virado pro mar.
+Amanda tava andando junto à água com Genrir. O sujeito tinha deixado o tapa-olho sobre a toalha. Andava do lado dela com o rosto virado pro mar.
 
-— O Eric ia gostar dessa merda — disse ele.
+— O Eric ia ficar doido com aquela porra de nave — disse Genrir, apontando pra uma embarcação que voava longe, rente à água. — Ia querer fazer aquilo com a primeira subnave que arranjasse.
 
-Amanda parou. Genrir apontou para uma embarcação que voava longe, rente à água.
+Amanda acompanhou a embarcação com os olhos.
 
-— Ia querer saber quanto custa aquela nave.
-
-Ela olhou.
-
-— Ia dizer que conseguia pilotar melhor que o dono.
-
-— Melhor que o Badrock.
-
-— Isso com certeza.
+— E se o Badrock tivesse conseguido passar mais perto da água, ia tentar de novo até passar mais baixo.
 
 Aproximei-me.
 
-— Melhor que eu, o caralho.
+— Queria ver ele conseguir, porra.
 
 Amanda sorriu um pouquinho.
 
@@ -134,13 +114,11 @@ Amanda sorriu um pouquinho.
 
 — Porra, e eu achando que alguém tinha deixado aquele negócio desmontado porque ia trocar alguma peça.
 
-Genrir soltou uma risada.
+Genrir começou a rir.
 
-— Foi o cara da inspeção que achou as peças! Tinha que ter visto o Eric tentando explicar aquela merda.
+— Tinha que ter visto o Eric quando o cara da inspeção achou as peças. Até o desgraçado do Badrock ia ficar sem saber o que dizer.
 
-— Passou o resto do turno dizendo que o problema era o controle — continuou Amanda.
-
-— O problema era o Eric.
+— Passou o resto do turno tentando convencer a gente de que o problema era o controle — continuou Amanda.
 
 Ela riu e ficou olhando pras embarcações sobre o mar. Genrir também ficou quieto um pouco.
 
@@ -154,9 +132,9 @@ Amanda ajeitou o cabelo atrás da orelha.
 
 Genrir olhou pra ela. Abriu a boca, mas não disse nada. Sentei numa pedra.
 
-— Quando pegarmos a Lebargan, você vai poder ir aonde quiser. A gente podia até...
+— Quando a gente pegar a Lebargan, podia ir atrás de uns lugares onde ele queria...
 
-— Jasmey, por favor. Não tô falando de uma nave. Tava lembrando do meu irmão.
+— Jasmey, por favor. Tava lembrando do meu irmão. Não quero resolver nada agora.
 
 Ela voltou a andar. Genrir ficou perto de mim, tirando areia da perna.
 
@@ -168,13 +146,9 @@ O sujeito nem se deu ao trabalho de responder. Foi atrás dela.
 
 O’reilly tinha comprado um pequeno enfeite de vidro de uma senhora que vendia coisas perto da estrada. Dentro do vidro havia uma luz amarela que se movia quando a gente virava o recipiente. Ele colocou o enfeite no chão, junto à sua bolsa.
 
-— Que é isso? — perguntei.
+Peguei o enfeite e virei-o na direção da luz. O’reilly estendeu a mão, e devolvi o negócio pra ele.
 
-— Minha mãe gostava de fazer coisa parecida. Não tinha dinheiro pra comprar os materiais mais bonitos, mas conseguia fazer uns enfeites de vidro muito bons.
-
-— Compra uma coisa dessas pra levar pra tua mãe, irmão?
-
-— Foi o que pensei quando vi a senhora mexendo nos vidros. Se encontrar minha mãe, quero que ela veja isto.
+— Minha mãe fazia uns enfeites parecidos com esse, irmão. Com qualquer pedaço de vidro que arranjasse. Quando vi a senhora trabalhando ali, deu vontade de levar um pra ela.
 
 Sentei ao lado dele.
 
@@ -182,27 +156,27 @@ Sentei ao lado dele.
 
 O’reilly olhou pra mim.
 
-— Eu sei que você quer ajudar, irmão. Só que a minha mãe não sabe onde eu tô, e eu não sei se ela continua lá. Preciso ir atrás de notícia antes de simplesmente aparecer em Tangreia.
+— Eu já tô procurando notícia dela, irmão. Não sei se ainda tá em Tangreia. Se tiver ido embora, não adianta a gente aparecer lá com uma nave enorme.
 
-— Dá pra pagar alguém pra procurar ela. Quando tiver dinheiro de novo...
+— Quando tiver dinheiro de novo, dá pra pagar alguém...
 
-— Eu já tô tentando, irmão. Só não quero que tu ache que todo mundo precisa esperar a gente tomar a Lebargan pra poder fazer alguma coisa da vida.
+— Tô procurando, irmão. Não quero esperar a gente tomar a Lebargan pra descobrir onde minha mãe tá.
 
 Olhei pro sujeito. Tinha acabado de ouvir algo parecido da Amanda.
 
-— Porra, O’reilly, tu também?
+O’reilly guardou o enfeite na bolsa e bateu de leve no meu joelho.
 
-— Não tô brigando contigo. Tenho coisa pra fazer, você tem, o Buni tem. Se pudermos ajudar uns aos outros enquanto viajamos, melhor ainda.
+— Se precisar da minha ajuda, é só pedir, irmão.
 
 Buni veio andando na nossa direção, com os pés molhados.
 
 — O’reilly, conseguiu alguma notícia? Tentei não ficar perguntando, mas já faz um tempinho.
 
-— Ainda tô esperando a confirmação, irmão. Quando tiver alguma coisa, vou te procurar, prometo.
+— Ainda nada, irmão. Assim que chegar, te chamo.
 
 O grandalhão se sentou perto de nós. O’reilly mostrou-lhe o enfeite. Buni ficou um tempão virando o troço de um lado pro outro, enquanto a luz se movia dentro do vidro. Levantei-me. Luna tava junto ao estabelecimento, falando com Nixara. Quando me viu, fez sinal pra que eu fosse até lá.
 
-— Quer andar um pouco comigo, querido? Ou vai ficar aí esperando que o Buni termine de brincar com o vidro?
+— Vem andar um pouco comigo, querido. Ainda não te mostrei a melhor parte da praia.
 
 — Se tiver bebida do outro lado, quero.
 
@@ -210,11 +184,11 @@ Ela passou o braço pelo meu e me levou na direção das pedras.
 
 Andamos até o outro lado da praia. Havia uma extensão de pedras escuras que entrava no mar. A água batia nelas e deixava uma espuma luminosa que se desfazia devagar. Luna tirou as botas e colocou os pés na água. O vento tinha soltado parte do cabelo dela, e a pequena trança se mexia junto ao rosto.
 
-— Agora entende por que quis parar aqui, Badrock?
+— Devia ter te trazido pra cá antes, Badrock.
 
-— Porra, Luna, se soubesse que tinha um lugar desses, tinha gastado meus créditos aqui em vez de pagar aquela piscina.
+— Porra, Luna, tinha sido muito mais barato que aquela piscina.
 
-— Então agradece que eu te trouxe antes que gastasse o resto.
+— E eu teria um carro inteiro.
 
 Ela me empurrou de leve e continuou andando.
 
@@ -224,11 +198,11 @@ Acompanhamos as pedras até encontrar uma parte da praia que ficava escondida at
 
 Olhei pra Luna, que examinava as plantas com bastante interesse.
 
-— Quer ver como fecham?
+Luna pegou um graveto e tocou de leve uma das plantas. As folhas se fecharam num instante.
 
-— Não, porra. A mulher acabou de falar pra não pisar.
+— Imagina isso agarrado no teu pé, querido.
 
-Ela começou a rir. Eu não tinha a menor vontade de descobrir quanto custava arrancar uma planta do meu pé naquele planeta.
+Passei bem longe do resto das plantas.
 
 Descemos por uma passagem de areia até uma parte ainda mais afastada da praia. A estrela já tava baixa e o céu tinha adquirido uma cor rosada. Perto do horizonte, uma das luas parecia atravessar uma faixa de nuvens verdes.
 
@@ -254,11 +228,11 @@ Uma voz de mulher começou a cantar. Tinha um efeito estranho, de várias vozes 
 
 A letra era curta. Falava de duas pessoas atravessando o vazio sem destino, seguindo uma luz que já podia ter se apagado. Luna acompanhou uma parte da música, baixinho.
 
-— Essa aqui eu vou querer na Prosépina, Luna.
+— Me manda essa depois, Luna.
 
 Ela colocou o aparelho sobre a pedra e aumentou um pouquinho o volume. Ficamos olhando o mar. Cada vez que a água avançava sobre a areia, os pequenos organismos acendiam numa faixa azul. A luz corria pela praia e desaparecia perto dos nossos pés.
 
-Luna se levantou e pegou minha mão, puxando-me na direção da água. Deixamos os copos junto ao aparelho e entramos no mar. Tava quente, e as luzes apareciam em volta das nossas pernas quando a gente se mexia.
+Luna se levantou e pegou minha mão, puxando-me na direção da água. Deixamos os copos, minha camisa e as botas junto ao aparelho e entramos no mar. Tava quente, e as luzes apareciam em volta das nossas pernas quando a gente se mexia.
 
 — Olha isso! — falei.
 
@@ -308,11 +282,13 @@ Luna me deu um tapa no peito. Comecei a rir e perguntei se ela pretendia trocar 
 
 Ela se sentou e pegou o copo. Ficou um tempinho olhando as luzes na areia.
 
-— E depois que tiver essa nave enorme e o dinheiro todo? Vai inventar outra coisa pra fazer?
+— Conheço tua cara, Badrock. Antes de chegar nessa casa tu já vai ter arranjado outra coisa pra roubar.
 
-— Devo inventar. Não vou ficar sentado a vida inteira.
+Dei de ombros.
 
-— Pois é. E se não der tempo de fazer tudo?
+Luna ficou girando o copo entre os dedos.
+
+— E se não der tempo de fazer tudo?
 
 Olhei pra ela. Nunca tinha pensado muito nisso. Passei boa parte da vida imaginando que ia morrer numa missão da Lebargan e, agora que tava fora daquela merda, parecia que tinha tempo pra qualquer coisa.
 
@@ -322,19 +298,19 @@ Luna ficou olhando o mar.
 
 — E se o universo acabasse amanhã?
 
-— Ia ser uma puta falta de consideração. Ainda tô devendo uma porta.
+— Amanhã? Porra, ainda tô te devendo uma porta.
 
-Ela riu.
+Ela riu, mas logo voltou a olhar pro mar.
 
-— Badrock, esquece a porra da porta. Quero saber mesmo.
+— Tô falando sério, Badrock. Nem uma nave enorme ia resolver isso.
 
 Olhei pro céu. Pensei num lugar onde ninguém precisasse trabalhar e onde desse pra deixar uma nave estacionada sem correr o risco de roubarem aquela merda.
 
 — Ia atrás de uma nave, acho. Botava todo mundo dentro, procurava um lugar bonito e ficava bebendo até acabar a bebida.
 
-— Todo mundo? Até o Genrir?
+— Até o Genrir?
 
-— Se sobrar espaço. Ou se ele levar bebida.
+— Se ele levar bebida.
 
 Ela riu e ficou passando o dedo pela aba do meu chapéu.
 
@@ -348,45 +324,33 @@ Ela sorriu. Ficou um instante olhando pra mim, depois voltou a encostar a cabeç
 
 — Eu acho que ia querer ver um lugar que nunca vi.
 
-— Escolhe um, então. Depois de Valon a gente vê como chegar lá.
+— Escolhe um, então. Depois de Valon a gente vai pra lá.
 
-Ela tomou um gole da bebida e começou a tossir. Virou o rosto, levou a mão à boca e demorou um pouquinho pra recuperar o fôlego. Estendi o copo com água que tinha trazido da construção.
-
-— Porra, Luna, engoliu errado?
-
-— Foi, querido. Tô bem.
-
-Esperou a tosse passar e se acomodou de novo junto de mim.
+Luna tossiu ao beber e pegou o copo d'água junto à garrafa. Tomou um gole antes de se acomodar de novo junto de mim.
 
 — Depois eu escolho o lugar, tá?
 
 A música terminou e recomeçou. Luna abaixou um pouco o volume.
 
-— Tu acha mesmo que precisa enfrentar a Lebargan com a Fera? Aquela nave é enorme, Badrock. Não dá pra entrar nela de outro jeito?
+— Tu ainda vai atrás da Lebargan depois de Valon, né? Mesmo que a gente encontre o que precisa na Fera, não vai ser fácil entrar naquela nave.
 
-— Olha, tem uma coisa que descobri antes de sair de lá. Na Lebargan, a gente cresceu ouvindo que só existia uma chave capaz de controlar os sistemas da nave. A do capitão. Pelo jeito, existe outra.
+— Tem outro jeito de controlar aquela porra sem arrebentar metade da nave. A gente cresceu ouvindo que só o capitão tinha a chave. Descobri que existe outra antes de sair de lá.
 
-Luna ergueu a sobrancelha.
-
-— E onde tá essa outra?
+— Outra chave? Sabe onde tá?
 
 — Sei lá.
 
-Ela mexeu na borda do copo.
+Luna apoiou o copo na areia.
 
-— Se aparecesse uma coisa dessas na tua frente, tu ia entrar lá mesmo sabendo que a Nastácia tá dentro?
+— E se arranjasse a chave? Ia entrar lá mesmo com a Nastácia dentro?
 
-— Ia. Com a chave, pelo menos teria uma chance de tomar aquela porra.
+— Ia. Pelo menos teria uma chance de tomar aquela porra.
 
 Luna ficou olhando pra mim.
 
-— Você fala dessas coisas como se já tivesse feito.
+— Tem hora que eu não sei se tu é corajoso ou completamente idiota.
 
-— Se ficar pensando em tudo que pode dar errado, não faço porra nenhuma.
-
-Ela sorriu.
-
-— Isso eu já percebi.
+Puxei a aba do chapéu pra baixo. Ela riu.
 
 Agarrei-a pela cintura e trouxe-a pra perto. Luna passou os braços em volta do meu pescoço.
 
@@ -426,9 +390,9 @@ Kurt vinha carregando a bolsa de Hardman. O engenheiro caminhava ao lado dele, c
 
 — E aí, Hardman? Conseguiu passar um turno inteiro sem consertar uma porra de máquina?
 
-— Diverti-me bastante, Jasmey. E, se for fazer algum comentário sobre isso, prefiro que guarde para si.
+— Consegui, Jasmey. E gostei bastante.
 
-Kurt começou a rir. Amanda apareceu carregando as bandejas de Buni. Genrir vinha atrás, segurando as pedras brancas que o grandalhão tinha recolhido.
+Kurt sorriu pro engenheiro. Amanda apareceu carregando as bandejas de Buni. Genrir vinha atrás, segurando as pedras brancas que o grandalhão tinha recolhido.
 
 — Não acredito que tô levando pedra pra nave — disse ele.
 
@@ -436,13 +400,7 @@ Buni sorriu. Kord tava com o instrumento preso às costas. Vivian segurava a mã
 
 — E aí, casal? — perguntei.
 
-— Vai à merda — respondeu Kord.
-
-Vivian fez um sinal que reconheci. Era o de agradecimento.
-
-— Pelo menos alguém tem educação.
-
-A ruiva começou a rir. O’reilly apontou pro veículo que nos levaria ao porto.
+Kord me mostrou o dedo do meio com a mão que tava livre. Vivian apertou a mão dele e começou a rir. O’reilly apontou pro veículo que nos levaria ao porto.
 
 — Vamos, irmão. Já tá pago.
 

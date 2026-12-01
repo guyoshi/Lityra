@@ -6,13 +6,13 @@ Quando a porta abriu, um dos guardas pediu que todos se levantassem. Havia homen
 
 Kord conhecia aquele tipo de roupa. Os guardas usavam as mesmas proteções nos ombros quando desciam às fornalhas para buscar alguém que não cumprira a produção. Procurou O’reilly. O barbudo já estava de pé.
 
-— Kord, fica perto da Vivian.
+— Kord, olha o uniforme.
 
 Buni abriu os olhos. Ainda estava sentado junto a Genrir e não entendia por que os dois olhavam daquela maneira para a passagem.
 
 — Que foi, Kord? A gente vai descer?
 
-O careca não conseguiu responder. Kord ajudou Vivian a se levantar e pegou Genrir pelo braço. O guarda começou a contar os prisioneiros. Quando chegou à mulher de cabelos curtos, mandou que deixasse o homem mais velho que ela acompanhava seguir sozinho.
+Kord abriu a boca, mas não conseguiu responder. Vivian se levantou e estendeu a mão para ele. O careca a segurou por um instante antes de ajudar Genrir a ficar de pé. O guarda começou a contar os prisioneiros. Quando chegou à mulher de cabelos curtos, mandou que deixasse o homem mais velho que ela acompanhava seguir sozinho.
 
 O homem não conseguiu se manter de pé.
 
@@ -28,9 +28,9 @@ Kord o segurou pelo ombro.
 
 — Anda, Genrir. Não briga com esse cara.
 
-— O filho da puta tá batendo na gente sem...
+— O filho da puta...
 
-— EU SEI, GENRIR! Olha em volta, porra.
+— Eu sei, Genrir. Olha em volta, porra.
 
 Kord apontou para os homens que observavam a chegada dos prisioneiros. Um deles havia começado a enrolar uma corrente em torno da própria mão, enquanto outro ria das pessoas que tinham dificuldade para atravessar a passagem.
 
@@ -44,7 +44,7 @@ Kord procurou algum rosto conhecido. Encontrou um sujeito que costumava trabalha
 
 Nosteratos vinha andando com o chicote na mão. Kord teve vontade de acertar aquele rosto antes mesmo de o sujeito terminar de falar. O pirata passou por Genrir, examinou Buni e parou diante de O’reilly.
 
-— Cadê aquele baixinho que vocês levaram embora? Tinha um equipamento nas fornalhas que só ele sabia consertar.
+— Cadê o baixinho? Até hoje tem coisa lá embaixo que ninguém sabe consertar.
 
 O’reilly olhou para o sujeito.
 
@@ -80,13 +80,13 @@ Obscuro desceu sobre a plataforma exterior. O capitão Tzough montava a criatura
 
 Tzough olhou para os prisioneiros. A ponta de sua perna metálica bateu duas vezes no piso antes que ele parasse diante de Kord.
 
-— Ah! Meus músicos!
+— Ora! Meus músicos!
 
 Abriu os braços e soltou uma gargalhada.
 
 — Por onde andaram? Pensei que não gostassem de nossa hospitalidade.
 
-Kord ficou olhando para o velho. A última vez que estivera naquele salão, vira o capitão mandar Obscuro avançar contra Leitham. Lembrava-se do grito de Vivian quando perceberam que ela seria a próxima.
+Kord ficou olhando para o velho. A última vez que estivera naquele salão, vira o capitão mandar Obscuro avançar contra Leitham. Lembrava-se de Vivian tentando se afastar quando perceberam que ela seria a próxima.
 
 Tzough inclinou-se diante da ruiva.
 
@@ -102,7 +102,7 @@ Tzough sorriu para Kord.
 
 O’reilly aproximou-se antes que o careca pudesse responder.
 
-— Capitão, não viemos procurar trabalho. Fomos trazidos contra nossa vontade.
+— Capitão, esses homens enganaram a gente. Não viemos procurar trabalho.
 
 — Imagino. O sujeito que vendeu vocês não me informou que eram convidados.
 
@@ -130,7 +130,7 @@ O velho fez sinal a Nosteratos.
 
 O’reilly insistiu.
 
-— Capitão, podemos negociar uma forma de pagar pelo transporte. Não há necessidade de manter essas pessoas presas.
+— Capitão, podemos conversar sobre o dinheiro. Solte essas pessoas, por favor.
 
 Tzough colocou a mão sobre o ombro dele.
 
@@ -164,7 +164,7 @@ Kord agarrou a mão de Vivian.
 
 Nosteratos ergueu o chicote antes que terminasse.
 
-— Tu não escolhe onde trabalha, verme.
+— Você não escolhe onde trabalha, verme.
 
 Vivian soltou a mão de Kord e apontou para os recipientes que uma mulher carregava perto das fornalhas. Pediu que ele se acalmasse.
 
@@ -172,7 +172,7 @@ O’reilly tocou seu braço.
 
 — Ela vai ficar aqui na sala. A gente consegue ver ela.
 
-Kord não gostou, mas deixou que Vivian se afastasse. Tinha aprendido um monte de sinais desde que saíram da Fera. Ainda não sabia fazer metade deles direito, mas entendia quando a mulher pedia que confiasse nela.
+Kord soltou a mão dela. A ruiva fez dois sinais que ele conhecia desde Nacar. Estava pedindo que confiasse nela. O careca repetiu o último gesto, meio desajeitado, antes de voltar à bancada.
 
 Receberam correntes curtas para os pulsos. Um guarda tentou arrancar a jaqueta de Kord por causa do calor. O careca disse que precisava proteger os braços do metal quente e mostrou as manchas que o tecido já trazia da época em que trabalhava ali. O arquimestre mandou que parassem de perder tempo. O guarda deixou que ficasse com a roupa.
 
@@ -226,7 +226,7 @@ O’reilly voltou o rosto para ele.
 
 O homem se afastou. Zekko terminou de comer e olhou para Genrir.
 
-— Não conheço teu amigo — disse Zekko.
+— Não conheço esse aí — disse Zekko.
 
 O sujeito se apresentou. Quando Zekko perguntou de onde vinha, Genrir demorou um pouco para responder.
 
@@ -240,11 +240,11 @@ Kord se lembrou do que o homem havia contado sobre o planeta em que vivera. Tinh
 
 Genrir assentiu.
 
-— Saí de lá junto com o pessoal que tu conhece.
+— Saí de lá com esse pessoal aqui.
 
 Zekko limpou as mãos na calça.
 
-— E ainda tinha uma nave pra chamar de casa quando saiu, né? A minha casa eu nem sei se existe mais.
+— Pelo menos tinha de onde fugir. Eu nem sei se sobrou alguma coisa da minha casa.
 
 Genrir olhou para O’reilly. Parecia disposto a perguntar alguma coisa, mas o barbudo já estava se levantando. O arquimestre chamava os trabalhadores.
 
@@ -256,13 +256,13 @@ Vivian conseguiu se aproximar de Kord quando veio recolher os recipientes vazios
 
 Ela apontou para uma das placas de metal que estavam carregando e fez o sinal que usava quando se cortava. Kord arrancou um pedaço do pano que tinha junto à cintura.
 
-— Lembra do que aconteceu com o Genrir? Não precisa fazer aquilo por causa de um cortinho desses.
+Vivian estendeu o dedo para que ele enrolasse o pano. Depois apontou para a pele avermelhada no pescoço de Kord, acima da gola da jaqueta, e lhe ofereceu um dos recipientes de água que carregava.
 
-Vivian estendeu o dedo para que pudesse enrolar o pano.
+— Valeu, querida.
 
-Vivian assentiu e apontou para a jaqueta dele. Kord olhou em volta. O’reilly estava trabalhando a pouca distância, e o guarda mais próximo discutia com um dos homens da fornalha.
+Bebeu um pouco. Vivian apontou para a jaqueta dele. Kord olhou em volta. O’reilly estava trabalhando a pouca distância, e o guarda mais próximo discutia com um dos homens da fornalha.
 
-— Depois, querida.
+— Depois.
 
 Ela se aproximou mais um pouco e fez alguns sinais.
 
@@ -272,7 +272,7 @@ Kord reconheceu o sinal de nave. Depois o de falar.
 
 Vivian assentiu.
 
-— Vou falar com o O’reilly. Mas a gente precisa de um lugar onde não tenha um desgraçado olhando pra nossa cara.
+— Vou falar com o O’reilly. Aqui não dá.
 
 A ruiva mostrou-lhe os recipientes e apontou para a passagem que utilizava para recolhê-los. Kord se lembrou do compartimento de limpeza. Tinha ido lá algumas vezes buscar material quando Hardman ainda trabalhava nas máquinas.
 
@@ -306,11 +306,11 @@ Alekta olhou para os guardas perto do elevador.
 
 — Eu tô viva, Kord. Se quiser continuar vivo também, não fala desse jeito na frente deles.
 
-— Tu podia ajudar a gente.
+— Você podia ajudar a gente.
 
-— A última vez que tentei sair daqui, passei um belo tempo pagando por isso. Tu saiu numa nave e eu fiquei aqui ouvindo o que o capitão achava da minha ajuda.
+— Da última vez, você saiu numa nave e eu fiquei aqui pagando pela merda que fiz ajudando vocês.
 
-— Então tu quer continuar fazendo serviço pra ele?
+— E vai continuar trabalhando pra ele?
 
 Ela ajeitou uma das lâminas no cinturão.
 
@@ -324,15 +324,9 @@ Alekta entrou no elevador.
 
 O’reilly ficou observando a porta.
 
-— Pelo menos ainda quer sair — comentou O’reilly.
+— Pois é, irmão. Quer que outro idiota faça o trabalho — resmungou Kord.
 
-Kord soltou uma risada.
-
-— Pois é, irmão. Só quer que outro idiota faça o trabalho.
-
-O barbudo olhou para o elevador.
-
-— Da última vez, ela ficou pra trás. Não vou pedir que acredite em nós antes de termos alguma coisa melhor pra mostrar.
+— Ela ficou pra trás da última vez, Kord. Não dá pra pedir que confie na gente agora.
 
 O’reilly começou a conversar com os trabalhadores durante as refeições. Não falava em tomar a Fera nem em matar o capitão. Perguntava o que acontecera com os antigos companheiros, quais homens tinham mudado de setor e onde estavam os que haviam sido levados depois da fuga.
 
@@ -348,13 +342,13 @@ O’reilly esperou que Buni terminasse de encaixar uma peça e que o arquimestre
 
 — O Zekko me falou de uns caras que trabalham nas docas. Tem dois que perderam os companheiros depois que a gente saiu daqui. Quero conversar com eles.
 
-— E tu vai dizer o quê? Que vamos derrubar a Fera inteira com essa porra dessa alavanca?
+— E vai dizer o quê? Que a gente vai derrubar a Fera com essa porra de alavanca?
 
-— Vou perguntar se conhecem alguém disposto a ajudar. A gente precisa das máquinas, das docas, de uma porrada de coisa que não consegue controlar daqui, irmão.
+— Quero saber quem tá disposto a ajudar. Não adianta tomar as máquinas se ninguém lá nas docas puder abrir uma passagem pra gente.
 
 Kord olhou para o arquimestre, que acabava de tomar uma ferramenta das mãos de um trabalhador.
 
-— Vai ser difícil até fazer alguém conversar contigo enquanto aquele desgraçado tá olhando.
+— Vai ser difícil conversar com alguém enquanto aquele desgraçado tá olhando.
 
 — Eu sei. Deixa que eu arranjo uma maneira.
 
@@ -388,9 +382,9 @@ O’reilly examinou o mapa enquanto entregava uma ferramenta ao arquimestre. Qua
 
 O’reilly assentiu.
 
-— Podemos mandar quando estivermos perto do relé. Vai continuar existindo esse risco. Se o aparelho transmitir, não dá pra escolher quem recebe.
+— Mesmo perto do relé, irmão, não dá pra escolher quem vai receber.
 
-Kord olhou para Vivian, que trabalhava perto dos recipientes. Não queria colocar a mulher em risco. Também sabia que ela seria a primeira a mandar que deixasse de falar merda se sugerisse que não fizesse nada.
+Kord olhou para Vivian, que trabalhava perto dos recipientes. Foi ela quem tinha encontrado um lugar para gravarem a mensagem. Não adiantava pedir que ficasse longe daquilo.
 
 — Então vamos tentar.
 
@@ -422,7 +416,7 @@ Kord se ajoelhou atrás da estrutura e retirou o cronógrafo.
 
 O’reilly abriu a tampa e o indicador acendeu. O aparelho tinha conservado alguns registros de posição obtidos de faróis de navegação durante a viagem. Havia também uma referência mais recente, recebida quando a Fera se aproximou da rota comercial. O barbudo comparou-a com o que havia visto no painel das máquinas e acrescentou à mensagem o próximo trecho da rota anunciado pelo capitão.
 
-— Olha, Kord. Conseguiu guardar três posições. Vou acrescentar o trecho que vimos no painel. Não dá pra saber por onde o capitão vai depois disso.
+— Olha, irmão. Guardou três posições. Com o trecho do painel, dá pra avisar por onde a gente tá passando.
 
 Vivian apontou para a pequena câmera do aparelho. Fez sinal para que O’reilly se aproximasse.
 
@@ -432,9 +426,7 @@ Kord olhou para a porta.
 
 — Não fala muito, porra. Se entrar alguém aqui...
 
-O’reilly girou o anel menor. Um ponto se aproximava do compartimento, ainda separado deles por uma parede. Mostrou-o a Kord, sem saber se era alguém do grupo ou um dos homens do arquimestre.
-
-Genrir bateu duas vezes na estrutura do lado de fora. O’reilly fechou a tampa, mas Vivian fez sinal de que aguardasse. Um homem passou pela porta carregando uma caixa vazia. Genrir perguntou onde deveria levar as peças que separava. O sujeito respondeu e continuou andando.
+O’reilly abriu a função de gravação. Antes que pudesse acioná-la, Genrir bateu duas vezes na estrutura do lado de fora. O’reilly fechou a tampa, mas Vivian fez sinal de que aguardasse. Um homem passou pela porta carregando uma caixa vazia. Genrir perguntou onde deveria levar as peças que separava. O sujeito respondeu e continuou andando.
 
 Vivian voltou a apontar para o aparelho.
 
@@ -474,9 +466,7 @@ O barbudo aproximou o rosto e conferiu a indicação antes de sorrir.
 
 — Um relé recebeu. Não sei se alguém já abriu a gravação, mas saiu da Fera.
 
-Kord fechou a mão em torno do aparelho. Tinha passado o turno inteiro esperando ver aquela merda de luz mudar.
-
-Kord fechou a tampa e olhou para Vivian, que estava sentada do outro lado da bancada. A ruiva sorriu quando ele fez o sinal que O’reilly acabara de lhe mostrar.
+Kord fechou a tampa. Tinha passado o turno inteiro esperando ver aquela merda de luz mudar. Olhou para Vivian, do outro lado da bancada, e fez o sinal de falar que ela lhe ensinara. Depois apontou para cima. A ruiva entendeu e sorriu. O careca teve vontade de atravessar a sala e abraçá-la. Quando um dos guardas passou pela bancada, Vivian apontou discretamente para a comida dele. Kord baixou a cabeça e voltou a comer.
 
 Zekko aproximou-se com sua comida. Buni fez espaço para que se sentasse. Genrir vinha atrás, reclamando que o filho da puta do arquimestre tinha mandado transportar a mesma caixa três vezes.
 
@@ -484,7 +474,7 @@ Zekko aproximou-se com sua comida. Buni fez espaço para que se sentasse. Genrir
 
 O’reilly passou-lhe a água.
 
-— Conversando. Queria saber uma coisa, irmão. Ainda tem vontade de sair daqui?
+— Ainda tem vontade de sair daqui, irmão?
 
 Zekko olhou para os guardas antes de responder.
 

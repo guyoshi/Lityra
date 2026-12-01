@@ -2,21 +2,17 @@
 
 O vendedor olhou pro carro que eu tinha apontado.
 
-— O senhor acabou de comprar dois veículos.
+— O senhor acabou de comprar dois veículos. Deseja acrescentar o preto à compra?
 
-— E quero aquele.
+— Quero. O vermelho é do caolho ali.
 
-— O modelo vermelho?
+Genrir largou o copo junto ao painel do vendedor e foi examinar as entradas de ventilação do vermelho.
 
-— Não, o vermelho é dele. Quero o preto.
+— Tem o mesmo motor desse aí, Badrock?
 
-Genrir largou o copo que tinha na mão e foi até o veículo vermelho. Passou a unha pela pintura brilhante.
+O vendedor confirmou.
 
-— Por que eu fico com esse?
-
-— Combina com tua cara.
-
-— Vai tomar no cu.
+— Então deixa comigo. Quero ver tu me alcançar com essa merda preta.
 
 O vendedor deu uma risadinha nervosa. Era um sujeito comprido, de pele azulada, com uma túnica prateada que provavelmente custava mais do que tudo que eu vestia. Pediu pra eu acompanhá-lo até a plataforma de demonstração.
 
@@ -34,7 +30,7 @@ Ele me mostrou os números. Nem deixei o sujeito terminar a explicação.
 
 O engenheiro vinha atravessando o salão da concessionária, acompanhado de O’reilly e Buni. Usava uma roupa nova, cinza-clara, com bolsos suficientes pra enfiar metade das ferramentas da Princesa. Ao olhar pro vendedor, apertou os lábios.
 
-— Não me diga que comprou outro. Jasmey, nem sequer temos espaço na Princesa para transportar três veículos!
+— Outro, Jasmey? Não cabem três carros na Princesa!
 
 — Mas eu não vou transportar porra nenhuma, Hardman. Vou andar neles. Quando a gente mudar de planeta eu compro outros.
 
@@ -86,7 +82,7 @@ Fecharam a pista ao público. Kord apareceu na varanda de observação com uma g
 
 — O que ela disse? — perguntei.
 
-— Que você deveria comprar um veículo com espaço suficiente para o próprio ego.
+— Que o seu ego não cabe nesse carro.
 
 Amanda gargalhou.
 
@@ -180,19 +176,19 @@ Genrir parou de rir.
 
 — Tô precisando de um quarto.
 
-Buni enfim conseguiu soltar o cinto. Saiu de dentro do carro com as pernas moles e foi sentar no primeiro banco que ainda tava inteiro.
+Buni enfim conseguiu soltar o cinto. Saiu de dentro do carro com as pernas moles, afastou a minha mão quando tentei ajudá-lo e foi sentar no primeiro banco que ainda tava inteiro.
 
-— Eu queria um pão — disse ele.
+— Eu só queria um pão, Jasmey. Não entro mais nesse negócio contigo.
 
 Pedi ao funcionário que trouxesse a maior cesta de pães que tivesse.
 
 Hardman apareceu no hotel antes da comida. Tava vermelho. Não sei se de raiva ou porque tinha corrido da concessionária até lá, mas gostei de imaginar que fosse pelas duas coisas.
 
-— Vocês têm ideia do que fizeram? A segurança já me perguntou de onde viemos e há gravações dessa corrida circulando nas redes locais!
+— Vocês têm ideia do que fizeram? A segurança já me perguntou de onde viemos. Tem gravação dessa corrida por toda parte!
 
 — Calma, Hardman. Arranjei um andar inteiro pra gente. A parte que quebrou eu já mandei pagar.
 
-— Jasmey, o problema não é a piscina. É a quantidade de gente que acaba de descobrir onde estamos.
+— Não estou falando da piscina, Jasmey. Agora sabem onde estamos.
 
 Genrir abriu uma garrafa.
 
@@ -202,11 +198,11 @@ Hardman encarou o sujeito.
 
 O’reilly chegou logo depois, com o braço sobre os ombros de Buni. Vivian e Amanda vinham atrás.
 
-— Tá tudo resolvido com o proprietário — disse O’reilly. — Consegui que não chamasse as autoridades locais, desde que a gente pague o reparo e deixe os carros fora do terraço.
+— Falei com o dono, irmão. Ele não vai chamar a segurança se a gente pagar o estrago e tirar os carros do terraço.
 
-— Viu? — perguntei ao Hardman.
+Olhei pro Hardman, mas ele já tinha se virado para O’reilly.
 
-— Tenho visto O’reilly resolver os problemas que você cria desde que chegamos.
+— Obrigado, O’reilly. Vou conferir os documentos da nave.
 
 O’reilly abriu um sorriso.
 
@@ -324,11 +320,11 @@ Hardman mandou que saísse da frente. No fim da volta, ameaçou arrancar a bater
 
 Quanto ao engenheiro, comprou mais peças do que todos nós juntos. Só que, segundo ele, eram despesas necessárias.
 
-A Prosépina tinha saído da Aurora bastante avariada. Precisamos mantê-la acoplada à Princesa enquanto nos afastávamos. Quando o buraco negro começou a crescer daquele jeito, já estávamos fora do horizonte de eventos, mas continuamos fugindo. Quando encontramos um estaleiro disposto a fazer reparos sem perguntar demais, Hardman passou várias voltas acompanhando o serviço.
+Só de reparos na Prosépina, Hardman tinha gastado uma bela porção dos créditos. Ainda estávamos com as naves acopladas quando encontramos um estaleiro disposto a trabalhar sem perguntar demais. Hardman passou várias voltas acompanhando o serviço.
 
-Quando voltamos a pilotar a Prosépina separadamente, quase me deu vontade de abraçar o sujeito. Quase. Lembrei do que ele tinha me dito no corredor da Princesa, quando contei do gás em Kaséia. Melhor deixar o sujeito em paz.
+Quando voltamos a pilotar a Prosépina separadamente, fui agradecer ao Hardman. Ele me mostrou a relação das peças substituídas e voltou a trabalhar. Desde aquela conversa sobre Kaséia, dificilmente conseguíamos falar de outra coisa que não fosse a nave.
 
-Encontramos o sujeito na sala do hotel, com uma projeção ocupando metade da mesa. Puxei uma cadeira.
+Encontrei Hardman na sala do hotel, com uma projeção ocupando metade da mesa. Puxei uma cadeira.
 
 Reconheci o disco brilhante, os valores que se acumulavam na tela e aquela região escura no centro.
 
@@ -342,19 +338,21 @@ Hardman aumentou a imagem. Vi uma parte do gráfico se deslocar.
 
 — Você falou isso quando saímos de lá.
 
-— E continuo sem uma explicação satisfatória.
+— E ainda não sei explicar.
 
 Kord colocou o prato na mesa.
 
-— Tem alguma coisa aí sobre aquele bicho? — perguntou Kord. — A porra do negócio saiu do chão bem na nossa frente.
+Buni se aproximou e ficou olhando pra região escura do gráfico.
 
-— Tenho os registros da estrela, Kord. Vimos alguma coisa sair do planeta e logo depois os instrumentos registraram uma alteração que não deveria ocorrer daquela maneira. Não tenho como dizer se uma coisa provocou a outra.
+— Tem como ver onde aquele bicho tá agora, Hardman?
 
-O’reilly ficou olhando pra projeção.
+— A Besta? — perguntou O’reilly.
 
-— A Besta.
+Hardman negou com a cabeça.
 
-Hardman não respondeu imediatamente. Buni se aproximou.
+— Depois que saímos, não tenho mais registros dela. Nem sei se foi a Besta que fez aquilo com a estrela.
+
+Buni apertou a borda da mesa.
 
 — Será que ela vem atrás da gente?
 
@@ -364,7 +362,7 @@ Hardman não respondeu imediatamente. Buni se aproximou.
 
 — Não, Buni. Mas por que ela viria atrás da gente?
 
-O grandalhão apertou as mãos. Hardman encerrou a projeção.
+Hardman encerrou a projeção.
 
 — Guardei uma cópia dos registros. Por enquanto, é o que podemos fazer.
 
@@ -376,7 +374,7 @@ Kord levou um pedaço de carne à boca.
 
 Hardman abriu outro painel.
 
-— Agora, se não se importam, gostaria de discutir nossos recursos.
+— Podemos falar das nossas contas agora?
 
 Genrir se levantou.
 
@@ -428,17 +426,11 @@ Não consegui pensar numa resposta que não fosse mandar todo mundo parar de est
 
 Descemos à praia na volta seguinte. A areia era avermelhada, e o mar, perto da margem, tinha faixas claras que apareciam quando o sol atravessava a água. Pequenos robôs circulavam entre as cadeiras, levando bebidas e frutas aos hóspedes.
 
-Buni entrou na água antes mesmo de tirar as botas. Voltou correndo pra deixá-las na areia e passou o resto do tempo tentando convencer Genrir a nadar com ele.
+Buni entrou na água antes mesmo de tirar as botas. Voltou correndo pra deixá-las na areia e chamou Genrir pra nadar. O caolho recusou até Buni apostar que chegaria primeiro à boia mais afastada.
 
 Kord deitou-se de barriga pra cima. Pediu quatro garrafas ao robô mais próximo.
 
-— Quatro? — perguntou O’reilly.
-
-— Uma pra cada mão.
-
-— Kord, até onde sei você só tem duas mãos.
-
-— É, irmão. Quando esvaziar uma, já tenho a próxima.
+— Deixa duas aqui na sombra. — Kord afastou as botas pra dar espaço ao robô.
 
 O’reilly abriu a própria cadeira.
 
@@ -530,11 +522,7 @@ Ri.
 
 — Típico.
 
-— Mas de antes... — Ela mexeu na areia com o dedo. — Engraçado. Lembro de sair de lá com ele. De estar no corredor. Não lembro de como era a gente lá dentro.
-
-Ela ficou um tempão mexendo na areia.
-
-— Do Eric lá dentro, não. Engraçado... deve fazer tempo demais.
+— Antes disso... Lembro de sair da ala com ele, de estar no corredor. — Ela mexeu na areia com o dedo.
 
 Vivian tocou seu braço. Amanda sorriu um pouco.
 
@@ -603,7 +591,7 @@ O sujeito ergueu a garrafa. Outros repetiram meu nome. Adorei. Pedi mais uma rod
 
 Hardman veio atrás de mim de novo.
 
-— Poderia parar de anunciar seu nome para desconhecidos?
+— Jasmey, pare de dizer seu nome para todo mundo.
 
 — Quer que anuncie o teu também?
 
@@ -613,11 +601,11 @@ Hardman veio atrás de mim de novo.
 
 Ele segurou meu braço.
 
-— Jasmey. Por favor, escute o que estou tentando lhe dizer.
+— Jasmey, escute um pouco.
 
 Dessa vez nem parecia irritado.
 
-— Nós acabamos de sair da Lebargan. Não sabemos se Nastácia enviou alguém atrás de vocês. Não sabemos quem está recebendo os registros da Princesa. Já deixamos rastros em vários sistemas. Uma hora alguém vai nos encontrar.
+— Nós acabamos de sair da Lebargan. Não sabemos se Nastácia enviou alguém atrás de vocês. Não sabemos quem mais tem acesso aos registros da Princesa, além do Mestre. Já deixamos rastros em vários sistemas. Uma hora alguém vai nos encontrar.
 
 — Se alguém encontrar a gente, a gente dá um jeito.
 
@@ -629,7 +617,7 @@ Olhei pra fogueira. Kord tava cantando, O’reilly conversava com o sujeito de s
 
 Ele me encarou.
 
-— Não estou pedindo que voltem a viver acorrentados. Estou pedindo que pense no que pode acontecer com eles.
+— Ninguém está pedindo que voltem a viver acorrentados. Só pense no que pode acontecer com eles.
 
 Não gostei daquela resposta. Principalmente porque eu sabia que ele não tava falando só de dinheiro.
 
@@ -715,7 +703,7 @@ O’reilly aproximou-se do homem e indicou o painel.
 
 — O Mestre esperava que já tivesse sido feita.
 
-— Entendo. Mas acho que ele prefere receber o que lhe devem a ter de procurar outra tripulação pelo espaço.
+— Se nos der um prazo, podemos acertar a entrega com um dos representantes dele. O senhor não vai precisar mandar outra nave atrás da nossa.
 
 O homem olhou pra O’reilly. Depois pra mim.
 
@@ -747,7 +735,7 @@ Hardman ficou olhando a nave decolar.
 
 — Não precisa começar.
 
-— Na próxima volta iremos ao estaleiro e organizaremos a entrega. Não temos mais tempo para adiar isso.
+— Na próxima volta, vamos ao estaleiro resolver essa entrega.
 
 — Três voltas, Hardman. Sei contar. Primeiro vamos sair desse sistema.
 

@@ -12,33 +12,33 @@ O piloto olhou na nossa direção. Rask fez sinal pra que fechasse a porta que s
 
 Hardman tava sentado no chão, perto da grade, e tinha passado um bom tempo olhando pra um painel do outro lado do corredor. Abaixei-me junto ao sujeito.
 
-— Não ouviu aquela merda, Hardman? Se o Tzough estiver com eles, a gente vai ter que chegar na Fera antes que ela mude de rota.
+— Se o Tzough estiver com eles, a gente precisa chegar lá antes que a Fera mude de rota, Hardman.
 
-— Ouvi perfeitamente. Também ouvi que nossos anfitriões estão com um problema.
+— Eu sei. Escute o que estão dizendo lá fora.
 
 O engenheiro apontou para o teto. Havia duas pequenas lâmpadas junto à porta da cela. Uma delas acendia sempre que alguém passava pelo corredor.
 
-— Quando nos trouxeram para cá, o guarda teve dificuldade para fechar a grade. Utilizou um instrumento de manutenção naquele painel.
+— Viu a ferramenta que o guarda usou para fechar a grade? Encaixou naquele painel.
 
 — Parece aquela garra que a gente usou na prisão, Hardman.
 
-— Não é do mesmo modelo, mas acredito que sirva para manutenção do sistema de fechamento.
+— Não é o mesmo modelo, mas deve servir para abrir o mecanismo da trava.
 
 Olhei pro sujeito que guardava a passagem. Tava comendo alguma coisa que tinha tirado de uma embalagem, e a ferramenta permanecia junto ao cinturão.
 
-— Se conseguir trazer o cara até aqui, tu acha que dá pra pegar o negócio?
+— Se eu trouxer o cara até aqui, dá pra pegar o negócio?
 
 Hardman fez que não com a cabeça.
 
-— Não gostaria de iniciar uma luta dentro de uma cela. E ainda não sei se conseguirei utilizá-lo para liberar a grade. Vamos esperar para ver o que acontece com a inspeção.
+— Não vamos brigar dentro de uma cela, Jasmey. Nem sei se consigo abrir a grade com aquilo. Espere a inspeção.
 
 Encostei-me na parede. Se o Tzough tava com o pessoal, não queria ficar esperando a porra da inspeção. Tinha imaginado Buni encontrando a mulher, o Kord enchendo a cara e O’reilly tentando convencer os dois a voltarem pra nave. Agora só conseguia pensar na maneira como aquele velho recebia os trabalhadores.
 
-— Hardman, tu viu a cara do Buni naquela gravação? Se o Tzough descobrir que mandaram aquela mensagem, porra...
+— Viu a cara do Buni naquela gravação, Hardman? Se o Tzough descobrir que mandaram aquela mensagem...
 
 O engenheiro deixou de olhar para o painel.
 
-— Eu vi, Jasmey. E conheço aquele lugar tão bem quanto você. Deixe-me descobrir como sairemos daqui.
+— Eu também estava naquela nave, Jasmey. Deixe-me pensar.
 
 A primeira ordem da Sombra foi dirigida às duas embarcações.
 
@@ -100,7 +100,7 @@ Hardman apontou.
 
 O aparelho tava a pouca distância da grade, mas não conseguíamos alcançá-lo com as mãos. Abaixei-me e tirei a jaqueta. Fiz uma bola com a roupa e tentei jogar uma das mangas por cima da ferramenta.
 
-— Que pretende fazer com isso?
+— O que vai fazer com isso?
 
 — Puxar aquela porra pra cá.
 
@@ -108,17 +108,15 @@ Na primeira tentativa, acertei o painel e a manga caiu no chão. Na segunda, con
 
 — Espero que não tenha danificado o conector.
 
-— Se tiver danificado, tu já tem o que fazer enquanto eu tento abrir a porra da grade.
-
-O engenheiro examinou o aparelho enquanto se arrastava até a extremidade da cela. A grade tinha um pequeno compartimento de serviço voltado pro interior, junto ao mecanismo de fechamento. Hardman havia reparado nele durante a viagem. O instrumento de manutenção encaixou-se ali.
+Recolhi a jaqueta e deixei-a sobre o banco. Hardman se arrastou até a extremidade da cela. A grade tinha um pequeno compartimento de serviço voltado pro interior, junto ao mecanismo de fechamento. Hardman havia reparado nele durante a viagem. O instrumento de manutenção encaixou-se ali.
 
 O sujeito passou alguns ectons examinando as leituras.
 
-— A trava não está respondendo ao comando normal. Deve ter entrado em modo de emergência durante a falha de energia.
+— A trava entrou em modo de emergência. O comando normal não responde.
 
 — Então não dá pra abrir essa merda pelo painel?
 
-— Pelo comando normal, não. Ainda posso verificar o mecanismo de manutenção.
+— Vou tentar pelo acesso de manutenção.
 
 Hardman pediu que eu segurasse a ferramenta enquanto ele verificava a proteção do mecanismo. Não sei exatamente o que fez, mas ouvi um pequeno estalo e a grade se moveu alguns centímetros.
 
@@ -130,13 +128,11 @@ Do outro lado do corredor, alguém gritou que a equipe da Sombra havia acoplado 
 
 Hardman olhou pra mim.
 
-— Antes que faça alguma coisa, não vamos lutar contra a polícia, Jasmey.
+— Não atire nos policiais, Jasmey.
 
-— Porra, Hardman, atirei naquela nave UMA VEZ!
+— Tá bom, porra.
 
-Ele me entregou a jaqueta.
-
-Assim que saímos da cela, fui atrás do compartimento onde haviam guardado nossos pertences. Tive de abrir três caixas até encontrar a bolsa de Hardman. O engenheiro ainda tava tentando me convencer a não enfiar a cabeça na primeira passagem de onde viesse um disparo. Minha pistola tava junto às armas dos caçadores, numa bancada próxima à porta.
+Voltei a vestir a jaqueta. Assim que saímos da cela, fui atrás do compartimento onde haviam guardado nossos pertences. Tive de abrir três caixas até encontrar a bolsa de Hardman. O engenheiro ainda tava tentando me convencer a não enfiar a cabeça na primeira passagem de onde viesse um disparo. Minha pistola tava junto às armas dos caçadores, numa bancada próxima à porta.
 
 Hardman pegou o próprio painel e o comunicador. Pediu que não ligasse o meu até estarmos longe da equipe policial.
 
@@ -150,7 +146,7 @@ Encontramos o sujeito que nos trouxera comida. Tava caído junto à parede, segu
 
 Apontei a pistola.
 
-— Deixa essa merda aí. Teus amigos tão precisando de ajuda lá na frente.
+— Larga essa merda aí.
 
 O homem largou a arma. Hardman se abaixou perto dele.
 
@@ -160,7 +156,7 @@ O homem tentou mexer o braço e gemeu.
 
 O engenheiro olhou o ferimento e indicou o compartimento onde havíamos encontrado nossas coisas.
 
-— Há uma equipe de abordagem na outra extremidade da nave. Fique fora da passagem e peça ajuda quando chegarem.
+— A polícia está entrando por lá. Saia da passagem e peça ajuda quando chegarem.
 
 Puxei o Hardman pelo braço. Não tínhamos tempo pra ficar tomando conta dos sujeitos que pretendiam nos vender.
 
@@ -182,9 +178,9 @@ O piloto saiu correndo. Sentei no lugar dele e comecei a verificar os controles.
 
 O engenheiro colocou o painel diante dos controles auxiliares. Retirou o Astrolábio da cobertura da minha prótese e conectou-o ao equipamento. A imagem da embarcação demorou a se formar. Não havia um registro idêntico à nave, mas alguns dos componentes correspondiam a modelos que o projetista havia analisado.
 
-— Há um controle de emergência para a unidade de acoplamento. É independente do sistema principal. Vou precisar verificar se o mecanismo de vedação está funcionando.
+— Esse modelo tem um controle de emergência separado. Preciso conferir a vedação antes de soltar a unidade.
 
-— Então verifica depressa. O pessoal tá vindo.
+— Tá vendo aquela merda na câmera, Hardman? O pessoal tá vindo.
 
 Hardman pediu que esperasse. Chamou a unidade policial pelo canal interno e informou que a passagem entre as embarcações precisava ser evacuada por causa da perda de proteção lateral.
 
@@ -192,7 +188,9 @@ Uma voz respondeu que havia oficiais dentro da nave e ordenou que permanecêssem
 
 — Não vou desconectar enquanto houver alguém na estrutura de transferência — disse Hardman.
 
-Eu tava vendo a nave da Sombra pelo visor e ouvindo o Rask berrar atrás de nós. Mesmo assim, o filho da puta do Hardman não tirava a mão do controle enquanto houvesse alguém na passagem. Tive que esperar.
+Eu tava vendo a nave da Sombra pelo visor e ouvindo o Rask berrar atrás de nós. Lembrei da Luna esperando o Hardman conferir o casco em Valon, mesmo com o sinal do velho lá embaixo. Se mandasse o Hardman soltar aquela merda agora, o baixinho ia ter que escolher entre me escutar e matar alguém.
+
+— Avisa quando puder soltar. Eu cuido da porta.
 
 Rask apareceu no corredor, com dois homens atrás dele. Um deles carregava a arma com dificuldade. Quando me viu nos controles, o desgraçado do queixo de metal começou a berrar.
 
@@ -200,11 +198,11 @@ Atirei na proteção da porta antes que conseguisse apontar sua pistola. Hardman
 
 — ABRE ESSA MERDA, BADROCK!
 
-— Tô ocupado, Rask!
+Não respondi. Mantive a pistola perto dos controles.
 
 Ouvi o Rask gritar mais uma vez. Depois os disparos cessaram. O pessoal da Sombra anunciou pelo comunicador interno que havia detido os caçadores, que o setor comprometido precisava ser evacuado e que os responsáveis pela nave deveriam aguardar o retorno da equipe. Hardman esperou que confirmassem a retirada dos últimos homens, incluindo os feridos, para a unidade de abordagem. O indicador de transferência confirmou o fechamento da escotilha externa. O engenheiro recolheu a estrutura de acoplamento.
 
-— Agora podemos nos afastar da unidade. Não teremos muito tempo.
+— Pode sair, Jasmey. A escotilha está fechada.
 
 Aumentei o impulso.
 
@@ -220,7 +218,7 @@ A almirante não precisava sequer ter perguntado quem tava pilotando a nave. A i
 
 — Desative os propulsores.
 
-— Infelizmente, senhora, acabamos de encontrar um assunto bastante urgente pra resolver.
+— Depois a gente conversa, almirante. Tô com um probleminha aqui.
 
 Cyrus olhou pra outra tela.
 
@@ -228,7 +226,7 @@ Cyrus olhou pra outra tela.
 
 Hardman abriu a boca. Olhei pro sujeito.
 
-— Não pela pessoa que está pilotando esta embarcação — respondeu ele. — Os homens que nos capturaram foram retirados pela sua equipe. A nave está com a proteção lateral comprometida.
+— Não, almirante. Seus oficiais já retiraram os homens que nos capturaram. A proteção lateral está comprometida.
 
 — Então entreguem a embarcação.
 
@@ -238,7 +236,7 @@ Hardman olhou pro mapa. Fiz sinal de que ainda não tínhamos terminado.
 
 — Recebemos. Estamos verificando a origem. Não interfiram na operação.
 
-— Reconhecemos as pessoas naquela gravação. Acreditamos que tenham sido levadas por traficantes. Precisamos consultar o registro completo.
+— Conhecemos as pessoas da gravação, almirante. Podem ter sido vendidas a piratas. Precisamos dos dados da rota.
 
 Cyrus ficou olhando pra ele.
 
@@ -248,29 +246,27 @@ Desliguei a transmissão.
 
 — Jasmey!
 
-— Se a gente parar, vai ficar preso de novo, Hardman. Tu acha que aquela mulher esqueceu a porra da prisão?
+— Se a gente parar, vai ficar preso de novo, Hardman. Ela não esqueceu aquela merda da prisão.
 
 O engenheiro abriu os registros de navegação da nave. O piloto de Rask havia mantido os dados do pedido de emergência no painel. Hardman copiou o arquivo enquanto eu tentava manter distância da unidade que nos acompanhava. Pedi que voltasse a gravação até o momento em que o O’reilly apareceu. Reconheci a estrutura dos suportes de energia atrás do barbudo, aquela mesma porra de metal atravessando o teto das máquinas. O Hardman tinha trabalhado perto dali. Ele abriu também os registros da Fera que Sargas havia nos entregado, com a imagem externa da embarcação e a identificação do ataque.
 
-— Temos três posições registradas e um trecho de rota enviado junto à mensagem. É o mesmo tipo de registro que Sargas nos entregou.
+— Temos três posições e um trecho da rota que eles mandaram. Veja aqui.
 
 — E onde tá a Fera?
 
 Hardman examinou as posições. Destacou uma delas, depois ampliou a região à frente. O trecho informado correspondia a um corredor comercial que a embarcação teria condições de alcançar dentro do intervalo indicado.
 
-— Se eles continuaram nesta direção, deverão chegar às proximidades deste cruzamento. Não posso garantir que ainda estejam seguindo a rota.
+— Se continuaram nessa direção, devem passar por este cruzamento. Só não sabemos se mudaram de rota.
 
 — Dá pra chegar antes?
 
-— Podemos alcançar o trecho previsto. A nave tem energia suficiente, desde que não precisemos fazer muitos desvios.
+— Dá, se não precisarmos desviar muito. Temos energia para chegar lá.
 
 Marquei uma trajetória de saída. A Sombra continuava perto. Não tinha como iniciar a dobra sem antes nos afastarmos da embarcação que tentava nos alcançar.
 
 Hardman conferiu os avisos de pressão dos compartimentos. O setor de transferência permanecia isolado, mas o sistema de comunicação interna funcionava.
 
-— A equipe de abordagem confirmou a retirada dos detidos, Jasmey. A almirante quer que retornemos para a inspeção.
-
-— Se ainda tiverem o Rask aí, manda um abraço pro desgraçado.
+— A almirante quer que voltemos para a inspeção.
 
 Olhei pro radar. A embarcação que perseguia a escolta dos caçadores tinha desaparecido do alcance dos nossos instrumentos. A outra permanecia atrás de nós, com duas unidades menores. Uma segunda patrulha respondeu ao pedido de reforço de Cyrus e começou a se aproximar do corredor. Se eu tentasse voltar pro corredor original, ia passar por elas.
 
@@ -278,7 +274,7 @@ Havia uma trajetória livre em direção ao cruzamento indicado no registro. Aum
 
 Hardman olhou pra direção que eu havia escolhido. Depois olhou pras naves da Sombra.
 
-— Jasmey, nossa trajetória coincide com o trecho previsto da Fera. Se continuarem atrás de nós, vão chegar lá também.
+— Jasmey, você está levando a Sombra direto para a Fera.
 
 Parei de mexer nos controles.
 
@@ -292,13 +288,13 @@ Sorri.
 
 Ele me olhou de um jeito que não gostei muito.
 
-— Suponho que essa não fosse a sua intenção quando escolheu a rota.
+— Você acabou de pensar nisso, não foi?
 
-— Agora é. Manda pra almirante o que tu encontrou.
+— Acabei. Manda pra ela o que encontrou.
 
 O engenheiro passou a mão pela testa.
 
-— Precisamos informar a almirante sobre a Fera. Não pretendo conduzir uma equipe policial a uma situação de combate sem que saibam o que encontrarão.
+— Vou avisar sobre a Fera. Não vou colocar os policiais no meio de uma batalha sem avisá-los.
 
 — Manda os dados pra ela. Só não conta que a gente vai entrar naquela porra.
 
@@ -306,9 +302,9 @@ Hardman abriu o comunicador.
 
 Finalmente conseguimos iniciar a dobra. Hardman verificou mais uma vez os avisos dos compartimentos e deixou o setor danificado isolado. Não precisávamos de mais uma merda pra consertar durante a viagem.
 
-Hardman enviou a Cyrus a identificação da Fera, a comparação com os registros de Sargas e o trecho de rota do Cronógrafo. O envio ficou aguardando o próximo relé. Tinha transmitido a identificação e parte dos dados antes de iniciarmos a viagem. O resto chegaria assim que estivéssemos novamente ao alcance da rede.
+Antes de iniciarmos a dobra, Hardman conseguiu transmitir a identificação da Fera e parte da comparação com os registros de Sargas. O trecho da rota e o restante dos dados ficaram aguardando o próximo relé.
 
-O engenheiro guardou o painel. Aproveitei o tempo em que não precisava mexer nos controles pra afastar a pequena proteção que cobria a parte interna do antebraço de metal.
+O engenheiro guardou o painel e acomodou o Astrolábio de volta sob a cobertura da minha prótese. Aproveitei o tempo em que não precisava mexer nos controles pra afastar a pequena proteção que cobria a parte interna do antebraço de metal.
 
 — Ô, Hardman.
 
@@ -330,7 +326,7 @@ O sujeito não tocou nela. Aproximou-se e examinou os dois arcos, a ponta de arp
 
 Hardman tirou os óculos.
 
-— Jasmey, eu lhe perguntei sobre isso depois que Amanda foi capturada.
+— Perguntei sobre essa chave depois que levaram Amanda, Jasmey.
 
 — Eu sei. Ela tava comigo quando descobri a chave. Foi o Peron que me entregou o objeto de onde saiu essa porra.
 
@@ -340,21 +336,27 @@ Contei ao sujeito o que havia acontecido na Prosépina, a palavra que tinha deci
 
 Virou a chave para que eu visse as letras. Balancei a cabeça antes que perguntasse. Já tinha passado um bom tempo tentando descobrir o que aquela porra significava.
 
-Ele devolveu a peça.
+Ele colocou a peça sobre o painel.
 
-— Poderia ter me contado tudo isso antes de procurarmos o Astrolábio. Poderíamos ter considerado a possibilidade de que a captura de Amanda estivesse relacionada a esta chave.
+— Se tivesse me contado antes de irmos para Valon, pelo menos saberíamos que a captura de Amanda podia ter relação com isso.
 
-Não tinha muito o que dizer. O engenheiro deixou a chave sobre o painel.
+Não tinha muito o que dizer.
 
 — Por que resolveu me contar agora, Jasmey?
 
 Olhei praquela porra de metal. Se o Hardman quisesse, poderia entregá-la à polícia e pedir que nos deixassem em paz. Por algum motivo, não tava mais tão preocupado com essa possibilidade.
 
-— Porque tu precisa saber, Hardman.
+— Porque você precisa saber, Hardman.
 
-Hardman recolocou os óculos e continuou olhando para a chave. Não disse que tava tudo bem nem que tinha esquecido a conversa em Doldon. Pediu que guardasse a peça em outro lugar assim que tivéssemos condições de reparar o braço.
+Hardman recolocou os óculos e ficou olhando para a chave.
 
-A nave começou a receber os sinais do farol de rota mais próximo. Guardei a peça, e Hardman voltou ao assento auxiliar. A trajetória que havíamos escolhido passava perto de uma região de trânsito de carga. Reduzi a dobra antes de chegarmos ao cruzamento.
+— Há mais alguma coisa que preciso saber?
+
+Não me veio mais nada à cabeça. Balancei a cabeça.
+
+O engenheiro apontou para a proteção do braço. Pediu que tirasse a chave dali quando tivéssemos condições de reparar a prótese.
+
+A nave começou a receber os sinais do farol de rota mais próximo. Guardei a peça, e Hardman voltou ao assento auxiliar para conferir o envio dos dados à Sombra. A trajetória que havíamos escolhido passava perto de uma região de trânsito de carga. Reduzi a dobra antes de chegarmos ao cruzamento.
 
 As estrelas voltaram a ocupar o visor.
 

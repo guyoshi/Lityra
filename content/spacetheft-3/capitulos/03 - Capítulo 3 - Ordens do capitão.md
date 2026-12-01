@@ -170,7 +170,15 @@ Hardman afastou a mão da gaveta. Ficou olhando pro sujeito por alguns instantes
 
 — Você sabia que viria para cá?
 
-— Soube pra onde a gente vinha antes de sair da nave. Não sabia o que ela pretendia fazer aqui dentro. Juro por...
+— Soube pra onde a gente vinha antes de sair da nave. Não sabia o que ela ia fazer aqui dentro. Fui atrás dos caçadores depois de Valon, Lias, mas eles já tinham partido.
+
+Hardman continuou olhando pro sujeito.
+
+— E agora está aqui com uma arma.
+
+Kurt olhou pra pistola na própria mão.
+
+— Lias...
 
 — Ela está aqui?
 
@@ -526,7 +534,7 @@ Ela me olhou. Estendeu a mão e apertou meu braço esquerdo.
 
 Kord abriu a boca pra falar, mas acabou ficando quieto. Buni apareceu na entrada com um recipiente de água e o Cronógrafo. Entregou o instrumento ao careca e deixou a água sobre a bancada.
 
-Ficamos com Vivian até que a mulher da instalação médica confirmou que ela podia voltar aos alojamentos. Kord foi acompanhá-la. O’reilly me esperava na passagem.
+Ficamos com Vivian até que a mulher da instalação médica confirmou que ela podia voltar aos alojamentos. Kord fez um sinal pra ruiva e esperou a resposta. Ela apontou pra bolsa que ele segurava, depois pegou a mão livre dele. Os dois foram embora juntos. O’reilly me esperava na passagem.
 
 — Ainda podemos ir atrás daquela carga, irmão. É um trabalho que talvez ajude a resolver parte do que aconteceu aqui.
 

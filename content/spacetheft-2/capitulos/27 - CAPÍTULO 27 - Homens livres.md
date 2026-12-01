@@ -410,13 +410,15 @@ Vivian começou a rir. Fez sinal de que tava bem. O careca olhou pra mim.
 
 — Disseram que ela não pode carregar nada nem tentar usar aquela merda de poder enquanto não recuperar as forças.
 
-— Então não deixa ela fazer isso.
+— E você, Vivian? Vai descansar dessa vez?
 
-A ruiva me olhou e fez um sinal que reconheci perfeitamente. Mandou que cuidasse do meu braço.
+A ruiva fez um sinal que reconheci perfeitamente. Mandou que cuidasse do meu braço.
 
 — Tá bom, Vivian.
 
-Kord caiu na risada.
+Kord riu e se abaixou pra falar com ela. Fez dois sinais, e a ruiva apontou pro corredor dos alojamentos. O careca beijou a testa dela.
+
+— Tá bom, querida. Depois eu arranjo um quarto pra nós dois. Se tiver uma cama inteira naquela porra de nave, já tá ótimo.
 
 O’reilly pediu que nos reuníssemos com os trabalhadores que pretendiam ficar. Encontramos uma sala próxima às máquinas onde havia bancos suficientes. Genrir chegou com o tricórnio de Tzough numa mão e uma garrafa na outra. Pedi que colocasse as duas coisas sobre a mesa.
 
