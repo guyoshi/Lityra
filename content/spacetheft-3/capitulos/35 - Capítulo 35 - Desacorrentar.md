@@ -1,1 +1,633 @@
+Quando cheguei ao convés, Nastácia já tava junto ao posto que ficava perto da escada da torre. Havia um Dale tentando fechar uma das passagens. A mulher pediu que chamasse os responsáveis pelo armamento.
 
+— Capitã, perdemos a comunicação com o pessoal da popa.
+
+— Utilize o posto do conselho.
+
+O sujeito olhou pro painel. Uma das naves que o Kurt trouxera passou do outro lado da barreira, e o convés se iluminou por um instante. A descarga atingiu a proteção acima da torre. Nastácia manteve a mão junto à espada enquanto o Dale tentava restabelecer o contato.
+
+— NASTÁCIA!
+
+Ela virou a cabeça.
+
+O homem que tava no posto olhou pra mim e levou a mão à arma.
+
+— Não precisa — disse a capitã.
+
+Ele ficou onde estava. Nastácia apontou pro painel.
+
+— Quero a confirmação de que o armamento está disponível.
+
+O sujeito voltou a trabalhar. Tentei ir até ele, mas a mulher se colocou na minha frente.
+
+— Pensei que estivesse interessado em recuperar seus amigos.
+
+— E tô. Só falta resolver uma coisinha aqui.
+
+A capitã olhou pro meu braço. Tava com a mão de metal aberta, e a outra ainda tinha um pouco do sangue do Vek entre os dedos.
+
+— Deixou sua arma lá embaixo?
+
+— Parece que sim.
+
+Havia uma espada caída junto a uma das estruturas que sustentavam as velas. Vi um Dale sentado perto dela, com uma das pernas estendida sobre o piso. O sujeito tinha conseguido colocar uma faixa no ferimento e tentava alcançar o comunicador. Aproximei-me devagar.
+
+— Preciso disso aí, meu caro.
+
+Ele levantou a cabeça. Olhou pra capitã e depois pra espada. Não tentou impedir que eu a pegasse.
+
+Nastácia aguardou até que voltasse.
+
+— Ainda pretende me desafiar?
+
+Ergui a espada. A empunhadura era um pouquinho menor que a que costumava utilizar quando era Dale, e a ponta raspou o piso antes que conseguisse segurá-la direito.
+
+— Dessa vez tu não vai ter o Major pra mandar atrás de mim.
+
+A mulher desembainhou a sua.
+
+Tinha passado uma porrada de tempo imaginando como seria lutar contra a Nastácia. O Vek costumava dizer que a gente teria sorte se conseguisse tocar a capitã com a ponta da espada durante um exercício. O Eric discordava. Dizia que conseguiria derrubá-la se tivesse outra pessoa pra acompanhá-lo.
+
+Naquela época eu tinha os dois braços, e nem assim teria conseguido defender o primeiro golpe dela.
+
+A lâmina bateu na minha. Tive de dar dois passos pra trás pra não deixar que chegasse ao meu rosto. Nastácia avançou enquanto tentava recuperar a posição e acertou a parte de dentro do meu braço esquerdo com o cabo da espada.
+
+Quase larguei a arma.
+
+Puxei a espada com a mão de metal e afastei a mulher. Ela desviou da ponta, segurou meu pulso esquerdo e me jogou na direção de uma das colunas. Bati com o ombro contra o metal.
+
+— Você continua oferecendo a mesma abertura.
+
+— Valeu pela dica, capitã.
+
+Ela voltou a avançar. Consegui defender o golpe e acertar a parte inferior da roupa dela com a lâmina. Nastácia recuou antes que pudesse atingi-la de novo. A mulher olhou pro tecido cortado e se aproximou pela direita.
+
+Tive de mudar a maneira de segurar a espada. O desgraçado do braço de metal conseguia suportar a pancada, mas a região onde tava preso ao meu corpo doía pra caralho quando a mulher acertava a arma.
+
+Ela percebeu.
+
+No golpe seguinte tentou me atingir perto do ombro. Afastei a lâmina e consegui empurrá-la contra a parede do posto. A mulher ergueu a perna e acertou meu lado esquerdo. A dor foi tanta que perdi a força na mão que ainda era minha.
+
+— Puta merda.
+
+Nastácia se afastou. O Dale que examinava o painel recebeu uma comunicação.
+
+— Capitã, o pessoal das máquinas não está respondendo à ordem de preparação.
+
+— Chame Samara.
+
+O homem tentou abrir o canal.
+
+Corri na direção do posto. A mulher me alcançou antes que conseguisse chegar lá. Segurou a parte de trás da minha jaqueta e puxou-me com tanta força que caí de costas.
+
+A espada dela desceu. Coloquei a minha na frente do peito e consegui impedir que a ponta chegasse até mim. Nastácia fez força sobre a arma. Tive de apoiar a mão de metal contra a lâmina pra afastá-la.
+
+— O que vai fazer com aquela porra de arma? — perguntei.
+
+— Defender a Lebargan.
+
+— Defendeu a Lebargan bastante lá em Luméria, hein?
+
+Empurrei a espada. A capitã soltou uma das mãos e tentou me agarrar pelo pescoço. Consegui levantar a perna entre nós e jogá-la pro lado. Rolei até a base da coluna e fiquei de joelhos, procurando recuperar o ar.
+
+O Dale junto ao painel não recebeu resposta.
+
+— A Samara não confirma a autorização, capitã.
+
+Nastácia olhou pra ele.
+
+— Então encontre alguém que possa fazê-lo.
+
+O sujeito abriu outro canal. A mulher veio na minha direção.
+
+Apoiei a mão no metal e me levantei.
+
+— Tu vai fazer isso com todo mundo que não quiser mais obedecer?
+
+Ela apontou a espada pra mim.
+
+— Você sabe o que acontece com uma nave quando seus ocupantes deixam de cumprir as ordens.
+
+— Sei.
+
+Tinha visto uma nave minha cair com um monte de gente dentro dela.
+
+Nastácia avançou. Consegui me afastar da coluna antes que a lâmina atingisse o metal. Acertei-lhe o braço com a parte plana da espada. Ela segurou a minha jaqueta e me fez perder o equilíbrio. Tive de agarrar a mulher pelo ombro pra não cair sozinho.
+
+O tecido da roupa dela rasgou perto da gola. Vi duas pequenas extremidades metálicas presas à parte interna, junto ao peito. Reconheci a forma de uma delas antes que Nastácia me acertasse com a cabeça.
+
+Afastei-me.
+
+— Tá carregando as duas, hein?
+
+Ela ajeitou a roupa.
+
+— Não são suas, Jasmey.
+
+— Uma delas tava comigo até tu mandar aquela porrada de nave atrás da gente.
+
+A mulher apontou a lâmina pro meu pescoço.
+
+— E o que conseguiu fazer com ela?
+
+Puta merda.
+
+Tinha passado tanto tempo carregando aquela chave escondida dentro do braço e, depois, na jaqueta. Tinha imaginado entrar na Lebargan e colocar a peça em algum lugar que o Sr. Peron me ajudasse a encontrar. Quando consegui descobrir o que precisava fazer, já tinha perdido quase tudo que trouxera comigo.
+
+— Conheceu o Peron durante um tempão, né?
+
+Nastácia manteve a espada erguida.
+
+— Ele foi um excelente Dale.
+
+— Pois é.
+
+Avancei.
+
+A mulher bloqueou a espada e desviou do meu braço. Tentei acertá-la novamente e precisei me proteger quando a lâmina veio de baixo. Nastácia me obrigou a recuar até a região aberta do convés, longe do posto.
+
+Ouvi alguém chamar meu nome. O Kord apareceu junto à escada que dava acesso ao setor de manutenção. Tava apoiado no braço de um dos trabalhadores. Vivian vinha atrás dele com Silver.
+
+— BADROCK!
+
+Olhei pros três.
+
+— Tira a menina daqui, porra!
+
+O careca apontou pro outro lado do convés. Havia um grupo de Dales descendo da torre. Reconheci a Samara entre eles.
+
+Nastácia viu Silver.
+
+— Traga a criança.
+
+A Samara parou.
+
+— Capitã, os responsáveis pelo armamento estão aguardando a confirmação do conselho.
+
+— Eu já dei a ordem.
+
+— Eu sei.
+
+A mulher olhou pro Dale que trabalhava junto ao posto. Aproximei-me da capitã antes que pudesse ir até Silver.
+
+— A menina não vai a lugar nenhum contigo.
+
+Nastácia virou a espada na minha direção.
+
+Samara chamou os homens pelo comunicador. Ouvi a resposta de um sujeito que dizia que havia gente tentando interromper o funcionamento do armamento. A mulher pediu que aguardassem a chegada dos técnicos.
+
+— Zekko? — chamou Kord pelo aparelho.
+
+A voz do sujeito chegou fraca.
+
+— Tô com o pessoal daqui. O engenheiro mandou uns registros. Os caras tão procurando o controle de serviço.
+
+Kord disse alguma coisa que não consegui ouvir. Nastácia veio pra cima de mim outra vez.
+
+Fiquei entre ela e a escada.
+
+A lâmina raspou minha jaqueta e acertou o antebraço de metal. Consegui segurá-la por um instante, mas a mulher puxou a espada e abriu um corte na minha mão esquerda. Soltei a arma. Nastácia ergueu a dela.
+
+Abaixei-me e fui pra cima da mulher. Agarrei-a pela cintura e empurrei-a contra o piso. A capitã bateu com o cotovelo na minha nuca. A dor no lado esquerdo voltou quando tentei me levantar. Ela conseguiu colocar o joelho entre nós e me afastou.
+
+Procurei minha espada. Tava perto de um dos cabos presos ao convés. Corri pra lá enquanto a Nastácia se levantava. Consegui apanhá-la com a mão de metal.
+
+A capitã veio atrás de mim. Tive de recuar até a proteção que havia junto à extremidade do convés. Do outro lado, a superfície escura da Lebargan descia até a barreira. Dava pra enxergar algumas naves do Kurt se afastando da região em que os canhões ainda disparavam.
+
+Uma descarga atingiu a torre atrás de nós. O convés tremeu, e a mulher precisou dar um passo pro lado pra recuperar o equilíbrio.
+
+Acertei-lhe a espada.
+
+Nastácia conseguiu afastar a lâmina, mas a ponta atingiu a parte de cima do braço dela. Vi sangue na manga. A mulher voltou a olhar pra mim. Tinha uma expressão que eu conhecia bastante bem. Era a mesma cara que fazia quando alguém errava um exercício que ela considerava fácil.
+
+— Você aprendeu a lutar nesta nave.
+
+— Pois é.
+
+Ela avançou. A espada bateu na minha duas vezes antes que conseguisse me afastar da proteção. Tentei devolver o golpe, e a mulher desviou com tanta facilidade que quase me fez cair pra frente.
+
+Ouvi a voz do Hardman.
+
+— JASMEY!
+
+Virei a cabeça por um instante. O engenheiro vinha pelo acesso da torre, com a bolsa sobre os joelhos. Amanda empurrava a cadeira, e um dos Dales que haviam acompanhado Dock ajudava Seel a se mover.
+
+Nastácia acertou minha espada e me fez recuar.
+
+— Olhe para mim!
+
+A voz da mulher fez com que levantasse a cabeça.
+
+Por um instante, tive vontade de responder do mesmo jeito que respondia quando tava nos alojamentos de treinamento. Lembrei de ficar de pé diante dos instrutores, esperando que me dissessem onde deveria colocar a mão e quando podia voltar a olhar pra frente.
+
+Apertei a espada.
+
+— Tô olhando.
+
+A mulher tentou me atingir no peito. Consegui afastar a arma e virei o corpo. Ela segurou meu antebraço de metal, puxou-o e tentou acertar a região em que a prótese se prendia ao ombro. Deixei que me puxasse. Quando a lâmina veio, consegui baixar o braço e empurrá-la pro lado com o corpo da espada.
+
+Nastácia perdeu o apoio junto à proteção. Ainda conseguiu me acertar no rosto com a mão livre.
+
+Dei um passo pra trás. Ela tentou recuperar a posição, e dessa vez avancei antes que conseguisse colocar a espada diante do corpo.
+
+A ponta da minha lâmina atingiu a capitã abaixo do peito.
+
+A mulher segurou meu braço.
+
+Fiquei olhando pros olhos dela. Tinha imaginado aquele momento uma porrada de vezes desde que saíra de Lylac. Nunca pensei que fosse ficar tão perto do rosto da Nastácia sem que ela tivesse a arma apontada pra mim.
+
+A capitã tentou afastar a espada. A mão dela escorregou pelo meu antebraço, e o corpo começou a ceder. Puxei a lâmina e a mulher caiu de joelhos.
+
+— Capitã! — gritou um dos Dales.
+
+Nastácia tentou erguer a própria espada. A ponta bateu no piso. Ela apoiou a mão livre no chão e ficou olhando pro sangue que escorria por baixo da roupa.
+
+Amanda deixou a cadeira do Hardman junto à passagem e correu até ela.
+
+— Nastácia!
+
+A mulher ergueu a cabeça.
+
+Amanda ajoelhou-se diante dela. Tinha a espada presa ao cinturão e a manga suja do sangue do Vek. Tentou colocar a mão sobre o ferimento.
+
+— Amanda — disse a capitã.
+
+A garota afastou os cabelos do rosto. Começou a chorar quando viu o sangue entre os dedos.
+
+— Por quê?
+
+Nastácia tentou se endireitar. Amanda colocou a outra mão junto ao ombro dela.
+
+— Por que mentiu pra mim?
+
+A mulher olhou pra garota.
+
+— Você era muito pequena.
+
+— Eu vi o registro. Eu vi os meus pais.
+
+A capitã baixou a cabeça.
+
+— Já estavam mortos quando encontrei você.
+
+— Quem matou eles?
+
+Nastácia tentou respirar. A mão dela permanecia junto à espada caída.
+
+— Não os conheci. Soube o que havia acontecido quando a trouxeram até mim.
+
+Amanda apertou-lhe a roupa.
+
+— E por que eu não lembro deles?
+
+A capitã ergueu os olhos.
+
+— Queria que tivesse um lugar onde viver.
+
+— Eu lembro daquele quarto. Da nave azul. A senhora mostrou tudo aquilo pra mim. E depois... — Amanda passou os dedos pela lateral da cabeça. — Foi a senhora que fez aquilo comigo?
+
+Nastácia baixou os olhos.
+
+— Foi.
+
+— Eu tinha o Eric! A senhora matou o Eric!
+
+A garota começou a soluçar. Nastácia abriu a boca, mas não respondeu.
+
+Fiquei com a espada na mão, olhando pras duas.
+
+Hardman chamou a Vivian. A ruiva se aproximou devagar, ainda apoiada pelo Kord. Amanda olhou pra ela e voltou a apertar o ferimento da capitã.
+
+— Ajuda ela.
+
+Vivian se ajoelhou e examinou a região. Tinha as mãos trêmulas. A Nastácia tentou afastar o braço dela, mas Amanda o segurou.
+
+— Por favor.
+
+A ruiva abriu a bolsa. Colocou uma proteção sobre o ferimento e indicou ao Hardman que precisava de ajuda. O engenheiro chamou um dos Dales pra trazer o material médico do posto.
+
+Silver ficou junto ao Kord. Olhava pra mulher ajoelhada no chão.
+
+Nastácia levantou a cabeça quando percebeu que a menina tava ali.
+
+— Silver.
+
+A garota agarrou a mão do careca.
+
+— Você me conhece?
+
+A capitã fez um movimento com a mão. Amanda tentou ajudá-la a erguer o braço.
+
+— Preciso saber o que fizeram comigo.
+
+Silver olhou pra Vivian. A ruiva tinha acabado de colocar outra proteção sobre o ferimento. Fez sinal pra que a menina aguardasse.
+
+Nastácia manteve os olhos fixos nela.
+
+— Por favor.
+
+Fiquei olhando pra mulher.
+
+Não lembrava de ter ouvido a Nastácia dizer aquela porra de palavra.
+
+Silver soltou a mão do Kord e se aproximou da Vivian. A menina se abaixou um pouco, examinando o rosto da capitã. A ruiva fez sinal pra que não tocasse no ferimento.
+
+— Posso? — perguntou Silver.
+
+Nastácia assentiu.
+
+A menina colocou a mão junto ao rosto dela. Vi os dedos passarem sobre a parte queimada da pele. Uma luz fraca surgiu perto do pulso de Silver. Amanda olhou pra mão da garota, e a Nastácia fechou os olhos.
+
+A luz cresceu. Tinha visto aquela porra lá em Abissar, quando a menina encostou na minha mão. Dessa vez consegui enxergar umas formas entre os dedos dela, embora Silver nem tivesse tocado em mim.
+
+— Hardman?
+
+O sujeito ficou olhando.
+
+Havia uma menina do outro lado de uma mesa. Tinha os cabelos presos atrás da cabeça e um cordão entre os dedos. A imagem oscilava de um jeito que dificultava enxergar o rosto dela. Sobre a mesa, pequenas naves coloridas se moviam em torno de uns pontos de luz.
+
+Ouvi uma voz.
+
+— Tire-o.
+
+A menina passou o cordão pela cabeça. Três pedras de vidro caíram sobre a mesa. Uma rolou até a borda.
+
+A imagem desapareceu.
+
+Nastácia abriu os olhos. Tinha a mão fechada junto ao peito.
+
+— Eu me lembro.
+
+Silver manteve os dedos sobre o rosto dela.
+
+Uma pedra rachada apareceu entre os dedos de uma mão pequena. A rachadura ficava branca quando aproximavam a pedra da luz. A imagem mudou tão depressa que mal consegui acompanhar.
+
+Vi a mesma mesa de outro lugar. Havia uma mão adulta sobre ela, segurando um cordão de cobre. Do outro lado, a menina baixava a cabeça. Dessa vez consegui enxergar parte do rosto da criança.
+
+Nastácia virou a cabeça.
+
+— Não.
+
+A luz se espalhou sobre o rosto dela.
+
+Apareceu uma sala de paredes prateadas. Uma mulher de cabelos escuros tava deitada num equipamento, com uma série de aparelhos presos ao corpo. Reconheci a roupa dos funcionários do Império Prateado. Havia uma moça do outro lado de um vidro, batendo contra a proteção com as mãos.
+
+Ouvi a voz de um dos funcionários, embora não soubesse se o som vinha daquelas imagens ou de dentro da minha cabeça.
+
+— Senhora Belin, é necessário que a jovem permaneça imóvel.
+
+A mulher virou a cabeça na direção do vidro.
+
+A moça continuou batendo.
+
+— Mãe!
+
+A imagem mudou. Vi o rosto da jovem perto do vidro. Conhecia aquele rosto. Tinha visto as imagens antigas da capitã durante as aulas na Lebargan, antes de a mulher sofrer o acidente.
+
+Nastácia.
+
+— MÃE, ABRE!
+
+A voz dela ficou mais alta. Dois funcionários vieram pelo outro lado e tentaram afastá-la do vidro. A imagem tremeu. Ouvi a moça chamar pela mãe outra vez.
+
+— O organismo da senhora não suportará outra intervenção — disse uma voz. — Se prosseguirmos, a jovem não poderá voltar à vida que tem agora.
+
+A mulher deitada olhou na direção da filha.
+
+— Quero continuar vivendo.
+
+O funcionário aproximou-se do aparelho.
+
+— Preciso da sua autorização.
+
+— Prossigam.
+
+Silver fez um movimento com os dedos. A luz cresceu tanto que tive de proteger os olhos.
+
+A moça apareceu deitada em outro aparelho. Tava tentando levantar a cabeça, e um dos funcionários segurava-lhe os ombros. Ouvi a voz dela ficar fraca. A imagem se desfez antes que pudesse ver o que os sujeitos faziam.
+
+Depois vi um teto.
+
+Uma mão se ergueu diante dele. A pele parecia jovem. Os dedos tocaram o rosto que aparecia refletido numa superfície prateada.
+
+Era a Nastácia outra vez.
+
+— Senhora Belin?
+
+O reflexo abriu a boca.
+
+— Nastácia?
+
+A mulher tocou a superfície com os dedos. Um dos funcionários tentou aproximar-se. A imagem ficou escura.
+
+A luz junto ao pulso de Silver diminuiu. A menina afastou a mão quando a capitã agarrou o próprio rosto.
+
+— O que foi? — perguntou Amanda.
+
+Nastácia tentou olhar pra Silver.
+
+— Eu estava lá.
+
+A menina assentiu devagar.
+
+— Eu vi a menina.
+
+A capitã apertou a mão contra a testa. Tentou se levantar, mas Amanda precisou sustentá-la.
+
+— Eu vi minha filha.
+
+O Hardman levantou a cabeça.
+
+Nastácia ficou olhando pras próprias mãos. Virou uma delas, depois a outra, examinando os dedos. Começou a chorar.
+
+— Eu...
+
+A mulher olhou pro rosto de Amanda.
+
+— Eu sou Belin.
+
+Tinha ouvido o nome daquela desgraçada durante boa parte da minha vida. A mulher que tinha comandado a Lebargan antes da Nastácia. A capitã que, segundo o Sr. Peron, não permitia que ninguém fizesse uma escolha.
+
+Nastácia tinha passado uma porrada de tempo acreditando que a matara.
+
+Amanda segurou-lhe o rosto.
+
+— Olha pra mim.
+
+A mulher ergueu a cabeça.
+
+Silver recuou pra perto da Vivian. A ruiva ofereceu-lhe o braço, e Silver encostou a cabeça nele. Vivian examinou-lhe o pulso.
+
+Nastácia estendeu a mão na direção de Amanda. Afastou os cabelos castanho-claros que caíam sobre o rosto da garota e deixou a palma encostada em sua bochecha.
+
+— Minha menina.
+
+Amanda fechou os olhos. Tinha as mãos apoiadas sobre a roupa da capitã.
+
+A mão de Nastácia começou a escorregar. Amanda segurou-a antes que caísse.
+
+— Não.
+
+A Vivian tocou o braço da mulher. Tentou encontrar alguma coisa dentro da bolsa, mas parou quando voltou a examinar o rosto da capitã. O Hardman chamou a ruiva baixinho.
+
+Amanda ficou olhando pros olhos de Nastácia.
+
+— Não, porra.
+
+A mulher não respondeu. Vivian procurou o pulso dela, esperou um pouco e olhou pro Hardman. Balançou a cabeça.
+
+Amanda abaixou a cabeça e encostou o rosto na mão que ainda segurava.
+
+Deixei a espada cair junto ao piso.
+
+O Kord veio até mim. O careca me ofereceu o braço e me ajudou a sentar perto de uma das estruturas. Tinha sangue saindo do corte na mão esquerda. Vivian se aproximou e colocou uma faixa em torno dela. Tentei perguntar se a Silver tava bem, mas a ruiva apontou pra menina, que permanecia sentada junto ao Hardman.
+
+O engenheiro abriu o comunicador. Tinha deixado as leituras da estrutura do armamento disponíveis pro Zekko enquanto vinha atrás de mim.
+
+— Zekko, conseguiu falar com os responsáveis?
+
+A voz do sujeito veio do outro lado.
+
+— A Samara mandou o pessoal do posto parar de preparar o armamento. Tão esperando a gente conferir a instalação.
+
+— Não permitam que os sistemas sejam reativados. A peça que identificamos nas leituras corresponde à estrutura antiga. Preciso examiná-la antes de qualquer outra operação.
+
+— Pode deixar, engenheiro.
+
+Samara tinha voltado pro posto. Vi quando recebeu outra comunicação e chamou os homens que permaneciam perto da escada. A mulher veio na nossa direção.
+
+Olhou pra Nastácia.
+
+— A capitã...
+
+Kord balançou a cabeça.
+
+Ela ficou parada durante alguns instantes. Depois olhou pro Hardman.
+
+— Os técnicos interromperam a alimentação do armamento principal. A tripulação das torres tá pedindo instruções.
+
+O engenheiro olhou pra mim.
+
+— Peça que parem de atirar — falei.
+
+Samara ergueu o comunicador.
+
+— E as naves do lado de fora?
+
+— Kord, chama a Hex.
+
+O careca foi até o posto. O Dale que trabalhava ali abriu uma frequência de comunicação externa. Kord pediu que encaminhasse o aviso à Andrômeda.
+
+Ouvi a voz da Hex algum tempo depois.
+
+— Badrock?
+
+— Tô aqui, querida.
+
+— O pessoal da Lebargan tá pedindo que a gente pare de atirar. É contigo que eu falo agora?
+
+Olhei pra Samara.
+
+— A Nastácia morreu.
+
+A voz do outro lado ficou quieta.
+
+— Tão deixando de disparar, Hex. A gente precisa que os transportes possam sair daí.
+
+Ela pediu que mantivessem a frequência aberta. Ouvi Kurt falar alguma coisa com os pilotos. A mulher voltou ao canal.
+
+— Vou avisar o pessoal. Se os Dales voltarem a disparar, não vou deixar que acertem minhas naves.
+
+— Tá bom, querida.
+
+Samara passou a instrução pros postos. Algumas das embarcações que conseguíamos enxergar além da barreira começaram a se afastar umas das outras. Ainda havia uma porrada de coisa acontecendo na Lebargan, mas os canhões daquela região pararam.
+
+Hardman chamou Kord. Entregou-lhe o Cronógrafo e pediu que verificasse as identificações das embarcações que ainda permaneciam do lado de fora.
+
+— Precisamos saber se a Boêmia consegue sair.
+
+O sujeito assentiu. Foi até o painel com Samara.
+
+Olhei pra Amanda. A garota continuava junto à capitã, segurando-lhe a mão. Abaixei-me perto das duas.
+
+— Amanda.
+
+Ela ergueu a cabeça.
+
+Tinha vontade de falar uma porrada de coisa. De pedir desculpa pelo que havia acontecido com o Eric, de dizer que ainda podia viajar com a gente, de perguntar o que lembrava. Não consegui dizer nenhuma dessas merdas.
+
+Apontei pra roupa da Nastácia.
+
+— Preciso pegar uma coisa.
+
+Amanda olhou pro lugar que indiquei. Soltou devagar a mão da capitã e afastou o tecido junto ao peito dela.
+
+Tirei as duas chaves.
+
+Coloquei-as lado a lado na palma da mão de metal. Tinham a mesma forma, as mesmas marcas e até a porra da ferrugem no mesmo lugar.
+
+O Hardman aproximou-se com a cadeira. Mostrei-lhe as peças.
+
+— O Sr. Peron tinha razão, hein?
+
+Ele examinou as chaves e levantou os olhos.
+
+— Agora poderemos verificar o procedimento no núcleo de comando.
+
+Olhei pro posto do conselho.
+
+— A gente precisa ir lá, né?
+
+— Precisamos. Mas gostaria que alguém examinasse suas lesões antes.
+
+— Depois, engenheiro.
+
+Ele olhou pra faixa na minha mão e fez uma cara que conhecia desde a Prosépina.
+
+A voz do O’reilly chegou de longe.
+
+— BADROCK!
+
+Vi Obscuro passar acima da torre. O bicho abriu as asas e pousou na parte do convés que os Dales haviam desocupado. O barbudo tava agarrado às correias. Levantou um dos braços quando me viu.
+
+Dock apareceu pela escada com Stellar. Tinha uns trabalhadores atrás dos dois, ajudando a trazer os feridos da região dos depósitos. Buni vinha apoiado em um deles. O grandalhão tinha uma proteção junto ao nariz e uma porrada de manchas na roupa.
+
+— Ô, grandalhão!
+
+Buni sorriu.
+
+— A Madame tá com os meninos lá na nave, Jasmey.
+
+— Eu sei, cara.
+
+Ele olhou pra Nastácia e depois pras chaves que eu segurava.
+
+Dock tirou o tricórnio. Fiquei esperando que o sujeito dissesse alguma coisa. O rapaz olhou pros Dales que tinham descido com ele, ajoelhou-se e colocou a espada sobre o piso.
+
+— Jasmey.
+
+Olhei pro garoto.
+
+Um dos Dales que tava junto ao posto fez a mesma coisa. Outros vieram descendo as escadas. Alguns permaneceram de pé, conversando com os trabalhadores que tentavam passar.
+
+— JASMEY! — gritou alguém.
+
+O Kord começou a rir. O careca se abaixou junto ao banco do Hardman, apoiando a perna machucada. O engenheiro tirou os óculos e inclinou a cabeça na minha direção. Vivian se ajoelhou perto dele. Buni tentou se abaixar, mas o trabalhador que o ajudava precisou sustentá-lo.
+
+O’reilly desceu de Obscuro e ergueu a mão.
+
+— JASMEY!
+
+Outras vozes se juntaram à dele.
+
+Tinha ouvido meu nome daquele jeito antes. Lembrava de procurar o rosto do Eric no meio dos Dales. Do Vek, da Amanda, do Genrir. Tinha gostado tanto daquela porra de barulho que queria ouvir de novo toda vez que voltava de uma missão.
+
+Olhei pras escadas.
+
+Amanda se levantou. Tinha os olhos inchados e uma das mãos apertada em torno da espada. Ficou me olhando durante alguns instantes. Tentei sorrir pra ela, mas não consegui.
+
+A garota virou-se e entrou pela passagem que levava aos alojamentos.
+
+Obscuro ergueu a cabeça e soltou um grito que percorreu o convés. Os Dales voltaram a gritar meu nome.
+
+Apertei as duas chaves na palma da mão.
