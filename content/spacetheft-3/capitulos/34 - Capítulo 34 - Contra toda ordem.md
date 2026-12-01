@@ -190,9 +190,7 @@ Dock foi verificar o corredor com os outros dois Dales. Buni ficou perto de Mada
 
 O grupo atravessou dois corredores. A iluminação de emergência dificultava a leitura das identificações, e Madame precisou aproximar-se de uma delas antes de indicar a passagem correta. Encontraram o acesso de carga no fim de um compartimento que havia sido esvaziado às pressas. A estrutura móvel que permitia a retirada dos recipientes estava parada, com uma das extremidades inclinada sobre a abertura.
 
-Dock tentou acionar o controle.
-
-Dock tentou mais uma vez e afastou-se do controle.
+Dock tentou acionar o controle duas vezes antes de afastar-se.
 
 Madame entregou Lumo a uma das mulheres que haviam saído dos alojamentos e foi examinar a estrutura.
 
@@ -358,7 +356,7 @@ Buni ficou sentado com os filhos no colo. Olhou para Madame, que conversava com 
 
 Quando ela voltou, puxou-a para perto e beijou-lhe a mão.
 
-— Da próxima vez, me espera, meu amor.
+— Não quero ficar longe de vocês de novo, meu amor.
 
 Madame se abaixou junto aos três.
 
@@ -714,7 +712,7 @@ O Hardman me chamou. Olhei pro Seel. O engenheiro tinha conseguido aproximar a c
 
 — Vai, Jasmey — disse ela.
 
-Fiquei olhando pra garota. A última vez que a vira erguer aquela espada diante de mim, tinha acabado numa cama da Fera. Agora Amanda tava entre o Hardman e a porta.
+Fiquei olhando pra garota. Lembrei do ferimento que ela tinha me feito na primeira vez que voltara à Lebargan. Agora Amanda tava entre o Hardman e a porta.
 
 — Eu fico com eles.
 
