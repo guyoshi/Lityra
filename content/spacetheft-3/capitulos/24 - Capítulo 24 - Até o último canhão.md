@@ -62,7 +62,7 @@ A Carvoeira pousou. Seel abriu a escotilha e desceu primeiro. Kord veio atrás d
 
 Hardman entregou-lhe a confirmação do desembarque. O sujeito pediu que saíssemos logo e chamou Vega pra combinar a retirada da nave.
 
-O’reilly apareceu no fim da plataforma. Corri até ele.
+O’reilly apareceu no fim da plataforma, com a relação dos trabalhadores aberta no comunicador. Corri até ele.
 
 — Que porra tu tava fazendo, irmão?
 
@@ -73,6 +73,8 @@ O’reilly apareceu no fim da plataforma. Corri até ele.
 O barbudo apontou na direção da popa.
 
 — Encontraram a gente antes.
+
+O sujeito me mostrou a relação das embarcações. Além da Costurada, tínhamos recuperado a subnave que Vega impedira que os desgraçados levassem durante o motim. Chamavam aquela coisa de Teimosa. O apoio de pouso havia sido substituído, e O’reilly vinha utilizando a nave pra levar mercadorias aos transportes que faziam serviço pra nós.
 
 A Fera estremeceu. O piloto da Carvoeira pediu autorização pra partir, e O’reilly abriu a comunicação com Vega. A mulher conseguiu preparar uma saída que mantinha a Carvoeira afastada das embarcações que nos acompanhavam.
 
@@ -288,7 +290,13 @@ O barbudo veio até mim.
 
 — Tá bom. Me avisa.
 
-Ele deu um tapinha no meu ombro e saiu atrás da Vega.
+Ele ajeitou o tricórnio que eu tinha deixado sobre o painel.
+
+— Não vai perder isso aqui de novo, irmão.
+
+— Vai trabalhar, barbudo.
+
+O sujeito riu e saiu atrás da Vega.
 
 A superfície de Noxara apareceu no visor. Conhecia aquelas porras de montanhas feitas de pedaços de nave, mas daquela altura conseguia distinguir apenas as regiões mais iluminadas perto dos terminais. Pedi ao Rigel que procurasse uma área afastada das construções.
 
@@ -350,13 +358,17 @@ O’reilly entrou na comunicação.
 
 — Vai com ela, irmão.
 
-— Tem mais um transporte perto da plataforma de serviço. Vou tentar levar o pessoal até lá.
+— A Teimosa tá na plataforma de serviço. Tô mandando o pessoal entrar. Tem dois caras feridos aqui que ainda não conseguiram chegar até a nave.
 
-O sinal ficou ruim.
+— Deixa alguém pegar eles. Entra nessa porra, irmão!
 
-— O’reilly?
+— Já mandei o piloto ir preparando a saída. Pode deixar comigo.
 
-— Tô ouvindo. Vai tirando o pessoal daí, Jasmey.
+Ouvi o sujeito chamar alguém do outro lado. Depois a voz dele voltou.
+
+— Que o Divino Sacerdote te acompanhe, capitão.
+
+— Tu também, irmão.
 
 Dotty chamou por outro canal. A mulher havia conseguido tirar os trabalhadores do recinto de Obscuro, mas a criatura continuava lá dentro. Um dos controles da abertura não funcionava mais.
 
@@ -426,6 +438,12 @@ Nenhuma resposta.
 
 Chamei o sujeito de novo. O indicador de conexão nem sequer acendeu.
 
+Rigel conseguiu recuperar parte da imagem externa. Uma extensão do casco que eu conhecia muito bem tava se abrindo junto à popa. O suporte da plataforma de serviço se soltou e desapareceu por trás dos destroços.
+
+— Aquela é a doca de baixo, Rigel?
+
+O homem confirmou. Voltei a chamar O’reilly. Tentei a identificação da Teimosa, que o barbudo tinha acabado de me mostrar. Não recebi resposta de nenhum dos dois.
+
 Rigel recebeu uma mensagem pelo aparelho que trazia preso à cintura. Vega estava junto à Costurada e ainda conseguia utilizar a passagem da doca. Pediu que levasse os sobreviventes do comando até lá.
 
 Seel me ajudou a levantar. O careca colocou o braço do Hardman sobre os ombros e tentou fazê-lo andar. O engenheiro conseguiu apoiar um pé no chão, mas soltou outro grito quando tentou utilizar a outra perna.
@@ -454,7 +472,11 @@ Seguimos com eles. Pedi a Dalia que tentasse chamar O’reilly. A mulher fez dua
 
 — E o transporte?
 
-— Não sei. O barbudo tava indo pra lá quando saí das máquinas.
+— O barbudo tava indo buscar os feridos quando saí das máquinas. O último pessoal que passou por aqui disse que ele ainda tava na plataforma.
+
+— Aquela parte da nave se soltou, Dalia.
+
+A mulher olhou pra Zekko. O sujeito pediu que continuássemos andando.
 
 Dotty apareceu perto da entrada da doca. A mulher tinha um corte no braço e vinha acompanhada de um dos homens que a ajudavam a alimentar Obscuro.
 
@@ -594,7 +616,7 @@ O sujeito olhou pra imagem.
 
 — A gente não conseguiu alcançar aquela parte.
 
-— Mas tinha um transporte, Vek.
+— A Teimosa. Tinha uma subnave lá, porra.
 
 Ele não respondeu.
 
@@ -614,4 +636,6 @@ Ouvi a voz de Nastácia.
 
 Vek confirmou. Pedi que me deixasse olhar mais uma vez pra imagem externa. O sujeito não respondeu, mas também não fechou a projeção.
 
-Procurei o sinal da Fera. Procurei também o do transporte que o O’reilly havia mencionado. Não encontrei nenhum dos dois até que o piloto virou a nave.
+Procurei o sinal da Teimosa até que o piloto virou a nave. Lembrei do barbudo ajeitando meu chapéu no painel. Tinha mandado o sujeito trabalhar.
+
+Encostei a testa no visor. Porra, O’reilly. Eu devia ter ido contigo.
