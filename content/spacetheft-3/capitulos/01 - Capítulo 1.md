@@ -96,7 +96,7 @@ Muitos momentos depois, na Lebargan, Jasmey Badrock estava tendo uma discussão 
 
 Eric permanecia sentado diante dos controles da Desforra. A subnave tinha a proa comprida, dois propulsores laterais instalados em suportes que pareciam grandes demais para o casco e uma faixa de tinta vermelha descascando junto ao visor. Era uma das poucas embarcações da doca que Jasmey ainda não tinha pilotado fora dos exercícios. Tinha ouvido dizer que, depois de uma modificação nos propulsores, ela conseguia dar meia-volta com uma velocidade absurda.
 
-— Chegou primeiro na doca — respondeu Eric. — Enquanto tu tava discutindo com o cara que abastece a nave, eu terminei a inspeção. Se quiser trabalhar, tem um painel com defeito ali atrás.
+— Chegou primeiro na doca — respondeu Eric. — Enquanto você tava discutindo com o cara que abastece a nave, eu terminei a inspeção. Se quiser trabalhar, tem um painel com defeito ali atrás.
 
 — Eu vim aqui pra pilotar, não pra consertar essa merda.
 
@@ -140,7 +140,7 @@ Jasmey esqueceu por um instante o assento. Tinha participado de operações auto
 
 — Ouviu, Eric? — murmurou ele. — Sai daí. Vou mostrar pra mulher o que essa nave consegue fazer.
 
-— Por que tu não pergunta pra ela qual de nós prefere?
+— Por que não pergunta pra ela qual de nós prefere?
 
 Jasmey chegou a considerar a ideia. Amanda voltou da seção de carga e, ao ver a cara dele, segurou-lhe o braço.
 
@@ -200,7 +200,7 @@ Ela autorizou a partida. Peron pediu que todos confirmassem o funcionamento dos 
 
 — Eu sabia que a capitã tinha bom gosto.
 
-— É, percebi. Gostou tanto de ti que nem precisou dizer teu nome.
+— É, percebi. Gostou tanto de você que nem precisou dizer seu nome.
 
 Vek quase engasgou com o último pedaço de comida. Amanda tomou o recipiente vazio da mão dele e o jogou no coletor antes que os dois começassem outra discussão.
 
@@ -210,7 +210,7 @@ A Desforra deixou a Lebargan pouco depois. Jasmey aproveitou a distância até o
 
 — Tá vendo isso, Eric? Olha que maravilha de nave!
 
-— Olhando, sim. Também tô olhando a temperatura do propulsor que tu acabou de forçar.
+— Olhando, sim. Também tô olhando a temperatura do propulsor que você acabou de forçar.
 
 Peron mandou que mantivesse a trajetória. A Lebargan permanecia atrás deles, fora da região mais densa dos destroços. À frente, placas de revestimento e partes de embarcações apareciam no radar. A maioria seguia na mesma direção, mas havia fragmentos menores que atravessavam suas trajetórias em velocidades diferentes.
 
@@ -242,7 +242,7 @@ O Major bateu com os nós dos dedos na primeira caixa.
 
 Amanda verificou a base da plataforma.
 
-— O bastante pra valer a pena ter vindo esse braço enorme contigo — respondeu Amanda, passando-lhe uma das alças da plataforma.
+— O bastante pra valer a pena ter vindo esse braço enorme com você — respondeu Amanda, passando-lhe uma das alças da plataforma.
 
 Jasmey riu. O Major olhou para ela, mas Peron já estava pedindo que verificassem os pontos de fixação. A jovem prendeu os cabos aos suportes inferiores. Vek ligou os pequenos compensadores gravitacionais da plataforma, um deles de cada lado. Quando o Sr. Peron acionou o módulo de tração, as caixas começaram a deslizar pelo piso.
 
@@ -250,7 +250,7 @@ Jasmey riu. O Major olhou para ela, mas Peron já estava pedindo que verificasse
 
 — Eu ouvi — disse Eric.
 
-— Era pra ouvir. Tu tá perdendo a melhor parte.
+— Era pra ouvir. Você tá perdendo a melhor parte.
 
 A plataforma chegou à passagem deformada. O Magistrate segurou uma das placas afastadas enquanto Amanda guiava a carga. Vek estava do lado oposto, conferindo se os compensadores não tocavam as bordas da abertura. O primeiro recipiente passou.
 
@@ -316,7 +316,7 @@ Vek já havia desistido de puxar a própria perna. Segurava a mão de Amanda, ag
 
 — Jasmey, sai daqui — disse Vek. — Leva a Amanda.
 
-— Cala a boca, porra. Tu ainda me deve uma garrafa.
+— Cala a boca, porra. Você ainda me deve uma garrafa.
 
 Peron acionou o módulo. O cabo esticou, e a moldura começou a se afastar do piso, mas parou contra a extremidade inferior da plataforma. Jasmey viu que o compensador avariado estava preso entre as duas peças.
 
@@ -352,11 +352,11 @@ Jasmey foi até a cabine assim que a embarcação estabilizou. Pelo visor, viu a
 
 — Perdeu o direito, Eric?
 
-— Perdi. Se tu ficar quieto, eu consigo levar essa merda de volta com o esquerdo.
+— Perdi. Se você ficar quieto, eu consigo levar essa merda de volta com o esquerdo.
 
 Jasmey se acomodou no assento auxiliar e começou a conferir os indicadores. Eric tinha conseguido afastá-los da região de maior risco, mas a Desforra demoraria um pouco mais a retornar à Lebargan.
 
-— Tu pilotou bem, cara.
+— Pilotou bem, cara.
 
 Eric abriu um sorriso e levou a mão ao comunicador.
 
@@ -494,13 +494,13 @@ Só foram à enfermaria depois de apresentar os relatórios. Amanda estava senta
 
 Jasmey aproximou-se da cama.
 
-— Trouxe uma coisa pra ti, irmão.
+— Trouxe uma coisa pra você, irmão.
 
 Vek estendeu a mão. Jasmey depositou nela o painel com a relação dos reparos.
 
 — Vai ter que me ajudar quando sair daí.
 
-— Eu vou enfiar essa porra no teu cu.
+— Eu vou enfiar essa porra no seu cu.
 
 Amanda mandou que os dois falassem baixo. Eric roubou um pedaço da comida antes de passar o pacote a Vek. O amigo conseguiu pegar um pouco, apesar do riso, e perguntou se a capitã havia mandado prender Jasmey.
 
