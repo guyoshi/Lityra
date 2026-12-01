@@ -22,7 +22,7 @@ O sujeito voltou a trabalhar. Tentei ir até ele, mas a mulher se colocou na min
 
 — Pensei que estivesse interessado em recuperar seus amigos.
 
-— E tô. Só falta resolver uma coisinha aqui.
+— E tô. Não vou deixar a senhora ligar aquela merda enquanto tem gente tentando sair da nave.
 
 A capitã olhou pro meu braço. Tava com a mão de metal aberta, e a outra ainda tinha um pouco do sangue do Vek entre os dedos.
 
@@ -42,7 +42,7 @@ Nastácia aguardou até que voltasse.
 
 Ergui a espada. A empunhadura era um pouquinho menor que a que costumava utilizar quando era Dale, e a ponta raspou o piso antes que conseguisse segurá-la direito.
 
-— Dessa vez tu não vai ter o Major pra mandar atrás de mim.
+— Dessa vez não vai ter o Major pra mandar atrás de mim, capitã.
 
 A mulher desembainhou a sua.
 
@@ -102,7 +102,7 @@ O sujeito abriu outro canal. A mulher veio na minha direção.
 
 Apoiei a mão no metal e me levantei.
 
-— Tu vai fazer isso com todo mundo que não quiser mais obedecer?
+— Vai fazer o mesmo que fez em Luméria com todo mundo que não quiser mais obedecer?
 
 Ela apontou a espada pra mim.
 
@@ -124,7 +124,7 @@ Ela ajeitou a roupa.
 
 — Não são suas, Jasmey.
 
-— Uma delas tava comigo até tu mandar aquela porrada de nave atrás da gente.
+— Uma delas tava comigo até a senhora mandar aquela porrada de nave atrás da gente.
 
 A mulher apontou a lâmina pro meu pescoço.
 
@@ -134,15 +134,13 @@ Puta merda.
 
 Tinha passado tanto tempo carregando aquela chave escondida dentro do braço e, depois, na jaqueta. Tinha imaginado entrar na Lebargan e colocar a peça em algum lugar que o Sr. Peron me ajudasse a encontrar. Quando consegui descobrir o que precisava fazer, já tinha perdido quase tudo que trouxera comigo.
 
-— Conheceu o Peron durante um tempão, né?
+— O Sr. Peron conhecia a senhora fazia um tempão, né?
 
 Nastácia manteve a espada erguida.
 
 — Ele foi um excelente Dale.
 
-— Pois é.
-
-Avancei.
+Olhei pras extremidades das chaves. O velho tivera de esconder uma delas até de gente que conhecia desde moleque. Avancei.
 
 A mulher bloqueou a espada e desviou do meu braço. Tentei acertá-la novamente e precisei me proteger quando a lâmina veio de baixo. Nastácia me obrigou a recuar até a região aberta do convés, longe do posto.
 
@@ -170,7 +168,7 @@ A Samara parou.
 
 A mulher olhou pro Dale que trabalhava junto ao posto. Aproximei-me da capitã antes que pudesse ir até Silver.
 
-— A menina não vai a lugar nenhum contigo.
+— Não vai levar a menina, capitã.
 
 Nastácia virou a espada na minha direção.
 
@@ -202,7 +200,7 @@ Nastácia conseguiu afastar a lâmina, mas a ponta atingiu a parte de cima do br
 
 — Você aprendeu a lutar nesta nave.
 
-— Pois é.
+— Lembro bem, capitã. O Vek também.
 
 Ela avançou. A espada bateu na minha duas vezes antes que conseguisse me afastar da proteção. Tentei devolver o golpe, e a mulher desviou com tanta facilidade que quase me fez cair pra frente.
 
@@ -254,8 +252,6 @@ Amanda ajoelhou-se diante dela. Tinha a espada presa ao cinturão e a manga suja
 
 A garota afastou os cabelos do rosto. Começou a chorar quando viu o sangue entre os dedos.
 
-— Por quê?
-
 Nastácia tentou se endireitar. Amanda colocou a outra mão junto ao ombro dela.
 
 — Por que mentiu pra mim?
@@ -298,7 +294,7 @@ Fiquei com a espada na mão, olhando pras duas.
 
 Hardman chamou a Vivian. A ruiva se aproximou devagar, ainda apoiada pelo Kord. Amanda olhou pra ela e voltou a apertar o ferimento da capitã.
 
-— Ajuda ela.
+— Vivian, me ajuda aqui. Por favor.
 
 Vivian se ajoelhou e examinou a região. Tinha as mãos trêmulas. A Nastácia tentou afastar o braço dela, mas Amanda o segurou.
 
@@ -422,7 +418,7 @@ A mulher tocou a superfície com os dedos. Um dos funcionários tentou aproximar
 
 A luz junto ao pulso de Silver diminuiu. A menina afastou a mão quando a capitã agarrou o próprio rosto.
 
-— O que foi? — perguntou Amanda.
+Amanda procurou o rosto da capitã.
 
 Nastácia tentou olhar pra Silver.
 
@@ -448,7 +444,7 @@ A mulher olhou pro rosto de Amanda.
 
 Tinha ouvido o nome daquela desgraçada durante boa parte da minha vida. A mulher que tinha comandado a Lebargan antes da Nastácia. A capitã que, segundo o Sr. Peron, não permitia que ninguém fizesse uma escolha.
 
-Nastácia tinha passado uma porrada de tempo acreditando que a matara.
+A mulher que eu conhecia como Nastácia tinha passado uma porrada de tempo acreditando que havia matado a própria mãe.
 
 Amanda segurou-lhe o rosto.
 
@@ -524,7 +520,7 @@ Ouvi a voz da Hex algum tempo depois.
 
 — Tô aqui, querida.
 
-— O pessoal da Lebargan tá pedindo que a gente pare de atirar. É contigo que eu falo agora?
+— O pessoal da Lebargan tá pedindo que a gente pare de atirar. É você que tá no comando agora, Badrock?
 
 Olhei pra Samara.
 
@@ -538,7 +534,7 @@ Ela pediu que mantivessem a frequência aberta. Ouvi Kurt falar alguma coisa com
 
 — Vou avisar o pessoal. Se os Dales voltarem a disparar, não vou deixar que acertem minhas naves.
 
-— Tá bom, querida.
+— Tá bom, querida. Mantém o canal aberto.
 
 Samara passou a instrução pros postos. Algumas das embarcações que conseguíamos enxergar além da barreira começaram a se afastar umas das outras. Ainda havia uma porrada de coisa acontecendo na Lebargan, mas os canhões daquela região pararam.
 
@@ -568,17 +564,19 @@ Coloquei-as lado a lado na palma da mão de metal. Tinham a mesma forma, as mesm
 
 O Hardman aproximou-se com a cadeira. Mostrei-lhe as peças.
 
-— O Sr. Peron tinha razão, hein?
+— Lembra da primeira vez que mostrei essa porra pra você, Hardman?
 
-Ele examinou as chaves e levantou os olhos.
+Ele examinou as chaves. Passou o dedo pelas letras que já havia lido a bordo da Prosépina e levantou os olhos.
+
+— Lembro, Jasmey.
 
 — Agora poderemos verificar o procedimento no núcleo de comando.
 
 Olhei pro posto do conselho.
 
-— A gente precisa ir lá, né?
+— Vamos lá, então.
 
-— Precisamos. Mas gostaria que alguém examinasse suas lesões antes.
+— Gostaria que alguém examinasse suas lesões antes.
 
 — Depois, engenheiro.
 
@@ -612,7 +610,7 @@ Um dos Dales que tava junto ao posto fez a mesma coisa. Outros vieram descendo a
 
 — JASMEY! — gritou alguém.
 
-O Kord começou a rir. O careca se abaixou junto ao banco do Hardman, apoiando a perna machucada. O engenheiro tirou os óculos e inclinou a cabeça na minha direção. Vivian se ajoelhou perto dele. Buni tentou se abaixar, mas o trabalhador que o ajudava precisou sustentá-lo.
+O Kord olhou pros Dales ajoelhados e abriu um sorriso. O careca se abaixou junto ao banco do Hardman, apoiando a perna machucada. O engenheiro tirou os óculos e inclinou a cabeça na minha direção. Vivian se ajoelhou perto dele. Buni tentou se abaixar, mas o trabalhador que o ajudava precisou sustentá-lo.
 
 O’reilly desceu de Obscuro e ergueu a mão.
 
@@ -620,13 +618,13 @@ O’reilly desceu de Obscuro e ergueu a mão.
 
 Outras vozes se juntaram à dele.
 
-Tinha ouvido meu nome daquele jeito antes. Lembrei da volta em que o Jelles me chamou ao palco. Procurei o Vek no meio dos Dales, esperando que também estivesse gritando. O sujeito ficou olhando pra mim sem abrir a boca.
+Tinha ouvido meu nome daquele jeito antes. Lembrei da volta em que o Jelles me chamou ao palco. Naquela volta, procurei o Vek no meio dos Dales, esperando que também estivesse gritando. O sujeito ficou olhando pra mim sem abrir a boca. Dessa vez, ainda procurei por ele antes de me lembrar.
 
 Olhei pras escadas.
 
 Amanda se levantou. Tinha os olhos inchados e uma das mãos apertada em torno da espada. Ficou me olhando durante alguns instantes. Tentei sorrir pra ela, mas não consegui.
 
-A garota virou-se e entrou pela passagem que levava aos alojamentos.
+A garota virou-se e entrou pela passagem que levava aos alojamentos. Tinha uma puta vontade de ir atrás dela. Mas a Amanda tinha acabado de perder o Vek e a mulher que a criara. Deixei que fosse.
 
 Obscuro ergueu a cabeça e soltou um grito que percorreu o convés. Os Dales voltaram a gritar meu nome.
 
