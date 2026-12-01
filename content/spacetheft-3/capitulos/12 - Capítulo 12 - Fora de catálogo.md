@@ -276,7 +276,7 @@ O androide pensou um pouco.
 
 Galáxia abriu um sorriso.
 
-— Vamos lá. Mas depois cê vai conhecer o lugar onde eu trabalho aqui. O Midas vive falando que eu devia cantar outra coisa além das mesmas três músicas. Quero ver se ele aceita sugestão de outro sujeito.
+— Vamos lá. E quando eu voltar a cantar em Neonópolis, cê vai conhecer o bar onde trabalho. O Midas vive falando que eu devia cantar outra coisa além das mesmas três músicas. Quero ver se ele aceita sugestão de outro sujeito.
 
 — Não disponho de repertório musical suficiente para avaliá-lo.
 
