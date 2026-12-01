@@ -370,7 +370,7 @@ Olhei pra ele.
 
 — E a Madame?
 
-— Tá com eles. O barbudo conseguiu levar os três pro cargueiro. O Buni tá machucado, mas tá vivo.
+— Tá com eles. O barbudo conseguiu levar a família pro cargueiro. O Buni tá machucado, mas tá vivo.
 
 Soltei o ar. Tinha tanta merda acontecendo naquela nave que comecei a rir sozinho quando consegui imaginar a cara do grandalhão com os pequenos no colo.
 
