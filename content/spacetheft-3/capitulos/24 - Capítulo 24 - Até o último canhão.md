@@ -6,7 +6,7 @@ Passamos algumas horas examinando os registros que o O’reilly havia encaminhad
 
 — Eu sei.
 
-O sujeito olhou pra mim. Devia estar esperando que reclamasse.
+O sujeito voltou a olhar pro painel do piloto. Desde a discussão na oficina, não havia me dirigido a palavra pra falar de outra coisa que não fosse a viagem.
 
 Quando nos aproximamos da região indicada, o piloto recebeu uma transmissão de um dos transportes que faziam serviço pra Fera. O homem havia sido instruído a não prosseguir até o ponto de entrega. Tinha ouvido O’reilly falar a respeito de embarcações dos Dales, mas não sabia onde estava a nave.
 
@@ -250,7 +250,11 @@ Olhei pro engenheiro.
 
 — Eu não vou entregar a Fera pra aquela mulher.
 
-O sujeito apoiou a ferramenta sobre o painel.
+O sujeito apoiou a ferramenta sobre o painel. Olhei pro Rigel e percebi que o engenheiro aguardava minha resposta sem dizer mais nada.
+
+— Hardman, o que tu consegue fazer pra tirar a gente daqui?
+
+— Posso tentar manter as unidades de propulsão disponíveis enquanto o pessoal evacua. Se não aceitar a retirada, não posso lhe oferecer uma alternativa.
 
 — Você não precisa entregá-la. Precisa tirar as pessoas daqui.
 
@@ -514,7 +518,7 @@ Abaixei-me junto à escotilha. Kord estendeu a mão.
 
 Do lado de dentro, Hardman havia conseguido se acomodar junto ao piso. O sujeito olhava pra mim, com os óculos tortos sobre o rosto.
 
-— Entre na nave, Jasmey.
+— Entre na nave, Jasmey. Por favor.
 
 Fui entrar quando ouvi um estrondo do outro lado da doca. Uma parte do teto desceu entre a plataforma e a passagem. A Costurada balançou. Vega gritou alguma coisa da cabine.
 
