@@ -58,7 +58,7 @@ A patrulha disparou contra a Fera, e uma extensão enorme da barreira se ilumino
 
 As subnaves do velho se dispersaram. Algumas deixaram a área do transporte e avançaram em direção às embarcações da Sombra. Outras recolheram-se ao abrigo da Fera. A nave policial que estava mais próxima do transporte precisou mudar de direção pra evitar atingir o casco comercial.
 
-Foi aí que os canhões do velho começaram a funcionar.
+Foi aí que os canhões de prótons do velho começaram a funcionar.
 
 Não se ouvia porra nenhuma daquela distância. Era estranho observar uma batalha daquelas pelo visor, sem o som que costumava acompanhar os disparos na atmosfera artificial dos conveses. As luzes apareciam em pontos diferentes da Fera, atravessavam o espaço e desapareciam junto aos escudos das outras embarcações.
 
@@ -69,6 +69,8 @@ Uma das unidades policiais perdeu a proteção de um dos propulsores. A imagem a
 Hardman olhou pro mapa.
 
 — A Sombra não pode atirar à vontade desse lado. Olhe a posição do transporte.
+
+Lembrei-me da teleguiada átomo-explosiva que usara pra destruir uma rocha numa missão dos Dales. Uma arma daquela potência, disparada contra a Fera, podia espalhar destroços por toda a região ocupada pelo transporte. Cyrus precisava tirar os civis dali antes de utilizar qualquer armamento daquele tipo.
 
 A segunda patrulha tentou contornar a Fera. Tzough deslocou as subnaves que havia recolhido e começou a disparar com as torres que mantivera protegidas durante a aproximação. Uma delas atingiu a proteção frontal da patrulha. O impacto fez a embarcação policial mudar de direção.
 
@@ -168,7 +170,7 @@ Outra subnave passou perto de nós, tentando alcançar a abertura antes que se f
 
 — Está voltando a se fechar!
 
-Aumentei a velocidade novamente. A imagem das estruturas no convés se deformou quando atravessamos a borda da barreira. Os painéis registraram a oscilação e o casco fez um barulho que me lembrou bastante a barriga do leviatã.
+Aumentei a velocidade novamente. A imagem das estruturas no convés se deformou quando atravessamos a borda da barreira. Os relógios do painel apresentaram por um instante uma diferença em relação aos sinais recebidos do convés, até voltarem a se ajustar. Eu conhecia aquele efeito das passagens pela barreira temporal quântica da Lebargan. O casco fez um barulho que me lembrou bastante a barriga do leviatã.
 
 De repente, ouvi os disparos vindos do convés.
 
