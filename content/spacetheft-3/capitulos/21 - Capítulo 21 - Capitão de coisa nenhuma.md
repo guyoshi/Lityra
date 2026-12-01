@@ -222,7 +222,21 @@ O sujeito me olhou, aparentemente surpreso por eu não ter começado a discutir.
 
 — Nada.
 
-Fui até o convés. Tinha poucas pessoas naquele lugar, e haviam fechado os acessos que levavam às áreas desocupadas da proa. Passei pelo recinto do Obscuro. Dotty me deixou ficar junto à grade enquanto terminava de distribuir a comida. Quando a criatura chegou perto, estendi a mão devagar, tentando não fazer o barulho que havia irritado o bicho na outra ocasião. Obscuro ergueu a cabeça, soprou uma porrada de ar quente na minha cara e bateu uma das extremidades das asas contra a proteção. Dotty mandou que recolhesse a mão e utilizou a ferramenta de alimentação pra oferecer a carne que eu pretendia dar ao bicho. O filho da puta só quis comer quando me afastei.
+Fui até o convés com O’reilly. Tinha poucas pessoas naquele lugar, e haviam fechado os acessos que levavam às áreas desocupadas da proa. Dotty terminava de distribuir a comida no recinto de Obscuro. O barbudo perguntou se a criatura tinha comido direito enquanto estivemos fora. A mulher disse que andava deixando parte da carne no recipiente.
+
+Quando o bicho chegou perto da grade, estendi a mão devagar. Obscuro ergueu a cabeça, soprou uma porrada de ar quente na minha cara e bateu uma das extremidades das asas contra a proteção.
+
+— Tá de sacanagem comigo, cara.
+
+O’reilly pegou a ferramenta que Dotty lhe ofereceu e deixou a carne junto à abertura. Obscuro esperou que eu me afastasse antes de comer. O barbudo continuou conversando com a mulher enquanto o bicho terminava. Quando foi recolher a ferramenta, a criatura encostou o focinho na grade, perto da mão dele.
+
+— Até que enfim gostou de alguém nessa merda de nave — falei.
+
+— Pode deixar que a próxima vez tu traz a comida, irmão.
+
+— Nem fodendo.
+
+Ajudei os dois a guardar o recipiente vazio antes de voltar aos alojamentos.
 
 Na segunda volta, O’reilly começou a organizar os serviços junto ao Zekko. O barbudo havia encontrado trabalhadores que aceitavam fazer mais de uma função, desde que pudessem descansar entre os turnos. Um dos pilotos se ofereceu pra acompanhar as embarcações menores durante as horas em que o outro estivesse no comando. Hardman pediu que ninguém tentasse reativar os setores que havíamos isolado sem falar com o pessoal das máquinas.
 
