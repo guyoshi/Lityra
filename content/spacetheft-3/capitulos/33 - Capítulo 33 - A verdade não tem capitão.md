@@ -10,9 +10,11 @@ Abaixei-me perto do cara que tava caído. Reconheci o uniforme que o pessoal da 
 
 Vivian veio examiná-lo. Tinha um ferimento perto do joelho e não conseguia apoiar a perna. A ruiva fez sinal pra que a gente ajudasse o sujeito a se sentar contra a parede.
 
-— Tem mais alguém aí dentro? — perguntei.
+Apontei pra porta atrás do homem.
 
-O homem indicou a porta atrás dele.
+— Tava trabalhando sozinho aí, meu caro?
+
+O homem indicou a porta.
 
 — A gente tava tentando fechar aquela passagem quando acertaram o painel.
 
@@ -28,9 +30,9 @@ A ruiva abriu a bolsa. Enquanto ela trabalhava, o engenheiro pediu que Buni o le
 
 O Dale olhou pra mim.
 
-— Vão pra onde, Badrock?
+— Tá procurando a capitã, Badrock?
 
-— Buscar umas pessoas.
+— Tô procurando umas pessoas que ela não quer deixar sair.
 
 Ele abriu a boca, mas não chegou a dizer nada. Vivian terminou de colocar a faixa e deixou um pouco de água ao alcance dele.
 
@@ -42,9 +44,9 @@ Kord tava tentando falar com a embarcação de Alekta. O careca ainda mancava, e
 
 — Tão levando o cara pra lá — informou ele. — O O’reilly tá com eles.
 
-— E o Rigel?
+— Já conseguiu falar com a Boêmia?
 
-— Ainda não consegui falar com o desgraçado.
+— Ainda não consegui falar com o Rigel, Badrock.
 
 Pedi que continuasse tentando. A Galáxia chamou-me antes que pudesse guardar a arma. Tinha um grupo de Dales esperando do outro lado do compartimento.
 
@@ -150,7 +152,7 @@ Klest apontou a arma pra gente.
 
 — ACABOU, BADROCK!
 
-— Pra ti, talvez.
+— Acabou pra você, talvez.
 
 Galáxia ficou junto à entrada, procurando os homens que vinham do corredor. Kord puxou um dos moradores pra perto da proteção. Hardman tentou afastar a cadeira dos cabos que atravessavam o piso.
 
@@ -172,9 +174,9 @@ Reconheci a roupa das crianças. Tinha usado aquela porra durante boa parte da m
 
 Olhei pro Nox.
 
-— Todos que conseguiram encontrar?
+— Tinha mais moleque lá dentro, Nox?
 
-— Todos que estavam nos alojamentos daquele setor. Não sei se há mais em outra parte da nave.
+— Tiramos todos que estavam nos alojamentos daquele setor. Não sei se há mais em outra parte da nave.
 
 Stellar pediu que as crianças ficassem junto à parede. A mulher começou a chamar os pequenos pelo nome que eles lhe diziam. Um menino não respondeu e ficou olhando pro bracelete.
 
@@ -226,7 +228,7 @@ Zekko tirou o estojo do Astrolábio da bolsa que Nox mantinha aberta e entregou-
 
 — Não tentaram retirar os braceletes, certo?
 
-— Não. Não sabemos o que tem dentro dos pequenos.
+— Não. Não sabemos o que tem dentro dos braceletes dos pequenos.
 
 Hardman assentiu. Pedi ao Nox que me mostrasse uma das fichas que havíamos encontrado em Silens. O sujeito abriu o painel. Tinha conseguido separar os documentos correspondentes às identificações que Kord preparara.
 
@@ -236,15 +238,11 @@ A fotografia mostrava uma criança que devia ter uns poucos momentos de vida. At
 
 Olhei pras crianças. Um dos pequenos que estavam com Stellar tinha o mesmo corte de cabelo.
 
-— É esse aqui?
-
-Nox comparou a identificação do bracelete com a ficha.
-
-— É.
+Apontei pro garoto. Nox comparou a identificação do bracelete com a ficha e assentiu.
 
 Aproximei-me do menino. O garoto recuou quando tentei me abaixar diante dele.
 
-— Qual teu nome, meu caro?
+— Como é seu nome, meu caro?
 
 Ele olhou pro Briggs.
 
@@ -264,15 +262,13 @@ O homem desceu o último degrau.
 
 Ele manteve a arma junto ao corpo. Apontei pra fotografia.
 
-— Conhece esse garoto?
+— Reconhece esse garoto, Briggs?
 
 — É um dos meus aprendizes.
 
-— E conhece a mulher que tá atrás dele?
+Apontei pra mulher atrás dele. Briggs examinou a imagem.
 
-Briggs olhou pro documento.
-
-— Não.
+— Não conheço essa pessoa.
 
 — Pois olha o que tá escrito aqui.
 
@@ -336,7 +332,7 @@ A garota olhou pras armas que os moradores carregavam.
 
 — Olha o que você trouxe pra dentro da Lebargan.
 
-— Tu já viu a porra de Luméria?
+— Já viu a porra de Luméria, Amanda?
 
 Ela apertou a mão em torno da espada.
 
@@ -362,7 +358,7 @@ O Vek olhou pra mulher. Tinha a mão fechada junto ao bracelete.
 
 — Não discutiremos documentos de contratantes durante um ataque à Lebargan.
 
-— Mas é um dos nossos aprendizes.
+— Capitã, o número corresponde ao bracelete de um dos nossos aprendizes.
 
 — Vek.
 
@@ -386,7 +382,7 @@ A garota leu o número.
 
 — Eu tava nessa missão.
 
-— Eu sei, Amanda.
+Assenti. Tinha visto a mulher ajudar a carregar aquela merda de caixa.
 
 Ela ficou olhando pra identificação da equipe. Nastácia pediu que se afastasse do aparelho.
 
@@ -406,11 +402,11 @@ Olhei pros Dales que estavam perto do Klest.
 
 Ninguém disse nada. Tinha uns sujeitos no convés que conheciam a história. Já tinha contado aquela merda mais de uma vez durante as viagens que fizemos juntos.
 
-— Onyx, tu lembra de onde veio?
+— Onyx, lembra de onde veio?
 
 O homem tava perto da escada, com uma arma junto ao peito. Olhou pros outros Dales.
 
-— Não vou conversar contigo agora, Badrock.
+— Não vou conversar com você agora, Badrock.
 
 — Eu também não lembro, cara.
 
@@ -450,9 +446,9 @@ Vek entregou o painel ao Nox. Afastou-se da capitã, mas não ergueu a arma. Ama
 
 — Silens. Tem uma porrada de arquivo que o Nox conseguiu tirar de lá.
 
-— E você sabe que não alteraram esses registros?
+— Como sabe que não alteraram esses registros, Jasmey?
 
-— Não, porra. Mas tem um moleque aqui com a mesma identificação que aparece naquele arquivo. Pede pro Briggs conferir o que tem na ala.
+— Não sei, Amanda. Mas tem um moleque aqui com a mesma identificação que aparece naquele arquivo. Pede pro Briggs conferir o que tem na ala.
 
 A garota olhou pro Nox.
 
@@ -470,11 +466,11 @@ O sujeito abriu o registro associado. Tinha um relatório sobre a morte dos dois
 
 A Amanda olhou pra fotografia.
 
-— Não conheço essas pessoas.
+— Nunca vi essas pessoas.
 
 Nox mostrou a relação que acompanhava o documento.
 
-— Constam como os pais da criança.
+— Constam como seus pais, Amanda.
 
 Ela pegou o painel.
 
@@ -492,7 +488,7 @@ Olhei pra ela. Nox mostrou o registro do ingresso na ala. A identificação era 
 
 A garota olhou na direção de Nastácia.
 
-— Quero isso.
+— Manda uma cópia pra mim, por favor.
 
 Pedi ao Nox que encaminhasse uma cópia pro painel que a Amanda trazia junto à cintura. Ela abriu o aparelho com a mão livre e esperou até que o registro aparecesse.
 
@@ -508,7 +504,7 @@ Ela não respondeu. Afastou-se de mim e foi até a mulher.
 
 Nastácia olhou pra tela. Estendeu a mão, mas a garota afastou o aparelho.
 
-— Só quero saber se conhece.
+— Não quero que pegue o painel. Só quero saber se conhece essas pessoas.
 
 A capitã ficou olhando pra ela durante alguns instantes.
 
@@ -568,9 +564,7 @@ O sujeito olhou pro homem. Tinha a mão apertada junto à espada.
 
 Klest virou-se.
 
-— O quê?
-
-Dock desceu a escada. Parou diante do garoto que correra de volta à Stellar e olhou pro Major.
+Klest ficou esperando que o rapaz cumprisse a ordem. Dock desceu a escada. Parou diante do garoto que correra de volta à Stellar e olhou pro Major.
 
 — Eu cresci nessa porra de ala também.
 
@@ -594,9 +588,9 @@ Klest tentou passar por Dock. O garoto desviou e colocou-se diante da escada.
 
 — Vai apontar essa merda pra mim também, Klest?
 
-— Tá do lado do Badrock agora?
+— Agora vai seguir ordem do Badrock, Dock?
 
-— Tô do lado dos moleques.
+— Não recebi ordem nenhuma dele. Tô do lado dos moleques.
 
 O homem que vinha com Klest abaixou a arma. Klest xingou e tentou passar por ele.
 
@@ -738,7 +732,7 @@ Vivian chegou com a bolsa aberta. A ruiva se ajoelhou do outro lado dele, fez si
 
 A voz saiu tão baixa que precisei me aproximar mais.
 
-— Cala a boca, porra. Deixa a Vivian cuidar de ti.
+— Cala a boca, porra. Deixa a Vivian cuidar de você.
 
 O sujeito apertou minha mão outra vez. A ruiva ficou trabalhando durante alguns instantes. Amanda chamou-o pelo nome e tentou ajudá-la.
 
@@ -778,7 +772,7 @@ Olhei pra ele.
 
 — E o resto?
 
-— Tão vindo. O Nox ficou lá pra ajudar.
+— Tão vindo pelo mesmo acesso. O Nox ficou lá pra ajudar.
 
 Hardman pediu que Buni aproximasse a cadeira. O engenheiro tinha os dois aparelhos junto ao painel. Abriu o Cronógrafo e mostrou uma leitura ao Kord.
 
@@ -816,7 +810,7 @@ O rapaz veio até nós.
 
 Buni olhou pra ele.
 
-— Tu sabe onde eles tão?
+— Sabe onde eles tão, moço?
 
 — Vi o Vek voltar com os pequenos. A Sifra levou eles pra um alojamento de lá. Não sei se a mãe chegou depois.
 
