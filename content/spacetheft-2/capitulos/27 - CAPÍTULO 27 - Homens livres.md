@@ -226,9 +226,19 @@ Sentei-me no chão, perto dele.
 
 — Ela tava viva quando você saiu?
 
-— Estava.
+— Estava. Nastácia impediu que o Major continuasse a agredi-la. Ordenou que Amanda recebesse atendimento médico e proibiu novos interrogatórios sem sua autorização.
 
-Respirei fundo. Tinha imaginado um monte de merda durante a viagem. A última coisa que Amanda havia me dito em Lylac era pra sair dali. Voltei a pensar nela, agarrada à proteção que prendia meu braço, tentando me tirar de perto daquele sujeito.
+— A Nastácia fez isso?
+
+— Sim. A instrução foi mantê-la viva e encaminhá-la aos alojamentos de observação.
+
+Respirei fundo. Tinha imaginado um monte de merda durante a viagem. A última coisa que Amanda havia me dito em Lylac era pra sair dali. Voltei a pensar nela, agarrada à proteção que prendia meu braço, tentando me tirar de perto daquele sujeito. Pela primeira vez desde que saíra de Lylac, consegui imaginar aquela mulher viva do outro lado da galáxia. Não sabia por que Nastácia tinha feito aquilo, mas a desgraçada queria alguma coisa dela. Seel tinha ouvido a ordem. Era mais do que eu tinha até então.
+
+— E depois disso? Chegou a ver ela outra vez?
+
+— Não possuo informações posteriores à minha saída.
+
+Passei a mão pelo rosto. Tava com uma puta vontade de sair procurando a Lebargan naquele instante, mas pelo menos não precisava mais imaginar o que teria acontecido com a Amanda assim que chegasse lá.
 
 — E onde tá a Lebargan?
 
