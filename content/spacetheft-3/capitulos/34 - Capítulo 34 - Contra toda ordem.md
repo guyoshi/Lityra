@@ -1,8 +1,8 @@
 Buni quase não conseguiu acompanhar Dock quando o rapaz começou a descer a escada. O homem que vinha atrás deles pediu que aguardasse a passagem de alguns funcionários que carregavam material médico.
 
-— É aqui? — perguntou Buni.
+— Eles ficam perto da enfermaria, né, Dock?
 
-— Ainda tem outro corredor.
+— Foi lá que eu vi os dois. Ainda tem outro corredor.
 
 Buni olhou para as portas que se sucediam na parede. Havia passado boa parte do trajeto esperando ouvir algum choro que reconhecesse. Quando uma criança começou a gritar em um dos alojamentos, aproximou-se da entrada, mas encontrou uma mulher segurando um menino bem maior que os seus.
 
@@ -16,7 +16,7 @@ O rapaz parou junto ao posto da enfermaria. Havia dois Dales discutindo com uma 
 
 — Temos ordem de manter os prisioneiros nos alojamentos.
 
-— E a gente vai tirar eles de lá.
+— Vieram dois meninos de Noxara. A mãe deles veio buscar os dois. Preciso saber onde estão.
 
 O homem levou a mão à arma. Buni não esperou que terminassem a conversa.
 
@@ -112,15 +112,15 @@ Madame balançou a cabeça.
 
 — A Sifra cuidou deles. Mas não quiseram devolver os pequenos.
 
-— Tu foi embora com a Silver.
+— Quando cheguei lá, disseram que você tinha ido embora com a Silver.
 
 Ela fechou os olhos.
 
-— A Silver quis vir comigo. A gente foi buscar os meninos, mas não deixaram nenhuma de nós voltar.
+— A Silver quis vir comigo, meu amor. A gente veio buscar os meninos, mas não deixaram nenhuma de nós voltar.
 
 Buni apertou-lhe o ombro.
 
-— Eu procurei tu em todo lugar.
+— Fiquei procurando você em todo lugar.
 
 Madame começou a chorar. Buni tentou abraçá-la de novo sem apertar os meninos entre os dois.
 
@@ -132,7 +132,7 @@ Ele encostou a testa na dela.
 
 Dock apareceu junto à entrada.
 
-— Tem que sair logo.
+— Sifra, tão fechando as passagens. Precisamos sair.
 
 Madame limpou o rosto com a manga. Levantou-se com Lumo, pediu a Buni que pegasse a bolsa das crianças e mostrou onde havia deixado uma manta. Sifra veio ajudá-la a acomodar o pequeno junto ao peito.
 
@@ -142,11 +142,11 @@ Sifra voltou ao corredor com Dock e pediu ao guarda que abrisse os alojamentos. 
 
 — Tem ordem direta do Major.
 
-— O Vek morreu.
+Dock demorou um pouco para responder.
 
-O guarda ergueu a cabeça.
+— O Vek morreu. Eu tava lá quando o Major matou ele.
 
-Dock esperou que o sujeito assimilasse a notícia.
+O guarda ergueu a cabeça. Dock esperou que o sujeito assimilasse a notícia.
 
 — A gente não vai deixar essas pessoas aqui — disse Sifra.
 
@@ -156,7 +156,7 @@ Saíram uma mulher com o braço imobilizado, dois homens que usavam roupas de tr
 
 Buni tentou carregar Ziggy com uma mão e uma das bolsas com a outra. O menino continuava a agarrar-lhe a camisa. Madame ajeitou a manta em torno de Lumo.
 
-— Tu consegue andar, meu amor?
+— Consegue andar com ele, meu amor?
 
 — Consigo.
 
@@ -192,7 +192,7 @@ O grupo atravessou dois corredores. A iluminação de emergência dificultava a 
 
 Dock tentou acionar o controle.
 
-— Não tá respondendo.
+Dock tentou mais uma vez e afastou-se do controle.
 
 Madame entregou Lumo a uma das mulheres que haviam saído dos alojamentos e foi examinar a estrutura.
 
@@ -212,9 +212,7 @@ Ele fez força. O suporte começou a se mover, e Madame pediu ao trabalhador que
 
 — Passa!
 
-Dock ajudou os prisioneiros a atravessar a abertura. Madame pegou Lumo novamente e levou os dois meninos para o outro lado com a ajuda de um dos trabalhadores. Quando Buni atravessou, ela devolveu Ziggy ao pai. O último Dale ficou junto a Buni até que o trabalhador conseguisse encaixar o suporte sob a estrutura. Buni só a soltou quando verificaram que o peso estava apoiado.
-
-Buni soltou o metal e foi atrás da família.
+Dock ajudou os prisioneiros a atravessar a abertura. Madame pegou Lumo novamente e levou os dois meninos para o outro lado com a ajuda de um dos trabalhadores. Quando Buni atravessou, ela devolveu Ziggy ao pai. O último Dale ficou junto a Buni até que o trabalhador conseguisse encaixar o suporte sob a estrutura. Buni esperou que o trabalhador confirmasse que o peso estava apoiado. Só então soltou o metal e foi atrás da família.
 
 A saída dava para uma seção do convés protegida por uma cobertura. Madame viu as embarcações que aguardavam junto às plataformas de carga. Havia homens carregando feridos na direção de uma das rampas.
 
@@ -246,7 +244,7 @@ O rapaz não se moveu.
 
 Madame chamou Buni. O homem virou-se e viu que ela havia entregado Lumo a uma das mulheres. A outra estendeu os braços, e Buni colocou Ziggy no colo dela.
 
-— Vai com elas, Buni.
+— Fica perto dos meninos, Buni. Vou ajudar o pessoal a passar.
 
 Um dos Dales avançou contra Dock. O rapaz desviou o golpe e acertou-lhe a arma. Os outros homens começaram a disparar, obrigando os trabalhadores a procurar proteção atrás dos recipientes de carga.
 
@@ -338,9 +336,11 @@ Madame ajudou-o a chegar perto deles. Buni pegou o pequeno e sentou-se no piso j
 
 O’reilly desceu da criatura depois de conduzi-la para uma área mais afastada. Pediu que um dos trabalhadores avisasse Alekta de que haviam encontrado os meninos.
 
-— Tá todo mundo aí, irmão?
+O’reilly contou os pequenos com o olhar.
 
-Buni assentiu. O barbudo abaixou-se perto dele.
+— Conseguiram trazer os dois, irmão?
+
+Buni assentiu, incapaz de falar. O barbudo abaixou-se perto dele.
 
 — Graças ao Divino Sacerdote.
 
@@ -358,7 +358,7 @@ Buni ficou sentado com os filhos no colo. Olhou para Madame, que conversava com 
 
 Quando ela voltou, puxou-a para perto e beijou-lhe a mão.
 
-— Não vai embora mais, meu amor.
+— Da próxima vez, me espera, meu amor.
 
 Madame se abaixou junto aos três.
 
@@ -376,13 +376,11 @@ Olhei pra ele.
 
 Soltei o ar. Tinha tanta merda acontecendo naquela nave que comecei a rir sozinho quando consegui imaginar a cara do grandalhão com os pequenos no colo.
 
-— Manda um beijo pros dois, careca.
+— Diz pro grandalhão que quero ver os pequenos assim que sair daqui, careca.
 
 Ele passou a mensagem. Depois abriu a comunicação com O’reilly e ficou escutando o sujeito.
 
-— Que foi?
-
-Kord olhou pra mim.
+Kord afastou o comunicador do ouvido e olhou pra mim.
 
 — O Major morreu, Badrock. O O’reilly disse que o Obscuro engoliu o desgraçado.
 
@@ -430,7 +428,7 @@ Ela olhou pro acesso que o homem havia indicado. Kord aproximou-se pra conferir 
 
 — Não tenho autorização pra mexer nisso — respondeu ele.
 
-— A gente não vai pedir pra ti autorizar porra nenhuma — falei. — Só preciso chegar lá.
+— Não vou pedir que assine porra nenhuma, meu caro. Só preciso que ajude o engenheiro a abrir a passagem.
 
 O homem olhou pras armas. Retirou uma ferramenta do suporte e foi até a abertura. Hardman examinou o mecanismo com ele. O sujeito conseguiu liberar a proteção que cobria o controle de serviço.
 
@@ -482,9 +480,9 @@ Ouvi alguma coisa bater contra a porta. Uma voz respondeu.
 
 — Jasmey?
 
-— PORRA, SEEL! TÁ VIVO?
+— PORRA, SEEL! CONSEGUE ABRIR ESSA MERDA?
 
-— Sim.
+— O acesso está bloqueado.
 
 Hardman aproximou-se do visor.
 
@@ -514,13 +512,11 @@ A mulher se abaixou diante dela, estendeu as mãos e esperou que Silver se aprox
 
 Olhei pro Seel. O sujeito mal conseguia ficar de pé. Tinha a proteção de um dos ombros quebrada, e uma parte do revestimento junto à perna estava aberta. O equipamento que os Dales haviam colocado no antebraço ainda permanecia preso a ele.
 
-— Que fizeram contigo, cara?
+— Que porra fizeram com você, cara?
 
 — Tentaram acessar meus registros.
 
-— E essa porra toda?
-
-O androide olhou pro braço.
+Apontei pro revestimento quebrado junto ao ombro. O androide olhou pro braço.
 
 — O Magistrate tentou retirar a menina daqui. Não permiti que o fizesse.
 
@@ -548,15 +544,15 @@ Aproximei-me.
 
 — O Buni encontrou os pequenos, querida. A Madame tá com ele.
 
-— Encontrou mesmo?
+— O Ziggy e o Lumo?
 
-— Encontrou. O O’reilly tá com eles.
+— Os dois, querida. O O’reilly tá com eles.
 
 Silver olhou novamente pra Vivian. A ruiva assentiu e apontou pra porta. A menina apertou-lhe a mão.
 
 Hardman chamou-me.
 
-— Precisamos que mantenha esta parte afastada.
+— Jasmey, mantenha esta proteção afastada enquanto desligo o dispositivo.
 
 Ajoelhei-me perto do Seel e segurei a proteção que o engenheiro havia soltado. O sujeito conseguiu isolar a ligação do equipamento, soltou a trava da proteção e retirou a peça do antebraço. Deixou-a sobre o piso.
 
@@ -604,7 +600,7 @@ Nastácia olhou pra mim.
 
 — A criança não lhe pertence.
 
-— Pois é. Não pertence a ti também.
+— Pois é. Não pertence à senhora também.
 
 Ela olhou pra Silver.
 
@@ -658,7 +654,9 @@ Nastácia veio pra cima de mim de novo. Segurei o pulso da mulher com a prótese
 
 — Você poderia ter sido capitão, Jasmey.
 
-— Eu sei, porra.
+Olhei pra mulher. Tinha ouvido aquela merda tantas vezes na Lebargan que quase respondi como quando era moleque.
+
+— Pois não foi por falta de tentativa, capitã.
 
 Ela ergueu a espada. Consegui me abaixar e peguei uma das proteções que havíamos retirado do braço do Seel. Usei-a pra afastar o golpe.
 
@@ -680,7 +678,7 @@ O Magistrate derrubou Seel sobre o piso. A lança se ergueu acima do peito do an
 
 Ouvi um grito.
 
-Amanda entrou pela porta por onde Nastácia viera. Tinha a espada erguida e sangue seco na manga. O Magistrate virou a cabeça quando ela avançou.
+Amanda entrou pela porta por onde Nastácia viera. Tinha a espada erguida e sangue seco na manga. Por um instante, pensei que precisaria me defender dela também. O Magistrate virou a cabeça quando Amanda avançou na direção dele.
 
 — Amanda! — chamou Nastácia.
 
@@ -716,9 +714,9 @@ O Hardman me chamou. Olhei pro Seel. O engenheiro tinha conseguido aproximar a c
 
 — Vai, Jasmey — disse ela.
 
-Fiquei olhando pra garota.
+Fiquei olhando pra garota. A última vez que a vira erguer aquela espada diante de mim, tinha acabado numa cama da Fera. Agora Amanda tava entre o Hardman e a porta.
 
-— Eu fico aqui.
+— Eu fico com eles.
 
 Saí pelo corredor atrás da capitã. A mulher já tava perto da escada que levava ao convés. Tive de me apoiar na parede quando a dor do lado esquerdo voltou.
 
