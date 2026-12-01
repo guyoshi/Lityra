@@ -26,7 +26,7 @@ O’reilly fez isso. Dessa vez ouvi um ruído no comunicador e, logo depois, uma
 
 O homem pediu que nos aproximássemos do acesso de manutenção pelo lado da proa. Tinha conseguido restabelecer o funcionamento de um dos emissores e podia liberar a passagem. Precisava que esperássemos até que retirasse uma peça que obstruía parte do acoplamento.
 
-— Zekko, o Hardman tá contigo? O Buni ficou com ele.
+— Zekko, o Hardman tá com você? O Buni ficou com ele.
 
 — Não encontro os dois, capitão. Tô tentando abrir as passagens pra procurar.
 
@@ -122,7 +122,7 @@ Genrir encostou-se na parede, rindo tanto que mal conseguia respirar. Tirei o pa
 
 O androide libertou-o. Hardman tirou os óculos, examinou as lentes e tornou a colocá-los.
 
-— Pensei que tivessem te levado, cara. Tu tá inteiro?
+— Pensei que tivessem te levado, cara. Tá inteiro?
 
 — Acho que sim. Embora o Buni tenha tentado me arrastar até a porta durante boa parte do tempo. Poderia ao menos ter me avisado.
 
@@ -140,7 +140,7 @@ Seel desatou as mãos e os pés do Buni. O sujeito se levantou e precisou se apo
 
 Ajudou-o a sair do compartimento e sentou-o numa cadeira que Kord havia encontrado. Hardman apoiou as mãos na bancada enquanto tentava voltar a sentir os dedos. Pedi ao Zekko que arranjasse água e chamasse alguém da instalação médica.
 
-— O Zekko falou dos caras das docas. Foram eles que fizeram isso contigo?
+— O Zekko falou dos caras das docas. Foram eles que fizeram isso com você?
 
 — Alguns deles. Havia homens do Tzough junto. Queriam as reservas de energia e as embarcações do setor inferior. Um dos encarregados lhes deu acesso aos depósitos.
 
@@ -164,7 +164,7 @@ O engenheiro abriu o compartimento inferior com uma pequena chave que conservava
 
 Respirei aliviado. Tava com uma puta vontade de abraçar aquele baixinho.
 
-— Trouxemos uma coisa da Arca que tu vai gostar bastante.
+— Trouxemos uma coisa da Arca que você vai gostar bastante.
 
 — Trouxeram peças?
 
@@ -276,7 +276,7 @@ O sujeito parou.
 
 — E por que não me mostrou isso antes?
 
-— Porque tu tava amarrado no Buni, porra!
+— Porque você tava amarrado no Buni, porra!
 
 Hardman tirou os óculos e apertou a parte de cima do nariz. Pedi que fosse comigo encontrar o Seel.
 
@@ -342,11 +342,11 @@ Hardman apoiou as mãos na bancada.
 
 Kord se encostou na bancada.
 
-— Se tu chegar lá dizendo isso, vão arrancar até o teu chapéu.
+— Se você chegar lá dizendo isso, vão arrancar até o seu chapéu.
 
 — Tem um monte de gente lá que conheço, Kord. Gente que cresceu comigo, que lutou do meu lado. Nem todo Dale gosta daquela filha da puta.
 
-— E quantos sabem que tu tá vivo?
+— E quantos sabem que você tá vivo?
 
 Olhei pro careca. A última vez que estivera na Lebargan, os desgraçados tinham visto a merda que acontecera em Zia. Não sabia o que Nastácia havia contado depois daquilo. Vek tava com ela, Eric morto, Amanda tinha sido levada de volta pelo Seel. Tinha passado tanto tempo imaginando o momento em que pisaria naquela nave outra vez que não gostava muito de pensar no que encontraria quando chegasse.
 
@@ -380,7 +380,7 @@ Zekko soltou uma risada. O homem tava com uma proteção sobre o corte na testa.
 
 — Capitão, se for pra viajar, eu vou. Mas meu lugar é nas máquinas. Não vou entrar na Lebargan com uma espada na mão.
 
-— Pois fica, Zekko. Se o Hardman vier comigo, vou precisar de ti aqui.
+— Pois fica, Zekko. Se o Hardman vier comigo, vou precisar de você aqui.
 
 O sujeito concordou. Rigel e Vega também preferiram permanecer na Fera. Três dos homens que tinham trabalhado nas torres disseram que estariam dispostos a acompanhar uma abordagem. Um deles perguntou se os Dales possuíam armas melhores que as nossas.
 
@@ -396,7 +396,7 @@ Buni ergueu a mão.
 
 — O que foi, grandalhão?
 
-— Tu vai trazer a Amanda?
+— Vai trazer a Amanda?
 
 — Vou tentar.
 
@@ -426,7 +426,7 @@ Hardman olhou pra mim.
 
 Vega virou a Fera o suficiente pra mostrar o lado que ainda tinha armas operacionais. Genrir fez girar duas das torres. O cargueiro começou a transmitir um pedido de autorização pra partir.
 
-— Aqui é Jasmey Badrock, capitão da Fera Sideral. Vai desligar a porra dos propulsores ou quer que eu mande alguém fazer isso por ti?
+— Aqui é Jasmey Badrock, capitão da Fera Sideral. Vai desligar a porra dos propulsores ou quer que eu mande alguém fazer isso por você?
 
 O sujeito perguntou o que queríamos.
 
@@ -434,13 +434,13 @@ O sujeito perguntou o que queríamos.
 
 O’reilly acertou a abordagem. Fomos de Costurada, eu, Genrir, Seel e dois dos homens que haviam se apresentado pra luta. Hardman ficou no comando da Fera. O capitão do cargueiro nos esperava na doca, acompanhado de três sujeitos armados. Genrir reconheceu um deles.
 
-— Ô, desgraçado! Tu esqueceu de devolver as ferramentas!
+— Ô, desgraçado! Esqueceu de devolver as ferramentas!
 
 O homem levou a mão à arma. Seel deu um passo na direção dele. O capitão mandou que todos baixassem as armas.
 
 Encontramos a subnave com dois recipientes de combustível ainda presos no compartimento. O restante das coisas já tinha sido vendido em outro porto. O capitão quis saber quanto pagávamos pelos recipientes.
 
-— Tu comprou combustível roubado, meu caro. Não vou pagar duas vezes pela mesma merda.
+— Você comprou combustível roubado, meu caro. Não vou pagar duas vezes pela mesma merda.
 
 — Não sabia que era roubado!
 
@@ -462,7 +462,7 @@ Genrir pegou uma das cartas que trouxera da Arca.
 
 — E a nossa parte, capitão?
 
-— Tu quer levar combustível pro teu quarto?
+— Quer levar combustível pro seu quarto?
 
 O caolho guardou a carta, rindo. Seguimos viagem com Kord examinando o Cronógrafo e Genrir na vigilância da popa.
 
