@@ -86,7 +86,9 @@ Cyrus reorganizou as unidades. Uma delas se afastou levando os feridos da primei
 
 Tzough teria que escolher entre continuar junto à carga ou abandonar parte da vantagem que tinha conseguido.
 
-Enquanto os dois resolviam aquela merda, mais uma assinatura de saída surgiu perto do corredor. O sinal de identificação era de um pequeno transporte comercial. A nave ficou atrás da patrulha que nos acompanhara até ali, e perdi o interesse quando Hardman abriu o arquivo. A imagem que apareceu no painel era muito diferente da Fera que eu conhecia.
+Enquanto os dois resolviam aquela merda, mais uma assinatura de saída surgiu perto do corredor. O sinal de identificação era de um pequeno transporte comercial. A nave ficou atrás da patrulha que nos acompanhara até ali, e perdi o interesse quando Hardman abriu o arquivo do Astrolábio.
+
+A imagem que apareceu no painel era muito diferente da Fera que eu conhecia.
 
 Havia uma estrutura central comprida, sustentando várias seções que se ligavam por corredores e elevadores. Uma parte da nave parecia ter sido construída pra transportar minério. Hardman apontou para as regiões em que a estrutura original correspondia à imagem que os sensores conseguiam obter.
 
@@ -132,9 +134,7 @@ Guardei o aparelho na parte interna da jaqueta. Hardman começou a procurar a pr
 
 — Rask e os filhos da puta dos caçadores devem ser tudo do seu tamanho, Hardman.
 
-Ele puxou o último fecho do meu traje.
-
-O engenheiro me entregou o capacete.
+Ele puxou o último fecho do meu traje e me entregou o capacete.
 
 A Sombra conseguiu retirar a tripulação do transporte pouco depois.
 
@@ -236,7 +236,7 @@ Sorri. O engenheiro agradeceu ao sujeito, que correu pra procurar o outro trabal
 
 Atravessamos a passagem. Atrás de nós, mais uma subnave desceu sobre o convés. Não parecia com as embarcações da Fera. Tinha o casco de um transporte comercial pequeno, bastante escuro. Um dos piratas gritou pro piloto que aquela não era uma plataforma de desembarque.
 
-Era o mesmo tipo de transporte que tinha saído da dobra atrás da patrulha. Bateu contra a proteção da torre, e a escotilha se abriu antes que os homens chegassem perto.
+Reconheci o formato do casco pela imagem que aparecera nos sensores quando aquele transporte saiu da dobra atrás da patrulha. A nave bateu contra a proteção da torre, e a escotilha se abriu antes que os homens chegassem perto.
 
 Reconheci o filho da puta que saiu de dentro dela.
 
@@ -378,11 +378,11 @@ Ouvi disparos vindos do corredor. Kord pegou a barra de metal novamente.
 
 — Badrock, tem mais gente vindo.
 
-Aproximei-me da entrada com a pistola na mão boa. Tinha que manter o braço de metal junto ao corpo pra não ficar batendo a articulação nos batentes.
+Tirei o Astrolábio da jaqueta e entreguei ao Hardman. Depois peguei a pistola e me aproximei da entrada. Tinha que manter o braço de metal junto ao corpo pra não ficar batendo a articulação nos batentes.
 
 — Vem cá, careca.
 
-Tirei o Astrolábio da jaqueta e entreguei ao Hardman antes de tomar posição junto à porta. O engenheiro conectou o aparelho ao painel.
+Hardman conectou o aparelho ao painel.
 
 A voz de Tzough saiu dos alto-falantes. O velho mandava que os trabalhadores voltassem aos postos e prometia uma recompensa aos piratas que recuperassem os setores ocupados.
 

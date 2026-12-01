@@ -2,35 +2,29 @@ O primeiro sujeito que apareceu na passagem tomou um golpe do Kord antes de cons
 
 — Tem outro ali, Badrock!
 
-— Eu tô vendo, porra!
-
 O sujeito atirou de novo. Um dos disparos acertou a parede junto à minha cabeça. Abaixei-me e puxei a porta até onde conseguia, deixando uma abertura suficiente pra enxergar o corredor. Kord fez o mesmo do outro lado. O problema era que o filho da puta do meu cotovelo não dobrava. Tive de virar o corpo inteiro pra não deixar o braço de metal do lado de fora da proteção.
 
 Hardman chamou o careca.
 
 — Kord, aquela unidade que fica atrás da bancada ainda funciona?
 
-— Funciona, mas o arquimestre mandou instalar uma conexão nova nela. Tem que abrir a proteção pra ver.
+— Funciona. Trocaram uma conexão lá dentro. Tem que abrir pra ver.
 
 — Preciso que venha aqui.
 
-— Pera aí, Hardman! Tô tentando não morrer!
+— Pera aí, Hardman!
 
 Um dos trabalhadores entrou pela passagem lateral carregando uma caixa de ferramentas. O engenheiro pediu que o ajudasse a abrir a unidade, e Kord voltou a atirar. Consegui acertar a arma do sujeito do corredor. Ele desapareceu atrás da parede, seguido por outro pirata.
 
-— Vão lá buscar mais gente, seus filhos da puta!
-
-Kord começou a rir.
-
-— Tão buscando desde que a gente pegou essa sala. Uma hora vão trazer alguém que presta.
+Kord aproveitou pra recarregar a arma.
 
 Hardman abriu o painel. Na imagem do Astrolábio, havia uma ligação entre a unidade que examinava e uma série de compartimentos distribuídos pelas máquinas. O trabalhador mostrou-lhe os cabos instalados depois da reforma. Alguns haviam sido substituídos, mas a estrutura de distribuição que o projetista analisara permanecia praticamente no mesmo lugar.
 
-— Posso isolar este setor dos comandos centrais sem interromper o fornecimento de energia. Precisaremos fazer o mesmo nas outras unidades.
+— Dá para separar este setor do comando sem cortar a energia. Precisamos fazer o mesmo nos outros.
 
 — E a gravidade? — perguntei.
 
-— Continuará funcionando, desde que não interrompam a alimentação.
+— Continua, se mantivermos a alimentação.
 
 Kord olhou pra mim.
 
@@ -42,25 +36,29 @@ O’reilly apareceu com Genrir enquanto Hardman verificava os últimos controles
 
 — Porra, Badrock! Trouxe a polícia junto?
 
-— Gostou? Tô fazendo amigos importantes.
+— Tá todo mundo aí, Genrir?
 
-— Pois manda teus amigos pararem de atirar nessa merda de nave.
+— Tá. Por enquanto.
 
-Genrir me abraçou com tanta força que quase bateu a proteção da prótese no meu queixo. O’reilly apertou minha mão boa. Segurei a dele por um instante a mais. Queria perguntar por que não tinha me contado antes que apagara aquela mensagem em Nacar, mas a mão do sujeito tava tremendo. Devia ter deixado pra depois.
+Genrir me abraçou com tanta força que quase bateu a proteção da prótese no meu queixo. O’reilly apertou minha mão boa. Segurei a dele por um instante a mais.
 
-— Irmão, vamos conversar depois. Tem gente esperando a gente abrir os elevadores.
+— O’reilly, sobre aquela mensagem...
+
+O barbudo tava com a mão tremendo.
+
+— Depois, irmão. Tem gente esperando a gente abrir os elevadores.
 
 O barbudo pediu que Hardman mostrasse o mapa. Já tinha conversado com trabalhadores das fornalhas, dos alojamentos e da manutenção dos conveses. Alguns deles conheciam a nave muito melhor do que os piratas que os vigiavam. O problema era fazer com que pudessem chegar uns aos outros.
 
-— A gente não precisa tomar todos os elevadores — explicou O’reilly. — Se abrir o de serviço, o pessoal que tá nas fornalhas consegue chegar aos alojamentos. Tem muita gente presa lá que nem sabe o que tá acontecendo.
+— Abre o elevador de serviço, irmão. O pessoal das fornalhas consegue chegar aos alojamentos por ali. Tem gente presa lá que nem sabe o que tá acontecendo.
 
 — E o capitão vai mandar os homens dele por onde? — perguntei.
 
-— Pelo acesso principal. É a passagem que ele conhece melhor. O Kord vai mostrar pro Hardman como impedir que desçam até aqui.
+— Deve mandar pelo principal. Kord, mostra pro Hardman onde dá pra bloquear aquele acesso.
 
 O engenheiro abriu a representação das máquinas. O careca apontou pra um trecho em que o desenho não correspondia mais à estrutura atual. O’reilly chamou dois trabalhadores que conheciam os postos seguintes. Em pouco tempo, tinha tanta gente dando informação que Hardman pediu que falassem um de cada vez.
 
-Comecei a apontar uma passagem no mapa, mas um dos trabalhadores me avisou que ela tinha sido fechada fazia tempo. Tirei o dedo dali. Os filhos da puta tinham aprendido a tomar conta daquelas máquinas sem precisar de mim. Eu tinha vindo buscar meus amigos e agora precisava que eles me dissessem o que fazer.
+Comecei a apontar uma passagem no mapa, mas um dos trabalhadores me avisou que ela tinha sido fechada fazia tempo. Tirei o dedo dali. Aquele pessoal já tinha tomado uma parte das máquinas antes de eu chegar. Afastei-me um pouco pra que o sujeito pudesse mostrar o resto do caminho ao Hardman.
 
 — E o Tzough? — perguntei.
 
@@ -84,19 +82,23 @@ Ele me soltou e examinou a prótese.
 
 — Foi o homem que pegou a Amanda?
 
-— Foi. A gente fala dele depois.
+— Foi ele. Depois te conto.
 
 O grandalhão baixou a cabeça.
 
 — A Madame não tava lá.
 
-— Eu sei, cara. O’reilly me contou um pouco.
+— Puta merda, Buni.
 
 — Eu devia ter ficado na nave.
 
-— E eu devia ter te contado daquela porra de mensagem.
+— Você não tinha que ficar na nave, cara. Eu devia ter te mostrado aquela mensagem.
 
-Ele olhou pra mim. Não sabia o que dizer depois disso. Por sorte, Zekko chamou o Buni pra ajudar a retirar a proteção da passagem. Fui junto. Enfiei os dedos de metal sob uma das pontas e tentei erguê-la. A dor subiu até o ombro. Buni tomou o peso de mim sem dizer nada, e Zekko conseguiu arrastar a proteção o suficiente pra abrir espaço. Fiquei segurando a ponta enquanto os dois terminavam.
+Ele olhou pra mim.
+
+— Desculpa, Buni.
+
+O grandalhão apertou de leve meu ombro. Não disse nada. Zekko chamou o Buni pra ajudar a retirar a proteção da passagem. Fui junto. Enfiei os dedos de metal sob uma das pontas e tentei erguê-la. A dor subiu até o ombro. Buni tomou o peso de mim sem dizer nada, e Zekko conseguiu arrastar a proteção o suficiente pra abrir espaço. Fiquei segurando a ponta enquanto os dois terminavam.
 
 Vivian apareceu trazendo um recipiente de água. Havia manchas de sangue seco na roupa dela. Fez um sinal pra que olhasse na direção de uma das bancadas, onde estavam alguns trabalhadores feridos.
 
@@ -130,7 +132,7 @@ O aviso apareceu no painel de Hardman. O capitão havia transferido parte da ali
 
 Hardman verificou as leituras.
 
-— Aparentemente, sim. Precisamos interromper a conexão com a unidade auxiliar.
+— Estão. Temos que cortar a ligação com essa unidade.
 
 Não deu tempo. Ouvi o estalo de um chicote, seguido por um grito. Um dos trabalhadores que vinha pelo corredor voltou correndo, com sangue escorrendo da mão.
 
@@ -162,7 +164,7 @@ Genrir veio pela lateral, segurou o sujeito e os dois bateram contra a bancada. 
 
 A ruiva tava com a mão pressionada contra o lado do corpo. O sangue continuava saindo. Hardman chegou junto dela, abriu a bolsa e pediu que Buni o ajudasse a mantê-la deitada. Vivian tentou erguer as mãos. O engenheiro segurou uma delas.
 
-— Não faça esforço, Vivian. Deixe-nos ajudá-la.
+— Fique deitada, Vivian. Buni, me ajude aqui.
 
 O grandalhão segurou a compressa que Hardman lhe entregou. A ruiva tava tão pálida que mal conseguia distinguir as sardas.
 
@@ -170,7 +172,7 @@ Kord ainda lutava com Nosteratos. O desgraçado do pirata havia conseguido chega
 
 — ME SOLTA, PORRA!
 
-— OLHA PRA ELA, KORD!
+— A VIVIAN, KORD! VEM CÁ!
 
 O careca virou a cabeça. Foi até Vivian. Hardman pediu que o ajudasse a carregá-la pra um lugar onde não houvesse tanto calor.
 
@@ -186,7 +188,11 @@ Kord sentou-se ao lado de Vivian. A ruiva tentou colocar a mão sobre o feriment
 
 — Eu vou matar aquele filho da puta — disse Kord.
 
-Vivian tocou no braço dele. O careca baixou a cabeça e segurou a mão dela.
+Vivian tocou no braço dele e fez um movimento com dois dedos. O careca se inclinou pra enxergar melhor a mão dela.
+
+— Tô aqui, querida.
+
+Ela apertou-lhe os dedos. Kord ficou ali, segurando a compressa com a outra mão.
 
 O’reilly abriu o comunicador que um dos trabalhadores havia trazido. Uma voz conhecida saiu da caixa.
 
@@ -222,11 +228,11 @@ Hardman baixou os olhos. Kord tava com a mão sobre o ombro de Vivian.
 
 — A gente vai ter que arranjar um jeito de tirar ela daqui — disse o careca.
 
-— Vai. E tu vai com ela, se quiser. Ninguém vai te cobrar essa merda depois.
+— Vai, careca. E se quiser ir com ela, vai. Ninguém vai cobrar nada de você.
 
 Olhei novamente pro mapa. Lembrei daquela vez em que Tzough tinha mandado jogar os homens da outra nave no espaço. O desgraçado podia ter voltado pros aposentos assim que terminaram de saquear o transporte. Ficou lá olhando até que não sobrasse mais ninguém na prancha.
 
-— O’reilly, quantas pessoas tu acha que ainda tão a fim de lutar?
+— O’reilly, quantos ainda tão a fim de lutar?
 
 — Não sei, irmão. Tem um monte que só quer sair daqui.
 
@@ -234,7 +240,7 @@ Olhei novamente pro mapa. Lembrei daquela vez em que Tzough tinha mandado jogar 
 
 Hardman apontou pro painel.
 
-— Conseguimos utilizar o sistema de comunicação deste setor. Se reativarmos a ligação de voz com os demais, talvez seja possível fazer um anúncio. Não precisaremos devolver o controle de energia ao comando.
+— Posso tentar ligar o canal de voz aos outros setores. Não precisamos devolver o controle da energia.
 
 Alekta voltou a chamar.
 
@@ -250,9 +256,9 @@ Olhei pra Genrir.
 
 O sujeito fez uma careta.
 
-— Eu te conheço, Badrock. Que merda tu tá querendo fazer?
+— Eu te conheço, Badrock. Que merda você tá querendo fazer?
 
-— Preciso que ajude a tirar os feridos daqui. Se achar outro piloto e quiser voltar, volta. Se quiser ir embora, vai.
+— Ajuda a tirar os feridos daqui. Se achar outro piloto, você decide se volta ou vai com eles.
 
 Genrir olhou pra Vivian. Depois colocou a espada na mão de Zekko.
 
@@ -260,11 +266,9 @@ Genrir olhou pra Vivian. Depois colocou a espada na mão de Zekko.
 
 O’reilly mostrou-lhe a passagem. Buni veio ajudar Kord a carregar Vivian. A ruiva fez sinais para o careca, que ficou olhando para ela durante algum tempo.
 
-— Não, Vivian. Tu não vai voltar praquelas máquinas.
+Kord acompanhou o movimento das mãos dela. Esperou que terminasse antes de olhar pra mim.
 
-Ela repetiu o sinal. O careca olhou pra mim.
-
-— Ela quer saber se tu vai ficar.
+— Ela quer saber se você vai ficar.
 
 — Vou.
 
@@ -284,15 +288,15 @@ Hardman olhou pro indicador.
 
 — Está transmitindo.
 
-— Beleza. Meu nome é Jasmey Badrock. Alguns de vocês me conhecem. Eu já trabalhei nessa porra de nave. Carreguei pedra naquela escada da proa, apanhei de um monte de filho da puta e dormi no chão junto com gente que nunca mais vi.
+— Beleza. Aqui é o Jasmey Badrock. Eu já trabalhei nessa porra de nave. Carreguei pedra naquela escada da proa. Dormi no chão com um monte de gente que nunca mais vi.
 
 Olhei pra O’reilly. O barbudo fez sinal pra que continuasse.
 
-— Eu consegui fugir. Uma porrada de gente ficou pra trás. E agora tem gente aqui que conseguiu tomar as máquinas sem que eu precisasse aparecer. O capitão tá dizendo que vai dar dinheiro pra quem entregar vocês. Pois é. O velho tá precisando pagar até pra fazer os próprios homens obedecerem.
+— Eu consegui fugir. Uma porrada de gente ficou pra trás. E agora vocês conseguiram tomar as máquinas antes mesmo de eu chegar aqui. O velho tá oferecendo dinheiro pra quem entregar vocês, né?
 
 Ouvi uma pancada do outro lado da passagem. Um trabalhador foi ajudar a segurar a porta.
 
-— Tem uma nave no hall de saída. A gente tá tentando tirar os feridos daqui. Se quiser ir embora, procura o pessoal do O’reilly. Não vou mandar ninguém voltar pras máquinas. Mas, se quiser ficar e tirar os homens de Tzough dos postos, a gente precisa de vocês. Não tô pedindo pra vocês morrerem por mim. Tô perguntando se querem continuar vivendo por ele.
+— Tem uma nave no hall. A gente tá levando os feridos pra lá. Quem quiser sair, procura o pessoal do O’reilly. Mas ainda tem gente presa lá embaixo, porra. A gente precisa de ajuda pra abrir aquelas passagens. Não tô pedindo pra vocês morrerem por mim. Tô perguntando se querem continuar vivendo por ele.
 
 Desliguei o comunicador. Hardman ficou olhando pro painel. Não aconteceu porra nenhuma durante um bom tempo.
 
@@ -314,13 +318,11 @@ Ele virou o rosto.
 
 — Jasmey Badrock.
 
-— Eu sei meu nome, porra.
-
 A unidade precisava voltar a receber energia pra que os trabalhadores pudessem utilizar a plataforma. Hardman explicou pelo comunicador que, se restabelecêssemos a alimentação local, poderíamos erguer a estrutura. Avisou que o androide também ficaria livre.
 
 Olhei pro sujeito. Tava com a arma na mão boa. Se quisesse deixá-lo ali, teria de mandar os trabalhadores procurarem outro acesso. Não sabia se existia outro.
 
-— Quando eu levantar essa merda, vai ter um monte de gente passando aqui. Se tentar fazer alguma coisa com eles, eu acabo contigo.
+— Vou levantar essa merda. Tem gente esperando pra passar aqui. Se encostar neles, eu acabo com você.
 
 — Esses indivíduos não fazem parte da minha instrução.
 
@@ -336,7 +338,7 @@ Dois trabalhadores apareceram na passagem. Fiz sinal pra que atravessassem. O an
 
 — E agora está me libertando.
 
-— Não é por tua causa, desgraçado. Preciso dessa passagem.
+— Preciso dessa passagem, desgraçado.
 
 O sujeito ficou olhando pra mim. O comunicador que trazia junto à proteção do peito acendeu. O sujeito registrou a situação da missão. Uma voz feminina saiu do aparelho. Reconheci o tom antes que conseguisse entender as palavras.
 
@@ -354,7 +356,7 @@ O sujeito levantou-se com dificuldade. Pegou do chão uma peça de metal que hav
 
 Ouvi o impacto da peça de metal no piso. O androide segurava o braço do pirata. Tirou-lhe a espada e jogou o sujeito contra a proteção da plataforma. O homem caiu e não se levantou.
 
-Seel olhou pra arma que segurava. O aparelho voltou a solicitar a confirmação. O sujeito levou a mão ao comunicador. A solicitação desapareceu do visor sem que ele a confirmasse. Depois desligou o aparelho.
+Seel examinou a espada. O aparelho voltou a solicitar a confirmação. O sujeito olhou para os trabalhadores que atravessavam a passagem. Levou a mão ao comunicador, encerrou a solicitação sem confirmá-la e desligou o aparelho.
 
 Fiquei olhando pra ele. Podia ter me acertado com aquela espada antes que eu recuperasse a pistola.
 
