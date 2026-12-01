@@ -22,7 +22,7 @@ A resposta veio depois de algumas tentativas.
 
 — Aqui é a Fera. Identifique-se.
 
-Reconheci a voz do Barek.
+Reconheci a voz do Rigel.
 
 — SOU EU, PORRA!
 
@@ -40,15 +40,15 @@ O homem começou a reduzir o impulso.
 
 — A gente não combinou isso.
 
-Hardman perguntou ao Barek se conseguiriam receber a Carvoeira. O piloto respondeu que estavam tentando alcançar uma região em que seria possível abrir a passagem da doca sem expor o transporte aos disparos.
+Hardman perguntou ao Rigel se conseguiriam receber a Carvoeira. O piloto respondeu que estavam tentando alcançar uma região em que seria possível abrir a passagem da doca sem expor o transporte aos disparos.
 
 — Não vou botar minha nave no meio disso — disse o homem da Carvoeira.
 
 — Se tiver como chegar numa doca sem passar por aquelas naves, deixa a gente lá. Depois tu sai.
 
-Barek pediu que esperássemos. Lessa apareceu na comunicação e mandou o piloto afastar-se da trajetória que havia escolhido. A Fera começou a mudar de direção. O careca acompanhou a indicação no painel e mostrou ao homem a posição que Lessa havia encaminhado.
+Rigel pediu que esperássemos. Vega apareceu na comunicação e mandou o piloto afastar-se da trajetória que havia escolhido. A Fera começou a mudar de direção. O careca acompanhou a indicação no painel e mostrou ao homem a posição que Vega havia encaminhado.
 
-Conseguimos nos aproximar pelo lado da Fera que ainda conservava os emissores de barreira em funcionamento. O piloto da Carvoeira xingava a cada aviso que surgia no painel. Hardman conferiu com ele o código de autorização de entrada que Lessa havia encaminhado.
+Conseguimos nos aproximar pelo lado da Fera que ainda conservava os emissores de barreira em funcionamento. O piloto da Carvoeira xingava a cada aviso que surgia no painel. Hardman conferiu com ele o código de autorização de entrada que Vega havia encaminhado.
 
 Vi um dos mastros da Fera passar acima de nós. Havia uma parte da vela enrolada em torno de uma das estruturas que sustentavam o tecido. A plataforma da doca tava livre, e um dos trabalhadores havia acendido as luzes de aproximação.
 
@@ -60,9 +60,9 @@ A Carvoeira pousou. Seel abriu a escotilha e desceu primeiro. Kord veio atrás d
 
 — Melhor ainda.
 
-Hardman entregou-lhe a confirmação do desembarque. O sujeito pediu que saíssemos logo e chamou Lessa pra combinar a retirada da nave.
+Hardman entregou-lhe a confirmação do desembarque. O sujeito pediu que saíssemos logo e chamou Vega pra combinar a retirada da nave.
 
-O’reilly apareceu no fim da plataforma. Corri até ele.
+O’reilly apareceu no fim da plataforma, com a relação dos trabalhadores aberta no comunicador. Corri até ele.
 
 — Que porra tu tava fazendo, irmão?
 
@@ -74,11 +74,13 @@ O barbudo apontou na direção da popa.
 
 — Encontraram a gente antes.
 
-A Fera estremeceu. O piloto da Carvoeira pediu autorização pra partir, e O’reilly abriu a comunicação com Lessa. A mulher conseguiu preparar uma saída que mantinha a Carvoeira afastada das embarcações que nos acompanhavam.
+O sujeito me mostrou a relação das embarcações. Além da Costurada, tínhamos recuperado a subnave que Vega impedira que os desgraçados levassem durante o motim. Chamavam aquela coisa de Teimosa. O apoio de pouso havia sido substituído, e O’reilly vinha utilizando a nave pra levar mercadorias aos transportes que faziam serviço pra nós.
+
+A Fera estremeceu. O piloto da Carvoeira pediu autorização pra partir, e O’reilly abriu a comunicação com Vega. A mulher conseguiu preparar uma saída que mantinha a Carvoeira afastada das embarcações que nos acompanhavam.
 
 Fomos pro comando. Passei por Dalia e dois trabalhadores que levavam um conjunto de peças na direção das máquinas. A mulher pediu que avisasse o Hardman de que ainda não conseguia alimentar as unidades de correção do lado esquerdo. O engenheiro foi com ela.
 
-Barek estava no assento principal. Lessa acompanhava a indicação das embarcações que nos seguiam.
+Rigel estava no assento principal. Vega acompanhava a indicação das embarcações que nos seguiam.
 
 — Como tá a nave? — perguntei.
 
@@ -86,7 +88,7 @@ O piloto mostrou a relação dos danos. Tínhamos perdido parte da proteção da
 
 — Dá pra usar os canhões?
 
-Lessa apontou pros três postos que ainda respondiam.
+Vega apontou pros três postos que ainda respondiam.
 
 — Temos gente em dois. O outro tá vazio.
 
@@ -100,11 +102,11 @@ O’reilly abriu a relação dos trabalhadores.
 
 — Pra região de Noxara. Temos gente que pode receber a tripulação se precisar.
 
-Barek levantou-se quando me aproximei. Sentei no lugar dele e coloquei o tricórnio sobre o painel.
+Rigel levantou-se quando me aproximei. Sentei no lugar dele e coloquei o tricórnio sobre o painel.
 
 — Continua aqui comigo, cara.
 
-Ele assentiu e ocupou o assento auxiliar. Lessa foi até o outro painel. Pedi ao Kord que verificasse os sinais das embarcações menores e encaminhasse as posições ao pessoal dos canhões.
+Ele assentiu e ocupou o assento auxiliar. Vega foi até o outro painel. Pedi ao Kord que verificasse os sinais das embarcações menores e encaminhasse as posições ao pessoal dos canhões.
 
 A região escura apareceu na imagem da popa. Aos poucos consegui distinguir as torres da Lebargan. A nave havia deixado parte da barreira de ocultação aberta e vinha acompanhando nosso deslocamento.
 
@@ -158,13 +160,13 @@ O barbudo não saiu do lugar.
 
 — Temos dois canhões funcionando. Dá pra tirar aquelas naves do caminho.
 
-Ele olhou pro Barek. O piloto continuava examinando as leituras.
+Ele olhou pro Rigel. O piloto continuava examinando as leituras.
 
 — Vou organizar a saída de quem não estiver trabalhando nos postos — disse O’reilly. — Se precisarmos abandonar a Fera, não quero ficar procurando gente pelos alojamentos.
 
 — Faz isso, irmão.
 
-O barbudo chamou Lessa e combinou com ela a utilização das docas. Depois encaminhou uma mensagem aos contatos de Noxara. Pediu que mantivessem os transportes afastados da nossa posição e que preparassem um lugar pra receber os trabalhadores.
+O barbudo chamou Vega e combinou com ela a utilização das docas. Depois encaminhou uma mensagem aos contatos de Noxara. Pediu que mantivessem os transportes afastados da nossa posição e que preparassem um lugar pra receber os trabalhadores.
 
 Hardman chamou pelo comunicador.
 
@@ -174,13 +176,13 @@ Hardman chamou pelo comunicador.
 
 — E não consigo garantir que os emissores continuarão funcionando caso recebamos novos disparos.
 
-Barek indicou as duas embarcações que se aproximavam. Uma delas havia começado a vir pelo lado de onde a Carvoeira acabara de sair.
+Rigel indicou as duas embarcações que se aproximavam. Uma delas havia começado a vir pelo lado de onde a Carvoeira acabara de sair.
 
 — Fechar a entrada — mandei.
 
-Lessa recebeu a confirmação da doca. A Carvoeira já havia deixado a região, e a mulher pediu que o responsável pelo posto fechasse o acesso.
+Vega recebeu a confirmação da doca. A Carvoeira já havia deixado a região, e a mulher pediu que o responsável pelo posto fechasse o acesso.
 
-Virei a Fera na direção da embarcação mais próxima. A porra da nave demorava muito mais pra responder que qualquer subnave que eu conhecia, mas o Barek sabia distribuir o impulso entre as unidades. Pedi que me ajudasse a concluir a curva.
+Virei a Fera na direção da embarcação mais próxima. A porra da nave demorava muito mais pra responder que qualquer subnave que eu conhecia, mas o Rigel sabia distribuir o impulso entre as unidades. Pedi que me ajudasse a concluir a curva.
 
 — Canhão de proa, tá me ouvindo?
 
@@ -188,7 +190,7 @@ Virei a Fera na direção da embarcação mais próxima. A porra da nave demorav
 
 Reconheci a voz do sujeito que Genrir havia colocado pra trabalhar na torre durante nossos primeiros serviços. Disse a ele que acompanhasse a embarcação que apareceria na frente da Fera.
 
-Kord confirmou a posição do outro sinal. Lessa orientou o trabalhador da torre lateral enquanto eu mantinha a nave inclinada.
+Kord confirmou a posição do outro sinal. Vega orientou o trabalhador da torre lateral enquanto eu mantinha a nave inclinada.
 
 A embarcação dos Dales disparou. Vi a proteção da proa se iluminar diante de nós.
 
@@ -198,7 +200,7 @@ O canhão da Fera acertou a parte dianteira da nave. O sujeito da torre gritou p
 
 — AÍ, PORRA!
 
-Barek começou a sorrir. Acionei os propulsores e mandei que Lessa mantivesse a comunicação com os dois postos.
+Rigel começou a sorrir. Acionei os propulsores e mandei que Vega mantivesse a comunicação com os dois postos.
 
 A Lebargan virou-se. As torres que antes estavam escondidas atrás do casco apareceram na projeção. Kord me avisou de que as duas embarcações menores estavam retornando na direção dela.
 
@@ -206,17 +208,17 @@ A Lebargan virou-se. As torres que antes estavam escondidas atrás do casco apar
 
 — É o que eu tô fazendo.
 
-A Fera recebeu um golpe na região lateral. O painel piscou, e Barek precisou compensar o movimento da nave. O homem da torre de proa avisou que havia perdido a leitura do alvo.
+A Fera recebeu um golpe na região lateral. O painel piscou, e Rigel precisou compensar o movimento da nave. O homem da torre de proa avisou que havia perdido a leitura do alvo.
 
 — Hardman!
 
 — A barreira está interrompida naquele setor. Vou tentar recuperar a alimentação.
 
-Outro golpe atingiu a proteção junto à base de um dos mastros. Lessa chamou os trabalhadores que estavam no convés. Um deles respondeu que parte do caminho até a torre tava obstruída.
+Outro golpe atingiu a proteção junto à base de um dos mastros. Vega chamou os trabalhadores que estavam no convés. Um deles respondeu que parte do caminho até a torre tava obstruída.
 
 — Manda eles descerem — falei.
 
-A mulher encaminhou a ordem. Barek mostrou que uma das unidades de correção começava a apresentar falhas.
+A mulher encaminhou a ordem. Rigel mostrou que uma das unidades de correção começava a apresentar falhas.
 
 — Capitão, não temos como manter essa trajetória com a Lebargan atrás.
 
@@ -224,7 +226,7 @@ Olhei pra carta. A órbita de Noxara aparecia junto à indicação da nossa posi
 
 — Vamos pra Noxara.
 
-Lessa ergueu a cabeça.
+Vega ergueu a cabeça.
 
 — Capitão, tem gente lá embaixo.
 
@@ -232,7 +234,7 @@ Lessa ergueu a cabeça.
 
 O’reilly voltou ao comando. Tinha mandado os trabalhadores que não precisávamos nos canhões ou nas máquinas seguirem pras docas.
 
-— A Tala recebeu nosso aviso — disse ele. — Tem dois transportes que podem vir buscar gente assim que a gente sair de perto da Lebargan.
+— A Stellar recebeu nosso aviso — disse ele. — Tem dois transportes que podem vir buscar gente assim que a gente sair de perto da Lebargan.
 
 — Manda que fiquem longe dos disparos.
 
@@ -252,7 +254,7 @@ O sujeito apoiou a ferramenta sobre o painel.
 
 — Você não precisa entregá-la. Precisa tirar as pessoas daqui.
 
-Barek pediu que olhássemos a imagem da Lebargan. A nave havia alterado a trajetória. Uma parte do casco tava virada na nossa direção, e as torres começaram a se mover.
+Rigel pediu que olhássemos a imagem da Lebargan. A nave havia alterado a trajetória. Uma parte do casco tava virada na nossa direção, e as torres começaram a se mover.
 
 — Jasmey! — gritou Kord.
 
@@ -260,7 +262,7 @@ O disparo passou perto da popa. O seguinte atingiu a região onde os emissores d
 
 A cadeira se deslocou debaixo de mim. O tricórnio caiu no chão, e uma das projeções desapareceu. Ouvi o barulho de uma placa que se soltou junto à entrada do comando.
 
-Barek tentou recuperar a indicação das unidades. Lessa chamou o posto das máquinas.
+Rigel tentou recuperar a indicação das unidades. Vega chamou o posto das máquinas.
 
 Dalia respondeu. A mulher disse que Zekko havia fechado os acessos próximos à popa e que Seel tinha conseguido retirar os trabalhadores que alcançara antes do fechamento. Dois homens não tinham conseguido sair. Um dos trabalhadores havia visto os corpos perto do posto.
 
@@ -270,13 +272,13 @@ Dalia respondeu. A mulher disse que Zekko havia fechado os acessos próximos à 
 
 — Ainda tá funcionando.
 
-Pedi que Barek voltasse a colocar a Fera na trajetória de Noxara. Hardman chamou Zekko e perguntou se conseguiriam manter os sistemas de navegação separados das unidades danificadas.
+Pedi que Rigel voltasse a colocar a Fera na trajetória de Noxara. Hardman chamou Zekko e perguntou se conseguiriam manter os sistemas de navegação separados das unidades danificadas.
 
 — Tô tentando, porra! — respondeu o sujeito.
 
 O’reilly chamou a doca pelo próprio comunicador.
 
-— Lessa, vai pra doca. Quero que prepare a Costurada. Barek, quando conseguir sair daqui, vai atrás dela.
+— Vega, vai pra doca. Quero que prepare a Costurada. Rigel, quando conseguir sair daqui, vai atrás dela.
 
 A mulher assentiu. Antes de deixar o comando, mostrou a posição dos dois transportes que haviam respondido ao aviso.
 
@@ -288,9 +290,15 @@ O barbudo veio até mim.
 
 — Tá bom. Me avisa.
 
-Ele deu um tapinha no meu ombro e saiu atrás da Lessa.
+Ele ajeitou o tricórnio que eu tinha deixado sobre o painel.
 
-A superfície de Noxara apareceu no visor. Conhecia aquelas porras de montanhas feitas de pedaços de nave, mas daquela altura conseguia distinguir apenas as regiões mais iluminadas perto dos terminais. Pedi ao Barek que procurasse uma área afastada das construções.
+— Não vai perder isso aqui de novo, irmão.
+
+— Vai trabalhar, barbudo.
+
+O sujeito riu e saiu atrás da Vega.
+
+A superfície de Noxara apareceu no visor. Conhecia aquelas porras de montanhas feitas de pedaços de nave, mas daquela altura conseguia distinguir apenas as regiões mais iluminadas perto dos terminais. Pedi ao Rigel que procurasse uma área afastada das construções.
 
 Kord veio até o meu assento.
 
@@ -314,7 +322,7 @@ A descarga desapareceu junto à proteção da outra nave. Houve uma alteração 
 
 — Acertou, cara! — gritei.
 
-Barek mostrou a indicação de temperatura de uma das unidades.
+Rigel mostrou a indicação de temperatura de uma das unidades.
 
 — Não consigo manter isso, capitão.
 
@@ -336,7 +344,7 @@ Olhei pra Lebargan. A mulher nem precisava se aproximar mais. Tínhamos ficado p
 
 Pensei no Buni lá embaixo. Na Madame, nos meninos e na menina que tínhamos tirado de Abissar.
 
-— Barek, tira a gente da direção da cidade.
+— Rigel, tira a gente da direção da cidade.
 
 O piloto começou a corrigir a trajetória. Acionei os propulsores que ainda respondiam. A porra da Fera mal se moveu.
 
@@ -346,25 +354,29 @@ Zekko chamou Hardman. O homem havia conseguido isolar mais um dos setores, mas p
 
 O’reilly entrou na comunicação.
 
-— Consegui liberar o acesso inferior. Tem gente vindo pra cá. A Lessa tá preparando a Costurada.
+— Consegui liberar o acesso inferior. Tem gente vindo pra cá. A Vega tá preparando a Costurada.
 
 — Vai com ela, irmão.
 
-— Tem mais um transporte perto da plataforma de serviço. Vou tentar levar o pessoal até lá.
+— A Teimosa tá na plataforma de serviço. Tô mandando o pessoal entrar. Tem dois caras feridos aqui que ainda não conseguiram chegar até a nave.
 
-O sinal ficou ruim.
+— Deixa alguém pegar eles. Entra nessa porra, irmão!
 
-— O’reilly?
+— Já mandei o piloto ir preparando a saída. Pode deixar comigo.
 
-— Tô ouvindo. Vai tirando o pessoal daí, Jasmey.
+Ouvi o sujeito chamar alguém do outro lado. Depois a voz dele voltou.
 
-Nera chamou por outro canal. A mulher havia conseguido tirar os trabalhadores do recinto de Obscuro, mas a criatura continuava lá dentro. Um dos controles da abertura não funcionava mais.
+— Que o Divino Sacerdote te acompanhe, capitão.
+
+— Tu também, irmão.
+
+Dotty chamou por outro canal. A mulher havia conseguido tirar os trabalhadores do recinto de Obscuro, mas a criatura continuava lá dentro. Um dos controles da abertura não funcionava mais.
 
 Hardman pediu que não tentasse se aproximar do bicho.
 
 — Eu só quero abrir a passagem. O bicho vai ficar preso aí, porra!
 
-Zekko respondeu que ainda conseguia liberar o acesso pelo controle de serviço. Nera disse que esperaria do lado de fora até que a abertura começasse a se mover.
+Zekko respondeu que ainda conseguia liberar o acesso pelo controle de serviço. Dotty disse que esperaria do lado de fora até que a abertura começasse a se mover.
 
 Hardman olhou pra mim.
 
@@ -374,7 +386,7 @@ Balancei a cabeça.
 
 — Ainda dá pra desviar praquela região ali.
 
-Barek examinou a projeção da superfície.
+Rigel examinou a projeção da superfície.
 
 — A gente não tem como pousar isso, capitão.
 
@@ -384,7 +396,7 @@ O homem tentou recuperar a indicação do último propulsor. Hardman chamou Kord
 
 O disparo que atingiu a Fera em seguida fez desaparecer a imagem do visor.
 
-Bati contra o painel antes que conseguisse me segurar. Senti uma dor do caralho no lado esquerdo do corpo e caí junto ao assento. Alguma coisa atingiu a parte de trás da minha cabeça. Ouvi o Barek gritar, e a luz do comando apagou.
+Bati contra o painel antes que conseguisse me segurar. Senti uma dor do caralho no lado esquerdo do corpo e caí junto ao assento. Alguma coisa atingiu a parte de trás da minha cabeça. Ouvi o Rigel gritar, e a luz do comando apagou.
 
 Demorei um pouco pra conseguir abrir os olhos. Havia uma luz vermelha perto do chão. A porra da cadeira tava caída do meu lado, e o painel que ficava diante dela havia se partido.
 
@@ -404,7 +416,7 @@ Hardman tava caído perto do painel auxiliar. Kord havia conseguido tirar uma pa
 
 O androide foi até os dois. Levantou a placa enquanto Kord puxava Hardman pelos ombros. O engenheiro soltou um grito e agarrou a perna.
 
-Barek conseguiu se levantar junto ao outro assento. Tinha sangue na boca. O piloto procurou os controles que ainda estavam funcionando.
+Rigel conseguiu se levantar junto ao outro assento. Tinha sangue na boca. O piloto procurou os controles que ainda estavam funcionando.
 
 — Perdemos os propulsores, capitão.
 
@@ -426,23 +438,29 @@ Nenhuma resposta.
 
 Chamei o sujeito de novo. O indicador de conexão nem sequer acendeu.
 
-Barek recebeu uma mensagem pelo aparelho que trazia preso à cintura. Lessa estava junto à Costurada e ainda conseguia utilizar a passagem da doca. Pediu que levasse os sobreviventes do comando até lá.
+Rigel conseguiu recuperar parte da imagem externa. Uma extensão do casco que eu conhecia muito bem tava se abrindo junto à popa. O suporte da plataforma de serviço se soltou e desapareceu por trás dos destroços.
+
+— Aquela é a doca de baixo, Rigel?
+
+O homem confirmou. Voltei a chamar O’reilly. Tentei a identificação da Teimosa, que o barbudo tinha acabado de me mostrar. Não recebi resposta de nenhum dos dois.
+
+Rigel recebeu uma mensagem pelo aparelho que trazia preso à cintura. Vega estava junto à Costurada e ainda conseguia utilizar a passagem da doca. Pediu que levasse os sobreviventes do comando até lá.
 
 Seel me ajudou a levantar. O careca colocou o braço do Hardman sobre os ombros e tentou fazê-lo andar. O engenheiro conseguiu apoiar um pé no chão, mas soltou outro grito quando tentou utilizar a outra perna.
 
-Barek apontou pra saída.
+Rigel apontou pra saída.
 
 — Vamos, capitão.
 
 Peguei o tricórnio do chão. Tinha uma parte da borda amassada. Coloquei-o na cabeça e saí com eles.
 
-A iluminação das passagens havia parado de funcionar. Barek levava uma lâmpada pequena e chamava pelos trabalhadores que ainda pudessem ouvi-lo. Encontramos dois perto da escada. Um deles tinha um ferimento no braço e não conseguia abrir a porta que levava à doca. Havia um homem caído junto à parede. Barek chamou-o pelo nome e se abaixou pra examiná-lo. Levantou-se e pediu que ajudássemos os dois que ainda conseguiam andar.
+A iluminação das passagens havia parado de funcionar. Rigel levava uma lâmpada pequena e chamava pelos trabalhadores que ainda pudessem ouvi-lo. Encontramos dois perto da escada. Um deles tinha um ferimento no braço e não conseguia abrir a porta que levava à doca. Havia um homem caído junto à parede. Rigel chamou-o pelo nome e se abaixou pra examiná-lo. Levantou-se e pediu que ajudássemos os dois que ainda conseguiam andar.
 
-Seel afastou a proteção deformada. Kord esperou que Barek confirmasse a passagem do trabalhador e veio com Hardman. Tinha aprendido um bocado de coisa com o Genrir, aquele desgraçado. Quando a Fera voltou a balançar e parte do piso cedeu, o careca conseguiu fazer o engenheiro se apoiar numa estrutura enquanto esperava que Seel encontrasse outro caminho.
+Seel afastou a proteção deformada. Kord esperou que Rigel confirmasse a passagem do trabalhador e veio com Hardman. Tinha aprendido um bocado de coisa com o Genrir, aquele desgraçado. Quando a Fera voltou a balançar e parte do piso cedeu, o careca conseguiu fazer o engenheiro se apoiar numa estrutura enquanto esperava que Seel encontrasse outro caminho.
 
 Atravessamos uma oficina. Dalia vinha do lado oposto com Zekko. O sujeito das máquinas carregava uma bolsa de ferramentas, e a mulher ajudava um trabalhador a manter-se de pé.
 
-— A Costurada tá lá embaixo! — disse Barek.
+— A Costurada tá lá embaixo! — disse Rigel.
 
 Zekko mostrou outra passagem.
 
@@ -454,21 +472,25 @@ Seguimos com eles. Pedi a Dalia que tentasse chamar O’reilly. A mulher fez dua
 
 — E o transporte?
 
-— Não sei. O barbudo tava indo pra lá quando saí das máquinas.
+— O barbudo tava indo buscar os feridos quando saí das máquinas. O último pessoal que passou por aqui disse que ele ainda tava na plataforma.
 
-Nera apareceu perto da entrada da doca. A mulher tinha um corte no braço e vinha acompanhada de um dos homens que a ajudavam a alimentar Obscuro.
+— Aquela parte da nave se soltou, Dalia.
+
+A mulher olhou pra Zekko. O sujeito pediu que continuássemos andando.
+
+Dotty apareceu perto da entrada da doca. A mulher tinha um corte no braço e vinha acompanhada de um dos homens que a ajudavam a alimentar Obscuro.
 
 — Conseguiu abrir? — perguntou Zekko.
 
 — Começou a abrir. Aí caiu uma porrada de coisa na passagem. Não deu pra voltar.
 
-O sujeito olhou pra região de onde tínhamos vindo. Nera agarrou-lhe a roupa.
+O sujeito olhou pra região de onde tínhamos vindo. Dotty agarrou-lhe a roupa.
 
 — Não vai voltar lá, Zekko.
 
-Lessa apareceu junto à plataforma e mandou que entrássemos. A Costurada estava com a escotilha aberta, e havia trabalhadores acomodados junto às paredes do compartimento de carga. Lessa e os trabalhadores tinham retirado os recipientes que ocupavam parte do espaço pra conseguir levar mais gente.
+Vega apareceu junto à plataforma e mandou que entrássemos. A Costurada estava com a escotilha aberta, e havia trabalhadores acomodados junto às paredes do compartimento de carga. Vega e os trabalhadores tinham retirado os recipientes que ocupavam parte do espaço pra conseguir levar mais gente.
 
-Seel ajudou Hardman a subir. Kord foi atrás dele. Barek levou o trabalhador ferido e voltou pra ajudar Dalia. Zekko chamou Nera, que entrou com o outro homem.
+Seel ajudou Hardman a subir. Kord foi atrás dele. Rigel levou o trabalhador ferido e voltou pra ajudar Dalia. Zekko chamou Dotty, que entrou com o outro homem.
 
 Olhei pra passagem que levava às docas inferiores.
 
@@ -486,7 +508,7 @@ Tentei chamar o barbudo pelo comunicador. Nada.
 
 Olhei pra plataforma. Precisava encontrar o O’reilly. Precisava tirar aquela porra de nave de cima de Noxara. Nem sabia mais qual das duas coisas pretendia fazer primeiro.
 
-— Jasmey! — chamou Lessa. — Não vou conseguir manter a plataforma aberta!
+— Jasmey! — chamou Vega. — Não vou conseguir manter a plataforma aberta!
 
 Abaixei-me junto à escotilha. Kord estendeu a mão.
 
@@ -494,7 +516,7 @@ Do lado de dentro, Hardman havia conseguido se acomodar junto ao piso. O sujeito
 
 — Entre na nave, Jasmey.
 
-Fui entrar quando ouvi um estrondo do outro lado da doca. Uma parte do teto desceu entre a plataforma e a passagem. A Costurada balançou. Lessa gritou alguma coisa da cabine.
+Fui entrar quando ouvi um estrondo do outro lado da doca. Uma parte do teto desceu entre a plataforma e a passagem. A Costurada balançou. Vega gritou alguma coisa da cabine.
 
 Seel puxou-me pra longe da estrutura que caía. O androide ficou entre mim e a proteção da nave. Kord tentou alcançar meu braço, mas a plataforma começou a se mover.
 
@@ -502,7 +524,7 @@ Seel puxou-me pra longe da estrutura que caía. O androide ficou entre mim e a p
 
 — NÃO!
 
-A Costurada deslizou um pouco. Barek agarrou o Kord pela cintura e puxou-o pra dentro antes que o sujeito caísse pela abertura. Lessa acionou os propulsores pra impedir que a subnave tombasse.
+A Costurada deslizou um pouco. Rigel agarrou o Kord pela cintura e puxou-o pra dentro antes que o sujeito caísse pela abertura. Vega acionou os propulsores pra impedir que a subnave tombasse.
 
 Seel me arrastou pra perto da parede. A plataforma cedeu junto à extremidade. Kord ainda tava berrando quando a escotilha começou a fechar.
 
@@ -594,7 +616,7 @@ O sujeito olhou pra imagem.
 
 — A gente não conseguiu alcançar aquela parte.
 
-— Mas tinha um transporte, Vek.
+— A Teimosa. Tinha uma subnave lá, porra.
 
 Ele não respondeu.
 
@@ -614,4 +636,6 @@ Ouvi a voz de Nastácia.
 
 Vek confirmou. Pedi que me deixasse olhar mais uma vez pra imagem externa. O sujeito não respondeu, mas também não fechou a projeção.
 
-Procurei o sinal da Fera. Procurei também o do transporte que o O’reilly havia mencionado. Não encontrei nenhum dos dois até que o piloto virou a nave.
+Procurei o sinal da Teimosa até que o piloto virou a nave. Lembrei do barbudo ajeitando meu chapéu no painel. Tinha mandado o sujeito trabalhar.
+
+Encostei a testa no visor. Porra, O’reilly. Eu devia ter ido contigo.
