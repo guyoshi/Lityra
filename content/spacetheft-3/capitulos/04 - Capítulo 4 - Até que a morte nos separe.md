@@ -50,7 +50,7 @@ O’reilly passou entre nós com um recipiente de comida e pediu que resolvêsse
 
 O’reilly examinou o manifesto e arrastou o dedo pelos números.
 
-— Se os maiores couberem, dá pra fazer a viagem de uma vez só.
+— Se os maiores couberem, já dá pra trazer oito numa viagem.
 
 Genrir largou o assento quando viu Vivian e Kord subirem. A ruiva tinha decidido vir conosco depois de passar pela instalação médica. Trazia a bolsa presa ao cinturão e uma manta fina que Kord lhe emprestara. O careca colocou o Cronógrafo no painel e passou a verificar o fecho do próprio assento.
 
@@ -280,7 +280,11 @@ A mulher que costurava a roupa levantou a cabeça.
 
 — Nenhum, senhora — respondeu Kord.
 
-Vivian cobriu a boca pra rir. A mulher pediu que ela se aproximasse, mostrou-lhe a agulha e o pedaço de tecido que tentava prender. A ruiva examinou o trabalho e indicou o lado por onde a linha devia passar. As duas ficaram ali até que a mulher conseguiu fechar o rasgo.
+Vivian cobriu a boca pra rir. A mulher pediu que ela se aproximasse, mostrou-lhe a agulha e o pedaço de tecido que tentava prender. A ruiva examinou o trabalho e indicou o lado por onde a linha devia passar. A mulher tentou enfiar a agulha de novo, mas o fio escapou-lhe dos dedos. Vivian estendeu a mão, e ela lhe entregou a agulha. Enquanto a ruiva passava a linha, uma das vozes perto da mesa começou a acompanhar a música que vinha do corredor. Kord virou a cabeça.
+
+— Porra, conheço essa.
+
+O careca acompanhou baixinho as primeiras notas. Um dos piratas bateu os dedos na mesa, pedindo que cantasse mais alto. Kord olhou pro buraco na barriga do sujeito e foi se sentar do outro lado da Vivian. Ela devolveu a agulha à mulher, que conseguiu fechar o rasgo antes de pedir que o careca continuasse a cantar.
 
 Ruby acabou concordando em nos levar até o compartimento de carga, desde que ajudássemos a trazer de lá um recipiente que pertencia à tripulação. Queria também que O’reilly entregasse uma mensagem aos contratantes. O barbudo pediu que a gravasse no painel.
 
@@ -382,7 +386,7 @@ O’reilly mostrou-me a imagem que recebera das câmeras externas da Costurada. 
 
 — Temos que sair, Jasmey.
 
-Olhei pros dois volumes que tínhamos conseguido tirar do compartimento. Genrir colocou o baralho no bolso e começou a soltar a correia que prendia um deles ao suporte.
+Olhei pros dois volumes que tínhamos conseguido tirar do compartimento. Genrir tirou o capacete e começou a soltar a correia que prendia um deles ao suporte.
 
 — Porra, Ruby. Que tal a gente parar essa merda antes que perca a tua nave?
 
@@ -494,7 +498,7 @@ Desliguei o canal. Genrir começou a rir. O’reilly manteve os olhos voltados p
 
 Kord olhou pra ele.
 
-— O’reilly, tu viu o sujeito da mesa? O cara tava sem metade da barriga. E ainda queria jogar carta comigo!
+— O’reilly, tu viu o sujeito da mesa? O cara tava sem metade da barriga. E ainda tava jogando cartas!
 
 O barbudo demorou um pouquinho pra responder.
 
