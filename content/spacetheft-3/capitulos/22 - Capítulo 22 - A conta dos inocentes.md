@@ -330,7 +330,19 @@ Ela olhou pro Nox.
 
 — Depois a gente arruma, querido.
 
-Seel assentiu. Pedi que viesse conosco, e Galáxia foi ajudar Vivian.
+Seel assentiu. Antes que pudesse pedir que viesse conosco, ouvi um grito do corredor que levava aos depósitos. Um dos moradores recuou pela porta, e um sujeito armado veio atrás dele.
+
+Galáxia empurrou o morador pro lado da bancada. O homem tentou agarrá-la pelo braço. Ela desviou da mão dele, segurou-lhe o pulso e bateu com o cotovelo no rosto do desgraçado. A arma caiu. Galáxia chutou-a pra debaixo de um recipiente e derrubou o sujeito com a ajuda de Ulysses.
+
+— Amarra esse cara, querido — disse ela ao morador, que continuava junto à bancada.
+
+O sujeito apanhou uma corda dos depósitos. Olhei pra Galáxia.
+
+— Porra, não sabia que tu brigava assim.
+
+— Experimenta cantar em uns bares daqui, Badrock. Aprende rapidinho.
+
+Pedi que Seel viesse conosco. Galáxia tomou a arma que o morador recuperara, conferiu-a e foi ajudar Vivian a proteger os feridos.
 
 Voltamos pela região do cultivo. Tinha água escorrendo de um dos recipientes, e as plantas que Buni havia ajudado a cuidar estavam espalhadas pelo chão. O grandalhão teria ficado puto se tivesse visto aquilo.
 
