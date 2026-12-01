@@ -66,21 +66,21 @@ O engenheiro guardou a unidade junto ao Astrolábio. Pedi ao Seel que viesse com
 
 Galáxia pegou o braço do androide antes que ele passasse pela porta.
 
-— Se precisar de ajuda, chama a gente, querido.
+— Toma cuidado, querido. Se precisar de ajuda, chama a gente.
 
 Seel olhou pra mão dela.
 
-— Pode utilizar o canal que lhe passei na oficina.
+— Vou tentar.
 
 A mulher soltou-o. Nox chamou Galáxia e pediu que o ajudasse a levar algumas coisas pra região dos alojamentos. Hardman ficou com eles pra retirar os arquivos e o que fosse necessário à instalação médica.
 
 Encontrei Ulysses perto da primeira ponte. O sujeito tinha um corte na testa e tava discutindo com Stellar, que segurava um comunicador em uma das mãos e uma arma na outra.
 
-— Falaram com o pessoal do portão, Badrock. Queriam que a gente entregasse a menina — disse Stellar assim que me viu.
+— Os homens do Império falaram com o pessoal do portão, Badrock. Queriam que a gente entregasse a menina — disse Stellar assim que me viu.
 
-— Já tão sabendo que ela tá aqui, porra?
+— Como é que esses filhos da puta sabem que ela tá aqui?
 
-Ulysses apontou pro corredor que levava à superfície.
+Stellar balançou a cabeça. Ulysses apontou pro corredor que levava à superfície.
 
 — Tão vindo por ali.
 
@@ -102,9 +102,7 @@ Stellar me segurou pelo casaco.
 
 — Espera o pessoal passar, querido. Ainda tem morador vindo daquele lado.
 
-Guardei a pistola junto ao corpo.
-
-Ela me soltou. Fomos os quatro até a passagem, com os dois moradores. O ar começou a ficar cheio de poeira. Havia uma parte da parede desprendida do teto e as luzes de um dos lados tinham parado de funcionar.
+Baixei a pistola. Ela me soltou. Fomos os quatro até a passagem, com os dois moradores. O ar começou a ficar cheio de poeira. Havia uma parte da parede desprendida do teto e as luzes de um dos lados tinham parado de funcionar.
 
 O primeiro sujeito que encontramos tava sentado no chão, segurando a perna. Seel agachou-se e perguntou se conseguia andar. O homem tentou se levantar e desistiu.
 
@@ -428,9 +426,7 @@ Stellar colocou sobre a mesa o comunicador que havíamos recolhido na plataforma
 
 — O guarda disse que sabia onde a menina tava.
 
-Nox olhou pra ela.
-
-Nox parou de mexer nas conexões.
+Nox ergueu a cabeça.
 
 — Então eles sabiam mais do que o pessoal do terminal devia saber.
 
@@ -468,7 +464,7 @@ Tinha escrito o nome de Silver e o lugar onde havíamos levado a menina.
 
 Stellar pegou o aparelho da minha mão. Leu as mensagens. A mulher voltou ao registro que Clutcher havia recebido.
 
-— Clutcher, pelo amor do caralho. Você negociou isso por uma conexão?
+— Clutcher, você negociou isso por uma conexão?
 
 O sujeito olhou pra mulher que havia deixado junto aos outros.
 
