@@ -4,9 +4,11 @@ A primeira coisa que quis saber era se conseguiríamos pousar com a Fera. Tinha 
 
 — Prefiro que desçamos com a Costurada — disse Hardman. — Há uma atmosfera bastante densa. Ainda estamos tentando identificar a composição. As velas da Fera praticamente não recebem radiação suficiente nesta região. Se descermos com a nave inteira, teremos de gastar uma parte considerável das reservas só para tirá-la de lá.
 
-— Tem tempestade lá embaixo?
+Apontei pra variação que aparecia numa das projeções.
 
-— Provavelmente. Veja estas leituras.
+— Olha o tamanho dessa merda. É tempestade, Hardman?
+
+— É possível. Veja estas leituras.
 
 O sujeito me mostrou a imagem de uma região na qual a altura das camadas de gás variava bastante. De acordo com a posição que Kord vinha acompanhando, o sinal parecia sair de uma área situada bem perto daquela região.
 
@@ -24,9 +26,17 @@ O engenheiro aproximou-se.
 
 — Marque o ponto em que a transmissão estava mais forte. Vamos comparar com a próxima passagem.
 
-— Dá pra saber se tá no chão?
+Kord aproximou a indicação do Cronógrafo da representação do planeta.
 
-— Ainda não. Pode estar numa embarcação próxima à superfície.
+— Se descer aqui, dá pra chegar mais perto da coisa. Só não sei se tá no chão.
+
+— Pode estar numa embarcação próxima à superfície — disse Hardman. — Há intervalos regulares em que perdemos quase todos os sinais provenientes daquela região.
+
+— Olha aqui, baixinho. O nosso continua aparecendo.
+
+Hardman comparou a indicação da Fera com as demais.
+
+— Sim. Não sabemos se a interferência é provocada pela atmosfera.
 
 Genrir veio até o visor.
 
@@ -42,47 +52,33 @@ Antes de descermos, Hardman conseguiu obter duas indicações da região de onde
 
 O’reilly acertou com Vega o período em que manteríamos comunicação durante a descida. O barbudo queria que Zekko soubesse a hora aproximada em que voltaríamos a ficar ao alcance da nave, caso perdêssemos o contato.
 
-— E se vocês não chamarem? — perguntou Zekko.
+Zekko marcou o intervalo em que a Fera voltaria a passar sobre a área.
 
-— Aguarda a passagem seguinte. Se não conseguir falar com a gente, vê se a Vega consegue localizar a Costurada. O Hardman vai deixar a última posição registrada.
+— Vou deixar outra subnave pronta se vocês não conseguirem sair de lá.
 
-— Vou deixar outra subnave pronta, então.
+— Espera a passagem seguinte antes de mandar alguém descer, irmão. Se ainda não conseguir falar com a gente, vê se a Vega consegue localizar a Costurada. O Hardman vai deixar a última posição registrada.
 
 O barbudo agradeceu. Ainda tava usando a faixa no pulso e precisou que o sujeito o ajudasse a levar duas reservas de ar até a doca. Vivian foi atrás deles com a bolsa médica.
 
-Tínhamos substituído as ferramentas que Hardman perdera no cemitério pelo que fora possível encontrar nos depósitos. Não era grande coisa. O engenheiro separou um aparelho de leitura portátil, alguns recipientes de energia, cabos e uma lanterna de mão que o Zekko havia tirado de um dos alojamentos desativados.
+Hardman tinha conseguido substituir parte das ferramentas perdidas no cinturão com o que ainda havia nos depósitos. Separou as reservas de ar e os cabos. Buni levou comida e uma lanterna de mão. Encontrei Seel debaixo da Costurada, ajudando o piloto auxiliar a conferir os apoios. Estendeu a mão pra que eu lhe passasse uma ferramenta. O piloto me mostrou a peça na bancada.
 
-O sujeito tentou entregar a lanterna ao Buni. O grandalhão apertou o controle e ficou olhando diretamente pra luz.
+— Seel, depois que terminar aí, vê se não tem mais buraco nessa merda. O Zekko vai me encher o saco se encontrar outro.
 
-— Tá funcionando, Hardman.
-
-— Estou vendo, Buni. Desligue por enquanto.
-
-Buni obedeceu e prendeu o equipamento junto à bolsa que levaria consigo. Tinha colocado comida suficiente lá dentro pra alimentar todos nós durante a expedição.
-
-Encontrei Seel ajudando o piloto auxiliar a examinar os apoios da Costurada. O androide tava deitado na plataforma, com a cabeça debaixo da nave. Quando me aproximei, estendeu a mão e pediu que passasse uma ferramenta. O piloto indicou a peça sobre a bancada.
-
-— Tu tá desmontando a minha nave, Seel?
-
-— Estou verificando a fixação.
-
-Entreguei-lhe a ferramenta com a mão de metal. Ele terminou o serviço, devolveu-a ao piloto e saiu debaixo da Costurada.
-
-— Os apoios estão em condições de uso.
-
-— Então vambora.
+O androide apertou a última conexão e saiu debaixo da subnave.
 
 Entramos os oito com o piloto auxiliar. O sujeito ficou no assento ao lado do meu e me mostrou a trajetória que havia preparado com Hardman. O engenheiro ia acompanhar as leituras da parte de trás da cabine. Seel permaneceu próximo aos dois assentos, preso ao suporte de segurança, com acesso aos instrumentos.
 
 Kord instalou-se atrás de mim, com o Cronógrafo sobre uma pequena superfície que permitia fixar o aparelho. O careca conservou a projeção de Silens disponível. Genrir sentou-se ao lado do Buni, que havia começado a abrir um recipiente de comida.
 
-— Tu tá comendo de novo, grandalhão?
+Genrir olhou pro recipiente que Buni acabara de abrir.
 
-— Fiz um pra você também.
+— Se a gente ficar preso lá embaixo, vou ter que te comer, grandalhão. Tu tá acabando com a comida antes de sair da nave.
 
-Genrir pegou o recipiente que Buni lhe ofereceu.
+Buni puxou outro recipiente da bolsa e colocou-o no colo do caolho.
 
-— Então tá bom.
+— Esse aqui é teu.
+
+Genrir pegou a comida e não reclamou mais.
 
 O’reilly veio até a cabine assim que recebemos a autorização de saída. Pedi que se sentasse. O piloto me ajudou a liberar os apoios da plataforma e deixamos a Fera.
 
@@ -106,11 +102,11 @@ Experimentei desligar um dos focos. A imagem melhorou um pouco, mas continuava s
 
 Kord chamou minha atenção pra posição que aparecia no Cronógrafo.
 
-— O sinal tá pra frente e um pouquinho pra esquerda.
+— Badrock, vai um pouquinho pra esquerda quando o Hardman deixar. Era de lá que vinha o sinal.
 
-— Dá pra saber a distância?
+O careca tornou a mexer no aparelho.
 
-— Tá mudando muito, Badrock. Espera.
+— Porra. Agora até a Fera sumiu daqui.
 
 Hardman pediu ao piloto que conservasse o mapa de altitude diante de mim. O sujeito abriu outra leitura, mostrando o movimento do ar. Tivemos de compensar o deslocamento lateral quando uma corrente atingiu a Costurada. Genrir agarrou a lateral do assento.
 
@@ -118,11 +114,9 @@ Hardman pediu ao piloto que conservasse o mapa de altitude diante de mim. O suje
 
 — Segura o Buni, então.
 
-A nave deu uma sacudida, e ouvi o recipiente que o caolho tava segurando bater no chão. Buni reclamou de alguma coisa que não consegui entender. Genrir conseguiu prendê-lo junto ao assento quando estabilizamos a nave.
+A nave deu uma sacudida, e ouvi o recipiente que o caolho tava segurando bater no chão. Buni reclamou de alguma coisa que não consegui entender. Genrir conseguiu prender o recipiente junto ao assento quando estabilizei a Costurada. Kord voltou a indicar a direção da transmissão, e o piloto traçou a rota por uma região na qual os instrumentos apontavam uma variação menor na altura da superfície.
 
-Consegui estabilizar a Costurada. Kord voltou a indicar a direção da transmissão, e o piloto traçou a rota por uma região na qual os instrumentos apontavam uma variação menor na altura da superfície.
-
-O barulho das partículas diminuiu. Eu esperava que, quando atravessássemos aquela camada, conseguisse ver alguma coisa lá fora. Hardman chegou a limpar a imagem de uma das câmeras, mas só apareceram os focos da própria nave refletidos no material que passava diante dela.
+O barulho das partículas diminuiu, mas nas câmeras continuávamos vendo apenas o reflexo dos focos da nave.
 
 — Tá de noite nessa porra?
 
@@ -156,13 +150,11 @@ Acionei os propulsores. A nave inclinou-se, e uma porrada de material escuro pas
 
 Hardman mandou que continuássemos subindo. Consegui recuperar a altura, embora o instrumento principal ainda mostrasse espaço livre abaixo de nós. O engenheiro desligou aquela projeção e pediu que o piloto utilizasse apenas as leituras que Seel havia indicado.
 
-— O que foi essa merda?
+— Porra, Hardman, tinha alguma coisa ali que essa merda de instrumento não mostrava!
 
-— O primeiro retorno parece vir de uma camada de material suspenso. O segundo é o que precisamos acompanhar.
+— O primeiro retorno parece vir de uma camada de material suspenso. Estávamos seguindo a leitura errada. O segundo é o que precisamos acompanhar.
 
-— A gente bateu?
-
-O piloto abriu a imagem dos apoios. Havia sujeira acumulada na proteção inferior, mas os indicadores não apontavam avaria.
+Pedi ao piloto que me mostrasse a parte inferior do casco. O sujeito abriu a imagem dos apoios. Havia sujeira acumulada na proteção inferior, mas os indicadores não apontavam avaria.
 
 — Acho que pegamos uma elevação. Vou conferir quando pousarmos.
 
@@ -170,33 +162,31 @@ Genrir falou do compartimento dos passageiros assim que a nave se estabilizou.
 
 — Se quiser deixar o cara pilotar, Badrock, ninguém vai reclamar.
 
-— Senta, porra.
+Olhei pro piloto. O sujeito mantinha uma das mãos sobre o controle auxiliar.
 
-— Tô falando sério.
+— Continua me mostrando a leitura de baixo, meu caro.
 
-Ouvi o sujeito resmungar atrás de mim.
+Ouvi Genrir resmungar atrás de mim.
 
-Dessa vez desci tão devagar que o piloto precisou me avisar duas vezes que os propulsores estavam consumindo mais energia do que havíamos previsto. Seel continuou comparando as leituras. Hardman encontrou uma região em que o retorno inferior permanecia constante e pediu que nos deslocássemos pra lá.
+Desci tão devagar que o piloto reclamou do consumo de energia. Seel continuou comparando as leituras até Hardman encontrar uma região de retorno mais estável.
 
-Kord confirmou que o sinal continuava próximo. Aterrissaríamos a uma distância que poderíamos percorrer a pé, caso os instrumentos nos permitissem voltar à mesma posição.
+Kord só conseguiu recuperar um fragmento da transmissão antes de perder tudo novamente. Aterrissaríamos perto da última posição estimada. A partir dali teríamos de confiar no que conseguíssemos encontrar a pé.
 
 Estendi os apoios. Reduzi o impulso até sentir uma pequena vibração atravessar o assento. Um dos indicadores ficou verde. Esperei os outros confirmarem o contato com o chão antes de desligar os propulsores.
 
 — Pronto, caralho.
 
-O piloto manteve uma das mãos sobre os controles.
-
-— Vou conferir a estabilidade.
-
-Buni perguntou se já podia tirar as correias. Hardman pediu que todos esperassem. O engenheiro examinou a pressão externa, a temperatura e os resultados das leituras atmosféricas que conseguíamos realizar naquele momento.
+Enquanto o piloto conferia a estabilidade dos apoios, Hardman examinou as leituras da atmosfera.
 
 — Mantenham os trajes fechados. Não posso garantir que seja seguro respirar lá fora. Os filtros moleculares não foram testados com a composição que encontramos. E quero que protejam os equipamentos da precipitação.
 
-— Tá chovendo? — perguntou Buni.
+Buni se inclinou para enxergar a imagem lateral.
 
-O piloto limpou novamente a imagem da câmera lateral. Um líquido escuro escorreu devagar sobre a proteção transparente.
+— Jasmey, tá chovendo ali na nave?
 
-— Parece que sim, grandalhão.
+O piloto limpou a câmera. Um líquido escuro escorreu devagar sobre a proteção transparente.
+
+— Uma chuva de merda, grandalhão.
 
 O’reilly tentou falar com a Fera. O comunicador ainda recebia uma transmissão incompleta, e o barbudo enviou a confirmação do pouso com a posição que o piloto lhe passou. Conseguiu receber a indicação automática de que o registro havia chegado à nave antes que a comunicação desaparecesse.
 
@@ -206,13 +196,15 @@ O piloto se ofereceu pra ficar na Costurada. Precisava verificar os apoios e con
 
 Vestimos os trajes. Vivian ajudou O’reilly a fechar a proteção junto ao punho, tomando cuidado com a faixa que permanecia debaixo da roupa. Coloquei o tricórnio no compartimento junto ao meu assento e conferi se a chave continuava presa no bolso interno da jaqueta antes de vestir o restante da proteção.
 
-Genrir prendeu a arma ao suporte do próprio traje e distribuiu os cabos curtos que havíamos utilizado durante a exploração das naves. O sujeito fez questão de prender um deles ao meu traje.
+Conferi a pistola junto ao suporte do traje enquanto Genrir distribuía os cabos curtos que havíamos utilizado durante a exploração das naves. O caolho trazia a própria arma. O sujeito fez questão de prender um deles ao meu traje.
 
-— Não vou ter que sair te procurando nessa merda, Badrock.
+— Não tira isso aí só porque quer andar mais depressa, Badrock. Não vou ter que sair te procurando nessa merda.
 
-— Eu sei andar, caolho.
+Puxei a alça pra mostrar que tava presa.
 
-— Vi lá na nave.
+— Pronto, meu pai.
+
+— Se o teu pai tivesse juízo, tinha te amarrado num lugar bem longe daqui.
 
 Kord riu e colocou o Cronógrafo no suporte protegido que Hardman havia adaptado pra ele. Conseguia consultar a projeção sem precisar tirar o aparelho da cobertura.
 
@@ -230,9 +222,9 @@ Seel desceu atrás do engenheiro. O androide percorreu alguns passos perto da na
 
 — A superfície suporta nosso peso. Há uma depressão à direita.
 
-— Consegue ver?
+— Porra, Seel, daqui eu mal consigo ver tua perna.
 
-— Consigo identificar parte do relevo pelos sensores. Há interferência, mas a leitura é suficiente a esta distância.
+— Meus sensores conseguem identificar parte do relevo. Há interferência, mas a leitura é suficiente a esta distância.
 
 Hardman pediu que compartilhasse as indicações pelo canal local. A imagem que apareceu no meu visor mostrava o formato aproximado das pedras próximas. Era muito melhor que tentar andar seguindo a luz.
 
@@ -246,9 +238,7 @@ A chuva aumentou. Tinha água escorrendo pela proteção do meu pescoço e acumu
 
 Seel pediu que parássemos. Genrir repetiu o aviso pelo comunicador, e senti o cabo afrouxar.
 
-— Tem o quê? — perguntei.
-
-O androide apontou pra frente. Aproximei a luz do chão e vi que havia uma abertura entre as pedras. O material escuro escorria pra dentro dela. Joguei uma pedrinha na direção da abertura. Ouvi-a bater algumas vezes antes de perder o som.
+O cabo esticou quando tentei me aproximar mais. Seel apontou pra frente. Aproximei a luz do chão e vi que havia uma abertura entre as pedras. O material escuro escorria pra dentro dela. Joguei uma pedrinha na direção da abertura. Ouvi-a bater algumas vezes antes de perder o som.
 
 — Dá pra passar pelo lado esquerdo — disse Seel.
 
@@ -260,29 +250,117 @@ Kord consultou o instrumento.
 
 Contornamos a abertura. Buni precisou apoiar a mão boa de O’reilly sobre o próprio ombro quando chegaram a uma parte inclinada do terreno. Vivian foi na frente dos dois e indicou onde poderiam pisar.
 
-O barulho da chuva diminuía de vez em quando. Numa dessas ocasiões, ouvi um ruído diferente. Parecia água batendo contra uma superfície de metal. Hardman também percebeu e pediu que desligássemos as lanternas por alguns ectons.
+O Cronógrafo apitou. Kord bateu na lateral do aparelho.
 
-Pela primeira vez desde que saímos da Costurada, fiquei no escuro sem a imagem branca da chuva diante dos olhos. Conseguia enxergar os indicadores dentro do próprio capacete. Ao estender a mão, não vi nem os dedos da prótese.
+— Porra, Hardman, é aquele intervalo que a gente guardou no cinturão.
 
-O ruído voltou, vindo da nossa esquerda.
+Hardman pediu que o sujeito mostrasse o registro bruto. Havia uma faixa de interferência que ocupava quase toda a projeção. Desapareceu por uns ectons e voltou ainda mais forte. Até a voz do piloto ficou irreconhecível.
 
-— Tem alguma coisa ali — disse Genrir.
+— Ouçam — disse Seel.
 
-Seel separou-se um pouquinho do grupo, mantendo o cabo preso. A leitura que compartilhou mostrava uma superfície mais regular do que as pedras que havíamos encontrado até então.
+Desligamos as lanternas. Senti uma vibração debaixo das botas. Não parecia o barulho da chuva.
 
-— Estrutura artificial — informou ele.
+Um relâmpago iluminou o terreno até as elevações mais distantes. Acima delas havia uma estrutura negra, larga na parte superior, com umas pontas que quase alcançavam as nuvens. Pensei que fosse o que restara de alguma torre. Tentei calcular a distância pela extensão das rochas, mas o céu escureceu antes que conseguisse.
 
-Kord acendeu a luz novamente, e voltamos a ligar as nossas pra nos aproximarmos da parede. Hardman foi até lá e retirou o Astrolábio do suporte que trazia junto ao corpo. O engenheiro precisou aproximar o instrumento do material pra conseguir uma análise aproveitável. A superfície se estendia pra dentro do terreno, e havia uma abertura situada um pouco acima do lugar onde estávamos.
+— Ô, Hardman, viu aquela coisa com as pontas? Deve ter uma nave do caralho enterrada aqui.
 
-— É uma nave? — perguntei.
+O engenheiro não respondeu. Continuou olhando na direção da estrutura.
 
-— Ainda não sei. Há uma cavidade atrás desta parede.
+O trovão chegou enquanto eu procurava a estrutura com a lanterna. Não consegui iluminar nem o início da elevação.
+
+Veio outro relâmpago. As pontas agora estavam umas atrás das outras. A estrutura havia girado inteira na nossa direção, e uma abertura surgiu debaixo dela. Tinha uma porrada de dentes lá dentro.
+
+O clarão durou o suficiente pra que eu visse uma parte do pescoço descer por trás das elevações. As rochas que eu havia utilizado pra calcular a distância continuavam no lugar. A cabeça, porra, tava acima de todas elas.
+
+— Badrock... — chamou Genrir.
+
+O chão começou a tremer antes que o céu voltasse a clarear. Seel apontou pra uma depressão à nossa esquerda.
+
+— Afastem-se da superfície exposta.
+
+Corremos. Buni tropeçou e Vivian segurou o cabo dele. Genrir puxou O’reilly pra dentro da depressão, e o barbudo caiu sentado. Alguma coisa passou por cima de nós. Ouvi pedras se partindo e senti uma rajada de água atingir meu capacete.
+
+— Porra, Hardman, que bicho é esse?
+
+O engenheiro tentou recuperar a projeção.
+
+— Não reconheço. Mas a interferência aumentou quando ele se aproximou.
+
+O engenheiro mostrou a Kord a sequência de pulsos. Cada um coincidia com uma vibração que sentíamos no chão. O careca desligou a transmissão do próprio aparelho e a faixa continuou aparecendo no receptor.
+
+— Não é a gente que tá fazendo essa merda.
+
+Uma das patas desceu perto da borda. Só consegui iluminar uma das quatro unhas. Era maior que a Costurada. O restante da perna desaparecia acima do alcance das lanternas. O bicho baixou a cabeça, e uns filamentos compridos pendiam do pescoço e varriam as pedras, passando por cima da depressão onde estávamos. Quando Genrir mudou de posição, os filamentos se voltaram pra ele.
+
+— Fica parado, caolho.
+
+Ele obedeceu. O bicho parou de procurar naquele lado.
+
+Hardman aproximou a boca do comunicador.
+
+— Deve perceber as vibrações. E está emitindo pulsos que saturam os receptores. Não consigo dizer se procura presas ou se está defendendo o território.
+
+Encolhi as pernas quando um dos filamentos tornou a passar perto da depressão.
+
+— Vamos sair daqui antes de descobrir, porra.
+
+O’reilly apontou a abertura que havíamos contornado pouco antes. A criatura se encontrava entre nós e a Costurada. Do outro lado, Seel havia identificado uma parede pelo pouco que ainda conseguia ler entre um pulso e outro.
+
+— Se afastarmos o bicho, conseguimos chegar naquela parede.
+
+Kord pegou uma pedra e arremessou-a contra uma placa solta. A cabeça virou na direção do ruído. O careca olhou pro Hardman.
+
+— Dá pra fazer essa merda barulhar mais.
+
+Buni encontrou uma barra caída perto da depressão. Seel levou-a até a borda sem bater nas pedras. O’reilly passou um cabo de reserva pelo metal, e o androide posicionou a barra sobre a placa, na direção da abertura. Kord puxou a outra extremidade. O metal raspou na pedra e a criatura investiu contra o ruído.
+
+O chão tremeu. O bicho esmagou a placa e a barra com a ponta de uma das unhas. A rocha junto à abertura rachou, e Kord teve de largar o cabo pra não ser arrastado. Quando os filamentos se abriram, outro pulso fez as indicações desaparecerem do meu visor.
+
+— Agora! — gritou Genrir.
+
+Corremos pra parede. Vivian viu uma fenda junto à base das rochas e puxou Buni pra lá quando a sombra de uma das pernas passou sobre nós. Seel arrastou Hardman pra dentro da fenda pouco antes de a pata atingir o chão. Uma porrada de pedras caiu da borda. O androide protegeu o engenheiro com o braço e recebeu uma das maiores na altura do ombro.
+
+Genrir disparou contra as placas. Duas faíscas apareceram e o bicho nem diminuiu a velocidade.
+
+— BADROCK, A PORRA DO PESCOÇO!
+
+O bicho baixou a cabeça pra procurar a gente entre as rochas. Os filamentos se abriram novamente, e vi que se prendiam a umas bolsas claras debaixo do maxilar, desprotegidas pelas placas. O caolho acertou uma delas. O filamento se enrolou imediatamente, e um dos pulsos desapareceu no meio da sequência.
+
+— Ali, porra! Onde o Genrir acertou! — disse Kord.
+
+Atirei na mesma região quando a criatura abaixou ainda mais a cabeça. O’reilly ajudou Seel a tirar Hardman da fenda, e Vivian conduziu Buni e Kord até a parede. A boca do desgraçado se abriu acima de nós. Genrir me puxou pelo cabo. A parte inferior do maxilar raspou nas rochas, tão perto que o impacto me jogou de joelhos.
+
+Disparei outra vez contra as bolsas. Genrir acertou um dos filamentos quando ele passou junto à fenda. O bicho ergueu a cabeça, soltando um ruído tão grave que senti a vibração dentro do peito. Uma das patas se afastou. Depois outra. Vi o contorno da cabeça recuar num último relâmpago, até desaparecer atrás das elevações.
+
+Porra. Tava querendo distância da gente.
+
+Kord foi o primeiro a levantar.
+
+— Ô, Hardman. Olha essa porra.
+
+A faixa de interferência havia desaparecido. O comunicador voltou a receber a voz do piloto, e o Cronógrafo mostrou a assinatura que tínhamos registrado em Silens, muito mais nítida. O careca indicou a parede.
+
+— Tá vindo dali, Badrock!
+
+Genrir bateu no meu ombro.
+
+— Quero ver tu achar uma coisa melhor que essa pra colocar no relatório, Badrock.
+
+— Vou mandar o Kord escrever que tu espantou uma minhoca, caolho.
+
+— Vai tomar no cu.
+
+O’reilly confirmou ao piloto que estávamos bem. Hardman examinou Seel e os trajes antes de permitir que continuássemos. O androide levantou o braço que havia usado pra proteger Hardman da pedra e confirmou que ainda conseguia movê-lo. A criatura havia se afastado, e nenhum de nós pretendia ir atrás dela.
+
+Seel confirmou que a parede era uma estrutura artificial. Hardman aproximou o Astrolábio do material e encontrou uma cavidade por trás dela.
 
 Genrir encontrou uma parte que conseguia agarrar e subiu. Seel foi atrás dele. Os dois descobriram que a abertura era formada por duas placas de metal que haviam se separado numa das extremidades. O caolho iluminou o espaço entre elas.
 
-— Cabe todo mundo aqui. Só não sei se cabe o Buni.
+— Buni, deixa a bolsa comigo antes de subir. Se não couber aí de frente, tenta de lado.
 
-— Eu posso tentar de lado — respondeu o grandalhão.
+O grandalhão virou o corpo pra conferir a largura dos próprios ombros.
+
+— Eu consigo, Genrir.
 
 Hardman conferiu a estrutura. Uma das placas ainda se movia quando Genrir a empurrava, e o engenheiro pediu que Seel a segurasse enquanto os outros subiam. À medida que chegávamos à parte protegida, soltávamos os cabos que nos uniam. Genrir prendeu um deles perto da entrada. Buni passou de lado, com O’reilly ajudando a conduzir a bolsa por cima de seu ombro. A chuva continuou batendo na parte externa da estrutura. Lá dentro, pelo menos, conseguimos limpar os visores sem que a sujeira voltasse imediatamente.
 
@@ -294,11 +372,13 @@ Hardman examinou-a.
 
 A água corria pela parte superior e caía num recipiente posto debaixo da extremidade da placa. O recipiente tava cheio até a metade.
 
-— Tem alguém morando aqui? — perguntei.
+Aproximei a luz do recipiente que recolhia a água. Alguém havia colocado a placa de um jeito que não deixava a chuva atingir o suporte ao lado.
+
+— Porra, Hardman. Parece que tem gente morando aqui.
 
 Genrir se abaixou perto de uma das paredes. Encontrou um pedaço de tecido dobrado sobre um suporte. Tava seco.
 
-— Ou tinha.
+— Se foi embora, não levou tudo.
 
 Buni apontou pra um objeto perto do recipiente de água.
 
@@ -308,19 +388,15 @@ Aproximei-me. Era uma vasilha, com algumas marcas na borda. Havia outras duas so
 
 Kord chamou o Hardman. O Cronógrafo havia recebido outra parte da transmissão. O careca ampliou o registro, aproximando o aparelho do vão por onde a estrutura prosseguia.
 
-— Tá mais forte aqui.
+— Tá mais forte aqui, Hardman. Vou te mandar a posição junto com as outras que guardei.
 
-— Registre também esta posição — disse Hardman.
-
-— Já tá guardada. Quer que eu mande pro painel?
-
-O engenheiro confirmou, e Kord transferiu uma cópia da sequência e das últimas posições pelo canal local. Hardman guardou a cópia no próprio aparelho, fechou a projeção do Astrolábio e prendeu o instrumento de volta ao suporte antes de examinar o corredor.
+Kord transferiu uma cópia da sequência e das últimas posições pelo canal local. Hardman guardou a cópia no próprio aparelho, fechou a projeção do Astrolábio e prendeu o instrumento de volta ao suporte antes de examinar o corredor.
 
 Aproveitei a oportunidade pra tentar chamar o piloto. Consegui ouvir parte da resposta quando me aproximei da abertura por onde tínhamos entrado. Ele confirmou que os apoios estavam firmes. Pedi que aguardasse e voltei pros outros. Genrir marcou a entrada com uma das luzes pequenas que trouxéramos, fixando-a numa estrutura acima da água.
 
 Seguimos.
 
-A passagem se estendia por uma região onde o metal havia sido coberto por material semelhante ao que encontramos na superfície. Havia lugares em que a chuva entrava por cima e se acumulava em pequenas poças. Em outros, consegui distinguir marcas no chão. As mais recentes pareciam ter sido feitas por alguma coisa que arrastava água da região externa.
+A passagem se estendia por uma região onde o metal havia sido coberto por material semelhante ao que encontramos na superfície. Havia lugares em que a chuva entrava por cima e se acumulava em pequenas poças. Em outros, consegui distinguir marcas no chão. As mais recentes pareciam ter sido feitas por alguma coisa que arrastava água da região externa. Não eram grandes o suficiente pra pertencer ao desgraçado que acabáramos de enfrentar.
 
 Buni parou junto a um dos suportes.
 
@@ -352,11 +428,7 @@ O engenheiro entrou, recuperou o Astrolábio e aproximou o instrumento da estrut
 
 Kord percorreu a lateral da sala. O careca recebeu outra leitura do Cronógrafo e chamou Genrir, que se encontrava perto de mim.
 
-— Tá mudando de posição.
-
-— O quê? — perguntei.
-
-— O sinal. Olha aqui.
+— Badrock, o sinal mudou de lugar de novo. Olha aqui, ó.
 
 A indicação tinha se deslocado em relação à posição anterior. Hardman veio examinar os registros. Pedi que o Kord mostrasse a estrutura na direção em que aparecia a transmissão.
 
@@ -410,9 +482,9 @@ Pensei que fosse o reflexo do Cronógrafo. Pedi que Kord fechasse a projeção, 
 
 Seel avançou um passo. A luz sumiu.
 
-— Tem alguém aí, porra? — perguntei.
+— Ô, tem alguém aí?
 
-Vivian virou-se pra mim e levou o dedo à proteção da boca. Fiquei quieto.
+Vivian virou-se pra mim e levou o dedo à proteção da boca. Baixei a mão que segurava a pistola e fiquei quieto.
 
 O clarão apareceu outra vez, um pouco mais acima. A ruiva se abaixou junto à abertura e estendeu a mão vazia. Esperamos.
 
