@@ -66,7 +66,11 @@ Fui com Zekko, Kord, Genrir e Seel pela passagem de serviço. Encontramos uma ca
 
 — O engenheiro tava vindo pra cá — contou ela. — O grandão tava com ele. Vi os dois entrarem na oficina antes de fecharem as passagens.
 
-Zekko pediu que fosse até o posto de comunicação e tentasse chamar o pessoal que ainda tava trabalhando. Depois nos levou à oficina.
+Zekko pediu que fosse até o posto de comunicação e tentasse chamar o pessoal que ainda tava trabalhando.
+
+— A Vega tá lá tentando liberar a doca — respondeu Dalia. — Se você me arranjar um Hack-talon, consigo abrir essa porcaria aqui. Tem uma mulher presa do outro lado.
+
+Zekko abriu o bolso do macacão. Dalia pegou a ferramenta e ajoelhou-se junto ao painel. A mulher presa do outro lado respondeu quando Dalia chamou por ela. Zekko esperou até que o indicador da trava acendesse, pediu que as duas procurassem Vivian e nos levou à oficina.
 
 A porta permanecia aberta.
 
@@ -404,7 +408,7 @@ Buni ergueu a mão.
 
 Ele terminou de comer o pão. Genrir devolveu-lhe as cartas, e o sujeito passou o restante da reunião tentando descobrir qual delas tinha o valor maior.
 
-Levamos duas voltas pra deixar a Fera em condições de viajar. Durante esse tempo, O’reilly recebeu a confirmação dos contratantes da Arca. Podíamos ficar com parte dos componentes recuperados, desde que entregássemos o volume restante no posto de transporte indicado. O barbudo separou a mercadoria que devia ser entregue, e Hardman utilizou algumas das peças autorizadas pra recuperar uma das unidades auxiliares. Ainda não tínhamos resolvido a falta de combustível nem a maior parte dos problemas nas torres. Pelo menos conseguíamos manter a propulsão estável sem desligar a iluminação da estufa.
+Levamos duas voltas pra deixar a Fera em condições de viajar. Durante esse tempo, O’reilly recebeu a confirmação dos contratantes da Arca. Podíamos ficar com parte dos componentes recuperados, desde que entregássemos o volume restante no posto de transporte indicado. O barbudo separou a mercadoria que devia ser entregue, e Hardman utilizou algumas das peças autorizadas pra recuperar uma das unidades auxiliares. Dalia pediu que O’reilly avisasse Alekta do que tínhamos perdido. Se a mulher ainda não tivesse deixado o último porto, talvez conseguisse encontrar substitutos antes de partir. O barbudo guardou o pedido junto às mensagens que encaminharia quando encontrássemos um relé. Ainda não tínhamos resolvido a falta de combustível nem a maior parte dos problemas nas torres. Pelo menos conseguíamos manter a propulsão estável sem desligar a iluminação da estufa.
 
 Partimos.
 
