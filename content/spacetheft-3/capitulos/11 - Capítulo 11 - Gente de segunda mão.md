@@ -20,33 +20,33 @@ Hardman aproximou-se da mesa.
 
 — O piloto auxiliar está autorizado a recuperá-la. Posso solicitar que venha com outro piloto e leve as duas embarcações.
 
-— E a nossa bagagem? — perguntou Genrir.
+Genrir puxou a própria bolsa com o pé.
 
-Madame apontou pras bolsas que tínhamos deixado perto da porta.
+— Essa aqui vem comigo. E quero saber quem vai buscar minhas armas lá na Costurada.
 
-— A que tu precisa leva contigo, querido. O resto manda pra nave.
+Madame apontou pras outras bolsas junto à porta.
 
-— E minhas armas?
+— A gente leva o necessário, querido. O resto vai voltar pra Fera.
 
 O caolho ainda não tinha esquecido a porra da exigência do terminal. Tivemos que deixá-las lacradas na Costurada antes de entrar em Neonópolis.
 
 O’reilly pediu que o sujeito aguardasse até termos recuperado a embarcação. Mandou uma mensagem ao Zekko, solicitando a retirada da Costurada, das armas e dos pertences que não levaríamos conosco. Hardman acrescentou a orientação de que permanecessem na área de espera até novo contato.
 
-— Não vai deixar o Zekko sozinho com aquela merda de nave, né, Badrock? — perguntou Genrir.
+— O Zekko já tá fazendo o serviço de uma porrada de sujeitos, Badrock. Vê se não demora muito nessa outra lua.
 
-— Tem mais gente lá, porra.
+— Tem mais gente lá com ele, Genrir.
 
-— Cada vez menos.
+— Sei quantos ficaram, porra. Eu que tava distribuindo o pessoal pelas torres.
 
-O’reilly não disse nada.
+O’reilly parou de mexer no painel. Voltou a escrever quando Stellar abriu outro registro.
 
 Stellar abriu outro registro. Havia duas embarcações que faziam a ligação entre o terminal de Luméria e um dos postos de Noxara. A mulher indicou a segunda.
 
 — Essa leva o pessoal das oficinas e traz os que terminaram o turno. Conheço uma mulher que trabalha no embarque.
 
-— E o que ela vai fazer? — perguntei.
+— Se conhece a mulher, não é mais fácil mandar a gente falar com ela, porra?
 
-— Arranjar lugar pra quem precisa voltar pra casa.
+— Pra quem tá voltando pra casa, talvez. Tu não mora lá, querido.
 
 Madame conferiu a identificação do transporte e perguntou se havia assentos disponíveis. Stellar assentiu.
 
@@ -62,15 +62,13 @@ Passamos parte da volta separando as coisas. Hardman e O’reilly foram até o t
 
 Stellar chegou perto da hora marcada. Trouxe duas bolsas com roupas de trabalho. Genrir tirou uma das camisas e examinou a parte da frente.
 
-— Que porra é essa?
+— Porra, Stellar, tem um buraco nessa camisa.
 
-— Uma camisa.
+Ela apontou para a gola.
 
-— Tem um buraco aqui.
+— Esse aqui é pra enfiar a cabeça, querido.
 
-— É onde tu enfia a cabeça.
-
-Kord soltou uma gargalhada. O caolho mostrou-lhe outro buraco, perto da cintura, e jogou a camisa no rosto dele.
+Kord soltou uma gargalhada. Genrir esticou o tecido pra mostrar o rasgo perto da cintura e jogou a camisa no rosto do careca.
 
 Madame ajudou Buni a preparar os pequenos. A mulher carregaria Lumo e uma bolsa com as coisas dos dois. O grandalhão ficaria com Ziggy. Vivian fez sinal de que queria acompanhá-los.
 
@@ -82,13 +80,13 @@ Coloquei o tricórnio na cabeça.
 
 Stellar apontou pra ele.
 
-— Isso vai ficar aqui.
+— Com esse chapéu vai ser difícil convencer alguém de que tu trabalha numa oficina.
 
-— Nem fodendo.
+— Nem fodendo que vou deixar ele aqui.
 
-— Quer que lembrem da tua cara quando passarmos pelo terminal?
+Stellar apontou pra minha bolsa.
 
-Tirei o chapéu. A mulher me ofereceu uma cobertura de tecido que os trabalhadores usavam pra proteger a cabeça durante as viagens. Guardei o tricórnio dentro da minha bolsa.
+— Então guarda aí dentro. Tu pode vestir de novo quando chegarmos. A mulher me ofereceu uma cobertura de tecido que os trabalhadores usavam pra proteger a cabeça durante as viagens. Guardei o tricórnio dentro da minha bolsa.
 
 Kord começou a rir quando coloquei aquela merda.
 
@@ -106,13 +104,15 @@ Stellar esperou que os três passassem. Depois nos levou por uma passagem que co
 
 A embarcação se chamava Carvoeira. Tinha duas unidades de transporte instaladas junto ao casco e uma fileira de janelas pequenas na parte superior. O metal tava tão escuro que só consegui enxergar as letras do nome quando chegamos perto da plataforma.
 
-— Essa porra já voou em algum lugar onde tivesse fogo? — perguntou Genrir.
+Genrir passou a mão pela lateral da Carvoeira e olhou os dedos sujos.
 
-— Toda volta — respondeu Stellar.
+— Essa porra já voou em algum lugar onde tivesse fogo?
 
-O sujeito ficou olhando pra cara dela.
+— Toda volta — respondeu Stellar, seguindo em frente.
 
-— Tô brincando, grandão.
+O caolho ficou olhando pra nave. A mulher voltou a cabeça.
+
+— Tô brincando, grandão. Vem.
 
 A mulher do embarque conversava com o piloto. Stellar fez sinal pra que aguardássemos perto de uns recipientes que seriam levados à nave. Hardman examinou a Carvoeira e abriu o Astrolábio dentro da bolsa.
 
@@ -164,17 +164,17 @@ Hardman abriu a projeção da nave novamente. Kord se aproximou e perguntou se p
 
 Kord tirou o Cronógrafo da jaqueta. Havia um monte de sinais aparecendo junto à indicação da nossa posição.
 
-— E qual dessas merdas é o da carga?
+Kord aproximou o Cronógrafo do painel do engenheiro.
 
-Hardman mostrou-lhe uma das referências. O careca selecionou a informação correspondente e ficou acompanhando o sinal durante um tempo. Quando apareceu outro semelhante, perguntou por que havia mudado de posição.
+— Se eu guardar essa identificação aqui, consigo achar a mesma nave quando a gente estiver longe dela?
 
-— Não mudou. Você selecionou outro transmissor.
+— Desde que volte a receber a transmissão.
 
-Kord voltou ao registro anterior.
+Hardman mostrou-lhe uma das referências. O careca selecionou a informação correspondente. Quando surgiu outro sinal semelhante, deslocou o indicador para a nova posição.
 
-— Porra.
+— Porra, o sujeito mudou de lugar!
 
-— Guarde a identificação, Kord. Não apenas a posição.
+— Veja os últimos caracteres, Kord. Você selecionou outro transmissor. Guarde a identificação, não apenas a posição.
 
 O careca repetiu a operação. Dessa vez, quando alterou a projeção, conseguiu encontrar o mesmo sinal.
 
@@ -278,9 +278,11 @@ Seel se colocou à frente de Madame. O’reilly ergueu as mãos. Stellar passou 
 
 O sujeito olhou pra mim.
 
-— O de chapéu também?
+O homem olhou para o tricórnio e depois para a minha prótese.
 
-— Principalmente o de chapéu — respondi.
+— Esse sujeito não tava com vocês da última vez.
+
+— Pois pode começar a se acostumar, meu caro.
 
 O’reilly me deu uma cotovelada.
 
@@ -300,21 +302,21 @@ Ele olhou pra Seel. O androide sustentou o olhar.
 
 O sujeito examinou o tricórnio.
 
-— Badrock?
+Ulysses voltou os olhos para Stellar.
 
-— Em pessoa.
+— Esse é o Badrock que tomou a nave do Tzough?
 
-— Ouvi falar da tua nave.
+— Matei o velho, meu caro. A nave tá comigo.
 
-— Bonita, né?
+O homem tornou a me olhar.
 
-— Ouvi falar do dono anterior.
+— O dono anterior costumava passar por estas rotas. Quero saber se trouxe alguém do bando dele pra dentro da minha casa.
 
 O’reilly deu um passo na direção dele.
 
-— A Fera agora tem outra tripulação, irmão.
+— Tem gente que trabalhou pro Tzough e agora viaja com a gente. Nenhum deles veio aqui pra cobrar coisa de vocês, irmão.
 
-— Espero que tenha mesmo.
+Ulysses sustentou o olhar do barbudo por um instante.
 
 Stellar apontou pros pequenos.
 
@@ -328,11 +330,13 @@ Uma mulher vendia comida perto de uma escada. Um sujeito sentado numa cadeira co
 
 Buni parou junto a um recipiente onde cresciam algumas folhas.
 
-— Jasmey, olha!
+— Jasmey, tem planta aqui!
 
-— Tô vendo, cara.
+O grandalhão se aproximou da mulher que cuidava das plantas e apontou para o fundo do recipiente.
 
-O grandalhão se aproximou da mulher que cuidava das plantas. Perguntou o que ela utilizava pra molhar aquela merda. Madame teve de chamá-lo duas vezes antes que seguisse conosco.
+— Tu consegue molhar todas essas aqui com a água que sai desse cano?
+
+A mulher levantou o recipiente pra mostrar uma abertura na parte inferior. Buni agachou-se ao lado dela. Madame teve de chamá-lo duas vezes antes que seguisse conosco.
 
 A mulher que nos acompanhava levou-nos até uma construção baixa. Havia dois alojamentos disponíveis, com colchões e algumas coberturas. Madame examinou o lugar, abriu a pequena janela que dava pra passagem e pediu que Buni colocasse as bolsas junto à parede.
 
@@ -346,11 +350,13 @@ Ziggy puxou o tecido do irmão.
 
 Vivian ficou com eles. Madame pediu que a mulher lhe mostrasse onde poderia conseguir água. O’reilly entregou parte do dinheiro que havíamos separado pra estadia. A mulher recusou-se a receber antes de informar quanto custariam os alojamentos.
 
-— Aqui não tem taxa de pano, né? — perguntei.
+— Se a gente lavar um pano aqui, precisa pagar alguma coisa? — perguntei.
 
-Ela me olhou, confusa.
+Ela olhou para a pequena janela e depois para Madame.
 
-— Esquece essa merda.
+— Tem um lugar pra lavar roupa perto do depósito de água. Posso mostrar a vocês.
+
+O’reilly começou a rir.
 
 Stellar levou o restante de nós até uma região onde havia oficinas. O teto era mais baixo, e o ar tinha cheiro de metal aquecido. Passamos por um sujeito que tentava encaixar uma proteção no próprio antebraço. Uma mulher segurava a peça enquanto ele mexia nas conexões.
 
@@ -362,15 +368,15 @@ O sujeito ficou quieto. A mulher conseguiu prender a peça.
 
 Mais adiante, um homem tava sentado diante de uma bancada cheia de pequenos painéis. Stellar tirou uma embalagem de dentro do casaco e colocou-a diante dele.
 
-— Conseguiu o que eu pedi? — perguntou o sujeito.
+— Porra, Stellar, achei que não voltava mais.
 
-— Duas.
+— Consegui duas das peças que tu queria.
 
-Ele abriu a embalagem e examinou os pequenos componentes que havia dentro.
+Ele abriu a embalagem e examinou os pequenos componentes.
 
-— Só duas?
+— Precisava de mais.
 
-— Se quiser mais, vai buscar na cidade.
+— Eu também precisava de um monte de coisa lá em Luméria, querido. Se quiser mais, vai buscar.
 
 O homem soltou um resmungo e entregou-lhe um recipiente pequeno. Stellar conferiu o conteúdo.
 
@@ -396,13 +402,11 @@ Stellar me puxou pelo braço.
 
 — Vem.
 
-— Tu vende essa merda também?
+— É essa porra que aqueles sujeitos queriam descobrir de ti em Luméria?
 
-— Vendo o que consigo trazer.
+Stellar olhou por cima do ombro, na direção da bancada.
 
-— E de onde tira?
-
-— Tem gente que quer vender e não consegue pagar o que cobram lá em cima pra colocar no catálogo.
+— Vendo o que consigo trazer. Tem gente que quer vender e não consegue pagar o que cobram lá em cima pra colocar no catálogo.
 
 Ela passou por uma porta aberta e cumprimentou um sujeito que tava consertando um equipamento junto à parede.
 
@@ -422,19 +426,17 @@ A mulher agradeceu. Stellar seguiu adiante.
 
 Encontramos Galáxia perto de uma das oficinas. Tava com os cabelos presos e carregava uma bolsa. Quando viu Seel, parou junto à entrada.
 
-— Oi.
+— Oi, Seel. Conseguiu vir, então.
 
-— Boa viagem — respondeu o androide.
+— Sim. Agradeço por ter nos indicado Stellar.
 
-Galáxia olhou pra Stellar. A mulher fez um sinal pra que se aproximasse.
+Galáxia olhou pra amiga e ajeitou a alça da bolsa.
 
-— Ele quer conversar com o Nox.
+— O Nox tá esperando. Eu trouxe aquela fotografia também.
 
-— Eu sei.
+Seel aproximou-se um pouco.
 
-Seel ficou diante dela.
-
-— Gostaria de saber se possui outras informações a respeito da fotografia.
+— Gostaria de examiná-la novamente, se permitir.
 
 Galáxia abriu a bolsa. Tirou o pequeno painel que nos mostrara em Neonópolis e entregou-o ao androide.
 
@@ -448,7 +450,7 @@ A porta da oficina abriu antes que entrássemos. Um homem de cabelos grisalhos a
 
 — Stellar, se veio buscar aquela merda de painel, não terminei.
 
-— Trouxe trabalho pra você.
+— Guarda o painel pra depois, querido. Tem alguém querendo falar contigo.
 
 O sujeito olhou pro Hardman, depois pro Seel.
 
