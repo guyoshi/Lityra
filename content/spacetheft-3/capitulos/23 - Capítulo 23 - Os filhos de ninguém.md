@@ -478,6 +478,54 @@ Ulysses esfregou a testa.
 
 Stellar saiu com ele. Hardman voltou a colocar os óculos e pediu que Nox continuasse a leitura.
 
+— Porra, Hardman, passa uma volta inteira mexendo nessas coisas e na hora que a gente precisa de uma resposta tu não sabe dar nenhuma.
+
+Nox ergueu a cabeça. Kord parou de mexer no comunicador.
+
+— Acabei de lhe explicar o que conseguimos descobrir — respondeu o engenheiro.
+
+— Que a gente precisa descobrir mais. Essa porra até o Buni consegue me dizer.
+
+O careca fez uma careta.
+
+— Ô, Badrock.
+
+Hardman desligou o próprio painel e fechou o estojo.
+
+— Nox, poderia continuar sem mim por um tempo?
+
+— Posso.
+
+O engenheiro saiu. Fui atrás do desgraçado, que já tava perto das bancadas de cultivo.
+
+— Que foi agora?
+
+— Não quero continuar trabalhando desta maneira, Jasmey.
+
+— Que maneira, porra? Tá todo mundo tentando descobrir o que fazer!
+
+— E quando não tenho a resposta que você quer, faz questão de me ridicularizar na frente de todos.
+
+— Ah, Hardman, a gente se conhece faz um tempão. Tu sabe que eu tô brincando.
+
+— Eu sei quando está brincando. Também sei quando quer que os outros riam de mim.
+
+O sujeito me olhou por um instante. Tinha uma vermelhidão no rosto que eu já vira uma porrada de vezes quando conseguia deixá-lo puto.
+
+— Você me apresentou a gente que mal conhecia dizendo que eu era insuportável. Já me mandou calar a boca quando estava tentando evitar que se machucasse. E eu continuo fazendo o trabalho porque há pessoas que precisam dele. Não deveria ter de suportar isso para ficar com vocês.
+
+— Porra, cara, não é só contigo que eu falo assim.
+
+— Então talvez devesse ouvir os outros também.
+
+Um trabalhador passou entre nós com um recipiente de água. Hardman afastou-se para deixá-lo passar.
+
+— Vou continuar ajudando Silver. Se precisar de alguma coisa relacionada à nave ou aos arquivos, peça. Mas não conte comigo para ficar ao seu lado enquanto me trata desta maneira.
+
+— Vai ficar de birra comigo agora?
+
+O sujeito saiu sem responder. Fiquei com vontade de ir atrás dele e mandar que parasse com aquela merda. Voltei à oficina sozinho.
+
 Kord tirou o comunicador do bolso. Tinha recebido uma mensagem no horário que O’reilly havia combinado antes de partirmos. Leu o registro, aproximou-se do painel e chamou-me.
 
 — Badrock, o barbudo tá querendo falar contigo.
@@ -502,7 +550,7 @@ Tive vontade de arrancar o painel da mão do careca.
 
 — A Lebargan apareceu perto de uma das rotas que a gente tava usando. Um dos transportes que faz serviço pra nós avisou. Consegui me aproximar o suficiente pra confirmar.
 
-Hardman veio pra perto.
+Hardman voltou à oficina assim que ouviu o nome da Lebargan no comunicador. Passou por mim e se aproximou de Kord.
 
 — O’reilly, qual é a posição da Fera?
 
@@ -548,7 +596,13 @@ A mulher olhou pra mim.
 
 — Pergunta. Por favor.
 
-Stellar foi atrás do responsável pelo serviço. Voltei com o Hardman até o depósito onde estavam os demais.
+Stellar foi atrás do responsável pelo serviço. Encontrei Hardman perto do depósito. O engenheiro disse que iria conosco.
+
+— Pensei que não queria mais trabalhar comigo.
+
+— Estou indo buscar O’reilly, Jasmey.
+
+Entramos no depósito onde estavam os demais.
 
 Expliquei ao Buni que O’reilly havia encontrado a Lebargan. O grandalhão olhou pra Madame.
 
