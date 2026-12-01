@@ -318,7 +318,15 @@ Genrir apertou o botão pra testar o contato e apontou a luz pra cara do engenhe
 
 Hardman mandou que saísse da frente. No fim da volta, ameaçou arrancar a bateria com os dentes.
 
-Quanto ao engenheiro, comprou mais peças do que todos nós juntos. Só que, segundo ele, eram despesas necessárias.
+Quanto ao engenheiro, comprou mais peças do que todos nós juntos. Só que, segundo ele, eram despesas necessárias. Num dos estaleiros, pedi que procurasse outra célula de antigravidade como a que havia encontrado na Fera. Tinha lembrado da cara do Tzough enquanto a gente passava por ele com o Temparalizador ligado.
+
+— Consegui um aparelho que supostamente utilizava uma — disse Hardman. — A célula estava inutilizada. Não encontrei nenhuma outra à venda.
+
+— E a que a gente usou?
+
+— Esgotada. Não é uma bateria comum, Jasmey. Não adianta ligá-la ao gerador da nave.
+
+Hardman conseguiu recuperar uma parte da carga do paralisador que eu roubei do Tzough. Quanto aos gravitadores, pelo menos um tinha voltado conosco na Princesa. O engenheiro fez questão de examinar o núcleo antes de permitir que alguém voltasse a usar o equipamento.
 
 Só de reparos na Prosépina, Hardman tinha gastado uma bela porção dos créditos. Ainda estávamos com as naves acopladas quando encontramos um estaleiro disposto a trabalhar sem perguntar demais. Hardman passou várias voltas acompanhando o serviço.
 
