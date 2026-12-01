@@ -112,7 +112,7 @@ A porta da oficina tava aberta. A luz sobre a bancada piscava, e o engenheiro ti
 
 Hardman pediu que o sujeito andasse mais um pouco. Seel flexionou o joelho, apoiou o peso na perna reparada e repetiu a operação. O engenheiro verificou os indicadores.
 
-— A articulação está respondendo adequadamente. Ainda quero conferir a temperatura do componente depois de um período maior de utilização.
+— A articulação está respondendo bem. Ainda quero ver se a peça esquenta quando você andar por mais tempo.
 
 Apontei pra bancada.
 
@@ -134,7 +134,7 @@ Levantei antes que o Hardman terminasse de fechar a proteção.
 
 — Que indivíduos?
 
-— Não constam na relação dos trabalhadores deste setor. Um deles tentou me impedir de seguir pelo corredor.
+— Não constam na relação dos trabalhadores deste setor. Um tentou me impedir de passar.
 
 O engenheiro pegou o próprio comunicador.
 
@@ -146,7 +146,7 @@ Seel indicou a direção de onde tinha vindo.
 
 — Há três pessoas se aproximando.
 
-Peguei a pistola. Hardman largou a ferramenta e tentou alcançar a arma que guardava numa das gavetas. Antes que chegasse lá, um sujeito apareceu na porta com uma pistola apontada pra oficina.
+Fechei o que faltava da proteção do ombro, apanhei o tricórnio e saquei a pistola. Hardman largou a ferramenta e tentou alcançar a arma que guardava numa das gavetas. Antes que chegasse lá, um sujeito apareceu na porta com uma pistola apontada pra oficina.
 
 — Fiquem onde estão.
 
@@ -166,11 +166,11 @@ Kurt tava de pé junto à entrada, com uma arma baixa na mão. Olhou direto pro 
 
 — Lias.
 
-Hardman afastou a mão da gaveta. Ficou olhando pro sujeito por alguns instantes.
+Hardman afastou a mão da gaveta, sem tirar os olhos do sujeito.
 
 — Você sabia que viria para cá?
 
-— Soube pra onde a gente vinha antes de sair da nave. Não sabia o que ela ia fazer aqui dentro. Fui atrás dos caçadores depois de Valon, Lias, mas eles já tinham partido.
+— Soube pra onde a gente vinha antes de sair da nave. Não sabia o que ela ia fazer aqui dentro. Depois de Valon, fui atrás dos caçadores, Lias. Eles já tinham partido.
 
 Hardman continuou olhando pro sujeito.
 
@@ -180,7 +180,7 @@ Kurt olhou pra pistola na própria mão.
 
 — Lias...
 
-— Ela está aqui?
+— A Luna está aqui?
 
 Kurt baixou os olhos.
 
@@ -228,7 +228,7 @@ O careca tinha me dito que ia ajudar Buni a movimentar umas bancadas na estufa n
 
 — Procura ela!
 
-O careca começou a perguntar alguma coisa. Desliguei antes que terminasse. Seel vinha atrás de mim. Hardman apareceu na passagem quando chegamos à escada. Kurt e Grall não estavam mais com ele.
+Desliguei antes que o careca terminasse a pergunta. Seel vinha atrás de mim. Hardman apareceu na passagem quando chegamos à escada. Kurt e Grall não estavam mais com ele.
 
 Desci o mais depressa que consegui. A iluminação da passagem voltou a piscar. Quando chegamos ao nível dos alojamentos, encontramos um trabalhador sentado no chão, segurando o braço. Tinha tentado impedir uma mulher de atravessar o corredor e levara uma coronhada. A mulher que cuidava dele apontou pra direção da instalação médica.
 
@@ -302,13 +302,13 @@ Ela me olhou durante uns ectons. Tava tão perto da Vivian que podia atingi-la a
 
 O sujeito parou. Vivian me observava. Baixei a arma devagar, embora continuasse com uma vontade do caralho de atirar na desgraçada.
 
-Luna colocou o painel junto ao Olho. Tessel examinou os indicadores da instalação médica.
+Luna deixou o painel junto ao Olho. Tessel examinou os indicadores da instalação médica.
 
 — O referencial da nave tá variando. Preciso da orientação atual.
 
 — Pega o que der, querido. Depois a gente confere.
 
-Vivian pegou o Olho do Domongo. Olhou pra mim e apontou pra porta, onde Hardman acabava de aparecer. O engenheiro viu a arma de Luna. Parou junto ao Seel.
+Vivian pegou o Olho de Domongo. Olhou pra mim e apontou pra porta, onde Hardman acabava de aparecer. O engenheiro viu a arma de Luna. Parou junto ao Seel.
 
 A ruiva fez alguns sinais.
 
@@ -318,7 +318,7 @@ Assenti. Não sabia se a médica teria autorizado aquilo naquela volta, mas não
 
 Vivian aproximou as mãos do objeto. O brilho começou no centro do Olho e se intensificou até que o feixe apareceu. A luz atravessou o espaço junto à bancada, apontando obliquamente na direção de uma das paredes.
 
-Tessel levantou o painel. Acompanhou a direção do feixe, consultou a orientação que havia conseguido obter e pediu a Luna que aguardasse mais alguns ectons. A mulher continuava observando Vivian. A ruiva precisou apoiar um dos cotovelos na bancada.
+Tessel pegou o painel que Luna havia deixado na bancada. Acompanhou a direção do feixe, consultou a orientação que havia conseguido obter e pediu à capitã que aguardasse mais alguns ectons. A mulher continuava observando Vivian. A ruiva precisou apoiar um dos cotovelos na bancada.
 
 — Já chega — disse Hardman.
 
@@ -326,17 +326,15 @@ Tessel levantou o painel. Acompanhou a direção do feixe, consultou a orientaç
 
 — Ela ainda está se recuperando de um ferimento. Já tem a informação que veio buscar.
 
-Tessel olhou pra mão da ruiva, que começava a tremer, e fechou o registro.
+Tessel viu que a mão da ruiva começava a tremer e encerrou a leitura.
 
 — Chega, capitã. Dá pra trabalhar com isso.
 
-Luna olhou pro companheiro. Ele assentiu.
-
-Vivian afastou as mãos. A luz desapareceu. Luna olhou pro objeto, depois empurrou-o na direção da ruiva.
+Luna fez um sinal pra que ele parasse. Vivian afastou as mãos, e a luz desapareceu. A capitã empurrou o Olho na direção da ruiva.
 
 — Pode guardar, querida.
 
-Vivian enfiou o Olho na bolsa e puxou-a contra o corpo. Luna pegou o painel.
+Vivian enfiou o Olho na bolsa e puxou-a contra o corpo. Tessel devolveu o painel a Luna.
 
 — Muito obrigada, querida.
 
@@ -344,7 +342,7 @@ Kord apareceu no corredor.
 
 — VIVIAN!
 
-A ruiva virou a cabeça quando me viu fazer sinal pra que olhasse na direção da porta. Kord tentou entrar, mas Hardman segurou-lhe o braço. O careca percebeu a pistola de Luna.
+Fiz sinal pra ruiva olhar na direção da porta. Kord tentou entrar, mas Hardman segurou-lhe o braço. O careca percebeu a pistola de Luna.
 
 — Se tu encostar nessa garota, eu vou enfiar essa porra de arma na tua garganta!
 
@@ -396,7 +394,7 @@ A passagem se dividia em duas. Tessel e Luna já tinham desaparecido. Ouvi a voz
 
 O barbudo pediu que eu repetisse. Hardman tomou a comunicação antes que eu começasse a berrar outra vez. Explicou que havia intrusos e que devíamos fechar os acessos às docas. O piloto respondeu que não conseguia estabelecer comunicação com um dos postos inferiores. Zekko tinha interrompido o serviço e tava tentando restabelecer a alimentação.
 
-Pedi ao Seel que me acompanhasse até a doca de manutenção. Seel indicou a escada que dava acesso ao setor. Tinha carregado tanta coisa por aquelas passagens durante os reparos que já conhecia a Fera melhor que eu. Encontramos dois trabalhadores vindo na direção contrária. Um deles disse que havia visto homens armados descendo pela plataforma.
+Pedi ao Seel que me acompanhasse até a doca de manutenção. Ele indicou a escada que dava acesso ao setor. Tinha carregado tanta coisa por aquelas passagens durante os reparos que já conhecia a Fera melhor que eu. Encontramos dois trabalhadores vindo na direção contrária. Um deles disse que havia visto homens armados descendo pela plataforma.
 
 Quando chegamos, a passagem de acesso ao posto de atracação estava fechada. Zekko tava junto ao painel com uma mulher das máquinas. Tinha um pano manchado de graxa pendurado no ombro.
 
@@ -446,7 +444,7 @@ Consegui guardar a trajetória de saída. A Andrômeda começou a mudar de posi�
 
 — Temos a última trajetória — respondeu Hardman. — Não temos como determinar o que farão depois de iniciar a dobra.
 
-Dei um soco no encosto da cadeira com a mão boa. Tinha conseguido perder aquela desgraçada duas vezes.
+Dei um soco no encosto da cadeira com a mão boa. Tinha conseguido perder aquela desgraçada pela segunda vez.
 
 Buni olhou pra mim.
 
@@ -508,7 +506,7 @@ Genrir se inclinou sobre meu ombro.
 
 Hardman pegou o painel.
 
-— Temos que reorganizar o procedimento. Não podemos perder a cobertura desse setor e deixar de verificar as embarcações que se aproximam ao mesmo tempo.
+— Precisamos mudar esse procedimento. Se desligarmos o emissor, alguém tem que vigiar as embarcações que se aproximam.
 
 — Então bota alguém pra verificar.
 
@@ -544,7 +542,7 @@ Ela me olhou. Estendeu a mão e apertou meu braço esquerdo.
 
 Kord abriu a boca pra falar, mas acabou ficando quieto. Buni apareceu na entrada com um recipiente de água e o Cronógrafo. Entregou o instrumento ao careca e deixou a água sobre a bancada.
 
-Ficamos com Vivian até que a mulher da instalação médica confirmou que ela podia voltar aos alojamentos. Kord fez um sinal pra ruiva e esperou a resposta. Ela apontou pra bolsa que ele segurava, depois pegou a mão livre dele. Os dois foram embora juntos. O’reilly me esperava na passagem.
+Ficamos com Vivian até que a mulher da instalação médica confirmou que ela podia voltar aos alojamentos. A ruiva entregou a bolsa ao Kord. Ele fez um sinal e esperou a resposta antes de oferecer a mão livre. Vivian pegou-a. Os dois foram embora juntos. O’reilly me esperava na passagem.
 
 — Ainda podemos ir atrás daquela carga, irmão. É um trabalho que talvez ajude a resolver parte do que aconteceu aqui.
 
@@ -552,9 +550,9 @@ Olhei pela janela da passagem. A Andrômeda já tava longe pra caralho. Podia pa
 
 — Vamos pegar a carga.
 
-O barbudo assentiu.
+O barbudo assentiu. Antes que ele saísse, acrescentei:
 
-— Primeiro termina de fechar as docas, irmão. Depois disso, eu quero que o Zekko me mostre tudo que tô autorizando. Mesmo que eu esteja bebendo.
+— Primeiro termina de fechar as docas, irmão. Depois disso, quero que o Zekko me mostre tudo que tô autorizando.
 
 — Inclusive quando tiver bebendo?
 
