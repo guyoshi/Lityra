@@ -8,7 +8,7 @@ Era Kord. O careca apareceu na porta com o comunicador na mão.
 
 — Tão atacando a entrada!
 
-Peguei a pistola, vesti a jaqueta e enfiei os pés nas botas antes de sair com ele. Deu tempo de ver Hardman atravessar a passagem que levava à oficina de Nox. Um monte de gente vinha na direção contrária. Uma mulher carregava uma criança que berrava com as mãos sobre as orelhas.
+Peguei a pistola e o paralisador quântico que tinha trazido da Costurada, vesti a jaqueta e enfiei os pés nas botas antes de sair com ele. Deu tempo de ver Hardman atravessar a passagem que levava à oficina de Nox. Um monte de gente vinha na direção contrária. Uma mulher carregava uma criança que berrava com as mãos sobre as orelhas.
 
 — De onde tão vindo? — perguntei.
 
@@ -200,7 +200,7 @@ Um homem do Império apareceu do outro lado de uma ponte. Atrás dele, outros do
 
 Uma mulher caiu perto da escada.
 
-Stellar foi até ela. Eu atirei contra o sujeito que vinha na nossa direção, e Ulysses acompanhou o movimento dos outros dois. O homem da frente recuou quando seu companheiro caiu sobre a ponte. Conseguimos atravessar a plataforma e ajudar a mulher a alcançar a escada.
+Stellar foi até ela. Tinha gente demais atrás do sujeito que vinha na nossa direção. Peguei o paralisador e acertei-o quando ele passou entre duas pessoas. O desgraçado perdeu os movimentos e caiu sobre a ponte. Ulysses acompanhou o movimento dos outros dois, e o homem da frente recuou. Conseguimos atravessar a plataforma e ajudar a mulher a alcançar a escada.
 
 — Tão querendo chegar nas oficinas — disse Ulysses.
 
@@ -210,7 +210,7 @@ O sujeito olhou pra mim.
 
 — Pois é. Eu sei.
 
-Stellar chamou os moradores que estavam perto da escada. Dois deles ajudaram a mulher ferida a descer. Ulysses conseguiu falar com o pessoal da outra entrada e descobriu que havia homens do Império impedindo os veículos de se aproximarem da cidade.
+Stellar chamou os moradores que estavam perto da escada. Dois deles ajudaram a mulher ferida a descer. Entreguei o paralisador ao sujeito que ficou vigiando o prisioneiro e expliquei que o efeito não durava pra sempre. O Ulysses pediu que deixasse a arma com o pessoal dos alojamentos depois de levar o homem pra um lugar seguro. Ulysses conseguiu falar com o pessoal da outra entrada e descobriu que havia homens do Império impedindo os veículos de se aproximarem da cidade.
 
 A saída de serviço não podia ser nossa única opção.
 
