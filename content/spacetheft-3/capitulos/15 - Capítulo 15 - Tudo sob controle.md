@@ -334,7 +334,7 @@ Genrir apontou pra construção. Uma luz havia se acendido acima da saída. Vimo
 
 — PORRA!
 
-Hardman indicou uma depressão no terreno. Seguimos naquela direção. Buni ajudou O’reilly a descer por uma região onde as pedras cediam sob os pés. Vivian segurou a bolsa de materiais médicos junto ao corpo. O caolho ficou pra trás com Seel.
+Hardman indicou uma depressão no terreno. Seguimos naquela direção. Usei os propulsores de pulso do traje pra conter o impulso da descida. Genrir fez o mesmo e ajudou Seel a manter os pés perto do chão. Buni ajudou O’reilly a descer por uma região onde as pedras cediam sob os pés. Vivian segurou a bolsa de materiais médicos junto ao corpo. O caolho ficou pra trás com Seel.
 
 Um disparo atingiu o chão perto do androide. A poeira se espalhou em pequenas trajetórias e voltou a cair sobre as pedras. Zarn avançou pela superfície, utilizando uns propulsores presos às costas.
 
