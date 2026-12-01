@@ -70,7 +70,7 @@ O sujeito ficou ali mais algum tempo. Quando saiu, pediu que eu chamasse alguém
 
 Kord apareceu no fim da volta. Sentou-se perto do tricórnio, pegou o chapéu e examinou uma das pontas.
 
-— Tua cabeça continua inteira, pelo menos.
+— Sua cabeça continua inteira, pelo menos.
 
 — Devolve essa porra.
 
@@ -82,7 +82,7 @@ Passei o dedo pela borda do tricórnio.
 
 O careca encostou-se na cadeira.
 
-— Também achei que ela tava querendo sair de lá quando vi tu correr na direção dela.
+— Também achei que ela tava querendo sair de lá quando vi você correr na direção dela.
 
 — Pois ela sabia muito bem quem tava tentando matar.
 
@@ -112,7 +112,7 @@ Era uma pequena embalagem com uns pedaços de fruta. Peguei um deles.
 
 — Diz pra ela vir comer isso aqui comigo.
 
-— Tá ajudando o Buni. O cara tava tentando fazer comida pra ti e quase botou fogo numa porra de panela. A Vivian mandou ele sair da cozinha.
+— Tá ajudando o Buni. O cara tava tentando fazer comida pra você e quase botou fogo numa porra de panela. A Vivian mandou ele sair da cozinha.
 
 Comecei a rir e me arrependi imediatamente. O careca percebeu a cara que fiz e ficou rindo sozinho. Antes de sair, recolheu o Cronógrafo da cadeira e guardou-o na jaqueta.
 
@@ -128,7 +128,7 @@ Devolvi-lhe o painel.
 
 — Porra... Quantos, irmão?
 
-— Onze me procuraram. Tem outros conversando entre si. O Skip pediu pra falar contigo antes de desembarcar.
+— Onze me procuraram. Tem outros conversando entre si. O Skip pediu pra falar com você antes de desembarcar.
 
 O rapaz veio à instalação médica acompanhado de Genrir. Tinha deixado a espada nos alojamentos. O caolho puxou uma cadeira e perguntou se queria sentar. Skip preferiu ficar de pé.
 
@@ -136,7 +136,7 @@ O rapaz veio à instalação médica acompanhado de Genrir. Tinha deixado a espa
 
 O rapaz olhou pro caolho antes de tornar a me encarar.
 
-— Tu pode levar o que é teu. O O’reilly vai conferir o que temos que te pagar.
+— Pode levar suas coisas. O O’reilly vai conferir o que temos que te pagar.
 
 Skip baixou os olhos.
 
@@ -148,13 +148,13 @@ Olhei pro Genrir. O caolho parou de mexer na ponta da espada que trazia no cintu
 
 Genrir parou de mexer na ponta da espada.
 
-— Foi o Kord que te tirou de lá, não foi, rapaz? Se ele não tivesse feito isso, talvez precisasse carregar teu corpo também.
+— Foi o Kord que te tirou de lá, não foi, rapaz? Se ele não tivesse feito isso, talvez precisasse carregar seu corpo também.
 
 Skip ficou olhando pro chão.
 
 — Eu sei. Só que o Crux...
 
-— A ideia de ficar naquela merda foi minha, Skip — falei. — Tu não tem que pedir desculpa por ter saído de lá vivo.
+— A ideia de ficar naquela merda foi minha, Skip — falei. — Você não tem que pedir desculpa por ter saído de lá vivo.
 
 Skip passou a mão pela nuca. A voz saiu tão baixa que precisei me inclinar pra ouvir.
 
@@ -172,7 +172,7 @@ Na volta seguinte, chegamos ao posto. A Fera permaneceu afastada das plataformas
 
 Consegui descer até a doca com a ajuda do Buni. O grandalhão insistiu em andar com a mão perto das minhas costas. Toda vez que parava, ele parava junto.
 
-— Buni, tu não precisa ficar me seguindo.
+— Buni, não precisa ficar me seguindo.
 
 — A mulher disse que era pra eu ficar perto de você.
 
@@ -414,7 +414,7 @@ Ela tentou ajeitar um dos embrulhos sem deixar de encostar o rosto no dele.
 
 — Eu também fui atrás de você, amor.
 
-— Disseram que tu tava lá e depois falaram que não... Eu achei que tu não queria mais me ver.
+— Disseram que você tava lá e depois falaram que não... Achei que não queria mais me ver.
 
 Madame afastou-se o suficiente pra que ele pudesse olhar o que trazia nos braços.
 
@@ -474,7 +474,7 @@ Madame olhou pro grandalhão.
 
 O caolho começou a rir. Madame me olhou e apontou pra proteção que aparecia por baixo da minha camisa.
 
-— Que aconteceu contigo, querido?
+— Que aconteceu com você, querido?
 
 — Tive uma discussão com uma mulher.
 
@@ -486,7 +486,7 @@ O’reilly perguntou ao piloto se Madame ainda lhe devia alguma coisa e acertou 
 
 — A gente tem que mostrar a estufa pra ela, Jasmey!
 
-— Primeiro arranja um lugar pros teus filhos dormirem, cara.
+— Primeiro arranja um lugar pros seus filhos dormirem, cara.
 
 — ELA TEM QUE VER AS PLANTAS!
 
@@ -522,7 +522,7 @@ Lembrei dos três sujeitos que haviam saído correndo quando anunciei meu nome. 
 
 Madame sorriu pro barbudo.
 
-— Foi a tua resposta que me fez vir até aqui, querido.
+— Foi a sua resposta que me fez vir até aqui, querido.
 
 Buni apertou a mão dela. Perguntei se a Alvorada de Cobre era dela.
 
@@ -530,7 +530,7 @@ Buni apertou a mão dela. Perguntei se a Alvorada de Cobre era dela.
 
 — Porra, Madame, por que nunca me contou que sabia pilotar?
 
-— Tu tava interessado em outra coisa quando a gente se conheceu, querido. Não piloto essas porras de naves que vocês vivem arranjando briga, mas consigo levar um carregamento de um porto a outro.
+— Você tava interessado em outra coisa quando a gente se conheceu, querido. Não piloto essas porras de naves que vocês vivem arranjando briga, mas consigo levar um carregamento de um porto a outro.
 
 Buni abriu um sorriso.
 
@@ -548,7 +548,7 @@ Fomos até lá depois que os pequenos adormeceram nos braços de Madame e Vivian
 
 Madame abriu a tampa. Havia umas sementes escuras no fundo. Buni abriu espaço numa das bancadas, deslocando um recipiente vazio.
 
-— Tu quer plantar essas aqui ou prefere escolher outro lugar?
+— Quer plantar essas aqui ou prefere escolher outro lugar?
 
 Madame deixou o recipiente sobre a bancada e beijou-o. O grandalhão passou a mão pelo rosto e começou a mostrar as outras plantas.
 
@@ -578,7 +578,7 @@ Ouvi Buni no corredor.
 
 O sujeito apareceu no comando, segurando um dos bebês.
 
-— Tu viu que ele tem minha mão?
+— Viu que ele tem minha mão?
 
 Ergueu a mão enorme ao lado da mãozinha que saía do tecido. O pequeno fechou os dedos em torno de um dos dedos dele.
 
