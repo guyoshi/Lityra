@@ -310,7 +310,7 @@ Aproximei a cadeira.
 
 — Se aquela merda aparecesse na mesma rota de novo, a gente conseguia seguir o sinal?
 
-— A posição que recebi naquela ocasião já não é válida. Entretanto, há outras transmissões que talvez sejam úteis.
+— Se estiver ao nosso alcance. A posição que recebi naquela ocasião já não é válida, mas há outras transmissões que talvez sejam úteis.
 
 O androide indicou duas regiões da rota em que haviam sido efetuadas transmissões semelhantes. Hardman projetou a trajetória da Arca sobre os registros.
 
@@ -448,7 +448,7 @@ Encontramos a subnave com dois recipientes de combustível ainda presos no compa
 
 O sujeito olhou pro Genrir.
 
-— Por mim, posso buscar um deles agora mesmo — disse o caolho, apontando pro comunicador.
+— É só pedir, meu caro — disse o caolho, apontando pro comunicador.
 
 Recuperamos os dois recipientes e uma caixa de ferramentas. A subnave tava com uma unidade de propulsão desmontada e não podia sair dali sem ajuda. O capitão ofereceu mais um recipiente do próprio estoque pra ficar com ela. O’reilly negociou pelo comunicador, e aceitei. Deixamos os homens partirem sem armas apontadas pras costas. Não queria nenhum deles de volta à Fera.
 
