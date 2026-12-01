@@ -132,7 +132,7 @@ Hardman olhou pra mim.
 
 — Tá bom, porra.
 
-Voltei a vestir a jaqueta. Assim que saímos da cela, fui atrás do compartimento onde haviam guardado nossos pertences. Tive de abrir três caixas até encontrar a bolsa de Hardman. O engenheiro ainda tava tentando me convencer a não enfiar a cabeça na primeira passagem de onde viesse um disparo. Minha pistola tava junto às armas dos caçadores, numa bancada próxima à porta.
+Voltei a vestir a jaqueta. Assim que saímos da cela, fui atrás do compartimento onde haviam guardado nossos pertences. Tive de abrir três caixas até encontrar a bolsa de Hardman. O engenheiro ainda tava tentando me convencer a não enfiar a cabeça na primeira passagem de onde viesse um disparo. Minha pistola tava junto às armas dos caçadores, numa bancada próxima à porta. O paralisador tava em cima da mesma bancada. Guardei-o junto à bolsa do Hardman pra não ficar carregando uma arma que não conseguia disparar.
 
 Hardman pegou o próprio painel e o comunicador. Pediu que não ligasse o meu até estarmos longe da equipe policial.
 
