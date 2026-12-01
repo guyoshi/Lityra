@@ -396,7 +396,7 @@ O Lorde olhou na direção de Oberon.
 
 Nastácia avançou. A espada atingiu o homem antes que Amanda conseguisse dizer outra palavra. Ele caiu junto à mesa, com uma das mãos sobre a roupa prateada. Tentou apoiar-se na borda do móvel, mas a mão escorregou.
 
-Oberon sacou a arma. O Magistrate derrubou-a com a lança e atingiu o homem quando este tentou recuar. Amanda viu Oberon cair perto da porta. O homem tentou alcançar a arma, mas o braço cedeu antes que conseguisse tocá-la. Quando Amanda voltou a olhar para ele, já não se movia. O Magistrate permaneceu diante da porta.
+Oberon sacou a arma. O Magistrate derrubou-a com a lança e atingiu o homem quando este tentou recuar. Amanda viu Oberon cair perto da porta. O Magistrate permaneceu diante dela, impedindo que qualquer um passasse.
 
 Nastácia aproximou-se do Lorde. Ele ainda tentou erguer a cabeça. A capitã tornou a golpeá-lo.
 
