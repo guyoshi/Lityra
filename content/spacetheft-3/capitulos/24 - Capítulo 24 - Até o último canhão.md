@@ -380,7 +380,7 @@ Hardman pediu que não tentasse se aproximar do bicho.
 
 — Eu só quero abrir a passagem. O bicho vai ficar preso aí, porra!
 
-Zekko respondeu que ainda conseguia liberar o acesso pelo controle de serviço. Dotty disse que esperaria do lado de fora até que a abertura começasse a se mover.
+Zekko respondeu que ainda conseguia liberar o acesso pelo controle de serviço. Dotty disse que esperaria do lado de fora até que a abertura começasse a se mover. Perguntou se ainda havia gente usando a passagem que ligava o recinto à plataforma inferior. Zekko respondeu que não conseguia verificar aquele setor.
 
 Hardman olhou pra mim.
 
