@@ -16,11 +16,13 @@ Kord tomou um gole antes de me entregar a caneca.
 
 Deixei-a sobre a mesa.
 
-— Que tão fazendo aí?
+Apontei para a porrada de tecido em cima da mesa.
 
-O careca ergueu um pedaço de tecido. Havia duas pequenas lâmpadas presas junto às extremidades.
+— Isso aí é o quê, Kord?
 
-— O Genrir tá me ensinando umas coisas. Olha aí.
+O careca ergueu um pedaço com duas pequenas lâmpadas presas às extremidades.
+
+— O Genrir arranjou um jeito de mandar a gente voltar sem precisar ficar berrando no comunicador. Olha aí.
 
 Ele estendeu o tecido sobre a manga da própria roupa. Genrir pressionou um controle. Uma das lâmpadas piscou.
 
@@ -46,9 +48,9 @@ Kord tentou outra vez. Hardman havia arranjado os controles e Genrir ensinava os
 
 Deixei os dois trabalhando e fui com Nox. Encontrei O’reilly do outro lado da oficina, conversando com Stellar e Ulysses. A mulher tinha aberto a imagem de uma embarcação sobre a mesa. Era curta, com uma cabine larga e dois compartimentos de carga montados de um lado do casco.
 
-— Quanto? — perguntei.
+— Conseguiu a nave, irmão? Quanto o cara tá cobrando?
 
-O’reilly mostrou-me a conta.
+O’reilly virou o painel na minha direção.
 
 — Porra, irmão. É uma nave ou uma lua inteira?
 
@@ -58,9 +60,11 @@ Ulysses apontou pro registro da embarcação.
 
 — Conheço o piloto. Se vocês fizerem alguma merda lá dentro, vão atrás dele também.
 
-— Só quero entrar, meu caro.
+— Se conseguir botar a gente lá dentro, o resto é comigo, meu caro.
 
-— É o que todo mundo diz antes de fazer merda.
+Ulysses apontou para o registro.
+
+— É justamente o resto que me preocupa. O Floyd vai precisar continuar trabalhando depois que vocês forem embora.
 
 Stellar riu. O’reilly ampliou a identificação do transporte. Chamava-se Viga Verde. Seu piloto, um sujeito chamado Floyd, tinha autorização pra entregar peças e recolher equipamentos que precisavam de reparo. Precisávamos conhecer o carregamento antes de decidir o que levar.
 
@@ -78,9 +82,9 @@ O sujeito abriu uma imagem da instalação de Silens. Havia estruturas que se es
 
 — As oficinas ficam aqui — disse Nox. — O pessoal de Noxara costuma levar equipamento pra esses dois hangares.
 
-— E o arquivo?
+— O arquivo fica perto das oficinas, Nox?
 
-— Não faço ideia. Essa imagem veio de um pedido de reparo.
+— Essa imagem veio de um pedido de reparo, Badrock. Não tenho a planta da instalação inteira.
 
 Hardman chegou quando Nox começou a mostrar os outros registros. O engenheiro arrastou uma cadeira, abriu o Astrolábio e carregou a planta que Nox lhe entregou.
 
@@ -104,11 +108,11 @@ O engenheiro fechou o Astrolábio.
 
 Stellar voltou acompanhada de Floyd. O sujeito tinha uma mancha de óleo na região do pescoço e usava uma roupa que parecia ter pertencido a um homem bem mais largo que ele.
 
-— Tu é o Badrock?
+Floyd examinou meu chapéu e apontou pro painel que O’reilly segurava.
 
-— Depende. Tu é o cara que quer cobrar aquela fortuna?
+— Então é tu que quer encher minha nave de pirata?
 
-— Sou.
+— Pelo preço que tá cobrando, meu caro, a gente devia voltar de lá com a porra da nave.
 
 Apontei pra cadeira.
 
@@ -122,11 +126,13 @@ Hardman pediu que mostrasse a parte da carga onde havia espaço. O piloto abriu 
 
 — Não vou botar ninguém dentro dessas caixas. Vão abrir tudo na chegada.
 
-— E atrás dessa estrutura? — perguntou Hardman.
+Hardman indicou o espaço escuro atrás da plataforma.
 
-Floyd aproximou a imagem.
+— Se esta parte estiver livre, não precisamos mexer nas caixas.
 
-— Tem espaço ali. Dá pra acessar pela cabine.
+Floyd aproximou a imagem e passou o dedo pela abertura lateral.
+
+— Por aqui dá pra chegar na cabine. Posso deixar livre.
 
 O’reilly pediu que o sujeito mostrasse os registros de identificação dos trabalhadores. Floyd tinha dois lugares disponíveis, e o barbudo conseguiu convencê-lo a incluir os nomes dele e de Hardman. Seel poderia ser apresentado junto aos equipamentos, mas o androide não gostou muito da ideia quando contamos o que pretendíamos fazer.
 
@@ -134,9 +140,9 @@ O’reilly pediu que o sujeito mostrasse os registros de identificação dos tra
 
 — É só no papel, cara — falei.
 
-Seel olhou pro piloto.
+Seel olhou para o painel que o piloto segurava.
 
-— Prefiro permanecer na embarcação até que encontre outra maneira de entrar.
+— Foi o que o funcionário de Luméria também tentou registrar, Jasmey. Prefiro permanecer na embarcação até que encontremos outra maneira de entrar.
 
 Floyd deu de ombros.
 
@@ -162,9 +168,9 @@ Ele apontou pra um pequeno estabelecimento perto da escada.
 
 — A mulher de lá faz uma coisa boa com umas folhas que planta aqui. Mas não come a parte de baixo, Jasmey. É amarga.
 
-— Já comeu, né?
+Buni empurrou a folha com o cabo do garfo.
 
-— Comi.
+— Eu comi essa parte e tive que cuspir. A mulher até me mostrou como corta.
 
 Fomos até o estabelecimento. Buni comprou dois recipientes e colocou um diante de mim. Tirei uma das folhas e mastiguei. Tinha um sabor um pouco estranho, mas era melhor que boa parte das merdas que havíamos comido na Fera.
 
@@ -174,17 +180,17 @@ Ele terminou de mastigar.
 
 — Eu sei. O Hardman perguntou se eu conseguia carregar uma caixa que ele tá fazendo.
 
-— E tu vai querer vir?
+— Se tu preferir ficar aqui com os pequenos, o Hardman arranja outro jeito de carregar a caixa.
 
 Buni ficou mexendo nas folhas.
 
-— A Madame disse que eu podia. Mas preciso voltar aqui depois, Jasmey.
+— Eu quero ajudar vocês. Já falei com a Madame. Mas depois a gente volta pra cá, né, Jasmey?
 
-— Eu também preciso voltar, cara.
+— É o que a gente pretende fazer, cara.
 
 — Eu quero ver meus filhos.
 
-— Sei disso, Buni.
+Deixei que terminasse de comer.
 
 O sujeito pegou outro pedaço de comida. Do outro lado da passagem, uma mulher tentava levantar um recipiente que havia colocado perto da porta. Buni terminou de comer e foi ajudá-la. Fiquei esperando até que voltasse.
 
@@ -200,17 +206,17 @@ O grandalhão pegou o filho com um braço. Lumo se levantou mais devagar, segura
 
 Ele me entregou a comida e estendeu o outro braço pro Lumo. Madame ajudou o pequeno a chegar no colo do pai.
 
-— Toma, Jasmey.
+— Segura pra mim, Jasmey.
 
-— Porra, agora eu tenho que comer tudo?
+— Porra, Buni, tu trouxe comida pra uma porrada de gente.
 
 Vivian estendeu a mão e pegou o recipiente. Sentou-se perto da Galáxia e ofereceu-lhe um pouco. A mulher aceitou e continuou mexendo num pequeno aparelho que havia levado consigo.
 
 Madame veio até a porta comigo.
 
-— Já arranjaram o transporte?
+— Pelo jeito o O’reilly ainda tá conversando com o piloto, né, querido?
 
-— O barbudo tá fazendo o sujeito baixar o preço.
+— Tá tentando fazer o sujeito baixar o preço.
 
 — Então vai demorar.
 
@@ -220,7 +226,7 @@ Ela sorriu.
 
 — Se tu precisar dele aqui, Madame, arranjo outro sujeito.
 
-— Eu e o Buni já conversamos. A June ofereceu um lugar perto das bancadas se precisarmos sair daqui. E a Galáxia vai ficar comigo.
+— Não precisa falar por ele, querido. A gente já conversou. A June ofereceu um lugar perto das bancadas se precisarmos sair daqui. E a Galáxia vai ficar comigo.
 
 Olhei pra mulher sentada junto à Vivian.
 
@@ -260,27 +266,31 @@ O disparo atingiu a placa. Ouvi o metal vibrar e vi a proteção se deslocar um 
 
 Hardman foi até a placa. Havia uma parte escurecida perto do centro e uma pequena deformação.
 
-— Mais um?
+Seel ergueu o antebraço outra vez. Hardman fez sinal para que o baixasse.
 
-— Aguarde. Preciso conferir a unidade.
+— Aguarde. Preciso conferir a unidade antes do próximo disparo.
 
 Seel abriu a proteção do braço. Hardman passou o aparelho que carregava sobre as conexões.
 
-— Está esquentando demais.
+— Está esquentando demais. Se disparar novamente sem esperar, pode comprometer as conexões.
 
-— Posso esperar entre os disparos.
+Seel abriu a mão e examinou os indicadores.
 
-— Espere o aviso aqui. — Hardman indicou o pequeno indicador junto à proteção.
+— Posso aguardar a redução da temperatura.
+
+Hardman apontou o pequeno indicador junto à proteção.
+
+— Enquanto estiver vermelho, não dispare.
 
 Buni apontou pra placa.
 
-— Isso aí dá pra furar uma porta?
+— Hardman, a gente pode levar isso pra abrir uma porta se ficar preso lá?
 
-— Depende da porta, Buni.
+O engenheiro examinou a deformação da placa.
 
-— E a gente vai precisar de uma dessas?
+— Dependeria da porta, Buni. Prefiro que não precisemos descobrir.
 
-O grandalhão mostrou o suporte da placa. Uma das alças tinha se soltado. Pedi que ajudasse Nox a retirá-lo do caminho enquanto Hardman guardava os registros do teste.
+O grandalhão apontou para a alça que se soltara do suporte. Pedi que ajudasse Nox a retirá-lo do caminho enquanto Hardman guardava os registros do teste.
 
 O’reilly apareceu trazendo o painel de Floyd.
 
@@ -318,9 +328,9 @@ Genrir apontou pra região do hangar.
 
 — A gente nem sabe se dá pra passar ali — falei.
 
-O caolho continuou olhando pro painel.
+Genrir acompanhou a linha da passagem com o dedo.
 
-— Hardman, verifica isso quando a gente chegar.
+— Hardman, se não der pra passar, preciso saber qual vai ser a outra saída.
 
 Tive vontade de mandar o sujeito à merda. Kord tirou o dedo do painel e ficou olhando pros dois.
 
@@ -336,15 +346,15 @@ Hardman tomou o traje da mão dele.
 
 — Eu consigo, Hardman.
 
-Genrir olhou pra minha cara.
+Genrir finalmente olhou pra minha cara.
 
-— Vou porque quero ir, Badrock. Se mandar a gente ficar numa merda de lugar quando tiver que sair, vou sair.
+— Eu vou porque quero ir, Badrock. Mas não vou ficar esperando tu decidir sair de uma merda de lugar depois que já devia ter mandado todo mundo embora.
 
 — Então sai, porra.
 
 Hardman colocou o traje sobre a bancada.
 
-— Jasmey, ele não está pedindo licença.
+— Jasmey, ele está falando da retirada do grupo. Preciso que o escute quando chegar a hora.
 
 Hardman começou a distribuir as peças. Genrir levou uma delas pro Kord. Fui conferir a minha.
 
@@ -380,15 +390,13 @@ Vivian abriu um sorriso. Hardman conseguiu arranjar uma proteção que servia ne
 
 Galáxia foi até a oficina quando Seel terminou de verificar a unidade do braço. O androide estava guardando os componentes que levaria na viagem. A mulher ficou perto da bancada.
 
-— Se quiser deixar a fotografia aqui, posso guardar.
+Galáxia olhou para o painel que ele acabara de guardar.
 
-— Tenho uma cópia no meu registro.
+— Se precisar deixar a fotografia aqui, eu guardo pra ti.
 
-— Ah.
+— Conservei uma cópia no meu registro. A original continua com você.
 
-Ela ajeitou a alça da bolsa.
-
-— Então tá bom.
+Ela assentiu e ajeitou a alça da bolsa.
 
 Seel abriu a cópia da fotografia no próprio painel e mostrou-lhe a imagem.
 
@@ -396,9 +404,9 @@ Seel abriu a cópia da fotografia no próprio painel e mostrou-lhe a imagem.
 
 Galáxia ergueu os olhos.
 
-— Tá.
+— Tem umas coisas tuas que ficaram lá, querido. Posso te mostrar quando voltar.
 
-O androide guardou o painel. Galáxia abriu os braços, esperou que ele se aproximasse e abraçou-o. Seel colocou uma das mãos sobre as costas dela.
+O androide guardou o painel. Galáxia ergueu os braços um pouco, mas esperou. Seel aproximou-se e permitiu que ela o abraçasse. Colocou uma das mãos sobre as costas dela.
 
 Deixei os dois conversando.
 
@@ -428,11 +436,11 @@ O homem não ouviu. O barbudo correu até ele e puxou-o pelo ombro. O recipiente
 
 Floyd desligou o movimento da plataforma pelo controle que o trabalhador tinha largado.
 
-— Tá bem, irmão? — perguntei.
+— PORRA, O’REILLY! Bateu em alguma coisa?
 
-O barbudo ajudou o homem a levantar.
+O barbudo ajudou o homem a levantar e olhou para as mãos dele.
 
-— Tô. Por pouco esse aí não perdia a mão.
+— Tô inteiro, irmão. Por pouco esse aí não perdeu a mão.
 
 O trabalhador abriu os dedos e examinou o próprio pulso. Agradeceu ao O’reilly e foi chamar o responsável pela carga.
 
@@ -440,11 +448,11 @@ Floyd nos apressou. Hardman e O’reilly entraram pela cabine com o piloto. O re
 
 A viagem levou algumas horas. Floyd chamou Hardman quando nos aproximamos de Silens. Consegui acompanhar parte da imagem externa por um painel que o piloto havia deixado no compartimento. Vi uma região cinzenta, cheia de pequenas crateras. A sombra das elevações era tão escura que mal conseguia distinguir o lugar onde terminava a superfície.
 
-— Puta que pariu, que lugar bonito — disse Kord.
+— Puta que pariu, olha a sombra dessas montanhas! — disse Kord.
 
-Genrir apontou pro painel.
+Genrir aproximou o rosto do painel.
 
-— Vê ali? Aquelas luzes perto dos hangares. Deve ter um acesso do outro lado da construção.
+— E aquelas luzes no canto? Deve ter um acesso do outro lado dos hangares. Guarda isso aí, careca.
 
 Kord abriu o Cronógrafo e começou a registrar as transmissões que conseguia captar. Uma delas correspondia à identificação da Viga Verde. Mostrou-a ao Seel, que confirmou o registro que Floyd havia enviado antes de pousar.
 
@@ -459,6 +467,8 @@ O indicador de pressão começou a subir. Esperamos até que a luz da escotilha 
 O’reilly saiu com Hardman. Esperei junto à porta interna. Seel examinou a projeção que o engenheiro encaminhara ao painel da Viga Verde. Havia uma região de serviço perto da carga, separada dos postos de controle por uma parede.
 
 — Vou precisar que esperem até que o trabalhador se afaste — disse Hardman pelo comunicador.
+
+Afastei a mão da escotilha.
 
 — Tô esperando, porra.
 
