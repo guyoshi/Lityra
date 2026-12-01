@@ -128,19 +128,37 @@ Tirei as duas chaves da jaqueta. Hardman pegou uma delas e mostrou-me a identifi
 
 — E esta permanecerá disponível para o procedimento de substituição.
 
-— Não vai ficar comigo, né?
+— Ótimo. Fica com ela.
 
-— Não seria prudente.
+O engenheiro ergueu a cabeça.
 
-A Samara aproximou-se. Tinha concordado em manter a segunda peça no núcleo, sob responsabilidade dos representantes dos postos, de modo que fosse necessário que outra pessoa estivesse presente quando precisassem utilizá-la. O Hardman ainda queria acertar as condições com os sujeitos que haviam sido escolhidos pra representar os trabalhadores.
+— Jasmey?
 
-Coloquei a chave na mão da mulher.
+— Quero que seja meu segundo em comando, Hardman.
 
-— Só não perde essa porra.
+O Kurt parou de mexer no painel. Samara aproximou-se da bancada, e o engenheiro olhou pra chave que segurava.
 
-Ela olhou pra peça.
+— A posse desta peça não me daria autoridade sobre a tripulação.
 
-— Pode deixar, Badrock.
+— Nem quero que dê, porra. Se eu começar a fazer as mesmas merdas que o Jelles fazia, quero que tenha como me tirar daqui.
+
+Samara mostrou-nos as condições de substituição que haviam acertado com os representantes dos postos. O procedimento exigiria a participação de mais de uma pessoa, mesmo que o Hardman estivesse com a chave. Os sujeitos que haviam sido escolhidos pelos trabalhadores ainda precisariam conferir as autorizações.
+
+— Posso cuidar disso com o conselho — disse ela. — E deixar o registro disponível para os responsáveis pelos postos.
+
+— Então tá bom, querida.
+
+O engenheiro colocou a peça na bancada.
+
+— Espero que esteja disposto a me ouvir quando discordarmos, Jasmey. Não pretendo aceitar o cargo apenas para guardar uma chave.
+
+— Ah, porra, cara. Nunca precisou de cargo pra discordar de mim.
+
+Kurt começou a rir. O Hardman também sorriu. Estendeu a mão e pegou a chave.
+
+— Nesse caso, aceito.
+
+Guardei a outra peça na jaqueta. Tinha passado uma porrada de tempo escondendo aquele negócio de todo mundo. Agora tinha um sujeito do meu lado em quem confiava o suficiente pra dividir o comando daquela nave.
 
 O engenheiro guardou os registros. Kurt me perguntou se ainda pretendia sair naquela volta.
 
