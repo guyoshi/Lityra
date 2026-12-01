@@ -200,7 +200,7 @@ O’reilly abriu o comunicador que um dos trabalhadores havia trazido. Uma voz c
 
 — Alekta?
 
-— Tenho uma nave no hall de saída. O cara que ia pilotar morreu quando a polícia acertou o convés. Se ainda estiverem inteiros, podem vir pra cá. Não vou esperar muito.
+— Tô com a Indomável no hall de saída. O cara que ia pilotar morreu quando a polícia acertou o convés. Se ainda estiverem inteiros, podem vir pra cá. Não vou esperar muito.
 
 Olhei pro Hardman. O engenheiro perguntou se a nave tinha condições de sair.
 

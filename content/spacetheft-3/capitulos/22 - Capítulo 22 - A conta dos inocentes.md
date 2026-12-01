@@ -244,11 +244,11 @@ Fiquei esperando a resposta. Kord conseguiu distinguir algumas transmissões que
 
 Ulysses pediu aos guardas que confirmassem o movimento dos homens e que Kord avisasse se percebesse transmissões semelhantes próximas dos depósitos.
 
-Descemos da plataforma. Encontrei Clucther ajudando um homem a carregar um recipiente que havia tombado sobre os pés de uma mulher. Fui até os dois. Consegui levantar uma das extremidades com a prótese, e Clucther puxou a mulher pra longe.
+Descemos da plataforma. Encontrei Clutcher ajudando um homem a carregar um recipiente que havia tombado sobre os pés de uma mulher. Fui até os dois. Consegui levantar uma das extremidades com a prótese, e Clutcher puxou a mulher pra longe.
 
 — Dá pra andar? — perguntou ele.
 
-Ela se apoiou no outro homem. Clucther ficou olhando enquanto os dois seguiam na direção que Stellar havia indicado.
+Ela se apoiou no outro homem. Clutcher ficou olhando enquanto os dois seguiam na direção que Stellar havia indicado.
 
 — Cadê a tua mulher? — perguntei.
 
@@ -438,23 +438,23 @@ Ulysses passou a mão pela testa. Disse que só tinha informado o pessoal que tr
 
 O engenheiro ficou quieto.
 
-Kord veio nos chamar. Clucther estava nos depósitos e queria conversar com Ulysses. O careca disse que o sujeito havia procurado Stellar antes, mas não conseguiu encontrá-la.
+Kord veio nos chamar. Clutcher estava nos depósitos e queria conversar com Ulysses. O careca disse que o sujeito havia procurado Stellar antes, mas não conseguiu encontrá-la.
 
 Fomos até lá.
 
-Clucther tava sentado perto da mulher que costumava acompanhá-lo. Ela segurava um pano sobre o lado esquerdo do rosto. Tinha uns cortes pequenos na testa. Vivian havia terminado de examiná-la e mostrou a Madame onde estavam os recipientes de água.
+Clutcher tava sentado perto da mulher que costumava acompanhá-lo. Ela segurava um pano sobre o lado esquerdo do rosto. Tinha uns cortes pequenos na testa. Vivian havia terminado de examiná-la e mostrou a Madame onde estavam os recipientes de água.
 
-Quando viu Ulysses, Clucther levantou-se.
+Quando viu Ulysses, Clutcher levantou-se.
 
 — Preciso te mostrar uma coisa.
 
 Ele pediu que saíssemos de perto dos outros. A mulher tentou acompanhá-lo, mas o sujeito disse que voltaria logo. Ela olhou pra cara dele e ficou sentada.
 
-Clucther abriu o próprio comunicador e mostrou a Ulysses uma mensagem. O homem começou a ler. Quando terminou, ergueu a cabeça devagar.
+Clutcher abriu o próprio comunicador e mostrou a Ulysses uma mensagem. O homem começou a ler. Quando terminou, ergueu a cabeça devagar.
 
 — Que porra é essa?
 
-Peguei o aparelho. Havia a identificação de uma encomenda de componentes e a confirmação de que o pedido seria liberado depois de verificarem uma informação. O remetente usava a identificação do posto de controle de carga de Luméria. Clucther abriu o registro anterior.
+Peguei o aparelho. Havia a identificação de uma encomenda de componentes e a confirmação de que o pedido seria liberado depois de verificarem uma informação. O remetente usava a identificação do posto de controle de carga de Luméria. Clutcher abriu o registro anterior.
 
 Tinha escrito o nome de Silver e o lugar onde havíamos levado a menina.
 
@@ -466,7 +466,7 @@ Tinha escrito o nome de Silver e o lugar onde havíamos levado a menina.
 
 — Ele trabalha com o pessoal do Império! Eu não sabia que iam vir desse jeito!
 
-Stellar pegou o aparelho da minha mão. Leu as mensagens. A mulher voltou ao registro que Clucther havia recebido.
+Stellar pegou o aparelho da minha mão. Leu as mensagens. A mulher voltou ao registro que Clutcher havia recebido.
 
 — Tu pediu uma peça em troca disso?
 
@@ -478,7 +478,7 @@ O sujeito olhou pra mulher que havia deixado junto aos outros.
 
 — Ele disse que mandaria alguém buscar. Que não precisava envolver mais ninguém.
 
-Ulysses agarrou Clucther pela roupa.
+Ulysses agarrou Clutcher pela roupa.
 
 — Tem gente morta lá embaixo, desgraçado!
 
@@ -486,7 +486,7 @@ Ulysses agarrou Clucther pela roupa.
 
 — TEM GENTE MORTA!
 
-Clucther tentou falar alguma coisa. Ulysses soltou-o com tanta força que o sujeito bateu contra a parede.
+Clutcher tentou falar alguma coisa. Ulysses soltou-o com tanta força que o sujeito bateu contra a parede.
 
 Tive vontade de enfiar a mão de metal na cara dele. Dei um passo na sua direção, e Seel, que havia vindo atrás do Kord, colocou-se entre nós.
 
@@ -496,11 +496,11 @@ Tive vontade de enfiar a mão de metal na cara dele. Dei um passo na sua direç�
 
 — Ele não está tentando fugir.
 
-Olhei pro Clucther. O sujeito continuava junto à parede, com uma das mãos no lugar onde Ulysses havia agarrado sua roupa.
+Olhei pro Clutcher. O sujeito continuava junto à parede, com uma das mãos no lugar onde Ulysses havia agarrado sua roupa.
 
 — Tu viu a garota aqui? — perguntei.
 
-Clucther assentiu.
+Clutcher assentiu.
 
 — Ela tava com as crianças.
 
@@ -508,11 +508,11 @@ Clucther assentiu.
 
 Ele baixou a cabeça.
 
-Stellar devolveu o aparelho a Ulysses. Pediu que guardasse as mensagens e que não deixasse Clucther sair enquanto conversassem com os outros responsáveis pela cidade.
+Stellar devolveu o aparelho a Ulysses. Pediu que guardasse as mensagens e que não deixasse Clutcher sair enquanto conversassem com os outros responsáveis pela cidade.
 
 — E a conexão? — perguntou ela.
 
-Clucther balançou a cabeça.
+Clutcher balançou a cabeça.
 
 — Não chegou.
 
@@ -522,7 +522,7 @@ Lembrei do que tinha perguntado ao Hardman quando encontramos Silver. Se a menin
 
 — Por que tu veio contar? — perguntou Stellar.
 
-Clucther levou uma mão ao rosto.
+Clutcher levou uma mão ao rosto.
 
 — Vi os caras atirando. Tentei falar com o sujeito do posto, mas não respondeu mais. Eu... eu precisava mostrar o que mandei. Talvez vocês conseguissem saber quem falou com ele.
 
@@ -530,9 +530,9 @@ Stellar olhou pro aparelho.
 
 — A gente vai conferir.
 
-Ulysses chamou dois moradores e pediu que acompanhassem Clucther até uma sala junto à oficina. Mandou que não o machucassem. Discutiriam o que fazer com ele quando tivessem conseguido retirar os feridos e reunir os responsáveis pelos alojamentos.
+Ulysses chamou dois moradores e pediu que acompanhassem Clutcher até uma sala junto à oficina. Mandou que não o machucassem. Discutiriam o que fazer com ele quando tivessem conseguido retirar os feridos e reunir os responsáveis pelos alojamentos.
 
-A mulher de Clucther se levantou quando viu os dois homens levando-o. Chamou pelo sujeito, que parou por um instante. Ela veio até nós e perguntou o que havia acontecido.
+A mulher de Clutcher se levantou quando viu os dois homens levando-o. Chamou pelo sujeito, que parou por um instante. Ela veio até nós e perguntou o que havia acontecido.
 
 Stellar foi conversar com ela.
 
@@ -580,7 +580,7 @@ Fui até ele.
 
 — Tá bom.
 
-— E precisamos decidir o que fazer com o Clucther.
+— E precisamos decidir o que fazer com o Clutcher.
 
 Assenti. O sujeito voltou pras oficinas.
 

@@ -106,7 +106,7 @@ Atlas deu uma risadinha.
 
 — Cê acha que eu transportava isso todo turno? Aquela cápsula custava mais que minha nave. Tem um carregamento de material de exploração saindo de Velas no próximo turno. Vi a relação quando ofereceram o serviço de transporte. Mas não fui eu quem pegou o trabalho.
 
-Atlas abriu outro registro comercial. Uma transportadora de pesquisa chamada Larex levaria o equipamento até uma colônia de extração.
+Atlas abriu outro registro comercial. Uma transportadora de pesquisa chamada Asa de Carga levaria o equipamento até uma colônia de extração.
 
 — Se quiserem comprar, procurem quem encomendou a cápsula. Não tenho nada a ver com essa carga.
 

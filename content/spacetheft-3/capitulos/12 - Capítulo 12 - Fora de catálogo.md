@@ -180,15 +180,15 @@ Buni pegou o recipiente e levou-o pra perto das plantas. Perguntou se queria que
 
 O sujeito olhou pra mim. Começou a rir.
 
-Encontrei Clucther perto da saída da oficina. Tava tentando convencer um comerciante a aceitar uma peça que havia recuperado de uma embarcação. A mulher que eu vira com ele segurava a mão esquerda junto ao corpo.
+Encontrei Clutcher perto da saída da oficina. Tava tentando convencer um comerciante a aceitar uma peça que havia recuperado de uma embarcação. A mulher que eu vira com ele segurava a mão esquerda junto ao corpo.
 
-— Preciso da conexão menor — disse Clucther.
+— Preciso da conexão menor — disse Clutcher.
 
 O comerciante abriu uma caixa e mostrou-lhe uma peça.
 
 — Essa?
 
-Clucther pegou-a, virou de lado e devolveu.
+Clutcher pegou-a, virou de lado e devolveu.
 
 — Não é essa, porra. Tem que ser a que encaixa aqui.
 
@@ -198,7 +198,7 @@ O comerciante balançou a cabeça.
 
 — Só se vier de Luméria.
 
-Clucther guardou sua peça. A mulher puxou-lhe o braço direito e os dois saíram.
+Clutcher guardou sua peça. A mulher puxou-lhe o braço direito e os dois saíram.
 
 O’reilly me encontrou perto de uma das escadas. Conseguira enviar uma mensagem à Fera por intermédio de um transporte de carga. Não tínhamos confirmação de que o Zekko havia recebido, mas o piloto do transporte prometera encaminhar uma resposta na viagem seguinte.
 

@@ -14,7 +14,7 @@ O engenheiro encaminhou a imagem ampliada. A almirante demorou um pouco pra resp
 
 — Estamos analisando essa informação. Preciso que mantenham o canal aberto.
 
-A nave da almirante passou por nós, acompanhada de duas unidades menores. Uma segunda patrulha surgiu a alguma distância do corredor. Aquelas embarcações eram maiores que a Princesa do Inverno, compridas, escuras e tão bem conservadas que dava até vergonha de botar a nossa nave do lado delas. No casco de uma havia uma sequência de linhas brancas que indicava a divisão de seus compartimentos.
+A nave da almirante, o Meridiano de Aço, passou por nós, acompanhada de duas unidades menores. Uma segunda patrulha surgiu a alguma distância do corredor. Aquelas embarcações eram maiores que a Princesa do Inverno, compridas, escuras e tão bem conservadas que dava até vergonha de botar a nossa nave do lado delas. No casco de uma havia uma sequência de linhas brancas que indicava a divisão de seus compartimentos.
 
 Desviei dos policiais. Hardman começou a procurar um lugar onde pudéssemos aguardar sem atrapalhar a operação.
 
@@ -234,7 +234,7 @@ Olhei pro Hardman.
 
 Sorri. O engenheiro agradeceu ao sujeito, que correu pra procurar o outro trabalhador.
 
-Atravessamos a passagem. Atrás de nós, mais uma subnave desceu sobre o convés. Não parecia com as embarcações da Fera. Tinha o casco de um transporte comercial pequeno, bastante escuro. Um dos piratas gritou pro piloto que aquela não era uma plataforma de desembarque.
+Atravessamos a passagem. Atrás de nós, mais uma subnave desceu sobre o convés. Não parecia com as embarcações da Fera. Tinha o casco de um transporte comercial pequeno, bastante escuro. O visor registrou a identificação Vetor Mudo. Um dos piratas gritou pro piloto que aquela não era uma plataforma de desembarque.
 
 Reconheci o formato do casco pela imagem que aparecera nos sensores quando aquele transporte saiu da dobra atrás da patrulha. A nave bateu contra a proteção da torre, e a escotilha se abriu antes que os homens chegassem perto.
 

@@ -6,7 +6,7 @@ O engenheiro aproximou a imagem no visor da Prosépina.
 
 Parecia um osso enorme, com um encaixe arredondado de cada lado. Havia duas embarcações menores presas a ela. Mais acima, vi outra estrutura parecida, ligada a um casco que devia ter pertencido a uma nave de guerra.
 
-O entreposto ficava no meio de um campo de destroços. Tinham aproveitado os pedaços maiores das embarcações para construir plataformas de embarque e alojamentos. Algumas partes ainda conservavam as cores das antigas frotas. Outras tinham sido pintadas de um amarelo tão forte que dava pra enxergar através da janela mesmo sem aumentar a imagem. A Supernova de Antares seguia à nossa frente.
+O entreposto ficava no meio de um campo de destroços. Tinham aproveitado os pedaços maiores das embarcações para construir plataformas de embarque e alojamentos. Algumas partes ainda conservavam as cores das antigas frotas. Outras tinham sido pintadas de um amarelo tão forte que dava pra enxergar através da janela mesmo sem aumentar a imagem. A Andrômeda seguia à nossa frente.
 
 — Será que aquele negócio todo tá à venda? — perguntou Genrir, praticamente debruçado sobre o assento.
 
@@ -246,7 +246,7 @@ Tivemos que aguardar a liberação dos registros de saída do entreposto. Hex ap
 
 — O homem que estava desmontando a nave me deu. Ia jogar fora.
 
-— Se tu trouxer pra Supernova tudo que os outros jogam fora, daqui a pouco vão cobrar da gente por recolher lixo.
+— Se tu trouxer pra Andrômeda tudo que os outros jogam fora, daqui a pouco vão cobrar da gente por recolher lixo.
 
 Tessel apertou a peça contra a bolsa.
 

@@ -624,7 +624,7 @@ Luna olhou para ela, curiosa e me respondeu:
 
 Luna se sentou no mato, e olhou para mim com aqueles olhos lindos. Então a acompanhei, também me sentando.
 
-— Sou de Zyrion, exterior do Braço Principal.
+— Sou de Zyr, exterior do Braço Principal.
 
 — Exterior do Braço Principal? Veio de longe, hein.
 

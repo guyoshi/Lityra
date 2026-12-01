@@ -1,4 +1,4 @@
-— Hex, tira a Prosépina daqui. A gente sai com a Supernova.
+— Hex, tira a Prosépina daqui. A gente sai com a Andrômeda.
 
 Nem terminei de falar e a mulher já tava abrindo os controles do acoplamento. Kurt atravessou a cabine e olhou pro radar. As duas naves tinham se aproximado bastante. Uma descia na direção da Prosépina, e a outra tava com o casco voltado pra nossa cabine.
 
@@ -6,7 +6,7 @@ Nem terminei de falar e a mulher já tava abrindo os controles do acoplamento. K
 
 A mulher já tinha aberto a imagem externa. Mostrou a passagem da Prosépina, que se encontrava praticamente debaixo de uma das naves. Ainda precisávamos recolher o suporte da cápsula.
 
-— Joga a porra da cápsula na água, Kurt! Se o motor da Supernova responder...
+— Joga a porra da cápsula na água, Kurt! Se o motor da Andrômeda responder...
 
 — Não vamos fugir — disse Luna.
 
@@ -24,9 +24,9 @@ Ela olhou pra ele.
 
 — Mandei a posição antes de descermos. Eles iam esperar a gente voltar.
 
-Kurt abriu o registro de comunicações da Supernova. Luna tentou tocar no braço dele, mas o sujeito afastou a mão dela. Procurou a transmissão entre as últimas mensagens e ficou olhando pro horário que aparecia junto ao registro.
+Kurt abriu o registro de comunicações da Andrômeda. Luna tentou tocar no braço dele, mas o sujeito afastou a mão dela. Procurou a transmissão entre as últimas mensagens e ficou olhando pro horário que aparecia junto ao registro.
 
-Olhei novamente pras duas naves. Tinham se posicionado de maneira que, se tentássemos subir, ficaríamos expostos aos canhões de ambas. Porra, conheciam até as condições em que encontrariam a Supernova. A cápsula ainda ocupava o suporte inferior, a Prosépina tava acoplada e metade do pessoal mal conseguia ficar de pé.
+Olhei novamente pras duas naves. Tinham se posicionado de maneira que, se tentássemos subir, ficaríamos expostos aos canhões de ambas. Porra, conheciam até as condições em que encontrariam a Andrômeda. A cápsula ainda ocupava o suporte inferior, a Prosépina tava acoplada e metade do pessoal mal conseguia ficar de pé.
 
 Hardman entrou na cabine acompanhado de Grall e Tessel. Trazia a bolsa de ferramentas que havia usado no mergulho e tinha uma mancha escura na calça, onde o meu traje havia encostado. Kurt ergueu a cabeça assim que o viu.
 
@@ -58,7 +58,7 @@ Kurt virou o painel na direção de Luna.
 
 — Foi enquanto a gente tava conferindo os trajes? O Lias tava do meu lado, Luna!
 
-— Kurt, ninguém precisa se meter. Eles vão deixar a Supernova partir.
+— Kurt, ninguém precisa se meter. Eles vão deixar a Andrômeda partir.
 
 — Não vou deixar levarem ele, Luna.
 
@@ -246,7 +246,7 @@ A nave em que nos levaram tinha uma cabine estreita e vários compartimentos int
 
 O sujeito mandou que nos soltassem dentro da cela. A grade fechou, e Razor voltou pra cabine.
 
-Hardman ficou em pé durante bastante tempo. Tinha os olhos voltados pro chão. Tentei imaginar o que devia estar pensando. Na Supernova, antes de a gente descer, o Kurt tinha pedido que o sujeito não se arriscasse só pra concluir o trabalho. Tinha passado a porra da viagem toda preocupado com ele.
+Hardman ficou em pé durante bastante tempo. Tinha os olhos voltados pro chão. Tentei imaginar o que devia estar pensando. Na Andrômeda, antes de a gente descer, o Kurt tinha pedido que o sujeito não se arriscasse só pra concluir o trabalho. Tinha passado a porra da viagem toda preocupado com ele.
 
 Sentei no banco da cela.
 
@@ -348,7 +348,7 @@ Hardman segurou a grade.
 
 — Jasmey, é o cronógrafo que demos ao O’reilly! Veja as posições.
 
-O piloto exibiu os dados que acompanhavam a mensagem. Havia posições registradas em momentos diferentes e uma indicação de rumo. Razor chamou o responsável pela outra embarcação.
+O piloto exibiu os dados que acompanhavam a mensagem. No canto do painel aparecia o nome Estilhaço. Havia posições registradas em momentos diferentes e uma indicação de rumo. Razor chamou o responsável pela outra embarcação.
 
 — Verifique os avisos da Sombra. Se esse negócio chegou a nós, chegou a mais gente.
 

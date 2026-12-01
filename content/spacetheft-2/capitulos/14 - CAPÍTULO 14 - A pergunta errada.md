@@ -4,7 +4,7 @@ Olhei pros recipientes na plataforma. Tinha contado vinte e dois. Já ia falar q
 
 O homem parou diante de nós e baixou a plataforma do veículo. Buni e Grall foram ajudá-lo a retirar o último recipiente. Kurt conferiu o número junto à identificação da carga.
 
-Tínhamos abastecido as duas naves, mas faltava transferir as reservas para a Supernova de Antares. Uma das máquinas de transporte de Lylac tinha quebrado e o pessoal do porto tava trazendo os recipientes um de cada vez.
+Tínhamos abastecido as duas naves, mas faltava transferir as reservas para a Andrômeda. Uma das máquinas de transporte de Lylac tinha quebrado e o pessoal do porto tava trazendo os recipientes um de cada vez.
 
 — Aposta quanto que esse não é o último, Badrock? — perguntou Genrir.
 
@@ -64,7 +64,7 @@ Ela apontou pra identificação de uma embarcação que havia pousado pouco ante
 
 — Eu sei. O piloto também não desembarcou. Só pediu autorização pra permanecer na plataforma.
 
-A identificação não me dizia porra nenhuma. Era uma subnave comercial, de um sistema cujo nome eu nunca tinha ouvido.
+A identificação não me dizia porra nenhuma. Vetor Mudo, subnave comercial de um sistema cujo nome eu nunca tinha ouvido.
 
 — Vai ver tá esperando alguém.
 
@@ -262,7 +262,7 @@ O androide avançou entre as caixas. Atirei com a mão esquerda. O desgraçado s
 
 Perdi o sujeito de vista por um instante. Uma caixa veio voando na nossa direção antes que conseguisse descobrir onde ele tava.
 
-Hardman se jogou no chão. Amanda desviou, e a caixa atingiu a parede do depósito. O sujeito apareceu do outro lado da passagem. Ouvi Luna gritar meu nome. Ela vinha correndo pela plataforma acompanhada de Grall. Hex apareceu na entrada da Supernova de Antares, mais distante, fazendo sinal pra que voltassem.
+Hardman se jogou no chão. Amanda desviou, e a caixa atingiu a parede do depósito. O sujeito apareceu do outro lado da passagem. Ouvi Luna gritar meu nome. Ela vinha correndo pela plataforma acompanhada de Grall. Hex apareceu na entrada da Andrômeda, mais distante, fazendo sinal pra que voltassem.
 
 — VAI PRA NAVE! — gritei.
 
@@ -334,7 +334,7 @@ Tive vontade de mandar que arrebentasse aquela merda de porta, mas nem conseguia
 
 Luna apareceu com Kord e Grall. O grandalhão tava apoiado no ombro do careca, respirando com dificuldade.
 
-— O Kurt tá ligando a Supernova — disse ela. — O’reilly, leva o pessoal pra Prosépina.
+— O Kurt tá ligando a Andrômeda — disse ela. — O’reilly, leva o pessoal pra Prosépina.
 
 Kord olhou pra porta.
 
@@ -370,7 +370,7 @@ O’reilly já tinha soltado a Prosépina dos suportes. Entrei na cabine e me jo
 
 — Mostra onde tá aquele desgraçado, Hardman!
 
-O engenheiro indicou a assinatura no painel. Acabava de deixar a área de cobertura do porto. Puxei a Prosépina pra cima. A Supernova de Antares saiu logo atrás. Kurt transmitiu a posição que Hex havia conseguido registrar.
+O engenheiro indicou a assinatura no painel. Acabava de deixar a área de cobertura do porto. Puxei a Prosépina pra cima. A Andrômeda saiu logo atrás. Kurt transmitiu a posição que Hex havia conseguido registrar.
 
 A subnave seguia pra fora da atmosfera. Aumentei a velocidade.
 
@@ -432,7 +432,7 @@ Hex conseguiu uma cópia da autorização utilizada pela subnave, mas a identifi
 
 Tessel examinou os dados da última trajetória. Encontrou três sistemas que poderiam servir de primeira parada, mas não havia como saber se o sujeito seguiria por algum deles.
 
-Luna acoplou a Supernova de Antares à Prosépina. Kurt veio pra nossa cabine com o painel de navegação. Grall sentou-se perto da entrada. Tinha uma dor no peito, mas conseguia respirar melhor. Vivian examinou-o com a ajuda de Hardman. Não encontrou sinais de ferimento grave. O engenheiro recomendou que permanecesse sentado. Genrir tava andando de um lado pro outro.
+Luna acoplou a Andrômeda à Prosépina. Kurt veio pra nossa cabine com o painel de navegação. Grall sentou-se perto da entrada. Tinha uma dor no peito, mas conseguia respirar melhor. Vivian examinou-o com a ajuda de Hardman. Não encontrou sinais de ferimento grave. O engenheiro recomendou que permanecesse sentado. Genrir tava andando de um lado pro outro.
 
 — Badrock, que porra de chave é essa que o Hardman tá falando? Tem outra chave da Lebargan?
 

@@ -200,7 +200,7 @@ Ela sorriu.
 
 A mulher da frente ergueu outra vez a placa. O leiloeiro anunciou um valor mais alto.
 
-— Não te ensinaram a ter vergonha em Zyrion? — perguntei.
+— Não te ensinaram a ter vergonha em Zyr? — perguntei.
 
 — Ensinaram a cobrar.
 

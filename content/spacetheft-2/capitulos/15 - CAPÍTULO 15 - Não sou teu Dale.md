@@ -18,7 +18,7 @@ Ele começou a trabalhar. Kurt estava sentado do outro lado da mesa, com dois pa
 
 Era a terceira vez que perguntava alguma coisa ao sujeito desde que o engenheiro começou a mexer no meu braço.
 
-Olhei pro visor. Do lado de fora, a Supernova de Antares continuava acoplada à Prosépina. Luna tinha voltado pra sua nave pra acertar a rota com Tessel. Hardman ergueu a cabeça.
+Olhei pro visor. Do lado de fora, a Andrômeda continuava acoplada à Prosépina. Luna tinha voltado pra sua nave pra acertar a rota com Tessel. Hardman ergueu a cabeça.
 
 — Jasmey, fique quieto um pouco. Está mexendo o braço.
 
@@ -128,7 +128,7 @@ Vivian tocou no braço dele. Kord olhou pra ela, deixou o copo sobre a mesa e sa
 
 A primeira coisa que vimos quando chegamos ao sistema de Doldon foi uma instalação de comunicação. Ficava perto de uma lua acinzentada, cercada por pequenas plataformas onde as embarcações comerciais podiam aguardar a transmissão de dados.
 
-O’reilly solicitou a recuperação das mensagens que havíamos perdido durante as viagens. Hex fez o mesmo da Supernova.
+O’reilly solicitou a recuperação das mensagens que havíamos perdido durante as viagens. Hex fez o mesmo da Andrômeda.
 
 Tinha uma porrada de coisa que não interessava a ninguém. Avisos de abastecimento, alterações nas rotas comerciais, uma resposta do pessoal da oficina de Nacar sobre um dos instrumentos que Hardman havia comprado. Então O’reilly parou de mexer no painel.
 
@@ -458,7 +458,7 @@ Guardei a pistola no cinturão.
 
 Kurt apareceu na entrada, com uma pequena bolsa de equipamentos. Entregou-a ao engenheiro.
 
-— O receptor da Supernova tá configurado. Se quiser testar, a Hex pode confirmar do outro lado.
+— O receptor da Andrômeda tá configurado. Se quiser testar, a Hex pode confirmar do outro lado.
 
 Hardman assentiu. Retirou de uma gaveta o cronógrafo que Sargas havia nos dado. Abriu a tampa e ajustou um dos anéis.
 
@@ -544,7 +544,7 @@ Kurt olhou pra cabine.
 
 Kurt ficou olhando pra cabine vazia. Hardman confirmou com a cabeça quando o sujeito perguntou se todos tinham ido. Kurt olhou pro engenheiro.
 
-— Então vem pra Supernova. Tem espaço pra trabalhar na cápsula.
+— Então vem pra Andrômeda. Tem espaço pra trabalhar na cápsula.
 
 Hardman recolheu os painéis.
 

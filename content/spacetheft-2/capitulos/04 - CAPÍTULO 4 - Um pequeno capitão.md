@@ -372,7 +372,7 @@ Não gostei do jeito que ele falou aquilo. A transmissão foi encerrada. Deixei 
 
 Olhei. Uma das embarcações que circulavam perto do farol comercial havia alterado sua rota. Era comprida, com uma estrutura azul junto à parte inferior e uma insígnia luminosa sobre o casco. O receptor de comunicações emitiu um aviso.
 
-— Embarcação em trânsito, aqui é a Sombra Cósmica. Reduza seu impulso e transmita a identificação de registro.
+— Embarcação em trânsito, aqui é a Sentinela do Espectro, da Sombra Cósmica. Reduza seu impulso e transmita a identificação de registro.
 
 Olhei pra Amanda. Ela abriu o painel de identificação da Princesa. O código comercial do Mestre estava registrado, mas a verificação de trânsito não reconhecia a autorização daquele setor. A Prosépina, por sua vez, não carregava uma identificação civil aceita pela rede da rota. Hardman se inclinou.
 

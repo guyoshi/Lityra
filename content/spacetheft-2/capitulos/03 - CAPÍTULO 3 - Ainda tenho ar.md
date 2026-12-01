@@ -382,7 +382,7 @@ Fechamos o traje do sobrevivente e conectamos a unidade adicional. Genrir passou
 
 O homem segurou o cronógrafo contra o próprio peito.
 
-— Sargas — disse ele.
+— Sargas — disse ele. — Sou da Estrela Peregrina.
 
 — O quê?
 

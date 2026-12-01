@@ -544,7 +544,7 @@ O careca olhou para ele e entendeu. Aproveitou que o guarda deixara o velho esco
 
 O guarda puxou a jaqueta da caixa e a jogou na direção dele. Kord vestiu-a sem colocar a mão no bolso.
 
-A nave de transporte não tinha janelas. Os homens os dividiram em dois compartimentos, separando algumas pessoas que haviam sido compradas por contratantes diferentes. O’reilly pediu que os cinco permanecessem juntos, alegando que Genrir precisava de ajuda para se mover.
+O nome Véspera Cinzenta estava impresso sobre a escotilha da nave de transporte. Não tinha janelas. Os homens os dividiram em dois compartimentos, separando algumas pessoas que haviam sido compradas por contratantes diferentes. O’reilly pediu que os cinco permanecessem juntos, alegando que Genrir precisava de ajuda para se mover.
 
 O guarda olhou para a roupa rasgada e manchada de sangue na cintura de Genrir.
 

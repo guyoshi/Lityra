@@ -160,7 +160,7 @@ Jasmey teve vontade de mencionar que o Sr. Peron é que havia encontrado a falha
 
 Jelles abriu uma projeção. Nela aparecia uma embarcação de transporte com a parte dianteira amassada e uma extensa abertura no casco.
 
-— Encontramos a Limiar na extremidade de um campo de destroços. Os registros recebidos indicam que sua propulsão está inoperante. Há três recipientes de carga na seção central. O manifesto está incompleto, mas a identificação dos recipientes foi confirmada. Sua tarefa consiste em recuperá-los intactos.
+— Encontramos a Limiar Estelar na extremidade de um campo de destroços. Os registros recebidos indicam que sua propulsão está inoperante. Há três recipientes de carga na seção central. O manifesto está incompleto, mas a identificação dos recipientes foi confirmada. Sua tarefa consiste em recuperá-los intactos.
 
 A identificação 731 aparecia no canto da imagem. Jasmey tentou ampliar a fotografia de um dos volumes com o próprio bracelete, mas o conteúdo não constava no registro que lhes havia sido disponibilizado.
 
@@ -210,13 +210,13 @@ A Desforra deixou a Lebargan pouco depois. Jasmey aproveitou a distância até o
 
 Peron mandou que mantivesse a trajetória. A Lebargan permanecia atrás deles, fora da região mais densa dos destroços. À frente, placas de revestimento e partes de embarcações apareciam no radar. A maioria seguia na mesma direção, mas havia fragmentos menores que atravessavam suas trajetórias em velocidades diferentes.
 
-Eric localizou a Limiar. O transporte girava lentamente. Uma das extremidades do casco havia perdido quase toda a cobertura, deixando parte dos compartimentos internos expostos ao espaço. Jasmey aproximou a Desforra pelo lado menos danificado, ajustando o movimento ao do transporte. A cada rotação, a entrada disponível desaparecia por trás de uma seção de casco deformado.
+Eric localizou a Limiar Estelar. O transporte girava lentamente. Uma das extremidades do casco havia perdido quase toda a cobertura, deixando parte dos compartimentos internos expostos ao espaço. Jasmey aproximou a Desforra pelo lado menos danificado, ajustando o movimento ao do transporte. A cada rotação, a entrada disponível desaparecia por trás de uma seção de casco deformado.
 
 — Aí, Eric. Quer fazer a parte chata?
 
 — Quero que mantenha a posição. Vou abrir o corredor de acoplamento.
 
-Eric assumiu os controles auxiliares. Jasmey conservou a velocidade angular enquanto o amigo estendia a estrutura telescópica da Desforra. As travas se encaixaram no anel de acesso da Limiar. O equipamento compensou a pequena diferença de movimento entre as embarcações e os indicadores de vedação passaram para o verde.
+Eric assumiu os controles auxiliares. Jasmey conservou a velocidade angular enquanto o amigo estendia a estrutura telescópica da Desforra. As travas se encaixaram no anel de acesso da Limiar Estelar. O equipamento compensou a pequena diferença de movimento entre as embarcações e os indicadores de vedação passaram para o verde.
 
 — Pronto — disse Eric. — Pode parar de respirar no meu pescoço.
 
@@ -224,7 +224,7 @@ Jasmey soltou os comandos de manobra quando o piloto automático confirmou que c
 
 Do outro lado da escotilha, o Major já estava impaciente. O Magistrate aguardou a equalização da pressão antes de abrir o acesso ao transporte.
 
-Os primeiros compartimentos da Limiar conservavam iluminação de emergência e alguma atmosfera. Havia recipientes vazios flutuando perto do teto, embora a gravidade artificial ainda funcionasse junto ao piso. Um deles desceu quando Amanda atravessou a passagem. Ela o afastou com a mão e consultou a planta que recebiam pelos braceletes.
+Os primeiros compartimentos da Limiar Estelar conservavam iluminação de emergência e alguma atmosfera. Havia recipientes vazios flutuando perto do teto, embora a gravidade artificial ainda funcionasse junto ao piso. Um deles desceu quando Amanda atravessou a passagem. Ela o afastou com a mão e consultou a planta que recebiam pelos braceletes.
 
 — A seção de carga fica depois daquela porta.
 
@@ -252,7 +252,7 @@ A plataforma chegou à passagem deformada. O Magistrate segurou uma das placas a
 
 No bracelete de Jasmey surgiu um aviso de proximidade. Eric falou antes que ele conseguisse abrir a imagem.
 
-— Temos fragmentos vindo pelo outro lado da Limiar. Vou ter que corrigir a posição das duas naves antes que cheguem aqui.
+— Temos fragmentos vindo pelo outro lado da Limiar Estelar. Vou ter que corrigir a posição das duas naves antes que cheguem aqui.
 
 Peron interrompeu a tração.
 
@@ -300,7 +300,7 @@ O velho acompanhou a indicação de Jasmey e mandou Amanda soltar o cabo da plat
 
 — Eric, quanto nos resta?
 
-— Trinta ectons, senhor. Talvez menos. Tem uma peça da Limiar raspando no corredor. Não consigo fechar a escotilha com vocês aí.
+— Trinta ectons, senhor. Talvez menos. Tem uma peça da Limiar Estelar raspando no corredor. Não consigo fechar a escotilha com vocês aí.
 
 — Prepare os suportes de carga — ordenou Peron.
 
@@ -338,13 +338,13 @@ O Major puxou Vek para dentro da Desforra e o acomodou junto à parede do compar
 
 — Deixa essa porra pra lá! — berrou Eric.
 
-Jasmey conseguiu passar uma cinta pelo suporte lateral e prendê-la ao piso. Assim que Peron e o Magistrate atravessaram a escotilha, Eric recolheu a estrutura de acoplamento. A parte danificada do corredor não respondeu ao comando. O piloto isolou o acesso e interrompeu o recolhimento, liberando a junção que ainda os mantinha ligados à Limiar.
+Jasmey conseguiu passar uma cinta pelo suporte lateral e prendê-la ao piso. Assim que Peron e o Magistrate atravessaram a escotilha, Eric recolheu a estrutura de acoplamento. A parte danificada do corredor não respondeu ao comando. O piloto isolou o acesso e interrompeu o recolhimento, liberando a junção que ainda os mantinha ligados à Limiar Estelar.
 
 O impulso dos propulsores fez a Desforra recuar. A carga se deslocou dentro das cintas. Jasmey teve de se agarrar ao suporte da parede para não cair sobre Vek. Uma pancada atravessou o casco quando um fragmento atingiu a cobertura externa. Depois veio o aviso de avaria no propulsor direito.
 
 — Filho da puta — resmungou Eric.
 
-Jasmey foi até a cabine assim que a embarcação estabilizou. Pelo visor, viu a Limiar se afastar, girando devagar. Parte do corredor telescópico continuava presa ao transporte. Eric havia conseguido corrigir a trajetória usando o propulsor esquerdo e as unidades auxiliares.
+Jasmey foi até a cabine assim que a embarcação estabilizou. Pelo visor, viu a Limiar Estelar se afastar, girando devagar. Parte do corredor telescópico continuava presa ao transporte. Eric havia conseguido corrigir a trajetória usando o propulsor esquerdo e as unidades auxiliares.
 
 — Dá pra voltar? — perguntou Jasmey.
 
@@ -426,7 +426,7 @@ Nastácia examinou Jasmey por alguns instantes.
 
 — E se ele não tivesse conseguido trazê-la de volta?
 
-Jasmey demorou um pouco a responder. Tinha visto a imagem da Limiar se afastando pelo visor e sabia o quanto estiveram perto de perder as duas naves.
+Jasmey demorou um pouco a responder. Tinha visto a imagem da Limiar Estelar se afastando pelo visor e sabia o quanto estiveram perto de perder as duas naves.
 
 — O Eric é bom, capitã.
 

@@ -30,7 +30,7 @@ O’reilly examinou as roupas que pendiam de uns ganchos junto à porta.
 
 Os dois saíram. Hardman levou o Astrolábio consigo. Genrir ficou perto da porta, e Kord puxou o Cronógrafo da jaqueta. Apontou pra uma das indicações na projeção.
 
-— A Viga ainda tá lá.
+— A Viga Verde ainda tá lá.
 
 — Ainda bem, porra.
 
@@ -252,7 +252,7 @@ Kord apontou pro corredor.
 
 A passagem terminava numa sala onde havia equipamentos ligados a uma estrutura que atravessava o teto. Hardman abriu o Astrolábio. A porta mais próxima dava pra um corredor que se estendia até a região externa dos hangares.
 
-O’reilly tentou falar com Floyd. O piloto respondeu que haviam ordenado a suspensão das partidas. Tava aguardando um funcionário que deveria examinar a carga da Viga.
+O’reilly tentou falar com Floyd. O piloto respondeu que haviam ordenado a suspensão das partidas. Tava aguardando um funcionário que deveria examinar a carga da Viga Verde.
 
 — Não espera pela gente, Floyd — disse o barbudo. — Sai daí quando deixarem.
 
@@ -266,7 +266,7 @@ Hardman apontou pra uma das aberturas.
 
 — E a Costurada?
 
-Kord abriu o Cronógrafo. O sinal da Viga continuava aparecendo do outro lado da instalação. Não havia nenhum registro da nossa subnave.
+Kord abriu o Cronógrafo. O sinal da Viga Verde continuava aparecendo do outro lado da instalação. Não havia nenhum registro da nossa subnave.
 
 O’reilly consultou o horário combinado.
 
@@ -414,7 +414,7 @@ O indicador de pressão ficou verde. Hardman abriu a porta interna, e passamos p
 
 Havia uma deformação no antebraço do androide. Hardman pediu que não utilizasse o armamento até conseguir examinar aquela merda.
 
-O’reilly chamou Floyd novamente. A resposta demorou. O piloto da Viga disse que continuava no hangar, mas tinham terminado de conferir a carga e mandado que aguardasse a liberação da partida.
+O’reilly chamou Floyd novamente. A resposta demorou. O piloto da Viga Verde disse que continuava no hangar, mas tinham terminado de conferir a carga e mandado que aguardasse a liberação da partida.
 
 — A gente saiu, irmão. Não precisa mais esperar.
 

@@ -32,7 +32,7 @@ Amanda veio do alojamento e colocou uma jarra de água sobre a mesa.
 
 — E a transportadora que o Atlas mencionou?
 
-Luna abriu a relação de equipamentos. A Larex levava uma cápsula abissal, suprimentos pra uma colônia de extração e alguns recipientes de instrumentos científicos. O carregamento passaria por um entreposto de transbordo antes de seguir viagem. Hardman examinou a imagem da cápsula.
+Luna abriu a relação de equipamentos. A Asa de Carga levava uma cápsula abissal, suprimentos pra uma colônia de extração e alguns recipientes de instrumentos científicos. O carregamento passaria por um entreposto de transbordo antes de seguir viagem. Hardman examinou a imagem da cápsula.
 
 — Esta serve.
 
@@ -70,7 +70,7 @@ Luna teve que afastar a jarra de água pra não derrubá-la de tanto rir.
 
 Hex abriu a bolsa e retirou o recipiente de selos que adquirira no leilão.
 
-Ela abriu os registros de transporte da Larex. As inspeções comerciais aconteciam na chegada ao entreposto e antes da partida. Ela colocou um dos selos sobre o painel.
+Ela abriu os registros de transporte da Asa de Carga. As inspeções comerciais aconteciam na chegada ao entreposto e antes da partida. Ela colocou um dos selos sobre o painel.
 
 — Posso arranjar uma identidade de inspeção que o leitor deles aceite. O problema é quando alguém resolver confirmar com a autoridade de verdade.
 
@@ -80,7 +80,7 @@ Amanda puxou o mapa pra perto.
 
 O’reilly apontou pro mapa.
 
-— A gente não precisa esperar que a Larex chegue ao entreposto, irmã. Se a consulta ainda tiver que passar por um relé, talvez ganhemos tempo.
+— A gente não precisa esperar que a Asa de Carga chegue ao entreposto, irmã. Se a consulta ainda tiver que passar por um relé, talvez ganhemos tempo.
 
 Hardman examinou o mapa.
 
@@ -106,7 +106,7 @@ Genrir abriu a boca pra falar alguma coisa. Antes que tivesse a oportunidade de 
 
 — Você fica no assento do piloto, querido. Deixa alguém que não esteja estampado nas paredes fazer a inspeção.
 
-A nave de Luna se chamava Supernova de Antares.
+A nave de Luna se chamava Andrômeda.
 
 Era um cargueiro de dimensões bastante modestas, embora fosse maior que a Prosépina. Tinha um casco central comprido, de cor cinza, e duas estruturas laterais que serviam de suporte a compartimentos de carga. A frente era pintada de branco. Perto da cabine, alguém tinha pintado uma estrela avermelhada se desfazendo numa explosão de riscos brancos e violetas.
 
@@ -144,9 +144,9 @@ Amanda empurrou uma caixa na direção de Genrir.
 
 — Vai trabalhar.
 
-Deixamos Velas em duas naves. A Supernova de Antares faria a inspeção. A Prosépina aguardaria fora do corredor de trânsito, com Kurt no comando e Tessel acompanhando os sensores. Kord não tinha gostado muito da ideia de Vivian entrar antes dele na Larex, mas a ruiva fez questão de acompanhar Hardman na inspeção. Ela conhecia as ferramentas e já tinha separado o que usariam na cápsula. Amanda distribuiu os comunicadores.
+Deixamos Velas em duas naves. A Andrômeda faria a inspeção. A Prosépina aguardaria fora do corredor de trânsito, com Kurt no comando e Tessel acompanhando os sensores. Kord não tinha gostado muito da ideia de Vivian entrar antes dele na Asa de Carga, mas a ruiva fez questão de acompanhar Hardman na inspeção. Ela conhecia as ferramentas e já tinha separado o que usariam na cápsula. Amanda distribuiu os comunicadores.
 
-— Só revidem se precisarem. Quero todo mundo de volta inteiro, e não quero morto nenhum na Larex.
+— Só revidem se precisarem. Quero todo mundo de volta inteiro, e não quero morto nenhum na Asa de Carga.
 
 Genrir pegou o comunicador e prendeu-o na gola.
 
@@ -198,7 +198,7 @@ Saímos da dobra a uma distância segura da rota de espera. A Prosépina aparece
 
 As luzes dos veículos de sinalização do corredor comercial formavam uma linha irregular adiante. Uma embarcação de passageiros seguia na direção oposta. Mais distante, havia uma nave enorme com os compartimentos de carga agrupados em torno de uma estrutura central.
 
-— É a Larex — disse Hex.
+— É a Asa de Carga — disse Hex.
 
 Aproximei-me. A bandeira do transporte apareceu acima do casco. Era a imagem de três círculos verdes. A nossa projeção mudou pouco antes de entrarmos em seu campo de comunicação. Luna ocupou o assento ao meu lado.
 
@@ -240,7 +240,7 @@ Hex olhou pra nós.
 
 — Já encaminhou — disse Hex, sem tirar os olhos do painel.
 
-O’reilly pediu que ninguém voltasse a chamar a mulher. Fiquei olhando pra Larex. Tinha feito abordagens em que a gente precisava esperar a tripulação de uma nave inteira dormir. Por incrível que pareça, achava mais fácil do que esperar uma resposta de um funcionário de porto.
+O’reilly pediu que ninguém voltasse a chamar a mulher. Fiquei olhando pra Asa de Carga. Tinha feito abordagens em que a gente precisava esperar a tripulação de uma nave inteira dormir. Por incrível que pareça, achava mais fácil do que esperar uma resposta de um funcionário de porto.
 
 A mulher retornou.
 
@@ -356,7 +356,7 @@ Luna ligou o comunicador.
 
 — Assim que terminarmos.
 
-A comunicação foi interrompida. O alarme da Larex começou a tocar.
+A comunicação foi interrompida. O alarme da Asa de Carga começou a tocar.
 
 — Merda — falei.
 
@@ -458,7 +458,7 @@ Hardman conseguiu ligar a plataforma de carga. A cápsula se ergueu alguns cent�
 
 Luna me chamou pelo comunicador.
 
-— Jasmey, a Larex tá pedindo ajuda. Kurt recebeu a transmissão.
+— Jasmey, a Asa de Carga tá pedindo ajuda. Kurt recebeu a transmissão.
 
 — Quanto tempo?
 
@@ -508,7 +508,7 @@ Grall e Kord puxaram o suporte com toda a força. Genrir tentou ajudar e quase p
 
 A peça soltou. Buni empurrou a plataforma e a cápsula finalmente atravessou a abertura.
 
-De volta à Supernova de Antares, Hardman e Vivian começaram a fixar a cápsula nos pontos de carga. Hex levou o painel de inspeção à cabine. Grall ajudou Kord a recolher a conexão externa. Genrir veio atrás dos outros e começou a contar o pessoal. Amanda o interrompeu quando viu O’reilly chegando com Iven, que tava com um corte na testa.
+De volta à Andrômeda, Hardman e Vivian começaram a fixar a cápsula nos pontos de carga. Hex levou o painel de inspeção à cabine. Grall ajudou Kord a recolher a conexão externa. Genrir veio atrás dos outros e começou a contar o pessoal. Amanda o interrompeu quando viu O’reilly chegando com Iven, que tava com um corte na testa.
 
 — Espera, meu amigo. A Vivian pode cuidar desse corte.
 
@@ -524,11 +524,11 @@ Iven olhou pra ele.
 
 — Vou verificar. Agora vai com teus amigos, por favor.
 
-Amanda esperou que ele voltasse à Larex antes de fechar a entrada.
+Amanda esperou que ele voltasse à Asa de Carga antes de fechar a entrada.
 
 — Jasmey, pode sair.
 
-Corri pra cabine. Luna se afastou do assento assim que cheguei. A estrutura de acoplamento foi recolhida, e puxei a nave pra trás. A comandante da Larex apareceu na tela.
+Corri pra cabine. Luna se afastou do assento assim que cheguei. A estrutura de acoplamento foi recolhida, e puxei a nave pra trás. A comandante da Asa de Carga apareceu na tela.
 
 — Vocês vão responder por isso.
 
@@ -536,15 +536,15 @@ Corri pra cabine. Luna se afastou do assento assim que cheguei. A estrutura de a
 
 — Jasmey — disse O’reilly.
 
-A mulher desligou. A Larex começou a se afastar. Kurt avisou que duas assinaturas de embarcações comerciais haviam surgido perto do corredor, mas nenhuma delas parecia estar vindo atrás de nós.
+A mulher desligou. A Asa de Carga começou a se afastar. Kurt avisou que duas assinaturas de embarcações comerciais haviam surgido perto do corredor, mas nenhuma delas parecia estar vindo atrás de nós.
 
-Recolhi a bandeira emprestada. Hex restaurou os registros originais da nave depois que nos afastamos do transporte. A Supernova de Antares voltou a exibir a própria bandeira.
+Recolhi a bandeira emprestada. Hex restaurou os registros originais da nave depois que nos afastamos do transporte. A Andrômeda voltou a exibir a própria bandeira.
 
 — Vamos sair daqui — disse Luna.
 
 A Prosépina se aproximou pelo lado esquerdo. Kurt confirmou que tinha uma rota livre, e as duas naves se afastaram do corredor antes de entrarem em dobra.
 
-Saímos da dobra longe do corredor e acoplamos as duas naves. Kurt e Tessel passaram pra Supernova de Antares pra ajudar a examinar a cápsula. Antes de voltar pra Prosépina, fui ver nossa nova aquisição. Hardman não tava muito feliz.
+Saímos da dobra longe do corredor e acoplamos as duas naves. Kurt e Tessel passaram pra Andrômeda pra ajudar a examinar a cápsula. Antes de voltar pra Prosépina, fui ver nossa nova aquisição. Hardman não tava muito feliz.
 
 A cápsula ocupava praticamente todo o centro do compartimento. O engenheiro estava sentado sobre uma caixa, com o painel apoiado no joelho. Vivian examinava um dos manipuladores. Tessel andava em torno do equipamento, fazendo perguntas que Hardman ainda não tinha conseguido responder.
 

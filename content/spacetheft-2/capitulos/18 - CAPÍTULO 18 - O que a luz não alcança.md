@@ -14,7 +14,7 @@ Luna tava tentando falar com Kurt pelo rádio. Não conseguiu ouvir nada além d
 
 — Por aqui, Luna. Quando a sonda subir, pode encaminhar a mensagem.
 
-Ela gravou um aviso dizendo que estávamos inteiros e que não deveriam tentar nos recolher enquanto a tempestade estivesse sobre a região. Tessel encaminhou a gravação à sonda. O aparelho indicou que tinha recebido o arquivo, mas ainda não havia confirmação de que ele chegara à Supernova de Antares.
+Ela gravou um aviso dizendo que estávamos inteiros e que não deveriam tentar nos recolher enquanto a tempestade estivesse sobre a região. Tessel encaminhou a gravação à sonda. O aparelho indicou que tinha recebido o arquivo, mas ainda não havia confirmação de que ele chegara à Andrômeda.
 
 Luna ficou olhando o indicador de entrega, batendo com a unha na lateral do painel.
 
@@ -48,7 +48,7 @@ Tessel afastou a câmera do casco e começou a observar uma região mais ampla. 
 
 Hardman conseguiu estabelecer as condições de operação da cápsula depois de examinar os registros do lançamento. Os suportes externos estavam inteiros, a reserva continuava carregada e não havia sinal de entrada de água. A segunda sonda subiu pra estabelecer comunicação com as naves de apoio. Recebemos uma resposta do Kurt pouco antes de ela voltar a perder o contato acústico conosco.
 
-A Supernova havia saído da região da tempestade e a Prosépina permanecia próxima. Estavam acompanhando as informações meteorológicas de Iara. Kurt não sabia quando seria seguro recolher a cápsula. Luna chamou Tessel e pediu que preparasse outra mensagem. Antes de gravá-la, puxou o painel de Hardman pra perto.
+A Andrômeda havia saído da região da tempestade e a Prosépina permanecia próxima. Estavam acompanhando as informações meteorológicas de Iara. Kurt não sabia quando seria seguro recolher a cápsula. Luna chamou Tessel e pediu que preparasse outra mensagem. Antes de gravá-la, puxou o painel de Hardman pra perto.
 
 — Se a gente ficar aqui esperando, vai gastar energia do mesmo jeito, Hardman. Dá pra continuar a busca e ainda voltar com segurança?
 

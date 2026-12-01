@@ -62,7 +62,7 @@ Ulysses apontou pro registro da embarcação.
 
 — É o que todo mundo diz antes de fazer merda.
 
-Stellar riu. O’reilly ampliou a identificação do transporte. Chamava-se Viga. Seu piloto, um sujeito chamado Floyd, tinha autorização pra entregar peças e recolher equipamentos que precisavam de reparo. Precisávamos conhecer o carregamento antes de decidir o que levar.
+Stellar riu. O’reilly ampliou a identificação do transporte. Chamava-se Viga Verde. Seu piloto, um sujeito chamado Floyd, tinha autorização pra entregar peças e recolher equipamentos que precisavam de reparo. Precisávamos conhecer o carregamento antes de decidir o que levar.
 
 — O cara sabe que a gente tá procurando alguma coisa? — perguntei.
 
@@ -116,7 +116,7 @@ Apontei pra cadeira.
 
 Floyd soltou uma risada. Mostrou ao O’reilly a relação dos equipamentos que deveria entregar. Tinha conseguido autorização pra levar mais dois trabalhadores, porque um dos responsáveis pela instalação havia solicitado ajuda pra transferir uma unidade de refrigeração.
 
-— Posso cadastrar dois de vocês. O resto vai ter que ficar na Viga até chegar lá.
+— Posso cadastrar dois de vocês. O resto vai ter que ficar na Viga Verde até chegar lá.
 
 Hardman pediu que mostrasse a parte da carga onde havia espaço. O piloto abriu uma fotografia. Havia alguns recipientes largos, presos a uma plataforma de transporte.
 
@@ -294,7 +294,7 @@ Hardman abriu o mapa do sistema de Vésper. Indicou uma região fora das trajet�
 
 — Pode deixar a Fera nesta região. A Costurada se aproxima quando receber nosso aviso. Não quero que entre no alcance da instalação antes disso.
 
-O barbudo registrou as instruções e marcou um horário de aproximação da Costurada, caso não conseguíssemos mandar aviso. O transporte que levava mensagens à Fera precisava partir antes da Viga. Nox disse que conhecia o responsável pelo serviço daquela volta. Ulysses pediu que O’reilly o acompanhasse.
+O barbudo registrou as instruções e marcou um horário de aproximação da Costurada, caso não conseguíssemos mandar aviso. O transporte que levava mensagens à Fera precisava partir antes da Viga Verde. Nox disse que conhecia o responsável pelo serviço daquela volta. Ulysses pediu que O’reilly o acompanhasse.
 
 — Quero falar com o piloto também. Se ele não conseguir mandar resposta, tem que avisar alguém daqui.
 
@@ -308,7 +308,7 @@ Kord recolheu as peças. Genrir guardou o controle no bolso e passou por mim.
 
 Fomos até a oficina. Hardman mostrou ao grupo os hangares de Silens, e Kord aproximou o Cronógrafo da projeção.
 
-— Dá pra registrar o sinal da Viga antes de sair de lá — disse o careca. — Se a gente tiver que voltar por outro hangar, pelo menos vou saber de que lado procurar.
+— Dá pra registrar o sinal da Viga Verde antes de sair de lá — disse o careca. — Se a gente tiver que voltar por outro hangar, pelo menos vou saber de que lado procurar.
 
 — Faça isso — respondeu Hardman. — E registre também o da Costurada quando estiver ao alcance.
 
@@ -362,7 +362,7 @@ Nessa volta, comprei uma garrafa de necroriano de um sujeito que trabalhava pert
 
 Vivian veio me perguntar alguma coisa por sinais. Entendi a parte referente ao Seel e apontei pra oficina. Ela negou. Kord apareceu atrás dela.
 
-— Tá perguntando se vai ter lugar pra ela na Viga.
+— Tá perguntando se vai ter lugar pra ela na Viga Verde.
 
 — Tu também quer vir?
 
@@ -402,7 +402,7 @@ O androide guardou o painel. Galáxia abriu os braços, esperou que ele se aprox
 
 Deixei os dois conversando.
 
-Na volta seguinte, O’reilly recebeu a confirmação da Fera. Zekko já tinha combinado a rota com Vega. Ficaria responsável por mandar a Costurada ao ponto combinado no horário marcado. Se conseguíssemos falar com a subnave antes disso, poderíamos antecipar a retirada. O barbudo acrescentou a identificação da Viga à resposta que o mensageiro levaria de volta.
+Na volta seguinte, O’reilly recebeu a confirmação da Fera. Zekko já tinha combinado a rota com Vega. Ficaria responsável por mandar a Costurada ao ponto combinado no horário marcado. Se conseguíssemos falar com a subnave antes disso, poderíamos antecipar a retirada. O barbudo acrescentou a identificação da Viga Verde à resposta que o mensageiro levaria de volta.
 
 Stellar apareceu antes de partirmos. Trouxe dois uniformes de trabalhadores e um recipiente com ferramentas. Hardman conferiu os documentos que Floyd havia conseguido. O nome dele e o de O’reilly constavam na relação dos trabalhadores adicionais.
 
@@ -414,7 +414,7 @@ Buni se despediu de Madame na saída do alojamento. Ziggy tentou segui-lo até a
 
 Madame acenou pra ele. Vivian abraçou-a antes de seguir com o careca.
 
-O carregamento da Viga ocupava quase toda a área junto à plataforma. Floyd veio nos receber e começou a reclamar porque o pessoal de Silens tinha solicitado outra unidade de refrigeração. Havia uma caixa enorme bloqueando a abertura do compartimento de carga.
+O carregamento da Viga Verde ocupava quase toda a área junto à plataforma. Floyd veio nos receber e começou a reclamar porque o pessoal de Silens tinha solicitado outra unidade de refrigeração. Havia uma caixa enorme bloqueando a abertura do compartimento de carga.
 
 — Preciso colocar isso aí junto das outras.
 
@@ -446,17 +446,17 @@ Genrir apontou pro painel.
 
 — Vê ali? Aquelas luzes perto dos hangares. Deve ter um acesso do outro lado da construção.
 
-Kord abriu o Cronógrafo e começou a registrar as transmissões que conseguia captar. Uma delas correspondia à identificação da Viga. Mostrou-a ao Seel, que confirmou o registro que Floyd havia enviado antes de pousar.
+Kord abriu o Cronógrafo e começou a registrar as transmissões que conseguia captar. Uma delas correspondia à identificação da Viga Verde. Mostrou-a ao Seel, que confirmou o registro que Floyd havia enviado antes de pousar.
 
 A comunicação do piloto chegou ao compartimento.
 
 — O pessoal pediu pra gente descer no segundo hangar. Tem um trabalhador esperando as caixas.
 
-Hardman respondeu pelo comunicador. A Viga mudou de direção e entrou numa abertura junto à base de uma das construções. A plataforma se aproximou devagar do casco. Floyd desligou os propulsores quando os apoios tocaram o piso.
+Hardman respondeu pelo comunicador. A Viga Verde mudou de direção e entrou numa abertura junto à base de uma das construções. A plataforma se aproximou devagar do casco. Floyd desligou os propulsores quando os apoios tocaram o piso.
 
 O indicador de pressão começou a subir. Esperamos até que a luz da escotilha ficasse verde. O piloto abriu a passagem, e ouvimos a voz de alguém reclamando do atraso.
 
-O’reilly saiu com Hardman. Esperei junto à porta interna. Seel examinou a projeção que o engenheiro encaminhara ao painel da Viga. Havia uma região de serviço perto da carga, separada dos postos de controle por uma parede.
+O’reilly saiu com Hardman. Esperei junto à porta interna. Seel examinou a projeção que o engenheiro encaminhara ao painel da Viga Verde. Havia uma região de serviço perto da carga, separada dos postos de controle por uma parede.
 
 — Vou precisar que esperem até que o trabalhador se afaste — disse Hardman pelo comunicador.
 
@@ -464,7 +464,7 @@ O’reilly saiu com Hardman. Esperei junto à porta interna. Seel examinou a pro
 
 Genrir ergueu a mão. A luz da manga de Kord piscou. O careca segurou Buni pelo braço antes que o grandalhão abrisse a passagem. Havia outro trabalhador vindo buscar uma das caixas.
 
-O sujeito entrou na Viga, conferiu a identificação do recipiente e chamou Floyd. Esperamos que saíssem juntos.
+O sujeito entrou na Viga Verde, conferiu a identificação do recipiente e chamou Floyd. Esperamos que saíssem juntos.
 
 O’reilly voltou pouco depois.
 

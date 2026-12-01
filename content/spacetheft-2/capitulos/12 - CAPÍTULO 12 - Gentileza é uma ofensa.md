@@ -28,7 +28,7 @@ Genrir se inclinou sobre meu assento.
 
 — Quero ver tu dar beijo naquele que quebrou meu dente, Badrock.
 
-A Supernova de Antares recebeu indicação de uma doca maior, onde seria possível descarregar a cápsula. Conduzi a Prosépina até o módulo ao lado. Assim que os mecanismos de acoplamento se fecharam, Genrir saiu do assento.
+A Andrômeda recebeu indicação de uma doca maior, onde seria possível descarregar a cápsula. Conduzi a Prosépina até o módulo ao lado. Assim que os mecanismos de acoplamento se fecharam, Genrir saiu do assento.
 
 — Bora pro cassino — disse Genrir, soltando o cinto.
 
@@ -48,7 +48,7 @@ Os moradores tinham aproveitado parte dos velhos dutos de transferência de carg
 
 Passamos por uma oficina de próteses. Genrir parou diante de uma proteção preta que parecia muito melhor que aquele forro de cadeira que ainda usava no olho. Perguntou o preço e bastou o comerciante erguer três dedos e mostrar a unidade de crédito na tela pro sujeito continuar andando.
 
-— Porra, Genrir. Se é pra economizar tanto, pega logo um pedaço do sofá da Supernova.
+— Porra, Genrir. Se é pra economizar tanto, pega logo um pedaço do sofá da Andrômeda.
 
 — Vai à merda. Pelo menos esse negócio não precisa de manutenção a cada volta, igual ao teu braço.
 
@@ -508,7 +508,7 @@ O’reilly pediu que o intermediário encaminhasse o restante dos dados assim qu
 
 Quando voltaram, trouxeram comida pra todos. O’reilly precisava levar os registros de abastecimento ao pessoal das docas e deixou o comunicador na cabine. Buni foi comer com Kord e Vivian. Fiquei ali por algum tempo, acertando com Hex o horário em que poderíamos sair da estação.
 
-Já era tarde quando Suri autorizou a transferência da cápsula de volta pra Supernova de Antares.
+Já era tarde quando Suri autorizou a transferência da cápsula de volta pra Andrômeda.
 
 A unidade de teste voltou a funcionar, e Suri descontou o serviço do orçamento. O casco da cápsula passou pelo teste sem vazamentos nas condições especificadas pelo fabricante. Hardman ainda queria verificar os limites de operação antes de descermos a Valon. O manipulador direito voltava a responder, e Suri havia substituído o suporte e parte dos instrumentos que perdemos na abordagem.
 
@@ -528,15 +528,15 @@ Hardman tentou alcançar o painel, desistiu e passou a mão pelos olhos.
 
 — Está bem. Amanhã.
 
-Kurt devolveu o painel e os dois levantaram. Quando Hardman passou por mim, perguntei se tinha aprendido alguma coisa sobre a pilotagem da Supernova de Antares.
+Kurt devolveu o painel e os dois levantaram. Quando Hardman passou por mim, perguntei se tinha aprendido alguma coisa sobre a pilotagem da Andrômeda.
 
-— Aprendi a operar os controles da Supernova. Kurt teve bastante paciência.
+— Aprendi a operar os controles da Andrômeda. Kurt teve bastante paciência.
 
 O piloto sorriu. Não consegui pensar numa provocação que prestasse.
 
 O engenheiro pegou a bolsa.
 
-— Kurt, se estiver livre depois que terminarmos os reparos, gostaria de conhecer melhor os controles de navegação da Supernova. Sem precisar trabalhar na cápsula dessa vez.
+— Kurt, se estiver livre depois que terminarmos os reparos, gostaria de conhecer melhor os controles de navegação da Andrômeda. Sem precisar trabalhar na cápsula dessa vez.
 
 — Aparece lá. A gente toma alguma coisa.
 

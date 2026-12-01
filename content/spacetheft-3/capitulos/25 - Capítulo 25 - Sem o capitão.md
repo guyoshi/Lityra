@@ -104,7 +104,7 @@ Stellar aguardava no veículo. Havia espaço para transportar Hardman e outros d
 
 Kord acompanhou o engenheiro até o veículo. Antes de partir, entregou a Vega as identificações que havia conseguido separar durante a descida. A piloto ficou com Rigel junto à Costurada, tentando estabelecer contato com os transportes que O’reilly havia chamado. Dotty, Dalia e Zekko acompanharam os trabalhadores no segundo veículo.
 
-Ao chegarem à comunidade, encontraram June distribuindo água perto dos depósitos. A mulher havia organizado um espaço para os recém-chegados, utilizando recipientes que Buni ajudara a recuperar. Clucther e outro trabalhador carregavam um banco desmontado para liberar lugar junto à instalação médica. O morador encarregado de vigiar Clucther pediu que levassem também os suportes que haviam separado na oficina.
+Ao chegarem à comunidade, encontraram June distribuindo água perto dos depósitos. A mulher havia organizado um espaço para os recém-chegados, utilizando recipientes que Buni ajudara a recuperar. Clutcher e outro trabalhador carregavam um banco desmontado para liberar lugar junto à instalação médica. O morador encarregado de vigiar Clutcher pediu que levassem também os suportes que haviam separado na oficina.
 
 Hardman viu Madame perto da passagem. Ela trazia Lumo no colo e conversava com uma das mulheres responsáveis pelas provisões. Buni veio atrás dela, segurando Ziggy.
 
@@ -178,7 +178,7 @@ Buni quis saber se poderiam ir buscar os dois. Madame pediu que deixasse Hardman
 
 O grandalhão assentiu sem se afastar.
 
-Passaram o restante da volta acompanhando as informações das equipes que procuravam sobreviventes. Ulysses enviou trabalhadores aos lugares em que haviam encontrado destroços, e June ajudou a receber os que chegavam. Clucther participou da preparação dos suportes de transporte sob a supervisão dos moradores. Nox tentou organizar as identificações das embarcações que haviam deixado a região antes da queda.
+Passaram o restante da volta acompanhando as informações das equipes que procuravam sobreviventes. Ulysses enviou trabalhadores aos lugares em que haviam encontrado destroços, e June ajudou a receber os que chegavam. Clutcher participou da preparação dos suportes de transporte sob a supervisão dos moradores. Nox tentou organizar as identificações das embarcações que haviam deixado a região antes da queda.
 
 Vega encaminhou as imagens que recuperara dos instrumentos da Costurada. Hardman reconheceu a estrutura inferior da Fera entre os primeiros destroços a atingir a superfície. A equipe que examinara aquela região não encontrara sobreviventes. Um trabalhador que havia saído do setor antes de sua destruição confirmou que O’reilly ficara na plataforma para buscar os últimos feridos. Não havia registro de chegada da Teimosa em nenhum dos postos consultados.
 

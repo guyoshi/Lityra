@@ -408,7 +408,7 @@ O painel voltou a funcionar. A mulher conferiu o indicador da plataforma e abriu
 
 — Tem uma nave saindo!
 
-Aproximei o rosto do visor. Reconheci a Supernova de Antares. A embarcação que Kurt pilotava tava se afastando da estrutura inferior da Fera. Tinha uma proteção de casco diferente junto à popa, mas conhecia aquela porra de nave melhor do que queria admitir.
+Aproximei o rosto do visor. Reconheci a Andrômeda. A embarcação que Kurt pilotava tava se afastando da estrutura inferior da Fera. Tinha uma proteção de casco diferente junto à popa, mas conhecia aquela porra de nave melhor do que queria admitir.
 
 — Comando, prepara os canhões da popa!
 
@@ -418,11 +418,11 @@ A voz de Hardman saiu do comunicador.
 
 O’reilly entrou no canal.
 
-— Tô tentando falar com a Supernova, irmão.
+— Tô tentando falar com a Andrômeda, irmão.
 
 Subi pela escada mais próxima. Enquanto corria, pedi que o careca trouxesse o Cronógrafo. O sujeito respondeu que tava com a Vivian e que ia mandar o instrumento com Buni.
 
-Quando cheguei ao comando, O’reilly já tinha ampliado a imagem da Supernova. A embarcação se afastava depressa. Rigel calculava uma mudança de trajetória. Vega conferia a posição da plataforma inferior, que ainda não tinha sido recolhida.
+Quando cheguei ao comando, O’reilly já tinha ampliado a imagem da Andrômeda. A embarcação se afastava depressa. Rigel calculava uma mudança de trajetória. Vega conferia a posição da plataforma inferior, que ainda não tinha sido recolhida.
 
 — Luna, sua filha da puta! — gritei pro painel de comunicação.
 
@@ -436,11 +436,11 @@ Genrir chegou pelo corredor, com a espada na mão. Buni vinha atrás dele segura
 
 — O Kord mandou isso aqui, Jasmey.
 
-Peguei o instrumento e abri a relação dos sinais. O Hardman chegou quando tentei localizar a Supernova. O engenheiro aproximou-se, pediu que selecionasse a identificação e verificou o registro enquanto o piloto continuava a acompanhar a embarcação pelo radar.
+Peguei o instrumento e abri a relação dos sinais. O Hardman chegou quando tentei localizar a Andrômeda. O engenheiro aproximou-se, pediu que selecionasse a identificação e verificou o registro enquanto o piloto continuava a acompanhar a embarcação pelo radar.
 
 — Registre enquanto ainda estiver ao alcance — disse ele.
 
-Consegui guardar a trajetória de saída. A Supernova começou a mudar de posição em relação às estrelas. A imagem diminuiu até que o radar deixou de mostrar a embarcação. A indicação no Cronógrafo desapareceu pouco depois.
+Consegui guardar a trajetória de saída. A Andrômeda começou a mudar de posição em relação às estrelas. A imagem diminuiu até que o radar deixou de mostrar a embarcação. A indicação no Cronógrafo desapareceu pouco depois.
 
 — Perdi.
 
@@ -548,7 +548,7 @@ Ficamos com Vivian até que a mulher da instalação médica confirmou que ela p
 
 — Ainda podemos ir atrás daquela carga, irmão. É um trabalho que talvez ajude a resolver parte do que aconteceu aqui.
 
-Olhei pela janela da passagem. A Supernova já tava longe pra caralho. Podia passar o resto das nossas reservas procurando a Luna e ainda acabar voltando com as mãos vazias.
+Olhei pela janela da passagem. A Andrômeda já tava longe pra caralho. Podia passar o resto das nossas reservas procurando a Luna e ainda acabar voltando com as mãos vazias.
 
 — Vamos pegar a carga.
 

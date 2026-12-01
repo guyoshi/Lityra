@@ -664,7 +664,7 @@ Tirei do bolso o orbe que o Sr. Peron tinha me dado e mostrei pra ela.
 
 — Um velho amigo. Me ensinou um monte de coisa.
 
-Lembrei de quando tinha acabado de sair da Ala 66. O velho ainda tava no auge, era um guerreiro do caralho. Me ensinou a usar uma espada e me levou na primeira missão, em Maron. Quando a gente voltava, contava as histórias no refeitório. Tinha umas piadas tão boas que até os Dales que não gostavam dele paravam pra ouvir. Puta merda, como fazia falta.
+Lembrei de quando tinha acabado de sair da Ala 66. O velho ainda tava no auge, era um guerreiro do caralho. Me ensinou a usar uma espada e me levou na primeira missão, em Maris. Quando a gente voltava, contava as histórias no refeitório. Tinha umas piadas tão boas que até os Dales que não gostavam dele paravam pra ouvir. Puta merda, como fazia falta.
 
 Senti a mão de Vivian tocar a minha. Olhei pra ela, assenti e guardei o orbe.
 

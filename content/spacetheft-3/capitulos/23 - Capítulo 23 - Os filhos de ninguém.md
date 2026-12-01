@@ -1,4 +1,4 @@
-Quando terminei de ajudar o pessoal a levar os corpos, encontrei uma mulher discutindo com Ulysses junto à entrada da oficina de Nox. Queria saber por que estavam levando comida pra sala onde haviam trancado Clucther. O filho dela havia sido ferido durante o ataque, e a mulher parecia particularmente interessada em fazer o sujeito passar fome.
+Quando terminei de ajudar o pessoal a levar os corpos, encontrei uma mulher discutindo com Ulysses junto à entrada da oficina de Nox. Queria saber por que estavam levando comida pra sala onde haviam trancado Clutcher. O filho dela havia sido ferido durante o ataque, e a mulher parecia particularmente interessada em fazer o sujeito passar fome.
 
 — Vai comer enquanto meu filho tá lá deitado? — perguntou ela.
 
@@ -10,7 +10,7 @@ Ulysses tomou o recipiente das mãos do rapaz que levava a comida.
 
 Stellar aproximou-se da mulher e pediu que a acompanhasse até a região dos depósitos. Ulysses entrou na sala com o recipiente. Esperei junto à porta.
 
-Clucther tava sentado num banco. Os dois homens que guardavam a porta ficaram do lado de fora. O sujeito perguntou se podia falar com a companheira. Ulysses respondeu que ela estava com os outros feridos e deixou a comida sobre o banco.
+Clutcher tava sentado num banco. Os dois homens que guardavam a porta ficaram do lado de fora. O sujeito perguntou se podia falar com a companheira. Ulysses respondeu que ela estava com os outros feridos e deixou a comida sobre o banco.
 
 — Quando vamos conversar sobre isso? — perguntei.
 
@@ -44,15 +44,15 @@ Ela passou-lhe a ferramenta. Fiquei olhando os dois trabalharem, até que Nox ch
 
 — Acho que sim.
 
-Não deu tempo de perguntar o quê. Stellar apareceu e chamou-me pra acompanhar a discussão a respeito do Clucther.
+Não deu tempo de perguntar o quê. Stellar apareceu e chamou-me pra acompanhar a discussão a respeito do Clutcher.
 
 Ulysses havia conseguido reunir alguns dos moradores na área de cultivo. June trouxe duas cadeiras de um dos alojamentos, e Buni ajudou-a a acomodar uma mulher que tinha dificuldade pra se manter de pé. Reconheci a mãe do rapaz ferido.
 
 Madame permanecia junto aos depósitos com os meninos. Buni pediu que eu avisasse se precisássemos de alguma coisa e voltou pra lá.
 
-Trouxeram Clucther pouco depois. O sujeito parou diante dos moradores. Alguém começou a xingá-lo antes que Ulysses conseguisse falar.
+Trouxeram Clutcher pouco depois. O sujeito parou diante dos moradores. Alguém começou a xingá-lo antes que Ulysses conseguisse falar.
 
-Stellar mostrou o registro das mensagens que havia copiado do comunicador com a autorização de Ulysses. Explicou que a identificação do posto correspondia àquela que aparecia em algumas solicitações de trabalho encaminhadas aos comerciantes. Clucther confirmou que tinha enviado a informação e disse que não recebera o componente.
+Stellar mostrou o registro das mensagens que havia copiado do comunicador com a autorização de Ulysses. Explicou que a identificação do posto correspondia àquela que aparecia em algumas solicitações de trabalho encaminhadas aos comerciantes. Clutcher confirmou que tinha enviado a informação e disse que não recebera o componente.
 
 — E se tivesse recebido? — perguntou a mulher que eu vira junto à oficina.
 
@@ -60,19 +60,19 @@ Ele ficou quieto.
 
 — Se tivesse recebido, vinha aqui contar pra gente?
 
-Clucther olhou pro chão.
+Clutcher olhou pro chão.
 
 A mulher ergueu a mão, apontando pros alojamentos.
 
 — O meu filho não consegue ficar em pé por causa de ti!
 
-Um dos homens junto à parede queria que expulsássemos Clucther da cidade. Outro disse que podíamos entregá-lo ao Império, já que o sujeito gostava tanto daqueles filhos da puta. Começaram a discutir.
+Um dos homens junto à parede queria que expulsássemos Clutcher da cidade. Outro disse que podíamos entregá-lo ao Império, já que o sujeito gostava tanto daqueles filhos da puta. Começaram a discutir.
 
 Ulysses mandou que se calassem.
 
 — Quero saber se tem mais alguém metido nisso.
 
-Clucther negou. Stellar perguntou se havia contado à companheira de onde pretendia obter a peça.
+Clutcher negou. Stellar perguntou se havia contado à companheira de onde pretendia obter a peça.
 
 — Falei que tinha encontrado alguém que conseguia arranjar.
 
@@ -86,7 +86,7 @@ June olhou pra Ulysses.
 
 — Se quiser procurar a peça pra ela, procura — respondeu um dos homens. — Mas não quero ver a cara dele aqui.
 
-A mãe do rapaz ferido ficou olhando pra Clucther. Disse que não queria mais o sujeito trabalhando perto dos alojamentos.
+A mãe do rapaz ferido ficou olhando pra Clutcher. Disse que não queria mais o sujeito trabalhando perto dos alojamentos.
 
 Ulysses perguntou o que eu achava. Tive uma vontade do caralho de mandar que tirasse o desgraçado dali. Mas lembrei da quantidade de vezes em que saíra da Lebargan e entrara na casa de alguém porque um capitão me dissera que precisava de alguma coisa.
 
@@ -96,7 +96,7 @@ Ulysses perguntou o que eu achava. Tive uma vontade do caralho de mandar que tir
 
 — Vai procurar o cara do posto outra vez? Vai contar onde a menina tá agora? A gente ainda tem que descobrir se aquele filho da puta conhece mais gente aqui.
 
-Stellar concordou. Queria conferir com Clucther as encomendas e os contatos que ele utilizava antes de permitir que saísse sozinho.
+Stellar concordou. Queria conferir com Clutcher as encomendas e os contatos que ele utilizava antes de permitir que saísse sozinho.
 
 — E quem vai ficar cuidando dele? — perguntou Ulysses.
 
@@ -110,13 +110,13 @@ Ulysses olhou pros demais.
 
 A mulher que havia reclamado da comida não respondeu. Levantou-se com dificuldade e pediu que Stellar a ajudasse a voltar até o filho.
 
-Clucther quis saber se podia visitar a companheira. Ulysses disse que alguém o acompanharia até lá.
+Clutcher quis saber se podia visitar a companheira. Ulysses disse que alguém o acompanharia até lá.
 
 Saí antes de levarem o sujeito.
 
 Encontrei Buni perto dos depósitos, carregando um recipiente de água com uma das mãos. Ziggy vinha segurando um pedaço da roupa dele, tentando acompanhá-lo. O grandalhão colocou o recipiente no chão e pegou o filho.
 
-— O que vão fazer com o Clucther?
+— O que vão fazer com o Clutcher?
 
 — Vai trabalhar aqui, com alguém tomando conta dele.
 
@@ -316,7 +316,7 @@ Nox ampliou o manifesto. Reconheci o nome do transporte e me inclinei sobre a ba
 
 O sujeito abriu a imagem anterior. Reconheci a extensão do casco que faltava junto à seção de carga.
 
-— Limiar.
+— Limiar Estelar.
 
 Kord olhou pra mim.
 

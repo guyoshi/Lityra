@@ -408,9 +408,9 @@ Ela passou por uma porta aberta e cumprimentou um sujeito que tava consertando u
 
 — E tem gente que rouba — disse ele.
 
-— Vai cuidar da tua vida, Clucther.
+— Vai cuidar da tua vida, Clutcher.
 
-O homem ergueu as mãos. Uma mulher sentada perto dele riu. Tinha uma cobertura de tecido sobre uma das mãos, e o outro braço repousava junto ao corpo. Clucther voltou a examinar a pequena peça que havia retirado de um aparelho.
+O homem ergueu as mãos. Uma mulher sentada perto dele riu. Tinha uma cobertura de tecido sobre uma das mãos, e o outro braço repousava junto ao corpo. Clutcher voltou a examinar a pequena peça que havia retirado de um aparelho.
 
 — Ainda tá procurando aquela conexão? — perguntou Stellar.
 

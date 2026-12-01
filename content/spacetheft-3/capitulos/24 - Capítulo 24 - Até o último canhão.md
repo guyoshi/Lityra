@@ -8,7 +8,7 @@ Passamos algumas horas examinando os registros que o O’reilly havia encaminhad
 
 O sujeito voltou a olhar pro painel do piloto. Desde a discussão na oficina, não havia me dirigido a palavra pra falar de outra coisa que não fosse a viagem.
 
-Quando nos aproximamos da região indicada, o piloto recebeu uma transmissão de um dos transportes que faziam serviço pra Fera. O homem havia sido instruído a não prosseguir até o ponto de entrega. Tinha ouvido O’reilly falar a respeito de embarcações dos Dales, mas não sabia onde estava a nave.
+Quando nos aproximamos da região indicada, o piloto recebeu uma transmissão da Segunda Chance, um dos transportes que faziam serviço pra Fera. O homem havia sido instruído a não prosseguir até o ponto de entrega. Tinha ouvido O’reilly falar a respeito de embarcações dos Dales, mas não sabia onde estava a nave.
 
 Kord mostrou ao piloto uma das leituras do Cronógrafo. O sujeito comparou-a com as informações do radar e encontrou um sinal que se deslocava na direção de Vésper.
 

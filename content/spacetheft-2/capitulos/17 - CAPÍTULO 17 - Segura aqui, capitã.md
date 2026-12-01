@@ -18,7 +18,7 @@ Não tinha chegado nenhuma notícia de Doldon. O’reilly disse que mandaria uma
 
 — Avise quando sairmos da dobra, Jasmey.
 
-Reduzi a dobra à medida que nos aproximávamos do sistema. Kurt vinha seguindo a Prosépina e havia passado a última parte da viagem mandando informações sobre os corpos que encontraríamos perto do planeta. Valon possuía um satélite pequeno, bastante próximo, com uma superfície escura cheia de crateras. Do outro lado, um ponto de luz se movia devagar em relação às estrelas. Era uma das poucas instalações que ainda prestavam serviço na região.
+Reduzi a dobra à medida que nos aproximávamos do sistema. Kurt vinha seguindo a Prosépina e havia passado a última parte da viagem mandando informações sobre os corpos que encontraríamos perto do planeta. Valon possuía um satélite pequeno, Tritex, bastante próximo, com uma superfície escura cheia de crateras. Do outro lado, um ponto de luz se movia devagar em relação às estrelas. Era uma das poucas instalações que ainda prestavam serviço na região.
 
 Quando saímos da dobra, a luz azulada que ocupava o visor desapareceu, e vi o planeta.
 
@@ -44,11 +44,11 @@ Luna encaminhou o pedido e chamou o pessoal pelo canal das duas naves.
 
 — Kurt, fica na frente. Hex, confirma a aproximação com o porto. Tessel, vê com o Hardman onde a gente vai lançar as sondas.
 
-— Kurt, entra pelo lado do satélite, que eu vou na frente — falei, puxando o mapa.
+— Kurt, entra pelo lado de Tritex, que eu vou na frente — falei, puxando o mapa.
 
 — A plataforma já mandou o corredor de entrada, Badrock — respondeu Kurt. — Fica atrás de mim.
 
-A Supernova de Antares começou a se afastar. Até o Hardman tava ajustando nossos instrumentos com os dados do Kurt.
+A Andrômeda começou a se afastar. Até o Hardman tava ajustando nossos instrumentos com os dados do Kurt.
 
 — Luna, querida, você esqueceu de dar uma ordem pra mim.
 
@@ -56,7 +56,7 @@ A Supernova de Antares começou a se afastar. Até o Hardman tava ajustando noss
 
 — Puta merda.
 
-Aproximei a Prosépina da Supernova e acompanhei o desgraçado na entrada atmosférica.
+Aproximei a Prosépina da Andrômeda e acompanhei o desgraçado na entrada atmosférica.
 
 A primeira coisa que me impressionou em Valon, depois da quantidade de água, foi a ausência de qualquer coisa que pudesse me ajudar a calcular a distância.
 
@@ -146,7 +146,7 @@ Tessel nem tirou os olhos da água.
 
 Luna chamou o pessoal assim que Hex acertou o preço. Tessel marcou a região de busca no mapa e mostrou onde queria lançar as duas sondas de superfície. A gente só desceria quando ele encontrasse uma assinatura compatível com a do equipamento do velho.
 
-— Kurt, você pilota a Supernova. Hex, fica na Prosépina e acompanha as sondas com ele. Grall, dá uma força no lançamento e no recolhimento.
+— Kurt, você pilota a Andrômeda. Hex, fica na Prosépina e acompanha as sondas com ele. Grall, dá uma força no lançamento e no recolhimento.
 
 — E se o tempo fechar antes de a gente recolher? — perguntou Kurt.
 
@@ -160,7 +160,7 @@ Luna olhou pro Hardman.
 
 — E eu fico onde, capitã? — perguntei, fazendo questão de pôr as mãos atrás das costas.
 
-— Na cápsula, querido. É você que vai pilotar lá embaixo.
+— Na Náutilus, querido. É você que vai pilotar lá embaixo.
 
 — Ah, sim. Preciso pedir licença pra ir ao banheiro também?
 
@@ -168,7 +168,7 @@ Luna segurou meu queixo e me deu um beijo.
 
 — Pode ir buscar o Hardman.
 
-O pior é que ninguém nem precisou perguntar outra vez o que ia fazer. Kurt já tava conferindo os suportes com Grall e Hex abriu os canais de comunicação das duas naves. Na Prosépina, metade do pessoal teria discutido comigo antes mesmo de ligar o motor. Luna pretendia ficar na Supernova. Disse isso enquanto o Hardman verificava os suprimentos.
+O pior é que ninguém nem precisou perguntar outra vez o que ia fazer. Kurt já tava conferindo os suportes com Grall e Hex abriu os canais de comunicação das duas naves. Na Prosépina, metade do pessoal teria discutido comigo antes mesmo de ligar o motor. Luna pretendia ficar na Andrômeda. Disse isso enquanto o Hardman verificava os suprimentos.
 
 — Não tô com vontade de conhecer o fundo desse planeta. Me basta ver o que o Tessel trouxer de lá. Vocês vão ter alguém acompanhando tudo aqui em cima.
 
@@ -178,7 +178,7 @@ O pior é que ninguém nem precisou perguntar outra vez o que ia fazer. Kurt já
 
 Grall deu uma gargalhada, que terminou numa tosse. Ainda sentia um pouco de dor quando ria daquele jeito desde a pancada que levou do androide. Hex tirou da mão dele a caixa que o sujeito tinha começado a erguer e pediu que deixasse o trabalho pesado para os equipamentos de carga.
 
-Kurt tava sentado junto ao Hardman, verificando as condições de operação da cápsula. Havia duas unidades de energia, uma principal e outra de emergência, e o engenheiro tinha feito questão de separar os circuitos que liberavam o lastro. Se a propulsão parasse, ainda poderíamos reduzir o peso e subir. Tessel havia instalado o emissor acústico novo e uma sonda de exploração em um suporte externo. As outras duas, destinadas à comunicação com a superfície, seriam lançadas pela Supernova. Hardman também conferiu dois trajes de inspeção abissal que Nova havia incluído no equipamento. Eram rígidos junto ao tronco, com articulações protegidas por campos próprios, pequenas reservas de ar e lanternas presas aos capacetes. Tinham unidades independentes da cápsula. O engenheiro fez questão de me mostrar a câmara de saída, onde cabia um sujeito por vez, com dois carretéis de segurança junto à escotilha, e perguntou se ainda lembrava como se prendia um cabo. Disse que tinha passado a vida inteira usando trajes de trabalho fora de naves. Ele pediu que demonstrasse mesmo assim.
+Kurt tava sentado junto ao Hardman, verificando as condições de operação da Náutilus. Era o nome que o Tessel tinha posto no registro da cápsula de exploração. Havia duas unidades de energia, uma principal e outra de emergência, e o engenheiro tinha feito questão de separar os circuitos que liberavam o lastro. Se a propulsão parasse, ainda poderíamos reduzir o peso e subir. Tessel havia instalado o emissor acústico novo e uma sonda de exploração em um suporte externo. As outras duas, destinadas à comunicação com a superfície, seriam lançadas pela Andrômeda. Hardman também conferiu dois trajes de inspeção abissal que Nova havia incluído no equipamento. Eram rígidos junto ao tronco, com articulações protegidas por campos próprios, pequenas reservas de ar e lanternas presas aos capacetes. Tinham unidades independentes da cápsula. O engenheiro fez questão de me mostrar a câmara de saída, onde cabia um sujeito por vez, com dois carretéis de segurança junto à escotilha, e perguntou se ainda lembrava como se prendia um cabo. Disse que tinha passado a vida inteira usando trajes de trabalho fora de naves. Ele pediu que demonstrasse mesmo assim.
 
 — E os campos gravitacionais? — perguntei. — Não dá pra tirar um pouco da pressão da água?
 
@@ -222,11 +222,11 @@ A voz de Iara saiu do rádio antes que eu pudesse concordar.
 
 — Nova, temos formação convectiva a oeste. A última leitura tá muito diferente da anterior. Há uma janela de saída pro leste, mas recomendo que ninguém permaneça na água.
 
-Luna olhou pro painel. Hardman saiu da cápsula pra discutir a mudança das condições com Kurt. Quando voltou, explicou que ainda havia uma janela prevista para a aproximação ao ponto de lançamento, mas que não tentaríamos entrar na água se as condições piorassem antes da chegada. Se a janela fechasse, esperaríamos a tempestade passar nas naves. As duas sondas de comunicação já estavam preparadas na Supernova.
+Luna olhou pro painel. Hardman saiu da cápsula pra discutir a mudança das condições com Kurt. Quando voltou, explicou que ainda havia uma janela prevista para a aproximação ao ponto de lançamento, mas que não tentaríamos entrar na água se as condições piorassem antes da chegada. Se a janela fechasse, esperaríamos a tempestade passar nas naves. As duas sondas de comunicação já estavam preparadas na Andrômeda.
 
 O primeiro raio apareceu quando estávamos a caminho da área de lançamento.
 
-A Supernova levava a cápsula presa sob o suporte de carga. Kurt podia lançá-la longe das torres que começavam a surgir e ganhar altitude, mas o mar já não tava tão calmo quanto no momento em que havíamos deixado a plataforma. A Prosépina vinha do outro lado, sob o comando de Hex, que alternava as comunicações com os controles de voo. Tinha ficado um pouco acima de nós, pronta pra acompanhar a região pelo ar. Nova mandara recolher os equipamentos externos da plataforma. Iara confirmou que ainda havia uma janela de lançamento no ponto escolhido, embora menor do que a prevista. Hardman ficou acompanhando as atualizações até chegarmos à região.
+A Andrômeda levava a cápsula presa sob o suporte de carga. Kurt podia lançá-la longe das torres que começavam a surgir e ganhar altitude, mas o mar já não tava tão calmo quanto no momento em que havíamos deixado a plataforma. A Prosépina vinha do outro lado, sob o comando de Hex, que alternava as comunicações com os controles de voo. Tinha ficado um pouco acima de nós, pronta pra acompanhar a região pelo ar. Nova mandara recolher os equipamentos externos da plataforma. Iara confirmou que ainda havia uma janela de lançamento no ponto escolhido, embora menor do que a prevista. Hardman ficou acompanhando as atualizações até chegarmos à região.
 
 No horizonte, onde antes havia uma faixa de nuvens brancas, começaram a surgir torres cinzentas. Eram tão altas que a parte superior se perdia atrás de outras nuvens. Vi uma descarga atravessar duas delas, iluminando uma extensão enorme do céu. A água embaixo tinha adquirido uma cor escura.
 
@@ -240,9 +240,9 @@ A voz de Kurt veio pelo comunicador.
 
 — Luna, tô no ponto de lançamento. As condições ainda tão aceitáveis aqui, mas quero sair antes que a frente chegue. Vou baixar a cápsula e subir.
 
-Hex acrescentou que a segunda sonda já estava pronta pra entrar na água. Luna, que ainda estava conosco na cápsula, respondeu que voltaria à nave assim que as conexões fossem liberadas. A ideia era simples. A cápsula flutuaria, Grall recolheria a passagem de transferência e a Supernova ganharia altitude antes que a tempestade chegasse.
+Hex acrescentou que a segunda sonda já estava pronta pra entrar na água. Luna, que ainda estava conosco na cápsula, respondeu que voltaria à nave assim que as conexões fossem liberadas. A ideia era simples. A cápsula flutuaria, Grall recolheria a passagem de transferência e a Andrômeda ganharia altitude antes que a tempestade chegasse.
 
-A cápsula começou a descer. As ondas aumentaram enquanto Kurt tentava manter a Supernova sobre o ponto de lançamento. Ainda estávamos presos à nave quando uma delas atingiu nosso casco de lado e fez a estrutura de sustentação oscilar. Hardman pediu que Kurt interrompesse a operação. O piloto respondeu que não conseguia recolher o equipamento com aquela oscilação sem arriscar arrancar os suportes. Luna confirmou a liberação dos suportes. Quando a cápsula se soltou, senti o casco bater na superfície e meu estômago subir até a garganta.
+A cápsula começou a descer. As ondas aumentaram enquanto Kurt tentava manter a Andrômeda sobre o ponto de lançamento. Ainda estávamos presos à nave quando uma delas atingiu nosso casco de lado e fez a estrutura de sustentação oscilar. Hardman pediu que Kurt interrompesse a operação. O piloto respondeu que não conseguia recolher o equipamento com aquela oscilação sem arriscar arrancar os suportes. Luna confirmou a liberação dos suportes. Quando a cápsula se soltou, senti o casco bater na superfície e meu estômago subir até a garganta.
 
 — PORRA, KURT!
 
@@ -250,9 +250,9 @@ O comunicador chiou. Ouvi o piloto pedindo a Grall que conferisse a passagem de 
 
 Tessel verificou a recepção das sondas que Kurt e Grall tinham acabado de lançar. Hardman conferiu a pressão interna e pediu que eu não mexesse no controle de lastro enquanto Luna ainda estivesse usando a passagem de transferência.
 
-Pelo visor, vi a Supernova erguer-se um pouco. A estrutura de transferência tava estendida entre a cápsula e o compartimento inferior da nave. Grall apareceu do outro lado e fez sinal pra Luna.
+Pelo visor, vi a Andrômeda erguer-se um pouco. A estrutura de transferência tava estendida entre a cápsula e o compartimento inferior da nave. Grall apareceu do outro lado e fez sinal pra Luna.
 
-Um vento tão forte atravessou a superfície que a água começou a passar sobre o visor. A Supernova inclinou-se. A conexão rangeu junto à escotilha.
+Um vento tão forte atravessou a superfície que a água começou a passar sobre o visor. A Andrômeda inclinou-se. A conexão rangeu junto à escotilha.
 
 — Kurt, saia de cima de nós! — gritou Hardman.
 
@@ -262,7 +262,7 @@ Luna se segurou na borda da escotilha. Grall estendeu a mão, mas a estrutura se
 
 — LUNA, VOLTA PRA DENTRO!
 
-Ela recuou. Hardman puxou a alavanca que liberava a passagem do nosso lado. Kurt recolheu a estrutura e a Supernova se afastou antes que o movimento das duas embarcações arrancasse uma parte do casco.
+Ela recuou. Hardman puxou a alavanca que liberava a passagem do nosso lado. Kurt recolheu a estrutura e a Andrômeda se afastou antes que o movimento das duas embarcações arrancasse uma parte do casco.
 
 Luna fechou a escotilha e ficou apoiada junto à parede, respirando depressa.
 
@@ -286,9 +286,9 @@ Luna chegou perto do comunicador.
 
 — Kurt! Sobe. Não arrisca a nave por minha causa.
 
-O rádio começou a chiar. Kurt confirmou que ia subir, pediu à Hex que acompanhasse a Supernova e deu a posição pra ela antes de o sinal piorar. Grall avisou que a escotilha tava fechada. Ninguém discutiu, nem mesmo o Kurt, que acabara de tentar voltar pra buscar Luna.
+O rádio começou a chiar. Kurt confirmou que ia subir, pediu à Hex que acompanhasse a Andrômeda e deu a posição pra ela antes de o sinal piorar. Grall avisou que a escotilha tava fechada. Ninguém discutiu, nem mesmo o Kurt, que acabara de tentar voltar pra buscar Luna.
 
-Olhei pra mulher. Ela tava com a mão no comunicador, esperando o último aviso da nave. Lembrei de quantas vezes tinha precisado berrar pro pessoal fazer alguma coisa na Prosépina. E aquela desgraçada nem precisou levantar a voz na hora de distribuir as tarefas. Hardman fechou os compartimentos. Tessel anunciou que perdera contato com a primeira das duas sondas lançadas pela Supernova. A segunda ainda respondia, mas a comunicação com a nave estava cada vez pior.
+Olhei pra mulher. Ela tava com a mão no comunicador, esperando o último aviso da nave. Lembrei de quantas vezes tinha precisado berrar pro pessoal fazer alguma coisa na Prosépina. E aquela desgraçada nem precisou levantar a voz na hora de distribuir as tarefas. Hardman fechou os compartimentos. Tessel anunciou que perdera contato com a primeira das duas sondas lançadas pela Andrômeda. A segunda ainda respondia, mas a comunicação com a nave estava cada vez pior.
 
 — Vamos sair das ondas primeiro. — Hardman ajustou o lastro. — Jasmey, controle a descida. Tessel, fique de olho nas sondas.
 

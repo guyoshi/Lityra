@@ -176,7 +176,7 @@ Tentei tirar a bota sem me apoiar na parede e quase caí. Tessel veio me ajudar.
 
 Luna começou a rir e precisou tapar o nariz. Hardman recolheu os trajes na câmara, lavou as partes contaminadas com a água de limpeza e pediu que usássemos os panos e o pouco material de descontaminação que havia a bordo. Tava com a pele do pulso esquerdo ardendo onde uma gota escorrera ao tirar a luva. Lavei a região até parar de arder. O engenheiro guardou os panos num recipiente fechado. A água de limpeza não ia durar muito se continuássemos daquele jeito. A porra do cheiro continuou na cabine.
 
-O estojo estava sobre uma superfície que Luna havia coberto com material de proteção. Hardman limpou-o, verificou a vedação e utilizou um dos instrumentos que trouxera da Supernova para conferir a pressão interna. Só então abriu o recipiente.
+O estojo estava sobre uma superfície que Luna havia coberto com material de proteção. Hardman limpou-o, verificou a vedação e utilizou um dos instrumentos que trouxera da Andrômeda para conferir a pressão interna. Só então abriu o recipiente.
 
 Esperava encontrar uma máquina enorme. Depois de toda aquela confusão, pelo menos alguma coisa do tamanho do Hardman. O objeto cabia na palma da minha mão, com três anéis metálicos encaixados em torno de uma peça central escura. Os anéis podiam se recolher junto ao corpo do instrumento. Tessel conferiu as inscrições enquanto Hardman examinava uma conexão na parte inferior.
 
@@ -302,11 +302,11 @@ Tava vivo.
 
 Luna abriu um sorriso. Hardman verificou mais uma vez a pressão e esperou que o movimento da cápsula diminuísse antes de permitir que soltássemos os cintos.
 
-A Supernova de Antares apareceu sobre o oceano, seguida pela Prosépina, que Hex conduzia. Nunca tinha achado duas naves tão bonitas na minha vida. Grall chamou pelo comunicador, berrando que não acreditava que aqueles quatro filhos da puta ainda estavam inteiros.
+A Andrômeda apareceu sobre o oceano, seguida pela Prosépina, que Hex conduzia. Nunca tinha achado duas naves tão bonitas na minha vida. Grall chamou pelo comunicador, berrando que não acreditava que aqueles quatro filhos da puta ainda estavam inteiros.
 
-Kurt aproximou a Supernova e lançou o equipamento de recolhimento. Ouvi Grall confirmar os encaixes e Hex informar a posição da Prosépina. Luna nem precisou pedir que nenhum deles fizesse aquilo. A cápsula foi presa ao suporte, e Hardman esperou que o casco se estabilizasse antes de autorizar a abertura da passagem. Pelo visor, vi Grall acender a luz de inspeção. O sujeito apontou pra uma massa de resíduos presa ao suporte da cápsula e levou a mão ao nariz. Mesmo com toda aquela água atravessada na subida, ainda havia uma camada de muco em torno das articulações e dentro das proteções dos propulsores.
+Kurt aproximou a Andrômeda e lançou o equipamento de recolhimento. Ouvi Grall confirmar os encaixes e Hex informar a posição da Prosépina. Luna nem precisou pedir que nenhum deles fizesse aquilo. A cápsula foi presa ao suporte, e Hardman esperou que o casco se estabilizasse antes de autorizar a abertura da passagem. Pelo visor, vi Grall acender a luz de inspeção. O sujeito apontou pra uma massa de resíduos presa ao suporte da cápsula e levou a mão ao nariz. Mesmo com toda aquela água atravessada na subida, ainda havia uma camada de muco em torno das articulações e dentro das proteções dos propulsores.
 
-Hex acoplou a Prosépina à Supernova assim que Kurt confirmou que o recolhimento estava concluído. Saí da cápsula com as pernas tremendo. Grall me agarrou pelo ombro, começou a rir e se afastou depressa.
+Hex acoplou a Prosépina à Andrômeda assim que Kurt confirmou que o recolhimento estava concluído. Saí da cápsula com as pernas tremendo. Grall me agarrou pelo ombro, começou a rir e se afastou depressa.
 
 — PORRA, BADROCK! Que cheiro é esse?
 
@@ -322,7 +322,7 @@ Kurt nem se deu ao trabalho de perguntar de onde vinha o cheiro. Foi direto ao H
 
 Hardman tentou responder, mas o sujeito o abraçou antes que conseguisse. Deixei os dois ali. Hex mandou que ninguém passasse do compartimento de carga antes de tirar pelo menos a parte mais suja da roupa. Lavei as mãos e o rosto na pia de serviço. Passei um pano no chapéu, mas o fedor continuou. O banho teria de esperar até que terminassem de recolher o equipamento. Queria uma bebida, uma cadeira que não tivesse cinto e uma volta inteira sem ouvir falar de pressão.
 
-Luna veio comigo até a cabine. A Prosépina continuava acoplada à Supernova. Apontei pro painel.
+Luna veio comigo até a cabine. A Prosépina continuava acoplada à Andrômeda. Apontei pro painel.
 
 — Quando der pra partir, avisa que eu levo a Prosépina.
 
@@ -340,7 +340,7 @@ Olhei pro visor. Uma das naves apareceu acima do horizonte, com o casco voltado 
 
 A voz de um homem saiu do comunicador.
 
-— Supernova de Antares, Prosépina. Permaneçam na posição atual. Desativem os sistemas de propulsão.
+— Andrômeda, Prosépina. Permaneçam na posição atual. Desativem os sistemas de propulsão.
 
 Kurt parou junto à entrada da cabine.
 

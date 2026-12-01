@@ -496,9 +496,9 @@ Ulysses concordou em manter a passagem livre. Ainda queria conversar com as pess
 
 Durante as voltas seguintes, Nox passou boa parte do tempo com Hardman, tentando organizar os registros. Kord ajudava o engenheiro a identificar quais leituras estavam associadas à assinatura de Silver. Tínhamos mantido a garota perto dos alojamentos, e Vivian pediu que Nox não tentasse examiná-la sem conversar primeiro com ela.
 
-Saí certa vez com Stellar pra buscar material de cultivo que June havia encomendado. Encontrei Clucther junto a uma das bancadas dos comerciantes. A mulher que costumava acompanhá-lo tava sentada, com a mão esquerda apoiada no colo. Clucther havia conseguido arranjar uma peça diferente, mas o vendedor disse que faltava uma parte da conexão.
+Saí certa vez com Stellar pra buscar material de cultivo que June havia encomendado. Encontrei Clutcher junto a uma das bancadas dos comerciantes. A mulher que costumava acompanhá-lo tava sentada, com a mão esquerda apoiada no colo. Clutcher havia conseguido arranjar uma peça diferente, mas o vendedor disse que faltava uma parte da conexão.
 
-— E quando vai chegar essa merda? — perguntou Clucther.
+— E quando vai chegar essa merda? — perguntou Clutcher.
 
 — Quando liberarem o transporte.
 
@@ -508,13 +508,13 @@ Stellar aproximou-se. Perguntou se o sujeito queria que procurasse o componente 
 
 — Já procurei lá, Stellar.
 
-A mulher sentada pediu que ele se acalmasse. Clucther guardou o dinheiro que havia separado e ajudou-a a levantar.
+A mulher sentada pediu que ele se acalmasse. Clutcher guardou o dinheiro que havia separado e ajudou-a a levantar.
 
 — Se achar uma conexão daquelas, me avisa.
 
 Stellar assentiu. Pegamos o material e voltamos pros alojamentos.
 
-Ulysses havia chamado alguns dos moradores responsáveis pela segurança e pelas oficinas pra conversar. Nox pediu que eu fosse junto. June chegou com dois trabalhadores que cuidavam da distribuição de água, e reconheci Clucther entre os sujeitos que vieram discutir a situação das peças retidas nos terminais. Madame ficou com os meninos. Vivian e Buni levaram Silver pro alojamento.
+Ulysses havia chamado alguns dos moradores responsáveis pela segurança e pelas oficinas pra conversar. Nox pediu que eu fosse junto. June chegou com dois trabalhadores que cuidavam da distribuição de água, e reconheci Clutcher entre os sujeitos que vieram discutir a situação das peças retidas nos terminais. Madame ficou com os meninos. Vivian e Buni levaram Silver pro alojamento.
 
 Depois de conversar a respeito das mercadorias retidas, Ulysses explicou aos presentes que o Império havia tentado abordar nossa nave depois de sairmos de uma região interditada. Pediu que não comentassem aquilo nos terminais e que limitassem o acesso aos alojamentos próximos da área de cultivo.
 
@@ -548,7 +548,7 @@ Ulysses pediu que parassem de discutir. O sujeito olhou pra mim.
 
 — Pois quando souberem, me avisem.
 
-O homem voltou a conversar com os responsáveis pela segurança. Antes de sairmos, Clucther perguntou se poderiam voltar a tratar das mercadorias retidas, pois precisava saber quando haveria outra entrega. Hardman pegou o próprio painel e saiu comigo.
+O homem voltou a conversar com os responsáveis pela segurança. Antes de sairmos, Clutcher perguntou se poderiam voltar a tratar das mercadorias retidas, pois precisava saber quando haveria outra entrega. Hardman pegou o próprio painel e saiu comigo.
 
 A caminho do alojamento, passei por um sujeito que tava distribuindo alimentos entre duas famílias. Tinha gente deitada sobre uns tecidos junto às paredes. A maioria deles havia acabado de chegar das regiões próximas aos terminais.
 

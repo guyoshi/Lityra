@@ -12,7 +12,7 @@ O Buni tava com água até a cintura, tentando soltar uma coisa que parecia uma 
 
 O grandalhão examinou a planta mais um pouco antes de devolvê-la à água.
 
-Luna tinha escolhido um lugar longe do porto, onde havia umas construções baixas erguidas entre as pedras. Os proprietários alugavam mesas e assentos, forneciam bebidas e deixavam que os visitantes utilizassem a praia. Uma estrada de carga passava atrás das construções. Foi por ela que o pessoal da Supernova de Antares mandou transportar os recipientes de combustível até as naves.
+Luna tinha escolhido um lugar longe do porto, onde havia umas construções baixas erguidas entre as pedras. Os proprietários alugavam mesas e assentos, forneciam bebidas e deixavam que os visitantes utilizassem a praia. Uma estrada de carga passava atrás das construções. Foi por ela que o pessoal da Andrômeda mandou transportar os recipientes de combustível até as naves.
 
 Não tínhamos dinheiro pra passar muito tempo ali, mas as duas embarcações precisavam ser abastecidas, e a cápsula ainda tinha de receber algumas das peças que Tessel havia conseguido em Nacar. Aproveitei a oportunidade pra tirar a camisa.
 
@@ -272,7 +272,7 @@ Ela ergueu a cabeça.
 
 — Porra, não estraga o momento.
 
-Luna me deu um tapa no peito. Comecei a rir e perguntei se ela pretendia trocar a Supernova quando ficasse rica.
+Luna me deu um tapa no peito. Comecei a rir e perguntei se ela pretendia trocar a Andrômeda quando ficasse rica.
 
 — Não sei. Gosto daquela nave. Tem um monte de lugar aonde ainda queria ir com ela.
 
