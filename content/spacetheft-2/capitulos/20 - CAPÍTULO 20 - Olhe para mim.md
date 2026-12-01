@@ -28,7 +28,15 @@ O androide permaneceu junto de Amanda enquanto o guarda consultava as ordens no 
 
 Atravessaram a doca. Alguns dos Dales que trabalhavam ali pararam para observá-la. Amanda reconheceu uma moça da origem oeste, que virou o rosto assim que seus olhares se encontraram. Mais adiante, um homem apontou na sua direção e falou alguma coisa que não conseguiu ouvir.
 
-Teve vontade de chamar a moça pelo nome. Lembrou-se de quando as duas esperavam a liberação das subnaves, depois dos exercícios, e a garota reclamava do cheiro de óleo que ficava nas roupas. Talvez tivesse perdido alguém em Belzetar. Amanda preferiu continuar andando.
+Teve vontade de chamar a moça pelo nome. Lembrou-se de quando as duas esperavam a liberação das subnaves, depois dos exercícios, e a garota reclamava do cheiro de óleo que ficava nas roupas. Talvez tivesse perdido alguém em Belzetar. Um dos mecânicos levantou o pulso para filmá-la. A moça baixou-lhe o braço.
+
+— Deixa a Amanda, cara.
+
+— Tão perguntando na Unidale se foi ela que voltou.
+
+— E daí?
+
+Amanda preferiu continuar andando.
 
 O corredor que levava ao núcleo estava diferente. As paredes haviam recebido um revestimento novo e os antigos sinais de emergência tinham sido substituídos por projeções azuis. Em vários lugares ainda havia trabalhadores instalando cabos. A Lebargan parecia estar se recuperando bem.
 
