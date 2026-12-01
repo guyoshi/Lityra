@@ -162,7 +162,7 @@ Jelles abriu uma projeção. Nela aparecia uma embarcação de transporte com a 
 
 — Encontramos a Limiar Estelar na extremidade de um campo de destroços. Os registros recebidos indicam que sua propulsão está inoperante. Há três recipientes de carga na seção central. O manifesto está incompleto, mas a identificação dos recipientes foi confirmada. Sua tarefa consiste em recuperá-los intactos.
 
-A identificação 731 aparecia no canto da imagem. Jasmey tentou ampliar a fotografia de um dos volumes com o próprio bracelete, mas o conteúdo não constava no registro que lhes havia sido disponibilizado.
+A identificação 731 aparecia no canto da imagem. Os braceletes receberam as instruções de missão e abriram os canais reservados à equipe. Jasmey tentou ampliar a fotografia de um dos volumes com o próprio bracelete, mas o conteúdo não constava no registro que lhes havia sido disponibilizado.
 
 — A tripulação? — perguntou Peron.
 
@@ -192,7 +192,7 @@ Nastácia aproximou-se da imagem e destacou os três recipientes.
 
 — Traga o que restar e registre o estado em que encontrou os volumes.
 
-Ela autorizou a partida. Jasmey esperou que a mulher estivesse fora do alcance para dar um tapa nas costas de Eric.
+Ela autorizou a partida. Peron pediu que todos confirmassem o funcionamento dos comunicadores, do escudo de emergência dos trajes e dos propulsores de pulso. Eric verificou também a gravação da missão. Jasmey esperou que a mulher estivesse fora do alcance para dar um tapa nas costas de Eric.
 
 — Eu sabia que a capitã tinha bom gosto.
 
