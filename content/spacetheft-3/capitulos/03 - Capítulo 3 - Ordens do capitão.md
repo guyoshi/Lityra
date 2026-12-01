@@ -258,7 +258,7 @@ Ergui a pistola.
 
 — Tira essa porra da mão.
 
-Ela manteve a arma na direção de Vivian. Estavam tão próximas que não tive coragem de puxar o gatilho.
+Ela manteve a arma na direção de Vivian. Estavam tão próximas que não tive coragem de puxar o gatilho. O Temparalizador tava na oficina, mas, mesmo se conseguisse buscá-lo, de nada adiantaria incluir Luna na mesma bolha que Vivian. A desgraçada ainda conseguiria atirar.
 
 — Não vim atrás de ti, querido. Tô precisando da ajuda da tua amiga.
 
