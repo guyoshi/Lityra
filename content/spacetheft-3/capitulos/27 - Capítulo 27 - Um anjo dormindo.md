@@ -38,7 +38,7 @@ Vi uma cadeira aparecer na rampa.
 
 O Hardman vinha sentado nela, com a bolsa sobre as pernas. Tinha uma porrada de faixas numa das pernas e os mesmos óculos de sempre, um pouquinho tortos.
 
-— Porra, Hardman. Arranjou um veículo só pra ti?
+— Porra, Hardman. Até arranjou um veículo só pra você?
 
 O sujeito ergueu a cabeça.
 
@@ -58,9 +58,9 @@ Passei a mão pelas costas dele e fiquei quieto.
 
 Kurt aproximou a cadeira. Hardman soltou-me depois de algum tempo e deixou que o ajudássemos a sentar.
 
-— Por que não entrou naquela maldita nave, Jasmey?
+— Eu pedi que entrasse naquela maldita nave, Jasmey.
 
-— Tava indo entrar. Tu viu.
+— Tava tentando, cara. A plataforma caiu.
 
 — Achei que tivesse morrido.
 
@@ -86,7 +86,7 @@ Kurt entregou ao Tessel uma unidade de armazenamento que Kord havia encaminhado 
 
 Tessel apontou pro lugar onde eu havia deixado uma das mãos sobre a parede.
 
-— Tu mal consegue subir uma escada.
+— Mal consegue subir uma escada.
 
 — Consigo subir duas.
 
@@ -94,9 +94,11 @@ Luna começou a rir.
 
 Kurt conduziu Hardman até o compartimento dos passageiros. Fui atrás deles. O rapaz perguntou ao engenheiro onde preferia deixar a bolsa e esperou que ele escolhesse um lugar perto da mesa.
 
-— Posso arranjar uma cadeira melhor — disse Kurt.
+Kurt examinou as rodas da cadeira.
 
-— Esta serve. Preciso apenas de alguma coisa para apoiar a perna.
+— Posso perguntar ao Grall se tem uma melhor aqui, Lias.
+
+— Esta serve, Kurt. Gostaria apenas de manter a perna apoiada.
 
 O sujeito foi buscar um dos suportes que utilizavam junto aos assentos. Quando voltou, Hardman mostrou como deveria colocá-lo. Kurt fez o que ele pediu e perguntou se estava confortável.
 
@@ -106,7 +108,7 @@ Sentei do outro lado da mesa.
 
 O engenheiro levantou os olhos.
 
-— Não precisa. Já tenho problemas suficientes com a sua presença.
+— Não comece, Jasmey. Já tenho problemas suficientes com a sua presença.
 
 Ri. Kurt também.
 
@@ -122,9 +124,9 @@ Hardman abriu a relação de imagens. Reconheci uma das estruturas que sustentav
 
 — Zekko e Dalia estão ajudando nos reparos. Rigel e Vega continuam trabalhando com a Costurada. Dotty também conseguiu sair.
 
-— E aquele bicho desgraçado?
+— A Dotty conseguiu abrir o lugar onde o Obscuro tava?
 
-— Não sabemos, Jasmey. Dotty tentou abrir o recinto antes de sair. Não conseguimos ver o que aconteceu com aquela parte da Fera.
+— Tentou, Jasmey. Perdemos a imagem daquela parte da Fera durante a descida. Não sabemos o que aconteceu com ele.
 
 Olhei mais uma vez pros destroços. A mulher tinha passado um tempão cuidando daquela criatura. Imaginei o que devia ter sido deixar o bicho lá dentro.
 
@@ -132,13 +134,11 @@ Hardman abriu a relação dos trabalhadores. O nome de O’reilly tava junto aos
 
 Passei o dedo sobre aquela linha.
 
-— A gente pelo menos conseguiu se despedir do Genrir, Hardman.
+— Pelo menos a gente conseguiu se despedir do Genrir, Hardman.
 
-O engenheiro abaixou o painel.
+O engenheiro abaixou o painel. Apontei pro nome do barbudo.
 
-— Eu sei.
-
-— E o barbudo vai ficar naquela porra de lugar?
+— Não vão parar de procurar ele lá, né?
 
 Hardman demorou a responder.
 
@@ -158,7 +158,7 @@ Voltei a olhar pra ele.
 
 — Você precisa descansar.
 
-— Tu também, cara.
+— Você também, cara.
 
 Saí.
 
@@ -176,17 +176,19 @@ O sujeito voltou algumas horas depois e perguntou se precisava de outra coisa.
 
 Tessel olhou pra comida.
 
-— Não gostou?
+Tessel levantou a tampa do recipiente. Não tinha mexido na comida.
 
-— Tô sem fome.
+— Vou trazer outra coisa mais tarde, Badrock.
+
+— Não precisa, cara. Tô sem fome.
 
 Ele recolheu o recipiente.
 
-— Vou deixar outra coisa aqui quando passar.
-
 Na volta seguinte, encontrei Hardman numa das salas em que Tessel costumava trabalhar com os equipamentos de Valon. O feniciniano examinava uma peça junto à bancada, e o engenheiro havia colocado o painel sobre uma mesa mais baixa. Kurt tava ajudando a organizar uns cabos.
 
-— Finalmente conseguiram mandar os registros pro velho? — perguntei.
+Apontei pra peça que Tessel examinava.
+
+— Finalmente conseguiram mandar os registros pro velho?
 
 Tessel mostrou a relação das gravações.
 
@@ -208,7 +210,7 @@ Sentei perto dele.
 
 O sujeito parou de trabalhar.
 
-— Eu tava puto com aquele filho da puta do Ulysses. E falei um monte de merda contigo.
+— Eu tava puto com aquele filho da puta do Ulysses. E descontei em você, cara.
 
 Hardman olhou pra mim.
 
@@ -228,7 +230,7 @@ O engenheiro voltou a colocar a ferramenta sobre a mesa.
 
 Ficamos quietos durante um tempinho. Olhei pro armário em que o Tessel havia guardado as coisas que estávamos utilizando.
 
-— Mas tu continua sendo insuportável.
+— Mas continua sendo insuportável.
 
 — E você continua sendo um idiota.
 
@@ -256,11 +258,11 @@ Nas voltas seguintes, continuei tentando encontrar alguma coisa que pudesse faze
 
 Grall passava bastante tempo na doca. O sujeito havia conseguido falar com Kord através de um dos relés utilizados pela Costurada. Quando fui procurar o pirata, ouvi os dois discutindo a respeito de uma música que o Grall queria aprender.
 
-— Essa parte aí tu fez errado, desgraçado — dizia o careca pelo comunicador.
+— Essa parte aí tá errada, desgraçado — dizia o careca pelo comunicador.
 
 Grall bateu os dedos sobre uma caixa.
 
-— E quem disse que quero tocar igual a ti?
+— E quem disse que quero tocar igual a você?
 
 — Então para de me perguntar, porra!
 
@@ -326,7 +328,7 @@ Hardman não respondeu imediatamente.
 
 Olhei pro sujeito.
 
-— Tô feliz que tu tenha saído.
+— Tô feliz que tenha saído de lá, Hardman.
 
 Ele assentiu.
 
@@ -346,7 +348,7 @@ Fomos até o salão. A mulher pediu água, e eu peguei duas canecas. Sentei com 
 
 Luna tava com uma roupa mais larga que as que costumava usar. Tinha retirado a proteção da mão. A pequena ferida parecia bem melhor.
 
-— Quanto tu gastou naquela frota, mulher?
+— Quanto gastou naquela frota, mulher?
 
 — Bastante.
 
@@ -360,9 +362,9 @@ Ela olhou pro visor e sorriu.
 
 — Pode pagar com trabalho.
 
-— Que tipo?
+— Se for pra pilotar, meu preço também subiu.
 
-— Depois eu penso.
+— Depois eu penso, querido.
 
 A mulher bebeu um pouquinho. Ficamos olhando as naves mais próximas da Andrômeda. Algumas tinham os cascos tão diferentes que eu não entendia como a Hex conseguia organizar as viagens de todas elas.
 
@@ -372,7 +374,7 @@ Apontou pra uma embarcação que tinha uma parte dourada junto ao casco.
 
 — O sujeito queria me cobrar até pra levar comida pra tripulação. Eu disse que comprava a nave se ele continuasse reclamando. Acabou aceitando o valor que ofereci.
 
-— Tu ia comprar?
+— Ia comprar mesmo?
 
 — Claro que não.
 
@@ -422,7 +424,7 @@ Luna tinha deixado os cabelos espalhados sobre o travesseiro.
 
 — Podia ter me dado esse.
 
-— O teu era bem mais barato.
+— O seu era bem mais barato.
 
 Ri.
 
@@ -432,13 +434,9 @@ Ela bateu de leve sobre o espaço ao lado dela.
 
 Sentei na beirada da cama. Luna estendeu a mão. Peguei-a com a esquerda.
 
-— Tá precisando de alguma coisa?
+— O Tessel já veio aqui, princesa? Quer que eu chame ele?
 
-— Só queria conversar.
-
-— O Tessel já veio aqui?
-
-— Já.
+— Já veio, querido. Senta um pouquinho. Só queria conversar.
 
 Ela olhou pro visor.
 
@@ -470,7 +468,7 @@ Ela começou a sorrir.
 
 — Caro, querido.
 
-— Tu sempre foi cara.
+— Sempre foi cara, princesa.
 
 Luna riu. Fiquei olhando pra ela. Tinha umas mechas de cabelo junto à boca, e afastei-as com a mão de metal. A mulher fechou os olhos por um instante.
 
@@ -478,7 +476,7 @@ Luna riu. Fiquei olhando pra ela. Tinha umas mechas de cabelo junto à boca, e a
 
 — Lembro.
 
-— Tu me deixou lá sentado esperando que nem um idiota.
+— Você me deixou lá sentado esperando que nem um idiota.
 
 — Você era um idiota.
 
@@ -494,7 +492,7 @@ Ela abriu um sorriso.
 
 Comecei a rir. Tinha passado tantas voltas reclamando daquela porra de mulher que nem sabia mais quantas vezes havíamos tido aquela conversa.
 
-— Tu podia pelo menos ter deixado uma garrafa de necroriano pra gente.
+— Podia pelo menos ter deixado uma garrafa de necroriano pra gente.
 
 — Eu também tive despesas, querido.
 
@@ -504,7 +502,7 @@ Comecei a rir. Tinha passado tantas voltas reclamando daquela porra de mulher qu
 
 Olhei pra mão dela.
 
-— Tu acha que o Kurt vai acabar viajando com ele?
+— Será que o Kurt vai acabar viajando com ele?
 
 — Acho que ele gostaria.
 
@@ -522,11 +520,11 @@ Ela acariciou minha mão. Ficamos quietos um pouco.
 
 — Hum?
 
-— Aquela praia em Valon...
+— Aquela praia...
 
 A mulher virou um pouquinho o rosto na minha direção.
 
-— Eu gostei de ter ido contigo.
+— Gostei de ter ido lá com você, princesa.
 
 — Eu também gostei, querido.
 
@@ -566,7 +564,7 @@ Toquei seu rosto.
 
 A mulher continuava com os olhos fechados. Afastei a mão que segurava a minha e tentei sentir alguma coisa junto ao pulso dela. Não consegui.
 
-— Luna, porra.
+— Luna, porra. Acorda aí, mulher.
 
 Deixei a mão sobre a cama e fui até a porta.
 
@@ -578,7 +576,7 @@ Tessel entrou com um aparelho. Kurt veio atrás dele. O feniciniano pediu espaç
 
 O sujeito examinou os indicadores. Pedi que fizesse alguma coisa. Ele colocou o aparelho sobre a mesa e pediu a Kurt que trouxesse a unidade médica do corredor.
 
-— Tessel, porra, chama alguém!
+— Tessel, o que precisa? Eu posso buscar alguma coisa.
 
 O sujeito olhou pro Kurt.
 
@@ -594,9 +592,7 @@ Olhei pra Luna.
 
 Tinha uma parte do cabelo sobre o travesseiro e outra junto ao ombro. Os olhos fechados, a boca um pouquinho aberta. Parecia um anjo dormindo naquela porra de cama.
 
-Peguei a mão dela e levei-a até meu rosto. Tentei dizer alguma coisa.
-
-Acabei chorando.
+Peguei a mão dela e levei-a até meu rosto. Tentei dizer o nome dela mais uma vez. Acabei chorando.
 
 Kurt sentou-se do outro lado da cama. Segurou a outra mão de Luna e abaixou a cabeça. Tessel ficou de pé junto ao aparelho até que Hex entrou no quarto. A mulher olhou pra cama, depois pro Tessel. Deixou o comunicador sobre a mesa e foi até Kurt.
 
