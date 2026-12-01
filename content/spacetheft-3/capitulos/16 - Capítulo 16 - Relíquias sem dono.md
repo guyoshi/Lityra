@@ -16,11 +16,13 @@ O’reilly foi até o comando. Acompanhei-o depois de guardar o traje e a bolsa 
 
 Tínhamos combustível suficiente pra chegar à região que Hardman encontrara em Silens. O problema era o caminho de volta. O piloto que tava no comando mostrou a última relação de postos comerciais naquela direção. O mais próximo ficava consideravelmente afastado do cinturão.
 
-— Se a gente for lá, vai ter que desviar um bocado — disse O’reilly.
+O’reilly passou o dedo pela rota que nos levaria ao posto.
 
-— E pagar pelo combustível.
+— Olha o tanto de combustível que vamos gastar só pra chegar onde vendem combustível, irmão.
 
-— É, irmão. Geralmente é assim que funciona.
+— Maravilha. Vai sobrar alguma coisa pra comprar bebida?
+
+— Se achar um posto que aceite rum em vez de créditos, me avisa.
 
 Examinei as projeções. Havia duas rotas possíveis até a região marcada no mapa. Pedi ao piloto que calculasse o consumo pela mais curta. O’reilly continuou examinando a relação de mercadorias.
 
@@ -40,19 +42,19 @@ Antes de sairmos daquela região, o piloto encontrou um relé comercial que aind
 
 Buni ficou olhando pro painel depois de terminar.
 
-— Posso falar mais um pouquinho?
+Buni quase saiu do comando. Voltou e apontou para o painel.
 
-O barbudo reiniciou a gravação, acrescentando a nova parte à primeira.
+— Irmão, ainda dá pra falar com os meninos?
+
+O’reilly retomou a gravação, acrescentando a nova parte à primeira.
 
 — Ziggy, não come as coisas que o Lumo deixa cair, tá?
 
 O’reilly sorriu e enviou a mensagem. Esperamos até que o relé confirmasse o recebimento do arquivo. O operador ainda teria de encaminhá-lo ao transporte que servia Noxara.
 
-— Pronto, irmão. Assim que conseguir uma resposta, eu te chamo.
+— O arquivo chegou ao relé, irmão. Assim que conseguir uma resposta, eu te chamo.
 
-— Tá bom.
-
-Buni foi embora. Pedi que o piloto preparasse a dobra e, quando Hardman confirmou que tínhamos condições de partir, assumi o assento principal. Silens aparecia bem distante nos instrumentos. Não havia nenhuma embarcação próxima o suficiente pra nos impedir de sair.
+Buni olhou a indicação que o barbudo mostrou. Agradeceu e foi embora. Pedi que o piloto preparasse a dobra e, quando Hardman confirmou que tínhamos condições de partir, assumi o assento principal. Silens aparecia bem distante nos instrumentos. Não havia nenhuma embarcação próxima o suficiente pra nos impedir de sair.
 
 A Fera entrou em dobra.
 
@@ -60,13 +62,11 @@ Demoramos um bocado pra atravessar aquela região do espaço. Em uma das interru
 
 Encontrei os dois quando fui perguntar ao Hardman se já tinha descoberto alguma coisa nos arquivos. Seel tava segurando um pedaço de metal com a mão do braço que havia sido danificado.
 
-— Consegue mexer essa porra?
+— Deixa eu ver como ficou esse braço, Seel.
 
-O androide dobrou os dedos. O metal começou a se deformar.
+O androide dobrou os dedos sobre o pedaço de metal. A coisa começou a se deformar.
 
-— Sim.
-
-— Tá bom, já entendi.
+— Tá bom, porra! Já entendi.
 
 — A força do braço estava preservada — disse Hardman. — O problema era a unidade de disparo. Seel, espere até eu recolocar essa proteção antes de testar a arma novamente.
 
@@ -74,9 +74,9 @@ O androide depositou o pedaço de metal na bancada. Fiquei olhando pra coisa. Ti
 
 — Tu e o Buni podiam arranjar um trabalho demolindo naves.
 
-— O Buni está trabalhando com os alimentos.
+— Seria necessário encontrar outro responsável pelo cultivo — respondeu Seel.
 
-— Eu sei, Seel.
+Hardman começou a rir. Deixei o desgraçado terminar de arrumar as ferramentas.
 
 Hardman terminou de prender a placa, e Seel ajudou-o a arrumar as ferramentas. O engenheiro veio comigo até a sala onde havia deixado os registros de Silens.
 
@@ -84,25 +84,19 @@ Conseguíamos abrir outros arquivos desde que saímos da instalação, mas boa p
 
 — Esses aqui foram examinados pelo mesmo setor — explicou ele. — Mas não encontrei um documento que os relacione diretamente à Estrela Silver.
 
-— E essa coisa grande?
+— Essa coisa aqui parece grande pra caralho. Se for uma unidade parecida com a que alimenta o armamento da Lebargan...
 
-— Uma unidade de energia. Pelo menos é o que parece.
+Hardman ampliou o desenho.
 
-Apontei pro desenho de uma das peças.
+— Parece uma unidade de energia. Não sabemos o que alimentava. E lembre-se de que Nastácia já possui uma arma capaz de destruir populações inteiras, Jasmey.
 
-— Se tiver uma arma daquelas que usam na Lebargan...
+O engenheiro mudou a imagem. Perdi a vontade de brincar com aquela merda.
 
-— A Nastácia já possui uma arma capaz de destruir populações inteiras, Jasmey.
+— E se estiver atrás da mesma tecnologia que o pessoal de Luméria usa nas memórias? Vai ver descobriu um jeito de fazer a gente gostar dela.
 
-O engenheiro mudou a imagem. Havia perdido a vontade de brincar com aquela merda.
+Hardman tornou a abrir as datas das expedições.
 
-— Ela foi atrás do pessoal que mexe com memórias — falei. — Vai ver descobriu um jeito de fazer a gente gostar dela.
-
-— Ou quer impedir que alguém faça isso com os Dales.
-
-— Por que diabos ela iria procurar uma coisa dessas no meio de um monte de destroços?
-
-— Talvez seja mais antiga que a própria organização.
+— Pode estar procurando algo completamente diferente. Talvez até anterior à própria organização. Veja estas datas.
 
 Hardman abriu outra janela. O sujeito havia encontrado datas em registros de expedições que antecediam as consultas do Império. As referências a Silver eram bem mais recentes, mas estavam incompletas.
 
@@ -110,13 +104,13 @@ Hardman abriu outra janela. O sujeito havia encontrado datas em registros de exp
 
 Tive mais interesse nessa ideia. Se encontrássemos uma arma que os Dales nunca tivessem visto, talvez finalmente conseguíssemos chegar perto da Lebargan sem deixar metade dos nossos amigos no chão.
 
-— Quando chegar lá, me chama antes de desmontar a porra da arma.
+— Se encontrar alguma coisa com cara de arma, não começa a desmontar sem me chamar.
 
-— Primeiro precisamos encontrá-la.
+— Se encontrar alguma coisa, vou chamá-lo, Jasmey.
 
 Deixei o sujeito trabalhando.
 
-Durante as voltas seguintes, houve pouco que fazer além de ajudar com os serviços da nave e esperar. Buni passou boa parte do tempo na estufa, onde havia conseguido cultivar algumas plantas em recipientes que o pessoal das máquinas lhe arranjara. O grandalhão ficou puto quando um dos trabalhadores apanhou uma folha antes de ela crescer o suficiente. O sujeito ofereceu-lhe outra porção de comida e conseguiu salvar o restante da planta.
+Durante as voltas seguintes, houve pouco que fazer além de ajudar com os serviços da nave e esperar. Buni passou boa parte do tempo na estufa, onde havia conseguido cultivar algumas plantas em recipientes que o pessoal das máquinas lhe arranjara. O grandalhão ficou puto quando um dos trabalhadores apanhou uma folha antes de ela crescer o suficiente. Acabei chegando lá bem na hora em que Buni explicava ao sujeito como escolher uma folha sem estragar o resto. Ofereceu-lhe uma porção de comida e pediu que, da próxima vez, viesse falar com ele antes de arrancar as coisas.
 
 Kord encontrou um jeito de utilizar o tempo livre. Tava ensinando uma canção a dois dos pilotos. Vivian sentava-se perto deles e marcava o ritmo batendo com os dedos sobre a mesa. Certa vez, quando passei pela sala, ouvi Genrir cantando junto. O desgraçado cantava mal pra caralho. Continuei andando.
 
@@ -138,9 +132,9 @@ Hardman veio pro lado do meu assento.
 
 O engenheiro ampliou uma região do cinturão. A concentração de metal aumentava naquela direção. Reconheci o formato de algumas embarcações, mas outras tinham estruturas que eu jamais tinha visto. Uma delas possuía uma série de anéis presos a um corpo central. Apenas uma parte dos anéis permanecia no lugar.
 
-— Isso é tudo nave?
+— Porra, Hardman, quantas naves precisaram destruir pra encher esse lugar de metal desse jeito?
 
-— A maior parte do que os sensores identificaram, sim.
+— Ainda não consigo distinguir quantos cascos inteiros há ali. E prefiro não presumir que tenham vindo todos do mesmo lugar.
 
 Genrir chegou com Kord. O careca trazia o Cronógrafo aberto sobre a palma da mão.
 
@@ -154,9 +148,13 @@ O engenheiro conectou o Astrolábio aos instrumentos da nave e examinou as estru
 
 — Jasmey, olha isso. Essa nave aqui tem placas de proteção que reconheço. A outra utiliza uma estrutura interna completamente diferente.
 
-— Qual vale mais?
+Aproximei o dedo da maior estrutura.
 
-— Estou tentando descobrir de onde vieram.
+— E essa coisa aqui? Dá pra vender alguma parte dela?
+
+Hardman deslocou a imagem pro lado.
+
+— Quando descobrir de onde vieram, talvez consiga lhe dizer o que podemos aproveitar.
 
 — Descobre também quanto vale, porra.
 
@@ -168,17 +166,17 @@ O sujeito apontou pra uma das unidades externas. Hardman aproximou a imagem e co
 
 — Se conseguirmos retirar uma dessas, vamos economizar bastante.
 
-— Aquela é minha — falei.
+— Vou entrar naquela ali — falei.
 
-Genrir olhou pro engenheiro.
+Genrir virou o painel pro Hardman.
 
-— Eu achei primeiro.
+— Mostra a outra pro capitão. Essa aqui eu achei primeiro.
 
-— Tu achou uma nave cheia de buraco. Eu vou achar a parte que presta.
+— Tu achou uma nave cheia de buraco, caolho.
 
-Kord deu uma risadinha. Genrir apontou pra outra embarcação que aparecia junto à primeira.
+Kord deu uma risadinha. Genrir apontou pra outra embarcação.
 
-— Tem duas. Escolhe uma, Badrock.
+— Pois escolhe a que tem menos buraco, Badrock. Quero ver o que tu vai tirar de lá.
 
 Olhei pras duas naves. A que o caolho havia escolhido parecia ter um compartimento bem maior. A outra tinha uma parte considerável do casco preservada.
 
@@ -194,11 +192,11 @@ O engenheiro ajustou os óculos e voltou a examinar os dados. O’reilly pediu q
 
 Buni apareceu junto à doca trazendo recipientes de comida. Vivian havia levado a bolsa médica e o traje. Kord ajudou-a a acomodar as coisas na Costurada. Hardman trouxe ferramentas, cabos de segurança e o Astrolábio. Zekko entregou-lhe o gravitador que havíamos recuperado na Fera. Conseguira restaurar parte da carga, mas pediu que deixássemos o aparelho na Costurada pra movimentar os volumes depois que chegassem. Hardman concordou. No interior dos destroços, onde havia estruturas soltas por todo lado, não queria utilizar os impulsos do gravitador. Genrir pegou um equipamento de corte e conferiu a carga antes de guardá-lo.
 
-— Tu vai querer entrar nessa merda? — perguntei ao Buni.
+Buni mostrou os braços quando fui conferir a relação do pessoal que viria conosco.
 
-— Se tiver coisa pesada, eu posso ajudar.
+— O Hardman disse que tem coisa pesada, Jasmey. Se precisar, eu carrego.
 
-— Então bora, grandalhão.
+— Então guarda a comida ali e bora, grandalhão.
 
 O mesmo piloto que nos buscara em Silens veio conosco. Zekko ficou na Fera com os outros pilotos, aguardando nossa posição. Deixamos a nave maior numa região onde a trajetória dos destroços permitia uma aproximação segura da Costurada.
 
@@ -224,11 +222,13 @@ Era um pedaço de roupa. O grandalhão deixou-o passar e agarrou a alça junto �
 
 Genrir passou por mim e entrou numa abertura.
 
-— Achei o caminho pra torre.
+— A torre fica depois dessa abertura, Badrock.
 
-— Espera o Hardman, porra.
+— Espera o Hardman examinar o chão, porra.
 
-— É só ali.
+Genrir iluminou o compartimento adiante.
+
+— O piso ainda tá inteiro.
 
 O caolho colocou um pé no chão do compartimento seguinte e foi puxado pra baixo. Bateu com o joelho numa placa, soltando um palavrão. O cabo que trazia preso ao traje esticou.
 
@@ -246,9 +246,11 @@ No compartimento seguinte, Genrir encontrou o acesso à unidade externa. A torre
 
 — Essa aqui nos serve. Podemos retirar o conjunto menor sem desmontar a torre.
 
-— E a outra nave? — perguntei.
+Olhei na direção da abertura pela qual havíamos entrado.
 
-— Jasmey, vamos terminar de retirar esta primeiro.
+— Se o Genrir já achou a parte dele, dá pra eu ir examinar a outra nave?
+
+— Quando terminarmos de retirar este conjunto, Jasmey.
 
 Genrir bateu no meu ombro.
 
@@ -276,9 +278,9 @@ Atravessamos uma região em que o piso havia sido arrancado. Hardman apontou pra
 
 Genrir iluminou o recipiente. A parte da frente era de um metal escuro, trabalhado, e havia uma série de pequenas peças douradas na borda.
 
-— Vai vender essa caixa de merda por quanto?
+— Vai me dizer que pretende ganhar de mim com uma caixa, Badrock?
 
-— Mais do que tua cara vale.
+— Olha o acabamento dessa merda, caolho. Nem preciso saber o que tem dentro.
 
 O’reilly segurou o recipiente enquanto eu examinava a fixação. A tampa havia sido presa por duas travas, mas não conseguimos abri-la. Hardman pediu que não utilizássemos a ferramenta ali antes de saber o que havia dentro.
 
@@ -296,9 +298,9 @@ Kord chamou pelo comunicador antes que terminássemos.
 
 — Tem uma merda vindo na nossa direção. A gente vai mudar de posição.
 
-— Que merda, Kord?
+— É grande, Kord?
 
-— Uma peça comprida. Já passou pela outra nave e tá vindo pra cá.
+— Comprida pra caralho. Já passou pela outra nave. Segura as coisas aí que o piloto vai precisar sair da frente.
 
 Kord liberou comprimento no cabo principal antes que o piloto deslocasse a Costurada. Hardman pediu que nos mantivéssemos presos à estrutura e começou a guardar as ferramentas. Genrir entregou o equipamento de corte a Seel, que o prendeu ao traje. O’reilly chamou Buni, que vinha com o recipiente. Atravessamos a abertura da sala e chegamos ao lugar onde faltava parte do piso.
 
@@ -326,7 +328,7 @@ O grandalhão prendeu a carga junto à parede, usando a sobra do cabo que O’re
 
 O androide levou O’reilly até a travessa. O barbudo conseguiu transferir a fixação pouco antes que a outra estrutura se soltasse.
 
-— Todo mundo bem? — perguntou Kord.
+— Ouvi o impacto, Badrock! Tão todos presos?
 
 — Tamo tentando sair daqui, porra!
 
@@ -352,11 +354,11 @@ Tínhamos perdido a bolsa de ferramentas do Hardman. O gravitador continuava na 
 
 Buni voltou pra junto do recipiente, que continuava preso à parede. Pedi que o deixasse ali.
 
-— Mas tu queria levar, Jasmey.
+— Mas tu queria levar, Jasmey. Eu consegui prender ela direitinho.
 
-Olhei pro objeto.
+Olhei pro objeto. Tinha prometido ao desgraçado do Genrir que encontraria alguma coisa melhor que a peça dele.
 
-— Quero sair mais do que quero a caixa, grandalhão.
+— Deixa pra quem vier depois, grandalhão. Vem cá me ajudar.
 
 Buni deixou o recipiente preso à parede e veio conosco. Seel agarrou a placa. O androide fez força até conseguir deslocá-la o suficiente pra passarmos. Genrir atravessou primeiro e prendeu um cabo individual numa estrutura do outro lado. Recebeu O’reilly e Hardman, enquanto eu ajudava Buni a passar. Seel colocou a placa de volta devagar e veio por último.
 
@@ -416,35 +418,25 @@ Voltei à cabine. Kord havia registrado a trajetória da Costurada e conseguiu i
 
 Genrir veio até a cabine e ficou olhando pela projeção externa. Tinha um arranhão no capacete que trazia debaixo do braço.
 
-— Ô, Genrir.
+— Ô, Genrir. Valeu por me tirar da frente daquela placa, cara.
 
-O sujeito olhou pra mim.
+O caolho passou o polegar pelo arranhão do capacete.
 
-— Valeu.
+— Ia ter que voltar pilotando essa merda se a placa te acertasse.
 
-— Pelo quê?
+Soltei uma risada. O sujeito ficou olhando pras naves.
 
-— Por me tirar da frente daquela placa.
+— E foi mal por aquela merda em Noxara.
 
-O caolho assentiu e voltou a olhar pras naves.
+Genrir tornou a olhar pra mim. Mantive a Costurada na trajetória indicada por Kord. Havia uma rocha girando a uma boa distância da nossa rota.
 
-— E lá na Lebargan também — falei.
+— Tu tinha razão sobre a Lebargan, porra. O O’reilly pediu que a gente fosse embora. O Hardman também queria sair. Eu devia ter mandado todo mundo sair daquela sala. Mas queria trazer a Amanda de volta e fazer aquela filha da puta me ouvir.
 
-Dessa vez o sujeito virou a cabeça.
+O caolho demorou um pouquinho pra responder.
 
-— Que porra tu quer falar da Lebargan agora?
+— Eu sei, cara. Se tivesse ido contigo, também ia querer tirar ela de lá.
 
-Mantive a Costurada na trajetória indicada por Kord. Havia uma rocha girando a uma boa distância da nossa rota.
-
-— Eu devia ter mandado a gente sair daquela sala assim que o Hardman pediu.
-
-Genrir ficou quieto.
-
-— Tu tinha razão, porra. Eu queria ficar lá. Queria trazer a Amanda de volta e fazer aquela filha da puta me ouvir.
-
-— Eu sei, cara.
-
-— E eu não devia ter falado aquela merda pra ti em Noxara. Nem ter te acertado. Foi mal.
+— Não devia ter falado aquela merda do teu olho. Nem ter te acertado.
 
 O sujeito apoiou o capacete na perna.
 
@@ -458,7 +450,9 @@ O caolho riu baixinho. Depois ficou olhando pro painel.
 
 — Não consegui nem chegar perto do Crux, Genrir.
 
-— Pois é. Não quero ter que voltar sem mais ninguém.
+O caolho ajeitou o capacete debaixo do braço.
+
+— Quando o Skip me contou, ainda fui lá na torre. Tava com uma das ferramentas do Flint guardada junto às minhas coisas. Porra, cara, não quero ficar recolhendo as coisas do pessoal toda vez que vocês voltarem de algum lugar.
 
 Reduzi a velocidade da Costurada quando o indicador da Fera apareceu no painel.
 
@@ -492,9 +486,9 @@ Havia uma indicação muito fraca na projeção. Kord abriu o registro que tinha
 
 Hardman aproximou-se. A indicação desapareceu antes que pudesse examinar a segunda sequência inteira.
 
-— Registre a posição em que estávamos quando recebeu isso.
+Kord abriu o registro da posição antes que Hardman terminasse de pedir.
 
-— Já registrei.
+— Guardei a posição também, baixinho. Olha aqui.
 
 O careca pediu ao piloto que mantivesse a trajetória até conseguir outra leitura. Uma rocha passou à nossa esquerda, revelando uma região do espaço que parecia praticamente vazia. A indicação voltou a aparecer no Cronógrafo.
 
@@ -502,9 +496,11 @@ O careca pediu ao piloto que mantivesse a trajetória até conseguir outra leitu
 
 O engenheiro conferiu a sequência. As duas partes que Kord conseguira registrar coincidiam com a assinatura de Silens.
 
-— É ela — disse Kord.
+— Até que enfim achei essa porra, Hardman!
 
-— A transmissão é compatível. Precisamos chegar mais perto.
+O engenheiro comparou mais uma vez as sequências.
+
+— É a mesma assinatura. Precisamos chegar mais perto.
 
 O piloto corrigiu a trajetória na direção indicada pelo careca. Deixamos pra trás os destroços mais próximos. Havia uma região pouco iluminada entre a extremidade do cinturão e as estrelas que conseguíamos enxergar adiante.
 
@@ -520,15 +516,17 @@ Genrir inclinou-se sobre o painel.
 
 — A indicação está muito além da pedra — disse Hardman.
 
-Kord conservou a projeção aberta. O sinal ficava mais nítido à medida que nos aproximávamos, embora não houvesse nada na imagem externa que justificasse a presença daquela merda.
+Kord conservou a projeção aberta. O sinal ficava mais nítido à medida que nos aproximávamos, embora não houvesse nada na imagem externa que justificasse a presença daquela merda. De vez em quando desaparecia junto com outras transmissões daquela direção. Kord guardou dois intervalos quase iguais. Hardman pediu que conservasse os registros pra compará-los quando chegássemos mais perto.
 
 Seel veio até o comando e examinou as leituras que o piloto tava tentando interpretar.
 
 — Estamos corrigindo a trajetória com frequência crescente.
 
-— Tem alguma coisa errada nos propulsores? — perguntei.
+Olhei os indicadores dos propulsores. Nenhum acusava avaria.
 
-Hardman consultou outro instrumento.
+— Porra, Hardman, por que tá desviando tanto?
+
+O engenheiro consultou outro instrumento.
 
 — Espere. Reduza o impulso.
 
@@ -540,11 +538,11 @@ Hardman pediu uma leitura não óptica. A primeira imagem que conseguimos mostra
 
 Tinha alguma porra imensa na nossa frente.
 
-— É um planeta? — perguntou Genrir.
+Genrir tentou acompanhar o arco que aparecia na projeção.
 
-— Ao que parece, sim.
+— Caralho, isso aí tem tamanho de planeta.
 
-Fui até o visor. Procurei a borda da coisa entre as estrelas e só consegui distingui-la quando percebi que uma região inteira do espaço tava escondendo a luz que vinha de trás dela.
+Hardman aumentou a escala. Fui até o visor. Procurei a borda da coisa entre as estrelas e só consegui distingui-la quando percebi que uma região inteira do espaço tava escondendo a luz que vinha de trás dela.
 
 — Porra, Hardman. Esse negócio é preto.
 
