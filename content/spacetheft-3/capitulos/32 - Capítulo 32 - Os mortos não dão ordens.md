@@ -58,7 +58,7 @@ Nox examinou as leituras.
 
 — Consigo comparar com os arquivos de Silens.
 
-— Então fica com o Cronógrafo. Eu já guardei as frequências no comunicador.
+— Então fica com o Cronógrafo, Nox.
 
 O careca entregou-lhe o Cronógrafo. Nox guardou-o junto ao painel. Kord pegou uma das armas que os moradores tinham trazido e prendeu-a à cintura. Hardman abriu a bolsa e retirou o estojo do Astrolábio.
 
@@ -94,7 +94,7 @@ Fiquei com Kord, Vivian, Buni, Galáxia e o engenheiro. Alguns moradores tinham 
 
 Buni aproximou-se.
 
-— Será que o Vek levou os meninos pra enfermaria, Jasmey?
+— Será que levaram os meninos pra enfermaria, Jasmey?
 
 — Não sei, grandalhão. Se encontrar alguém que tava lá, a gente pergunta.
 
@@ -458,7 +458,7 @@ A mulher sorriu. Apontou pra proteção junto à orelha, e ele fez sinal de que 
 
 Hardman aproximou-se na cadeira. O barbudo se abaixou pra abraçá-lo.
 
-— Que porra fizeram com sua perna, meu amigo?
+— O que fizeram com sua perna, meu amigo?
 
 — Posso perguntar o mesmo sobre sua orelha.
 
@@ -568,7 +568,7 @@ Fiquei olhando praquela porra.
 
 Ele olhou pra mim.
 
-— Desde quando sabe montar essa porra, irmão?
+— Desde quando sabe montar esse bicho?
 
 — Depois eu te conto, irmão!
 
