@@ -382,6 +382,8 @@ O engenheiro comparava as posições que Rigel havia encaminhado ao painel.
 
 — Não enquanto essas embarcações estiverem entre nós e a barreira. E não temos como atravessar o campo de tiro delas com a proteção da Boêmia.
 
+Lembrei do Temparalizador. A segunda célula tinha se esgotado na Arca, e mesmo que o Hardman tivesse encontrado outra, não adiantaria ativar um campo daquele tamanho dentro da Boêmia. A porra da nave continuaria do lado de fora da bolha, cercada pelos Dales.
+
 A voz voltou ao canal.
 
 — Último aviso.
