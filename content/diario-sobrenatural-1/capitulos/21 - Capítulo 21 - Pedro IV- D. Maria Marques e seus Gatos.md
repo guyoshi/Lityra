@@ -146,7 +146,7 @@ Ela hesitou um segundo e assentiu.
 
 — Então muito bem-vinda ao time — falei, com o primeiro sorriso do dia.
 
-Fomos direto para a casa da Kelly, que precisávamos buscar. No portão, vi minha amiga sentada no chão, encostada no muro, fazendo carinho na cachorra dela, a Chéri.
+Fomos direto para a casa da Kelly, que precisávamos buscar. No portão, vi minha amiga sentada no chão, encostada no muro, fazendo carinho na cachorra dela, a Chérie.
 
 — Qual foi a desculpa que você deu pros seus pais? — perguntou Junior.
 

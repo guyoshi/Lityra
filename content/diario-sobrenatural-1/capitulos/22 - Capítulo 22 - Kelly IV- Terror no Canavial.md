@@ -404,7 +404,7 @@ As palavras dela doeram mais do que qualquer arranhão de cana. Mesmo no meio de
 
 O silêncio que seguiu foi pesado. Cada um afundou nas próprias teorias sobre culpa e fuga.
 
-Quando nos aproximamos de casa, Priscila diminuiu a velocidade, e o que vi me fez congelar por dentro. As aves estavam penduradas nos fios e nos postes, organizadas, como decoração de filme de terror. Cães, gatos, até ratos espalhados pela rua, todos imóveis, todos com os mesmos olhos brancos. Ao lado do portão, a Chéri, nossa golden retriever, parada, sem abanar o rabo, sem latir, olhando como o resto.
+Quando nos aproximamos de casa, Priscila diminuiu a velocidade, e o que vi me fez congelar por dentro. As aves estavam penduradas nos fios e nos postes, organizadas, como decoração de filme de terror. Cães, gatos, até ratos espalhados pela rua, todos imóveis, todos com os mesmos olhos brancos. Ao lado do portão, a Chérie, nossa golden retriever, parada, sem abanar o rabo, sem latir, olhando como o resto.
 
 Priscila entrou com o carro na garagem e parou.
 

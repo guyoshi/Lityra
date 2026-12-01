@@ -210,7 +210,7 @@ Ela tinha as chaves de casa e do portão. Eu também tinha, mas meus pais tomara
 
 — É a sua cara fazer isso, bonequinha de porcelana — retruquei, indo até a porta.
 
-Abri devagar e fechei com todo o cuidado. Chéri veio correndo, abanando o rabo.
+Abri devagar e fechei com todo o cuidado. Chérie veio correndo, abanando o rabo.
 
 — Nada de latir, menina — sussurrei. Vi um osso na casinha e joguei para os fundos do quintal, e ela foi atrás. Aproveitei para abrir o portão no menor barulho possível, atravessei a rua e segui direto para a casa do Vini.
 

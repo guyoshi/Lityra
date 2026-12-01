@@ -514,7 +514,19 @@ O homem olhou para o registro.
 
 — O pessoal que usa a passagem.
 
-Ele abriu outra solicitação. Amanda viu o nome de Teren junto a uma entrega de componentes. Havia uma observação sobre um recipiente que não fora recolhido.
+Elenko apareceu junto à entrada com um painel de solicitações. O encarregado pediu que esperasse. Quando Amanda se afastou do balcão, o rapaz aproximou-se dela.
+
+— Você viu o Vek por aí?
+
+— Foi pro conselho. Por quê?
+
+Elenko olhou pro encarregado antes de responder.
+
+— Tão me trocando de equipe outra vez. O pessoal não quer trabalhar comigo.
+
+— Fala com ele quando sair de lá.
+
+Elenko assentiu. Amanda voltou os olhos ao terminal. O encarregado abriu outra solicitação. Ela viu o nome de Teren junto a uma entrega de componentes. Havia uma observação sobre um recipiente que não fora recolhido.
 
 — Mais alguma coisa?
 

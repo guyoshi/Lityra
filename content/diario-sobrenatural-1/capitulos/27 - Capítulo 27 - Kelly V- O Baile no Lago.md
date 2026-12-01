@@ -318,11 +318,11 @@ Assenti e fechei a porta. Antes de sair de casa, fui até o armário debaixo da 
 
 — Me desculpa, Enzo, mas eu não posso continuar — falei, e fechei a porta.
 
-Uma hora e meia depois saímos. Entrei no carro do meu pai, ao lado de Priscila, com Chéri deitada no colo, pensando em tudo o que Vila Velha tinha sido e em tudo o que eu destruíra ali. O tio Leandro partira com o caminhão alguns minutos antes. Estávamos quase na saída para a estrada, com o sol se escondendo atrás das montanhas, quando Chéri começou a latir sem parar, num latido fino e desesperado, como se visse algo que não víamos. Meu pai diminuiu a velocidade até parar no meio da avenida.
+Uma hora e meia depois saímos. Entrei no carro do meu pai, ao lado de Priscila, com Chérie deitada no colo, pensando em tudo o que Vila Velha tinha sido e em tudo o que eu destruíra ali. O tio Leandro partira com o caminhão alguns minutos antes. Estávamos quase na saída para a estrada, com o sol se escondendo atrás das montanhas, quando Chérie começou a latir sem parar, num latido fino e desesperado, como se visse algo que não víamos. Meu pai diminuiu a velocidade até parar no meio da avenida.
 
 — Pai? Tá tudo bem?
 
-Ele não respondeu. Olhava fixamente para a frente, vidrado em algo muito além das casas e das árvores. Priscila tocou o ombro de minha mãe, sem resposta. Então, como se tivessem combinado, os dois abriram as portas ao mesmo tempo e saíram do carro. Olhei para Chéri e quase engasguei: os olhos dela estavam completamente brancos.
+Ele não respondeu. Olhava fixamente para a frente, vidrado em algo muito além das casas e das árvores. Priscila tocou o ombro de minha mãe, sem resposta. Então, como se tivessem combinado, os dois abriram as portas ao mesmo tempo e saíram do carro. Olhei para Chérie e quase engasguei: os olhos dela estavam completamente brancos.
 
 Encontramos nossos pais alguns passos à frente, encarando o horizonte com olhar de marionete.
 

@@ -98,9 +98,9 @@ Inveja. Simples assim. Não que eu não amasse os meus pais, mas eles viviam pre
 
 — E você? Com quem mora? — perguntou Junior.
 
-— Somos eu, meu pai, minha mãe, a Priscila e a Chéri.
+— Somos eu, meu pai, minha mãe, a Priscila e a Chérie.
 
-— Chéri? — Junior repetiu, curioso.
+— Chérie? — Junior repetiu, curioso.
 
 — Minha cachorra. Tenho ela desde filhote. É a única amiga que tenho no momento.
 

@@ -110,7 +110,7 @@ A luz que eu acendera se apagou, e o ambiente inteiro ficou mais frio.
 
 Uma brisa gelada tocou meu rosto. A porta de entrada estava entreaberta, e eu tinha certeza de que estava fechada quando desci. Fechei o armário, caminhei até ela e a abri um pouco mais. Lá fora, apenas o quintal e os portões. Pisquei.
 
-E então a vi: uma garota magra, de cabelos longos e muito suja, como se tivesse passado o dia brincando na terra, parada perto do muro direito. Eu a reconheci. Chéri começou a latir, olhando diretamente para ela.
+E então a vi: uma garota magra, de cabelos longos e muito suja, como se tivesse passado o dia brincando na terra, parada perto do muro direito. Eu a reconheci. Chérie começou a latir, olhando diretamente para ela.
 
 — O que você faz aqui? — perguntei.
 

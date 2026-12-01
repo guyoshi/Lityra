@@ -552,7 +552,7 @@ O Major esperou que Vek fechasse o arquivo.
 
 Vek confirmou a autorização no painel. Nastácia já havia passado à relação de peças necessárias à doca. Pediu que fossem retiradas duas unidades que ainda estavam em boas condições de uma embarcação que não seria recuperada naquela etapa. O oficial responsável pelos reparos anotou a instrução e deixou o salão.
 
-Vek abriu o segundo arquivo. A busca solicitada pela capitã havia produzido dezenas de registros, muitos deles incompletos. As rotas mais recentes eram fáceis de conferir. O problema estava nos arquivos anteriores, que tinham sido copiados de equipamentos antigos durante a reconstrução de Belzetar.
+Vek abriu o segundo arquivo. Entre os registros de acesso recuperados havia uma relação antiga de funcionários retirados do serviço. Reconheceu o nome de Loen. A autorização da retirada era de Jelles. A ficha terminava ali. Marcou o arquivo para conferência posterior antes de passar à busca solicitada pela capitã, que havia produzido dezenas de registros, muitos deles incompletos. As rotas mais recentes eram fáceis de conferir. O problema estava nos arquivos anteriores, que tinham sido copiados de equipamentos antigos durante a reconstrução de Belzetar.
 
 — Encontrei outras referências ao sistema de Vésper, capitã. Ainda estamos conferindo os itinerários.
 

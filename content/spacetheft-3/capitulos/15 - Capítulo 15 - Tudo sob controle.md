@@ -390,7 +390,7 @@ O caolho apontou pra uma rocha.
 
 Dessa vez fui.
 
-A Costurada surgiu acima da elevação. Reconheci a proteção amassada assim que virou o casco na nossa direção. O piloto baixou a embarcação até que os apoios tocassem o chão. A poeira se ergueu em torno da subnave e caiu devagar.
+A Costurada surgiu acima da elevação. Reconheci a proteção amassada assim que virou o casco na nossa direção. Lessa baixou a embarcação até que os apoios tocassem o chão. A poeira se ergueu em torno da subnave e caiu devagar.
 
 Kord guardou o Cronógrafo e acenou. A abertura da câmara de entrada se iluminou. O’reilly mandou Buni seguir com Vivian. O grandalhão entrou primeiro, levando as bolsas. Hardman e Kord foram atrás dos dois.
 
@@ -402,7 +402,7 @@ Genrir acompanhou Seel até a nave. Um dos guardas disparou. A proteção da Cos
 
 O caolho empurrou Seel pra dentro da câmara e fez sinal pra mim. Saí de trás da rocha e entrei na nave. Genrir veio logo atrás. O’reilly atravessou a abertura por último e acionou o fechamento. A porta externa se fechou a poucos passos de um dos guardas.
 
-O piloto acionou os propulsores antes que a câmara terminasse de pressurizar. Buni apoiou as costas contra a parede. Kord soltou um grito e agarrou uma das alças junto à porta. A nave começou a subir.
+Lessa acionou os propulsores antes que a câmara terminasse de pressurizar. Buni apoiou as costas contra a parede. Kord soltou um grito e agarrou uma das alças junto à porta. A nave começou a subir.
 
 — Todo mundo aí? — perguntou o piloto.
 
