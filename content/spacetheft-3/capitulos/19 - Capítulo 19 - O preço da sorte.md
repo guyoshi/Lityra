@@ -8,17 +8,27 @@ O sujeito sorriu e abriu a representação do terreno. Segui pelo corredor que h
 
 Quando a Costurada começou a subir com mais vontade, ouvi Silver perguntar ao Buni por que o chão tava inclinado. O grandalhão tentou explicar que era a nave, mas a menina pareceu ficar ainda mais confusa.
 
-— E por que as coisas não caem?
+— Por que o chão mudou de posição? As coisas não deveriam cair para aquele lado?
 
-— Porque a gente tem que prender elas, Silver.
+Buni mostrou a correia que passava sobre a barriga dela.
 
-— Eu estou presa.
+— É pra isso que serve esse negócio, Silver.
 
-— Pois é. Não vai cair.
+A menina examinou a correia dele.
+
+— Você também está preso.
+
+— Pois é. Se eu cair em cima de você, vai doer.
 
 Kord começou a rir. Vivian limpava os cabelos da menina com um pano, e o careca tava tentando convencê-la a deixar o restante da limpeza pra quando chegássemos à Fera.
 
-A chuva diminuiu à medida que subíamos. Ainda havia partículas batendo na parte dianteira da nave, mas já conseguia utilizar os instrumentos sem que as indicações de altitude variassem tanto. Hardman mandou que o piloto verificasse a possibilidade de comunicação com a Fera.
+A chuva diminuiu à medida que subíamos. Ainda havia partículas batendo na parte dianteira da nave, mas as indicações de altitude permaneciam estáveis. Kord não tinha registrado outro pulso desde que afastáramos o bicho. Genrir perguntou se o careca ia colocar o nome dele no relatório.
+
+— Vou escrever que você espantou uma minhoca, caolho.
+
+— Vai tomar no cu.
+
+Hardman mandou que o piloto verificasse a possibilidade de comunicação com a Fera.
 
 O sujeito tentou duas vezes. Na terceira, recebemos parte de uma transmissão.
 
@@ -46,13 +56,11 @@ Buni chamou a menina quando os primeiros pontos luminosos apareceram no visor. E
 
 Silver ficou olhando pela imagem externa que o piloto havia colocado no painel dos passageiros.
 
-— Aquilo tudo?
+Silver aproximou o rosto do painel.
 
-— Aquilo tudo.
+— Por que não apareciam lá embaixo? Tem mais dessas em outros lugares?
 
-— Tem muito mais?
-
-— Ih, pra caralho.
+— Ih, pra caralho. Quando a gente sair daqui, vai conseguir ver um monte.
 
 O careca olhou pra Vivian quando ela lhe deu um tapa de leve no braço.
 
@@ -96,11 +104,9 @@ Hardman fechou os olhos.
 
 A transmissão foi interrompida. Olhei pro engenheiro.
 
-— O cara nem respondeu.
+Ia abrir o canal de novo quando o piloto indicou a segunda nave. Uma parte da proteção lateral havia se deslocado, revelando o que parecia ser o conjunto de disparo.
 
-O piloto indicou a segunda nave. Uma parte da proteção lateral havia se deslocado, revelando o que parecia ser o conjunto de disparo.
-
-— Acho que respondeu, capitão.
+— Acho que não vai precisar perguntar de novo, capitão.
 
 O’reilly chamou a Fera e mandou que se afastassem das embarcações. O sujeito do outro lado queria saber onde deveria buscar a Costurada.
 
@@ -122,9 +128,11 @@ Hardman me olhou e fez sinal pra que eu não falasse. O’reilly abriu o comunic
 
 O’reilly interrompeu a transmissão. O barbudo ficou olhando pro painel.
 
-— Não perguntaram o que fomos fazer lá embaixo.
+— Engraçado, irmão. O Oberon não quis saber nem por que a gente desceu lá.
 
-— Também não pretendo contar.
+Olhei pro compartimento dos passageiros. Silver mexia na correia do assento.
+
+— Nem abre a porra do canal de novo.
 
 A segunda nave corrigiu a trajetória. Hardman pediu ao piloto que verificasse a possibilidade de alcançar a Fera antes que a embarcação se colocasse entre nós. Não conseguiríamos. A posição da nossa nave maior também tava ficando ruim. Se mantivesse a trajetória, teria de passar perto das duas embarcações que vinham do cinturão.
 
@@ -136,19 +144,19 @@ O’reilly esperou minha decisão.
 
 O barbudo transmitiu as instruções. Hardman indicou no painel uma rota que passava pela extremidade do cinturão. Teríamos de nos afastar de Abissar sem passar pelas outras duas embarcações.
 
-— A unidade de Síntese? — perguntei ao piloto.
+Indiquei a unidade de Síntese no painel.
 
-— Está disponível, mas não recomendo acioná-la aqui. Precisamos sair da influência do planeta e dos destroços.
+— Consegue me levar pra uma região onde dê pra ligar essa merda?
 
-— Maravilha. Vai me mostrando pra onde dá pra ir.
+— Está disponível, capitão. Mas ainda precisamos nos afastar do planeta e dos destroços.
+
+— Vai me mostrando por onde dá pra passar.
 
 Genrir veio até o comando, segurando-se nos apoios. O sujeito havia deixado o capacete junto ao assento, como eu, e tava olhando com interesse pra imagem das naves.
 
-— Quantas?
+Genrir contou as indicações com o dedo.
 
-— Quatro até agora.
-
-— Ah, só isso?
+— Quatro? Porra, Badrock, achei que tivessem mandado mais gente atrás de você.
 
 — Vai lá perguntar se tem mais, caolho.
 
@@ -170,25 +178,21 @@ A primeira nave veio atrás da gente.
 
 O piloto tentou acompanhar a distância. Aumentei o impulso e comecei a ouvir o aviso de que estávamos nos afastando da trajetória prevista.
 
-— Desliga essa porra.
-
-— É a trajetória de saída que...
-
-— Eu sei. Não tô mais indo pra lá.
+— Desliga esse aviso, meu caro. A gente não vai mais sair por onde tinha combinado.
 
 O sujeito desligou o aviso. A nave do Império tava vindo por cima, e a outra se deslocava pra região em que sairíamos da curva. O careca acompanhou a posição das duas, avisando quando a da esquerda começou a se afastar.
 
-— Badrock, se virar agora, vai ter uma na tua frente.
+— Badrock, se virar agora, vai dar de cara com uma delas.
 
-— Pois fala quando ela passar.
+— Pois me avisa quando passar, Kord.
 
-— Tu vai virar pra lá?
+O careca olhou pra projeção que eu tinha diante de mim.
 
-— Vou.
+— Vai passar por trás daquela merda?
 
 Genrir soltou uma gargalhada.
 
-— Deixa o careca falar a hora certa, porra.
+— Olha pro painel, careca! Fala a hora certa.
 
 Eu conservava a Costurada perto da camada mais alta da atmosfera. As partículas começaram a bater de novo na proteção dianteira. Hardman queria que me afastasse um pouquinho do planeta. Mandei que o piloto me mostrasse a altura mínima que poderíamos manter sem entrar na região de instabilidade.
 
@@ -212,19 +216,21 @@ O golpe atingiu a Costurada de lado. A cabine inteira vibrou, e meu chapéu caiu
 
 Olhei por cima do ombro. Uma das proteções que cobria a parte superior do compartimento de passageiros havia se partido. Buni tava tentando alcançar a bolsa de Silver, cujo suporte se soltou de um lado. Kord havia se abaixado junto ao assento, e a menina tava agarrada ao braço de Vivian.
 
-— Todo mundo bem?
+— TÃO TODOS AÍ?
 
-— Tamo bem! — respondeu Genrir.
+O’reilly olhou pros assentos. Genrir ajudou Kord a recuperar a posição.
 
-Genrir ajudou Kord a recuperar a posição e o careca conferiu o Cronógrafo, ainda preso ao suporte de sua roupa. Hardman abriu a leitura dos sistemas da parte traseira.
+— Tamo aqui, Badrock! Continua pilotando essa merda!
+
+O careca conferiu o Cronógrafo, ainda preso ao suporte de sua roupa. Hardman abriu a leitura dos sistemas da parte traseira.
 
 — Perdemos uma das unidades de correção lateral.
 
-— Dá pra continuar?
+— Se tiver que virar de novo, Hardman, o que vai acontecer?
 
-— Dá, mas tenha cuidado quando mudar de direção.
+— Vai precisar compensar a diferença com as unidades restantes. Não force os controles.
 
-— Porra, Hardman, tu quer que eu ande reto agora?
+— Logo agora que esses filhos da puta resolveram atirar.
 
 A nave do Império apareceu na imagem lateral. Virei a Costurada usando o impulso que ainda conseguia obter da unidade oposta. O piloto compensou a inclinação. Por um instante achei que fosse perder o controle, mas consegui trazer o eixo da nave de volta antes que os indicadores atingissem a região de alerta.
 
@@ -244,13 +250,11 @@ Acima da região escura, consegui ver uma porrada de pontos na projeção dos in
 
 — É ali que a gente vai.
 
-— Jasmey, você está sem uma unidade de correção.
+Hardman apoiou o dedo sobre a representação da unidade avariada.
 
-— Pois ainda tenho as outras.
+— Se entrar naquela região, Jasmey, talvez não consiga desviar de um objeto a tempo.
 
-— E não quero perder nenhuma delas.
-
-— Nem eu, caralho.
+— Se ficar aqui, vou ter que desviar de tiro. Prefiro as pedras.
 
 As duas embarcações que tinham vindo do cinturão finalmente conseguiram se aproximar da nossa trajetória. O careca indicou uma delas no painel. Se continuássemos direto na direção dos destroços, passaríamos perto demais.
 
@@ -266,11 +270,11 @@ Genrir chamou pelo comunicador interno.
 
 Ouvi Seel confirmar. Genrir perguntou por quanto tempo precisaríamos da unidade. Hardman respondeu que, se conseguíssemos recuperar parte do movimento, eu teria mais controle sobre a Costurada.
 
-— Então faz isso aí, grandalhão de lata.
+— Ouviu, grandalhão de lata? Vamos arrumar essa merda antes que o Badrock resolva virar de novo.
 
-— Não sou feito de lata.
+— Preciso que segure o painel enquanto retiro o conector — respondeu Seel.
 
-— Eu sei, porra!
+— Manda ver, porra!
 
 O piloto auxiliar soltou uma risada. Pedi que o sujeito voltasse a mostrar a posição das naves.
 
@@ -318,7 +322,7 @@ Genrir chamou o careca pelo comunicador.
 
 — Qual lado, Kord?
 
-— Em cima da gente. À direita.
+— Em cima da gente. À direita. Olha no painel!
 
 — Jasmey, não sai por aí! — disse Genrir. — Vai dar de cara com ela.
 
@@ -344,15 +348,15 @@ Acionei os propulsores e mandei o piloto procurar a região livre dos destroços
 
 A nave do Império tentou acompanhar nossa mudança de trajetória. Hardman pediu que conservássemos a unidade de correção abaixo do limite de funcionamento. O piloto apontou pra um espaço que se estendia pra fora do cinturão, e conduzi a Costurada naquela direção.
 
-— Seel, tá tudo bem aí? — perguntou Hardman.
+— Seel, confira se a temperatura subiu — pediu Hardman.
 
-— A unidade continua funcionando.
+— Permanece dentro do limite.
 
 Genrir respondeu pelo comunicador.
 
-— Ô, Badrock, depois tu paga essa porra de serviço, hein?
+— Ô, Badrock, depois quero receber por essa porra de serviço, hein?
 
-— Desconta da tua parte da recompensa.
+— Desconta da sua parte da recompensa.
 
 — Filho da puta!
 
@@ -364,11 +368,9 @@ Kord começou a rir. A voz do caolho veio de novo.
 
 A Costurada avançou entre os últimos destroços. Um dos sinais se afastou pra região superior. O outro continuava seguindo nossa trajetória. O piloto indicou a altura e a distância necessárias pra acionarmos a Síntese. Hardman fez a conferência dos sistemas de navegação e avisou que a unidade de correção precisaria permanecer desligada durante a manobra.
 
-— Dá pra sair?
+Aproximei o marcador da posição em que poderíamos iniciar a Síntese.
 
-— Assim que alcançarmos essa posição.
-
-— Desliga a unidade e manda o Seel voltar.
+— Falta pouco. Desliga a unidade e manda o Seel voltar.
 
 O engenheiro avisou aos dois. Genrir apareceu junto ao compartimento de passageiros e ajudou O’reilly a prender a proteção que havia se soltado. Seel recolheu as ferramentas e guardou-as. Buni se certificou de que as bolsas estavam fixadas, e O’reilly confirmou que todos haviam voltado aos assentos.
 
@@ -404,11 +406,11 @@ Hardman ainda tava conferindo os indicadores.
 
 — Tivemos sorte de não perder o outro propulsor de correção.
 
-— Sorte o caralho. Tu viu como eu passei por aquela nave?
+— Sorte o caralho, Hardman. Viu o tamanho da abertura por onde consegui passar?
 
-— Vi. Também vi o que quase aconteceu.
+— Vi a abertura, Jasmey. E também a indicação da unidade de correção quando você entrou nela.
 
-— Mas não aconteceu, porra!
+— Pois agora pode até mandar desligar essa porra!
 
 O engenheiro tirou os óculos e limpou-os na roupa.
 
@@ -426,13 +428,11 @@ Genrir entrou na cantoria e errou a letra antes do fim da primeira frase. O caol
 
 — A gente ganhou, Silver! — disse o grandalhão.
 
-— Ganhou o quê?
+A menina procurou alguma coisa na imagem externa.
 
-— A gente saiu de lá.
+— Mas vocês não trouxeram nada das outras naves.
 
-— E aquelas pessoas?
-
-— Ficaram lá.
+— Não precisava trazer, menina. A gente conseguiu sair de lá e aqueles caras ficaram pra trás.
 
 Ela pareceu satisfeita com a resposta. Vivian fez sinal pra que Kord chegasse perto. O careca se abaixou e mostrou à menina o jeito que Vivian batia os dedos na própria perna pra marcar o ritmo. Silver tentou acompanhar. Buni começou a cantar junto, utilizando uma letra que não era a mesma do Kord.
 
@@ -446,15 +446,15 @@ O barbudo tirou duas garrafas de água e um recipiente de comida. Genrir estende
 
 O’reilly entregou-lhe a garrafa. O caolho bebeu um pouco e voltou a falar comigo.
 
-— Ô, Badrock, fala a verdade. Qual foi a melhor parte?
+— Ô, Badrock, admite que a melhor parte foi quando mandei você virar.
 
-— Quando passei por baixo daquela nave.
+— A melhor parte foi quando passei por baixo daquela nave, caolho.
 
-— A hora que eu mandei virar, né?
+Genrir apontou a garrafa pra mim.
+
+— A hora que eu mandei virar. Foi o que eu disse, porra.
 
 — Não fode.
-
-— Foi o que eu pensei.
 
 Kord riu e pegou a outra garrafa. Dei um tapa no ombro do caolho e fui buscar a minha parte da comida. O sujeito deu uma risadinha e tentou se levantar do assento.
 
@@ -466,7 +466,7 @@ Genrir apoiou-se na lateral do banco. Pensei que tivesse se desequilibrado. Fui 
 
 O caolho olhou pra baixo. Levou a mão à região atingida e, quando a afastou, havia sangue na palma.
 
-— Que merda é essa?
+— Porra...
 
 O’reilly largou o recipiente que segurava.
 
@@ -480,7 +480,7 @@ Havia uma abertura pequena junto à costela. A proteção interna do traje tinha
 
 O engenheiro veio correndo. Seel afastou o banco móvel que obstruía parte do espaço, e Vivian pressionou a região do ferimento. O’reilly ajoelhou-se do outro lado e ajudou-a a abrir a bolsa. Genrir tentou pegar a mão da ruiva.
 
-— Calma, cara — falei. — Fica quieto aí.
+— Fica deitado, cara. A Vivian tá aqui.
 
 O sujeito respirava depressa. Vivian fez sinal pro Hardman, que tirou o aparelho médico da bolsa e aproximou-o do peito dele.
 
@@ -488,7 +488,7 @@ O sujeito respirava depressa. Vivian fez sinal pro Hardman, que tirou o aparelho
 
 Buni se afastou pra dar espaço ao engenheiro. Silver havia se levantado e Kord pediu que permanecesse junto ao assento. Voltei a olhar pro Genrir. O caolho tentou puxar o ar e abriu a boca sem conseguir dizer nada.
 
-— Vivian, pelo amor do caralho, ajuda ele.
+— Vivian, olha pra ele, porra! Ele não tá conseguindo respirar!
 
 A ruiva tirou uma das luvas que ainda usava e colocou a mão sobre a pele de Genrir, tentando ajudá-lo a regenerar o ferimento. Hardman acompanhava a leitura, chamando Genrir pelo nome.
 
@@ -496,7 +496,7 @@ A ruiva tirou uma das luvas que ainda usava e colocou a mão sobre a pele de Gen
 
 O sujeito mexeu a cabeça. Segurei sua mão.
 
-— Vai ficar tudo bem, cara.
+— Tô aqui, cara. Tô aqui.
 
 O’reilly preparou o material que Hardman pediu. A ruiva fez um sinal brusco. O engenheiro mudou a posição do aparelho e chamou Seel pra ajudá-lo. Genrir soltou o ar de uma vez. Senti os dedos dele afrouxarem entre os meus.
 
@@ -506,7 +506,7 @@ Hardman iniciou as tentativas de reanimação. O’reilly o ajudou, e Vivian con
 
 O engenheiro tornou a examinar a leitura. A Vivian tentava fechar o ferimento, mas o aparelho continuava sem indicar circulação.
 
-— Vamos, Hardman — falei.
+— Continua, Hardman.
 
 Ele tentou outra vez. Vivian tinha lágrimas no rosto. Kord se ajoelhou junto a ela, sem tocar em nenhum dos dois.
 
