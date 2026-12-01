@@ -264,7 +264,7 @@ Grall bateu os dedos sobre uma caixa.
 
 — Então para de me perguntar, porra!
 
-Grall começou a rir. Pedi que me deixasse falar com o careca.
+Grall começou a rir, mostrando os dois dentes de ouro. Pedi que me deixasse falar com o careca.
 
 — E aí, Badrock.
 
