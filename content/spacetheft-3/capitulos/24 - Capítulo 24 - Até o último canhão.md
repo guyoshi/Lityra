@@ -108,7 +108,7 @@ Rigel levantou-se quando me aproximei. Sentei no lugar dele e coloquei o tricór
 
 Ele assentiu e ocupou o assento auxiliar. Vega foi até o outro painel. Pedi ao Kord que verificasse os sinais das embarcações menores e encaminhasse as posições ao pessoal dos canhões.
 
-A região escura apareceu na imagem da popa. Aos poucos consegui distinguir as torres da Lebargan. A nave havia deixado parte da barreira de ocultação aberta e vinha acompanhando nosso deslocamento.
+A região escura apareceu na imagem da popa. Aos poucos consegui distinguir as torres da Lebargan. A nave havia desativado parte do campo de ocultação e vinha acompanhando nosso deslocamento. A barreira temporal quântica ainda tava intacta ao redor do casco. Dava pra distinguir a distorção da luz junto às torres.
 
 Puta merda. Tinha passado tantas voltas imaginando como voltaria praquela nave. Nunca tinha imaginado que estaria sentado nos controles da Fera, com uma porrada de canhões apontados pra minha antiga casa.
 
@@ -184,7 +184,7 @@ Vega recebeu a confirmação da doca. A Carvoeira já havia deixado a região, e
 
 Virei a Fera na direção da embarcação mais próxima. A porra da nave demorava muito mais pra responder que qualquer subnave que eu conhecia, mas o Rigel sabia distribuir o impulso entre as unidades. Pedi que me ajudasse a concluir a curva.
 
-— Canhão de proa, tá me ouvindo?
+— Canhão de prótons da proa, tá me ouvindo?
 
 — Tô, capitão.
 
@@ -196,7 +196,7 @@ A embarcação dos Dales disparou. Vi a proteção da proa se iluminar diante de
 
 — Agora, cara!
 
-O canhão da Fera acertou a parte dianteira da nave. O sujeito da torre gritou pelo comunicador. A embarcação se afastou da nossa trajetória, com uma parte da cobertura aberta. A outra tentou acompanhá-la e recebeu um disparo da torre lateral.
+O canhão da Fera acertou a parte dianteira da nave. O sujeito da torre gritou pelo comunicador. A embarcação se afastou da nossa trajetória, com uma parte da cobertura aberta. A outra tentou acompanhá-la e recebeu um disparo do canhão de choque da torre lateral. O impacto desviou a subnave da trajetória que vinha seguindo.
 
 — AÍ, PORRA!
 
@@ -213,6 +213,12 @@ A Fera recebeu um golpe na região lateral. O painel piscou, e Rigel precisou co
 — Hardman!
 
 — A barreira está interrompida naquele setor. Vou tentar recuperar a alimentação.
+
+— E a dobra, Hardman?
+
+— Os propulsores de correção estão comprometidos. Não conseguimos estabilizar a trajetória da bolha, e as naves estão próximas demais. Nem temos energia para sustentá-la sem desligar o restante da proteção.
+
+Olhei pras indicações de tiro. Aquele era o tipo de coisa que eu não gostava de descobrir no meio de uma porra de batalha.
 
 Outro golpe atingiu a proteção junto à base de um dos mastros. Vega chamou os trabalhadores que estavam no convés. Um deles respondeu que parte do caminho até a torre tava obstruída.
 
@@ -462,7 +468,7 @@ A iluminação das passagens havia parado de funcionar. Rigel levava uma lâmpad
 
 Seel afastou a proteção deformada. Kord esperou que Rigel confirmasse a passagem do trabalhador e veio com Hardman. Tinha aprendido um bocado de coisa com o Genrir, aquele desgraçado. Quando a Fera voltou a balançar e parte do piso cedeu, o careca conseguiu fazer o engenheiro se apoiar numa estrutura enquanto esperava que Seel encontrasse outro caminho.
 
-Atravessamos uma oficina. Dalia vinha do lado oposto com Zekko. O sujeito das máquinas carregava uma bolsa de ferramentas, e a mulher ajudava um trabalhador a manter-se de pé.
+Atravessamos uma oficina. Dalia vinha do lado oposto com Zekko. O sujeito das máquinas carregava uma bolsa de ferramentas, e a mulher ajudava um trabalhador a manter-se de pé. Trazia preso ao ombro o gravitador que os dois haviam usado pra liberar uma das passagens antes de sair das máquinas.
 
 — A Costurada tá lá embaixo! — disse Rigel.
 
