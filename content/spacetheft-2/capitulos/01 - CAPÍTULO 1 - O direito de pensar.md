@@ -128,6 +128,14 @@ Zella se agachou ao lado dele. A pintura das paredes estava sendo refeita e, mai
 
 — Só conversa com eles, Kole. Nem precisa falar das reuniões.
 
+O bracelete de Kole emitiu o sinal que costumava anunciar as missões. Abriu a relação e soltou um assobio.
+
+— Já tem missão de categoria A.
+
+— Deixa eu ver.
+
+Ele mostrou a Zella o objetivo do reconhecimento e as vagas disponíveis. Precisaria da autorização do encarregado para deixar a manutenção. Alguns Dales já discutiam nos comentários quanto receberiam pelo serviço. Kole fechou o aviso quando percebeu que Zella ainda esperava uma resposta.
+
 Kole pegou uma chave de ajuste e voltou para baixo do motor.
 
 — Você devia parar com isso.
