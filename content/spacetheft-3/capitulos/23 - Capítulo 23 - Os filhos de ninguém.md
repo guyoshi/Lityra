@@ -108,7 +108,7 @@ Uriah olhou pros demais.
 
 — Por enquanto, fica aqui sob vigilância. Vai ajudar a consertar o que conseguir, e a gente conversa de novo quando os feridos puderem vir falar. Ninguém vai sair por aí batendo nele. Entenderam?
 
-A mulher que havia reclamado da comida não respondeu. Levantou-se e pediu que Tala a ajudasse a voltar até o filho.
+A mulher que havia reclamado da comida não respondeu. Levantou-se com dificuldade e pediu que Tala a ajudasse a voltar até o filho.
 
 Rell quis saber se podia visitar a companheira. Uriah disse que alguém o acompanharia até lá.
 
@@ -268,11 +268,7 @@ Kord aproximou-se do painel.
 
 O careca leu a identificação e pediu ao Nox que procurasse se o mesmo código aparecia nos outros documentos. O sujeito encontrou uma ficha posterior, destinada à confirmação da entrega.
 
-Havia uma indicação do setor que recebera a criança.
-
-ALA 66.
-
-Fiquei olhando praquelas cinco letras e os dois números.
+A indicação do setor que recebera a criança apareceu junto ao código do bracelete: ALA 66. Fiquei olhando praquelas letras e os dois números.
 
 Tinha uma parte da sala onde costumávamos ficar quando alguém não conseguia terminar um exercício. Lembrava do chão, dos painéis, do jeito que o instrutor nos mandava permanecer com a cabeça baixa enquanto os outros terminavam de comer. Lembrava de um pirralho que vivia tentando roubar a minha porção e de como ele havia desaparecido depois de uma avaliação.
 
@@ -310,9 +306,7 @@ Nox fechou as imagens. Abriu novamente a relação de contratos e indicou o regi
 
 O sujeito abriu a identificação de uma embarcação. Tinha a proa destruída e uma porrada de destroços em volta.
 
-LIMIAR.
-
-Nox ampliou a identificação no manifesto. Inclinei-me sobre a bancada.
+Nox ampliou o manifesto. Reconheci o nome do transporte e me inclinei sobre a bancada.
 
 — Volta.
 
@@ -580,7 +574,7 @@ Silver perguntou pra onde íamos.
 
 Madame pediu que deixássemos com ela os contatos necessários caso precisassem sair do alojamento. Hardman encaminhou a lista, e Kord conservou os registros que Nox havia separado. O engenheiro colocou o Astrolábio e a unidade de armazenamento na bolsa. Seel despediu-se de Galáxia e veio conosco.
 
-Tala voltou pouco depois. O piloto concordara em nos levar até a região da última posição da Fera, se não houvesse embarcações hostis nas proximidades. Precisava que conseguíssemos embarcar na Fera ou voltássemos com ele.
+Tala voltou pouco depois. O piloto da Carvoeira, que aguardava autorização pra retomar o serviço das oficinas, concordara em nos levar até a região da última posição da Fera, se não houvesse embarcações hostis nas proximidades. Precisava que conseguíssemos embarcar na Fera ou voltássemos com ele.
 
 Passei no alojamento pra buscar o tricórnio e seguimos até a plataforma. O compartimento de carga do transporte tava ocupado por recipientes vazios que seriam utilizados no serviço seguinte. Ajudei o piloto a prendê-los junto à parede enquanto Hardman lhe mostrava a trajetória.
 

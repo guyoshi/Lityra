@@ -150,7 +150,7 @@ Darel apontou pro preço que havia apresentado. O barbudo puxou a projeção pra
 
 — Vamos conversar um pouquinho sobre isso, irmão.
 
-Deixei os dois negociando. Tava com fome e queria saber se o Buni tinha encontrado alguma coisa que prestasse pra comer. Passei pela região onde o grandalhão ajudava Mera com as plantas e encontrei-o carregando um recipiente de água.
+Deixei os dois negociando. Tava com fome e queria saber se o Buni tinha encontrado alguma coisa que prestasse pra comer. Passei pela região onde o grandalhão ajudava Senaia com as plantas e encontrei-o carregando um recipiente de água.
 
 — BUNI!
 
@@ -220,7 +220,7 @@ Ela sorriu.
 
 — Se tu precisar dele aqui, Madame, arranjo outro sujeito.
 
-— Eu e o Buni já conversamos. A Mera ofereceu um lugar perto das bancadas se precisarmos sair daqui. E a Galáxia vai ficar comigo.
+— Eu e o Buni já conversamos. A Senaia ofereceu um lugar perto das bancadas se precisarmos sair daqui. E a Galáxia vai ficar comigo.
 
 Olhei pra mulher sentada junto à Vivian.
 

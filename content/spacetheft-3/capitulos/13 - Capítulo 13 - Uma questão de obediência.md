@@ -128,7 +128,11 @@ Amanda largou o garfo.
 
 Vek examinou um pedaço de comida na ponta do garfo. Levou-o à boca antes de responder.
 
-— Teren perdeu o irmão.
+— Teren perdeu o irmão. O Klest queria tirar ele do serviço depois daquela discussão.
+
+— E tirou?
+
+— Não deixei. Ele tem gente pra sustentar.
 
 Amanda voltou a cortar o filé. A faca raspou contra o fundo do prato.
 
@@ -149,6 +153,14 @@ Amanda ergueu a cabeça.
 — Você viu?
 
 — Vi quando tiraram ele da cela.
+
+— Ele falou alguma coisa?
+
+Vek olhou para o próprio copo.
+
+— Perguntou de você. Eu disse que não sabia onde tava.
+
+Amanda ficou esperando que continuasse. Vek não voltou a falar.
 
 O sabor do molho ficou forte demais em sua boca. Por um instante, viu os cabelos do irmão presos entre os dedos de uma mão. A imagem desapareceu quando Vek afastou o prato.
 
@@ -326,7 +338,7 @@ Amanda sorriu.
 
 Continuaram pelo corredor. Uma das salas tinha projeções que mostravam regiões de um planeta. Amanda viu um menino levantar-se para alcançar a imagem de uma criatura que passava diante dele. A mão atravessou a projeção. O garoto tentou novamente, rindo. Uma das crianças chamou-o para sentar.
 
-Mais adiante, a sala era ocupada por aprendizes maiores. Um instrutor caminhava entre eles enquanto os dois primeiros executavam um exercício com armas de treinamento. Amanda reconheceu a maneira como o homem corrigia a posição dos pés. Tinha ouvido as mesmas palavras de Boriges tantas vezes que conseguia acompanhar a boca do sujeito através do vidro.
+Mais adiante, a sala era ocupada por aprendizes maiores. Um instrutor caminhava entre eles enquanto os dois primeiros executavam um exercício com armas de treinamento. Era Boriges. Amanda reconheceu a maneira como o velho corrigia a posição dos pés. Tinha ouvido aquelas palavras tantas vezes que conseguia acompanhar a boca dele através do vidro.
 
 Quando Nastácia abriu a porta, o instrutor interrompeu o exercício.
 

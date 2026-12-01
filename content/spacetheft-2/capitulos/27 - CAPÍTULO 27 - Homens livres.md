@@ -354,7 +354,37 @@ Ela se levantou.
 
 Acompanhei a mulher até a porta. Tive vontade de lhe pedir uma garrafa de Nix pra comemorar, mas o O’reilly tava olhando pra mim.
 
-Deixei a desgraçada ir embora.
+— Almirante, e o Sargas? — perguntou O’reilly antes que ela saísse. — O homem que encontramos naquele transporte.
+
+— Recebeu alta. Foi encaminhado a um posto de passageiros depois de prestar depoimento.
+
+O barbudo sorriu. Pedi que o oficial deixasse um contato pra gente enviar uma mensagem ao sujeito. Depois deixei a desgraçada ir embora.
+
+Encontrei Alekta na doca, ajudando um dos trabalhadores a recolher as últimas correias de uma subnave. A mulher me viu e apoiou as mãos na cintura.
+
+— Olha só quem apareceu. Vai me jogar pra fora de qual nave dessa vez?
+
+— Dessa vez tem uma porrada delas pra você escolher, querida.
+
+— Já escolhi. O piloto que levou os feridos vai procurar trabalho num porto. Vou com ele.
+
+Olhei pra embarcação da Sombra que aguardava do outro lado da passagem.
+
+— Não quer ficar aqui?
+
+— Com você mandando em mim? Já tive patrão suficiente nesta merda.
+
+— A Vivian tá melhor. Me contaram que você ajudou a tirar o pessoal daqui.
+
+Alekta pegou a última correia e jogou-a dentro de um recipiente.
+
+— Dessa vez ninguém precisou me empurrar.
+
+— Valeu, Alekta.
+
+Ela me olhou por um instante, deu um tapa de leve no meu ombro bom e voltou a trabalhar.
+
+— Cuida dessa porcaria de braço, Badrock.
 
 Quando a última equipe de inspeção deixou os alojamentos, fui procurar Ederos.
 
@@ -384,7 +414,7 @@ O velho olhou para a passagem. Perguntou se podia levar a comida. Disse que podi
 
 Quando saí, Ederos ainda tava sentado. Tive vontade de entrar naquela cela e puxar o velho dali, mas deixei a embalagem de comida ao alcance dele e fui embora. Não voltei pra buscá-lo.
 
-Encontrei uma mulher no convés que conhecia o animal do capitão. Tinha trabalhado no transporte de alimentos para Obscuro e sabia onde ficava o recinto utilizado pela criatura. Com ajuda de outros dois trabalhadores, conseguiu atraí-la pra longe do corpo de Tzough. Não gostei muito da ideia de passar pelo bicho quando ele chegou perto da passagem. A mulher pediu que permanecêssemos afastados e conduziu a criatura até o recinto.
+Encontrei Nera no convés. A mulher tinha trabalhado no transporte de alimentos para Obscuro e sabia onde ficava o recinto utilizado pela criatura. Com ajuda de outros dois trabalhadores, conseguiu atraí-la pra longe do corpo de Tzough. Não gostei muito da ideia de passar pelo bicho quando ele chegou perto da passagem. A mulher pediu que permanecêssemos afastados e conduziu a criatura até o recinto.
 
 — Ele precisa comer — explicou ela. — E não vai aceitar que fiquem mexendo nele só porque o capitão morreu.
 
@@ -416,7 +446,7 @@ Kord riu e se abaixou pra falar com ela. Fez dois sinais, e a ruiva apontou pro 
 
 O’reilly pediu que nos reuníssemos com os trabalhadores que pretendiam ficar. Encontramos uma sala próxima às máquinas onde havia bancos suficientes. Genrir chegou com o tricórnio de Tzough numa mão e uma garrafa na outra. Pedi que colocasse as duas coisas sobre a mesa.
 
-Hardman trouxe uma relação dos problemas da nave. Tinha proteção externa danificada, torres inoperantes, velas que não podiam ser recolhidas normalmente e uma porrada de unidades que precisavam de reparo. Não tinha dinheiro suficiente pra resolver metade daquelas merdas.
+Hardman trouxe uma relação dos problemas da nave. Antes de abrir os registros, pediu ao O’reilly que encaminhasse uma mensagem ao Daven quando estivéssemos ao alcance de um relé comercial. Precisava avisar Vardek sobre o homem que tínhamos encontrado em Valon. Tinha proteção externa danificada, torres inoperantes, velas que não podiam ser recolhidas normalmente e uma porrada de unidades que precisavam de reparo. Não tinha dinheiro suficiente pra resolver metade daquelas merdas.
 
 — E não podemos contar com tudo que está nos depósitos. Ainda estão examinando parte da carga.
 
@@ -508,7 +538,7 @@ Bebi um gole. Era uma merda de bebida, mas não reclamei.
 
 Fomos até o comando assim que Cyrus confirmou a conclusão da retirada e enviou a autorização temporária de passagem. Hardman havia desativado a projeção da bandeira de Tzough. Olhei pelo painel externo. A vela negra continuava lá, mas o símbolo do velho já não aparecia sobre a nave. Teríamos tempo pra decidir o que colocar no lugar.
 
-O painel diante do assento principal era enorme. Havia controles para os campos gravitacionais, as velas, as unidades de propulsão e os sistemas de navegação. Um dos pilotos que tinha permanecido me mostrou o que precisava verificar antes de movimentar a nave. Hardman ficou junto às unidades de energia. O’reilly examinava a relação das rotas que estávamos autorizados a percorrer.
+O painel diante do assento principal era enorme. Havia controles para os campos gravitacionais, as velas, as unidades de propulsão e os sistemas de navegação. Barek, um dos pilotos que tinha permanecido, me mostrou o que precisava verificar antes de movimentar a nave. A outra piloto, Lessa, ficou conferindo as leituras da popa. Hardman ficou junto às unidades de energia. O’reilly examinava a relação das rotas que estávamos autorizados a percorrer.
 
 Buni trouxe meu chapéu branco e o deixou num compartimento junto ao assento. Kord acomodou Vivian perto da entrada. Genrir ficou olhando os controles de armamento até que o engenheiro o proibiu de mexer neles. Seel veio por último, apoiando-se numa das estruturas da passagem. A perna ainda precisava de reparos.
 

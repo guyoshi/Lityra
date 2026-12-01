@@ -62,7 +62,7 @@ A ruiva tinha acabado de limpar o ferimento com uma das compressas do equipament
 
 Pedi a O’reilly que ficasse com Vivian e procurasse o piloto. Seel verificou a vedação da Costurada e fechou a passagem assim que todos desembarcamos. Os dois volumes permaneceram presos no compartimento de carga. Não pretendia deixar que desaparecessem também.
 
-Fui com Zekko, Kord, Genrir e Seel pela passagem de serviço. Encontramos uma caixa de ferramentas aberta junto à escada. Havia duas chaves e um pano no chão. Perto de um dos alojamentos, uma mulher tentava soltar uma das portas. Reconheci a mulher que trabalhava com Zekko nas máquinas. Disse que tinha conseguido se esconder quando ouviu os disparos na doca.
+Fui com Zekko, Kord, Genrir e Seel pela passagem de serviço. Encontramos uma caixa de ferramentas aberta junto à escada. Havia duas chaves e um pano no chão. Perto de um dos alojamentos, uma mulher tentava soltar uma das portas. Era Dalia, que trabalhava com Zekko nas máquinas. Disse que tinha conseguido se esconder quando ouviu os disparos na doca.
 
 — O engenheiro tava vindo pra cá — contou ela. — O grandão tava com ele. Vi os dois entrarem na oficina antes de fecharem as passagens.
 
@@ -174,7 +174,7 @@ Hardman olhou pra oficina. A maior parte do que vinha utilizando pra construir o
 
 — Precisamos primeiro verificar a nave — disse Hardman. — Há uma unidade de energia que eles conseguiram desconectar antes de nos prender. Espero que não tenham levado o restante.
 
-O’reilly chamou pelo comunicador. Tinha encontrado o piloto auxiliar perto do comando, ajudando dois trabalhadores a retirar um sujeito ferido de uma das passagens. A nave que os amotinados haviam tentado tomar tava atravessada na doca. O piloto conseguiu recolher parcialmente a plataforma antes que partissem com ela, mas havia danificado um dos apoios da embarcação.
+O’reilly chamou pelo comunicador. Tinha encontrado Barek perto do comando, ajudando dois trabalhadores a retirar um sujeito ferido de uma das passagens. A nave que os amotinados haviam tentado tomar tava atravessada na doca. Lessa conseguiu recolher parcialmente a plataforma antes que partissem com ela, mas havia danificado um dos apoios da embarcação.
 
 — Quantas levaram, irmão?
 
@@ -210,7 +210,7 @@ Kord ergueu a cabeça.
 
 O desgraçado começou a rir. Deixamos Buni e Genrir na estufa enquanto eu e Hardman subíamos pro comando. Zekko ficou de verificar o circuito da iluminação e tentar encontrar os trabalhadores que ainda estavam nos setores inferiores.
 
-O piloto tinha conseguido manter a propulsão e os emissores principais em funcionamento. O problema era que não havia gente suficiente pra verificar todos os postos. Os sujeitos que haviam fugido levaram três subnaves em condições de viagem e tentaram levar a quarta. Desmontaram duas unidades auxiliares de energia, esvaziaram boa parte dos recipientes de combustível do setor inferior e roubaram ferramentas, armas e alimentos. Algumas das mercadorias ainda estavam sendo identificadas pelo O’reilly.
+Barek e Lessa tinham conseguido manter a propulsão e os emissores principais em funcionamento. O problema era que não havia gente suficiente pra verificar todos os postos. Os sujeitos que haviam fugido levaram três subnaves em condições de viagem e tentaram levar a quarta. Desmontaram duas unidades auxiliares de energia, esvaziaram boa parte dos recipientes de combustível do setor inferior e roubaram ferramentas, armas e alimentos. Algumas das mercadorias ainda estavam sendo identificadas pelo O’reilly.
 
 O barbudo chegou acompanhado da Vivian. A ruiva tinha ajudado a levar dois trabalhadores pra instalação médica e entregou ao Hardman a relação que o pessoal havia preparado. Ninguém tinha morrido, pelo que sabíamos até aquele momento. Havia três feridos, incluindo Zekko. Os outros dois precisavam descansar.
 
@@ -274,7 +274,7 @@ O sujeito parou.
 
 Hardman tirou os óculos e apertou a parte de cima do nariz. Pedi que fosse comigo encontrar o Seel.
 
-Passamos algumas horas verificando os equipamentos que tinham sobrado. O piloto conseguiu retirar a embarcação atravessada na doca com ajuda de Seel e de dois trabalhadores. Um dos apoios tinha se partido, mas o casco permanecia inteiro. Zekko conseguiu recuperar o circuito de comunicação do setor inferior e isolou as conexões que os sujeitos haviam danificado durante a fuga. O’reilly enviou o relatório da Arca com a identificação dos dois volumes e a mensagem de Evar. Ainda teríamos de aguardar a resposta dos contratantes pelo relé.
+Passamos algumas horas verificando os equipamentos que tinham sobrado. O piloto conseguiu retirar a embarcação atravessada na doca com ajuda de Seel e de dois trabalhadores. Um dos apoios tinha se partido, mas o casco permanecia inteiro. Zekko conseguiu recuperar o circuito de comunicação do setor inferior e isolou as conexões que os sujeitos haviam danificado durante a fuga. O’reilly enviou o relatório da Arca com a identificação dos dois volumes e a mensagem de Evar. Ainda teríamos de aguardar a resposta dos contratantes pelo relé. O barbudo aproveitou o envio pra pedir à Mera, em Velas, uma relação de fornecedores de peças usadas. Se passássemos pela região de Nacar, também queria consultar a Suri. Não tínhamos dinheiro pra comprar tudo novo.
 
 Encontrei Hardman na oficina perto do fim da volta. Seel tava com o equipamento portátil conectado ao painel. O engenheiro havia colocado a imagem que encontramos na Arca ao lado de uma série de registros de navegação do androide.
 
@@ -384,7 +384,7 @@ Zekko soltou uma risada. O homem tava com uma proteção sobre o corte na testa.
 
 — Pois fica, Zekko. Se o Hardman vier comigo, vou precisar de ti aqui.
 
-O sujeito concordou. O piloto auxiliar também preferiu permanecer na Fera. Três dos homens que tinham trabalhado nas torres disseram que estariam dispostos a acompanhar uma abordagem. Um deles perguntou se os Dales possuíam armas melhores que as nossas.
+O sujeito concordou. Barek e Lessa também preferiram permanecer na Fera. Três dos homens que tinham trabalhado nas torres disseram que estariam dispostos a acompanhar uma abordagem. Um deles perguntou se os Dales possuíam armas melhores que as nossas.
 
 — Possuem — respondeu Seel.
 

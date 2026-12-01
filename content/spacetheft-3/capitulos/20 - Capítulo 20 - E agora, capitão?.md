@@ -46,7 +46,7 @@ Tinha me esquecido de que o sujeito precisava avisar a tripulação. Genrir pass
 
 — Fala que ele morreu.
 
-O’reilly assentiu. Antes de sair, olhou pro painel que eu havia fechado.
+O’reilly assentiu. Pedi que avisasse o Barek também. O caolho passava um tempão discutindo com aquele sujeito sobre a posição dos canhões quando a gente virava a nave. Antes de sair, olhou pro painel que eu havia fechado.
 
 — Se quiser conversar, tô ali atrás.
 

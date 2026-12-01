@@ -160,13 +160,13 @@ O grandalhão deixou os recipientes perto da entrada e foi abraçar os filhos.
 
 Nas voltas seguintes, passei boa parte do tempo entre a oficina de Nox e as coisas que o pessoal de Noxara tava tentando consertar. Hardman ganhou a amizade de um sujeito que fabricava conexões com pedaços de equipamentos velhos. Quando tentei perguntar se podiam arranjar um canhão pra Fera, os dois começaram a discutir a capacidade das unidades de armazenamento que tinham disponíveis. Saí antes que me pedissem pra ajudar.
 
-Buni conseguiu recuperar três recipientes pro cultivo. A mulher das plantas, que se chamava Mera, mostrou-lhe a região onde costumavam retirar água. O grandalhão passou uma volta carregando recipientes de um lado pro outro, porque o tubo que deveria alimentar as bancadas não chegava até lá.
+Buni conseguiu recuperar três recipientes pro cultivo. A mulher das plantas, que se chamava Senaia, mostrou-lhe a região onde costumavam retirar água. O grandalhão passou uma volta carregando recipientes de um lado pro outro, porque o tubo que deveria alimentar as bancadas não chegava até lá.
 
 Quando voltei a vê-lo, o sujeito tava coberto de terra até os cotovelos.
 
 — Olha, Jasmey! A gente conseguiu abrir essa passagem aqui.
 
-Tinha retirado uns pedaços de metal que ocupavam o caminho entre as bancadas e uma porta de serviço. Mera vinha atrás dele, empurrando um recipiente de água sobre uma pequena plataforma.
+Tinha retirado uns pedaços de metal que ocupavam o caminho entre as bancadas e uma porta de serviço. Senaia vinha atrás dele, empurrando um recipiente de água sobre uma pequena plataforma.
 
 — Agora não precisa dar a volta toda vez — disse ela.
 
@@ -422,7 +422,7 @@ Olhei pro sujeito. Kord diminuiu o volume da música.
 
 — Não esqueci, porra.
 
-— O Iven contou o que aconteceu lá dentro. O barbudo mandou vocês saírem, não mandou?
+— O Rilen contou o que aconteceu lá dentro. O barbudo mandou vocês saírem, não mandou?
 
 O’reilly colocou a mão sobre a mesa.
 

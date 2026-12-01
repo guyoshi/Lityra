@@ -50,7 +50,7 @@ Pedi que me entregasse a jaqueta. Encontrei a chave no bolso interno e fechei o 
 
 Hardman puxou a cadeira pra perto.
 
-— O Iven está bem?
+— O Rilen está bem?
 
 — Fisicamente, sim. Seel está com ele.
 
@@ -64,9 +64,9 @@ Tinha pensado no Rovan durante a fuga. O sujeito tinha me agarrado pelo braço p
 
 O engenheiro colocou os óculos.
 
-— Seel examinou os sinais dele quando tentou retirá-lo. Não conseguiu detectar atividade vital. O Sarek também não teria sobrevivido àquele ferimento sem assistência imediata. O Iven viu o que aconteceu.
+— Seel examinou os sinais dele quando tentou retirá-lo. Não conseguiu detectar atividade vital. O Sarek também não teria sobrevivido àquele ferimento sem assistência imediata. O Rilen viu o que aconteceu.
 
-Fiquei olhando pra parede. Tinha convidado aqueles três sujeitos pra uma aventura. Lembrei do Iven tentando arrumar a porra da bainha antes de entrarmos na Costurada.
+Fiquei olhando pra parede. Tinha convidado aqueles três sujeitos pra uma aventura. Lembrei do Rilen tentando arrumar a porra da bainha antes de entrarmos na Costurada.
 
 — A gente devia ter trazido os corpos.
 
@@ -148,11 +148,11 @@ Devolvi-lhe o painel.
 
 — Até agora, onze me procuraram. Outros ainda tão conversando entre si.
 
-— E o Iven?
+— E o Rilen?
 
 — Pediu pra falar contigo.
 
-O rapaz veio à instalação médica acompanhado de Genrir. Tinha deixado a espada nos alojamentos. O caolho puxou uma cadeira e perguntou se queria sentar. Iven preferiu ficar de pé.
+O rapaz veio à instalação médica acompanhado de Genrir. Tinha deixado a espada nos alojamentos. O caolho puxou uma cadeira e perguntou se queria sentar. Rilen preferiu ficar de pé.
 
 — Capitão, eu queria sair no posto.
 
@@ -164,19 +164,19 @@ O rapaz olhou pro Genrir.
 
 — Tu pode levar o que é teu. O O’reilly vai conferir o que temos que te pagar.
 
-Iven baixou os olhos.
+Rilen baixou os olhos.
 
 — Eu não ajudei o Sarek.
 
 Olhei pro Genrir. O caolho parou de mexer na ponta da espada que trazia no cinturão.
 
-— Tu fez o que tinha que fazer, Iven — falei.
+— Tu fez o que tinha que fazer, Rilen — falei.
 
 — Ele tava perto de mim. Eu podia ter pegado a arma antes daquele cara...
 
 — Se tivesse feito isso, a gente ia ter deixado três homens naquela merda.
 
-Iven passou a mão pela nuca. A voz saiu tão baixa que precisei me inclinar pra ouvir.
+Rilen passou a mão pela nuca. A voz saiu tão baixa que precisei me inclinar pra ouvir.
 
 — O Rovan tinha me ensinado a trabalhar nos canhões. Falou que ia me levar pra conhecer um lugar onde os caras pagavam bem pra gente que sabia fazer aquilo.
 
@@ -184,7 +184,7 @@ Não conhecia aquele lugar. Queria ter perguntado ao Rovan de onde ele vinha enq
 
 — Sinto muito, cara.
 
-Iven assentiu. Genrir acompanhou-o até a porta. Antes de sair, o rapaz se virou.
+Rilen assentiu. Genrir acompanhou-o até a porta. Antes de sair, o rapaz se virou.
 
 — Espero que consiga trazer a sua amiga, capitão.
 
@@ -200,7 +200,7 @@ Consegui descer até a doca com a ajuda do Buni. O grandalhão insistiu em andar
 
 Ele continuou me seguindo.
 
-O piloto auxiliar estava conferindo os últimos volumes que seriam levados ao posto. Iven aguardava com outros trabalhadores perto da plataforma. Uma mulher que cuidava dos alojamentos me entregou as chaves de dois compartimentos que utilizava. Disse que havia deixado algumas roupas limpas numa das bancadas.
+O piloto auxiliar estava conferindo os últimos volumes que seriam levados ao posto. Rilen aguardava com outros trabalhadores perto da plataforma. Uma mulher que cuidava dos alojamentos me entregou as chaves de dois compartimentos que utilizava. Disse que havia deixado algumas roupas limpas numa das bancadas.
 
 — Não quero continuar viajando numa nave que vai entrar em guerra, capitão.
 

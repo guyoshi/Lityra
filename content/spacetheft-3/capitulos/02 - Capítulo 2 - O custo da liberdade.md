@@ -66,7 +66,15 @@ O O’reilly conseguiu a passagem.
 
 — Deixa os quatro saírem, irmão. Só vê se querem levar mais alguma coisa antes da gente partir.
 
-O barbudo assentiu e fechou os registros. Aproveitei que ele tava ali pra perguntar se havia recebido alguma notícia de Doldon. A última mensagem que o O’reilly enviara a respeito da Madame ainda aguardava uma resposta útil. Tínhamos recebido a confirmação de que o pedido fora encaminhado, mas ninguém sabia onde a mulher estava.
+O barbudo assentiu. Mostrou uma mensagem que recebera no último porto. Era do Sargas. O sujeito tinha voltado a trabalhar num transporte e queria saber se o Cronógrafo ainda funcionava. O Kord já tinha mandado uma resposta contando de que maneira o aparelho tinha ajudado a tirar o pessoal da Fera.
+
+— E a Alekta, irmão? — perguntei.
+
+— Tá trabalhando num cargueiro. Mandou dizer que, se aparecer serviço bom, avisa.
+
+— Desde que não seja pra me vender de novo.
+
+O barbudo fechou os registros. Aproveitei que ele tava ali pra perguntar se havia recebido alguma notícia de Doldon. A última mensagem que o O’reilly enviara a respeito da Madame ainda aguardava uma resposta útil. Tínhamos recebido a confirmação de que o pedido fora encaminhado, mas ninguém sabia onde a mulher estava.
 
 — E a Lebargan?
 
@@ -154,6 +162,8 @@ O engenheiro abriu uma gaveta pra buscar uma ferramenta. Reconheci o Astrolábio
 
 — Encontrei uma maneira de aproveitar as unidades de refrigeração das armas que estão desmontando no convés. Também encontrei registros de mecanismos que não tenho a menor ideia de como fabricar. Posso estudar o que temos, Jasmey. Continuo precisando de material.
 
+O engenheiro abriu uma mensagem ao lado dos registros. Daven tinha conseguido encaminhar ao Vardek o relato do que encontramos em Valon. O velho respondeu pedindo que lhe avisássemos caso um dia conseguíssemos recuperar as gravações da expedição. Não disse mais nada.
+
 Pensei em quanto custara conseguir aquele negócio em Valon. Se tivesse um sujeito lá fora disposto a pagar uma fortuna por ele, certamente teria arranjado uma maneira de fazer o Hardman sair da oficina durante algumas horas. Mas precisaríamos do Astrolábio quando encontrássemos a Lebargan. E o baixinho provavelmente me mataria antes que eu conseguisse chegar à doca.
 
 — Vou arranjar material pra ti.
@@ -162,7 +172,7 @@ Pensei em quanto custara conseguir aquele negócio em Valon. Se tivesse um sujei
 
 Saí da oficina. Tava começando a conhecer as passagens da Fera, principalmente as que tinham uma porra de porta fechada no fim. Mandáramos desativar uma série de alojamentos, depósitos e áreas de trabalho. O Hardman dizia que economizávamos bastante energia quando isolávamos os setores desocupados. Pelo menos agora os indicadores avisavam antes que entrássemos numa passagem onde não havia ar suficiente pra respirar.
 
-Encontrei Zekko num corredor perto das docas inferiores. Tinha uma caixa de ferramentas aberta no chão e discutia com uma mulher que trabalhava junto aos painéis.
+Encontrei Zekko num corredor perto das docas inferiores. Tinha uma caixa de ferramentas aberta no chão e discutia com Dalia, uma das mulheres que trabalhavam junto aos painéis.
 
 — Se ligar o outro, cê vai tirar energia daqui também. Espera até terminar o serviço.
 
@@ -206,7 +216,9 @@ Já ia dizer que sim quando lembrei do Kurt em Valon, esperando a plataforma con
 
 — Pra esse teste não precisa me mandar pedido. Se o Hardman disser que tá seguro e os pilotos liberarem a doca, faz. Só me avisa se der alguma merda.
 
-Zekko olhou pro painel e chamou a mulher de volta pra discutir os horários. Aproveitei pra perguntar onde ficava o recinto do Obscuro. Pelo jeito que me olhou, acho que o sujeito preferia que eu fosse embora da nave.
+Zekko olhou pro painel e chamou Dalia de volta pra discutir os horários. Aproveitei pra perguntar onde ficava o recinto do Obscuro. Pelo jeito que me olhou, acho que o sujeito preferia que eu fosse embora da nave.
+
+Passei pelo corredor das celas. O Ederos tinha saído no segundo porto em que paramos. Não chegou a se despedir de mim. Deixou um dos recipientes de comida que o Buni costumava levar pra ele bem junto à porta, lavado e com a tampa no lugar.
 
 Subi alguns níveis e encontrei Buni no caminho. Carregava um recipiente cheio de pequenas embalagens, que apoiava sobre a barriga pra conseguir abrir as portas.
 
@@ -435,7 +447,7 @@ Hardman chegou pouco depois. O piloto mostrou as leituras dos emissores de campo
 
 O sujeito saiu. O piloto pediu que eu assumisse o assento principal. Tínhamos levado um bom tempo pra aprender a trabalhar juntos. Eu conseguia comandar as mudanças de trajetória da Fera, mas precisava que os outros cuidassem da distribuição de energia, das velas e de uma porrada de sistemas que não existiam nas naves menores que costumava pilotar.
 
-Virei a Fera devagar na direção das embarcações. O piloto auxiliar transferiu parte da energia aos emissores e pediu que aguardássemos até que a nave completasse o movimento. Lá estavam os três desgraçados, pequenos pra caralho no visor.
+Virei a Fera devagar na direção das embarcações. Lessa transferiu parte da energia aos emissores e pediu que aguardássemos até que a nave completasse o movimento. Barek conferiu o ângulo da vela antes de liberar os controles pra mim. Lá estavam os três desgraçados, pequenos pra caralho no visor.
 
 — Abre uma comunicação, O’reilly.
 

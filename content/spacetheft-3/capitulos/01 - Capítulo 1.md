@@ -534,11 +534,23 @@ Vek sabia de quais reuniões ele estava falando. Desde a prisão de Taryn e dos 
 
 — Quem? — perguntou Nastácia.
 
-Ele mostrou a solicitação. A capitã leu os nomes e as funções que exerceriam.
+— Elara e outro mecânico da origem oeste.
+
+O Major aproximou-se da mesa.
+
+— A mulher tava com a Taryn naquela reunião.
+
+— Eu sei. Ela conhece a instalação. O encarregado não consegue fazer o serviço sem ajuda.
+
+Vek mostrou a solicitação. A capitã leu os nomes e as funções que exerceriam.
 
 — Autorize o trabalho sob supervisão. Os registros de manutenção permanecerão restritos.
 
-O Major abriu a boca, mas Nastácia já havia passado à relação de peças necessárias à doca. Pediu que fossem retiradas duas unidades que ainda estavam em boas condições de uma embarcação que não seria recuperada naquela etapa. O oficial responsável pelos reparos anotou a instrução e deixou o salão.
+O Major esperou que Vek fechasse o arquivo.
+
+— Se aquela mulher sumir, vou procurar você primeiro.
+
+Vek confirmou a autorização no painel. Nastácia já havia passado à relação de peças necessárias à doca. Pediu que fossem retiradas duas unidades que ainda estavam em boas condições de uma embarcação que não seria recuperada naquela etapa. O oficial responsável pelos reparos anotou a instrução e deixou o salão.
 
 Vek abriu o segundo arquivo. A busca solicitada pela capitã havia produzido dezenas de registros, muitos deles incompletos. As rotas mais recentes eram fáceis de conferir. O problema estava nos arquivos anteriores, que tinham sido copiados de equipamentos antigos durante a reconstrução de Belzetar.
 
