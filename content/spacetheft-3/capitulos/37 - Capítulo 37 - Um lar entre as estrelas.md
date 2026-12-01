@@ -84,8 +84,6 @@ Olhei pro braço do Dock. O rapaz havia ficado com uma marca mais clara junto ao
 
 — O Zekko me mandou esperar até o fim do turno. Ficou me perguntando se eu tava sentindo alguma coisa quando mexia nos controles.
 
-O rapaz esfregou a marca no pulso.
-
 — Tava sentindo vontade de arrancar logo a porra do bracelete.
 
 Dei uma risada. O sujeito abriu e fechou a mão, examinando a marca no pulso.
@@ -370,7 +368,7 @@ O Hardman começou a rir. A menina foi buscar água com Kurt e mostrou a quantid
 
 Pedi ao careca que trouxesse a Vivian e a Silver pra comer com a gente mais tarde. O sujeito disse que já havia conversado com o O’reilly e com o Buni.
 
-— Só falta você arranjar a bebida, Badrock. O barbudo já conseguiu a comida.
+— Só falta você arranjar a bebida, Badrock. O barbudo ficou de conseguir a comida.
 
 — Por que eu?
 
@@ -604,9 +602,7 @@ O O’reilly ficou olhando pros dois. Tava com aquele sorriso de filho da puta q
 
 — E aí, Lias? Que horas tem que sair?
 
-Hardman ergueu os olhos.
-
-O engenheiro olhou pro copo.
+Hardman ergueu os olhos e tornou a olhar pro copo.
 
 — Mais tarde.
 
