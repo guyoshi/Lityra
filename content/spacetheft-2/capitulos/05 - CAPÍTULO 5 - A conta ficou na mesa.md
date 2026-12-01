@@ -36,6 +36,14 @@ O’reilly apoiou a mão no chão.
 
 — Ah, então tá tudo certo!
 
+— Eu sou o capitão daquela nave, porra.
+
+O’reilly olhou pra mim através da divisória.
+
+— Até um cabide consegue usar um chapéu, Badrock.
+
+— Mas nenhum fica tão bonito quanto eu.
+
 Buni soltou um gemido. Vivian virou-se imediatamente pra ele. O grandalhão tentou mudar de posição, mas a barriga e o peito continuaram pressionados contra o chão.
 
 — Não consigo respirar direito.

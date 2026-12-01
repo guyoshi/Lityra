@@ -46,7 +46,7 @@ O homem dos anéis olhou na direção da proa, onde alguns trabalhadores ainda s
 
 O homem deixou a mão sobre os controles. Olhei pro canhão.
 
-— Aquela mulher lá fora tem nave suficiente pra acabar com essa porra toda. Se tu atirar mais uma vez, provavelmente vai descobrir o que acontece quando ela perde a paciência.
+— Aquela mulher tem nave suficiente pra acabar com essa porra toda. Vai querer continuar atirando?
 
 Um dos piratas guardou a arma. Disse que tinha uma subnave na doca e queria saber se conseguiria sair. Expliquei que O’reilly tava conversando com a polícia. O homem dos anéis olhou pro companheiro que tinha uma nave na doca. Tirou a mão dos controles e perguntou se podia descer com ele. Genrir apontou a escada.
 
@@ -88,7 +88,7 @@ A primeira embarcação médica atravessou a barreira da Fera quando descíamos 
 
 Kord tava sentado no chão, junto à Vivian. Buni havia arranjado uma manta pra ruiva e segurava um dos recipientes que o pessoal trouxera das docas. Quando me viu, o grandalhão abriu um sorriso.
 
-— O Genrir disse que tu matou o Tzough.
+— O Genrir disse que você matou o Tzough.
 
 — Matei, cara.
 
@@ -110,7 +110,7 @@ Dois médicos se aproximaram. Um deles pediu que abríssemos espaço e o outro c
 
 Hardman assentiu.
 
-— O sangramento diminuiu, mas ela está muito debilitada. Não recomendo que volte a fazê-lo.
+— Conseguiu diminuir o sangramento, mas ficou muito debilitada. Pedi que não tentasse outra vez.
 
 Kord segurou a mão da ruiva enquanto a médica examinava as leituras.
 
@@ -146,15 +146,9 @@ Enquanto Buni foi buscar uma faixa, o engenheiro abriu a cobertura danificada, r
 
 — Porra, Hardman. Tem uma nave inteira cheia de metal aqui.
 
-— E pretendo aproveitar parte dele, depois de verificar se há componentes adequados.
+— Se encontrar as peças certas, vou aproveitar o que puder.
 
-— E se pegar a perna do Tzough?
-
-O sujeito me olhou por cima dos óculos.
-
-— Espero sinceramente que esteja brincando.
-
-Buni começou a rir. Eu também.
+Buni me ajudou a ajeitar a faixa.
 
 Tivemos de procurar O’reilly quando os oficiais começaram a recolher os homens que haviam sido detidos pelos trabalhadores. Nosteratos vinha pelo corredor com as mãos presas. Reconheci o jeito de andar do desgraçado antes de enxergar a cara dele.
 
@@ -182,7 +176,7 @@ Quando terminaram, Buni veio se sentar do meu lado.
 
 — Tomara que encontrem ela, Buni.
 
-— E tu acha que ela tá lá?
+— Você acha que ela tá lá?
 
 Olhei pro grandalhão. Tinha vontade de falar que sim. Já havia dito tanta merda praquele sujeito que achei melhor falar o que sabia.
 
@@ -196,7 +190,7 @@ Buni ficou olhando pras próprias mãos. Depois me perguntou se eu pretendia vol
 
 Porra.
 
-— Eu vou tentar descobrir onde tá a Prosépina. Se conseguir trazer as tuas plantas de volta, trago.
+— Vou tentar encontrar a Prosépina. Se conseguir trazer suas plantas de volta, trago.
 
 — Até as pequenas?
 
@@ -208,7 +202,7 @@ Fui atrás dele.
 
 Encontrei Seel numa das passagens que levavam ao convés. O sujeito tinha retirado a proteção da perna danificada e examinava os componentes internos. Tentou se levantar quando me viu.
 
-— Fica aí, desgraçado. Tu vai acabar quebrando o resto dessa porra.
+— Fica aí, desgraçado. Vai acabar quebrando o resto dessa porra.
 
 Ele continuou sentado. Aproximei-me e encostei na parede.
 
@@ -218,7 +212,7 @@ Ele continuou sentado. Aproximei-me e encostei na parede.
 
 Tinha uma porrada de perguntas que queria fazer ao sujeito. Só que agora ele não tava tentando arrancar meu braço, e não sabia se devia apontar uma arma pra conseguir as respostas.
 
-— Onde tu levou a Amanda?
+— Pra onde você levou a Amanda?
 
 Seel olhou pra mim.
 
@@ -226,11 +220,11 @@ Seel olhou pra mim.
 
 Sentei-me no chão, perto dele.
 
-— Tu entregou a garota pra Nastácia?
+— Entregou ela pra Nastácia?
 
 — Sim. A capitã ordenou que fosse encaminhada aos alojamentos de observação após a avaliação inicial.
 
-— Ela tava viva quando tu saiu?
+— Ela tava viva quando você saiu?
 
 — Estava.
 
@@ -246,13 +240,13 @@ Respirei fundo. Tinha imaginado um monte de merda durante a viagem. A última co
 
 Olhei pro sujeito.
 
-— Por que tu tá me contando essas coisas?
+— Por que tá me contando isso agora?
 
 Seel ficou em silêncio por um instante.
 
 — Você solicitou a informação.
 
-— Solicitei quando tu tava preso debaixo daquela porra de plataforma também. Tu disse que não tinha autorização.
+— Perguntei quando você tava preso debaixo daquela plataforma. Disse que não tinha autorização.
 
 — Enquanto seguia a instrução de Nastácia, não tinha autorização para responder sobre Amanda. Já não estou impedido de fornecer essa informação.
 
@@ -262,7 +256,7 @@ O androide olhou pra passagem. Havia um grupo de trabalhadores tentando retirar 
 
 — Não concluí a instrução.
 
-— Isso eu percebi. O que tu pretende fazer?
+— E o que pretende fazer agora?
 
 — Ainda não estabeleci um objetivo.
 
@@ -278,7 +272,7 @@ Fiquei pensando na resposta. Até pouco tempo atrás, tinha certeza de que o suj
 
 Abri a boca e comecei a rir. O filho da puta nem se mexeu.
 
-— Porque tu pode ajudar a encontrar a Amanda. E porque, se quiser consertar a perna e ir embora depois, ninguém aqui vai te impedir.
+— Você pode ajudar a encontrar a Amanda. Se quiser consertar a perna e ir embora depois, ninguém vai te impedir.
 
 O androide olhou novamente para os trabalhadores. Um deles tinha acabado de soltar a corrente e a deixou cair no chão.
 
@@ -288,7 +282,7 @@ Levantei-me. Pedi que fosse comigo procurar Hardman. O sujeito ergueu a cabeça.
 
 — Por quê?
 
-— PORRA, SEEL! Pra consertar essa merda de perna!
+— Pra consertar essa merda de perna, Seel!
 
 Ele se levantou e veio atrás de mim.
 
@@ -300,9 +294,9 @@ Deixei os dois discutindo. Encontrei O’reilly perto das docas, esperando a res
 
 O barbudo baixou o painel que carregava.
 
-— Eu devia ter falado contigo antes, Jasmey.
+— Eu devia ter falado com você assim que descobri o que tinha acontecido, irmão.
 
-— Devia, porra. E eu devia ter contado pro Buni sobre a mensagem que recebi.
+— Não foi você que apagou a mensagem, O’reilly. Eu fiz aquela merda. Já pedi desculpa pro Buni. Devia ter te pedido também.
 
 Ficamos quietos. Ainda tinha coisa pra conversar, mas um dos oficiais veio avisar que Cyrus tava a caminho. O’reilly apertou meu ombro bom e voltou a pegar o painel.
 
@@ -366,7 +360,7 @@ Quando a última equipe de inspeção deixou os alojamentos, fui procurar Ederos
 
 O sujeito permanecia sentado na mesma cela em que o conhecera. A porta tava aberta, e havia uma embalagem de comida no chão, junto aos pés dele. Aproximei-me das grades.
 
-— Ô, Ederos. Tu sabe que pode sair daí, né?
+— Ô, Ederos. Sabe que pode sair daí, né?
 
 O velho olhou pra mim.
 
@@ -380,7 +374,7 @@ Ele soltou um resmungo.
 
 Sentei-me junto à entrada.
 
-— Tem umas naves da Sombra levando o pessoal. Se quiser, o O’reilly arranja um lugar pra ti. Não precisa ficar aqui.
+— Tem umas naves da Sombra levando o pessoal. O O’reilly pode arranjar um lugar pra você, se quiser.
 
 — E se eu não quiser ir?
 
@@ -424,13 +418,11 @@ O’reilly pediu que nos reuníssemos com os trabalhadores que pretendiam ficar.
 
 Hardman trouxe uma relação dos problemas da nave. Tinha proteção externa danificada, torres inoperantes, velas que não podiam ser recolhidas normalmente e uma porrada de unidades que precisavam de reparo. Não tinha dinheiro suficiente pra resolver metade daquelas merdas.
 
-— E não podemos simplesmente declarar que todos os recursos encontrados nos depósitos nos pertencem — explicou ele. — Parte da carga ainda está sendo examinada.
+— E não podemos contar com tudo que está nos depósitos. Ainda estão examinando parte da carga.
 
 Genrir olhou pra mim.
 
 — O grandioso capitão Badrock conquistou uma nave e não tem dinheiro pra consertar ela.
-
-— Quer pagar?
 
 O sujeito sorriu. Ainda faltava o dente da frente.
 
@@ -440,7 +432,7 @@ O’reilly distribuiu os painéis que tinha preparado. Havia uma relação de pe
 
 Lembrei do acordo que fizemos em Velas com a Luna. Não tinha muita vontade de discutir aquela merda outra vez, mas o O’reilly tava certo.
 
-Hardman propôs que as despesas da embarcação fossem cobertas antes de distribuirmos os ganhos. Zekko quis saber quem teria acesso aos registros de gastos. O engenheiro disse que podíamos mantê-los disponíveis para a tripulação. Uma mulher perguntou se teria de participar de abordagens. Respondi que não. Hardman lembrou que ainda precisaríamos combinar os serviços indispensáveis à nave antes de aceitar qualquer trabalho. O’reilly anotou que quem não quisesse participar de uma abordagem poderia dizer isso antes de partirmos.
+Hardman propôs que as despesas da embarcação fossem cobertas antes de distribuirmos os ganhos. Zekko quis saber quem teria acesso aos registros de gastos. O engenheiro disse que podíamos mantê-los disponíveis para a tripulação. Uma mulher perguntou se teria de participar de abordagens. Olhei pro O’reilly. Ele negou com a cabeça. Disse que não. Hardman lembrou que ainda precisaríamos combinar os serviços indispensáveis à nave antes de aceitar qualquer trabalho. O’reilly anotou que quem não quisesse participar de uma abordagem poderia dizer isso antes de partirmos.
 
 Kord se inclinou sobre a mesa.
 
@@ -448,13 +440,13 @@ Kord se inclinou sobre a mesa.
 
 — Quando chegar num lugar onde possa sair em segurança, vai embora.
 
-— Mesmo se tu tiver alguma porra importante pra fazer?
+— Mesmo se você tiver alguma porra importante pra fazer?
 
 Olhei pro careca. Lembrei da cara dele quando saíra da Prosépina em Doldon.
 
-— Mesmo assim, Kord.
+— Mesmo assim, Kord. E se alguém tiver que ir atrás de um parente, a gente vê como ajuda.
 
-O sujeito recostou-se no banco. Vivian tocou no ombro dele. Buni perguntou se podíamos arranjar uma parte da nave pra cultivar comida. Hardman disse que procuraria um compartimento adequado depois dos reparos mais urgentes.
+O careca olhou para Buni. Depois recostou-se no banco. Vivian tocou no ombro dele. Buni perguntou se podíamos arranjar uma parte da nave pra cultivar comida. Hardman disse que procuraria um compartimento adequado depois dos reparos mais urgentes.
 
 O’reilly continuou escrevendo. Não tinha acontecido muita coisa que me deixasse particularmente orgulhoso naquela reunião. Tava endividado, com uma nave quebrada e um monte de gente querendo saber o que eu faria pra não deixar que a vida deles virasse a mesma merda de antes.
 
@@ -474,21 +466,25 @@ Genrir jogou um pedaço de pano nele. Buni apontou pra mim.
 
 — O Jasmey sabe pilotar a Fera?
 
-— Sei pilotar uma porrada de coisas, Buni. Vou precisar aprender um pouquinho sobre essa.
+— Sei pilotar uma porrada de coisas, Buni. Essa aqui ainda tenho que aprender.
 
 Hardman assentiu.
 
-— Há uma equipe de pilotos que decidiu permanecer. Posso verificar as condições técnicas da embarcação e ajudá-lo a conhecer os controles.
+— Temos pilotos que decidiram ficar. Posso ajudá-lo a aprender os controles, Jasmey.
 
 Zekko olhou para os outros trabalhadores.
 
 — Foi o Badrock que disse que a gente podia sair. Se continuar valendo, por mim pode ficar com o chapéu.
 
-Uma das mulheres concordou. O’reilly pediu que os demais dissessem o que pensavam. Houve alguns sujeitos que não se manifestaram, e outros perguntaram se poderíamos rever a decisão depois.
+Uma das mulheres concordou. O’reilly pediu que os demais dissessem o que pensavam. Um homem queria saber quem ia mandar nas máquinas.
 
-— Se eu fizer merda, vocês falam. Se acharem que tem alguém melhor pra ficar com o chapéu, a gente discute isso também.
+— O Hardman conhece mais de máquina do que eu. Se ele disser que não dá pra fazer alguma merda, não dá.
 
-O’reilly anotou a proposta junto dos outros artigos de bordo. Genrir ergueu a mão, mas Kord mandou que o desgraçado esperasse pelo menos a primeira viagem.
+Hardman ergueu a cabeça. O homem assentiu. Houve alguns sujeitos que não se manifestaram, e outros perguntaram se poderíamos rever a decisão depois.
+
+— Se eu fizer merda, vocês falam. E se tiver alguém melhor pra usar essa porra de chapéu, a gente conversa.
+
+O’reilly anotou a proposta junto dos outros artigos de bordo. Genrir ergueu a mão. Kord empurrou o braço dele pra baixo.
 
 Genrir me entregou o tricórnio.
 
@@ -522,6 +518,6 @@ Olhei pras estrelas. Tinha passado boa parte da vida olhando pra elas de dentro 
 
 — Pra onde vamos, irmão? — perguntou O’reilly.
 
-Olhei pros meus companheiros. O Hardman ainda tava procurando um lugar onde pudéssemos fazer os reparos, e eu sabia que não tínhamos condição de chegar perto daquela porra de nave naquele momento. Mas sabia perfeitamente o que queria fazer quando estivéssemos prontos.
+Olhei pros meus companheiros. Hardman ainda procurava um lugar onde pudéssemos fazer os reparos. A gente mal tinha dinheiro pra abastecer aquela porra de nave, mas finalmente tinha uma chance de voltar pra buscar Amanda.
 
 — Vamos conquistar a Lebargan.

@@ -18,7 +18,7 @@ Viu Seel atrás de mim e pegou a ferramenta mais próxima.
 
 — O que está fazendo aqui?
 
-— O desgraçado quase arrancou meu braço em Lylac. Hoje resolveu pegar um pirata pelo braço. Pergunta pra ele.
+— Me ajudou a sair lá de baixo. Ainda não sei por quê.
 
 Hardman olhou de relance pra cobertura da minha prótese. Não fez mais perguntas.
 
@@ -26,7 +26,7 @@ O androide examinou a ferramenta.
 
 — Não pretendo atacá-lo.
 
-— Gostaria muito que não pretendesse — respondeu Hardman. — Poderia colocar essa barra no chão?
+— Então coloque a barra no chão, por favor.
 
 Seel deixou a barra junto à parede. O’reilly ficou olhando pra mim.
 
@@ -34,11 +34,11 @@ Seel deixou a barra junto à parede. O’reilly ficou olhando pra mim.
 
 Assenti. O barbudo aproximou-se, mas não chegou a dizer nada. O engenheiro apontou pro painel.
 
-— Conseguimos restabelecer a alimentação de dois setores. Os trabalhadores da manutenção das torres estão tentando assumir outra unidade. Se conseguirem, poderemos limitar os comandos que partem dos aposentos do capitão.
+— Recuperamos dois setores. O pessoal das torres está tentando assumir outra unidade. Se conseguirem, o capitão vai perder parte do controle.
 
 — Limitar?
 
-— Tzough ainda pode operar os controles locais dos canhões e da propulsão. O Astrolábio nos permitiu reconhecer o sistema de distribuição, não nos deu acesso a todos os equipamentos.
+— Ainda pode comandar os canhões e a propulsão pelos controles locais. O Astrolábio mostrou a distribuição de energia, não como assumir todos os equipamentos.
 
 O’reilly explicou que alguns piratas tinham abandonado os postos junto às docas. Outros haviam começado a entregar as armas depois de descobrirem que a Sombra continuava perto da Fera. Os trabalhadores conseguiram abrir parte dos alojamentos. Havia gente seguindo pro hall de saída.
 
@@ -68,13 +68,13 @@ O barbudo sorriu. Pedi ao Hardman que desse uma olhada no meu braço antes que p
 
 O engenheiro abriu a proteção da articulação e examinou o mecanismo. Tentou mover o cotovelo com a ferramenta que carregava. Não conseguiu.
 
-— O componente que instalei está deformado. Posso alterar a posição do braço se retirar a alimentação da articulação e liberar o mecanismo, mas não conseguirá dobrá-lo normalmente.
+— A peça que instalei deformou. Posso desligar a articulação e mudar a posição do braço. Mas não vai conseguir dobrá-lo.
 
 — Então deixa ele numa posição que eu consiga pelo menos segurar alguma coisa.
 
 Hardman olhou pra espada no meu cinturão.
 
-— Não tente receber golpes com esta prótese, Jasmey. A estrutura que a prende ao seu corpo também foi afetada.
+— Não tente aparar golpes com esse braço. A junção com o ombro também está danificada.
 
 Seel acompanhou o trabalho do engenheiro. Quando Hardman terminou, consegui manter o antebraço um pouco afastado do peito. Ainda mexia os dedos. O sujeito fechou a proteção e pediu que eu não tentasse alterar a posição novamente.
 
@@ -82,7 +82,7 @@ Agradeci e seguimos pelas passagens que os trabalhadores haviam recuperado, enqu
 
 O’reilly acompanhou a gente até o posto que os trabalhadores haviam ocupado perto de um dos elevadores. Genrir apareceu carregando a pistola e uma espada que parecia ter encontrado em algum lugar particularmente sujo. Tava com um pedaço de tecido amarrado em torno da cabeça.
 
-— Tu viu a cara do Nosteratos? — perguntou ele. — O Kord quebrou o nariz daquele desgraçado.
+— O Kord quebrou o nariz do Nosteratos, porra!
 
 — E o filho da puta tá onde?
 
@@ -96,7 +96,7 @@ O’reilly pediu que Genrir ajudasse os trabalhadores a manter o elevador. O suj
 
 — E a Amanda?
 
-— Não esqueci dela, porra.
+— É por ela que ainda preciso desse sujeito, Genrir.
 
 Genrir continuou olhando pro androide, com a mão no cabo da espada. O’reilly pediu que deixasse a discussão pra depois.
 
@@ -110,7 +110,7 @@ As embarcações da Sombra permaneciam fora da barreira. Vi uma delas disparar c
 
 — Hardman, a gente chegou ao convés — falei pelo comunicador.
 
-— A unidade da proa permanece sob controle do capitão. Evite as torres. A proteção atmosférica está apresentando oscilações na região próxima à borda.
+— O capitão ainda controla a proa. Fique longe das torres e da borda do convés. A proteção atmosférica está oscilando.
 
 Vi um sujeito correr pra junto de um dos canhões. Antes que chegasse ao painel, uma figura enorme passou acima dele.
 
@@ -130,13 +130,13 @@ A gargalhada do velho atravessou o convés. Obscuro desceu pra plataforma mais p
 
 — Meu caro rapaz! Trouxe uma frota para buscar seus músicos?
 
-— Pois é. Achei que tu tava precisando de companhia.
+— Achei que você tava precisando de companhia.
 
 O velho olhou para as embarcações da Sombra. A lente vermelha brilhava sobre a mancha escura em seu rosto.
 
 — E desde quando os capitães piratas convidam a polícia para suas festas?
 
-— Desde que a festa é na porra da tua nave, Tzough.
+Olhei para os trabalhadores que tentavam se afastar das torres.
 
 Ele soltou outra gargalhada.
 
@@ -146,9 +146,11 @@ Olhei pro comunicador.
 
 — Hardman, encontrei o velho.
 
-— Não tente...
+— Vou avisar quando conseguirmos isolar a proa. Não se aproxime da borda.
 
-Soltei o botão de transmissão. O engenheiro ia ficar puto comigo, mas ainda mantive o comunicador ligado. Precisava que ele soubesse o que tava acontecendo no convés.
+— Tá bom, Hardman.
+
+Deixei o comunicador ligado.
 
 Nosteratos saiu de trás de um dos suportes da torre. Trazia a espada curva numa mão e o chicote na outra. O nariz tava coberto de sangue.
 
@@ -166,13 +168,13 @@ Tzough soltou um assobio. A criatura avançou na direção de Seel. O androide l
 
 — BADROCK! — gritou Tzough.
 
-O velho veio pra cima de mim com o cutelo. Mal consegui sair da frente do cutelo. Tentei atirar quando o velho recuou a arma, mas a pistola não disparou. Tinha gastado munição demais nas máquinas. Guardei a porra da pistola no cinturão e saquei a espada.
+O velho veio pra cima de mim. Mal consegui sair do caminho do cutelo. Tentei atirar quando o velho recuou a arma, mas a pistola não disparou. Tinha gastado munição demais nas máquinas. Guardei a porra da pistola no cinturão e saquei a espada.
 
 Tzough olhou pro meu braço.
 
 — Ainda tem essa maravilha, rapaz? Da última vez, fez um estrago considerável em minhas máquinas.
 
-— Tenho. Tô pensando em mandar fazer outra pra substituir essa tua cara.
+Não respondi. O velho já tava perto demais.
 
 O velho atacou de novo.
 
@@ -182,7 +184,7 @@ Com Tzough, a porra do momento passava depressa demais.
 
 O primeiro golpe quase arrancou a espada da minha mão. O segundo atingiu a proteção do braço de metal. Senti o tranco no ombro e recuei. O velho percebeu o problema com a articulação.
 
-— Ora! Encontrei uma peça que precisa de manutenção!
+— Parece que sua maravilha não funciona tão bem quanto antes!
 
 Tentei acertá-lo antes que erguesse o cutelo. O sujeito desviou e me deu uma pancada com o cabo da arma. Caí de costas contra o piso. Tzough avançou, e tive de rolar pro lado pra escapar do golpe.
 
@@ -204,7 +206,7 @@ Tzough se puxou na direção da escada. A gravidade começou a voltar quando seu
 
 Tentei erguer a espada. O velho bateu na lâmina e me obrigou a recuar por dois degraus.
 
-— Lembra da porra do acordo que fez comigo? — gritei.
+— Lembra do nosso acordo, Tzough?
 
 — Ora, e veja o que fez depois que lhe dei uma oportunidade!
 
@@ -212,13 +214,13 @@ Tzough golpeou a proteção da escada. A lâmina atravessou parte do metal.
 
 — Me roubou uma nave, libertou meus trabalhadores e desapareceu sem sequer se despedir!
 
-— Não gostava muito da comida.
+Tentei me afastar da escada.
 
 O velho me acertou com o ombro. Caí no degrau inferior e perdi a espada. A lâmina deslizou até a plataforma. Tzough desceu atrás de mim.
 
 A voz do Hardman saiu do comunicador.
 
-— Jasmey, conseguimos interromper a ligação com a unidade da proa. Os controles centrais já não podem alterar a gravidade deste setor. A alimentação será estabilizada.
+— Jasmey, isolamos a proa. O capitão não consegue mais alterar a gravidade daqui pelo comando. Vai estabilizar.
 
 O velho ouviu a voz. Soltou a proteção da escada assim que percebeu que já não precisava se agarrar a ela. Olhou pra torre. Um dos canhões parou de girar.
 
@@ -234,7 +236,7 @@ Aproveitei a distração pra recuperar a espada. Tzough voltou a olhar pra mim. 
 
 — Está desmontando minha nave, rapaz.
 
-— Tô tentando não precisar desmontar mais nada.
+Mantive a espada erguida. O velho olhou para a torre outra vez.
 
 O velho ergueu o cutelo.
 
@@ -276,7 +278,7 @@ Ninguém voltou.
 
 Olhei pro velho. Tinha sangue na barba e a lente vermelha oscilava. A mão que segurava o cutelo já não parecia tão firme.
 
-— Acabou, Tzough. Teus homens tão indo embora.
+— Acabou, Tzough. Seus homens tão indo embora. Larga essa porra de cutelo.
 
 O velho ergueu o rosto.
 
@@ -284,7 +286,7 @@ O velho ergueu o rosto.
 
 Apontou o cutelo para os trabalhadores.
 
-— Dei trabalho a essa gente. Alimentei-os. Ensinei-lhes o que significa sobreviver entre as estrelas! E agora um rapaz com um chapéu branco acredita que pode levá-los embora?
+— Dei trabalho a essa gente! Dei-lhes comida quando não tinham nada. Acha que pode simplesmente levá-los embora, rapaz?
 
 — Não vou levar ninguém, porra. Eles podem ir pra onde quiserem.
 
@@ -292,15 +294,13 @@ Tzough soltou uma risada. Olhou pro meu chapéu.
 
 — Ainda se considera capitão, Badrock?
 
-Lembrei da cara do O’reilly quando tinha feito aquela pergunta na prisão.
-
 — Até um cabide usa chapéu, Tzough.
 
 O velho avançou.
 
-Tinha esperado que fizesse o mesmo movimento que usara junto à escada. Dessa vez, o filho da puta atacou pelo outro lado. A lâmina rasgou a proteção da prótese. Senti uma dor que me fez soltar um grito. Consegui afastar o corpo antes que o corte atingisse o ombro.
+Achei que fosse fazer o mesmo movimento de antes. O filho da puta atacou pelo outro lado. A lâmina rasgou a proteção da prótese. Senti uma dor que me fez soltar um grito. Consegui afastar o corpo antes que o corte atingisse o ombro.
 
-Tzough precisou mudar a posição do pé de metal pra recuperar o equilíbrio. O velho tentou erguer novamente o cutelo. Vi os dedos machucados se abrirem um pouco no cabo. A lembrança da lição do Sr. Peron me veio à cabeça, e dessa vez consegui aproveitar o momento antes que o braço do desgraçado voltasse a descer.
+Tzough precisou mudar a posição do pé de metal pra recuperar o equilíbrio. O velho tentou erguer novamente o cutelo. Vi os dedos machucados se abrirem um pouco no cabo. Dessa vez, consegui aproveitar o instante em que o velho precisou mudar a direção do braço.
 
 Acertei-o com a espada.
 
@@ -352,7 +352,7 @@ O chão voltou a tremer. Uma das torres disparou contra a embarcação da Sombra
 
 O engenheiro respondeu que ainda havia homens operando os controles locais dos canhões. O’reilly já tinha conseguido chegar ao posto de distribuição próximo à proa e tentava convencer os piratas a entregar as armas.
 
-— Jasmey, a almirante está exigindo que a Fera desative o armamento e permita a abordagem. Temos condições de interromper parte dos canhões, mas não sei se conseguiremos fazê-lo sem a colaboração dos homens do convés.
+— A almirante quer que desliguemos os canhões e permitamos a abordagem. Precisamos que o pessoal do convés desligue os que ainda estão funcionando.
 
 Olhei pro pessoal junto à torre. Alguns tinham deixado as armas no chão. Outros continuavam olhando na direção de Obscuro.
 
@@ -370,13 +370,13 @@ O’reilly surgiu junto à entrada do posto. Olhou pro corpo de Tzough e ficou q
 
 — Irmão, precisamos falar com a Sombra.
 
-— Já tô falando com eles desde Valon, O’reilly. O pessoal não gosta muito de mim.
+— Aquela mulher não vai querer ouvir minha voz de novo.
 
 — Lembra daquele pacto de salvamento que te falei na prisão?
 
 Olhei pra embarcação da almirante. Tinha perdido a conta de quantas vezes a mulher tinha mandado que parasse de pilotar alguma coisa.
 
-— Tu acha que ela vai aceitar?
+— Acha que ela vai aceitar?
 
 — Não sei. Mas temos trabalhadores pra tirar daqui, registros de tráfico e homens que a Sombra pode prender. Se a gente continuar atirando, não vai conseguir nada disso.
 
@@ -388,9 +388,9 @@ Entreguei o chapéu de Tzough a Genrir, que ficou olhando pra porra do objeto co
 
 O sujeito abriu um sorriso.
 
-— Por quê? Vai ficar feio em mim?
+O sujeito abriu a boca pra falar alguma coisa, mas O’reilly me estendeu o comunicador.
 
-O’reilly me estendeu o comunicador. A almirante aguardava.
+A almirante aguardava.
 
 — Fala com ela, O’reilly. O Hardman abre as passagens. Vamos tirar o pessoal daqui.
 
