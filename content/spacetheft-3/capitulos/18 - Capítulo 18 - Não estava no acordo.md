@@ -1,6 +1,8 @@
 Vivian conservou a mão estendida. A menina acompanhava os movimentos da ruiva e, de vez em quando, olhava na direção dos outros. Quando Genrir mudou a posição da lanterna que segurava, ela escondeu parte do rosto atrás da estrutura.
 
-— De onde é que saiu essa garota? — perguntei.
+Olhei para o espaço atrás dela. Não parecia haver lugar suficiente ali pra mais ninguém.
+
+— Tem alguém contigo, garota?
 
 O careca abriu a projeção do Cronógrafo. O movimento chamou a atenção da menina, que se encolheu.
 
@@ -28,25 +30,31 @@ A voz era baixinha. Ela repetiu a última sílaba até conseguir dizer o nome in
 
 — Silver.
 
+A menina tentou repetir o movimento que Vivian havia feito pra se apresentar. A ruiva corrigiu a posição de dois dedos dela e sorriu quando a garota conseguiu.
+
 Olhei pro Hardman.
 
-— Peraí. Como?
+— Hardman, tu ouviu o que ela disse?
 
-— Silver — repetiu a menina.
+Silver olhou na minha direção.
+
+— Silver.
 
 O engenheiro pediu que Kord guardasse a última leitura. A garota colocou uma das mãos sobre a abertura e conseguiu sair um pouquinho de trás da peça de metal. Usava uma roupa clara, embora boa parte do tecido estivesse suja na região dos joelhos. Os cabelos chegavam pouco abaixo do queixo.
 
 Não tinha capacete, porra nenhuma. Tava respirando aquele negócio desde antes de chegarmos.
 
-— Ô, Hardman, a menina tá sem proteção.
+Apontei para a proteção do meu próprio capacete.
 
-O sujeito já havia aberto o aparelho de leitura portátil. Aproximou-o da própria mão e estendeu o equipamento na direção da abertura.
+— Hardman, olha pra menina. Ela tá respirando essa merda aqui dentro!
 
-— Há uma pequena diferença na composição do ar dentro deste compartimento. Não é suficiente pra que eu recomende a retirada dos capacetes.
+O engenheiro já havia aberto o aparelho de leitura portátil. Estendeu o equipamento na direção da abertura, sem se aproximar da garota.
 
-— E como é que ela tá respirando?
+— Há uma pequena diferença na composição do ar. Não é suficiente para que retiremos os capacetes.
 
-— Não tenho certeza de que esteja — disse Seel.
+Seel acompanhou o movimento do peito dela durante alguns instantes.
+
+— Não tenho certeza de que ela precise respirar, Jasmey.
 
 A menina olhou na direção do androide. Foi a primeira vez que pareceu se interessar por outra pessoa além da Vivian. Inclinou a cabeça, tentando enxergar a parte do rosto de Seel que a proteção deixava visível.
 
@@ -54,21 +62,19 @@ A menina olhou na direção do androide. Foi a primeira vez que pareceu se inter
 
 Seel aproximou-se um passo.
 
-— Tenho.
+— Tenho. Como identificou isso?
 
-— A comunicação entre as unidades é elétrica?
+Silver apontou para a proteção que cobria parte do corpo dele.
 
-— Em grande parte.
+— Eu conheço a disposição dessas peças. Queria ver se a comunicação entre elas é elétrica.
 
-— Posso ver?
-
-— Não sem remover parte da proteção e abrir meu revestimento.
+— Em grande parte, sim.
 
 A menina ficou olhando pro peito dele.
 
 — Você poderia abrir?
 
-— Não neste lugar.
+— Seria necessário retirar parte do revestimento. Não farei isso neste lugar.
 
 Genrir começou a rir.
 
@@ -82,25 +88,25 @@ Seel olhou pro caolho.
 
 Hardman não pareceu particularmente interessado na conversa dos dois. Pediu ao Kord que conservasse o registro disponível e se abaixou a uma certa distância de Vivian.
 
-— Silver, há mais alguém aqui com você?
+— Silver, este lugar é onde você dorme?
 
 A menina apontou pra uma das paredes.
 
-— Ali tem a minha cama.
+— Ali tem a minha cama. Eu guardo minhas coisas do outro lado.
 
-— Entendi. Você tem um companheiro? Alguém que cuide de você?
+Hardman olhou para a abertura estreita.
 
-Ela olhou pra cama novamente.
+— Pensei que houvesse alguém cuidando de você.
 
 — Eu cuido das minhas coisas.
 
-— E quem trouxe você para cá?
+— E quem lhe ensinou a fazer isso?
 
 A menina se afastou um pouquinho da abertura. Vivian fez outro sinal, pedindo ao Hardman que esperasse. O engenheiro se levantou e veio até mim.
 
 — O nome e a transmissão coincidem, Jasmey.
 
-— Tá me dizendo que a tal Estrela Silver é essa garota?
+— Tá me dizendo que a tal Estrela Silver é essa garota? Eu vim atrás de uma arma, Hardman.
 
 Silver olhou na minha direção.
 
@@ -134,21 +140,21 @@ O androide voltou pra perto de Hardman.
 
 — É uma estrutura artificial. Há componentes internos cujas características não correspondem às dos nossos corpos.
 
-— Androide? — perguntou o engenheiro.
+Hardman olhou para a menina e depois para a mão do Seel.
 
-— É uma classificação possível. Não consegui identificar como algumas das partes se relacionam.
+— A construção se assemelha à de um androide?
+
+— Em parte. Não consegui identificar como alguns dos componentes se relacionam.
 
 A menina observou o próprio pulso. As linhas haviam desaparecido quase inteiramente.
 
-Hardman pediu que eu o acompanhasse até a outra sala. Kord permaneceu com Vivian e Silver, e Genrir foi conosco. Encontrei O’reilly na entrada, com o Buni, que havia começado a comer uma das coisas que trouxera.
+Hardman pediu que eu o acompanhasse até a outra sala. Kord permaneceu com Vivian e Silver, e Genrir foi conosco. Encontrei O’reilly na entrada, com Buni, que estava conferindo a bolsa de comida.
 
-— Encontraram? — perguntou o barbudo.
+— Irmão, encontramos uma criança.
 
-— Uma criança.
+O grandalhão largou a bolsa no chão.
 
-Buni fechou o recipiente que segurava.
-
-— Tem uma criança aqui?
+— Aqui dentro, Jasmey? Ela tá sozinha?
 
 — Vai devagar, grandalhão. Tá com medo da gente.
 
@@ -160,9 +166,9 @@ Hardman recuperou o Astrolábio e começou a examinar o equipamento do centro da
 
 O barbudo apontou pra parte inferior da estrutura.
 
-— Esse negócio?
+O barbudo passou a luz pela parte inferior da estrutura. Hardman indicou a borda de uma placa.
 
-— Há uma unidade atrás da placa.
+— A unidade parece estar atrás disto.
 
 Seel apareceu na passagem. Pedi ao androide que nos ajudasse a retirar a cobertura. O sujeito segurou-a pelas extremidades e deslocou-a até que o Hardman pudesse alcançar os conectores. O engenheiro conseguiu estabelecer comunicação com uma parte do equipamento.
 
@@ -190,9 +196,9 @@ Hardman fez uma cópia do que conseguiu acessar. Seel mostrou-lhe outra parte do
 
 — É a hipótese mais consistente com o que encontramos — respondeu o engenheiro.
 
-— A Nastácia veio atrás de uma criança? — perguntei.
+— A Nastácia mandou uma porrada de gente atrás dessa menina, Hardman. Que diabo ela quer fazer com ela?
 
-— Talvez ela saiba algo sobre Silver que nós não sabemos.
+— Não sabemos sequer o propósito da pesquisa, Jasmey. Talvez Nastácia tenha tido acesso a registros que não encontramos.
 
 O sujeito continuou examinando os registros, e fui procurar os outros.
 
@@ -202,13 +208,13 @@ Buni havia conseguido chegar ao aposento por onde passáramos. Tava sentado no c
 
 Silver tava sentada perto de Vivian.
 
-— Do que ele é feito?
+Silver examinou os pedacinhos escuros na superfície do pão.
 
-— De umas coisas que eu planto. Tem uma que a Madame gosta muito.
+— São organismos que você cultivou?
 
-— Você cultivou os organismos?
+Buni apontou para um dos pedacinhos.
 
-— Cultivei.
+— Esse aqui veio de uma planta minha. A Madame gosta muito dela.
 
 Ela aproximou-se do pão. Buni estendeu-o, e a menina tocou a superfície com a ponta do dedo.
 
@@ -220,11 +226,13 @@ Silver olhou pra Vivian. A ruiva sorriu e indicou o pão, sem tentar levá-lo à
 
 Buni se inclinou.
 
-— Gostou?
+— Pode pegar mais um pouquinho se gostar, Silver.
+
+A menina passou a língua pelos dentes.
 
 — A textura mudou.
 
-— É, você tem que mastigar.
+— É porque tu mastigou. Se comer a casquinha, faz um barulho diferente.
 
 Silver tirou outro pedaço. Buni abriu um sorriso e ofereceu o restante. Genrir, que se encontrava perto da porta, pegou a bolsa antes que o grandalhão começasse a tirar tudo de lá.
 
@@ -240,11 +248,11 @@ Levantei o braço.
 
 Silver tocou a proteção que cobria meus dedos. Tentei dobrá-los um por um, e ela acompanhou o movimento com bastante atenção.
 
-— Você perdeu parte do corpo.
+Silver acompanhou o movimento até a região onde a prótese se unia ao meu corpo.
 
-— Perdi.
+— Você perdeu parte do corpo. Os componentes que colocaram aqui não reproduzem inteiramente os sinais anteriores.
 
-— Foi substituída por componentes que não reproduzem inteiramente os sinais anteriores.
+Fechei a mão de metal.
 
 — Dá pra dar soco do mesmo jeito.
 
@@ -254,7 +262,7 @@ Genrir soltou uma risada.
 
 A garota segurou dois dos meus dedos. Havia um brilho saindo do lugar onde nossos corpos se tocavam. Senti um arrepio subir pelo ombro, embora não tivesse sentido o contato da mão dela através da proteção.
 
-Por um instante, vi uma superfície escura a poucos passos de mim. Uma luz atravessou a imagem, iluminando uma fileira de pedras. Ouvi um barulho de água e tive a impressão de estar de novo na entrada daquele lugar, quando o Hardman nos pedira que apagássemos as lanternas.
+Por um instante, vi uma superfície escura a poucos passos de mim. Uma luz atravessou a imagem, iluminando uma fileira de pedras. Ouvi um barulho de água e tive a impressão de estar de novo na entrada daquele lugar, quando apagamos as lanternas antes de ver o bicho.
 
 A imagem apareceu e sumiu tão depressa que achei que fosse uma falha do visor.
 
@@ -268,7 +276,9 @@ Vivian se interpôs entre nós e estendeu as mãos na direção de Silver. A men
 
 Ninguém respondeu imediatamente. A luz diminuiu até que conseguíssemos distinguir o rosto dela.
 
-— Tu fez o quê? — perguntei.
+— Silver, que porra aconteceu agora?
+
+Ela encolheu os ombros e apertou os braços contra o corpo.
 
 — Eu não sei.
 
@@ -294,9 +304,9 @@ Hardman apareceu junto à passagem, acompanhado de O’reilly e Seel. O engenhei
 
 Genrir explicou que havia visto um clarão e que a coisa tinha acertado a parede. Contei ao Hardman o que pensei ter visto no visor.
 
-— A entrada daqui? — perguntou o engenheiro.
+— Vi as pedras lá fora, Hardman. Parecia que eu tava olhando outra vez praquele lugar quando apagamos as luzes.
 
-— As pedras lá fora. Quando a gente apagou as luzes.
+O engenheiro olhou para a proteção do meu capacete.
 
 — Kord, verifique se houve alguma alteração no sinal.
 
@@ -316,13 +326,13 @@ Silver aproximou o rosto da leitura.
 
 — Ele dizia que eu não precisava ficar igual aos outros.
 
-— Quem dizia? — perguntou O’reilly.
+O’reilly puxou uma cadeira para perto de Buni.
 
-Ela respondeu sem tirar os olhos do aparelho.
+— Alguém que morava aqui contigo, irmã?
+
+Ela continuou olhando pro aparelho.
 
 — Ele.
-
-O barbudo esperou que continuasse.
 
 — Ele me ensinava coisas. Quando tinha um aparelho aqui, dava pra enxergar as partes bem pequenas. Eu gostava mais quando ele me ensinava do lado da cama.
 
@@ -330,15 +340,13 @@ O barbudo esperou que continuasse.
 
 A menina apontou pra uma parte da parede. Havia uma placa que eu ainda não tinha examinado. Hardman aproximou a luz e encontrou uma abertura estreita que dava pra outro compartimento.
 
-— Ele saiu por ali?
+— Ele foi pra esse outro compartimento?
 
-— Não. É onde ele guardava os registros. Eu ia aprender a fazer as coisas sem ele, mas ele disse que eu precisava esperar.
-
-— E voltou?
+— É onde guardava os registros. Eu ia aprender a fazer as coisas sem ele, mas ele disse que eu precisava esperar.
 
 Silver mexeu no pão que Buni lhe dera.
 
-— Ainda não.
+— Ainda estou esperando.
 
 O’reilly sentou-se perto do grandalhão.
 
@@ -348,11 +356,7 @@ O’reilly sentou-se perto do grandalhão.
 
 Olhei pras paredes. A menina tinha feito um negócio que parecia uma bolsa com as tiras de material que havíamos encontrado sobre o apoio. Havia pequenas peças dentro dela. Perguntei se tinha alguma nave por ali.
 
-— Tem uma — disse ela. — Mas não pode sair daqui.
-
-— Por quê?
-
-— Não funciona.
+— Tem uma — disse ela. — Mas não funciona. Não consigo fazer ela sair daqui.
 
 Hardman perguntou onde ficava. Silver apontou pra uma região por onde não tínhamos passado. O engenheiro pediu a Seel que o acompanhasse e os dois foram examinar a passagem. Genrir foi atrás deles, levando a lanterna.
 
@@ -360,41 +364,39 @@ Buni perguntou à menina se ela tinha mais comida. Silver apontou pra um recipie
 
 — Ele deixou.
 
-— E você come isso?
+Buni examinou o recipiente fechado.
+
+— Tu tem comido disso aqui desde que ele saiu?
 
 — Às vezes. Aprendi que posso esperar mais do que ele esperava.
 
-Buni olhou pra mim. Tinha um pedaço do pão na mão e colocou-o de volta no recipiente.
+Buni olhou pra mim. Fechou o recipiente de comida que trouxera, deixando o pão com ela.
 
 — Tem mais lá na nave, Silver.
 
 A menina olhou pra ele.
 
-— Você tem uma nave?
+— Na nave em que vocês moram tem mais pessoas?
 
-— Temos uma grandona. Essa que a gente veio é menor, mas cabe todo mundo.
+— Tem um monte. A que a gente veio é pequena, mas a outra é grandona. Eu tenho uma estufa lá.
 
-— Tem mais pessoas?
+Silver olhou pra mim e depois pro Buni.
 
-— Tem um monte.
+— Você conhece todas as pessoas que moram nela?
 
-— E você conhece todas?
+O grandalhão ficou pensando.
 
-Buni ficou pensando.
-
-— Todas, não. Mas conheço um bocado.
+— Tem umas que ainda não sei o nome. Mas quando vão lá na estufa, eu pergunto.
 
 A menina voltou a mexer no pão.
 
 O’reilly consultou a reserva de ar e veio falar comigo. Tínhamos gastado mais tempo do que o previsto, e ainda precisaríamos atravessar aquela região de pedras de volta à Costurada. O barbudo queria começar a saída assim que o Hardman terminasse.
 
-— A gente não veio pra levar criança, irmão.
+— Porra, irmão. A gente atravessou tudo isso porque eu queria uma arma. Como é que vou voltar pra Lebargan agora?
 
-— Pois encontramos uma.
+O’reilly olhou para Silver, que examinava a casquinha do pão.
 
-— Eu queria uma arma.
-
-— E você acha que vai deixá-la aqui?
+— Não sei, irmão. Mas a gente precisa tirar a menina daqui antes de acabar o ar.
 
 Não respondi. O sujeito foi ajudar Buni a guardar as coisas.
 
@@ -408,21 +410,17 @@ Hardman retornou pouco depois. Havia encontrado parte de uma embarcação alojad
 
 Puxei o engenheiro pra um canto, longe da abertura.
 
-— Se aquela merda que eu vi no visor tiver vindo dela, tu acha que ela consegue fazer isso com a Amanda?
+— Hardman, se aquela merda que vi tiver vindo dela... Lembra do pessoal vendendo lembrança em Luméria? E se a menina conseguir fazer alguma coisa na cabeça da Amanda?
 
-Hardman demorou a responder.
+O engenheiro demorou a responder.
 
-— Jasmey, não sabemos o que você viu. Tampouco sabemos se foi deliberado.
+— Nem sabemos o que você viu, Jasmey. Tampouco sabemos se foi deliberado.
 
-— Mas se essa menina faz alguma coisa com a memória dos outros...
+— A gente pode descobrir com ela antes de voltar pra Lebargan.
 
-— Nem sabemos o que aconteceria com Amanda se tentássemos.
+Hardman olhou na direção em que Vivian tava sentada.
 
-— A gente pode descobrir.
-
-O sujeito olhou na direção em que Vivian tava sentada.
-
-— Podemos procurar alguém que nos ajude a compreender a garota. É outra coisa.
+— Podemos ajudá-la a compreender o que acontece com ela. É diferente de pedir que faça alguma coisa à Amanda, sem saber quais seriam as consequências para nenhuma das duas.
 
 — Porra, Hardman, a Nastácia quer ela por algum motivo.
 
@@ -434,13 +432,15 @@ Tive vontade de continuar discutindo, mas ouvi Buni falando com a menina.
 
 — Eu não posso sair.
 
-— A nave tá funcionando.
+Buni olhou pra mim, depois pra menina.
 
-— Eu tenho que esperar.
+— A nossa tá funcionando, Silver. A gente pode levar tu de volta quando ele vier.
+
+— Eu não sei quando ele vem. Eu tenho que esperar.
 
 A menina tinha se afastado do grandalhão e voltado pra perto da cama. Silver puxou a manta e começou a dobrá-la.
 
-— O sujeito que te trouxe pra cá pode nem voltar, garota — falei.
+— Silver, faz quanto tempo que esse sujeito saiu? Pode nem voltar mais, garota — falei.
 
 Ela parou de mexer no tecido.
 
@@ -472,11 +472,11 @@ A menina ficou olhando pros três. Depois levou o Hardman até a parede que tinh
 
 Silver se aproximou do equipamento.
 
-— Eu posso escrever?
+Silver passou os dedos pelo painel.
 
-— Pode.
+— Posso escrever sozinha?
 
-Hardman afastou-se. A garota demorou um bocado. De onde eu tava, consegui vê-la apagar algumas coisas e voltar a escrever. Vivian esperou perto da cama, com a embalagem aberta sobre o colo.
+Hardman mostrou-lhe onde apareceria o texto e afastou-se. A garota demorou um bocado. De onde eu tava, consegui vê-la apagar algumas coisas e voltar a escrever. Vivian esperou perto da cama, com a embalagem aberta sobre o colo.
 
 Quando Silver terminou, perguntou ao engenheiro se a mensagem ficaria ali mesmo se desligasse a unidade.
 
@@ -500,21 +500,31 @@ Ainda havia um problema. Não tínhamos trazido um traje do tamanho daquela garo
 
 — Eu vou lá fora.
 
-— Com frequência?
+A menina apontou para o recipiente que usava para recolher água.
 
-— Preciso limpar a passagem quando a água entra. Às vezes encontro coisas perto da nave.
+— Preciso limpar a passagem quando a água entra. Às vezes encontro coisas perto da nave. Quando o chão começa a tremer, eu volto.
+
+Genrir olhou pra mim.
+
+— A minhoca, Badrock.
+
+— Tu já viu a porra daquela coisa, Silver?
+
+A menina balançou a cabeça.
+
+— Quando treme, o aparelho daqui deixa de receber as coisas.
+
+Hardman pediu a Kord que guardasse também os registros da interferência. A garota continuou explicando como costumava sair.
 
 Hardman pediu que ela mostrasse o que utilizava pra se proteger da chuva. A menina recuperou um pedaço de tecido impermeável que cobria parte da cama. Tinha feito uma abertura de um lado e conseguido prendê-lo junto ao pescoço com duas tiras.
 
 O engenheiro examinou o material.
 
-— Isso não protege você da composição do ar.
+Hardman passou os dedos pelas bordas do tecido.
 
-— Eu sei.
+— Silver, isto protege da chuva, mas não do ar de fora. Alguma vez sentiu dificuldade para respirar quando saiu?
 
-— E nunca sentiu dificuldade para respirar?
-
-Silver balançou a cabeça.
+— Não. Só preciso tirar a água das coisas quando volto.
 
 Vivian fez sinal de que ficaria perto dela durante o caminho. Hardman concordou em deixá-la utilizar a cobertura, mantendo o aparelho médico disponível e pedindo que avisasse se percebesse qualquer alteração. Buni se ofereceu pra carregar a embalagem. A menina entregou-a depois de Vivian indicar o grandalhão e fazer o sinal de guardar. Ele saiu com O’reilly pra verificar o acesso enquanto terminávamos de preparar a garota.
 
@@ -542,13 +552,11 @@ Quando conseguimos alcançar a região do pouso, Seel chamou o piloto pelo comun
 
 A menina ergueu a cabeça. A luz da nave permitia distinguir uma pequena parte do casco.
 
-— Ela é sua?
+Silver acompanhou a abertura da escotilha com os olhos.
 
-— É minha — respondi.
+— Você construiu ela, Jasmey?
 
-— Você fez?
-
-— Não, mas roubei uma porrada de nave antes de conseguir essa.
+— Não. Mas roubei uma porrada de nave antes de conseguir essa.
 
 Silver olhou pro Buni.
 
@@ -572,11 +580,13 @@ Hardman continuou examinando as leituras da garota. Pedi ao sujeito que me avisa
 
 Fui até o comando e encontrei o piloto conferindo os propulsores. A proteção inferior havia resistido ao pouso, e a sujeira que se acumulara nas câmeras seria retirada quando acionássemos o sistema de limpeza.
 
-— Tudo pronto? — perguntei.
+— Diz que não vamos ter que descer outra vez pra tirar essa merda de lama dos apoios, meu caro.
 
-— Os apoios estão firmes. Já tracei a subida com base nas leituras que usamos pra pousar.
+O piloto mostrou a confirmação dos testes.
 
-Peguei o tricórnio no compartimento e coloquei-o sobre a cabeça. O piloto me mostrou a indicação de posição da Fera. Ainda não conseguíamos comunicação direta com a nave, mas a trajetória prevista permitia calcular onde encontrá-la após a subida.
+— Estão firmes, capitão. Já tracei a subida com base nas leituras que usamos pra pousar.
+
+Peguei o tricórnio no compartimento e coloquei-o sobre a cabeça. O piloto me mostrou a indicação de posição da Fera. Já conseguíamos receber alguns sinais locais com mais clareza. A Fera, porém, estava fora da posição em que poderíamos estabelecer contato direto. A trajetória prevista permitia calcular onde encontrá-la após a subida.
 
 Genrir veio até o meu assento antes de se prender à própria cadeira.
 
