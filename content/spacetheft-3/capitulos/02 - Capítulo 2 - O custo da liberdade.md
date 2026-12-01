@@ -122,6 +122,8 @@ O barbudo fechou os registros. Aproveitei que ele tava ali pra perguntar se havi
 
 — Se a gente pelo menos encontrasse a Lebargan, irmão...
 
+Tinha perguntado pela Amanda em todos os portos onde paramos desde que tomamos a Fera. Ninguém sabia me dizer por onde os Dales andavam. Nas primeiras voltas, acordava no meio do sono pensando naquela desgraçada em Lylac, agarrada ao meu braço. Depois lembrava do que o Seel me contara. A Nastácia havia mandado cuidar dela. Era nisso que tentava pensar quando começava a imaginar o que o Major faria se a encontrasse sozinho.
+
 O’reilly empurrou meu painel de volta.
 
 — O Hardman passou aqui mais cedo. Parece que o Seel encontrou uns registros. Vai lá ver os dois. Eu termino essas contas.
@@ -151,6 +153,10 @@ Virei a cabeça pro painel junto à parede.
 — Dezenove, Seel? E nenhum filho da puta me chamou?
 
 — Quando eu tiver alguma coisa que sirva para encontrá-la, você será o primeiro a saber — disse Hardman, tentando encaixar a peça. — O Seel lembra de alguns procedimentos de retorno, mas todos dependiam das informações que recebia da Lebargan.
+
+— Porra, Hardman, já se passaram quase três heptons.
+
+— Eu sei, Jasmey. Também quero trazer Amanda de volta. Mas seria muito pior gastar o combustível que nos resta seguindo uma coordenada antiga e ficar sem condições de procurá-la quando tivermos uma pista melhor.
 
 — Se a gente for a algum desses lugares, pode encontrar alguém que viu a nave passar.
 
