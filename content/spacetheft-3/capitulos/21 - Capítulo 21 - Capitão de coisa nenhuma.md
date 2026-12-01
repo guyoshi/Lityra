@@ -28,6 +28,14 @@ Silver largou a embalagem sobre a bancada e veio olhar também. O barbudo mostro
 
 O’reilly me mostrou outra mensagem. O homem que trabalhava com Zekko havia colocado o nome de Genrir numa relação que ainda precisava ser encaminhada a alguns tripulantes. Não conseguiram localizar nenhum contato familiar entre os registros que tinham a bordo.
 
+— Mandei um aviso pra Alekta também — disse o barbudo. — Ela tava tentando encontrar um transporte que aceitasse trazer as peças da Dalia.
+
+Perguntei se tinha respondido. O’reilly mostrou uma mensagem curta. Alekta queria saber se o caolho tinha deixado alguém na Lebargan que precisasse receber a notícia. O barbudo ainda não sabia o que dizer a ela.
+
+— Diz que a gente tentou, irmão.
+
+Ele guardou o comunicador.
+
 — Tem mais uma coisa aqui — disse O’reilly. — Estão precisando que a gente leve umas unidades de filtragem.
 
 Hardman voltou quando estávamos examinando a lista. O engenheiro fez umas perguntas ao barbudo, conferiu o dinheiro que ainda tínhamos e voltou pra dentro do posto.
@@ -238,7 +246,15 @@ O’reilly pegou a ferramenta que Dotty lhe ofereceu e deixou a carne junto à a
 
 Ajudei os dois a guardar o recipiente vazio antes de voltar aos alojamentos.
 
-Na segunda volta, O’reilly começou a organizar os serviços junto ao Zekko. O barbudo havia encontrado trabalhadores que aceitavam fazer mais de uma função, desde que pudessem descansar entre os turnos. Um dos pilotos se ofereceu pra acompanhar as embarcações menores durante as horas em que o outro estivesse no comando. Hardman pediu que ninguém tentasse reativar os setores que havíamos isolado sem falar com o pessoal das máquinas.
+Na segunda volta, O’reilly começou a organizar os serviços junto ao Zekko. O barbudo havia encontrado trabalhadores que aceitavam fazer mais de uma função, desde que pudessem descansar entre os turnos. Rigel se ofereceu pra acompanhar as embarcações menores durante as horas em que Vega estivesse no comando.
+
+— Desde que não venha me acordar depois — disse a mulher.
+
+— Só te acordei duas vezes.
+
+— Na mesma hora, Rigel.
+
+O’reilly pediu que o sujeito mostrasse os turnos que havia assumido desde nossa saída. Tinha trabalhado parte do tempo que deveria ter passado descansando. Vega disse que vinha tentando convencê-lo a deixar outro homem assumir as comunicações da doca. O barbudo passou o painel ao Zekko, que conhecia o trabalhador indicado pela piloto. Os três começaram a reorganizar a relação. Hardman pediu que ninguém tentasse reativar os setores que havíamos isolado sem falar com o pessoal das máquinas.
 
 Acompanhei parte da conversa. Tinha um homem que queria deixar a Fera assim que encontrássemos uma nave disposta a levá-lo pra casa. O sujeito havia ficado mais tempo do que pretendia porque sabia que o Zekko precisava de ajuda.
 
