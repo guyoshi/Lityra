@@ -136,7 +136,7 @@ Passei o dedo sobre aquela linha.
 
 — Pelo menos a gente conseguiu se despedir do Genrir, Hardman.
 
-O engenheiro abaixou o painel. Apontei pro nome do barbudo.
+O engenheiro abaixou o painel. Tentei olhar de novo pra linha onde tava o nome do barbudo.
 
 — Não vão parar de procurar ele lá, né?
 
@@ -174,9 +174,7 @@ O sujeito voltou algumas horas depois e perguntou se precisava de outra coisa.
 
 — Tá.
 
-Tessel olhou pra comida.
-
-Tessel levantou a tampa do recipiente. Não tinha mexido na comida.
+Tessel levantou a tampa do recipiente. Eu nem tinha mexido na comida.
 
 — Vou trazer outra coisa mais tarde, Badrock.
 
@@ -436,7 +434,7 @@ Sentei na beirada da cama. Luna estendeu a mão. Peguei-a com a esquerda.
 
 — O Tessel já veio aqui, princesa? Quer que eu chame ele?
 
-— Já veio, querido. Senta um pouquinho. Só queria conversar.
+— Já veio, querido. Só queria conversar.
 
 Ela olhou pro visor.
 
@@ -524,7 +522,7 @@ Ela acariciou minha mão. Ficamos quietos um pouco.
 
 A mulher virou um pouquinho o rosto na minha direção.
 
-— Gostei de ter ido lá com você, princesa.
+— Gostei de ter ido lá com você.
 
 — Eu também gostei, querido.
 
@@ -564,7 +562,7 @@ Toquei seu rosto.
 
 A mulher continuava com os olhos fechados. Afastei a mão que segurava a minha e tentei sentir alguma coisa junto ao pulso dela. Não consegui.
 
-— Luna, porra. Acorda aí, mulher.
+— Luna, porra. Acorda, princesa.
 
 Deixei a mão sobre a cama e fui até a porta.
 
