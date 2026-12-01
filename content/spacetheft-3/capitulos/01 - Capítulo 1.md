@@ -528,7 +528,7 @@ O Major estava junto à projeção de Belzetar, acompanhando o andamento da reco
 
 — Se o pessoal das máquinas passasse menos tempo inventando reunião, já teríamos as nove.
 
-Vek sabia de quais reuniões ele estava falando. Desde a prisão de Zella e dos outros Dales, os responsáveis pelos setores tinham de informar qualquer saída de equipamento que não constasse no serviço previsto. Ainda havia mecânicos trabalhando com escolta.
+Vek sabia de quais reuniões ele estava falando. Desde a prisão de Zella e dos outros Dales, os responsáveis pelos setores tinham de informar qualquer saída de equipamento que não constasse no serviço previsto. Ainda havia mecânicos trabalhando com escolta. Naquela volta, um encarregado havia publicado na Unidale a fotografia de uma das instalações reparadas. Entre os comentários, alguém perguntara por que os homens que conheciam as máquinas continuavam presos. Vek voltara à publicação pouco antes de ir ao salão. O comentário não estava mais lá.
 
 — Alguns dos detidos conhecem as unidades antigas melhor que o resto do pessoal — disse Vek. — O encarregado pediu autorização pra levar dois deles de volta às máquinas.
 
