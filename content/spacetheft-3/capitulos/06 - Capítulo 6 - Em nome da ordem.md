@@ -566,7 +566,7 @@ Amanda tava no corredor lateral. Tinha o cabelo preso, uma espada na mão e o un
 
 — AMANDA!
 
-Corri na direção dela. Tinha passado quase três heptons imaginando aquele momento. Na minha cabeça, precisava arrombar uma porta, derrubar um monte de Dales e carregar aquela filha da mãe de volta pra Fera. E lá tava ela, de pé, sem ninguém segurando seus braços. Tive uma vontade desgraçada de rir. Nem precisava tirar a arma da mão dela. A Amanda podia lutar do meu lado.
+Corri na direção dela. Desde Lylac, tinha imaginado aquele momento uma porrada de vezes. Na minha cabeça, precisava arrombar uma porta, derrubar um monte de Dales e carregar aquela filha da mãe de volta pra Fera. E lá tava ela, de pé, sem ninguém segurando seus braços. Tive uma vontade desgraçada de rir. Nem precisava tirar a arma da mão dela. A Amanda podia lutar do meu lado.
 
 — Vem, querida! A gente tá saindo daqui!
 
