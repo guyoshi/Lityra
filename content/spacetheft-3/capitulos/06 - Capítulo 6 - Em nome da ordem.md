@@ -430,7 +430,13 @@ Nastácia olhou pra ele. O sujeito ficou quieto.
 
 — Onde tá a Amanda? — perguntei.
 
-— Amanda está na Lebargan. Antes de recebê-lo, ouvi parte do seu discurso no salão. Gostaria de saber o que pretende fazer com a minha tripulação.
+— Amanda está na Lebargan.
+
+Porra. Tava ali. Do outro lado de alguma daquelas paredes. Tive de me segurar pra não sair daquela sala atrás dela.
+
+— Quero ver ela, capitã.
+
+— Antes de recebê-lo, ouvi parte do seu discurso no salão. Gostaria de saber o que pretende fazer com a minha tripulação.
 
 Não sentei. O’reilly permaneceu à minha esquerda. Hardman examinava as duas saídas do salão.
 
@@ -470,7 +476,7 @@ Nastácia olhou pra mim.
 
 — Entregue a chave que recebeu de Peron.
 
-Fiquei quieto.
+Apertei a mão contra a jaqueta. O’reilly olhou pra mim. Tínhamos conversado sobre aquela possibilidade na oficina, mas não imaginara que a desgraçada iria pedi-la antes mesmo de me deixar ver Amanda.
 
 — Não faz ideia do que está carregando, não é?
 
@@ -560,7 +566,11 @@ Amanda tava no corredor lateral. Tinha o cabelo preso, uma espada na mão e o un
 
 — AMANDA!
 
-Corri na direção dela. Queria abraçar aquela filha da mãe. Tinha imaginado encontrá-la numa cela, machucada, talvez incapaz de sair andando comigo. E lá tava ela, de pé, sem ninguém segurando seus braços.
+Corri na direção dela. Tinha passado quase três heptons imaginando aquele momento. Na minha cabeça, precisava arrombar uma porta, derrubar um monte de Dales e carregar aquela filha da mãe de volta pra Fera. E lá tava ela, de pé, sem ninguém segurando seus braços. Tive uma vontade desgraçada de rir. Nem precisava tirar a arma da mão dela. A Amanda podia lutar do meu lado.
+
+— Vem, querida! A gente tá saindo daqui!
+
+Estendi o braço pra ela.
 
 Amanda ergueu a espada.
 
@@ -572,7 +582,7 @@ Ela apontou a lâmina pra mim.
 
 — Traidor.
 
-Fiquei olhando pra cara dela.
+Fiquei olhando pra cara dela. Por um instante, pensei que tivesse algum Dale vindo atrás de mim. Olhei por cima do ombro. Quando voltei a olhar pra Amanda, a ponta da espada continuava na minha direção.
 
 — Amanda, sou eu.
 
@@ -615,6 +625,12 @@ A mulher permaneceu junto à passagem. Vek apareceu perto dela, com outros guard
 Kord abriu a escotilha da Costurada. Hardman ajudou Skip a subir e voltou pra me pegar. O’reilly guardou minha pistola no próprio cinturão e colocou-me no assento junto à parede. Seel entrou por último e fechou a passagem.
 
 Tentei me levantar quando vi Hardman ir para os controles.
+
+— A Amanda ficou lá, Hardman. A gente precisa voltar.
+
+O engenheiro olhou pra quantidade de sangue na minha camisa.
+
+— Jasmey, não temos condições de voltar.
 
 — Deixa eu pilotar, cara.
 
