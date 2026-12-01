@@ -278,9 +278,15 @@ Pedi que me mostrassem quais torres poderiam defender aquele lado da nave. O pil
 
 Na terceira volta, depois de completarmos duas inteiras a bordo, chamei nossos companheiros pro alojamento onde Buni tinha preparado comida. O grandalhão trouxe Silver. Vivian sentou-se com a garota, e Kord puxou uma cadeira pro O’reilly.
 
-Hardman deixou o painel sobre a mesa.
+Hardman deixou o painel sobre a mesa. Buni esperou que todos se servissem antes de estender a mão ao O’reilly. O barbudo pegou a mão do grandalhão e fez a oração que costumava fazer antes das refeições. Buni conhecia parte dela. Quando O’reilly terminou, o sujeito continuou de olhos fechados, mexendo os lábios.
 
-— Quero saber se a gente consegue ficar aqui com ela — falei.
+— Pediu alguma coisa, irmão? — perguntou O’reilly.
+
+— Pedi pra Madame não ficar brava comigo.
+
+O barbudo riu e passou a comida pra ele.
+
+— Quero saber se a gente consegue ficar aqui com ela — falei, olhando pra Silver.
 
 O’reilly colocou a colher no recipiente.
 
