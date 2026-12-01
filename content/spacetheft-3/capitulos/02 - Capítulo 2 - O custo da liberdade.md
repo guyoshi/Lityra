@@ -242,7 +242,15 @@ Havia dois espaços em branco no turno seguinte. Um deles correspondia ao posto 
 
 — Põe outro cara na ronda.
 
-— Qual cara, capitão? — Zekko fechou a caixa de ferramentas. — Tô fazendo o serviço de três sujeitos aqui. Se quiser que eu suba pro convés, até subo. Só não reclama quando parar de funcionar alguma coisa lá embaixo.
+Zekko abriu os dois braços e olhou pro corredor vazio.
+
+— Escolhe um aí.
+
+— Para de encher o saco, Zekko.
+
+— Tô fazendo o serviço de três sujeitos. Se quiser que eu suba pro convés, até subo. Só quero ver qual dos três vai consertar essa merda aqui.
+
+Fechou a caixa de ferramentas. Antes de levantá-la, pegou um parafuso que alguém tinha deixado junto à parede e guardou-o num dos compartimentos. O desgraçado recolhia até as coisas que o resto do pessoal jogava fora.
 
 Examinei a projeção da Fera. Era bonita pra caralho quando todas as luzes acendiam. Daquele jeito, metade da nave aparecia apagada.
 
