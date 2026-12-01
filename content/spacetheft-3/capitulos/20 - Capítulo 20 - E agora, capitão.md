@@ -430,7 +430,11 @@ Silver ficou junto de Vivian, observando uma das cápsulas. A menina perguntou s
 
 Kord chamou a mulher mais algumas vezes. O’reilly foi examinar a passagem que havíamos utilizado pra entrar, procurando alguma indicação de alojamentos ou de outra saída. Buni ficou perto das escadas, com a bolsa de comida junto ao corpo.
 
-Hardman tentou interpretar os controles de uma das bancadas, mas não conseguiu obter nenhum registro que pudesse indicar onde estava a Engenheira. O Astrolábio mostrou parte da estrutura dos equipamentos que examinou. Não havia nada que nos dissesse pra onde deveríamos ir.
+Hardman tentou interpretar os controles de uma das bancadas. Lembrei-me do decodificador de dados que a gente usava nos registros das missões Dale. Tinha conseguido ler uma mensagem do Sr. Peron com ele. Sugeri que o Seel tentasse alguma coisa parecida com o material que encontrássemos ali.
+
+— Posso examinar os dados que conseguirmos extrair — respondeu o androide.
+
+Hardman pediu que o ajudasse a consultar os registros disponíveis. Encontraram leituras de funcionamento das bancadas, mas nenhuma mensagem ou informação que pudesse indicar onde estava a Engenheira. O Astrolábio mostrou parte da estrutura dos equipamentos que examinou. Não havia nada que nos dissesse pra onde deveríamos ir.
 
 Percorremos todas as partes do laboratório a que tínhamos acesso. Chamei a mulher tantas vezes que comecei a me irritar com a minha própria voz.
 
