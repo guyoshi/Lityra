@@ -20,7 +20,7 @@ O careca tentou chamar Vivian. A ruiva não respondeu, mas o comunicador do Buni
 
 — Fica aí, Buni. A gente vai pra lá.
 
-Corremos pela passagem. Tinha gente descendo das pontes e um sujeito tentava abrir a porta de um alojamento enquanto a mulher do outro lado gritava pra ele esperar. Uma parte da proteção junto ao teto caiu perto das bancadas de cultivo. Mera puxou um dos recipientes de água pro lado e chamou os trabalhadores que estavam com ela.
+Corremos pela passagem. Tinha gente descendo das pontes e um sujeito tentava abrir a porta de um alojamento enquanto a mulher do outro lado gritava pra ele esperar. Uma parte da proteção junto ao teto caiu perto das bancadas de cultivo. Senaia puxou um dos recipientes de água pro lado e chamou os trabalhadores que estavam com ela.
 
 Encontrei Madame na entrada do alojamento. A mulher tinha colocado Lumo junto ao peito e tentava prender uma das tiras que sustentavam o tecido. Buni veio de dentro com Tavi nos braços. Vivian tava atrás dele, levando Silver pela mão.
 
@@ -46,11 +46,11 @@ O careca olhou na direção da oficina.
 
 Madame entregou ao Kord a bolsa que havia preparado pros pequenos. Vivian já havia prendido a bolsa médica ao corpo. Kord guardou o comunicador e ajeitou a alça da outra bolsa sobre o ombro.
 
-Buni chamou Mera. O grandalhão queria que a mulher os acompanhasse, mas ela apontou pras pessoas que vinham descendo de uma das pontes.
+Buni chamou Senaia. O grandalhão queria que a mulher os acompanhasse, mas ela apontou pras pessoas que vinham descendo de uma das pontes.
 
 — Tem família lá em cima que ainda não sabe pra onde ir. Leva os meninos, querido. Eu vou atrás.
 
-Madame pediu que avisasse o pessoal a respeito da passagem de serviço. Mera chamou um dos trabalhadores e mandou que subisse com ela.
+Madame pediu que avisasse o pessoal a respeito da passagem de serviço. Senaia chamou um dos trabalhadores e mandou que subisse com ela.
 
 Deixei os demais e fui procurar Hardman.
 
@@ -218,7 +218,7 @@ A saída de serviço não podia ser nossa única opção.
 
 — Os depósitos mais afastados. A gente consegue chegar lá por dentro.
 
-Tala pediu que avisasse Madame. Uriah chamou Kord pelo comunicador. O careca respondeu que estavam tentando alcançar justamente a região dos depósitos. O grandalhão havia encontrado uma parte da estrutura caída diante da passagem, e Mera vinha com mais gente.
+Tala pediu que avisasse Madame. Uriah chamou Kord pelo comunicador. O careca respondeu que estavam tentando alcançar justamente a região dos depósitos. O grandalhão havia encontrado uma parte da estrutura caída diante da passagem, e Senaia vinha com mais gente.
 
 — Preciso que me digam onde tão os desgraçados — falou Kord.
 
@@ -260,13 +260,13 @@ Ele assentiu e saiu. Voltei a acompanhar Uriah.
 
 Conseguimos alcançar a região das bancadas pouco depois. Havia uma parte da estrutura que sustentava um dos alojamentos caída junto à entrada da passagem de serviço. Seel segurava uma das vigas enquanto Buni e mais dois moradores tentavam mover a parte de baixo. Hardman examinava o apoio do lado oposto.
 
-Madame tava perto da porta, com Lumo junto ao peito. Tavi chorava no colo de Mera, que já havia chegado com os trabalhadores e ajudava Madame. Vivian tinha levado Silver pra uma região afastada da poeira e tentava acalmá-la.
+Madame tava perto da porta, com Lumo junto ao peito. Tavi chorava no colo de Senaia, que já havia chegado com os trabalhadores e ajudava Madame. Vivian tinha levado Silver pra uma região afastada da poeira e tentava acalmá-la.
 
 — O que precisa fazer, Hardman?
 
 — Não mexa nesta parte. Precisamos de algo que mantenha a estrutura apoiada quando retirarmos as pessoas.
 
-O engenheiro mostrou a um dos trabalhadores onde poderiam colocar um suporte que Mera havia recuperado perto das bancadas. Ajudei-o a levar aquela porra até lá. Buni chamou o Seel.
+O engenheiro mostrou a um dos trabalhadores onde poderiam colocar um suporte que Senaia havia recuperado perto das bancadas. Ajudei-o a levar aquela porra até lá. Buni chamou o Seel.
 
 — Tá dando pra segurar?
 
@@ -278,7 +278,7 @@ Tinha gente demais tentando passar ao mesmo tempo.
 
 — DEIXA AS CRIANÇAS, PORRA! — gritei.
 
-Madame pediu que os adultos que conseguiam andar ajudassem os outros a atravessar. Pediu que uma mulher que conhecia pegasse Tavi no colo de Mera e passou com Lumo junto ao corpo. Kord veio atrás, levando a bolsa dos pequenos e ajudando a mulher com Tavi.
+Madame pediu que os adultos que conseguiam andar ajudassem os outros a atravessar. Pediu que uma mulher que conhecia pegasse Tavi no colo de Senaia e passou com Lumo junto ao corpo. Kord veio atrás, levando a bolsa dos pequenos e ajudando a mulher com Tavi.
 
 Vivian tentou chamar Silver. A menina tinha ficado parada, com os braços apertados contra o peito. Comecei a perceber uma luz saindo debaixo das mangas.
 
@@ -294,13 +294,13 @@ Vivian assentiu.
 
 Conseguiram atravessar. A luz diminuiu quando Silver chegou do outro lado e viu Madame com os pequenos.
 
-Hardman chamou Buni. O suporte havia sido ajustado, e Seel conseguiu baixar a viga aos poucos até que o metal repousasse sobre ele. Mera passou logo depois, trazendo um dos trabalhadores que tinha machucado a mão.
+Hardman chamou Buni. O suporte havia sido ajustado, e Seel conseguiu baixar a viga aos poucos até que o metal repousasse sobre ele. Senaia passou logo depois, trazendo um dos trabalhadores que tinha machucado a mão.
 
 Buni olhou pra passagem.
 
 — Ainda tem gente lá?
 
-Uriah disse que mandara os moradores da região mais alta seguirem por outro caminho. Mera pediu ao grandalhão que fosse ajudar Madame.
+Uriah disse que mandara os moradores da região mais alta seguirem por outro caminho. Senaia pediu ao grandalhão que fosse ajudar Madame.
 
 Acompanhei o grupo até os depósitos. Havia uma saída que levava pra uma área onde os trabalhadores costumavam deixar os veículos quando não estavam fazendo serviço. Madame conversou com os responsáveis pelo lugar. Descobriu que dois dos veículos tinham condição de funcionar, embora não pudessem utilizá-los enquanto os homens do Império estivessem do lado de fora.
 
@@ -408,7 +408,7 @@ Ajudei a cobrir o sujeito e voltei pra procurar os outros.
 
 Os homens que Uriah havia mandado verificar as entradas confirmaram que não encontraram mais guardas do Império nas passagens acessíveis. Ainda havia gente examinando as regiões mais próximas da superfície. Ninguém conseguiu dizer se todas as embarcações haviam partido.
 
-Buni apareceu perto dos recipientes de cultivo. O grandalhão pegou uma das plantas que tava no chão e tentou colocá-la de volta num pouco de terra que havia se acumulado junto à bancada. Ficou olhando pra coisa antes de chamar Mera.
+Buni apareceu perto dos recipientes de cultivo. O grandalhão pegou uma das plantas que tava no chão e tentou colocá-la de volta num pouco de terra que havia se acumulado junto à bancada. Ficou olhando pra coisa antes de chamar Senaia.
 
 — A gente consegue salvar essa?
 
@@ -566,7 +566,7 @@ Ela olhou pra mim.
 
 — Eu posso ficar aqui?
 
-Olhei pros moradores deitados junto às paredes. Madame tava ajudando uma mulher a arrumar espaço pros filhos, e Buni vinha trazendo os recipientes de água que Mera havia pedido. Kord sentou-se ao lado de Vivian.
+Olhei pros moradores deitados junto às paredes. Madame tava ajudando uma mulher a arrumar espaço pros filhos, e Buni vinha trazendo os recipientes de água que Senaia havia pedido. Kord sentou-se ao lado de Vivian.
 
 — Por enquanto, fica com a gente, garota.
 
