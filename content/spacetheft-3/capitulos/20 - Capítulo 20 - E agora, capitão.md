@@ -124,7 +124,7 @@ Passei a mão pela borda do chapéu. Tinha uma porrada de gente que eu vira sair
 
 — Mandam pro espaço.
 
-— Mandam pro espaço e não voltam pra buscar?
+— Fazem alguma cerimônia antes?
 
 — Tem um rito, Kord. Mas não acho que ele ia querer aquela merda.
 
@@ -222,19 +222,17 @@ Vivian ficou quieta.
 
 Ela olhou pra própria mão.
 
-— Mesmo se a gente encontrar as peças que estão faltando?
+— Mesmo se encontrarmos outra maneira de consertar?
 
-— Não é igual a uma máquina, Silver. A gente não consegue fazer ele funcionar de novo.
+— Não sei, Silver. O que a gente tinha aqui não deu pra salvar ele.
 
 Silver se aproximou da ruiva e fez o sinal que Vivian havia lhe ensinado no abrigo. Vivian sorriu um pouquinho e puxou a menina pra perto de si.
 
 Saí da mesa antes de terminar a comida.
 
-Encontrei Hardman junto à cabine, examinando as leituras que havia feito em Abissar. O engenheiro fechou a projeção quando me viu.
+Encontrei Hardman junto à cabine, examinando as leituras que havia feito em Abissar. O engenheiro fechou a projeção quando me viu e abriu espaço pra que eu me sentasse ao lado dele.
 
-Hardman esperou que eu me sentasse ao lado dele.
-
-— Estava pensando na Engenheira, Hardman. Se ela estivesse com a gente, será que conseguia salvar o Genrir?
+— Tava pensando na Engenheira, Hardman. Se ela estivesse com a gente, será que conseguia salvar o Genrir?
 
 O engenheiro tirou os óculos.
 
