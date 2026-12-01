@@ -8,7 +8,7 @@ O sujeito olhou pras torres da Lebargan.
 
 — Se quiser trazer mais coisa de lá, fala comigo. A Vega tá acertando uns serviços pra Costurada.
 
-— Pode deixar, cara. E agradece ao teu amigo por ter deixado a gente usar essa porra de nave.
+— Pode deixar, cara. E agradece ao seu amigo por ter deixado a gente usar essa porra de nave.
 
 O piloto apareceu junto à entrada da embarcação.
 
@@ -34,21 +34,17 @@ Zekko vinha carregando uma das extremidades de uma placa, com um Dale segurando 
 
 Dei um passo pro lado.
 
-— Porra, Zekko. Tu podia pedir com mais carinho.
+— Porra, Zekko. Podia pedir com mais carinho.
 
 — Dá pra sair da frente aí, querido?
 
 Comecei a rir. Os dois levaram a placa até a abertura que haviam deixado disponível junto à parede. A Dalia apareceu do outro lado e mostrou onde pretendia colocá-la. Fiquei um tempinho ajudando o pessoal a segurar a porra da peça, até que o Dock veio me buscar. O Briggs tinha mandado o rapaz levar ao núcleo a relação das crianças que ainda aguardavam transporte.
 
-— O Hardman tá procurando você.
-
-— Que foi agora?
-
-— Quer que tu veja uma coisa lá no núcleo.
+— O Hardman tá procurando você. Quer mostrar uma coisa lá no núcleo.
 
 Deixei os três trabalhando. Dock veio comigo. O rapaz usava um tricórnio branco e trazia a espada junto ao cinturão, mas tinha uma camisa que eu nunca vira nenhum Dale utilizar. Parecia uma das que o pessoal de Noxara usava nas oficinas.
 
-— Arranjou um uniforme novo?
+— Essa camisa aí não veio dos alojamentos dos Dales, né?
 
 Ele olhou pra roupa.
 
@@ -74,7 +70,7 @@ O Briggs me mostrou uma relação dos outros aprendizes.
 
 — Preciso que alguém vá comigo até Noxara na próxima viagem.
 
-— Pra quê?
+— Tá faltando alguém pra acompanhar os pequenos?
 
 — Temos uma menina que não quer sair da nave. As duas crianças que dormiam com ela foram pra lá. Quero que conheça o lugar antes de decidir.
 
@@ -84,11 +80,11 @@ O homem agradeceu. Uma das crianças saiu do alojamento e chamou-o pelo nome. Br
 
 Olhei pro braço do Dock. O rapaz havia ficado com uma marca mais clara junto ao pulso.
 
-— Tiraram o teu também?
+— Tiraram o seu também?
 
 — O Zekko me mandou esperar até o fim do turno. Ficou me perguntando se eu tava sentindo alguma coisa quando mexia nos controles.
 
-— E tava?
+O rapaz esfregou a marca no pulso.
 
 — Tava sentindo vontade de arrancar logo a porra do bracelete.
 
@@ -120,7 +116,7 @@ Tava sentado junto ao painel do núcleo, com Kurt em pé do outro lado. O engenh
 
 — A Samara já testou o procedimento com os responsáveis pelos postos.
 
-— E aí?
+Hardman abriu o registro do meu nome.
 
 — Sua autorização permite operar a nave, Jasmey. Não permite reativar os dispositivos que desativamos. Se alguém tentar alterar as permissões de comando, ficará registrado para que o conselho possa conferir o procedimento.
 
@@ -188,7 +184,7 @@ Abracei-o. Tava com a barba um pouquinho menor e a lateral da cabeça descoberta
 
 Ele começou a sorrir. Procurou alguma coisa na bolsa e tirou uma pequena embalagem.
 
-— Trouxe isso pra ti.
+— Trouxe isso pra você.
 
 Abri a porra do negócio. Tinha uns pães lá dentro.
 
@@ -230,7 +226,7 @@ O barbudo pegou outro. Comeu metade antes de voltar a falar.
 
 — Vou voltar pra lá quando sair daqui. Tenho umas entregas que acertei com a Alekta e preciso passar perto de Tangreia depois delas.
 
-— Tu vai me abandonar com essa porra desse bicho?
+— Vai me abandonar com essa porra desse bicho?
 
 Obscuro ergueu a cabeça quando ouviu a voz do barbudo. A criatura tinha uma marca mais escura junto ao focinho. Dotty pegou a ferramenta de alimentação e mostrou-lhe o recipiente.
 
@@ -252,7 +248,7 @@ Buni se levantou. Tinha um recipiente cheio de terra nas mãos e uma porrada de 
 
 O barbudo deixou a bolsa no chão antes que o sujeito viesse abraçá-lo. Buni quase derrubou a terra, e precisei segurar o recipiente até que conseguissem se afastar.
 
-— Que tu tá fazendo com essa porra aqui? — perguntei.
+— Vai levar essa porra toda pra onde, grandalhão? — perguntei.
 
 Ele pegou o recipiente de volta.
 
@@ -282,13 +278,13 @@ Olhei pras prateleiras. Tinha uma porrada de recipientes que o sujeito já havia
 
 Buni pegou o menor deles e estendeu-o pra mim.
 
-— Esse é pra tu.
+— Esse aqui é pra você.
 
 Havia uma planta com quatro folhas e uma haste tão fina que tive medo de quebrá-la só de pegar o recipiente.
 
-— Eu vou ter que cuidar dessa porra?
+Olhei pro recipiente.
 
-O grandalhão assentiu.
+— E como faço pra não matar essa porra?
 
 — Só precisa de água e luz, Jasmey. A June me ensinou.
 
@@ -338,7 +334,9 @@ A ruiva fez mais alguns sinais. O careca riu.
 
 — Ela quer ir conhecendo os lugares. Arranjando outra nave quando precisar, ficando um pouquinho onde a gente gostar.
 
-— Já sabem pra onde vão?
+Olhei pras bolsas.
+
+— E já arranjaram alguma ideia de onde vão parar?
 
 Kord olhou pra Vivian. A mulher balançou a cabeça e deu uma risadinha. Silver conseguiu prender a correia da bolsa e veio mostrar pra ela. Vivian colocou a mão sobre a cabeça da menina.
 
@@ -372,11 +370,11 @@ O Hardman começou a rir. A menina foi buscar água com Kurt e mostrou a quantid
 
 Pedi ao careca que trouxesse a Vivian e a Silver pra comer com a gente mais tarde. O sujeito disse que já havia conversado com o O’reilly e com o Buni.
 
-— E tu vai arranjar a bebida, Badrock.
+— Só falta você arranjar a bebida, Badrock. O barbudo já conseguiu a comida.
 
 — Por que eu?
 
-— Porque a porra da nave é tua.
+— Porque a porra da nave é sua.
 
 — Tá bom.
 
@@ -388,9 +386,13 @@ O androide levantou a cabeça quando entrei.
 
 — Jasmey.
 
-— Como tá essa porra aí, cara?
+Apontei pro ombro que o Nox tinha recuperado.
 
-— Melhor.
+— Já dá pra mexer essa porra, Seel?
+
+Ele ergueu um pouco o braço.
+
+— Melhor do que antes.
 
 Nox mostrou a peça que pretendia substituir e perguntou ao Seel se queria examinar a parte que havia retirado. O sujeito assentiu. Esperei que os dois terminassem.
 
@@ -400,7 +402,7 @@ Seel olhou pro Nox.
 
 — Ainda tenho alguns reparos a concluir.
 
-— Tá bom. Quando terminar, tu pode fazer o que quiser.
+— Tá bom. Quando terminar, vê o que quer fazer, cara.
 
 O androide permaneceu olhando pra peça que havia colocado junto à bancada.
 
@@ -420,7 +422,7 @@ Quando saí da oficina, encontrei Samara com uma relação dos transportes que a
 
 A mulher mostrou-me o registro. A garota tinha partido algumas voltas depois de se despedir do Vek. Havia retirado algumas coisas dos alojamentos e pedido que não encaminhassem informações sobre sua viagem sem autorização.
 
-Devolvi o painel.
+Fiquei olhando pro registro. Tinha passado tantas voltas tentando encontrar a porra daquela mulher que a primeira coisa que me veio à cabeça foi perguntar onde a embarcação tinha parado. Mas dessa vez a Amanda tinha escolhido partir. Devolvi o painel.
 
 — Tá bom, Samara.
 
@@ -486,7 +488,7 @@ O Buni ficou olhando pro copo e perguntou se a gente tinha recebido outra mensag
 
 O O’reilly deu uma risada. Pedi que enchesse meu copo.
 
-— Ô, barbudo, agora tu vai poder jogar com a tua mãe, hein?
+— Ô, barbudo, agora vai poder jogar com sua mãe, hein?
 
 — Irmão, ela joga melhor que eu.
 
@@ -510,7 +512,7 @@ Buni começou a rir. Vivian fez sinal de que queria jogar. O barbudo colocou a m
 
 O O’reilly entregou as cartas à Vivian. A ruiva começou a distribuí-las, e o Hardman ficou olhando enquanto o Buni tentava esconder as suas. O grandalhão segurou-as tão perto do peito que não conseguiu enxergar a primeira.
 
-— Buni, tu precisa olhar pra essa porra — falei.
+— Buni, precisa olhar pra essa porra — falei.
 
 Ele afastou as cartas. Começamos a rir.
 
@@ -544,7 +546,7 @@ Hardman colocou-a junto ao copo. O barbudo voltou a encher as bebidas.
 
 — O Genrir ia pedir outro baralho, irmão.
 
-— Ia pedir pra tu apostar a porra da orelha que sobrou — disse Kord.
+— Ia pedir pra você apostar a porra da orelha que sobrou — disse Kord.
 
 O O’reilly tocou a lateral da cabeça e começou a gargalhar. Até o Hardman precisou tirar os óculos pra limpar os olhos.
 
@@ -568,7 +570,7 @@ Ficamos conversando sobre o lugar onde Buni ia morar. O Hardman perguntou se Mad
 
 Buni assentiu.
 
-— Pois aproveita, grandalhão. Na primeira vez tu já fez dois. Imagina quando pegar o jeito.
+— Pois aproveita, grandalhão. Na primeira vez já fez dois. Imagina quando pegar o jeito.
 
 — Mas foi só uma vez, Kord!
 
@@ -600,13 +602,9 @@ Kurt sorriu e sentou perto dele.
 
 O O’reilly ficou olhando pros dois. Tava com aquele sorriso de filho da puta que costumava fazer quando sabia de alguma coisa que a gente ainda não sabia.
 
-— E aí, Lias?
+— E aí, Lias? Que horas tem que sair?
 
 Hardman ergueu os olhos.
-
-— Sim?
-
-— Tu vai sair que horas?
 
 O engenheiro olhou pro copo.
 
@@ -626,7 +624,7 @@ O engenheiro apoiou o copo na mesa.
 
 Fiquei olhando pro sujeito.
 
-— TU CONVIDOU?
+— VOCÊ CONVIDOU?
 
 — Sim, Jasmey.
 
@@ -656,7 +654,7 @@ O Hardman fez uma cara que me deu vontade de rir ainda mais. Pedi ao barbudo que
 
 O Kord foi buscar o estojo que havia deixado perto da porta. Colocou o instrumento sobre os joelhos e começou a mexer nas cordas.
 
-— Que porra tu vai tocar, careca?
+— Que porra vai tocar, careca?
 
 Ele olhou pra mim.
 
@@ -692,7 +690,7 @@ O grande pirata já tá no portão.
 
 O careca quase deixou o instrumento cair de tanto rir. O O’reilly levantou o copo e fez uma reverência na minha direção.
 
-— A Dotty aceitou ficar com ele, irmão. Tu só vai ter que ajudar a pagar a comida.
+— A Dotty aceitou ficar com ele, irmão. Só vai ter que ajudar a pagar a comida.
 
 — Vai cantar essa porra lá pro bicho.
 
@@ -757,11 +755,11 @@ Abracei a mulher. Ela me apertou por um tempinho e depois voltou pra perto dos f
 
 Buni levantou a cabeça.
 
-— Tu vai visitar a gente, Jasmey?
+— Vai visitar a gente, Jasmey?
 
 — Claro, cara.
 
-— Posso fazer comida pra tu lá.
+— Posso fazer comida pra você lá.
 
 — Pode deixar que vou com fome.
 
@@ -805,7 +803,7 @@ O sujeito riu. Apertou minha mão e depois me puxou pra um abraço.
 
 — Boa viagem, cara.
 
-— Pra ti também, porra.
+— Pra você também, porra.
 
 Silver me abraçou antes de ir atrás da Vivian. A menina voltou correndo pra entregar uma das embalagens que havia esquecido de me dar.
 
@@ -821,7 +819,7 @@ A rampa se fechou.
 
 Fiquei na plataforma com o O’reilly, o Hardman e o Kurt até que a embarcação saísse da doca. O barbudo passou o braço pelos meus ombros. Disse que ainda tinha tempo pra beber mais uma porrada de necroriano antes de seguir viagem.
 
-— E tu ainda tem que ajudar a Dotty, né? — perguntei.
+— Ainda vai ajudar a Dotty, né, irmão? — perguntei.
 
 — Vou, irmão.
 
@@ -849,7 +847,7 @@ Ele soltou uma gargalhada.
 
 — Que o Divino Sacerdote te acompanhe, capitão.
 
-— Tu também, irmão.
+— Você também, irmão.
 
 O barbudo entrou na embarcação. Fiquei olhando pra rampa até que se fechasse.
 
