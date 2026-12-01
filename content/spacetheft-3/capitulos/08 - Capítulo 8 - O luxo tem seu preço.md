@@ -34,7 +34,7 @@ Kord tava sentado perto da Vivian. O careca havia encontrado uma transmissão mu
 
 Genrir soltou um resmungo do outro lado da sala.
 
-— Tu já faz isso toda volta. Só que ninguém gosta.
+— Já faz isso toda volta. Só que ninguém gosta.
 
 Kord aumentou o volume. Vivian baixou-o antes que o caolho levantasse.
 
@@ -96,7 +96,7 @@ O caolho colocou a bolsa debaixo do assento. Hardman levou o Astrolábio no esto
 
 Toquei no campo vazio.
 
-— E o cara do posto não encheu teu saco por causa disso?
+— E o cara do posto não encheu seu saco por causa disso?
 
 — Encheu, irmão. Mas o Seel vai descer como passageiro, não como equipamento. Vamos ver se aceitam lá embaixo.
 
@@ -134,7 +134,7 @@ O’reilly consultou a informação de entrada.
 
 — Belo chapéu ele podia usar, hein?
 
-— Não acho que esteja precisando do teu, irmão.
+— Não acho que esteja precisando do seu, irmão.
 
 Seguimos as indicações até um terminal que ficava numa das regiões mais afastadas do centro. Uma plataforma se iluminou diante da Costurada. Pousei entre uma nave de transporte de passageiros e uma embarcação tão brilhante que conseguia ver parte do nosso casco refletida nela.
 
@@ -326,7 +326,7 @@ Quando o careca voltou pra mesa, Genrir ergueu o recipiente de bebida.
 
 — Vê se consegue pagar essa porra cantando, Kord.
 
-— Posso tocar enquanto o O’reilly passa a conta pra ti, desgraçado.
+— Posso tocar enquanto o O’reilly passa a conta pra você, desgraçado.
 
 Buni pediu que Kord tocasse mais tarde pros pequenos. O careca prometeu.
 
@@ -404,7 +404,7 @@ Buni ergueu a mão, pedindo silêncio. Lumo dormia no berço mais próximo da en
 
 Buni apontou pro Lumo.
 
-— Se tu quiser pegar esse aqui, ele já fez cocô.
+— Se quiser pegar esse aqui, ele já fez cocô.
 
 — Não quero saber o que ele fez, Buni. Já sujei uma jaqueta nessa volta.
 
