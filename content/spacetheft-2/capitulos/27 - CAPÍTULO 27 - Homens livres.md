@@ -230,7 +230,7 @@ Sentei-me no chão, perto dele.
 
 — A Nastácia fez isso?
 
-— Sim. A instrução foi mantê-la viva e encaminhá-la aos alojamentos de observação.
+— Sim. Autorizou que eu retirasse as contenções e disse a Amanda que queria que ela se recuperasse.
 
 Respirei fundo. Tinha imaginado um monte de merda durante a viagem. A última coisa que Amanda havia me dito em Lylac era pra sair dali. Voltei a pensar nela, agarrada à proteção que prendia meu braço, tentando me tirar de perto daquele sujeito. Pela primeira vez desde que saíra de Lylac, consegui imaginar aquela mulher viva do outro lado da galáxia. Não sabia por que Nastácia tinha feito aquilo, mas a desgraçada queria alguma coisa dela. Seel tinha ouvido a ordem. Era mais do que eu tinha até então.
 
