@@ -168,8 +168,6 @@ Ele apontou pra um pequeno estabelecimento perto da escada.
 
 — A mulher de lá faz uma coisa boa com umas folhas que planta aqui. Mas não come a parte de baixo, Jasmey. É amarga.
 
-Buni empurrou a folha com o cabo do garfo.
-
 — Eu comi essa parte e tive que cuspir. A mulher até me mostrou como corta.
 
 Fomos até o estabelecimento. Buni comprou dois recipientes e colocou um diante de mim. Tirei uma das folhas e mastiguei. Tinha um sabor um pouco estranho, mas era melhor que boa parte das merdas que havíamos comido na Fera.
@@ -190,8 +188,6 @@ Buni ficou mexendo nas folhas.
 
 — Eu quero ver meus filhos.
 
-Deixei que terminasse de comer.
-
 O sujeito pegou outro pedaço de comida. Do outro lado da passagem, uma mulher tentava levantar um recipiente que havia colocado perto da porta. Buni terminou de comer e foi ajudá-la. Fiquei esperando até que voltasse.
 
 Madame tava no alojamento com Vivian e Galáxia. Ziggy arrastava pelo chão um pedaço de tecido que devia ter tirado de alguma roupa. Lumo tava sentado perto da Galáxia, olhando pro instrumento que Kord deixara encostado na parede.
@@ -204,11 +200,11 @@ O grandalhão pegou o filho com um braço. Lumo se levantou mais devagar, segura
 
 — Os dois comeram — disse Madame, apontando pro recipiente na mão do Buni. — Não vai dar mais nada agora, querido.
 
-Ele me entregou a comida e estendeu o outro braço pro Lumo. Madame ajudou o pequeno a chegar no colo do pai.
-
 — Segura pra mim, Jasmey.
 
-— Porra, Buni, tu trouxe comida pra uma porrada de gente.
+Ele me entregou a comida e estendeu o outro braço pro Lumo. Madame ajudou o pequeno a chegar no colo do pai.
+
+— Porra, agora eu tenho que comer tudo?
 
 Vivian estendeu a mão e pegou o recipiente. Sentou-se perto da Galáxia e ofereceu-lhe um pouco. A mulher aceitou e continuou mexendo num pequeno aparelho que havia levado consigo.
 
@@ -404,7 +400,7 @@ Seel abriu a cópia da fotografia no próprio painel e mostrou-lhe a imagem.
 
 Galáxia ergueu os olhos.
 
-— Tem umas coisas tuas que ficaram lá, querido. Posso te mostrar quando voltar.
+— Posso te mostrar o lugar com calma quando voltar, querido.
 
 O androide guardou o painel. Galáxia ergueu os braços um pouco, mas esperou. Seel aproximou-se e permitiu que ela o abraçasse. Colocou uma das mãos sobre as costas dela.
 
