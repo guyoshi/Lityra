@@ -2,11 +2,11 @@ Um dos filhos do Buni conheceu a minha cabine e vomitou em cima da minha jaqueta
 
 Tinha acabado de me vestir quando o grandalhão apareceu com o pequeno nos braços. Madame tava dormindo, e o sujeito queria saber se podia levar o filho pra conhecer o comando. Peguei o moleque pra que ele ajeitasse o tecido que carregava sobre um dos ombros. Não devia ter feito aquilo.
 
-— Buni, que porra é essa?
+— BUNI! PORRA!
 
-— O Ziggy faz isso quando come muito, Jasmey.
+— Ah, o Ziggy faz isso quando come muito, Jasmey.
 
-— E por que tu não me avisou antes?
+— Pois da próxima vez que ele comer muito, não me entrega o sujeito!
 
 O grandalhão pegou o filho de volta. O pequeno tava com uma cara de satisfação que me deu vontade de rir. Buni tirou o tecido do ombro e tentou limpar a minha roupa.
 
@@ -16,9 +16,9 @@ Acabou me ajudando a tirar a jaqueta. Guardei a chave no bolso interno da outra 
 
 Encontramos Hardman no comando. O engenheiro havia acabado de confirmar a trajetória de aproximação ao sistema de Vésper. Tínhamos passado algumas voltas viajando com uma parte considerável da Fera sem alimentação. Zekko conseguiu recuperar o apoio da Costurada, utilizando peças de uma das embarcações que permaneceram nas docas depois do motim. A proteção superior continuava amassada. O sujeito disse que podia utilizar a nave daquele jeito, embora não gostasse muito da ideia de descer com ela em lugares onde precisávamos causar boa impressão.
 
-— A gente não vai lá pra vender a Costurada, Hardman.
+— Se alguém reclamar dessa proteção amassada, digo que foi de tanto roubar nave, Hardman.
 
-— Espero que não precise vendê-la para pagar a estadia.
+— Espero que não precisemos vender a Costurada para pagar a estadia.
 
 O’reilly havia passado boa parte da viagem tentando conseguir informações sobre Luméria. Recebeu uma relação de tarifas do posto de entrada, a identificação dos setores onde poderíamos deixar a Fera e uma mensagem bastante entusiasmada de uma empresa que alugava veículos em Neonópolis.
 
@@ -72,11 +72,9 @@ Uma delas começou a examinar o casco. A outra permaneceu mais afastada. Tinham 
 
 — Caso pretendam utilizar os serviços de manutenção, existe uma tarifa adicional.
 
-— Quanto? — perguntou O’reilly.
+O’reilly pediu a tabela de preços. Mal o valor apareceu, afastou o painel.
 
-O homem enviou o valor.
-
-— Não pretendemos utilizar os serviços de manutenção.
+— Agradeço, meu caro, mas o nosso pessoal das máquinas já tá cuidando disso.
 
 Consegui autorização pra levar a Costurada. O’reilly cadastrou os passageiros, e Hardman pediu ao Zekko que mantivesse a comunicação com o posto enquanto estivéssemos em Neonópolis. Vega e Rigel ficariam responsáveis pela movimentação da Fera. Madame queria descer com Buni e os pequenos. Tinha passado tempo demais em transportes e gostaria de arranjar um lugar onde os dois pudessem dormir sem ouvir o barulho das máquinas.
 
@@ -84,21 +82,23 @@ Consegui autorização pra levar a Costurada. O’reilly cadastrou os passageiro
 
 O’reilly perguntou se queria que reservássemos um alojamento maior. Madame mostrou-lhe as bolsas que havia trazido.
 
-— Se tiver água quente, já tá ótimo.
+— Água quente, dois lugares pros meninos dormirem e um lugar pra pendurar roupa. Não precisa gastar mais do que isso com a gente.
 
 Vivian ajudou a preparar as coisas dos pequenos. Buni carregou as duas bolsas, um recipiente de comida e um pano que Madame lhe pediu que não perdesse. Genrir reclamou porque tinham ocupado parte do compartimento onde pretendia levar a própria bagagem.
 
-— Tu precisa de quantas calças, cara? — perguntou Kord.
+— Genrir, põe uma dessas bolsas lá embaixo — pediu Kord, abrindo espaço pras coisas dos pequenos.
 
-— Da quantidade que eu quiser, careca.
+— A minha roupa vai ficar amassada, porra.
 
-— Então veste tudo de uma vez.
+— Então veste as três calças de uma vez. Sobra espaço.
 
 O caolho colocou a bolsa debaixo do assento. Hardman levou o Astrolábio no estojo junto às suas ferramentas, e Kord guardou o Cronógrafo no bolso da jaqueta. O’reilly confirmou a autorização dos passageiros. No registro do Seel, o campo destinado ao proprietário permanecia vazio.
 
-— E aceitaram deixar essa merda em branco? — perguntei ao barbudo.
+Toquei no campo vazio.
 
-— Depois que falei com o funcionário. Vamos ver se aceitam lá embaixo.
+— E o cara do posto não encheu teu saco por causa disso?
+
+— Encheu, irmão. Mas o Seel vai descer como passageiro, não como equipamento. Vamos ver se aceitam lá embaixo.
 
 A Costurada deixou a Fera e seguiu pela trajetória que nos enviaram. A quantidade de naves aumentou quando começamos a descer. Algumas transportavam mercadorias em compartimentos externos. Outras eram tão bonitas que tive vontade de saber quanto custava uma daquelas.
 
@@ -112,7 +112,7 @@ O caolho aproximou o rosto do vidro.
 
 O sistema de orientação nos obrigava a manter uma velocidade determinada durante a aproximação. Uma das naves que seguia à nossa frente saiu da rota e recebeu uma solicitação de correção quase imediatamente. Hardman pediu que eu não tentasse descobrir quanto tempo demorariam pra fazer o mesmo conosco.
 
-A cidade surgiu entre nuvens que refletiam a iluminação da superfície. Havia torres altas com janelas de cores diferentes e construções que ocupavam vários níveis. Veículos pequenos passavam por caminhos suspensos entre os edifícios. Deixavam faixas luminosas atrás deles, que permaneciam visíveis durante alguns ectons antes de desaparecer.
+A cidade surgiu entre nuvens que refletiam a iluminação da superfície. Havia torres altas com janelas de cores diferentes e construções que ocupavam vários níveis. Veículos pequenos passavam por caminhos suspensos entre os edifícios. Deixavam faixas luminosas atrás deles, que permaneciam visíveis durante alguns ectons antes de desaparecer. Alguns eram estreitos, sem rodas, com dois assentos em fila e pequenas unidades de sustentação junto às pernas dos condutores. Vi uma mulher inclinar a moto voadora pra entrar num caminho que passava acima do restante do trânsito.
 
 Kord se levantou.
 
@@ -154,13 +154,11 @@ Tirei a pistola do cinturão antes que a mulher pedisse. Ela informou que as arm
 
 Kord mostrou o Cronógrafo. O sujeito que examinava a Costurada aproximou-se e perguntou se era um equipamento de comunicação.
 
-— Também — respondeu o careca.
+— Também. Quer ver?
 
-— Tem capacidade de transmissão?
+Kord abriu o painel de funções. O homem indicou o transmissor, e o careca mostrou que tava desligado. O funcionário verificou os indicadores com um aparelho portátil e permitiu que o guardasse. Mandou que não tentássemos interferir nas comunicações da cidade.
 
-Kord abriu o painel de funções e mostrou que o instrumento não tava transmitindo. O funcionário verificou os indicadores com um aparelho portátil e permitiu que o guardasse. Mandou que não tentássemos interferir nas comunicações da cidade.
-
-A mulher passou pela Vivian, que mostrou a bolsa sem precisar tirá-la do cinturão. Examinou o Olho do Domongo, não encontrou uma identificação de fabricante e perguntou o que era.
+A mulher passou pela Vivian, que mostrou a bolsa sem precisar tirá-la do cinturão. Vivian retirou o Olho de Domongo e o entregou a ela. A mulher procurou uma identificação de fabricante e perguntou o que era.
 
 Vivian fez alguns sinais.
 
@@ -172,19 +170,25 @@ Quando chegou a vez do Seel, o outro funcionário pediu que se aproximasse de um
 
 — Propriedade de qual dos senhores?
 
-— Nenhum deles — respondeu Seel.
+Seel voltou o rosto pro funcionário.
 
-O homem continuou sorrindo.
+— Vim na mesma condição que os demais passageiros.
 
-— Preciso registrar um responsável.
+O homem continuou sorrindo e ofereceu o painel ao O’reilly.
 
-O’reilly mostrou-lhe a autorização que tínhamos recebido no posto orbital. O funcionário leu o registro, abriu outro painel e perguntou ao Seel se possuía autonomia de decisão.
+— Preciso da assinatura do responsável.
 
-— Sim.
+— A assinatura dele deve servir, meu caro — disse o barbudo, mostrando a autorização do posto orbital. O funcionário leu o registro, abriu outro painel e perguntou ao Seel se possuía autonomia de decisão.
 
-— E o senhor consegue executar tarefas sem receber instruções de um operador?
+— Sim. Consegui chegar até aqui sem instruções de um operador.
 
-— Consegui chegar até aqui sem a sua participação.
+O funcionário passou para o campo seguinte do formulário.
+
+— E consegue executar tarefas por iniciativa própria?
+
+Seel tomou o painel que ele ainda segurava e assinou no campo indicado.
+
+— Acabei de fazê-lo.
 
 Genrir começou a rir. O funcionário manteve o sorriso e terminou o registro. Entregou ao Seel uma pequena identificação que deveria apresentar caso lhe solicitassem durante a permanência em Luméria.
 
@@ -194,13 +198,13 @@ Madame aguardava do outro lado da bancada com os pequenos. Um deles começou a c
 
 O’reilly pediu que o homem mostrasse as condições de estacionamento. Havia uma cobrança por volta, outra pelo fornecimento de energia e mais uma caso solicitássemos vigilância particular.
 
-— A vigilância do terminal não tá incluída? — perguntou o barbudo.
+— Peraí, meu caro. Já tá cobrando pela vigilância do terminal aqui. Que outra vigilância é essa?
 
-— A vigilância geral está incluída. A vigilância individual garante que alguém seja responsável por sua embarcação.
+— A individual, senhor. Garante que alguém seja responsável por sua embarcação.
 
-— E se roubarem a nave com a vigilância geral?
+— Então, se roubarem a Costurada, ninguém é responsável por ela?
 
-— O terminal oferece um serviço de localização de embarcações desaparecidas.
+— Podemos oferecer ao senhor o serviço de localização de embarcações desaparecidas.
 
 Puxei o O’reilly pelo braço.
 
@@ -232,17 +236,9 @@ Genrir olhou pro teto. Havia uma fonte que descia por uma coluna transparente at
 
 A mulher mostrou a O’reilly a relação dos quartos reservados. Madame pediu um que tivesse espaço pros dois pequenos. Vivian apontou pra imagem de um quarto maior e depois pro Buni. A atendente ofereceu dois berços e um equipamento de aquecimento de água.
 
-— Tudo incluído na reserva? — perguntou O’reilly.
+O’reilly aproximou o painel pra conferir se o valor havia mudado. Madame apontou pros berços.
 
-— Os berços, sim.
-
-O barbudo olhou pro painel.
-
-— E o equipamento?
-
-— É uma comodidade adicional.
-
-Madame disse que não precisava. Hardman perguntou se havia água quente no quarto.
+— Os dois são nossos durante a estadia, né? O equipamento pode tirar. Se tiver água quente no quarto, eu resolvo. Hardman perguntou se havia água quente no quarto.
 
 — Certamente, senhor. A temperatura superior à padrão é uma comodidade adicional.
 
@@ -254,15 +250,13 @@ Olhei pro Buni. O sujeito tinha entendido menos da metade daquela conversa.
 
 O barbudo tava tentando descobrir quanto custaria a estadia de todos nós. A tarifa que encontrara no posto não incluía a contribuição de permanência exigida pela administração de Neonópolis. Também não incluía o serviço de transporte das bolsas até os quartos.
 
-— A gente leva — disse Buni.
+— A gente leva — disse Buni, pegando uma das bolsas.
 
 A mulher sorriu.
 
-— É possível solicitar a dispensa do serviço.
+— Posso solicitar a dispensa do serviço de transporte mediante o pagamento da taxa de alteração da reserva.
 
-— Então dispensa, senhora.
-
-— Há uma taxa de alteração da reserva.
+Buni olhou pra bolsa que acabara de pegar.
 
 O’reilly ficou olhando pra cara dela. Hardman tirou os óculos e começou a limpar as lentes.
 
@@ -276,13 +270,9 @@ Ela nos desejou uma estadia maravilhosa.
 
 O quarto que dividi com Hardman era maior que a cabine da Prosépina. Havia duas camas, um balcão com recipientes de bebida e uma janela que ocupava quase toda a parede. O engenheiro foi direto até o banheiro. Eu tirei as botas e deitei.
 
-— Jasmey, não abra nada do balcão.
+— Jasmey, não mexa nas garrafas do balcão. Há um indicador de cobrança junto a cada compartimento.
 
 Olhei pro recipiente que tinha acabado de pegar.
-
-— Por quê?
-
-— Há um indicador de cobrança junto a cada compartimento.
 
 Devolvi a garrafa antes de abrir. Um aviso apareceu no painel ao lado da cama.
 
@@ -336,7 +326,7 @@ Quando o careca voltou pra mesa, Genrir ergueu o recipiente de bebida.
 
 — Vê se consegue pagar essa porra cantando, Kord.
 
-— Bebe aí, desgraçado. Quando chegar a conta, a gente te vende.
+— Posso tocar enquanto o O’reilly passa a conta pra ti, desgraçado.
 
 Buni pediu que Kord tocasse mais tarde pros pequenos. O careca prometeu.
 
@@ -370,9 +360,13 @@ O homem agradeceu. Tentou se levantar, mas precisou apoiar-se na parede. Pergunt
 
 — Está tudo ótimo, senhor.
 
-Seel entregou-lhe a caixa. O homem apertou-a contra o corpo e voltou a sorrir. Tinha uma marca escura junto à conexão da perna. Hardman perguntou se havia uma oficina nas proximidades.
+Seel entregou-lhe a caixa. O homem apertou-a contra o corpo e voltou a sorrir. Tinha uma marca escura junto à conexão da perna. Hardman indicou a região danificada.
 
-— Não se preocupe comigo. Aproveite a cidade!
+— Conheço esse tipo de conexão. Se me disser onde há uma oficina, talvez possamos ajudá-lo a encontrar uma peça.
+
+O sujeito olhou para a vitrine, onde a imagem de um homem sorridente acabava de aparecer.
+
+— Não se preocupe comigo, senhor. Aproveite a cidade!
 
 O homem começou a andar. Arrastava um pouco o pé. Pensei em oferecer alguma coisa, mas ele já havia atravessado a rua.
 
@@ -380,7 +374,17 @@ Kord apontou para um veículo que passava junto às construções. A faixa de lu
 
 — Quanto será que custa andar numa porra dessas?
 
-— Não quero descobrir — respondeu O’reilly.
+O’reilly mostrou-lhe a oferta de aluguel que recebera. Havia motos para dois passageiros em estações espalhadas pela cidade. A tarifa era calculada pelo tempo de uso, e os veículos não podiam sair dos corredores demarcados.
+
+— Quero experimentar aquela ali — falei.
+
+Hardman apontou pro painel do O’reilly.
+
+— Primeiro vamos descobrir quanto ainda temos para gastar.
+
+O barbudo guardou o painel no bolso.
+
+— Não quero descobrir.
 
 O careca guardou o comunicador no bolso. Tinha a indicação do músico e queria passar no bairro dos salões quando terminássemos de procurar informações.
 
@@ -400,9 +404,11 @@ Buni ergueu a mão, pedindo silêncio. Lumo dormia no berço mais próximo da en
 
 O sujeito apontou pro berço mais próximo.
 
-— Tu quer pegar ele?
+Buni apontou pro Lumo.
 
-— Não. Já sujei uma jaqueta nessa volta.
+— Se tu quiser pegar esse aqui, ele já fez cocô.
+
+— Não quero saber o que ele fez, Buni. Já sujei uma jaqueta nessa volta.
 
 Vivian apertou os lábios pra não rir. Kord entrou atrás de mim e começou a cantar baixinho. Buni se sentou perto dos berços. Fiquei ali durante um tempo, ouvindo o careca.
 
@@ -424,11 +430,7 @@ O’reilly abriu o registro na mesa do refeitório. Havia uma porrada de itens q
 
 Madame levantou a cabeça.
 
-— Que pano?
-
-— O que tava no banheiro.
-
-— Lavei a roupa dos meninos com ele. Deixei limpo.
+— Que pano? O do banheiro? — Madame aproximou a cadeira. — Lavei a roupa dos meninos com ele. Deixei limpo, porra.
 
 O’reilly continuou examinando a relação.
 
@@ -448,7 +450,7 @@ Hardman começou a rir. Tinha visto o engenheiro rir de uma porrada de coisas du
 
 — Não fala isso alto, Hardman! — disse Kord.
 
-O barbudo foi à recepção com Madame. Demoraram bastante. Conseguiram retirar algumas cobranças, inclusive a da garrafa, depois que o funcionário confirmou que ela continuava lacrada. Madame voltou dizendo que não pretendia pagar mais uma porra de crédito por um pano que deixara melhor do que encontrara.
+O barbudo foi à recepção com Madame. Quando desci atrás deles, ela tava mostrando ao atendente o registro da reserva e o O’reilly tentava explicar que a garrafa continuava lacrada. Madame pediu que alguém subisse com ela pra examinar o pano. Acabaram retirando algumas cobranças, inclusive a da garrafa, depois que um funcionário confirmou que continuava fechada. Madame voltou dizendo que não pretendia pagar mais uma porra de crédito por um pano que deixara melhor do que encontrara.
 
 Decidimos que não ficaríamos além da última volta acertada. Ainda precisávamos descobrir onde procurar a Estrela Silver. Hardman achava que gastar mais dinheiro fazendo perguntas nas lojas não nos levaria muito longe.
 
