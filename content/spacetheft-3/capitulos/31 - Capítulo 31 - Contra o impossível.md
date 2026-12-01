@@ -4,21 +4,21 @@ O Hardman precisava que eu segurasse uma das extremidades do suporte enquanto Ze
 
 Levantei o suporte. Zekko conseguiu encaixar a última peça e pediu que soltasse.
 
-— Assim dá pra trabalhar? — perguntou ele.
+Zekko passou a mão pela borda do suporte para conferir se havia ficado firme.
 
-Hardman colocou o painel sobre a estrutura.
+— Experimenta aí, engenheiro.
 
-— Dá, obrigado.
+Hardman colocou o painel sobre a estrutura e aproximou a cadeira.
+
+— Excelente. Obrigado.
 
 Olhei em volta. O piloto da Boêmia havia conseguido arranjar lugar pra todo mundo, mas quem precisasse ir de uma extremidade do compartimento de carga à outra tinha de passar por cima de alguma coisa.
 
-— Quanto o sujeito quer por essa nave?
+Olhei praquela porra de banco.
 
-Zekko olhou pra mim.
+— Ô, Zekko, não vai fazendo buraco em tudo aí. Vai que o sujeito quer que a gente compre a nave depois.
 
-— Tá pensando em comprar?
-
-— Tô pensando em quanto a gente vai ter que pagar se quebrar alguma coisa.
+— Deixa eu ver o que já tava quebrado quando entramos, capitão.
 
 — Deixa eu ver se consigo consertar a porta do banheiro primeiro, capitão. Depois a gente fala do resto.
 
@@ -30,9 +30,9 @@ Rigel tava mostrando ao piloto a última posição conhecida da Lebargan. A info
 
 Olhei pras duas regiões que o sujeito indicou.
 
-— Tem alguma coisa ali?
+— Tão perto de algum posto de transporte, Rigel?
 
-— Uns postos de transporte. A Stellar tá tentando falar com eles.
+— Desses aqui. A Stellar tá tentando falar com os dois.
 
 O piloto pegou a caneca que havia deixado junto ao painel. Tinha uma porrada de marcas no vidro da frente da Boêmia. Algumas eram tão antigas que nem se conseguia distinguir de que lado do vidro estavam. Lembrei da quantidade de vezes que mandei o pessoal da Fera substituir uma proteção que ainda servia. Talvez tivesse conseguido economizar uns créditos se tivesse conhecido aquele sujeito antes.
 
@@ -56,7 +56,7 @@ Ele mostrou a embalagem.
 
 Sentei no banco da frente.
 
-— Pois guarda isso aí. Quando chegar lá, não quero que tu desmaie de fome enquanto carrega os pequenos.
+— Pois guarda isso aí. Quando chegar lá, não quero ver você desmaiar de fome enquanto carrega os pequenos.
 
 O sujeito conseguiu sorrir um pouquinho. Vivian fez sinal pra que ele bebesse a água. Fiquei esperando até que pegasse o recipiente.
 
@@ -66,9 +66,9 @@ Nox chamou-me do outro lado do compartimento. O sujeito tava com a relação das
 
 Abriu uma gravação. Reconheci um dos painéis utilizados nos terminais de transporte. Havia uma luz piscando sobre a imagem, e mal consegui ouvir o que o homem do outro lado tentava dizer. O registro terminou antes que ele conseguisse passar a identificação da nave.
 
-— A gente não consegue falar com o cara?
+— Será que consegue descobrir onde esse sujeito tá, Nox?
 
-Nox balançou a cabeça.
+O homem balançou a cabeça.
 
 — A mensagem veio por um relé. Pode ter sido enviada há bastante tempo.
 
@@ -90,9 +90,9 @@ Hardman procurou alguma coisa junto à extremidade do disco. Tinha uma das mãos
 
 Fiz o que pediu. O sujeito sentou-se e continuou olhando pela janela.
 
-— Acha que é o mesmo gás? — perguntei.
+— Hardman... será que usaram o mesmo gás?
 
-— Não posso afirmar isso daqui.
+— Não tenho como verificar daqui, Jasmey.
 
 Ele ficou quieto durante um tempo.
 
@@ -104,7 +104,7 @@ Hardman pediu a Rigel que guardasse as identificações dos postos que haviam en
 
 O piloto assentiu.
 
-Fiquei ao lado do engenheiro até que Luméria começasse a desaparecer da parte visível do vidro. Quando ele quis voltar ao painel, ajudei-o a chegar ao banco.
+Fiquei ao lado do engenheiro até que Luméria começasse a desaparecer da parte visível do vidro. Quando ele quis voltar ao painel, ajudei-o a chegar ao banco. O sujeito abriu o registro de socorro novamente e pediu ao Rigel que incluísse a capacidade das naves que estavam levando os feridos. Queria saber de quantas viagens ainda precisariam. Fiquei ali com ele, anotando os nomes dos transportes que conseguíamos reconhecer.
 
 Nas horas seguintes, examinamos os registros que Hardman havia conseguido guardar da Lebargan. Tinha umas coisas que eu reconhecia de longe. Outras precisavam de uma porrada de explicações do sujeito até que conseguisse imaginar em que parte da nave ficavam.
 
@@ -114,7 +114,9 @@ Apontei pra uma das docas.
 
 Hardman colocou a imagem ao lado de uma que havia obtido quando estivemos lá com a Fera.
 
-— Esta parte da estrutura foi modificada?
+Hardman apontou para a junção das plataformas.
+
+— Você conseguiu observar se haviam modificado esta parte?
 
 — Tinha um setor fechado pra reparo do outro lado. O resto tava funcionando.
 
@@ -128,7 +130,7 @@ Mostrei onde ele havia ficado quando saí com Luna e Grall.
 
 — Os caras tavam vindo daqui. O desgraçado ficou bem nesse lugar.
 
-— Tu viu se prenderam ele?
+— Chegou a ver se prenderam ele?
 
 — Não. Tinha um monte de gente tentando passar pelo sujeito.
 
@@ -136,7 +138,7 @@ A mulher examinou as passagens. Perguntou onde ficavam as instalações que os D
 
 — Eu vou atrás dele com vocês — disse Galáxia.
 
-— Quando a gente descobrir onde ele tá, tu vem comigo.
+— Vamos atrás dele quando a gente descobrir onde tá.
 
 Vivian se aproximou com a bolsa. Fez sinal pro Kord, que tava sentado do outro lado da mesa.
 
@@ -158,7 +160,7 @@ Puxei um banco pra ele.
 
 — Eu não sei andar naquela nave, Jasmey.
 
-— Vai ter gente contigo.
+— Por isso mesmo não quero que se afaste do pessoal.
 
 Stellar explicou ao grandalhão que precisávamos encontrar alguém que soubesse onde os Dales haviam levado as crianças. A mulher se sentou ao lado dele e começou a conversar sobre as coisas que Madame costumava carregar quando trabalhava nos transportes. Queria saber se havia alguma maneira de reconhecer uma comunicação dela caso conseguisse utilizar um dos aparelhos da Lebargan.
 
@@ -170,11 +172,9 @@ Quando voltamos ao compartimento da frente, o piloto tinha recebido uma resposta
 
 Kord abriu o Cronógrafo. O sujeito comparou a mensagem que o piloto recebera com as identificações guardadas no aparelho e chamou Rigel.
 
-— Tá vendo essa aqui?
+Kord colocou as duas identificações lado a lado.
 
-— Tô.
-
-— A gente encontrou essa identificação quando tava procurando a Lebargan da outra vez. O posto recebeu o sinal faz pouco tempo.
+— Olha, Rigel. A gente encontrou essa aqui quando tava procurando a Lebargan da outra vez. O posto recebeu o sinal faz pouco tempo.
 
 Rigel alterou a projeção. Os instrumentos da Boêmia registravam uma embarcação que se afastava da rota dos transportes.
 
@@ -186,9 +186,9 @@ Hardman pediu que Kord continuasse guardando as referências. O piloto encaminho
 
 O sinal desapareceu algum tempo depois. Kord não pareceu muito preocupado. Pediu ao piloto que continuasse na mesma trajetória e esperou até que os instrumentos voltassem a registrar a identificação.
 
-— Achou?
+Kord apontou pro aparelho antes que eu perguntasse.
 
-— Achei. E tem mais uma ali do outro lado.
+— Voltou, Badrock. E tem mais uma ali do outro lado.
 
 O careca abriu as duas leituras.
 
@@ -196,7 +196,7 @@ O careca abriu as duas leituras.
 
 Olhei pro sujeito.
 
-— Por quê?
+— O caolho te ensinou isso?
 
 — Lá em Silens, quando eu ia sair de onde tava escondido, o filho da puta mandava olhar pro outro lado primeiro. Fez eu voltar umas três vezes até entender.
 
@@ -212,11 +212,11 @@ O careca assentiu. Fiquei olhando pra mão dele enquanto mexia no aparelho. Tinh
 
 Passamos boa parte da volta procurando aquelas embarcações. O piloto precisou parar pra comer, e Rigel assumiu os controles. Aproveitei que não tínhamos nenhuma informação nova pra ajudar Hardman a ajeitar o apoio da perna. Vivian veio examinar o ferimento e pediu que eu sustentasse a proteção enquanto ela substituía uma das faixas.
 
-— Tá doendo muito, engenheiro?
+— Ainda dói quando a Vivian mexe aí, engenheiro?
 
 — Já doeu mais.
 
-— Tu podia ter ficado com o pessoal da June.
+— Podia ter ficado com o pessoal da June, cara.
 
 O sujeito colocou os óculos.
 
@@ -232,19 +232,13 @@ Hardman olhou pra minha camisa.
 
 — E você? Ainda sente dor?
 
-— Quando faço umas coisas.
-
-— Que coisas?
-
-— Quando o Kord me abraça, por exemplo.
+— Se o careca resolver me abraçar de novo, vou ter que voltar pra enfermaria.
 
 O sujeito riu. Depois pegou a embalagem de água que tava sobre o banco e me ofereceu.
 
 Bebi um pouco.
 
 — Ô, Hardman.
-
-— Sim?
 
 — Quando a gente sair dessa merda de nave, quero beber uma porrada de necroriano.
 
@@ -268,7 +262,7 @@ Hardman voltou a olhar pra mim. Deixei que o sujeito dissesse o que mais tinha p
 
 Fiquei olhando pra parte da prótese que aparecia junto à manga.
 
-— A gente vai tirar o pessoal de lá, Hardman.
+— Se chegar a hora de sair e eu começar a inventar outra merda, me lembra disso, Hardman.
 
 — Então vamos nos concentrar nisso. Precisamos encontrar uma entrada e conservar a nave em condições de nos levar de volta.
 
@@ -296,9 +290,9 @@ Hardman abriu o estojo do Astrolábio.
 
 — Preciso que nos mantenhamos a uma distância em que consiga obter informações suficientes sobre os acessos.
 
-— E se o pessoal da nave resolver perguntar o que estamos fazendo? — perguntou o piloto.
+— Se pedirem identificação, vou precisar dizer por que viemos, Badrock — disse o piloto.
 
-— Eu falo com eles — respondi.
+— Deixa que eu falo com eles, meu caro.
 
 O Kord abriu a frequência que o Seel havia guardado.
 
@@ -416,7 +410,7 @@ Ele agarrou meu braço.
 
 — Não deixa eles machucar a Madame.
 
-— A gente veio buscar tua família, Buni.
+— A gente veio buscar sua família, grandalhão. Não esquece disso.
 
 Apertei a mão dele e voltei pra frente.
 
@@ -504,7 +498,7 @@ O homem que recebera a outra arma se levantou. Pedi que ajudasse Zekko a liberar
 
 Sentei junto a ele.
 
-— Escuta, cara. Se esses sujeitos entrarem aqui, tu fica perto da Vivian. Preciso dos dois quando chegarmos lá dentro.
+— Escuta, cara. Se esses sujeitos entrarem aqui, fica perto da Vivian. Preciso dos dois quando chegarmos lá dentro.
 
 — Eu não vou embora sem os meus filhos, Jasmey.
 
@@ -516,9 +510,9 @@ Do outro lado do compartimento, Zekko tentou fechar uma das caixas de ferramenta
 
 Fui até o Hardman. O sujeito tinha voltado a examinar os registros da doca.
 
-— Ainda tá procurando uma entrada, engenheiro?
+— Se o pessoal abrir um acesso pra gente, vai conseguir ver por onde entrar, Hardman?
 
-— Pretendo encontrar uma.
+— Pretendo estar preparado, Jasmey.
 
 Apoiei a mão no banco dele. Olhei pro compartimento. Galáxia tava ajudando Stellar, Zekko distribuía o material e o Buni tinha se levantado pra carregar uma das caixas da Vivian. Tinha viajado com quase todos aqueles desgraçados na Prosépina. Naquela época, se alguém me perguntasse por que permanecia naquela nave, provavelmente falaria do gerbe.
 
@@ -542,7 +536,7 @@ O careca apontou pra uma das leituras. Tinha deixado a comunicação dos Dales a
 
 Rigel aproximou a projeção. A embarcação que havia ficado atrás da Boêmia tava se afastando. Outra começou a mudar de direção.
 
-— Que que os caras tão fazendo? — perguntei.
+— Por que tão deixando a gente aqui? — perguntei.
 
 O piloto voltou a receber informações da nave que pretendia abordar a gente. Dessa vez, o sujeito não pediu que abríssemos o acesso.
 
@@ -586,13 +580,11 @@ O sujeito apareceu na projeção. Tava junto ao posto de comunicação da Andrô
 
 Hardman ficou olhando pra imagem.
 
-— Você não tinha ido embora?
-
-— Tinha.
+— Pensei que estivessem a caminho de outro sistema.
 
 Kurt abriu um sorriso.
 
-— A Vega mandou o aviso pro nosso relé. Precisamos mudar um pouquinho o serviço.
+— A Vega mandou o aviso pro nosso relé, Lias. Precisamos mudar um pouquinho o serviço.
 
 O Hardman levou uma das mãos à boca. Tava tentando dizer alguma coisa quando o Kord abriu um sorriso tão grande que começou a rir antes de conseguir falar.
 
@@ -602,7 +594,7 @@ O Hardman levou uma das mãos à boca. Tava tentando dizer alguma coisa quando o
 
 Ouvi o sujeito responder de algum lugar atrás do Kurt. A Hex pediu que parassem de berrar no canal enquanto tentava falar com os pilotos.
 
-— Badrock — chamou ela. — A tua nave consegue se movimentar?
+— Badrock — chamou ela. — Essa nave ainda consegue se movimentar?
 
 Olhei pro painel da Boêmia.
 
@@ -650,7 +642,7 @@ A Hex pediu que o piloto da Boêmia mantivesse a comunicação aberta. As embarc
 
 — A gente precisa entrar, Hex.
 
-— Eu ouvi, Badrock. Só não quero ter que catar pedaço teu por aí.
+— Eu ouvi, Badrock. Só não quero ter que sair catando você aos pedaços.
 
 O piloto ajustou a trajetória quando recebeu a autorização. Rigel confirmou que o Cometa de Cobre mantinha uma posição entre nós e uma das embarcações Dale.
 
@@ -660,7 +652,7 @@ Hardman chamou Kord. Abriu novamente o estojo do Astrolábio e pediu que o carec
 
 O engenheiro comparou a leitura com as imagens anteriores. Mostrou-me duas partes da estrutura que ainda não conseguia distinguir.
 
-— Qual delas corresponde à plataforma por onde costumava entrar?
+— Consegue reconhecer a plataforma por onde costumava entrar, Jasmey?
 
 Apontei pra região inferior.
 
@@ -708,7 +700,7 @@ Houve uma pausa.
 
 Reconheci o nome do cara que havia discutido com os guardas quando voltei à Lebargan com a Fera.
 
-— Ô, Finch. A gente precisa entrar.
+— Ô, Finch. Não vou pedir que faça nada com os Dales aí dentro. Só preciso que deixe a gente entrar.
 
 — O Klest mandou que não recebesse mais ninguém.
 
@@ -770,7 +762,7 @@ O rapaz continuou olhando pra ele. Hardman sorriu.
 
 O sujeito abriu um sorriso.
 
-— Depois tu me agradece.
+— Me agradece depois, Lias.
 
 A Hex pediu que mantivessem a frequência livre. Kord baixou o volume e voltou a acompanhar as comunicações da doca.
 
