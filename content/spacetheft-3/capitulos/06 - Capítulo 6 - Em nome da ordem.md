@@ -252,7 +252,13 @@ Era Samara. Tinha me tirado até o chapéu quando o Jelles mandou prender o Eric
 
 — Ainda não recebi ordem pra isso.
 
-Ela sorriu. Outros se aproximaram, alguns dos quais eu não via desde antes da batalha contra Jelles. Io perguntou se Genrir continuava vivo. Disse que tava na Fera. Quis saber do Kord, e o careca se apresentou antes que eu pudesse responder.
+Ela sorriu. Outros se aproximaram, alguns dos quais eu não via desde antes da batalha contra Jelles. Um rapaz abriu a Unidale no bracelete e apontou a projeção pra mim. Tinha uma gravação da luta com o Jelles e um comentário dizendo que o Badrock não duraria uma volta se aparecesse diante da capitã. O desgraçado que escrevera aquilo tinha conseguido muito mais reações do que eu costumava receber.
+
+— Filma meu chapéu direito, rapaz.
+
+— Guarda isso aí — disse Samara. — Se quiser publicar alguma coisa, espera sair do serviço.
+
+O rapaz fechou a projeção. Io perguntou se Genrir continuava vivo. Disse que tava na Fera. Quis saber do Kord, e o careca se apresentou antes que eu pudesse responder.
 
 — Disseram que fizeram um baita estrago naquele olho dele — comentou Io.
 
