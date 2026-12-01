@@ -106,7 +106,7 @@ Amanda subiu pela rampa carregando o próprio cinturão de armas. Vek vinha atr�
 
 — Daquele lado eu vou ficar olhando a cara desse filho da puta pilotar.
 
-Amanda deixou o cinturão sobre o assento vazio.
+Amanda ergueu o cinturão que carregava.
 
 — Então olha a cara dele enquanto me ajuda a prender isto aqui.
 
