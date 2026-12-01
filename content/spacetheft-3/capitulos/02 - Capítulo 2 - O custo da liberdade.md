@@ -70,9 +70,39 @@ O barbudo assentiu. Mostrou uma mensagem que recebera no último porto. Era do S
 
 — E a Alekta, irmão? — perguntei.
 
-— Tá trabalhando num cargueiro. Mandou dizer que, se aparecer serviço bom, avisa.
+— Tá trabalhando num cargueiro. Mandou a relação das peças que consegue trazer na próxima viagem. Tô vendo com a Dalia quais servem pra gente.
 
 — Desde que não seja pra me vender de novo.
+
+Tinha encontrado a mulher no último porto. O O’reilly tava negociando o transporte de uns volumes, e ela passou parte da volta nas docas com a Vega, tentando descobrir se conseguíamos utilizar os mesmos suportes de carga que o cargueiro. A piloto ficou tão satisfeita com o acordo que até convidou a desgraçada pra comer com a gente.
+
+Alekta apareceu no meu alojamento depois da refeição. Olhou pro chapéu que eu tinha deixado em cima da mesa.
+
+— Então é capitão mesmo, hein?
+
+— Quer que eu te mostre o resto da nave?
+
+— Já vi a nave, Badrock.
+
+Ela me puxou pelo casaco, beijou-me e fechou a porta com o pé. Na manhã seguinte, precisei sair da cama pra buscar a porra do chapéu, que a mulher havia jogado atrás de um recipiente. Alekta já tava de pé, amarrando o cabelo. Disse que tinha de voltar ao cargueiro antes da troca de turno.
+
+O cargueiro permaneceu no porto por mais uma volta. Genrir encontrou a ruiva na doca quando foi acompanhar o desembarque de uma caixa. No fim do serviço, os dois desapareceram. Vi o caolho voltar ao refeitório na manhã seguinte com um sorriso tão grande que dava pra contar os espaços entre os dentes dele.
+
+— Boa noite, Genrir? — perguntou Kord.
+
+— Excelente, careca. Excelente.
+
+Alekta veio buscar a assinatura do O’reilly. Genrir fez questão de puxar uma cadeira pra ela. A mulher sentou-se, olhou pro meu chapéu e perguntou se eu tinha conseguido dormir depois que ela saiu do meu quarto.
+
+O sorriso do Genrir desapareceu.
+
+— Você também, Badrock?
+
+— Porra, Genrir. Não vai querer competir até nisso, né?
+
+— Se for pra começar com essa merda, eu como no cargueiro — disse Alekta.
+
+O’reilly empurrou o painel na direção dela. O caolho passou o resto da refeição emburrado.
 
 O barbudo fechou os registros. Aproveitei que ele tava ali pra perguntar se havia recebido alguma notícia de Doldon. A última mensagem que o O’reilly enviara a respeito da Madame ainda aguardava uma resposta útil. Tínhamos recebido a confirmação de que o pedido fora encaminhado, mas ninguém sabia onde a mulher estava.
 
@@ -216,7 +246,11 @@ Já ia dizer que sim quando lembrei do Kurt em Valon, esperando a plataforma con
 
 — Pra esse teste não precisa me mandar pedido. Se o Hardman disser que tá seguro e os pilotos liberarem a doca, faz. Só me avisa se der alguma merda.
 
-Zekko olhou pro painel e chamou Dalia de volta pra discutir os horários. Aproveitei pra perguntar onde ficava o recinto do Obscuro. Pelo jeito que me olhou, acho que o sujeito preferia que eu fosse embora da nave.
+Zekko olhou pro painel e chamou Dalia de volta pra discutir os horários. Ela já tinha separado as referências das peças que Alekta encontrara. Pediu que o Zekko conferisse as medidas, pois uma delas não serviria nas máquinas mais antigas. O homem discordou, pegou a ferramenta de medição e voltou com a peça na mão.
+
+— Tá. Essa aqui não serve.
+
+— Então avisa o O’reilly antes que ele pague por ela. Aproveitei pra perguntar onde ficava o recinto do Obscuro. Pelo jeito que me olhou, acho que o sujeito preferia que eu fosse embora da nave.
 
 Passei pelo corredor das celas. O Eldon tinha saído no segundo porto em que paramos. Não chegou a se despedir de mim. Deixou um dos recipientes de comida que o Buni costumava levar pra ele bem junto à porta, lavado e com a tampa no lugar.
 
