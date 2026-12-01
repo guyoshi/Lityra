@@ -116,23 +116,7 @@ O homem que estava com ela saiu pra falar com Ulysses. Nox pediu que encaminhass
 
 Hardman fechou a projeção de Luméria. Colocou o painel sobre as pernas.
 
-— Queria lhe mostrar outra coisa quando tivéssemos um pouco de tempo.
-
-Abriu o registro da descida da Costurada. Reconheci a imagem do Obscuro que ele tinha me mostrado na Andrômeda. Dessa vez o sujeito indicou a região do terreno onde a criatura desaparecera.
-
-— Dotty acredita que ele tenha se abrigado entre essas elevações. Um dos trabalhadores encontrou marcas que correspondem às dimensões das asas.
-
-— Viram ele?
-
-— Não de perto. Pedi que ninguém se aproximasse.
-
-Olhei pra imagem. A região ficava além de uma das estradas por onde havíamos passado antes de chegar à comunidade pela primeira vez.
-
-— E a Dotty?
-
-— Está ajudando a separar o material que encontraram nos destroços. Fale com ela depois.
-
-O sujeito fechou a imagem. Nox precisava da ajuda dele pra organizar as informações que haviam chegado de Luméria.
+Hardman perguntou a Stellar se havia como conseguir mais recipientes de ar para os transportes que ainda não tinham encontrado lugar pra pousar. A mulher pediu que lhe mostrasse as solicitações.
 
 Deixei os dois trabalhando e fui com Kord procurar os outros.
 
@@ -456,107 +440,23 @@ Ele assentiu. Pegou a primeira embalagem que a ruiva lhe ofereceu e ficou espera
 
 Deixei os dois e fui procurar Zekko.
 
-O sujeito tava numa das oficinas externas, com Dalia e Rigel. Haviam separado uma porrada de material das equipes de busca. Dotty examinava uma estrutura curva que tinha sido colocada sobre dois suportes.
+O sujeito tava numa das oficinas externas, com Dalia e Rigel. Haviam separado uma porrada de material das equipes de busca. Dotty tentava limpar as ferramentas que tinham conseguido recolher perto dos destroços da Fera.
 
-— Ô, Dotty!
+— Ô, Zekko!
 
-Ela olhou pra mim.
+Ele largou a caixa que carregava e veio até mim.
 
 — Capitão.
 
-Aproximei-me da bancada. Reconheci parte das correias que a mulher me mostrara no recinto de Obscuro.
+Expliquei o que tinha acontecido com os filhos do Buni e perguntei se podia vir com a gente. O sujeito olhou pro material espalhado nas bancadas.
 
-— Tiraram isso lá da Fera?
+— Posso. Só preciso que alguém fique com a Dalia.
 
-— Encontraram junto a um pedaço do convés. A armação tá quase inteira, mas algumas das correias precisam ser trocadas.
+— Eu dou conta — respondeu a mulher. — Tem dois caras vindo do outro depósito.
 
-Dalia colocou uma das unidades sobre a bancada.
+Rigel perguntou onde pretendíamos encontrar a Lebargan. Mostrei a última posição conhecida da nave. Ele examinou a carta e disse que precisaria conversar com o piloto da Boêmia antes de partirmos. Acompanhei-o até o posto de comunicações.
 
-— O Hardman já tinha pedido pra trazer o que a gente encontrasse disso aqui. Tem uma proteção rachada.
-
-— Então o bicho saiu de lá sem nada disso?
-
-Dotty balançou a cabeça.
-
-— A gente deixava guardado junto ao recinto. Ele não deixava ninguém colocar.
-
-Olhei pra ela.
-
-— Tu sabe onde ele tá?
-
-— Acho que sim. Tem gente que encontrou resto de comida perto de um dos depósitos. Mandei o pessoal ficar longe.
-
-A mulher abriu uma imagem do terreno. Indicou a região que Hardman havia mostrado.
-
-— Se for procurar o bicho, não chega berrando. Ele tá acostumado a reconhecer de onde vem a comida. Se tiver ferido, pode atacar antes de você conseguir chegar perto.
-
-— O que ele costuma comer?
-
-Dotty olhou pra mim.
-
-— Tudo que consegue pegar, capitão.
-
-— Maravilha.
-
-Pedi que guardasse um pouco da comida que utilizava pra alimentar Obscuro. Dalia foi buscar o Hardman, que chegou pouco depois com a bolsa sobre as pernas.
-
-— O que pretende fazer com isso? — perguntou.
-
-Apontei pras duas unidades presas à armação.
-
-— Essas coisas ainda funcionam?
-
-O engenheiro examinou o equipamento. Pediu que Zekko aproximasse uma das peças e retirou uma proteção pra verificar as conexões.
-
-— Já as examinei na Fera. São unidades de campo e deslocamento, semelhantes às dos equipamentos de trabalho fora das naves. Esta aqui sofreu danos na queda. Vou precisar substituir uma parte.
-
-— E a outra?
-
-— Podemos testar.
-
-Zekko abriu uma caixa de componentes que haviam separado das máquinas. Hardman indicou a peça de que precisava. Dalia trouxe duas correias que haviam retirado de um suporte de carga.
-
-— Se adaptar as fixações — disse Hardman — talvez consigamos conservar a armação.
-
-Dotty ajudou-os a verificar quais partes costumavam ficar junto ao dorso da criatura. O engenheiro pediu que fizessem um teste antes de colocarem qualquer coisa num ser vivo.
-
-— Vou precisar de um tempo — disse ele.
-
-— Tá bom. O que tu precisa que eu faça?
-
-Hardman olhou pra mim por cima dos óculos.
-
-— Jasmey.
-
-— Eu sei, cara.
-
-— Ainda nem terminei de falar.
-
-Esperei.
-
-— O equipamento pode funcionar e ainda assim não servir pra nada se a criatura não aceitar utilizá-lo. E precisamos das duas unidades. Se alguma falhar, não tente prosseguir.
-
-— Tá bom.
-
-O sujeito voltou a trabalhar. Fui falar com Dotty enquanto ela separava as correias antigas.
-
-— E o velho? Como conseguia chegar perto dele?
-
-— Era o próprio Tzough que costumava dar comida quando ia tirar o bicho do recinto. Obscuro conhecia a voz dele. A minha também conhece, mas não deixa nem eu colocar a armação.
-
-Lembrei da criatura empurrando o corpo do velho depois que o matei.
-
-— E o assobio?
-
-— Não é só fazer barulho, capitão. Ele já te mostrou isso.
-
-A mulher pegou a ferramenta comprida que utilizava durante a alimentação e colocou-a junto à embalagem de carne.
-
-— Se ele se aproximar, não tenta agarrar a cabeça. Deixa que chegue perto sozinho.
-
-Assenti.
-
-Quando voltamos ao alojamento, o piloto da embarcação que levara Madame tinha respondido. Passara perto do posto e não conseguira encontrar nenhuma das duas. Kord pediu que encaminhasse o registro da região. Não havia uma indicação útil da nave que as recolhera.
+Quando voltei ao alojamento, o piloto da embarcação que levara Madame tinha respondido. Passara perto do posto e não conseguira encontrar nenhuma das duas. Kord pediu que encaminhasse o registro da região. Não havia uma indicação útil da nave que as recolhera.
 
 O careca mostrou a mensagem a Buni. O grandalhão olhou pra mim.
 
@@ -580,122 +480,82 @@ Buni carregou duas caixas de uma vez. Deixou-as onde a ruiva indicou e voltou pr
 
 Galáxia ajudou a prender os equipamentos junto à parede. Kord ficou perto da cabine com Rigel, conferindo as comunicações que poderiam utilizar durante a viagem. Ulysses entregou ao piloto as posições dos postos que poderiam receber feridos no retorno.
 
-Hardman chegou acompanhado de Zekko. O engenheiro trouxe a bolsa consigo, e o outro sujeito empurrava um carrinho com a armação e as unidades de Tzough.
+Hardman chegou acompanhado de Zekko. O engenheiro trouxe a bolsa consigo, e o outro sujeito empurrava um carrinho com ferramentas que haviam separado na oficina.
 
-— Conseguimos fazer as duas responderem — disse Hardman. — A proteção se manteve durante o teste na bancada. Não tenho como garantir o funcionamento em outras condições.
+— Precisamos de mais um espaço junto à cabine — disse Hardman. — Há informações que só conseguirei verificar com o Astrolábio quando chegarmos perto da Lebargan.
 
-— Valeu, cara.
+— Dá pra montar lá na frente?
 
-Zekko ajudou-me a acomodar o equipamento na parte de trás de uma das motos que o pessoal utilizava pra circular entre os depósitos. Dotty prendeu a embalagem de carne no suporte lateral e me mostrou a maneira de soltar a ferramenta de alimentação.
+Rigel foi ver o que podia retirar da cabine. Ajudei Zekko a carregar o carrinho pela rampa e pedi a Galáxia que trouxesse um dos bancos que haviam tirado do compartimento de carga. Colocamos o banco junto à parede, onde Hardman podia apoiar a perna durante a viagem.
 
-Hardman olhou pra estrada.
+— Tá confortável aí, engenheiro?
 
-— Vai sozinho?
+— Estaria mais confortável se a nave tivesse condições de nos proteger.
 
-— Vou.
+Olhei pela abertura da cabine. A Boêmia devia ter passado boa parte da existência transportando coisas que ninguém mais queria.
 
-— Jasmey, temos pouco tempo.
+— É o que a gente tem, cara.
 
-— Eu sei. Por isso quero que embarquem.
+Hardman assentiu. Pedi que me mostrasse o que havia conseguido separar dos registros da Lebargan. O sujeito abriu o painel. Tinha umas partes da nave que eu conhecia bastante bem, embora muita coisa parecesse diferente desde a queda de Belzetar. Apontei pra duas das docas por onde costumávamos sair.
 
-O engenheiro ficou olhando pra mim.
+— Vamos tentar chegar perto dessas aqui?
 
-— Tu vai pilotar aquela coisa, Hardman?
+— Dependerá das embarcações que estiverem na região. E da reação dos Dales.
 
-— Rigel e o piloto se encarregarão disso.
+— Tá bom. Quando precisar de mim, me chama.
 
-— Então arranja um lugar pra ti lá dentro. Não fica tentando andar nessa porra de perna.
+O engenheiro levantou a cabeça.
 
-O sujeito não riu.
+— Podemos começar a verificar o acesso assim que nos aproximarmos?
 
-— Tem certeza?
+— Claro, cara.
 
-Olhei pra nave. Buni tava junto à rampa, procurando onde a Vivian havia colocado a bolsa. O careca conversava com o piloto. Nox havia levado os arquivos que demoramos tanto pra encontrar.
+Fui até a rampa. Ulysses conversava com Stellar sobre os transportes que permaneceriam em Noxara. June havia deixado mais alguns recipientes de água perto da entrada da plataforma. Ajudei a mulher a colocá-los no compartimento de carga.
 
-— Não posso pedir pra vocês ficarem esperando por mim.
+— Boa viagem, querido — disse ela.
 
-Hardman ajeitou os óculos.
+— Valeu, June.
 
-— Como pretende nos alcançar?
+Dotty veio nos trazer uma embalagem de material que Zekko havia esquecido junto à bancada. Entreguei-a ao sujeito e olhei pros moradores que ficaram perto da rampa.
 
-— O Kord vai me mandar a posição. Vou alcançar vocês.
+Tinha uma porrada de gente ali que conhecia há poucas voltas. Tinham perdido gente nas oficinas, precisavam cuidar dos feridos da Fera e agora tinham de arranjar lugar pros transportes que saíam de Luméria. Mesmo assim, alguns deles tinham decidido embarcar.
 
-O engenheiro demorou um pouco pra responder.
+Stellar despediu-se de Ulysses e entrou na Boêmia. O piloto avisou que recebera autorização pra partir.
 
-— Cuide-se.
-
-— Tu também, cara.
-
-Ele segurou minha mão. Depois pediu a Zekko que o ajudasse a subir a rampa.
-
-Kord apareceu junto à cabine.
-
-— Vai aonde, Badrock?
-
-— Resolver uma merda antes de ir pra lá.
-
-— Tá bom. Só não desliga essa porra de comunicador.
-
-Mostrei o aparelho que tinha colocado junto à jaqueta.
-
-— Pode deixar.
-
-Buni desceu um pouco a rampa quando me viu perto da moto.
+Buni estava junto à rampa.
 
 — Jasmey?
 
-Fui até ele.
+— Vamos, grandalhão.
 
-— Vai com o Hardman, grandalhão. Eu vou encontrar vocês.
+Ele olhou pra nave.
 
-— Mas tu vai buscar a Silver, né?
+— A gente vai conseguir pegar eles, né?
 
-— Vou.
+Pensei no que tinha prometido ao sujeito antes de sair de Noxara da outra vez. Dessa vez não consegui responder logo.
 
-Ele abraçou-me com cuidado dessa vez. Quando me soltou, Vivian estava perto dele. A ruiva fez um sinal que eu conhecia desde Geores.
+— Vou fazer tudo que puder, Buni.
 
-Respondi do mesmo jeito.
+O grandalhão assentiu. Passei o braço pelo ombro dele e entramos juntos. Vivian indicou o banco junto ao dela. Buni foi se sentar com a ruiva, e eu segui até a cabine.
 
-Subi na moto. Dotty afastou-se depois de conferir a correia que prendia a embalagem, e os trabalhadores abriram a passagem.
+Kord tava mostrando uma leitura pro piloto. Quando me viu, perguntou se tinha conseguido falar com mais alguém.
 
-Deixei a plataforma e segui pela estrada.
+— Não, cara.
 
-A poeira começou a subir quando passei pelos primeiros depósitos. Tive de reduzir a velocidade até atravessar uma região em que os grãos brilhavam ao redor dos faróis. Lembrei do O’reilly me mostrando aquela porra de conta da Fera. O sujeito tinha razão quando dizia que precisávamos cuidar da nave que tínhamos.
+— Não vai reclamar do tamanho da cabine, hein?
 
-Queria ter o barbudo sentado atrás de mim, reclamando da velocidade.
+Olhei pra cadeira que Rigel havia deixado disponível. Sentei-me e prendi a correia.
 
-Continuei.
+— Vai ter que ser com essa porra mesmo.
 
-Passei por duas das montanhas de sucata que o Hardman tinha indicado. Havia pedaços de uma embarcação espalhados perto da estrada. A estrutura mais alta tinha uma abertura larga entre duas placas, protegida da maior parte do vento.
+O careca guardou o Cronógrafo. O piloto acionou o fechamento da rampa e pediu que permanecêssemos sentados até sairmos da atmosfera. Hardman chamou-me do compartimento de trás.
 
-Parei a moto antes de chegar perto. Desci e retirei o comunicador da jaqueta. A última mensagem de Kord informava que a Boêmia tinha recebido autorização pra partir.
+— Jasmey, pode vir até aqui quando estivermos em condições de nos mover?
 
-Guardei o aparelho e soltei a embalagem de carne.
+— Posso.
 
-Caminhei devagar até a abertura. Havia marcas largas na poeira perto de uma placa que estava caída no chão. Mais adiante encontrei um recipiente esmagado e uns pedaços de alguma criatura que não consegui identificar.
+A Boêmia começou a vibrar. Lá fora, a poeira se ergueu em torno da plataforma e escondeu as pessoas que haviam vindo se despedir da gente.
 
-Puta merda.
+Olhei pro painel. O piloto havia colocado a última posição conhecida da Lebargan na carta.
 
-A luz da moto mal alcançava a parte mais funda daquele lugar. Peguei a ferramenta que Dotty me dera, coloquei um pedaço de carne na extremidade e deixei-o sobre o chão perto da entrada.
-
-— Obscuro.
-
-Esperei.
-
-Ouvi um movimento do outro lado das placas. A poeira caiu da estrutura acima de mim. Dei dois passos pra trás.
-
-Uns tentáculos luminosos apareceram no escuro.
-
-O bicho ergueu a cabeça. Reconheci os chifres antes que conseguisse distinguir o restante do corpo. Uma das asas se apoiava contra a placa, e a outra estava recolhida junto ao flanco.
-
-Obscuro soltou aquele barulho que eu lembrava de ter ouvido no convés da Fera. Senti vontade de correr pra moto. Mantive a ferramenta longe do rosto dele e recuei o suficiente pra deixar que alcançasse a carne.
-
-A criatura abaixou a cabeça. Farejou a região em que eu havia deixado a comida.
-
-Fiquei onde estava. Depois de comer, o desgraçado ergueu a cabeça outra vez. Os tentáculos luminosos se voltaram pra mim. Peguei outro pedaço de carne.
-
-— Boa volta, meu caro.
-
-Estendi a ferramenta.
-
-Dessa vez não assobiei.
+Dessa vez eu não tinha nem um canhão pra mandar disparar.
