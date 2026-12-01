@@ -8,7 +8,11 @@ O feniciniano tentava recuperar a imagem das câmeras externas. Uma fileira de e
 
 Soltei os controles. A cápsula girou e Luna ficou com uma das pernas presa entre duas caixas que haviam se soltado. Hardman tentava alcançar o painel auxiliar quando o espaço iluminado pelos faróis começou a diminuir. Vi as dobras de uma parede avermelhada se esticarem em volta do casco. Uma baba grossa se acumulou nos cantos da janela, e a passagem se fechou atrás de nós.
 
-Senti um aperto começar do lado dos propulsores e percorrer a cápsula até onde eu tava sentado. Fomos empurrados adiante. O tecido afrouxou um pouquinho e tornou a nos apertar mais atrás.
+Senti um aperto começar do lado dos propulsores e percorrer a cápsula até onde eu tava sentado. Fomos empurrados adiante. O tecido afrouxou um pouquinho e tornou a nos apertar mais atrás. Lembrei-me do tersário que quase comeu a gente na Princesa do Inverno. Perguntei ao Hardman se a cápsula tinha algum equipamento de contenção ou de resfriamento que pudesse fazer a criatura nos largar.
+
+— Não temos nada com alcance suficiente para afetar um animal desse tamanho. E nem sabemos como ele reage ao frio, Jasmey.
+
+O paralisador também tava sem carga desde a fuga da Sombra. A última coisa que eu queria era descobrir como a arma funcionava dentro de um oceano, mesmo se tivesse condição de disparar.
 
 — HARDMAN, A PORRA DO CASCO!
 
