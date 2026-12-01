@@ -86,7 +86,7 @@ Genrir queria vir também. Precisava que o sujeito ficasse na Fera pra ajudar os
 
 — Se aquela merda de nave começar a se mexer, tu tira a Fera daqui.
 
-Genrir passou a mão pela barba.
+Genrir largou a alça da espada.
 
 — Não vou deixar tu e o careca lá dentro, porra. Se der merda, me chama antes de precisar que eu tire a Fera daqui.
 
@@ -416,7 +416,7 @@ Usava branco. Tinha os cabelos negros e brancos presos atrás da cabeça, deixan
 
 Ela indicou a cadeira mais próxima.
 
-— A Fera Sideral. Confesso que esperava receber notícias de Tzough, não de você.
+— A Fera Sideral. Confesso que não esperava vê-la sob seu comando.
 
 — Vai ter que se contentar comigo, capitã.
 
@@ -436,7 +436,7 @@ Não sentei. O’reilly permaneceu à minha esquerda. Hardman examinava as duas 
 
 — Tô oferecendo uma vida melhor pra quem quiser sair daqui.
 
-— Uma vida melhor, com uma embarcação que mal consegue manter em funcionamento? Ainda acredita que os Dales o aguardavam?
+— Depois do que ouvi naquele salão, ainda acredita que os Dales o aguardavam?
 
 — Tem gente que acredita em mim, capitã.
 
