@@ -10,7 +10,7 @@ Tessel colocou uma caneca sobre a mesa. Bebi um pouco e tentei me levantar. O su
 
 — Vai devagar, porra. Não quero ter que trocar a faixa de novo.
 
-Consegui chegar ao corredor. Ainda conhecia boa parte da Supernova de Antares. Tinham trocado algumas portas e instalado uma fileira de compartimentos junto à entrada da cabine de comando, mas as escadas continuavam no mesmo lugar.
+Consegui chegar ao corredor. Ainda conhecia boa parte da Andrômeda. Tinham trocado algumas portas e instalado uma fileira de compartimentos junto à entrada da cabine de comando, mas as escadas continuavam no mesmo lugar.
 
 Hex tava discutindo com Luna quando cheguei.
 
@@ -256,7 +256,7 @@ Fiquei ali durante um tempinho, acompanhando o serviço. Quando o engenheiro ped
 
 A risada dele foi tão alta que o Tessel veio ver o que tava acontecendo.
 
-Nas voltas seguintes, continuei tentando encontrar alguma coisa que pudesse fazer. Hex me deixou acompanhar algumas das comunicações da frota, mas não quis que mexesse nos controles. Tinha recebido mensagens de trabalhadores que procuravam transporte pra deixar Vésper e tentava descobrir quais das embarcações poderiam prestar o serviço.
+Nas voltas seguintes, continuei tentando encontrar alguma coisa que pudesse fazer. Hex me deixou acompanhar algumas das comunicações da frota, mas não quis que mexesse nos controles. O Prisma havia respondido primeiro. Depois vieram as confirmações do Eclipse Rubro, do Pulsar Negro e da Coroa de Fogo. Tinha recebido mensagens de trabalhadores que procuravam transporte pra deixar Vésper e tentava descobrir quais das embarcações poderiam prestar o serviço.
 
 Grall passava bastante tempo na doca. O sujeito havia conseguido falar com Kord através de um dos relés utilizados pela Costurada. Quando fui procurar o pirata, ouvi os dois discutindo a respeito de uma música que o Grall queria aprender.
 
@@ -368,7 +368,7 @@ Ela olhou pro visor e sorriu.
 
 — Depois eu penso.
 
-A mulher bebeu um pouquinho. Ficamos olhando as naves mais próximas da Supernova. Algumas tinham os cascos tão diferentes que eu não entendia como a Hex conseguia organizar as viagens de todas elas.
+A mulher bebeu um pouquinho. Ficamos olhando as naves mais próximas da Andrômeda. Algumas tinham os cascos tão diferentes que eu não entendia como a Hex conseguia organizar as viagens de todas elas.
 
 — Tá vendo aquela ali? — perguntou Luna.
 
@@ -640,10 +640,10 @@ Olhei pro braço de metal.
 
 Tinha uma marca perto de um dos dedos que o Hardman havia tentado limpar uma porrada de vezes. Passei o polegar sobre ela.
 
-Continuei olhando pra estrela até ouvir uma voz atrás de mim.
+Continuei olhando pra estrela, até que uma voz conhecida me fez erguer a cabeça.
 
 “Faz muito tempo que não nos vemos, Jasmey.”
 
-Ergui a cabeça. Conhecia aquela voz. Virei-me.
+Virei-me.
 
 — Engenheira?
