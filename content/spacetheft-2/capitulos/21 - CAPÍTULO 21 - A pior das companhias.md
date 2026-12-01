@@ -202,7 +202,7 @@ Prendeu minha mão esquerda e o punho de metal com uma contenção larga. Hardma
 
 Nixara trouxe nossas jaquetas, conforme o caçador havia permitido. Tinha passado um pano na minha, mas não adiantara muita coisa. O sujeito verificou os bolsos, passou a mão pela gola e me devolveu a minha. Até o chapéu examinou. Fiquei esperando que fizesse alguma piada, mas só colocou a porra do chapéu na minha cabeça.
 
-Luna tava perto do acesso à Prosépina. O homem entregou-lhe um painel. Ela conferiu o registro e confirmou a operação com a mão.
+Luna tava perto do acesso à Prosépina. Trazia um pequeno embrulho de tecido que guardou na parte de dentro da jaqueta quando o homem lhe entregou um painel. Ela conferiu o registro e confirmou a operação com a mão.
 
 — O restante será liberado quando o Mestre receber os dois — avisou ele.
 

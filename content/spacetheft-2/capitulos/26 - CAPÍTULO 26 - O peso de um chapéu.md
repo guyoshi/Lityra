@@ -138,8 +138,6 @@ O velho olhou para as embarcações da Sombra. A lente vermelha brilhava sobre a
 
 Olhei para os trabalhadores que tentavam se afastar das torres.
 
-Ele soltou outra gargalhada.
-
 — Venha até mim, rapaz. Quero ver o chapéu que conseguiu arranjar.
 
 Olhei pro comunicador.
@@ -302,7 +300,7 @@ Achei que fosse fazer o mesmo movimento de antes. O filho da puta atacou pelo ou
 
 Tzough precisou mudar a posição do pé de metal pra recuperar o equilíbrio. O velho tentou erguer novamente o cutelo. Vi os dedos machucados se abrirem um pouco no cabo. Dessa vez, consegui aproveitar o instante em que o velho precisou mudar a direção do braço.
 
-Acertei-o com a espada.
+Acertei-o no peito.
 
 O velho deixou o cutelo cair. Agarrou meu casaco e tentou me puxar pra perto. Tive de apoiar a mão de metal contra a estrutura atrás dele pra não cairmos juntos.
 
@@ -386,9 +384,7 @@ Entreguei o chapéu de Tzough a Genrir, que ficou olhando pra porra do objeto co
 
 — Segura pra mim. E não põe na cabeça.
 
-O sujeito abriu um sorriso.
-
-O sujeito abriu a boca pra falar alguma coisa, mas O’reilly me estendeu o comunicador.
+O sujeito sorriu e abriu a boca pra falar alguma coisa, mas O’reilly me estendeu o comunicador.
 
 A almirante aguardava.
 

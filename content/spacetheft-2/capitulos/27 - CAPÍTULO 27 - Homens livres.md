@@ -298,7 +298,7 @@ O barbudo baixou o painel que carregava.
 
 — Não foi você que apagou a mensagem, O’reilly. Eu fiz aquela merda. Já pedi desculpa pro Buni. Devia ter te pedido também.
 
-Ficamos quietos. Ainda tinha coisa pra conversar, mas um dos oficiais veio avisar que Cyrus tava a caminho. O’reilly apertou meu ombro bom e voltou a pegar o painel.
+O barbudo assentiu. Ainda tinha coisa pra conversar, mas um dos oficiais veio avisar que Cyrus tava a caminho. O’reilly apertou meu ombro bom e voltou a pegar o painel.
 
 O barbudo conseguiu que Cyrus viesse pessoalmente a uma das salas próximas às docas. A almirante chegou com dois oficiais, um dos quais carregava os registros que Hardman havia fornecido. O barbudo puxou uma cadeira pra ela. Eu me sentei do outro lado.
 
@@ -432,7 +432,7 @@ O’reilly distribuiu os painéis que tinha preparado. Havia uma relação de pe
 
 Lembrei do acordo que fizemos em Velas com a Luna. Não tinha muita vontade de discutir aquela merda outra vez, mas o O’reilly tava certo.
 
-Hardman propôs que as despesas da embarcação fossem cobertas antes de distribuirmos os ganhos. Zekko quis saber quem teria acesso aos registros de gastos. O engenheiro disse que podíamos mantê-los disponíveis para a tripulação. Uma mulher perguntou se teria de participar de abordagens. Olhei pro O’reilly. Ele negou com a cabeça. Disse que não. Hardman lembrou que ainda precisaríamos combinar os serviços indispensáveis à nave antes de aceitar qualquer trabalho. O’reilly anotou que quem não quisesse participar de uma abordagem poderia dizer isso antes de partirmos.
+Hardman propôs que as despesas da embarcação fossem cobertas antes de distribuirmos os ganhos. Zekko quis saber quem teria acesso aos registros de gastos. O engenheiro disse que podíamos mantê-los disponíveis para a tripulação. Uma mulher perguntou se teria de participar de abordagens. Olhei pro O’reilly. Ele negou com a cabeça, e respondi que não. Hardman lembrou que ainda precisaríamos combinar os serviços indispensáveis à nave antes de aceitar qualquer trabalho. O’reilly anotou que quem não quisesse participar de uma abordagem poderia dizer isso antes de partirmos.
 
 Kord se inclinou sobre a mesa.
 
@@ -444,7 +444,7 @@ Kord se inclinou sobre a mesa.
 
 Olhei pro careca. Lembrei da cara dele quando saíra da Prosépina em Doldon.
 
-— Mesmo assim, Kord. E se alguém tiver que ir atrás de um parente, a gente vê como ajuda.
+— Mesmo assim, Kord. E se alguém precisar procurar a família, a gente vê como ajuda.
 
 O careca olhou para Buni. Depois recostou-se no banco. Vivian tocou no ombro dele. Buni perguntou se podíamos arranjar uma parte da nave pra cultivar comida. Hardman disse que procuraria um compartimento adequado depois dos reparos mais urgentes.
 

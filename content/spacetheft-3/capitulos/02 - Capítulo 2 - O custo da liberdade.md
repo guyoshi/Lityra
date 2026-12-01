@@ -401,7 +401,7 @@ Aproximei-me. Reconheci algumas das trajetórias registradas. O instrumento havi
 
 Kord fechou a tampa do Cronógrafo e guardou-o na jaqueta. Vivian fez outro sinal. Dessa vez entendi que queria saber se o Buni havia conseguido começar a plantar. Contei que tinha acabado de ser proibido de tocar nas plantas do grandalhão.
 
-Ela se levantou com cuidado, indicou a porta e apontou pra Kord. O careca perguntou se queria ir até lá. Vivian assentiu e pegou o próprio casaco, que tinha deixado dobrado sobre o banco. Reconheci a pequena bolsa que trazia presa ao cinturão quando ela o ajeitou. Continuava guardando o Olho de Domongo consigo.
+Ela se levantou com cuidado, indicou a porta e apontou pra Kord. O careca perguntou se queria ir até lá. Vivian assentiu e pegou o próprio casaco, que tinha deixado dobrado sobre o banco. A pequena bolsa que trazia presa ao cinturão ainda tava meio vazia. Ela a ajeitou por baixo do casaco.
 
 Kord terminou de beber e foi com ela. Genrir tomou a garrafa da minha mão.
 

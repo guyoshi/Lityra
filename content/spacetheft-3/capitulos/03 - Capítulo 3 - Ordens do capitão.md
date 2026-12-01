@@ -244,7 +244,7 @@ Entrei.
 
 Luna tava de pé junto a uma das camas. Tinha uma pistola na mão e segurava um pequeno painel com a outra. A roupa parecia um pouco mais larga nela do que da última vez que a vi. Vivian estava encostada à bancada, com as mãos erguidas. Tessel permanecia perto da outra porta, junto ao equipamento de comunicação, com uma pistola no cinturão.
 
-A bolsa de Vivian tava aberta sobre a bancada. O Olho de Domongo permanecia ao lado dela.
+Sobre a bancada, junto à bolsa de Vivian, tava o Olho de Domongo. Luna tinha deixado um pedaço de tecido dobrado ao lado do objeto.
 
 — LUNA!
 
@@ -280,7 +280,7 @@ Vivian fez um sinal que Luna não compreendeu. A mulher apontou pro Olho.
 
 — Quero saber onde tá aquele metal. O Jasmey me contou o que aconteceu na Aurora. Passei tempo suficiente na Prosépina pra descobrir quem conseguia usar o Olho.
 
-Olhei pro pequeno objeto. Tinha sido por causa daquela porra de luz que havíamos encontrado a Aurora. Luna sabia o que procurávamos desde que nos conhecera em Velas. Só não tinha conseguido colocar as mãos no Olho quando nos entregou aos caçadores.
+Olhei pro pequeno objeto. Tinha sido por causa daquela porra de luz que havíamos encontrado a Aurora. Luna sabia o que procurávamos desde que nos conhecera em Velas. Aquela filha da puta tinha achado o Olho na Prosépina.
 
 — O gerbe tá com a Sombra — falei.
 
@@ -328,7 +328,11 @@ Tessel levantou o painel. Acompanhou a direção do feixe, consultou a orientaç
 
 Luna olhou pro companheiro. Ele assentiu.
 
-Vivian afastou as mãos. A luz desapareceu. A ruiva empurrou o Olho pra dentro da bolsa e puxou-a contra o corpo. Luna pegou o painel.
+Vivian afastou as mãos. A luz desapareceu. Luna olhou pro objeto, depois empurrou-o na direção da ruiva.
+
+— Pode guardar, querida.
+
+Vivian enfiou o Olho na bolsa e puxou-a contra o corpo. Luna pegou o painel.
 
 — Muito obrigada, querida.
 
