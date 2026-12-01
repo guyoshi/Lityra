@@ -184,7 +184,7 @@ Na volta seguinte, Hardman pediu que Kord o levasse à oficina de Nox. O rapaz h
 
 Nox mostrou-lhe as informações que haviam chegado durante o período de descanso. Vega tinha encaminhado aos contatos de O’reilly uma relação dos trabalhadores que haviam conseguido desembarcar. Alekta respondeu pedindo os nomes daqueles que ainda procuravam suas famílias. Podia deixar avisos nos postos de passageiros da rota do cargueiro. Vega separava as identificações com Dalia, que reconhecia boa parte do pessoal das máquinas pelas antigas escalas de serviço.
 
-Algumas partes da Fera estavam espalhadas por uma região extensa de Noxara. Havia trabalhadores mortos entre os destroços, e as equipes ainda não conseguiam alcançar certas seções.
+Algumas partes da Fera estavam espalhadas por uma região extensa de Noxara. Havia trabalhadores mortos entre os destroços, e as equipes ainda não conseguiam alcançar certas seções. Dalia havia levado o gravitador para os trabalhadores que procuravam sobreviventes. Conseguiram erguer uma parte de uma seção de carga e retirar um homem que permanecera preso sob uma viga. Hardman pediu que reservassem a carga restante para as regiões em que ainda detectassem sinais vitais. Não queria que a esgotassem simplesmente movendo sucata.
 
 — E a Teimosa? — perguntou Hardman.
 
