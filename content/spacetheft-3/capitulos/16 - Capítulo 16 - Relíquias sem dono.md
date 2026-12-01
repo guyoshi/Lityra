@@ -40,11 +40,9 @@ Antes de sairmos daquela região, o piloto encontrou um relé comercial que aind
 
 — Oi, Madame. A gente conseguiu sair. O Jasmey disse que tem um lugar longe daqui que a gente precisa ir. Eu vou junto, tá? Cuida dos meus meninos. Dá um beijo nos dois. Vou levar alguma coisa pra eles.
 
-Buni ficou olhando pro painel depois de terminar.
+Buni quase saiu do comando. Voltou e apontou pro painel.
 
-Buni quase saiu do comando. Voltou e apontou para o painel.
-
-— Irmão, ainda dá pra falar com os meninos?
+— O’reilly, ainda dá pra falar com os meninos?
 
 O’reilly retomou a gravação, acrescentando a nova parte à primeira.
 
@@ -72,13 +70,11 @@ O androide dobrou os dedos sobre o pedaço de metal. A coisa começou a se defor
 
 O androide depositou o pedaço de metal na bancada. Fiquei olhando pra coisa. Tinha um afundamento no lugar onde ele havia posto o polegar.
 
-— Tu e o Buni podiam arranjar um trabalho demolindo naves.
+— Você e o Buni podiam arranjar um trabalho demolindo naves.
 
 — Seria necessário encontrar outro responsável pelo cultivo — respondeu Seel.
 
-Hardman começou a rir. Deixei o desgraçado terminar de arrumar as ferramentas.
-
-Hardman terminou de prender a placa, e Seel ajudou-o a arrumar as ferramentas. O engenheiro veio comigo até a sala onde havia deixado os registros de Silens.
+Hardman começou a rir e terminou de prender a placa. Seel ajudou-o a arrumar as ferramentas. O engenheiro veio comigo até a sala onde havia deixado os registros de Silens.
 
 Conseguíamos abrir outros arquivos desde que saímos da instalação, mas boa parte do que tínhamos trazido consistia em fragmentos. Hardman projetou a imagem que havíamos encontrado junto ao mapa. Havia três desenhos de equipamentos que eu não reconhecia, além de uma porrada de números que pareciam servir pra identificar partes de alguma coisa.
 
@@ -93,8 +89,6 @@ Hardman ampliou o desenho.
 O engenheiro mudou a imagem. Perdi a vontade de brincar com aquela merda.
 
 — E se estiver atrás da mesma tecnologia que o pessoal de Luméria usa nas memórias? Vai ver descobriu um jeito de fazer a gente gostar dela.
-
-Hardman tornou a abrir as datas das expedições.
 
 — Pode estar procurando algo completamente diferente. Talvez até anterior à própria organização. Veja estas datas.
 
@@ -172,11 +166,11 @@ Genrir virou o painel pro Hardman.
 
 — Mostra a outra pro capitão. Essa aqui eu achei primeiro.
 
-— Tu achou uma nave cheia de buraco, caolho.
+— Achou uma nave cheia de buraco, caolho.
 
 Kord deu uma risadinha. Genrir apontou pra outra embarcação.
 
-— Pois escolhe a que tem menos buraco, Badrock. Quero ver o que tu vai tirar de lá.
+— Pois escolhe a que tem menos buraco, Badrock. Quero ver o que você vai tirar de lá.
 
 Olhei pras duas naves. A que o caolho havia escolhido parecia ter um compartimento bem maior. A outra tinha uma parte considerável do casco preservada.
 
@@ -254,7 +248,7 @@ Olhei na direção da abertura pela qual havíamos entrado.
 
 Genrir bateu no meu ombro.
 
-— Pode ir procurando a tua fortuna, Badrock. Essa aqui eu levo.
+— Pode ir procurando a sua fortuna, Badrock. Essa aqui eu levo.
 
 — Quero ver carregar sozinho.
 
@@ -266,7 +260,7 @@ Levamos a unidade até a Costurada. Kord abriu o compartimento de carga quando n
 
 Hardman queria examinar outra estrutura que o Astrolábio havia identificado na nave menor. Genrir perguntou se também iríamos trazer a porra inteira.
 
-— Só se valer mais que o teu troço.
+— Só se valer mais que o seu troço.
 
 Depois de fecharmos o compartimento de carga, Seel voltou à abertura do casco, recuperou o cabo de ancoragem e regressou à Costurada. Pilotei até a segunda embarcação. Havia uma abertura longa junto à parte inferior do casco. Dessa vez encontramos uma estrutura praticamente intacta por onde poderíamos acessar o interior, e Seel repetiu a fixação do cabo.
 
@@ -354,9 +348,9 @@ Tínhamos perdido a bolsa de ferramentas do Hardman. O gravitador continuava na 
 
 Buni voltou pra junto do recipiente, que continuava preso à parede. Pedi que o deixasse ali.
 
-— Mas tu queria levar, Jasmey. Eu consegui prender ela direitinho.
+— Mas você queria levar, Jasmey. Eu consegui prender ela direitinho.
 
-Olhei pro objeto. Tinha prometido ao desgraçado do Genrir que encontraria alguma coisa melhor que a peça dele.
+Olhei pro objeto. Queria ter mostrado ao desgraçado do Genrir alguma coisa melhor que a peça dele.
 
 — Deixa pra quem vier depois, grandalhão. Vem cá me ajudar.
 
@@ -430,13 +424,13 @@ Soltei uma risada. O sujeito ficou olhando pras naves.
 
 Genrir tornou a olhar pra mim. Mantive a Costurada na trajetória indicada por Kord. Havia uma rocha girando a uma boa distância da nossa rota.
 
-— Tu tinha razão sobre a Lebargan, porra. O O’reilly pediu que a gente fosse embora. O Hardman também queria sair. Eu devia ter mandado todo mundo sair daquela sala. Mas queria trazer a Amanda de volta e fazer aquela filha da puta me ouvir.
+— Você tinha razão sobre a Lebargan, porra. O O’reilly pediu que a gente fosse embora. O Hardman também queria sair. Eu devia ter mandado todo mundo sair daquela sala. Mas queria trazer a Amanda de volta e fazer aquela filha da puta me ouvir.
 
 O caolho demorou um pouquinho pra responder.
 
-— Eu sei, cara. Se tivesse ido contigo, também ia querer tirar ela de lá.
+— Eu sei, cara. Se tivesse ido com você, também ia querer tirar ela de lá.
 
-— Não devia ter falado aquela merda do teu olho. Nem ter te acertado.
+— Não devia ter falado aquela merda do seu olho. Nem ter te acertado.
 
 O sujeito apoiou o capacete na perna.
 
@@ -452,11 +446,11 @@ O caolho riu baixinho. Depois ficou olhando pro painel.
 
 O caolho ajeitou o capacete debaixo do braço.
 
-— Quando o Skip me contou, ainda fui lá na torre. Tava com uma das ferramentas do Flint guardada junto às minhas coisas. Porra, cara, não quero ficar recolhendo as coisas do pessoal toda vez que vocês voltarem de algum lugar.
+— Quando o Skip me contou, ainda fui lá na torre. O lugar onde o Flint ficava já tava vazio. Porra, cara, eu queria ter trazido os dois de volta.
 
 Reduzi a velocidade da Costurada quando o indicador da Fera apareceu no painel.
 
-— Se eu disser pra ficar e tu achar que tem que sair, fala comigo. Vou te ouvir.
+— Se eu disser pra ficar e você achar que tem que sair, fala comigo. Vou te ouvir.
 
 — Vou falar, pode deixar.
 
@@ -464,7 +458,7 @@ Reduzi a velocidade da Costurada quando o indicador da Fera apareceu no painel.
 
 Genrir sorriu.
 
-— Depende do que tu falar.
+— Depende do que você falar.
 
 O sujeito saiu quando o piloto da Fera nos chamou. Conduzi a Costurada até a doca, esperei que os apoios tocassem a plataforma e desliguei os propulsores.
 
