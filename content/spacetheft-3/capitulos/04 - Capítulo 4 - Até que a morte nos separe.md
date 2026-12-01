@@ -1,4 +1,4 @@
-— Tu quer ficar com o meu chapéu? Já que vai ficar no comando da Fera...
+— Quer ficar com o meu chapéu? Já que vai ficar no comando da Fera...
 
 Hardman olhou pra mim por cima dos óculos.
 
@@ -18,7 +18,7 @@ O’reilly havia recebido uma relação dos volumes que deveríamos procurar. O 
 
 Buni tinha pedido pra ficar. Havia combinado com a mulher das máquinas que transportaria algumas peças pra ela, desde que pudesse voltar à estufa antes de desligarem a iluminação. Hardman também precisava concluir o serviço na Fera.
 
-— A gente não vai demorar, grandalhão. Quem sabe volto com um monte de coisa pra tu plantar.
+— A gente não vai demorar, grandalhão. Quem sabe volto com um monte de coisa pra você plantar.
 
 — Se achar um saco de terra...
 
@@ -54,7 +54,7 @@ O’reilly examinou o manifesto e arrastou o dedo pelos números.
 
 Genrir largou o assento quando viu Vivian e Kord subirem. A ruiva tinha decidido vir conosco depois de passar pela instalação médica. Trazia a bolsa presa ao cinturão e uma manta fina que Kord lhe emprestara. O careca colocou o Cronógrafo no painel e passou a verificar o fecho do próprio assento.
 
-— Ô, Badrock, se tiver gente nessa porra, deixa o O’reilly conversar antes de tu dizer que é dono da carga.
+— Ô, Badrock, se tiver gente nessa porra, deixa o O’reilly conversar antes de sair dizendo que é dono da carga.
 
 — Eu sei conversar, Kord.
 
@@ -68,7 +68,7 @@ Fazia algumas voltas que não pilotava uma nave daquele tamanho. A primeira muda
 
 — Relaxa, cara. Tô testando.
 
-— Testa essa porra com a tua cabeça do lado de fora!
+— Testa essa porra com a sua cabeça do lado de fora!
 
 Reduzi a aceleração. A Costurada respondeu bem melhor do que eu esperava, embora precisasse compensar um pouco o impulso de um dos lados. Deixamos a Fera pra trás e começamos a examinar os destroços. Havia pedaços de embarcações de vários tamanhos, espalhados numa região em que o radar tinha dificuldade pra distinguir o metal das rochas.
 
@@ -302,7 +302,7 @@ Ruby soltou um resmungo.
 
 Kord apontou pro indicador vermelho de pressão.
 
-— Tu entra nessa porra sem traje?
+— Entra nessa porra sem traje?
 
 — Às vezes. O doutor perdeu o dele e nunca mais achou.
 
@@ -320,7 +320,7 @@ O capitão chutou o suporte.
 
 — Volt trouxe um monte de coisas pra essa porra e não arranjou um sujeito que soubesse consertar nada.
 
-— Pelo jeito tu gostava bastante desse Volt, hein?
+— Pelo jeito você gostava bastante desse Volt, hein?
 
 — O filho da puta tomou a nave antes de nós. E ainda deixou essa merda toda pra eu consertar.
 
@@ -388,7 +388,7 @@ O’reilly mostrou-me a imagem que recebera das câmeras externas da Costurada. 
 
 Olhei pros dois volumes que tínhamos conseguido tirar do compartimento. Genrir tirou o capacete e começou a soltar a correia que prendia um deles ao suporte.
 
-— Porra, Ruby. Que tal a gente parar essa merda antes que perca a tua nave?
+— Porra, Ruby. Que tal a gente parar essa merda antes que perca a sua nave?
 
 Ruby pegou o comunicador.
 
@@ -414,7 +414,7 @@ Malvox bateu a mão no meu ombro.
 
 — Belo trabalho, capitão!
 
-— Pois é, meu caro. Agora quero ver tu me ajudar a tirar o resto da carga.
+— Pois é, meu caro. Agora quero ver se me ajuda a tirar o resto da carga.
 
 — Badrock — chamou Genrir. — O O’reilly tá dizendo que não vai entrar lá de novo.
 
@@ -498,7 +498,7 @@ Desliguei o canal. Genrir começou a rir. O’reilly manteve os olhos voltados p
 
 Kord olhou pra ele.
 
-— O’reilly, tu viu o sujeito da mesa? O cara tava sem metade da barriga. E ainda tava jogando cartas!
+— O’reilly, você viu o sujeito da mesa? O cara tava sem metade da barriga. E ainda tava jogando cartas!
 
 O barbudo demorou um pouquinho pra responder.
 
@@ -506,7 +506,7 @@ O barbudo demorou um pouquinho pra responder.
 
 Vivian fez alguns sinais. Kord ficou olhando pras mãos dela durante um instante e começou a rir.
 
-— A Vivian disse que tu bebeu junto com eles, Genrir.
+— A Vivian disse que você bebeu junto com eles, Genrir.
 
 — Bebi. E ganhei o baralho.
 
