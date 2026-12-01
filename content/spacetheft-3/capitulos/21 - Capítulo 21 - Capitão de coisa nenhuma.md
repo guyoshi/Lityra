@@ -72,7 +72,7 @@ O sujeito fez sinal pro piloto.
 
 — Preciso que tu vá lá pra cabine depois. Tô com dois caras fazendo os turnos que eram de quatro.
 
-O piloto assentiu e voltou pra buscar as coisas que havia deixado no assento. O’reilly mostrou ao Zekko o material que tínhamos comprado. Seel e Buni ajudaram a descarregar as caixas, e Vivian veio atrás deles com Silver.
+O piloto assentiu e voltou pra buscar as coisas que havia deixado no assento. O’reilly mostrou ao Zekko o material que tínhamos comprado. Seel e Buni ajudaram a descarregar as caixas, e Vivian veio atrás deles com Silver. Hardman entregou à Dalia o gravitador que permanecia no compartimento de carga da Costurada. Pediu que ela o levasse pra oficina de manutenção, onde os trabalhadores precisavam movimentar uma das unidades auxiliares. Dalia conferiu a carga e chamou um homem pra acompanhá-la.
 
 Zekko olhou pra menina.
 
