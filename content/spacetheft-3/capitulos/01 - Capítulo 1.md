@@ -462,7 +462,7 @@ Jasmey olhou para o velho.
 
 — O senhor vai deixar que ele leia o meu relatório também?
 
-— Se ele viu alguma coisa que você não viu, quero que leia. Não pretendo passar a próxima volta inteira ouvindo vocês dois discutirem sobre quem fez o melhor pouso.
+— Se ele viu alguma coisa que você não viu, quero que ele leia. Não pretendo passar a próxima volta inteira ouvindo vocês dois discutirem sobre quem fez o melhor pouso.
 
 Jasmey riu, mas Peron fechou o painel.
 
