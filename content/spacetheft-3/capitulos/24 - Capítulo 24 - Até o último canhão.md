@@ -436,7 +436,7 @@ Olhei pro painel. Não conseguia enxergar mais porra nenhuma da superfície. As 
 
 O homem fez o que pedi. Não houve resposta.
 
-Kord pegou a bolsa do Hardman. A alça havia ficado presa sob uma das peças do painel. O careca cortou a alça com a faca, abriu a bolsa e conferiu se o estojo do Astrolábio e a unidade de armazenamento continuavam dentro dela. Fechou-a e amarrou o que restara da alça em torno do próprio corpo.
+Kord pegou a bolsa do Hardman. A alça havia ficado presa sob uma das peças do painel. O careca cortou a alça com a adaga que eu tinha emprestado, guardou-a na bainha e abriu a bolsa pra conferir se o estojo do Astrolábio e a unidade de armazenamento continuavam dentro dela. Fechou-a e amarrou o que restara da alça em torno do próprio corpo.
 
 — Badrock, a gente tem que ir.
 

@@ -628,11 +628,17 @@ Silver perguntou pra onde íamos.
 
 — Esse mesmo, garota.
 
-Madame pediu que deixássemos com ela os contatos necessários caso precisassem sair do alojamento. Hardman encaminhou a lista, e Kord conservou os registros que Nox havia separado. O engenheiro colocou o Astrolábio e a unidade de armazenamento na bolsa. Seel despediu-se de Galáxia e veio conosco.
+Madame pediu que deixássemos com ela os contatos necessários caso precisassem sair do alojamento. Hardman encaminhou a lista, e Kord conservou os registros que Nox havia separado. O engenheiro colocou o Astrolábio e a unidade de armazenamento na bolsa. Galáxia despediu-se de Seel junto à porta. A mulher tava cantarolando enquanto guardava as coisas. O androide deu dois passos na nossa direção e voltou-se.
+
+— Qual é o nome dessa música?
+
+— É uma das minhas, querido. Ainda não dei nome pra ela.
+
+Ele assentiu e veio conosco.
 
 Stellar voltou pouco depois. O piloto da Carvoeira, que aguardava autorização pra retomar o serviço das oficinas, concordara em nos levar até a região da última posição da Fera, se não houvesse embarcações hostis nas proximidades. Precisava que conseguíssemos embarcar na Fera ou voltássemos com ele.
 
-Passei no alojamento pra buscar o tricórnio e seguimos até a plataforma. O compartimento de carga do transporte tava ocupado por recipientes vazios que seriam utilizados no serviço seguinte. Ajudei o piloto a prendê-los junto à parede enquanto Hardman lhe mostrava a trajetória.
+Passei no alojamento pra buscar o tricórnio e seguimos até a plataforma. O compartimento de carga do transporte tava ocupado por recipientes vazios que seriam utilizados no serviço seguinte. Ajudei o piloto a prendê-los junto à parede enquanto Hardman lhe mostrava a trajetória. Kord pediu minha adaga pra aparar a ponta de uma das tiras que não passava pelo fecho. Entreguei a arma com a bainha, e o careca prendeu-a ao próprio cinturão quando terminou.
 
 Kord abriu o Cronógrafo e procurou a identificação que tinha registrado quando reencontramos a Fera.
 

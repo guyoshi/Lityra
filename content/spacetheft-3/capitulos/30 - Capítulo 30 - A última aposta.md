@@ -568,7 +568,7 @@ Pensei no que tinha prometido ao sujeito antes de sair de Noxara da outra vez. D
 
 O grandalhão assentiu. Passei o braço pelo ombro dele e entramos juntos. Vivian indicou o banco junto ao dela. Buni foi se sentar com a ruiva, e eu segui até a cabine.
 
-Kord tava mostrando uma leitura pro piloto. Quando me viu, perguntou se tinha conseguido falar com mais alguém.
+Kord tava mostrando uma leitura pro piloto. Tirou a bainha do próprio cinturão e me devolveu a adaga antes de perguntar se tinha conseguido falar com mais alguém. Prendi-a à cintura.
 
 — Não, cara.
 

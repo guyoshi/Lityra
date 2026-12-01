@@ -674,7 +674,11 @@ Fui até o Vek.
 
 — Sai daí, cara!
 
-Ele me puxou pelo braço antes que conseguisse avançar. O Major ainda tava tentando se levantar. Kord veio pelo outro lado com a arma na mão.
+Ele me puxou pelo braço antes que conseguisse avançar, soltou-me e roubou a adaga do meu cinturão. Olhei pra ele. O desgraçado ergueu a sobrancelha quando viu que eu tava sorrindo.
+
+O Major tentou se levantar. Vek avançou com a espada, obrigando o homem a erguer o braço protegido. Acertei um disparo na placa do peito dele, e Vek aproveitou pra meter a adaga entre duas das placas da proteção do ombro. O Major bateu na espada do Vek e o obrigou a recuar. Vek arrancou a adaga antes de se afastar, e o desgraçado caiu de novo junto à escada.
+
+Kord veio pelo outro lado com a arma na mão.
 
 — BADROCK!
 
@@ -694,7 +698,7 @@ O desgraçado se levantou atrás do Vek.
 
 O sujeito virou-se.
 
-O Major agarrou o braço dele antes que conseguisse erguer a espada. Torceu-o e atingiu o Vek no peito com tanta força que o rapaz caiu sobre o piso.
+O Major agarrou o braço dele antes que conseguisse erguer a espada. Torceu-o e atingiu o Vek no peito com tanta força que o rapaz caiu sobre o piso. A adaga escapou da outra mão dele.
 
 Corri pra lá. O homem voltou a erguer a arma que havia tirado do Vek. Tentei disparar, mas o sujeito já tava sobre ele.
 
@@ -782,7 +786,7 @@ Hardman pediu que Buni aproximasse a cadeira. O engenheiro tinha os dois aparelh
 
 O careca se abaixou. Comparou a leitura com a que havia guardado.
 
-— É a da Silver.
+— É a da Silver. Tá limpa igual lá em Abissar, depois que o bicho foi embora.
 
 Olhei pro Hardman.
 

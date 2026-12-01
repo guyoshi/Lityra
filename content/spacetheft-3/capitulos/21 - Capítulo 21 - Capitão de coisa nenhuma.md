@@ -176,7 +176,7 @@ Havia uma porrada de coisas que eu teria jogado fora se fossem minhas. O careca 
 
 Fechamos o quarto.
 
-Na primeira volta completa que passamos na Fera, dormi tanto que precisei procurar alguma coisa pra comer fora do horário em que o Buni costumava preparar a comida. O grandalhão tinha ido ajudar uma das mulheres da cozinha a separar os recipientes que ainda podiam utilizar. Silver havia passado parte do turno com Vivian na instalação médica.
+Na primeira volta completa que passamos na Fera, dormi tanto que precisei procurar alguma coisa pra comer fora do horário em que o Buni costumava preparar a comida. Encontrei um pacote que o grandalhão tinha deixado no alojamento e cortei o lacre com uma adaga que guardava junto às minhas armas. Prendi a bainha ao cinturão antes de sair. O Buni tinha ido ajudar uma das mulheres da cozinha a separar os recipientes que ainda podiam utilizar, e Silver havia passado parte do turno com Vivian na instalação médica.
 
 Quando cheguei lá, a ruiva tava mostrando à menina o conteúdo de duas embalagens. Silver leu as informações e perguntou se podia abrir uma delas. Vivian indicou a que já havia sido utilizada e explicou, com os poucos sinais que a garota conhecia, que a outra precisava ficar fechada.
 
