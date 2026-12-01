@@ -178,7 +178,7 @@ Vivian parou de mexer na faixa.
 
 A ruiva olhou pro Kord. Fiz o sinal que ela utilizava quando queria perguntar alguma coisa.
 
-— Ela quer conversar com você, Vivian. Disse que tem gente que consegue fazer umas coisas parecidas com o que você faz. Mexer nas células e entender o que tem lá dentro. Talvez consiga te ajudar a entender melhor.
+— Ela quer conversar com você, Vivian. Disse que tem gente que consegue fazer umas coisas parecidas. Mexer nas células e entender o que tem lá dentro. Talvez consiga te ajudar a entender melhor.
 
 Vivian apontou pra si mesma e fez alguns sinais.
 
@@ -216,7 +216,7 @@ Ele agarrou minha jaqueta com as duas mãos. Tentei segurá-lo pelos ombros.
 
 Kord aproximou-se.
 
-— Buni, cadê a Madame? — perguntou Kord.
+— Quem pegou os meninos, Buni?
 
 — Foram os Dales, Kord! Os Dales!
 
@@ -302,7 +302,7 @@ O sujeito abriu a relação de comunicações. Stellar chamou o responsável pel
 
 Kord aproximou-se do painel.
 
-— Passa a posição pra gente, meu caro.
+— Passa a posição pra gente.
 
 O homem encaminhou a posição que o piloto havia transmitido. Ficava perto de um dos postos de transporte que já não eram utilizados com frequência desde os ataques do Império.
 
@@ -366,7 +366,7 @@ Olhei pra imagem de Luméria que Nox havia deixado aberta em outro painel.
 
 — Quero chegar à Lebargan. É pra lá que levaram os meninos.
 
-Não respondi imediatamente. A Costurada tinha voltado com uma porrada de feridos e ainda tava sendo utilizada pelas equipes que procuravam gente nos destroços. A Fera era aquela montanha de metal que eu tinha visto durante a descida.
+Não fazia ideia de como chegaria lá. A Costurada tinha voltado com uma porrada de feridos e ainda tava sendo utilizada pelas equipes que procuravam gente nos destroços. A Fera era aquela montanha de metal que eu tinha visto durante a descida.
 
 — A Boêmia — disse Stellar.
 
@@ -554,11 +554,11 @@ Buni estava junto à rampa.
 
 Ele olhou pra nave.
 
-— Os meninos devem tá esperando a gente, Jasmey.
+— A gente vai conseguir pegar eles, né?
 
 Pensei no que tinha prometido ao sujeito antes de sair de Noxara da outra vez. Dessa vez não consegui responder logo.
 
-— Vou fazer tudo que puder pra trazer vocês de volta juntos, Buni.
+— Vou fazer tudo que puder, Buni.
 
 O grandalhão assentiu. Passei o braço pelo ombro dele e entramos juntos. Vivian indicou o banco junto ao dela. Buni foi se sentar com a ruiva, e eu segui até a cabine.
 
