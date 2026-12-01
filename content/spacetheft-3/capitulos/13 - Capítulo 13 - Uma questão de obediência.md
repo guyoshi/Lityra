@@ -50,9 +50,7 @@ Amanda deixou que o instrutor continuasse a explicação. Vek apareceu junto à 
 
 — Já vou.
 
-Um dos aprendizes chamou Dock e mostrou-lhe uma publicação da Unidale. Alguém havia colocado a gravação do rapaz desarmando o adversário ao lado de uma antiga demonstração de Jasmey. Dock olhou para o próprio pulso, depois para Vek.
-
-Dock ampliou o nome de Jasmey na publicação e mostrou o bracelete a Vek.
+Um dos aprendizes chamou Dock e mostrou-lhe uma publicação da Unidale. Alguém havia colocado a gravação do rapaz desarmando o adversário ao lado de uma antiga demonstração de Jasmey. Dock ampliou o nome de Jasmey na publicação e mostrou o bracelete a Vek.
 
 — O Briggs podia ter colocado qualquer gravação minha, né? Se eu pedir pra tirar, vai dizer que é pra gente estudar o movimento.
 
@@ -132,13 +130,9 @@ Amanda largou o garfo.
 
 — Depois do que aquele filho da puta fez?
 
-Vek examinou um pedaço de comida na ponta do garfo. Levou-o à boca antes de responder.
+Vek examinou um pedaço de deterorgis na ponta do garfo. Levou-o à boca antes de responder.
 
-— Finch perdeu o irmão. O Klest queria tirar ele do serviço depois daquela discussão.
-
-— Se o Klest ouviu o que ele disse, deve ter arranjado problema pro cara.
-
-— Queria tirar ele do serviço. Não deixei. Ele tem gente pra sustentar.
+— Finch perdeu o irmão, Amanda. O Klest queria tirar ele do serviço depois daquela discussão. Não deixei. Ele tem gente pra sustentar.
 
 Amanda voltou a cortar o filé. A faca raspou contra o fundo do prato.
 
@@ -154,9 +148,7 @@ Um dos trabalhadores da mesa vizinha virou o rosto na direção dos dois. Vek es
 
 — Eu sei. Tava lá quando levaram o Eric.
 
-Amanda ergueu a cabeça.
-
-Amanda empurrou o prato para a frente.
+Amanda ergueu a cabeça e empurrou o prato para a frente.
 
 — Você tava com ele antes de levarem ele pra capitã? Porra, Vek, o Eric chegou a falar alguma coisa contigo?
 
@@ -474,9 +466,7 @@ A porta do salão fechou-se atrás dela.
 
 Amanda atravessou a origem oeste até a sala de arquivos. Encontrou o responsável pelo setor discutindo com uma mulher a respeito de uma solicitação de manutenção. Aguardou até que ele terminasse.
 
-— Preciso consultar umas imagens antigas.
-
-— Umas avaliações antigas da Ala 66. É do meu grupo, não preciso dos outros.
+— Preciso consultar umas avaliações antigas da Ala 66. É do meu grupo, não preciso dos outros.
 
 O homem conferiu o bracelete dela.
 
