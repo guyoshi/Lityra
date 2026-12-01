@@ -1,1 +1,579 @@
+A tempestade já ocupava uma porrada de espaço na imagem do piloto quando deixamos a superfície de Dekraaz. Conduzi a Costurada pra longe da região indicada e mantive a trajetória até que pudéssemos utilizar os instrumentos sem a interferência das descargas.
 
+Tivemos de fazer outra parada durante o caminho de volta. O’reilly foi direto ao serviço de mensagens e demorou tanto a retornar que comecei a achar que o sujeito tinha encontrado algum trabalho melhor naquele lugar.
+
+Hardman aproveitou pra comprar umas peças. Fiquei junto à plataforma com Vivian e Silver, que tinha descoberto uma máquina capaz de fazer desenhos sobre as embalagens de comida. A garota colocou uma embalagem vazia no lugar indicado e observou as linhas coloridas aparecerem sobre o material.
+
+— Isso é feito por dentro? — perguntou ela.
+
+— Acho que é por fora, menina. Dá pra ver, ó.
+
+Ela virou a embalagem e examinou o outro lado. Vivian observava a garota, que mantinha a cobertura sobre os cabelos.
+
+— A superfície muda de composição quando encosta aqui?
+
+— Silver, eu só sei comprar a porra da comida.
+
+A garota deu uma risadinha. Tava começando a fazer isso quando não sabia se eu tinha dito alguma coisa engraçada. Às vezes ria antes de eu terminar de falar, e tinha de explicar a ela por que não era uma boa ideia rir quando o Hardman tava reclamando de algum preço.
+
+O’reilly apareceu com o comunicador na mão.
+
+— Consegui uma resposta, irmão.
+
+Silver largou a embalagem sobre a bancada e veio olhar também. O barbudo mostrou o registro que recebera. Zekko havia encaminhado a posição de um posto onde a Fera aguardaria nosso contato. Não tava tão longe da região de Vésper quanto havíamos imaginado.
+
+— Recebeu a notícia do Genrir?
+
+— Recebeu.
+
+O’reilly me mostrou outra mensagem. O homem que trabalhava com Zekko havia colocado o nome de Genrir numa relação que ainda precisava ser encaminhada a alguns tripulantes. Não conseguiram localizar nenhum contato familiar entre os registros que tinham a bordo.
+
+— Tem mais uma coisa aqui — disse O’reilly. — Estão precisando que a gente leve umas unidades de filtragem.
+
+Hardman voltou quando estávamos examinando a lista. O engenheiro fez umas perguntas ao barbudo, conferiu o dinheiro que ainda tínhamos e voltou pra dentro do posto.
+
+Acabamos levando três caixas de material pra Fera. O’reilly conseguiu que o vendedor aceitasse parte do pagamento quando voltássemos àquela rota. Não gostava de contrair mais dívida, mas o Zekko também não tinha pedido as peças porque queria passar o tempo montando alguma merda.
+
+Seguimos a trajetória que havia sido encaminhada na mensagem. Depois de algumas voltas, Kord encontrou no Cronógrafo uma das identificações que havia guardado quando ainda estávamos a bordo da Fera. O piloto confirmou a direção do sinal pelos instrumentos.
+
+— É ela, Badrock.
+
+O careca abriu a projeção pros passageiros. Silver se aproximou do painel, e Buni começou a explicar a ela onde ficava a estufa. A garota ainda nem conseguia distinguir a proa quando o grandalhão mostrou o lugar onde o Obscuro comia.
+
+A Fera surgiu diante de nós com os mastros negros e as velas parcialmente recolhidas. Porra, sempre dava um certo prazer ver aquela coisa de longe. Quando nos aproximamos, porém, demorei a encontrar a doca que costumávamos utilizar. Quase todas as luzes de um dos lados da nave estavam apagadas.
+
+O piloto chamou o comando da Fera. Recebemos a autorização de aproximação, mas o homem pediu que não atravessássemos a barreira antes que alguém conseguisse liberar o acesso à plataforma.
+
+Ficamos aguardando.
+
+— Não tem ninguém na doca? — perguntei.
+
+O homem que nos atendia disse que o responsável pelo serviço estava terminando de acompanhar a saída de uma embarcação. A nave apareceu pouco depois junto à estrutura lateral da Fera. Parecia um transporte de mercadorias, com uma série de recipientes presos ao casco.
+
+Dois sinais luminosos acenderam-se perto da plataforma. Conduzi a Costurada até lá e consegui pousar sem que o Hardman precisasse falar porra nenhuma a respeito da unidade de correção.
+
+Zekko veio nos receber carregando uma das caixas vazias que utilizavam pra transportar ferramentas. O homem que operava a plataforma já tava preparando o acesso pra outra embarcação. O sujeito parou perto da escotilha, olhou pro lugar onde Genrir costumava esperar pra descer e pousou a caixa no chão.
+
+— Capitão.
+
+Apertei a mão dele.
+
+— Boa volta, Zekko.
+
+O sujeito fez sinal pro piloto.
+
+— Preciso que tu vá lá pra cabine depois. Tô com dois caras fazendo os turnos que eram de quatro.
+
+O piloto assentiu e voltou pra buscar as coisas que havia deixado no assento. O’reilly mostrou ao Zekko o material que tínhamos comprado. Seel e Buni ajudaram a descarregar as caixas, e Vivian veio atrás deles com Silver.
+
+Zekko olhou pra menina.
+
+— Quem é?
+
+— Uma passageira — respondi.
+
+Silver apontou pra uma das caixas.
+
+— Você precisa daqueles filtros?
+
+— Preciso.
+
+— Posso ajudar a colocar?
+
+Zekko olhou pro Hardman. O engenheiro disse que explicaria depois e pediu que o sujeito mostrasse onde pretendia instalar o material.
+
+Deixei que Vivian acompanhasse Silver e fui com O’reilly até o comando. Durante o caminho, passamos por uma sala onde costumavam ficar uns homens que jogavam quando terminavam os serviços da doca. Havia duas cadeiras empilhadas junto à porta. O painel que utilizavam pra acompanhar as apostas tava desligado.
+
+— Cadê o pessoal, irmão?
+
+— Vamos ver os registros.
+
+No comando, um dos pilotos tava comendo diante da projeção da nave. O sujeito se levantou quando me viu e ofereceu o assento. Pedi que continuasse fazendo o que tava fazendo.
+
+O’reilly abriu a relação dos trabalhadores. Havia vários avisos que o Zekko havia deixado pra ele. Alguns correspondiam a pedidos de pagamento, outros a coisas que precisávamos entregar em postos pelos quais já havíamos passado.
+
+— O pessoal saiu quando vocês mandaram a gente se afastar de Abissar? — perguntei.
+
+— Uma parte — respondeu o piloto. — Outros pediram pra desembarcar quando chegamos ao último posto. Tinha gente com família em outros sistemas. Disseram que não podiam esperar mais.
+
+O’reilly perguntou se haviam recebido o que lhes era devido.
+
+— O Zekko mandou registrar tudo. Quem quis levar a parte em mercadoria levou o que conseguiu combinar com ele. Tem uns que ainda esperam o pagamento.
+
+O barbudo sentou-se diante do painel e começou a examinar os nomes.
+
+— E os canhões? — perguntei.
+
+O sujeito abriu a relação dos postos de defesa. Tinha mais espaço vazio naquela porra de lista do que nome.
+
+— Conseguimos utilizar algumas torres, capitão. Mas não ao mesmo tempo.
+
+— Cadê os caras que o Genrir tava ensinando?
+
+O piloto mostrou a identificação de dois deles. Os outros constavam na relação dos trabalhadores que haviam desembarcado.
+
+O’reilly pediu que o deixasse terminar de conferir os registros antes de discutir a distribuição dos turnos. Fiquei olhando pra imagem da Fera.
+
+Aproximei a região de proa. Queria saber se ainda podíamos utilizar as outras docas. O piloto disse que uma delas continuava funcionando, embora tivessem deixado de receber embarcações por lá. O acesso à parte inferior havia sido bloqueado porque não havia pessoal suficiente pra manter a circulação de ar e acompanhar a movimentação das plataformas.
+
+— E se precisar abrir?
+
+— Tem que tirar gente das máquinas.
+
+— Porra.
+
+O sujeito voltou a comer. Não sabia o que mais podia lhe perguntar. A porra da Fera continuava inteira no painel, e eu não conseguia utilizar nem metade dela.
+
+Deixei O’reilly trabalhando e fui procurar os outros.
+
+Buni havia levado Silver até a estufa. Encontrei os dois junto à bancada onde o grandalhão guardava as sementes. Vivian tinha vindo junto. A garota tava olhando pra uma planta que se estendia pra fora do recipiente. Tinha posto uma das mãos debaixo de uma folha e esperava alguma coisa acontecer.
+
+— Olha, Jasmey! Cresceu!
+
+Buni me mostrou a planta. Não lembrava de ela ser tão comprida quando a vi antes de partirmos.
+
+— Foi o cara que ficou aqui que cuidou — disse ele. — Vou lá agradecer.
+
+O grandalhão procurou o sujeito, mas não o encontrou na estufa. Uma mulher que vinha buscar comida explicou que o trabalhador havia pedido transferência pra outro transporte. Tinha deixado as indicações de abastecimento anotadas num pedaço de embalagem junto aos recipientes.
+
+Buni leu as indicações e guardou a embalagem com as sementes.
+
+Silver perguntou se todas as naves tinham plantas.
+
+— Não. Tinha uma que não deixava a gente plantar nada — respondeu o grandalhão.
+
+— Por quê?
+
+— O capitão não gostava.
+
+Ela olhou pra mim.
+
+— Você gosta?
+
+— Gosto quando dá pra comer, garota.
+
+Buni começou a rir. Deixei os dois na estufa e fui tomar um banho.
+
+Passei um bocado de tempo naquele banheiro. Consegui lavar a cabeça antes que o indicador de consumo me mandasse desligar a água. Quando voltei ao alojamento, encontrei Kord do lado de fora do quarto que Genrir utilizava.
+
+O careca tava com uma bolsa na mão.
+
+— O barbudo pediu pra guardar as coisas dele.
+
+Abri a porta. A cama continuava desarrumada. Havia uma camisa pendurada junto a um dos apoios, algumas roupas no chão e um recipiente vazio em cima da mesa.
+
+Kord entrou e começou a recolher as coisas. Encontrei duas peças de metal que Genrir devia utilizar pra alguma aposta. Uma tava debaixo de uma das botas. Entreguei as duas ao careca.
+
+— O filho da puta escondia as coisas aqui?
+
+— Escondia de ti.
+
+— Ah, desgraçado.
+
+Kord deu uma risadinha. Dobrou a camisa e colocou-a na bolsa.
+
+Havia uma porrada de coisas que eu teria jogado fora se fossem minhas. O careca guardou quase tudo. Quando encontrei um registro de turnos entre as roupas, mostrei a ele. Kord folheou as anotações, reconheceu alguns dos nomes e disse que levaria uma cópia ao O’reilly antes de guardar o registro junto dos demais pertences.
+
+Fechamos o quarto.
+
+Na primeira volta completa que passamos na Fera, dormi tanto que precisei procurar alguma coisa pra comer fora do horário em que o Buni costumava preparar a comida. O grandalhão tinha ido ajudar uma das mulheres da cozinha a separar os recipientes que ainda podiam utilizar. Silver havia passado parte do turno com Vivian na instalação médica.
+
+Quando cheguei lá, a ruiva tava mostrando à menina o conteúdo de duas embalagens. Silver leu as informações e perguntou se podia abrir uma delas. Vivian indicou a que já havia sido utilizada e explicou, com os poucos sinais que a garota conhecia, que a outra precisava ficar fechada.
+
+Kord veio de dentro do compartimento trazendo um recipiente de água.
+
+— A menina não deixa ninguém terminar um serviço, Badrock. Quer saber de tudo.
+
+— Então manda ela pro Hardman.
+
+Silver ergueu a cabeça.
+
+— Ele está ocupado.
+
+— Puta merda. Aprendeu rápido.
+
+O careca apontou pra um colchão dobrado junto à parede. A ruiva havia arranjado um espaço perto do quarto dos dois e pretendia levar o colchão pra lá, se Silver quisesse dormir naquele lugar. Silver preferia ficar na instalação médica enquanto Vivian trabalhava e já havia perguntado se podia mudar as coisas de lugar.
+
+— Não pode — disse Kord.
+
+— A Vivian deixou.
+
+A ruiva fez sinal de que só havia autorizado que mudasse o recipiente de água.
+
+— Tá vendo? — disse o careca.
+
+Silver apontou pro colchão.
+
+— Isso não é água.
+
+Kord abriu a boca pra responder. Vivian começou a rir e puxou o sujeito pela cintura. Ele beijou a testa dela e foi guardar o recipiente.
+
+Deixei os três discutindo.
+
+Hardman tinha encontrado a unidade que havíamos retirado da primeira embarcação no cinturão. A peça ainda tava no depósito. O Zekko não conseguira instalar porque faltava uma conexão, e preferira utilizar os recursos disponíveis nas máquinas de circulação de ar. O engenheiro concordou com a decisão. Pedi que examinasse o que podíamos vender pra pagar os trabalhadores que tinham saído.
+
+— Preciso terminar de verificar as reservas antes, Jasmey. Não adianta vender uma peça de que precisaremos na próxima volta.
+
+— Tá bom, Hardman.
+
+O sujeito me olhou, aparentemente surpreso por eu não ter começado a discutir.
+
+— Que foi?
+
+— Nada.
+
+Fui até o convés. Tinha poucas pessoas naquele lugar, e haviam fechado os acessos que levavam às áreas desocupadas da proa. Passei pelo recinto do Obscuro. Nera me deixou ficar junto à grade enquanto terminava de distribuir a comida. Quando a criatura chegou perto, estendi a mão devagar, tentando não fazer o barulho que havia irritado o bicho na outra ocasião. Obscuro ergueu a cabeça, soprou uma porrada de ar quente na minha cara e bateu uma das extremidades das asas contra a proteção. Nera mandou que recolhesse a mão e utilizou a ferramenta de alimentação pra oferecer a carne que eu pretendia dar ao bicho. O filho da puta só quis comer quando me afastei.
+
+Na segunda volta, O’reilly começou a organizar os serviços junto ao Zekko. O barbudo havia encontrado trabalhadores que aceitavam fazer mais de uma função, desde que pudessem descansar entre os turnos. Um dos pilotos se ofereceu pra acompanhar as embarcações menores durante as horas em que o outro estivesse no comando. Hardman pediu que ninguém tentasse reativar os setores que havíamos isolado sem falar com o pessoal das máquinas.
+
+Acompanhei parte da conversa. Tinha um homem que queria deixar a Fera assim que encontrássemos uma nave disposta a levá-lo pra casa. O sujeito havia ficado mais tempo do que pretendia porque sabia que o Zekko precisava de ajuda.
+
+— Pode sair quando achar o transporte — falei.
+
+Ele agradeceu e perguntou ao O’reilly se poderia receber o restante do pagamento em material. O barbudo abriu os registros e chamou o responsável pelo depósito.
+
+Voltei pro comando depois que os dois saíram. Hardman tava conversando com o piloto sobre a possibilidade de ampliar a área de vigilância. Kord havia disponibilizado as identificações que registrara em Abissar, e Seel ajudava o pessoal a separar os sinais daquelas naves dos que apareciam perto da Fera.
+
+— Se aparecer uma delas, a gente sabe que são eles? — perguntei.
+
+— Se reconhecermos a mesma assinatura, sim — respondeu Hardman. — Isso não nos ajuda a identificar uma embarcação diferente.
+
+Olhei pras informações da nossa própria nave.
+
+— E quanto tempo demora pra gente sair daqui se aparecer uma porra dessas?
+
+O piloto explicou que dependeria de quais máquinas estivessem em funcionamento. Durante a troca de algumas peças, precisávamos manter uma parte dos sistemas desligada. O Hardman não gostou muito da ideia de deixar a Fera pronta pra partir durante o serviço, porque podia colocar o pessoal das máquinas em risco.
+
+Pedi que me mostrassem quais torres poderiam defender aquele lado da nave. O piloto indicou duas. Uma delas precisava de gente que ainda não tínhamos.
+
+Na terceira volta, depois de completarmos duas inteiras a bordo, chamei nossos companheiros pro alojamento onde Buni tinha preparado comida. O grandalhão trouxe Silver. Vivian sentou-se com a garota, e Kord puxou uma cadeira pro O’reilly.
+
+Hardman deixou o painel sobre a mesa.
+
+— Quero saber se a gente consegue ficar aqui com ela — falei.
+
+O’reilly colocou a colher no recipiente.
+
+— Se for só dar comida e arranjar um lugar pra dormir, conseguimos.
+
+— E se aparecerem aqueles merdas?
+
+— A gente não consegue defender a nave como tá, irmão.
+
+Kord olhou pro engenheiro.
+
+— O negócio é tão ruim assim?
+
+Hardman explicou o que conseguira verificar durante as duas voltas. Tínhamos pouco pessoal nas docas e nas torres. Se surgisse uma situação semelhante à de Abissar, dificilmente conseguiríamos retirar a Fera daquela região sem abandonar serviços essenciais ou expor quem estivesse trabalhando.
+
+— A Costurada ainda funciona — disse ele. — Mas não quero que nossa única alternativa seja tentar fugir novamente com ela.
+
+Buni apontou pra si mesmo.
+
+— Lá em Noxara tem lugar pra menina.
+
+O grandalhão tinha razão. Madame tava lá, Nox conhecia os equipamentos do Império e o pessoal da cidade conseguia receber mercadorias sem depender inteiramente dos terminais de Luméria.
+
+— Tem o Uriah também — falei. — O cara não vai gostar muito.
+
+— Podemos conversar com a Tala antes de descermos — sugeriu O’reilly. — Ela conhece o pessoal que faz os transportes e talvez consiga ajudar a levar Silver pra cidade.
+
+Vivian fez alguns sinais. Kord esperou que terminasse.
+
+— Ela quer ficar junto da menina. E conversar com a Madame a respeito de um lugar onde não entre um monte de gente.
+
+Silver olhou pra ruiva.
+
+— Tem plantas lá?
+
+Buni abriu um sorriso.
+
+— Tem sim. Tem uma mulher que sabe um monte de coisa de plantar.
+
+— E você conhece ela?
+
+— Conheço. A Mera.
+
+Silver ficou satisfeita. Perguntou a Vivian se continuariam juntas, e a ruiva assentiu.
+
+Seel disse que pretendia acompanhar o grupo. O androide queria examinar os registros de Silens com Nox, caso Hardman precisasse de ajuda. O engenheiro concordou.
+
+O’reilly deixou a colher sobre a mesa.
+
+— Vou ficar aqui, irmão. Preciso arranjar gente pra ajudar o Zekko. E quero a Costurada de volta assim que conseguirem desembarcar.
+
+O piloto auxiliar havia voltado às funções na Fera. Concordamos em deixá-lo com O’reilly e os demais trabalhadores, após a viagem de ida e volta à plataforma. O barbudo queria negociar serviços de transporte e oferecer trabalho por tarefa, sem obrigar ninguém a permanecer na nave. Também tinha de arranjar algum transporte que pudesse nos buscar em Noxara caso precisássemos sair de lá.
+
+— E como eu falo contigo?
+
+— Vou deixar dois horários com a Tala, se ela conseguir arranjar alguém que faça o serviço de mensagens. Se não chegar nada num deles, tenta no outro. Vou manter a Fera onde os transportes consigam nos encontrar.
+
+— Não vai arranjar uma porra de trabalho que precise sair daqui.
+
+O’reilly sorriu.
+
+— Pode deixar, capitão.
+
+A Fera prosseguiu até uma região próxima de Vésper onde conseguíamos utilizar os serviços de transporte. O’reilly enviou à Tala uma mensagem através do contato que utilizáramos quando estávamos em Noxara. Pediu que ela não mencionasse nossa carga a ninguém do terminal e que procurasse Madame antes de responder.
+
+Recebemos a confirmação na volta seguinte. Tala e Madame haviam encontrado uma mulher que levava peças de reposição a Noxara e conseguido negociar alguns lugares na embarcação. Tala encontraria a Costurada numa plataforma comercial afastada da Cidade das Luzes. Deixaríamos nossa subnave a cargo de um dos pilotos da Fera, que faria a viagem de volta depois de nos desembarcarmos.
+
+— Levem o que precisam — disse O’reilly. — Não contem que terão como voltar aqui na mesma hora.
+
+O sujeito entregou ao Hardman uma relação dos contatos que havia conseguido durante nossa estadia. Kord guardou uma cópia no próprio aparelho. Buni levou parte das sementes da estufa e deixou as instruções de cuidado junto às plantas.
+
+Deixamos a Fera a bordo da Costurada, com o piloto auxiliar nos controles. Hardman, Kord, Vivian, Buni, Seel, Silver e eu seguimos até a plataforma. A menina vestia uma roupa que Vivian havia conseguido ajustar pra ela, com uma cobertura sobre os cabelos. Tava bem diferente da garota que havíamos encontrado debaixo daquela porra de chuva. Ainda trazia a embalagem com as coisas de Abissar, que não deixava longe de si por muito tempo.
+
+Tala tava esperando perto da plataforma de carga quando chegamos ao posto. O piloto ficou na Costurada, aguardando a liberação pra voltar à Fera. Abriu um sorriso ao ver Buni.
+
+— Tua mulher tá querendo te matar, grandão.
+
+O sujeito ficou assustado.
+
+— Por quê?
+
+— Tô brincando, querido. Tava com saudade de vocês.
+
+Ela olhou pro Hardman, depois pra mim.
+
+— O Genrir não veio?
+
+Kord explicou baixinho. Tala parou de sorrir e abraçou o careca. Depois perguntou se podia ajudar com alguma coisa. O sujeito disse que já tínhamos resolvido o que era possível.
+
+Tala nos conduziu até o transporte. Havia outros passageiros, todos ligados às oficinas de Noxara. A responsável pelo transporte havia deixado espaço entre os recipientes pra acomodar nossas bolsas. Madame conseguira reservar assentos pra Silver, Vivian e Buni junto aos passageiros. Tala nos apresentou como ajudantes das oficinas, de acordo com o que havia acertado com a responsável pelo embarque. Ninguém precisou informar o nome da Fera. Tala pediu que eu guardasse o tricórnio antes de chegarmos à plataforma de Noxara.
+
+— Essa porra já tá me dando prejuízo — reclamei.
+
+— Então vende.
+
+Kord começou a rir.
+
+Dessa vez não passamos pelo mesmo terminal de passageiros da Carvoeira. A carga foi entregue numa plataforma utilizada pelas oficinas, e Tala nos levou por uma passagem que dava acesso aos veículos locais. Precisamos esperar que dois homens terminassem de examinar um recipiente antes de prosseguir.
+
+Uma mulher saiu do posto reclamando. Tinha levado três unidades pra consertar e os responsáveis pelo controle haviam retido duas delas. Tala perguntou o motivo.
+
+— Disseram que não tenho autorização pra trabalhar com equipamento do Império.
+
+— Desde quando?
+
+— Desde a volta passada, porra!
+
+Ela saiu levando a unidade que restara. Tala nos chamou e fomos até o veículo que nos esperava.
+
+Durante o caminho, percebi que havia mais gente junto às montanhas de sucata do que da última vez. Alguns trabalhadores carregavam os próprios equipamentos em direção aos alojamentos. O motorista contou que dois transportes haviam deixado de passar naquela região depois que os homens de Luméria começaram a exigir documentos dos responsáveis pelas oficinas.
+
+— Conheço um cara que entregava peça em Silens — disse ele. — Mandaram o sujeito esperar lá no terminal durante uma volta inteira. Voltou sem carga.
+
+Tala perguntou se sabia do Darel. Ele disse que não.
+
+A poeira luminosa atravessou a estrada. Silver ficou olhando pela janela até que Buni precisou lhe pedir que não encostasse no metal. Quando chegamos à entrada da cidade, a garota apontou pra uma das pequenas descargas que surgiram junto à carroceria.
+
+— Eu posso ver mais perto?
+
+— NÃO! — respondi.
+
+Ela se encolheu.
+
+— Depois, menina. Aqui dá choque pra caralho.
+
+Buni mostrou a ela uma das marcas que havia na lateral do veículo. A menina ficou examinando a superfície sem tocá-la.
+
+Madame aguardava junto à entrada com Galáxia. Tavi tava no chão, agarrado à roupa da mãe, e Lumo vinha no colo da androide.
+
+Buni desceu assim que o motorista abriu a porta. O grandalhão foi até Madame, ajoelhou-se e abraçou Tavi. O pequeno começou a reclamar porque não conseguia pegar o rosto do pai com as duas mãos. Galáxia aproximou-se com Lumo, e Buni segurou os dois enquanto Madame passava a mão pelo cabelo dele.
+
+— Tá inteiro, meu amor?
+
+— Tô.
+
+Ela beijou o sujeito. Buni começou a contar alguma coisa sobre a mensagem que havia enviado e o que pretendia trazer pros meninos. Madame pediu que deixasse as coisas pra depois. Quando viu Silver ao lado de Vivian, veio até nós.
+
+— Oi, querida.
+
+Silver olhou pra Vivian antes de responder.
+
+— Oi.
+
+Madame apresentou-se e apontou pro Buni.
+
+— Então foi você que teve de aturar esse grandão durante a viagem?
+
+— Ele me deu pão.
+
+— Ah, então já são amigos.
+
+A menina sorriu. Tavi viu meu chapéu quando o tirei da bolsa e estendeu os braços.
+
+— Nem tenta, seu merdinha.
+
+Madame começou a rir. Lumo ficou olhando pra Silver, e a garota ergueu a mão, sem saber direito o que fazer. Vivian mostrou a ela como acenar pro pequeno.
+
+Galáxia cumprimentou Seel. O androide perguntou se Nox ainda utilizava a mesma oficina.
+
+— Continua lá, querido. Quer que eu te acompanhe depois?
+
+— Gostaria, sim.
+
+Ela sorriu e indicou o caminho dos alojamentos.
+
+Madame percebeu a ausência de Genrir antes de perguntar por O’reilly. Buni explicou o que havia acontecido. A mulher colocou a mão sobre o braço de Kord, que tava junto à Vivian, e ficou ali um pouco. Depois pegou Tavi e pediu que fôssemos pra dentro.
+
+Uriah veio falar conosco quando Tala encaminhou o aviso de chegada. O sujeito queria saber se o transporte havia sido acompanhado. Hardman explicou que nenhuma das embarcações que havíamos registrado durante a perseguição apareceu nos instrumentos durante a volta, e que a Fera permanecia afastada dos terminais do Império.
+
+— Que perseguição? — perguntou Uriah.
+
+Tala pediu que conversássemos num lugar reservado. O homem nos levou até a região das oficinas. Madame ficou com Buni, os meninos, Vivian e Silver perto dos alojamentos. Galáxia se ofereceu pra ajudar a preparar um espaço pra menina.
+
+Na oficina, Nox reconheceu o Hardman pela bolsa antes mesmo de olhar pra cara dele.
+
+— Conseguiu?
+
+O engenheiro abriu o painel. Mostrou a cópia dos dados que retiráramos de Silens e, em seguida, os registros do abrigo em Abissar.
+
+— A assinatura corresponde à mesma referência — explicou ele. — Mas não encontramos a arma que imaginávamos.
+
+Nox ampliou as informações.
+
+— Estrela Silver?
+
+— É uma menina, porra.
+
+O sujeito me olhou. Pedi ao Hardman que mostrasse a imagem de uma parte dos registros que tinha conseguido recuperar. Uriah ficou em pé atrás do Nox, acompanhando a conversa.
+
+Kord abriu o Cronógrafo e mostrou as variações de intensidade que registrara. Nox pediu que encaminhasse uma cópia ao painel da bancada. O careca fez a transferência e conservou os registros no instrumento.
+
+— Ela faz isso quando quer? — perguntou Nox.
+
+— Não sabemos — respondeu Hardman.
+
+— E onde tá a garota?
+
+— Aqui — falei.
+
+Uriah se afastou da bancada.
+
+— Tu trouxe ela pra cá?
+
+— A menina tem nome.
+
+— O Império tava procurando ela, Badrock?
+
+— Tava.
+
+— E vocês acharam uma boa ideia trazer pra minha casa?
+
+Tala veio até ele.
+
+— A nave deles não tem condição de manter a garota lá em cima, Uriah. A gente precisa conversar antes de sair mandando todo mundo embora.
+
+Nox continuou examinando os arquivos.
+
+— Tem coisa aqui que não consigo abrir. Preciso organizar isso primeiro.
+
+Hardman ofereceu ajuda. Seel veio com os dois pra examinar o equipamento, e eu saí com Tala e Uriah.
+
+Encontramos Mera perto das bancadas de cultivo. Buni havia colocado as sementes num recipiente e tava ajudando a mulher a transportar água. Madame conversava com Galáxia junto à passagem de serviço, onde tinham conseguido espaço num alojamento que ficava afastado da entrada principal.
+
+Silver tava sentada perto de Vivian. A garota segurava um dos pedaços de tecido que Madame utilizava pra limpar as mãos dos meninos. Tavi estendeu a mão pra pegá-lo. Silver devolveu o tecido e observou Lumo brincar com uma das embalagens vazias.
+
+Uriah olhou pra menina durante um tempo.
+
+— Essa é ela?
+
+Assenti.
+
+A garota ergueu a mão.
+
+— Oi.
+
+O sujeito olhou pra Tala, depois voltou a olhar pra menina.
+
+— Oi.
+
+Madame levou Silver e os meninos pro alojamento. Buni mostrou a Uriah a passagem que havia ajudado Mera a desobstruir. Se precisássemos tirar a família dali, conseguiríamos alcançar uma das portas de serviço sem passar pela região das oficinas. A mulher pediu que ninguém utilizasse aquele lugar pra guardar equipamento, como costumavam fazer.
+
+Uriah concordou em manter a passagem livre. Ainda queria conversar com as pessoas responsáveis pela entrada da cidade.
+
+Durante as voltas seguintes, Nox passou boa parte do tempo com Hardman, tentando organizar os registros. Kord ajudava o engenheiro a identificar quais leituras estavam associadas à assinatura de Silver. Tínhamos mantido a garota perto dos alojamentos, e Vivian pediu que Nox não tentasse examiná-la sem conversar primeiro com ela.
+
+Saí certa vez com Tala pra buscar material de cultivo que Mera havia encomendado. Encontrei Rell junto a uma das bancadas dos comerciantes. A mulher que costumava acompanhá-lo tava sentada, com a mão esquerda apoiada no colo. Rell havia conseguido arranjar uma peça diferente, mas o vendedor disse que faltava uma parte da conexão.
+
+— E quando vai chegar essa merda? — perguntou Rell.
+
+— Quando liberarem o transporte.
+
+— Foi o que tu falou da outra vez.
+
+Tala aproximou-se. Perguntou se o sujeito queria que procurasse o componente entre as peças que estavam separando nas oficinas.
+
+— Já procurei lá, Tala.
+
+A mulher sentada pediu que ele se acalmasse. Rell guardou o dinheiro que havia separado e ajudou-a a levantar.
+
+— Se achar uma conexão daquelas, me avisa.
+
+Tala assentiu. Pegamos o material e voltamos pros alojamentos.
+
+Uriah havia chamado alguns dos moradores responsáveis pela segurança e pelas oficinas pra conversar. Nox pediu que eu fosse junto. Mera chegou com dois trabalhadores que cuidavam da distribuição de água, e reconheci Rell entre os sujeitos que vieram discutir a situação das peças retidas nos terminais. Madame ficou com os meninos. Vivian e Buni levaram Silver pro alojamento.
+
+Depois de conversar a respeito das mercadorias retidas, Uriah explicou aos presentes que o Império havia tentado abordar nossa nave depois de sairmos de uma região interditada. Pediu que não comentassem aquilo nos terminais e que limitassem o acesso aos alojamentos próximos da área de cultivo.
+
+— É por isso que vocês pediram pra gente liberar o alojamento pra menina? — perguntou uma mulher que trabalhava junto aos portões.
+
+Hardman explicou que não sabíamos direito do que Silver era capaz e que o objetivo era protegê-la enquanto examinávamos os registros.
+
+Um dos homens abriu um sorriso.
+
+— Se o Império tá querendo ela desse jeito, deve servir pra alguma coisa.
+
+— Porra, é uma criança — respondi.
+
+— Eu tô falando de poder utilizar o que vocês encontraram. Mandaram tomar o equipamento de metade do pessoal aqui. Se a menina consegue derrubar uma das naves deles...
+
+— Ela não derrubou nave nenhuma, meu amigo — disse Tala.
+
+Outra mulher queria saber se teríamos como retirar Silver da cidade caso alguém descobrisse sua presença. Uriah respondeu que conversaríamos sobre isso depois. A mulher não ficou contente.
+
+— E se vierem pra cá? Quem vai levar as minhas coisas?
+
+Mera apontou pra região onde estavam os alojamentos.
+
+— Se vierem pra cá, não vai ter onde guardar tuas coisas. Por enquanto, a menina precisa de um lugar pra dormir.
+
+Uriah pediu que parassem de discutir. O sujeito olhou pra mim.
+
+— Quero saber o que ela consegue fazer.
+
+— O Hardman acabou de falar que não sabemos.
+
+— Pois quando souberem, me avisem.
+
+O homem voltou a conversar com os responsáveis pela segurança. Antes de sairmos, Rell perguntou se poderiam voltar a tratar das mercadorias retidas, pois precisava saber quando haveria outra entrega. Hardman pegou o próprio painel e saiu comigo.
+
+A caminho do alojamento, passei por um sujeito que tava distribuindo alimentos entre duas famílias. Tinha gente deitada sobre uns tecidos junto às paredes. A maioria deles havia acabado de chegar das regiões próximas aos terminais.
+
+Encontrei Vivian sentada com Silver. A ruiva havia ensinado a garota a fazer mais um sinal. Buni vinha trazendo um recipiente de comida enquanto Madame tentava fazer Tavi parar de puxar a roupa do irmão.
+
+Silver levantou a cabeça.
+
+— Jasmey, você encontrou a pessoa que vai me ajudar?
+
+— O Nox tá vendo os negócios que trouxemos.
+
+— Ele conhece o Seel?
+
+— Conhece.
+
+A menina mostrou o sinal que acabara de aprender. Vivian assentiu. Sentei perto das duas e aceitei o recipiente de comida que Buni me ofereceu.
+
+Tinha ido até Abissar pensando no que faria se encontrasse alguma coisa que pudesse utilizar contra a Nastácia. Lembrei da cara do sujeito na reunião quando falou em derrubar uma nave do Império.
+
+Olhei pra Silver. A menina tentava ensinar o sinal ao Lumo. O pequeno fechou os dedos em torno do polegar dela e não soltou mais.
+
+— Acho que ele não entendeu — disse Silver.
+
+— Acho que gostou de ti, garota.
+
+Ela ficou olhando a mão do pequeno. Buni trouxe outro recipiente, e Madame chamou Tavi pra perto deles.
+
+Fiquei ali até terminarmos de comer.
