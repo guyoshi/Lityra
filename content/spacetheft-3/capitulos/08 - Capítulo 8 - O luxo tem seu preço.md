@@ -402,8 +402,6 @@ Buni ergueu a mão, pedindo silêncio. Lumo dormia no berço mais próximo da en
 
 — Maravilha, grandalhão.
 
-O sujeito apontou pro berço mais próximo.
-
 Buni apontou pro Lumo.
 
 — Se tu quiser pegar esse aqui, ele já fez cocô.
