@@ -184,7 +184,7 @@ Kurt olhou pro engenheiro. Queria terminar de dizer alguma coisa, mas Hardman so
 
 Pensei em agarrar o sujeito do queixo e jogá-lo contra os guardas. Kurt tava a poucos passos de mim. Quando olhei pra porta, lembrei da Amanda me ajudando a subir naquela porra de plataforma, pouco antes de o androide levá-la. Não queria assistir o Kurt fazendo a mesma coisa.
 
-Tirei a pistola do cinturão e deixei que um dos homens a recolhesse.
+Tirei a pistola do cinturão e deixei que um dos homens a recolhesse. Também avisei que havia um paralisador sem carga entre as minhas coisas, no armário de armas da Andrômeda. Tinha trazido o aparelho da Prosépina na esperança de encontrar alguém que conseguisse recuperar a alimentação. Um dos caçadores foi buscá-lo.
 
 Revistaram nossas roupas, recolheram os comunicadores e a bolsa de Hardman. O homem que me examinava fez uma careta quando chegou perto da manga direita. Afastou o tecido, encontrou a proteção da prótese e tentou puxá-la. Expliquei que aquilo tava prendendo a articulação danificada e que, se arrancasse o negócio, ele mesmo ia ter que me ajudar a carregar o braço.
 
