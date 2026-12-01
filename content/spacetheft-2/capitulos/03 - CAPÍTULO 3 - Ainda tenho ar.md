@@ -254,11 +254,15 @@ O idiota recolheu a mão no último instante.
 
 Aproximei-me da lateral da nave e agarrei uma barra de sustentação. A entrada principal realmente estava destruída. Uma das portas tinha sido arrancada das dobradiças, e os compartimentos atrás dela estavam cheios de objetos flutuando.
 
+Kord perguntou se valia a pena trazer o gravitador da Princesa pra afastar a porta.
+
+— Não — respondeu Hardman pelo comunicador. — Há fragmentos soltos demais nas proximidades. Se movimentarmos a estrutura, podemos arremessá-los contra vocês ou romper outro compartimento que ainda tenha pressão.
+
 Amanda indicou o acesso alternativo.
 
 — Mais acima. Próximo às cabines. O registro da mensagem mostra uma abertura de emergência nessa seção.
 
-Acionamos os propulsores dos trajes. Passei por uma janela rachada, alcancei a passagem e encontrei a alavanca de abertura. O indicador ainda tinha energia.
+Acionamos os propulsores dos trajes. Passei por uma janela rachada, alcancei a passagem e encontrei a alavanca de abertura. O indicador ainda tinha energia. Conferi a vedação do traje pelo visor antes de me aproximar da alavanca. Hardman pediu que mantivéssemos a linha de segurança presa até fechar a porta externa.
 
 — Tem pressão do outro lado — avisou Hardman.
 
