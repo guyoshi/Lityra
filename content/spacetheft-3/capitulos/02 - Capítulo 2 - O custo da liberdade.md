@@ -16,9 +16,7 @@ Olhei pro sujeito. Tinha vindo até o comando com as botas molhadas.
 
 Autorizei. O homem agradeceu e saiu. Voltei a me acomodar no assento de Tzough. Tinha levado duas voltas pra tirar aquela porra de cheiro de bebida velha do estofamento. Ainda encontrava umas pedrinhas turquesa entre a almofada e o encosto. Deviam ter caído da barba do velho.
 
-— Irmão, aproveitando que tá sentado...
-
-O’reilly colocou um painel diante de mim.
+— Irmão, aproveitando que tá sentado... — O’reilly colocou um painel diante de mim.
 
 — Ah, porra.
 
@@ -44,7 +42,7 @@ Abri a relação dos créditos. Ainda havia uma dívida com o Mestre Estelar e u
 
 — Daqui a pouco a gente vai ter que cobrar ingresso pra visitar a Fera.
 
-O barbudo puxou o painel pra si.
+O’reilly puxou o painel pra si.
 
 — Tem mais quatro pessoas querendo sair no próximo porto. Já conversei com dois pilotos que podem assumir os turnos deles.
 
@@ -88,7 +86,7 @@ Ela me puxou pelo casaco, beijou-me e fechou a porta com o pé. Na manhã seguin
 
 O cargueiro permaneceu no porto por mais uma volta. Genrir encontrou a ruiva na doca quando foi acompanhar o desembarque de uma caixa. No fim do serviço, os dois desapareceram. Vi o caolho voltar ao refeitório na manhã seguinte com um sorriso tão grande que dava pra contar os espaços entre os dentes dele.
 
-— Boa noite, Genrir? — perguntou Kord.
+— Passou bem a noite, Genrir? — perguntou Kord.
 
 — Excelente, careca. Excelente.
 
@@ -146,7 +144,7 @@ Passei a peça pra mão esquerda. O engenheiro voltou a trabalhar na perna do Se
 
 Hardman apontou pro painel que tava encostado junto à parede.
 
-— Porque ainda não encontrei uma maneira de obter uma posição atual a partir deles. O Seel reconhece alguns procedimentos que eram utilizados quando precisava retornar à nave. Entretanto, todos dependem de informações que a Lebargan fornecia.
+— Porque ainda não consegui descobrir onde ela está. O Seel lembra de alguns procedimentos que usava para retornar à Lebargan, mas todos dependiam de informações que recebia de lá.
 
 — Se a gente for a algum desses lugares, pode encontrar alguém que viu a nave passar.
 
@@ -162,15 +160,15 @@ Hardman pegou a peça que eu segurava e a aproximou da articulação.
 
 O androide fez o que ele pediu. O componente encaixou entre as duas estruturas, mas bateu na parte superior quando Seel tentou esticar o membro.
 
-— Entendi — disse Hardman. — A proteção externa não terá as mesmas dimensões da original.
+— Entendi — disse Hardman. — Vou ter de mudar o tamanho da proteção externa.
 
 — A proteção poderá ser modificada.
 
-— Poderá, desde que permaneça longe da articulação. Vamos testar sem ela primeiro.
+— Desde que não atrapalhe a articulação. Vamos testar sem ela primeiro.
 
 Tinha sido muito mais divertido assistir àquele sujeito dar porrada nos homens do Tzough do que vê-lo sentado enquanto Hardman mexia na sua perna. Perguntei ao engenheiro quanto tempo ainda precisava pra colocar o androide de pé.
 
-— Ele já consegue caminhar. Estou substituindo um componente que apresenta desgaste e que pode falhar se a perna for submetida a um esforço maior. Gostaria que não o levasse para outra batalha antes de terminarmos o serviço.
+— Ele já consegue caminhar. Esta peça está gasta e pode falhar se ele fizer muita força com a perna. Por favor, não o leve para outra batalha antes de terminarmos.
 
 Seel indicou uma segunda bancada. Havia ali um conjunto de peças desmontadas, duas unidades de energia e uma proteção que parecia ter pertencido a uma das armas do convés.
 
@@ -184,7 +182,7 @@ Seel indicou uma segunda bancada. Havia ali um conjunto de peças desmontadas, d
 
 Hardman pegou uma das unidades de energia e mostrou ao Seel uma ligação que ainda precisava ser refeita.
 
-— Enquanto não conseguirmos limitar o consumo, não vou conectá-la ao seu corpo. Se exigir mais energia do que você consegue fornecer, poderá comprometer sistemas que utiliza para se movimentar.
+— Não vou conectá-la ao seu corpo enquanto não resolver o consumo. Se a arma puxar energia demais, pode até comprometer seus movimentos.
 
 — Posso utilizar uma fonte independente.
 
@@ -212,15 +210,15 @@ Pensei em quanto custara conseguir aquele negócio em Valon. Se tivesse um sujei
 
 Hardman apontou pra uma peça pequena, separada dos equipamentos de Seel. Era a única célula de antigravidade que os trabalhadores haviam encontrado nas unidades desmontadas de Tzough. O engenheiro conseguira restaurar parte dos contatos e construíra outro Temparalizador, bem menor do que o da primeira fuga.
 
-— Não quero que conte com mais de doze ectons no nosso ritmo de tempo. A carga restante é insuficiente para manter um campo grande. Se ampliar o raio, a duração diminui ainda mais.
+— Não conte com mais de doze ectons no nosso ritmo de tempo. Não temos carga para sustentar um campo grande. Quanto maior o raio, menos tempo ele dura.
 
 — Doze ectons? Que merda.
 
 — São doze ectons que não teríamos sem o aparelho.
 
-Também consegui recuperar a alimentação do paralisador quântico com o equipamento de manutenção que encontramos nas antigas salas de armas. Hardman pediu que eu o testasse antes de sair com ele. Deixei-o junto ao material da Costurada, pois preferia ter alguma maneira de pegar um sujeito vivo.
+Também tinha conseguido recuperar a alimentação do paralisador quântico com o equipamento de manutenção que encontramos nas antigas salas de armas. Deixara-o junto ao material da Costurada, pois preferia ter alguma maneira de pegar um sujeito vivo. Disse ao Hardman que ia testá-lo antes da próxima saída.
 
-— Seria ótimo. Enquanto estiver fazendo isso, veja se encontra o Zekko. Preciso que alguém verifique a distribuição de energia perto das docas de manutenção.
+— Faça isso. E, quando sair daqui, veja se encontra o Zekko. Preciso que alguém verifique a distribuição de energia perto das docas de manutenção.
 
 Saí da oficina. Tava começando a conhecer as passagens da Fera, principalmente as que tinham uma porra de porta fechada no fim. Mandáramos desativar uma série de alojamentos, depósitos e áreas de trabalho. O Hardman dizia que economizávamos bastante energia quando isolávamos os setores desocupados. Pelo menos agora os indicadores avisavam antes que entrássemos numa passagem onde não havia ar suficiente pra respirar.
 
@@ -274,13 +272,15 @@ Examinei a projeção da Fera. Era bonita pra caralho quando todas as luzes acen
 
 Já ia dizer que sim quando lembrei do Kurt em Valon, esperando a plataforma confirmar o corredor de entrada sem precisar perguntar pra Luna que botão devia apertar. Eu tinha ficado puto naquela viagem porque a mulher conseguia pôr todo mundo pra trabalhar enquanto eu mal conseguia mandar alguém carregar uma caixa.
 
-— Pra esse teste não precisa me mandar pedido. Se o Hardman disser que tá seguro e os pilotos liberarem a doca, faz. Só me avisa se der alguma merda.
+— Combina o horário sem me mandar pedido pra cada coisa, Zekko. Se o Hardman disser que tá seguro e os pilotos liberarem a doca, pode preparar o teste. Só me avisa se der alguma merda.
 
 Zekko olhou pro painel e chamou Dalia de volta pra discutir os horários. Ela já tinha separado as referências das peças que Alekta encontrara. Pediu que o Zekko conferisse as medidas, pois uma delas não serviria nas máquinas mais antigas. O homem discordou, pegou a ferramenta de medição e voltou com a peça na mão.
 
 — Tá. Essa aqui não serve.
 
-— Então avisa o O’reilly antes que ele pague por ela. Aproveitei pra perguntar onde ficava o recinto do Obscuro. Pelo jeito que me olhou, acho que o sujeito preferia que eu fosse embora da nave.
+— Então avisa o O’reilly antes que ele pague por ela.
+
+Aproveitei pra perguntar ao Zekko onde ficava o recinto do Obscuro. Pela cara que fez, acho que o sujeito preferia que eu fosse embora da nave.
 
 Passei pelo corredor das celas. O Eldon tinha saído no segundo porto em que paramos. Não chegou a se despedir de mim. Deixou um dos recipientes de comida que o Buni costumava levar pra ele bem junto à porta, lavado e com a tampa no lugar.
 
@@ -394,9 +394,9 @@ Obscuro abocanhou a carne antes que ela atingisse o chão. Porra. Nem sequer tin
 
 — Me dá isso aqui.
 
-Dotty não me entregou a ferramenta. O’reilly pegou um pedaço de carne com ela e deixou-o perto da abertura inferior. Ficou esperando que o bicho viesse buscar. Obscuro abaixou a cabeça e comeu.
+Dotty passou a ferramenta pro O’reilly, que pegou um pedaço de carne e deixou-o perto da abertura inferior. Ficou esperando que o bicho viesse buscar. Obscuro abaixou a cabeça e comeu.
 
-— Ué, pra ele tu dá essa porra?
+— Ué, pra ele tu empresta essa porra?
 
 — O O’reilly já sabe onde colocar a comida, capitão.
 
@@ -446,7 +446,7 @@ Passei a porra do resto do turno ajudando a mulher a limpar o que havia caído d
 
 — Do jeito que tu canta? Melhor não.
 
-O’reilly voltou a rir. Obscuro nem sequer virou a cabeça na minha direção.
+O’reilly voltou a rir. Dotty pediu que ele chamasse a criatura pra longe da abertura antes de recolher o recipiente vazio. O barbudo bateu de leve na borda do outro recipiente e se afastou. Obscuro ergueu a cabeça e seguiu o som, dando espaço pra Dotty fechar a proteção. Bati na borda do recipiente também. O filho da puta nem virou a cabeça.
 
 Quando retornava ao comando, ouvi uma cantoria vindo de uma sala próxima aos alojamentos. Kord tava sentado sobre um banco, batendo a sola da bota contra o piso. Genrir tinha uma garrafa e tentava acompanhar o sujeito, embora não conhecesse a letra. Vivian tava sentada ao lado do careca, com os pés apoiados sobre outro banco.
 
@@ -661,7 +661,7 @@ Quando Zekko entrou na sala, eu tava tentando convencer Kord a me deixar tocar o
 
 — Capitão, consegui organizar a troca lá na doca. Preciso que confirme o serviço no painel antes do próximo turno.
 
-O sujeito me mostrou a solicitação. Reconheci o número do setor que tínhamos discutido mais cedo e pressionei o campo de autorização. Buni acabava de perguntar se a gente podia dedicar uma parte do convés ao plantio.
+O sujeito me mostrou a solicitação. Reconheci o número do setor que tínhamos discutido mais cedo e pressionei o campo de autorização sem ler o resto. Buni acabava de perguntar se a gente podia dedicar uma parte do convés ao plantio.
 
 — Terra, Buni! Eu sei, porra!
 
