@@ -640,10 +640,10 @@ Olhei pro braço de metal.
 
 Tinha uma marca perto de um dos dedos que o Hardman havia tentado limpar uma porrada de vezes. Passei o polegar sobre ela.
 
-Continuei olhando pra estrela, até que uma voz conhecida me fez erguer a cabeça.
+Continuei olhando pra estrela até ouvir uma voz atrás de mim.
 
 “Faz muito tempo que não nos vemos, Jasmey.”
 
-Virei-me.
+Ergui a cabeça. Conhecia aquela voz. Virei-me.
 
 — Engenheira?
