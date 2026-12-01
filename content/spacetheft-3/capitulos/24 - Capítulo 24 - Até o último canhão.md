@@ -2,7 +2,7 @@ O piloto da Carvoeira perguntou se a gente tinha um modo de entrar em contato co
 
 Passamos algumas horas examinando os registros que o O’reilly havia encaminhado. O piloto calculou a região em que poderíamos encontrar a Fera caso ela ainda estivesse próxima da trajetória indicada pelo barbudo. Hardman pediu que mantivesse distância do local em que haviam avistado a Lebargan.
 
-— Se a Fera não estiver na posição indicada, teremos de verificar a rota antes de procurar mais adiante, Jasmey.
+— Se a Fera não estiver na posição indicada, teremos de verificar a rota antes de procurar mais adiante, Jasmey. Não adianta nada chegar lá e não conseguir voltar.
 
 Assenti.
 
@@ -64,7 +64,7 @@ Hardman entregou-lhe a confirmação do desembarque. O sujeito pediu que saísse
 
 O’reilly apareceu no fim da plataforma, com a relação dos trabalhadores aberta no comunicador. Corri até ele.
 
-— Porra, irmão, falei pra não sair daqui seguindo aqueles desgraçados!
+— Porra, irmão, mandei você se afastar daqueles desgraçados!
 
 — Não pensei que fossem encontrar a gente de tão longe. Tava tentando descobrir pra onde iam.
 
@@ -212,7 +212,7 @@ A Fera recebeu um golpe na região lateral. O painel piscou, e Rigel precisou co
 
 — Se a gente afastar aquelas naves, consegue fazer a dobra?
 
-— Não com os propulsores de correção neste estado, Jasmey. Não conseguimos estabilizar a trajetória da bolha. E teríamos de desligar o restante da proteção para sustentá-la.
+— Não com os propulsores de correção neste estado, Jasmey. As naves estão próximas demais. Não conseguimos estabilizar a trajetória da bolha e teríamos de desligar o restante da proteção para sustentá-la.
 
 Olhei pras indicações de tiro. Aquele era o tipo de coisa que eu não gostava de descobrir no meio de uma porra de batalha.
 
@@ -376,7 +376,7 @@ Ouvi o sujeito chamar alguém do outro lado. Depois a voz dele voltou.
 
 — Que o Divino Sacerdote te acompanhe, capitão.
 
-— E você, irmão.
+— Que acompanhe você também, irmão.
 
 Dotty chamou por outro canal. A mulher havia conseguido tirar os trabalhadores do recinto de Obscuro, mas a criatura continuava lá dentro. Um dos controles da abertura não funcionava mais.
 
