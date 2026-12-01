@@ -42,9 +42,7 @@ Seel ergueu a cabeça.
 
 — Galáxia, lamento. Não possuo registros dessa atividade.
 
-Ela assentiu e procurou uma cadeira.
-
-Ela puxou outra cadeira e sentou-se a uma pequena distância dele. Nox pegou um equipamento que tava junto à bancada.
+Ela assentiu, puxou outra cadeira e sentou-se a uma pequena distância dele. Nox pegou um equipamento que tava junto à bancada.
 
 — Vou precisar que me deixe acessar os registros internos. Não vou instalar nada sem te mostrar primeiro.
 
@@ -338,11 +336,11 @@ Kord olhou pra oficina enquanto caminhávamos.
 
 — Pela tua cara, o Nox deve ter encontrado alguma merda nos registros do Seel.
 
-— Substituíram os arquivos dele, Kord. O desgraçado nem tem como saber o que tinha antes. E não tenho uma porra de coisa da Amanda pra mostrar pro Nox.
+— Substituíram os arquivos dele, Kord. O desgraçado nem tem como saber o que tinha antes.
 
 O careca guardou o instrumento que carregava.
 
-Não tinha nada daquela mulher que pudesse entregar ao Nox. Nem um registro que mostrasse o que haviam feito com ela depois que o Seel a levara. Tinha vontade de voltar à Lebargan e perguntar pra Nastácia até que a filha da puta me respondesse.
+Não tinha nada da Amanda que pudesse entregar ao Nox. Nem um registro que mostrasse o que haviam feito com ela depois que o Seel a levara. Tinha vontade de voltar à Lebargan e perguntar pra Nastácia até que a filha da puta me respondesse.
 
 Kord olhou pra minha cara.
 
@@ -430,7 +428,7 @@ O caolho virou o rosto pro meu lado. Tinha passado tantas voltas ouvindo aquele 
 
 — A Amanda tava lá, Genrir. Tinha acabado de encontrar a porra da nave!
 
-— E o Flint tava do teu lado. Passei uma porrada de turnos ensinando aquele cara a trabalhar na torre. Quando apareceu a chance de ir contigo, o sujeito não queria nem trocar de roupa pra não perder a saída. Tu devia ter ouvido o barbudo.
+— E o Flint tava do teu lado. Passei uma porrada de turnos ensinando aquele cara a trabalhar na torre. O sujeito foi lá porque acreditava em ti. Tu devia ter ouvido o barbudo.
 
 — TU NÃO TAVA LÁ, PORRA!
 
@@ -440,7 +438,7 @@ Genrir bateu o copo na mesa.
 
 — Pois devia agradecer por não ter ido!
 
-O sujeito levantou-se. O’reilly puxou a cadeira para trás.
+Genrir levantou-se. Eu continuei falando.
 
 — Se tivesse ido, ia fazer merda lá dentro também.
 
@@ -470,7 +468,7 @@ O sujeito saiu.
 
 Tentei ir atrás dele. O’reilly me segurou com as duas mãos.
 
-— Olha pra tua camisa, irmão! Tu abriu o ferimento!
+— Olha pra tua camisa, irmão! Tu tá sangrando!
 
 — ME SOLTA, PORRA!
 
@@ -478,9 +476,7 @@ Tentei ir atrás dele. O’reilly me segurou com as duas mãos.
 
 O barbudo nunca tinha berrado comigo daquele jeito. Fiquei olhando pra cara dele. Kord pegou o instrumento e saiu atrás do Genrir.
 
-O’reilly apanhou meu tricórnio e conseguiu me levar de volta aos alojamentos. Hardman tava lá, conversando com Madame. O engenheiro levantou-se quando viu minha boca.
-
-Hardman largou o painel que mostrava a Madame.
+O’reilly apanhou meu tricórnio e conseguiu me levar de volta aos alojamentos. Hardman tava lá, conversando com Madame. Largou o painel que segurava e levantou-se quando viu minha boca.
 
 — Jasmey, o que aconteceu com a sua boca?
 
