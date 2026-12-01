@@ -68,7 +68,7 @@ Dock riu e vestiu a peça. Vek acompanhou-o com os olhos até que desaparecesse 
 
 Vek soltou uma risada. Entregou a roupa que carregava a Amanda.
 
-— Mandaram deixar no teu dormitório. Achei melhor trazer logo.
+— Mandaram deixar no seu dormitório. Achei melhor trazer logo.
 
 Era uma jaqueta nova, com as insígnias da Lebargan costuradas sobre o peito. Amanda passou a mão pela gola antes de dobrá-la novamente.
 
@@ -150,7 +150,7 @@ Um dos trabalhadores da mesa vizinha virou o rosto na direção dos dois. Vek es
 
 Amanda ergueu a cabeça e empurrou o prato para a frente.
 
-— Você tava com ele antes de levarem ele pra capitã? Porra, Vek, o Eric chegou a falar alguma coisa contigo?
+— Você tava com ele antes de levarem ele pra capitã? Porra, Vek, o Eric chegou a te dizer alguma coisa?
 
 Vek olhou para o próprio copo.
 
@@ -180,7 +180,7 @@ Amanda terminou a bebida e se levantou.
 
 Vek olhou para o filé que ela deixara.
 
-— Vou contigo.
+— Vou com você.
 
 Amanda pegou a jaqueta. Deixou quase metade do filé no prato.
 
@@ -478,7 +478,7 @@ Amanda apontou para o campo de identificação no terminal.
 
 Ele balançou a cabeça.
 
-— Solicita à capitã. Se liberar, aparecem no teu acesso.
+— Solicita à capitã. Se liberar, aparecem no seu acesso.
 
 Amanda agradeceu. Antes de se afastar, olhou para o painel que mostrava os avisos de manutenção da origem oeste. Reconheceu o nome de Kole. O registro associado a ele havia sido encerrado, mas alguém o atualizara recentemente.
 
