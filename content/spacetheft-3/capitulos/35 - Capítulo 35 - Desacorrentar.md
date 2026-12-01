@@ -200,7 +200,7 @@ Nastácia conseguiu afastar a lâmina, mas a ponta atingiu a parte de cima do br
 
 — Você aprendeu a lutar nesta nave.
 
-— Lembro bem, capitã. O Vek também.
+— Aprendi, capitã. Só não foi tudo com a senhora.
 
 Ela avançou. A espada bateu na minha duas vezes antes que conseguisse me afastar da proteção. Tentei devolver o golpe, e a mulher desviou com tanta facilidade que quase me fez cair pra frente.
 
@@ -568,9 +568,7 @@ O Hardman aproximou-se com a cadeira. Mostrei-lhe as peças.
 
 Ele examinou as chaves. Passou o dedo pelas letras que já havia lido a bordo da Prosépina e levantou os olhos.
 
-— Lembro, Jasmey.
-
-— Agora poderemos verificar o procedimento no núcleo de comando.
+— Lembro, Jasmey. Agora poderemos verificar o procedimento no núcleo de comando.
 
 Olhei pro posto do conselho.
 
