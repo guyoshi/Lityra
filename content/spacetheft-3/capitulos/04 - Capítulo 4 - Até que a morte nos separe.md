@@ -326,7 +326,7 @@ O capitão chutou o suporte.
 
 — Porra, cara. Tô passando pela mesma coisa.
 
-Ruby abriu um sorriso.
+Ruby abriu um sorriso. Tinha um canino de ouro que destoava bastante dos outros dentes.
 
 — Gosto de você, Badrock.
 
