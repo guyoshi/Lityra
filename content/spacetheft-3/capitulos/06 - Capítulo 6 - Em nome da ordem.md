@@ -84,7 +84,7 @@ Fomos preparar a Costurada. Hardman passou na oficina pra buscar a pistola, mas 
 
 — Ainda não tenho outra, Jasmey. E não haveria como atravessar uma barreira fechada com o aparelho. A primeira vez funcionou porque a passagem já estava liberada.
 
-Deixei também o paralisador na Costurada. Não queria entregar outra arma roubada aos Dales durante a revista. O equipamento não nos ajudaria a convencer ninguém dentro da Lebargan, e o engenheiro não pretendia entregá-lo àquela mulher. Pedi ao Kord que viesse conosco. O careca fez uma cara do caralho quando ouviu o pedido e foi procurar Vivian.
+Deixei também o paralisador na Costurada. Não queria entregar outra arma roubada aos Dales durante a revista. Quanto ao Astrolábio, o engenheiro não pretendia entregá-lo àquela mulher, e o aparelho não nos ajudaria a convencer ninguém dentro da Lebargan. Pedi ao Kord que viesse conosco. O careca fez uma cara do caralho quando ouviu o pedido e foi procurar Vivian.
 
 Genrir queria vir também. Precisava que o sujeito ficasse na Fera pra ajudar os pilotos a lidar com os canhões.
 
@@ -496,7 +496,7 @@ Hardman falou baixo.
 
 — Jasmey, precisamos sair.
 
-Dock avançou pela passagem atrás de nós. Vek continuava perto da porta. Um dos homens que acompanhavam Dock ergueu uma arma de contenção na direção de Seel.
+Dock avançou pela passagem atrás de nós. Vek continuava perto da porta. Um dos homens que acompanhavam Dock ergueu uma arma de contenção na direção de Seel. O outro pegou uma imobilizadora e apontou-a pro O’reilly.
 
 — Seel — chamou o Major. — Vem cá.
 
