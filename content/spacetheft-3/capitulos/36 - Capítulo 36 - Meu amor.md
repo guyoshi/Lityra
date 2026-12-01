@@ -34,11 +34,9 @@ O’reilly pediu a um dos trabalhadores que o acompanhasse até o cargueiro. Bun
 
 A Samara chamou-me do posto. Tinha conseguido falar com um dos pilotos que ainda estavam na região da doca da popa. O sujeito avisara que havia uma embarcação presa numa das plataformas.
 
-O Kord aproximou-se com o Cronógrafo.
+O Kord aproximou-se com o Cronógrafo e mostrou a identificação da Boêmia.
 
-— Samara, vê se é uma dessas aqui.
-
-O careca mostrou a identificação da Boêmia. A mulher pediu ao piloto que procurasse o registro da segunda plataforma.
+— Samara, vê se é essa aqui. A mulher pediu ao piloto que procurasse o registro da segunda plataforma.
 
 — Rigel! — chamou o careca.
 
@@ -246,9 +244,7 @@ Ouvi o Seel dizer aquilo do lugar onde tava sentado, junto à parede.
 
 O Hardman tirou os óculos e ficou com eles na mão. A Vivian pegou Silver no colo. A menina tinha apoiado a cabeça no peito da ruiva e conservava os dedos fechados sobre a própria roupa.
 
-O Kord se abaixou perto do androide.
-
-O androide levantou a cabeça quando sentiu a mão do careca se aproximar. Tinha os olhos molhados.
+O Kord se abaixou perto do androide. Seel levantou a cabeça. Tinha os olhos molhados.
 
 — Ela me procurava no salão enquanto cantava.
 
@@ -302,7 +298,7 @@ Quando consegui sair da enfermaria, já tinham trazido o corpo do Vek e o da Nas
 
 Perguntei à Sifra se tinha visto a Amanda. A mulher disse que a garota havia ido até o lugar onde deixaram o Vek. Tinha pedido que a deixassem sozinha durante o tempo em que pudesse permanecer ali.
 
-— Deixa ela ficar lá, querida. Se perguntar por mim, diz que tô na enfermaria.
+— Deixa ela ficar lá, querida. Se quiser falar comigo, pede que me chame.
 
 Na volta seguinte, Hardman conseguiu ir comigo até o núcleo de comando. Zekko e Samara nos acompanharam. Tive de andar devagar, pois a Sifra havia mandado que não fizesse força. O engenheiro havia comparado os registros antigos do Astrolábio com a estrutura que ainda existia no interior da Lebargan. Encontramos a entrada que a chave permitia liberar.
 
@@ -478,7 +474,7 @@ Olhei pro registro. Tinha a identificação do gerbe que haviam conseguido recup
 
 Olhei pra Hex.
 
-— A Luna deixou isso separado quando ainda tava na Andrômeda?
+— A Luna deixou isso separado antes de morrer?
 
 — Foi o que ela pediu, querido.
 
@@ -646,7 +642,7 @@ Kurt assentiu.
 
 — Se precisar de mim, me chama.
 
-Grall abriu um sorriso e abraçou-o. Hex veio até Kurt, passou-lhe a mão pelos cabelos e disse alguma coisa baixinho. O rapaz começou a rir e abraçou-a. Tessel apertou-lhe o ombro.
+Grall abriu um sorriso, mostrando os dentes de ouro, e abraçou-o. Hex veio até Kurt, passou-lhe a mão pelos cabelos e disse alguma coisa baixinho. O rapaz começou a rir e abraçou-a. Tessel apertou-lhe o ombro.
 
 Os três subiram a rampa.
 
