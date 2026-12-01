@@ -44,7 +44,11 @@ Dessa vez precisou fazer um esforço bem maior para alcançá-lo. O rapaz defend
 
 — Melhorou.
 
-Vek apareceu junto à entrada quando os dois devolviam as armas. Trazia uma peça de roupa dobrada sobre o antebraço e esperou que Dock se despedisse dos companheiros.
+O instrutor chamou Dock antes que o rapaz devolvesse a espada. Um dos aprendizes tinha terminado de configurar o bracelete no modo de exercício. Dock ajudou o sujeito a selecionar a gravação certa e apontou para o suporte das imobilizadoras.
+
+— Na hora de capturar alguém vivo, não adianta treinar só com espada — disse o rapaz.
+
+Amanda deixou que o instrutor continuasse a explicação. Vek apareceu junto à entrada quando os dois devolviam as armas. Trazia uma peça de roupa dobrada sobre o antebraço e esperou que Dock se despedisse dos companheiros.
 
 — O pessoal da origem leste tá te esperando, Dock. Pediram que ajude com o treinamento da equipe nova.
 
@@ -281,6 +285,8 @@ Amanda ficou perto da mesa.
 — Queria falar comigo?
 
 — A equipe que retornou da região de Vésper trouxe algumas informações. Ainda não são suficientes. Quero que esteja disponível para uma missão nas próximas voltas.
+
+O bracelete de Amanda recebeu uma autorização de serviço, mas a descrição da missão e a relação de equipamentos continuavam indisponíveis. Não era como as missões que costumava escolher no passado. A capitã a convocara pessoalmente, e ela não tinha acesso às informações necessárias para se preparar.
 
 — Sim, capitã.
 
