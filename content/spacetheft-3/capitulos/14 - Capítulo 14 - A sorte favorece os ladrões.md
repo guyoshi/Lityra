@@ -402,7 +402,7 @@ O androide guardou o painel. Galáxia abriu os braços, esperou que ele se aprox
 
 Deixei os dois conversando.
 
-Na volta seguinte, O’reilly recebeu a confirmação da Fera. Zekko já tinha combinado a rota com o piloto auxiliar. Ficaria responsável por mandar a Costurada ao ponto combinado no horário marcado. Se conseguíssemos falar com a subnave antes disso, poderíamos antecipar a retirada. O barbudo acrescentou a identificação da Viga à resposta que o mensageiro levaria de volta.
+Na volta seguinte, O’reilly recebeu a confirmação da Fera. Zekko já tinha combinado a rota com Lessa. Ficaria responsável por mandar a Costurada ao ponto combinado no horário marcado. Se conseguíssemos falar com a subnave antes disso, poderíamos antecipar a retirada. O barbudo acrescentou a identificação da Viga à resposta que o mensageiro levaria de volta.
 
 Tala apareceu antes de partirmos. Trouxe dois uniformes de trabalhadores e um recipiente com ferramentas. Hardman conferiu os documentos que Darel havia conseguido. O nome dele e o de O’reilly constavam na relação dos trabalhadores adicionais.
 

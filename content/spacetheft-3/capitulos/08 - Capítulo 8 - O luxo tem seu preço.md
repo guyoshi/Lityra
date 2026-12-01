@@ -78,7 +78,7 @@ O homem enviou o valor.
 
 — Não pretendemos utilizar os serviços de manutenção.
 
-Consegui autorização pra levar a Costurada. O’reilly cadastrou os passageiros, e Hardman pediu ao Zekko que mantivesse a comunicação com o posto enquanto estivéssemos em Neonópolis. O piloto auxiliar ficaria responsável pela movimentação da Fera. Madame queria descer com Buni e os pequenos. Tinha passado tempo demais em transportes e gostaria de arranjar um lugar onde os dois pudessem dormir sem ouvir o barulho das máquinas.
+Consegui autorização pra levar a Costurada. O’reilly cadastrou os passageiros, e Hardman pediu ao Zekko que mantivesse a comunicação com o posto enquanto estivéssemos em Neonópolis. Lessa e Barek ficariam responsáveis pela movimentação da Fera. Madame queria descer com Buni e os pequenos. Tinha passado tempo demais em transportes e gostaria de arranjar um lugar onde os dois pudessem dormir sem ouvir o barulho das máquinas.
 
 — E tem coisa que preciso comprar, querido — disse ela. — Não vou ficar lavando a mesma roupa dos dois toda volta.
 

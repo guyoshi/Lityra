@@ -64,7 +64,7 @@ Genrir largou o assento quando viu Vivian e Kord subirem. A ruiva tinha decidido
 
 — A gente sabe.
 
-Vivian deu um tapinha no ombro dele e apontou pro cinturão que ainda tava solto. O careca obedeceu. Assumi os controles e pedi autorização de saída. A Costurada desceu pela doca que ainda estava em funcionamento. Hardman confirmou pelo comunicador que a plataforma havia sido recolhida, e o piloto da Fera nos liberou pra atravessar a barreira.
+Vivian deu um tapinha no ombro dele e apontou pro cinturão que ainda tava solto. O careca obedeceu. Assumi os controles e pedi autorização de saída. A Costurada desceu pela doca que ainda estava em funcionamento. Hardman confirmou pelo comunicador que a plataforma havia sido recolhida, e Lessa nos liberou pra atravessar a barreira.
 
 Fazia algumas voltas que não pilotava uma nave daquele tamanho. A primeira mudança de direção foi suficiente pra fazer Genrir parar de reclamar do assento e segurar uma das alças acima da cabeça.
 

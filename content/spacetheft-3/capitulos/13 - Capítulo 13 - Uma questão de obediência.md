@@ -174,7 +174,11 @@ Amanda ainda se lembrava da risada de Eric.
 
 — O desgraçado gostava tanto dele — disse.
 
-Vek não respondeu. Amanda terminou a bebida e se levantou.
+Vek não respondeu. Passou o polegar pela borda do copo.
+
+— O Eric podia ter feito muito por essa nave — disse, enfim.
+
+Amanda terminou a bebida e se levantou.
 
 — Vamos falar com a capitã?
 
@@ -194,7 +198,19 @@ A mulher examinou o braço que Dock havia atingido.
 
 — Foi só no treino.
 
-Sira sorriu. Vek afastou-se para deixar que um grupo de trabalhadores atravessasse a passagem.
+Sira sorriu. Vek afastou-se para deixar que um grupo de trabalhadores atravessasse a passagem. Uma das mulheres empurrava uma plataforma de ferramentas. O bracelete tinha uma proteção adicional, diferente da que Amanda usava.
+
+— Elara — chamou Vek. — Conseguiram terminar o serviço?
+
+— A unidade tá funcionando. Só não me deixam entrar no depósito pra guardar as peças.
+
+Vlad vinha atrás dos trabalhadores. Vek pediu que acompanhasse a mulher até o depósito.
+
+— Tenho ordem de levar ela direto pro alojamento — respondeu Vlad.
+
+— Depois que guardar as ferramentas. Se perguntarem, fui eu que mandei.
+
+Vlad fez sinal para que Elara continuasse andando. Sira acompanhou os dois com os olhos.
 
 — O pessoal do alojamento tá perguntando por você — disse Sira. — Faz tempo que não passa lá.
 

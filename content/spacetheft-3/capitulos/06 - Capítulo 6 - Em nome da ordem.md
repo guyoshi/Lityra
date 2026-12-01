@@ -122,7 +122,7 @@ Sarek conferiu o fecho do cinturão.
 
 — A gente arranja, cara.
 
-— Só não me pede pra voltar a descarregar caixa no colo dos caras — disse Rovan. — Já fiz isso tempo suficiente.
+— Só não me pede pra trabalhar no depósito deles — disse Rovan. — Já carreguei caixa suficiente na vida.
 
 O’reilly pediu que os três mantivessem as pistolas nos cinturões. Seel verificou as correias do compartimento de carga. Tínhamos retirado os volumes da Arca durante os reparos e havia espaço pra acomodar os homens. O androide sentou-se junto a Rilen, que tentou puxar conversa com ele a respeito dos Dales.
 
@@ -626,7 +626,7 @@ O’reilly pressionava uma compressa contra o meu lado. Tentei afastar a mão de
 
 — Fica quieto, irmão.
 
-A comunicação voltou quando atravessamos a barreira. Genrir berrava pelo canal. Hardman pediu ao piloto da Fera que preparasse a plataforma de manutenção e mantivesse a nave em trajetória de afastamento. Não tínhamos condições de enfrentar os canhões da Lebargan.
+A comunicação voltou quando atravessamos a barreira. Genrir berrava pelo canal. Hardman pediu ao Barek que preparasse a plataforma de manutenção e mantivesse a nave em trajetória de afastamento. Não tínhamos condições de enfrentar os canhões da Lebargan.
 
 — Quantos tão aí? — perguntou Genrir.
 

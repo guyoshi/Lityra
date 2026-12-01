@@ -200,7 +200,7 @@ Consegui descer até a doca com a ajuda do Buni. O grandalhão insistiu em andar
 
 Ele continuou me seguindo.
 
-O piloto auxiliar estava conferindo os últimos volumes que seriam levados ao posto. Rilen aguardava com outros trabalhadores perto da plataforma. Uma mulher que cuidava dos alojamentos me entregou as chaves de dois compartimentos que utilizava. Disse que havia deixado algumas roupas limpas numa das bancadas.
+Lessa tava conferindo os últimos volumes que seriam levados ao posto. Rilen aguardava com outros trabalhadores perto da plataforma. Uma mulher que cuidava dos alojamentos me entregou as chaves de dois compartimentos que utilizava. Disse que havia deixado algumas roupas limpas numa das bancadas.
 
 — Não quero continuar viajando numa nave que vai entrar em guerra, capitão.
 
@@ -334,7 +334,7 @@ Se aquela coisa pudesse dar à Nastácia mais poder do que já tinha, queria enc
 
 Levamos a Fera pra longe das plataformas depois que o transporte dos nossos antigos companheiros partiu. Zekko e Hardman continuaram trabalhando nas máquinas. A iluminação dos corredores inferiores foi desligada, e os trabalhadores transferiram suas coisas pros alojamentos que ficariam em funcionamento. Pela primeira vez desde que havia tomado a Fera, conseguia atravessar alguns daqueles corredores sem encontrar ninguém.
 
-Tava descansando no comando quando O’reilly recebeu uma nova comunicação do posto. O intermediário dos passageiros havia respondido. Conferira a documentação de um transporte particular e encaminhara a solicitação de encontro pelo canal do posto. O piloto auxiliar confirmou que a embarcação poderia aguardar na área de tráfego da instalação. O’reilly autorizou que o posto transmitisse apenas a posição de espera externa da Fera, sem liberar a entrada.
+Tava descansando no comando quando O’reilly recebeu uma nova comunicação do posto. O intermediário dos passageiros havia respondido. Conferira a documentação de um transporte particular e encaminhara a solicitação de encontro pelo canal do posto. Lessa confirmou que a embarcação poderia aguardar na área de tráfego da instalação. O’reilly autorizou que o posto transmitisse apenas a posição de espera externa da Fera, sem liberar a entrada.
 
 — Conseguiu a identificação? — perguntei.
 
@@ -380,7 +380,7 @@ Genrir foi buscar as armas. Hardman me mandou ficar no comando. Acabei descendo 
 
 — Tô bem, porra.
 
-Kord nos encontrou perto da plataforma, trazendo a pistola. Seel veio atrás dele. O’reilly pediu que ninguém disparasse sem necessidade. O piloto da Fera autorizou a entrada da embarcação no setor externo da doca, e Zekko manteve fechada a passagem que dava acesso aos alojamentos.
+Kord nos encontrou perto da plataforma, trazendo a pistola. Seel veio atrás dele. O’reilly pediu que ninguém disparasse sem necessidade. Lessa autorizou a entrada da embarcação no setor externo da doca, e Zekko manteve fechada a passagem que dava acesso aos alojamentos.
 
 Buni apareceu do outro lado da porta interna. Vivian tava com ele. O grandalhão queria saber se precisava ajudar a movimentar alguma carga. Kord fez sinal pra que aguardasse.
 

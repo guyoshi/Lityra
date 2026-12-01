@@ -64,7 +64,7 @@ Fui até o comando. Um dos pilotos discutia com Hardman pelo comunicador. Havia 
 
 — E a gente vai sair quando? — perguntei.
 
-O piloto indicou a projeção do casco.
+Barek indicou a projeção do casco.
 
 — Precisamos esperar que termine o teste. O Zekko tá lá embaixo com o pessoal.
 
@@ -188,7 +188,7 @@ Grall olhou de um pro outro e pediu que permanecêssemos na oficina. O Seel deu 
 
 — Porra, Grall. Sai da minha frente — falei.
 
-— Badrock, se fosse por mim, a gente nem tinha vindo. Quero sair daqui inteiro.
+— Badrock, se fosse por mim, a gente nem tinha vindo. Não queria apontar essa merda pro Kord se encontrasse o careca por aqui. Quero sair daqui inteiro.
 
 — Então me diz onde tá aquela filha da puta.
 
@@ -322,9 +322,13 @@ Tessel levantou o painel. Acompanhou a direção do feixe, consultou a orientaç
 
 — Já chega — disse Hardman.
 
-— Mais um pouquinho — respondeu Tessel.
+— Só preciso conferir a direção — respondeu Tessel.
 
 — Ela ainda está se recuperando de um ferimento. Já tem a informação que veio buscar.
+
+Tessel olhou pra mão da ruiva, que começava a tremer, e fechou o registro.
+
+— Chega, capitã. Dá pra trabalhar com isso.
 
 Luna olhou pro companheiro. Ele assentiu.
 
@@ -353,6 +357,8 @@ Luna recuou até ficar perto de Tessel.
 O careca tentou se soltar. Vivian ergueu a mão e fez sinal pra que parasse. O sujeito viu a bolsa junto ao peito dela e ficou onde estava, respirando pela boca.
 
 Um aviso saiu do comunicador de Tessel. A voz de Nixara pediu que retornassem à doca. Os sistemas de alimentação estavam voltando ao serviço.
+
+— Luna, não vou deixar a equipe espalhada por essa nave. Traga todo mundo de volta. Agora.
 
 Luna virou o rosto na minha direção.
 
@@ -416,7 +422,7 @@ O’reilly entrou no canal.
 
 Subi pela escada mais próxima. Enquanto corria, pedi que o careca trouxesse o Cronógrafo. O sujeito respondeu que tava com a Vivian e que ia mandar o instrumento com Buni.
 
-Quando cheguei ao comando, O’reilly já tinha ampliado a imagem da Supernova. A embarcação se afastava depressa. O piloto calculava uma mudança de trajetória que permitiria acompanhá-la sem colocar em risco a plataforma inferior.
+Quando cheguei ao comando, O’reilly já tinha ampliado a imagem da Supernova. A embarcação se afastava depressa. Barek calculava uma mudança de trajetória. Lessa conferia a posição da plataforma inferior, que ainda não tinha sido recolhida.
 
 — Luna, sua filha da puta! — gritei pro painel de comunicação.
 
