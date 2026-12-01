@@ -330,7 +330,7 @@ Tessel viu que a mão da ruiva começava a tremer e encerrou a leitura.
 
 — Chega, capitã. Dá pra trabalhar com isso.
 
-Luna fez um sinal pra que ele parasse. Vivian afastou as mãos, e a luz desapareceu. A capitã empurrou o Olho na direção da ruiva.
+Luna voltou a atenção pra Vivian. A ruiva afastou as mãos, e a luz desapareceu. A capitã empurrou o Olho na direção da ruiva.
 
 — Pode guardar, querida.
 
