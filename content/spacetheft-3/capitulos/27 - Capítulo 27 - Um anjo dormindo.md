@@ -124,13 +124,9 @@ Hardman abriu a relação de imagens. Reconheci uma das estruturas que sustentav
 
 — E aquele bicho desgraçado?
 
-Hardman abriu outra imagem. Mostrou-me uma criatura que vinha se afastando dos destroços com as asas abertas.
+— Não sabemos, Jasmey. Dotty tentou abrir o recinto antes de sair. Não conseguimos ver o que aconteceu com aquela parte da Fera.
 
-— Porra! O Obscuro saiu?
-
-— Dotty viu também. Não sabemos onde está.
-
-Fiquei olhando pra imagem. Tinha certeza de que aquela criatura ia acabar matando alguém lá embaixo, se já não tivesse conseguido.
+Olhei mais uma vez pros destroços. A mulher tinha passado um tempão cuidando daquela criatura. Imaginei o que devia ter sido deixar o bicho lá dentro.
 
 Hardman abriu a relação dos trabalhadores. O nome de O’reilly tava junto aos que consideravam mortos.
 
