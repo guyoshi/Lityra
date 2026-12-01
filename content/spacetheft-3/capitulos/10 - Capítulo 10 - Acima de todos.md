@@ -18,19 +18,17 @@ Buni abriu um sorriso. Devolvi o chapéu à cabeça e pedi que os dois ficassem 
 
 Hardman apareceu à porta do quarto, perguntando se eu pretendia ir ao palácio vestido daquele jeito.
 
-— Que tem minha roupa?
+— Hardman, a gente vai conversar com o sujeito, não casar com ele.
 
-— Ainda está com a camisa que usou ontem.
+O engenheiro apontou para a minha camisa.
 
-— É a camisa limpa.
-
-— Era.
+— Pelo menos troque essa.
 
 Olhei pro Buni. Havia uma marca de saliva na região em que o pequeno tinha agarrado minha roupa. Madame me ofereceu um pano. Enquanto limpava a camisa, O’reilly informou que tínhamos autorização pra comparecer ao setor de atendimento, mas que precisaríamos apresentar a identificação da Fera e o motivo da visita.
 
-— E a gente vai dizer o quê, irmão?
+O barbudo tomou o painel da minha mão antes que eu tentasse preencher o motivo da visita.
 
-— Que estamos interessados em conhecer as condições de comércio do Império. Não deixa de ser verdade.
+— Vamos dizer que estamos interessados nas condições de comércio do Império, irmão. Deixa que eu fale da Estrela Silver quando chegar a hora.
 
 Hardman concordou. O Seel pediu pra vir conosco. Queria saber se conseguiria obter informações a respeito de suas operações anteriores, já que a administração de Luméria controlava boa parte dos registros da região.
 
@@ -64,11 +62,9 @@ O’reilly apresentou o registro da audiência a uma funcionária. Ela indicou u
 
 — A autorização de comércio será emitida após a avaliação da solicitação.
 
-— Gostaria de conversar com alguém a respeito de um produto que não encontramos nos catálogos — explicou o barbudo.
+O’reilly mostrou-lhe a confirmação da audiência.
 
-— O senhor possui a identificação do fabricante?
-
-— Infelizmente, não.
+— Antes de acertar a autorização, gostaria de conversar com alguém a respeito de um produto que não encontramos nos catálogos. Se soubesse o nome do fabricante, já teria ido atrás dele.
 
 A mulher examinou o nosso registro.
 
@@ -92,13 +88,17 @@ Quando Seel apresentou sua identificação, a funcionária pediu que aguardasse.
 
 — Não temos autorização para permitir sua entrada nos níveis superiores.
 
-— O registro indica que sou independente — respondeu ele.
+Seel indicou a identificação que recebera no terminal.
 
-— Sim, senhor. O acesso para androides é limitado a este nível, exceto quando convocados pela administração.
+— Fui registrado como passageiro independente.
 
-— Há outro setor onde possa solicitar informações sobre registros de operações?
+— O registro está correto, senhor. Mas a entrada de androides nos outros níveis depende de uma convocação da administração.
 
-Ela indicou uma das mesas do salão. Seel perguntou se poderia comparecer sem um responsável. A mulher confirmou. O androide virou-se pra nós.
+O androide recolheu a identificação. Olhou para as mesas do outro lado do salão.
+
+— Vim consultar alguns registros de operações. Posso solicitar o acesso aqui mesmo, em meu nome?
+
+A mulher indicou a mesa mais próxima e confirmou que poderia fazê-lo. Seel virou-se pra nós.
 
 — Vou aguardar aqui.
 
@@ -152,13 +152,15 @@ O Lorde soltou uma gargalhada. A voz saía de algum lugar atrás da máscara, ba
 
 O’reilly apresentou-se e apresentou Hardman antes que eu começasse a contar a história. O Lorde reconheceu o nome de Tzough. Disse que havia recebido pedidos de abastecimento daquela nave em outras ocasiões e que seu antigo capitão não era um homem com quem gostasse de negociar.
 
-— Tinha o mesmo problema — falei.
+— Tinha o mesmo problema. Por sorte, o desgraçado não vai precisar negociar mais nada.
 
-— E o senhor o resolveu?
+O Lorde parou junto à cadeira.
 
-— Resolvi.
+— Então foi o senhor mesmo quem o matou? Confesso que ouvi versões bastante diferentes.
 
-Ele puxou uma das cadeiras.
+— Foi, meu caro.
+
+Ele me ofereceu o assento mais próximo.
 
 — Excelente.
 
@@ -176,11 +178,9 @@ Peguei o recipiente e cheirei a bebida.
 
 — Se for de graça, bebo até essa merda.
 
-O Lorde riu.
+O Lorde riu. Afastou um dos recipientes para abrir espaço na mesa e quis saber o que acháramos de Neonópolis. Contei da chuva, dos veículos e do preço do pano que Madame havia utilizado pra lavar a roupa dos meninos.
 
-O Lorde riu novamente. Quis saber o que acháramos de Neonópolis. Contei da chuva, dos veículos e do preço do pano que Madame havia utilizado pra lavar a roupa dos meninos.
-
-— A manutenção de uma cidade requer recursos, capitão. Um visitante pode passar a vida inteira sem pensar na quantidade de trabalho necessária para manter acesa uma única rua.
+— Se a conta do hotel fosse o único preço que pagamos pela cidade, capitão, eu teria problemas bem menores. Consegue imaginar o custo de manter iluminada uma rua como as que visitou?
 
 — Pois apaga umas lâmpadas aí, cara.
 
@@ -190,11 +190,13 @@ Hardman tirou os óculos. O’reilly começou a falar a respeito da nossa solici
 
 O Lorde colocou as mãos sobre a mesa.
 
-— Meu Império possui uma grande variedade de projetos. O senhor pretende comprar equipamentos de navegação?
+O Lorde tocou a mesa, e uma relação de fabricantes surgiu diante do O’reilly.
 
-— Talvez. Depende do que encontrarmos.
+— Se vieram à procura de alguma unidade de navegação, temos excelentes equipamentos para adaptar embarcações antigas. A Fera, por exemplo, poderia beneficiar-se bastante de alguns deles.
 
-— Temos excelentes unidades de adaptação para embarcações antigas. Sua nave certamente poderia beneficiar-se de algumas delas.
+O barbudo aproximou o painel.
+
+— Dependendo do preço, é coisa que nos interessa também.
 
 O barbudo aproveitou pra perguntar quais equipamentos eram fornecidos às embarcações de maior porte que visitavam Vésper. O Lorde abriu um painel sobre a mesa. A imagem da Fera apareceu junto a algumas informações técnicas. Reconheci o registro que o posto de entrada tinha feito quando chegamos ao sistema.
 
@@ -204,25 +206,23 @@ Hardman perguntou que tipo de recursos possuíam. O Lorde mostrou uma relação 
 
 A conversa foi ficando interessante. Havia equipamentos que o Hardman queria desde a época em que vivíamos na Prosépina. O Lorde demonstrou interesse quando descobriu que o engenheiro havia trabalhado em Kaséia.
 
-— Kaséia — repetiu ele. — Belos laboratórios.
+— Kaséia! — O Lorde afastou a cadeira. — Lembro-me dos laboratórios. Belíssimos.
 
 Hardman deixou o painel sobre a mesa.
 
-— Conheceu o planeta?
+— Não imaginava que houvesse trabalhado lá, senhor.
 
-— Creio que sim.
+O sujeito prateado ficou olhando pro engenheiro. Virou-se pra janela.
 
-O Lorde ficou olhando pro engenheiro. Depois virou-se pra janela.
-
-— Ou talvez tenha adquirido essa lembrança. Não recordo em que circunstância a obtive.
+— Estive prestes a lhe contar uma lembrança. É curioso... talvez a tenha adquirido. Não recordo em que circunstância a obtive.
 
 Hardman não respondeu. O sujeito prateado voltou a tocar a mesa e fechou os registros dos fabricantes.
 
 — O senhor gostaria de adquirir alguma experiência, capitão? Temos algumas excelentes lembranças de comando. Um oficial da nossa frota comercializou as suas após deixar o serviço. Eram bastante apreciadas.
 
-— Já tenho as minhas, cara.
+— Porra, meu caro, acabei de arranjar uma nave. Se quiser vender alguma coisa que me ajude a pilotar aquela merda, aí podemos conversar.
 
-— São diferentes das que posso lhe oferecer.
+— São experiências muito diferentes das que o senhor já viveu.
 
 — Imagino. Prefiro fazer as merdas que vou lembrar.
 
@@ -236,21 +236,15 @@ Olhei pro O’reilly. O barbudo fez um pequeno gesto com a cabeça.
 
 A mão do Lorde permaneceu sobre a mesa.
 
-— Não conheço.
+— Não conheço essa identificação.
 
-— O pessoal dos transportes falou que tinha gente procurando por ela na região de Vésper.
+O’reilly deixou o copo na mesa.
 
-— Recebemos milhares de embarcações. Não posso acompanhar o que cada uma delas procura.
+— Soube por meio de gente dos transportes que houve consultas a respeito dela na região de Vésper. Talvez conheça a tripulação que estava procurando pelo projeto.
 
-— Nem precisa acompanhar todas. Tem uma em especial que me interessa.
+— Recebemos milhares de embarcações, senhor O’reilly.
 
-O’reilly se inclinou na cadeira.
-
-— O senhor conhece os Dales?
-
-— Conheço o nome.
-
-— E a Lebargan? — perguntei.
+— A Lebargan — falei. — Dos Dales. Essa porra é difícil de passar despercebida.
 
 O Lorde puxou o painel pra perto de si e apagou a imagem que ainda exibia a Fera.
 
@@ -258,13 +252,13 @@ O Lorde puxou o painel pra perto de si e apagou a imagem que ainda exibia a Fera
 
 — Depende. A Nastácia compra muita coisa aqui?
 
-— Não discutimos contratos de terceiros.
+— Imagine, capitão, que outro comandante viesse me perguntar quais equipamentos pretende instalar na Fera. O senhor gostaria que eu os enumerasse para ele?
 
-— Então tem contrato com ela.
+— Depende. Se esse outro comandante fosse a Nastácia, eu gostaria que me contasse que ela veio aqui.
 
 O sujeito inclinou a cabeça.
 
-— Temos relações comerciais com embarcações de vários sistemas. O sigilo faz parte dos serviços que oferecemos.
+— O sigilo faz parte dos serviços que oferecemos às embarcações com as quais mantemos relações comerciais.
 
 O’reilly aproximou-se da mesa.
 
@@ -274,11 +268,9 @@ O’reilly aproximou-se da mesa.
 
 Tinha perdido a vontade de beber. O sujeito continuava sentado da mesma maneira, com as mãos sobre a mesa. Não conseguia saber se tava olhando pra mim ou pro Hardman.
 
-— E se a gente quisesse comprar informação? — perguntei.
+Aproximei o copo da borda da mesa.
 
-— Dependeria da informação.
-
-— Sobre a Estrela Silver, porra.
+— Quanto custaria uma informação sobre a Estrela Silver? Duvido que exista alguma porra nessa cidade que não esteja à venda.
 
 O Lorde chamou alguém pelo painel. A porta se abriu, e um homem de uniforme escuro entrou na sala. Tinha uma faixa prateada sobre o peito e uma série de pequenos dispositivos presos ao cinturão.
 
@@ -304,13 +296,11 @@ Apertei sua mão. Tive a impressão de que o sujeito já tava pensando em outra 
 
 Oberon nos acompanhou até a porta. Pedi que me mostrasse o catálogo. O homem disse que poderia encaminhá-lo ao nosso contato comercial e perguntou se tínhamos mais alguma solicitação.
 
-— Tem como conhecer os projetos que não aparecem nessa porra de catálogo?
+— Se eu te pagasse pra conseguir a relação dos projetos que não aparecem nessa porra de catálogo, conseguia?
 
-— Não.
+Oberon parou diante da porta.
 
-— Nem pagando?
-
-— Não.
+— O senhor receberá exatamente o catálogo que meu Lorde solicitou.
 
 O’reilly agradeceu. Recuperamos os comunicadores antes de entrar no elevador. Oberon entrou conosco e ficou examinando um aviso no painel que trazia preso ao braço. Quando chegamos ao salão inferior, encontrou dois guardas aguardando perto da saída.
 
@@ -334,9 +324,11 @@ Oberon atravessou o salão. A mulher mostrou-lhe um registro.
 
 Oberon examinou o registro.
 
-— Foi notificado.
+Oberon indicou a data da notificação no painel.
 
-— Eu trabalho nas plataformas! Como vou trabalhar sem a perna?
+— O senhor recebeu este aviso antes do vencimento.
+
+— Recebi, senhor. Mostrei até pro encarregado das plataformas! Ele disse que ia conseguir outro turno pra mim. Como vou trabalhar sem a perna?
 
 Aproximei-me. O sujeito tinha algumas peças aparentes no rosto, e a proteção de metal subia até a lateral da cabeça.
 
@@ -350,15 +342,17 @@ Um dos guardas pediu ao homem que permanecesse sentado. A mulher abriu o recipie
 
 Seel foi até eles.
 
-— O componente é necessário para sua locomoção.
+— O componente é necessário para sua locomoção — disse Seel. — Se o recolherem, diminuirão a capacidade de trabalho do devedor.
 
 Oberon ergueu a cabeça.
 
-— O componente pertence à administração até o término do pagamento.
+— A administração é proprietária da unidade até o término do pagamento.
 
-— É possível estabelecer outra forma de garantia.
+— Sugiro que estabeleçam outra forma de garantia. Ele parece disposto a trabalhar para cumprir o contrato.
 
-— Não solicitei sua opinião.
+Oberon voltou o painel para a mulher das ferramentas.
+
+— Prossiga.
 
 O’reilly se aproximou e perguntou quanto faltava pagar. A mulher consultou o painel. Era uma quantia que poderíamos conseguir, embora fizesse uma diferença do caralho nas nossas reservas.
 
@@ -366,9 +360,13 @@ O’reilly se aproximou e perguntou quanto faltava pagar. A mulher consultou o p
 
 Oberon indicou a mesa de atendimento.
 
-— Desde que seja registrado antes do recolhimento.
+— Desde que o pagamento seja registrado antes do recolhimento.
 
-O’reilly foi até lá. O homem no chão começou a pedir que esperassem. A mulher tornou a examinar o registro.
+O’reilly foi até lá. O homem no chão esticou o braço na direção do barbudo.
+
+— Ele vai pagar, senhora! Deixa só o homem terminar!
+
+A mulher tornou a examinar o registro e olhou para Oberon.
 
 — A ordem de recolhimento já está em execução, senhor.
 
@@ -400,9 +398,9 @@ O sujeito fez sinal aos guardas. A mulher colocou a peça no recipiente e saiu c
 
 Tive vontade de arrancar o chapéu e enfiar na porra da boca daquele desgraçado. Hardman aproximou-se do homem no chão, que continuava segurando a extremidade da perna. Seel perguntou se sentia dor.
 
-— Não. Não é isso.
+— Não dói, senhor. Só... Eu tenho que voltar pras plataformas na próxima volta.
 
-O homem tinha os olhos cheios de lágrimas. O’reilly mostrou-lhe o registro da quitação e pediu que guardasse uma cópia.
+O homem tinha os olhos cheios de lágrimas. Tentou apoiar a mão no braço de Seel e olhou para o espaço onde antes estava a peça. O’reilly mostrou-lhe o registro da quitação e pediu que guardasse uma cópia.
 
 — Vai precisar disso pra recuperar a peça, irmão.
 
@@ -418,15 +416,15 @@ Ficamos com o homem até que conseguisse indicar o endereço para onde precisava
 
 Saímos do palácio. Hardman carregava o estojo junto ao corpo. O Seel ficou perto da escada, olhando o veículo que levava aquele sujeito embora.
 
-— E se eu tivesse comprado esse braço aqui e não tivesse dinheiro pra pagar? — perguntei ao Hardman.
+Flexionei os dedos da mão de metal enquanto esperava que o veículo se afastasse.
 
-— Ele não pertence ao Império, Jasmey.
+— Imagina se tu tivesse que vir toda volta cobrar pela porra desse braço, Hardman.
 
-— Sei disso, porra.
+— Eu o fiz para você, Jasmey. Não para revendê-lo.
 
-O engenheiro ajeitou os óculos.
+— Eu sei, cara. Tava pensando no sujeito lá dentro.
 
-— E não pretendo permitir que pertença.
+Hardman ajeitou os óculos e ficou olhando a rua comigo.
 
 O’reilly recebeu uma mensagem do Kord. A Vinyl tinha conseguido falar com Galáxia. A mulher não desejava retornar ao hotel naquela volta, mas pedira que entrássemos em contato com uma amiga que conhecia os registros das oficinas de Noxara. Ela se chamava Stellar.
 
@@ -440,13 +438,13 @@ O androide leu o texto novamente. O’reilly encaminhou-lhe o contato e informou
 
 Quando chegamos ao hotel, Genrir tava sentado no refeitório com uma tigela de comida. O sujeito perguntou se o Lorde tinha nos oferecido algum serviço de graça.
 
-— Uma bebida.
+— Uma bebida. E dessa vez não fui eu quem pagou.
 
-— E tu trouxe alguma coisa?
+Genrir olhou pras minhas mãos vazias.
 
-— Não.
+— Podia ter trazido a garrafa, desgraçado.
 
-O caolho voltou a comer. Buni veio atrás de Madame, carregando Ziggy, que insistia em tocar nas luzes da parede. Lumo tava no colo da mãe, observando o movimento do irmão. Quando Kord começou a cantarolar, o pequeno virou a cabeça na direção dele. Quando Buni se aproximou de mim, Ziggy estendeu a mão pro tricórnio.
+Voltou a comer. Buni veio atrás de Madame, carregando Ziggy, que insistia em tocar nas luzes da parede. Lumo tava no colo da mãe, observando o movimento do irmão. Quando Kord começou a cantarolar, o pequeno virou a cabeça na direção dele. Quando Buni se aproximou de mim, Ziggy estendeu a mão pro tricórnio.
 
 Tirei-o da cabeça e coloquei-o sobre a mesa, longe do alcance dele.
 
@@ -466,9 +464,11 @@ Seel levantou a cabeça.
 
 — Gostaria de visitar Noxara.
 
-— Por causa da Galáxia? — perguntou Genrir.
+Genrir parou com a colher perto da boca.
 
-— Gostaria de verificar as informações que recebi.
+— A mulher que saiu chorando daquele salão mora lá, né?
+
+— Sim. Ela forneceu um contato que talvez possa me ajudar.
 
 Kord começou a mexer no comunicador. Vivian tocou no ombro dele e apontou pra Seel. O careca mostrou ao androide a mensagem que acabara de receber.
 
@@ -484,7 +484,7 @@ Aproximei-me.
 
 O careca assentiu.
 
-Madame ajudou o barbudo a identificar o terminal no mapa da cidade. O lugar ficava longe da região comercial em que estávamos hospedados. Combinamos que iríamos até lá quando a mulher confirmasse sua chegada. Hardman queria conversar com ela antes de tomar qualquer decisão sobre a viagem.
+Madame ajudou o barbudo a identificar o terminal no mapa da cidade. O lugar ficava longe da região comercial em que estávamos hospedados. Combinamos que iríamos até lá quando a mulher confirmasse sua chegada. Hardman queria conversar com ela antes de decidir sobre a viagem. Vivian preferiu ficar com Madame e os pequenos. Genrir foi buscar comida, e Kord veio comigo, Hardman, O’reilly e Seel.
 
 A Stellar apareceu junto a uma das plataformas quando os passageiros do último transporte que chegara de Noxara começaram a atravessar o terminal. Tinha os cabelos escuros cortados perto do pescoço e usava um casaco que já tinha sido remendado mais de uma vez. Reconheceu o Seel antes que Kord conseguisse apresentar-se.
 
@@ -492,11 +492,77 @@ A Stellar apareceu junto a uma das plataformas quando os passageiros do último 
 
 Seel virou-se pra ela.
 
-— Possui registros das minhas operações anteriores?
+Seel mostrou-lhe a identificação do terminal.
 
-— Não aqui.
+— Galáxia informou que poderia me ajudar a recuperar alguns registros.
 
-A mulher olhou pras câmeras que ficavam junto à cobertura da plataforma. Pediu que nos afastássemos da região de embarque. Seguimos até uma passagem onde algumas pessoas aguardavam os veículos da cidade.
+— Talvez. Mas não aqui.
+
+A mulher olhou pras câmeras junto à cobertura da plataforma. Dois sujeitos com a mesma identificação que eu havia visto no salão de compra de lembranças passaram pela entrada. Stellar puxou Seel pelo braço e soltou-o imediatamente.
+
+— Vêm comigo. Não quero conversar aqui.
+
+— Conhece aqueles caras? — perguntei.
+
+— Vendem lembranças em Luméria. Querem descobrir quem fornece algumas das minhas.
+
+Acompanhamos a mulher até uma estação de aluguel. Havia uma fileira de motos voadoras. Stellar passou o comunicador no leitor de uma delas.
+
+Stellar montou na primeira moto e olhou para o restante de nós.
+
+— Vou levar o Seel. Preciso de mais dois pilotos.
+
+Kord ergueu a mão. Fui direto pra moto seguinte. O’reilly pagou o aluguel de mais duas motos e pediu que não passássemos do tempo contratado. Seel sentou-se atrás de Stellar, o barbudo foi com Kord e Hardman subiu na minha.
+
+Hardman examinou os controles por cima do meu ombro.
+
+— Já pilotou uma dessas?
+
+— Não, mas tô gostando da cara dela.
+
+O engenheiro agarrou minha jaqueta.
+
+Stellar saiu da plataforma, e a moto subiu até o corredor indicado pelas luzes. Fui atrás dela. As unidades junto às minhas pernas inclinaram-se quando movi o controle. Gostei daquela merda imediatamente.
+
+Kord chamou pelo comunicador.
+
+— Aqueles dois pegaram uma moto também.
+
+Olhei por cima do ombro. A moto dos sujeitos vinha pela mesma faixa. O da frente apontou pra Stellar.
+
+— A gente não vai voltar pro hotel com eles atrás de nós — disse O’reilly.
+
+Stellar fez sinal pra que a seguíssemos por uma saída lateral. Atravessamos um corredor que descia entre duas construções. A chuva deixava umas cores do caralho nas luzes da moto. Hardman pediu que eu prestasse atenção nos veículos e não na chuva.
+
+— Tô prestando!
+
+Uma moto de entrega entrou na nossa frente. Desviei, e o engenheiro apertou minha barriga.
+
+— Caralho, Hardman, tô respirando aqui!
+
+Kord riu pelo comunicador. A moto que nos seguia entrou no corredor atrás dele. Stellar indicou uma faixa de acesso aos jardins de uma das torres. O sujeito que pilotava a outra moto tentou alcançá-la pela lateral. Seel virou a cabeça.
+
+— Ele está se aproximando pela esquerda.
+
+Stellar reduziu a velocidade pra passar por trás de um transporte coletivo. O sujeito passou adiante e teve de seguir pelo corredor principal. Kord tomou a saída atrás dela. Fiz o mesmo antes que a indicação luminosa mudasse.
+
+A moto dos desgraçados desapareceu entre os veículos. Stellar nos levou até outra estação, do lado de uma galeria comercial cheia de gente. Devolvemos as motos e seguimos a mulher por uma passagem de pedestres.
+
+— Podem procurar o registro do aluguel se quiserem — disse ela. — Só não vão descobrir o nome do meu fornecedor.
+
+Hardman tirou os óculos pra limpar as gotas das lentes.
+
+— Jasmey, da próxima vez eu vou com o Kord.
+
+— O careca mal sabe andar naquela porra.
+
+— E mesmo assim, conseguiu chegar aqui sem quase bater em um veículo de entregas.
+
+O’reilly conferiu o valor cobrado. Tínhamos gastado mais do que custaria um veículo normal.
+
+— Nem começa, irmão.
+
+Stellar nos conduziu até uma passagem aberta junto à galeria, de onde conseguia ver quem se aproximava.
 
 — A Vinyl disse que tão procurando um projeto do Império — disse ela.
 
@@ -514,11 +580,11 @@ Ela ficou olhando pra nossa cara. Quando viu que não pretendíamos explicar mai
 
 Hardman se aproximou.
 
-— Onde está esse amigo?
+— Se esse seu amigo estiver em Noxara, gostaríamos de conversar com ele pessoalmente — disse Hardman.
 
-— Noxara. Não vou trazer ele pra cá.
+— Tá lá, sim. E não vou trazer ele pra cá.
 
-— Então a gente vai até lá — falei.
+— Então a gente vai até lá, porra.
 
 Stellar guardou o comunicador.
 
