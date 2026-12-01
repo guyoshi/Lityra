@@ -270,7 +270,7 @@ Fiquei olhando pra parte da prótese que aparecia junto à manga.
 
 — A gente vai tirar o pessoal de lá, Hardman.
 
-— E, se não for possível entrar, vamos procurar outra maneira.
+— Então vamos nos concentrar nisso. Precisamos encontrar uma entrada e conservar a nave em condições de nos levar de volta.
 
 Olhei pro sujeito. Tava com a mão estendida pra receber o painel que eu havia deixado do outro lado do banco.
 
@@ -350,7 +350,7 @@ O piloto recebeu uma solicitação pra interromper o deslocamento.
 
 — Afastem a embarcação dos acessos de aproximação e aguardem instruções.
 
-Stellar veio até a cabine. Perguntou se conseguíamos mudar a trajetória pra voltar na direção de Noxara.
+Stellar veio até a cabine. Pediu que o piloto verificasse se ainda tínhamos passagem pelo lado de Noxara, caso precisássemos nos afastar da barreira.
 
 Rigel mostrou a posição de outra nave que vinha pelo lado oposto.
 
@@ -358,13 +358,13 @@ Rigel mostrou a posição de outra nave que vinha pelo lado oposto.
 
 Olhei pelo vidro. Consegui distinguir uma das subnaves. Tinha duas torres que se erguiam acima do casco e a proteção negra que eu conhecia bastante bem. As naves dos Dales não costumavam sair pra conversar com transportadores carregando aquela porrada de armas.
 
-— Dá pra gente passar longe delas? — perguntei ao piloto.
+— Dá pra chegar na doca sem passar por elas? — perguntei ao piloto.
 
 O sujeito mostrou as leituras.
 
 — Tão acompanhando tudo que eu faço.
 
-Rigel pediu que mantivesse a velocidade enquanto procurava uma direção que permitisse afastar a Boêmia. Kord voltou a chamar os Dales.
+Rigel pediu que mantivesse a velocidade enquanto verificava se ainda havia alguma passagem até a barreira. Kord voltou a chamar os Dales.
 
 — A gente veio buscar uns passageiros. Não tem um canhão nessa nave!
 
@@ -376,13 +376,11 @@ O piloto olhou pra mim.
 
 — Que que eu faço?
 
-Pensei no que tinha acontecido quando mandei o Rigel continuar atirando na Fera. Tinha ouvido a mesma pergunta de outros homens naquela volta.
-
-— Não desliga ainda. Hardman, a gente tem alguma chance de sair daqui?
+— Continua com os propulsores ligados. Hardman, ainda dá pra chegar naquela doca?
 
 O engenheiro comparava as posições que Rigel havia encaminhado ao painel.
 
-— Precisaríamos passar por uma das embarcações. A Boêmia não tem velocidade suficiente para se afastar delas depois disso.
+— Não enquanto essas embarcações estiverem entre nós e a barreira. E não temos como atravessar o campo de tiro delas com a proteção da Boêmia.
 
 A voz voltou ao canal.
 
@@ -416,7 +414,7 @@ Ele agarrou meu braço.
 
 — Não deixa eles machucar a Madame.
 
-— Vou tentar falar com os caras.
+— A gente veio buscar tua família, Buni.
 
 Apertei a mão dele e voltei pra frente.
 
@@ -436,21 +434,17 @@ Olhei pra nave que vinha se aproximando. Do outro lado do vidro tinha um monte d
 
 Pedi que Kord abrisse a comunicação.
 
-— Sou o Badrock. Pode levar meu nome pra Nastácia. A gente não veio atirar em ninguém.
+— Sou o Badrock. Pode levar meu nome pra Nastácia. Quero que solte os prisioneiros que trouxe de Noxara e o androide.
 
 Uma voz diferente respondeu.
 
-— A capitã já conhece sua posição.
+— A capitã já conhece sua posição. Recebemos instruções para deter os ocupantes.
 
-— Então quero falar com ela.
+— Pois diz à mulher que não vai levar mais ninguém daqui.
 
-— Recebemos instruções para deter os ocupantes.
+— Preparem o acesso para abordagem.
 
-— Eu vou falar com a mulher. Deixa esse pessoal ir embora.
-
-— Permaneçam na embarcação.
-
-Fechou o canal.
+Fechei o canal.
 
 Tive vontade de arrancar o comunicador do painel. O Kord percebeu e colocou a mão sobre ele.
 
@@ -460,19 +454,13 @@ A nave que tava perto do vidro começou a se afastar um pouco. Rigel abriu a ima
 
 — Vão entrar aqui — disse o piloto.
 
-Hardman voltou até a cabine com a ajuda de Zekko.
+Hardman voltou até a cabine com a ajuda de Zekko. Examinou o aviso que o piloto havia recebido e perguntou se havia alguma proteção que pudéssemos utilizar no compartimento dos passageiros.
 
-— Existe alguma embarcação auxiliar a bordo? — perguntou Hardman.
+— Tem umas placas de carga lá atrás — respondeu o piloto. — E os trajes de emergência.
 
-O piloto balançou a cabeça.
+O engenheiro olhou pra entrada do compartimento.
 
-— Só tem os trajes de emergência.
-
-Hardman olhou pra mim.
-
-— Não sei se vão levar a gente pra dentro da Lebargan — falei.
-
-— E, caso levem, não creio que nos deixarão procurar os prisioneiros.
+— Zekko, veja o que podemos aproveitar. Precisaremos manter a cabine protegida se tentarem embarcar.
 
 Kord voltou a examinar o painel. Pedi que tentasse abrir a frequência dos postos de Noxara mais uma vez.
 
@@ -494,47 +482,51 @@ A mulher abriu uma das caixas. Tinha duas armas que os moradores haviam separado
 
 Hardman veio atrás de mim, apoiando-se em Zekko.
 
-— Jasmey, eles podem destruir a nave sem precisar entrar nela. Se houver confronto, não temos como proteger os passageiros.
+— Jasmey, se resolverem disparar contra a Boêmia, não teremos condições de resistir.
+
+— Eu sei, cara.
 
 Olhei pras duas armas que a Galáxia havia tirado da caixa. Uma das pessoas que tinham vindo de Noxara ainda tava tentando apertar a correia do assento. Tinha deixado um companheiro lá cuidando do filho enquanto participava da porra daquela viagem.
 
-— Pede pro pessoal guardar as armas por enquanto, Galáxia.
+— Não temos como enfrentar aquelas naves — falei. — E os caras tão vindo pra prender todo mundo.
 
-A mulher me encarou.
+Galáxia verificou a arma que segurava.
 
-— Vai se entregar de novo?
+— Pois vão ter trabalho pra me prender. O Seel ainda tá lá.
 
-— Vou tentar conseguir que deixem vocês saírem.
+Stellar abriu o compartimento onde havia guardado o próprio equipamento.
 
-— O Seel tá lá, Jasmey. Não vou deixar que te prendam e voltar pra casa.
+— Se a gente quisesse continuar esperando a Nastácia decidir o que fazer com nossas vidas, tinha ficado em Noxara, querido.
 
-— E eu não vou deixar que morra todo mundo aqui antes da gente encontrar ele.
-
-Ela ficou segurando a arma durante um tempo. Depois colocou-a na caixa. Pedi ao pessoal que permanecesse junto aos bancos. Vivian veio com Buni pra perto da parede. O grandalhão olhou pras armas e começou a chorar de novo.
+O homem que recebera a outra arma se levantou. Pedi que ajudasse Zekko a liberar a passagem, e o restante do pessoal começou a recolher as coisas que ainda estavam espalhadas pelo compartimento. Hardman pediu ao piloto que conservasse a nave em condições de se mover. Quando conseguiu chegar ao banco, abriu a bolsa e separou o painel. Vivian veio com Buni pra perto da parede. O grandalhão olhou pras armas e começou a chorar de novo.
 
 Sentei junto a ele.
 
-— Escuta, cara. Se esses sujeitos entrarem aqui, tu fica perto da Vivian. Não tenta pegar ninguém antes de eu falar com eles.
+— Escuta, cara. Se esses sujeitos entrarem aqui, tu fica perto da Vivian. Preciso dos dois quando chegarmos lá dentro.
 
-— E se me levarem?
+— Eu não vou embora sem os meus filhos, Jasmey.
 
-— Vou contigo.
+— Nem eu, grandalhão.
 
-Ele limpou o rosto com a manga. Vivian segurou-lhe a mão.
+Ele limpou o rosto com a manga. Vivian segurou-lhe a mão e fez um sinal pra mim. Respondi do mesmo jeito que havia respondido tantas vezes quando saíamos de uma nave juntos.
 
 Do outro lado do compartimento, Zekko tentou fechar uma das caixas de ferramentas que ainda tava aberta. Nox pegou o próprio painel e retirou a unidade onde havia guardado os registros.
 
-— Hardman, se eles concordarem, quero que leve o pessoal de volta.
+Fui até o Hardman. O sujeito tinha voltado a examinar os registros da doca.
 
-O sujeito me olhou por cima dos óculos.
+— Ainda tá procurando uma entrada, engenheiro?
 
-— E você?
+— Pretendo encontrar uma.
 
-— Vou conversar com a Nastácia.
+Apoiei a mão no banco dele. Olhei pro compartimento. Galáxia tava ajudando Stellar, Zekko distribuía o material e o Buni tinha se levantado pra carregar uma das caixas da Vivian. Tinha viajado com quase todos aqueles desgraçados na Prosépina. Naquela época, se alguém me perguntasse por que permanecia naquela nave, provavelmente falaria do gerbe.
 
-— Já tentou conversar com ela. Tem certeza de que é isso que pretende fazer?
+O Hardman levantou a cabeça.
 
-Não respondi. O filho da puta sabia tão bem quanto eu que a mulher não tinha por que me deixar sair outra vez. Queria ter uma merda de resposta melhor pra dar pra ele.
+— Preciso que o Kord continue acompanhando as embarcações.
+
+— Deixa comigo, cara.
+
+Dei uma apertadinha no ombro dele antes de me afastar.
 
 Kord apareceu na entrada da cabine.
 
