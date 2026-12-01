@@ -28,15 +28,17 @@ Aproximei o painel. Tinha uma porrada de números, quase todos precedidos por um
 
 — O cara tá cobrando até pelo ar, O’reilly?
 
-— Pelos recipientes de gás que a gente pegou emprestados. Podemos devolver os vazios na próxima vez que passarmos por lá. O resto é o combustível das subnaves, a comida e as peças que o Hardman encomendou.
+O barbudo puxou a relação pra perto e apontou a primeira linha.
+
+— Isso aqui a gente recebe de volta quando entregar os recipientes de gás. Já o combustível, a comida e as peças do Hardman... — Passou o dedo pelos outros valores. — Não tem jeito, irmão.
 
 — Ele não tava usando peças das máquinas do Tzough?
 
 — Tá usando tudo que consegue. Passei parte da volta procurando alguém que quisesse comprar aquelas duas unidades de refrigeração que tiramos do depósito. O Zekko veio me buscar antes que eu terminasse de falar com o comprador. Precisamos de uma delas.
 
-— Vende a outra.
+— Pelo menos dá pra vender a outra.
 
-— Já vendi. É com esse dinheiro que vamos pagar o pessoal do porto.
+— Já vendi, graças ao Divino Sacerdote. Se aquele comprador voltar atrás, vou ter que tirar o dinheiro de outro lugar.
 
 Abri a relação dos créditos. Ainda havia uma dívida com o Mestre Estelar e uma fortuna em gerbe que uma certa filha da puta de uniforme preto havia decidido apreender. De tudo que roubáramos na Aurora, eu tinha conseguido conservar a porra do chapéu. E aquele nem era o mesmo chapéu.
 
@@ -46,9 +48,11 @@ O’reilly puxou o painel pra si.
 
 — Tem mais quatro pessoas querendo sair no próximo porto. Já conversei com dois pilotos que podem assumir os turnos deles.
 
-— Quatro?
+Deixei o dedo sobre a relação de créditos.
 
-— Uma mulher conseguiu falar com a família. Os outros querem procurar trabalho por conta própria. Um deles me perguntou se podia levar as ferramentas que usa nas máquinas.
+— Mais quatro, irmão?
+
+— Uma mulher finalmente conseguiu falar com a família. Tava tão feliz que veio me mostrar a mensagem. Os outros querem procurar trabalho por conta própria. Um deles pediu pra levar as ferramentas que usa nas máquinas.
 
 — Se forem dele, pode levar até as malditas botas.
 
@@ -116,9 +120,11 @@ Kord começou a gargalhar. O caolho levantou-se, pegou a comida e foi terminar a
 
 O barbudo fechou os registros. Aproveitei que ele tava ali pra perguntar se havia recebido alguma notícia de Doldon. A última mensagem que o O’reilly enviara a respeito da Madame ainda aguardava uma resposta útil. Tínhamos recebido a confirmação de que o pedido fora encaminhado, mas ninguém sabia onde a mulher estava.
 
-— E a Lebargan?
+— Se a gente pelo menos encontrasse a Lebargan, irmão...
 
-— O Hardman disse que o Seel encontrou uns registros. Vai conversar com os dois. Talvez já tenham alguma coisa.
+O’reilly empurrou meu painel de volta.
+
+— O Hardman passou aqui mais cedo. Parece que o Seel encontrou uns registros. Vai lá ver os dois. Eu termino essas contas.
 
 Encontrei Hardman numa sala que havia sido utilizada pra manutenção de armas. Mandara retirar quase tudo que tinha lá dentro e transformara a porra do lugar numa oficina. Um dos equipamentos que ocupava a bancada era a minha antiga proteção de ombro, cortada pelo Tzough. O engenheiro havia substituído as conexões danificadas da prótese nas primeiras voltas de viagem. Eu conseguia mexer o braço outra vez, embora ainda sentisse dor quando fazia muita força.
 
@@ -140,11 +146,11 @@ Passei a peça pra mão esquerda. O engenheiro voltou a trabalhar na perna do Se
 
 — Encontrei registros de dezenove deslocamentos — informou Seel. — Alguns correspondem ao período em que permaneci na Lebargan. Outros estão associados às minhas missões.
 
-— E por que diabos não me chamaram?
+Virei a cabeça pro painel junto à parede.
 
-Hardman apontou pro painel que tava encostado junto à parede.
+— Dezenove, Seel? E nenhum filho da puta me chamou?
 
-— Porque ainda não consegui descobrir onde ela está. O Seel lembra de alguns procedimentos que usava para retornar à Lebargan, mas todos dependiam de informações que recebia de lá.
+— Quando eu tiver alguma coisa que sirva para encontrá-la, você será o primeiro a saber — disse Hardman, tentando encaixar a peça. — O Seel lembra de alguns procedimentos de retorno, mas todos dependiam das informações que recebia da Lebargan.
 
 — Se a gente for a algum desses lugares, pode encontrar alguém que viu a nave passar.
 
@@ -172,13 +178,13 @@ Tinha sido muito mais divertido assistir àquele sujeito dar porrada nos homens 
 
 Seel indicou uma segunda bancada. Havia ali um conjunto de peças desmontadas, duas unidades de energia e uma proteção que parecia ter pertencido a uma das armas do convés.
 
-— Também estamos examinando a possibilidade de ampliar minha capacidade de combate a distância.
+— Pretendo adquirir uma capacidade maior de combate a distância — informou Seel.
 
-— Pra quê? Tu já consegue jogar um homem de um lado da nave pro outro.
+— Porra, Seel, já vi tu jogar um sujeito quase até o outro lado da nave.
 
-— O homem precisa estar próximo de mim para que eu possa fazer isso.
+— E precisei me aproximar dele antes de jogá-lo.
 
-— Excelente observação.
+Hardman soltou uma risada. O desgraçado do Seel permaneceu olhando pra mim.
 
 Hardman pegou uma das unidades de energia e mostrou ao Seel uma ligação que ainda precisava ser refeita.
 
@@ -212,9 +218,9 @@ Hardman apontou pra uma peça pequena, separada dos equipamentos de Seel. Era a 
 
 — Não conte com mais de doze ectons no nosso ritmo de tempo. Não temos carga para sustentar um campo grande. Quanto maior o raio, menos tempo ele dura.
 
-— Doze ectons? Que merda.
+— Porra, Hardman. Se eu tiver de tirar alguém de uma merda grande, mal vou ter tempo de chegar perto.
 
-— São doze ectons que não teríamos sem o aparelho.
+— Então pense bem antes de ligá-lo. Não tenho outra célula, Jasmey.
 
 Também tinha conseguido recuperar a alimentação do paralisador quântico com o equipamento de manutenção que encontramos nas antigas salas de armas. Deixara-o junto ao material da Costurada, pois preferia ter alguma maneira de pegar um sujeito vivo. Disse ao Hardman que ia testá-lo antes da próxima saída.
 
@@ -278,7 +284,9 @@ Zekko olhou pro painel e chamou Dalia de volta pra discutir os horários. Ela j�
 
 — Tá. Essa aqui não serve.
 
-— Então avisa o O’reilly antes que ele pague por ela.
+Dalia estendeu a mão. Zekko devolveu-lhe a peça.
+
+— Da próxima vez que eu disser que uma coisa não serve, pode me emprestar logo o medidor. Avisa o O’reilly antes que ele pague por ela.
 
 Aproveitei pra perguntar ao Zekko onde ficava o recinto do Obscuro. Pela cara que fez, acho que o sujeito preferia que eu fosse embora da nave.
 
@@ -316,15 +324,11 @@ O grandalhão examinou a bandeja e mostrou os recipientes que aproveitara da ant
 
 — Quando o Hardman arrumar a energia, posso botar mais umas aqui, Jasmey.
 
-— Dá pra alimentar o pessoal todo com isso aí?
+— O’reilly ia ficar feliz pra caralho se a gente não precisasse comprar comida, Buni.
 
-Buni olhou pra bandeja.
+O grandalhão olhou pras plantinhas e depois pras bancadas vazias.
 
-— Não tudo de uma vez, Jasmey.
-
-— Tava pensando mais pra frente, cara.
-
-— Se eu conseguir mais espaço, dá pra fazer bastante comida. Mas tem umas que vão demorar um bocado. E preciso de mais terra.
+— Mas não manda ele parar de comprar, não, Jasmey. Se eu conseguir mais espaço, dá pra fazer bastante comida. Tem umas que vão demorar um bocado. E preciso de mais terra.
 
 — Não tem um jeito de fazer crescer só na água?
 
@@ -333,6 +337,10 @@ Buni olhou pra bandeja.
 Ele separou duas embalagens e guardou-as num recipiente que permanecia fechado sobre a bancada. Perguntei se não queria plantar aquelas também.
 
 — Vou guardar um pouco pra Madame.
+
+Buni mostrou-me a embalagem de feijões verdes.
+
+— Se ela vier morar aqui, quero deixar ela escolher onde vai plantar. Aquelas lá que eu tinha na Prosépina, eu já tinha plantado tudo antes de conhecer ela.
 
 Deixei que terminasse o que tava fazendo. O sujeito tinha deixado todas as suas plantas na Prosépina e agora conservava parte das sementes como se pudesse levá-las a outro lugar a qualquer momento. Tive vontade de contar que ainda não tínhamos recebido uma resposta sobre Geores, mas ele parecia bastante feliz naquela volta.
 
@@ -398,9 +406,9 @@ Dotty passou a ferramenta pro O’reilly, que pegou um pedaço de carne e deixou
 
 — Ué, pra ele tu empresta essa porra?
 
-— O O’reilly já sabe onde colocar a comida, capitão.
+— O O’reilly já veio aqui sozinho mais de uma vez, capitão. Sabe onde deixar a comida.
 
-— Eu também sei, porra. Ali dentro.
+— Pois me ensina onde é que o barbudo deixa essa porra.
 
 O barbudo riu. Dotty explicou que precisava colocar o restante da comida no compartimento de alimentação sem abrir a passagem principal. Ajudamos a posicionar o carrinho junto ao acesso inferior. Um dos homens afastou a proteção, e a mulher empurrou o recipiente até a extremidade interna.
 
@@ -412,9 +420,9 @@ Dotty apontou pra um suporte junto à parede. Havia uma estrutura que parecia um
 
 — O capitão fazia o bicho baixar o corpo. Só ele conseguia colocar isso aí. Eu ajudava a limpar quando precisava.
 
-— Ele assobiava, né?
+— Eu lembro do assobio que aquele velho fazia lá no convés.
 
-— Assobiava.
+Dotty voltou a cabeça na minha direção.
 
 Coloquei dois dedos na boca e fiz o mesmo barulho que lembrava ter ouvido durante a luta contra Tzough.
 
@@ -436,11 +444,7 @@ Dotty me puxou pelo casaco e mandou que esperasse do lado de fora. Um dos ajudan
 
 Passei a porra do resto do turno ajudando a mulher a limpar o que havia caído do recipiente do lado de fora. O’reilly ficou comigo. Quando terminamos, o barbudo deixou mais um pedaço de carne no acesso inferior.
 
-— Talvez tu esteja tentando do jeito errado, irmão.
-
-— Que jeito errado?
-
-— O Tzough sabia lidar com ele. Tu quer fazer tudo igual ao velho antes mesmo de o bicho acostumar contigo.
+— Irmão, tu mal conseguiu chegar perto do bicho e já quer montar nele. O Tzough conhecia o Obscuro. Deixa ele se acostumar contigo primeiro.
 
 — Quer que eu venha cantar pra ele também?
 
@@ -477,13 +481,9 @@ Ela abriu um sorriso. Tava andando muito melhor desde que havíamos saído da re
 
 Peguei a garrafa do Genrir e bebi um gole. Era uma das poucas garrafas de necroriano que tínhamos conseguido comprar no porto.
 
-— E tu, seu merda? Não tem nada pra fazer?
+— Pensei que tu tava ensinando o pessoal a mexer nos canhões, seu merda.
 
-— Tenho. Tô aproveitando que já fiz. Passei quatro horas ensinando uns idiotas a mexer nos canhões.
-
-— Aprenderam?
-
-— O primeiro quase acertou a torre do outro lado.
+— Passei quatro horas lá. O primeiro quase acertou a torre do outro lado. Mandei os desgraçados praticarem no simulador antes que acabem com o que ainda funciona.
 
 — Maravilha.
 
