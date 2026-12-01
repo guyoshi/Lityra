@@ -20,7 +20,7 @@ Autorizei. O homem agradeceu e saiu. Voltei a me acomodar no assento de Tzough. 
 
 — Ah, porra.
 
-— É a última relação do porto. Preciso conferir contigo antes de pagar.
+— É a última relação do porto. Preciso conferir com você antes de pagar.
 
 Na primeira vez que paramos pra abastecer, achei que o sujeito estivesse brincando quando me trouxe a conta. Perguntei quanto o resto da frota costumava gastar. Ele me explicou, com uma paciência desgraçada, que aquela era a conta de uma única nave. Desde então, toda vez que recebia um pedido de autorização, sentia vontade de conferir se o chapéu branco ainda tava guardado no compartimento ao lado do assento.
 
@@ -180,7 +180,7 @@ Seel indicou uma segunda bancada. Havia ali um conjunto de peças desmontadas, d
 
 — Pretendo adquirir uma capacidade maior de combate a distância — informou Seel.
 
-— Porra, Seel, já vi tu jogar um sujeito quase até o outro lado da nave.
+— Porra, Seel, já vi você jogar um sujeito quase até o outro lado da nave.
 
 — E precisei me aproximar dele antes de jogá-lo.
 
@@ -212,7 +212,7 @@ O engenheiro abriu uma mensagem ao lado dos registros. Atlas tinha conseguido en
 
 Pensei em quanto custara conseguir aquele negócio em Valon. Se tivesse um sujeito lá fora disposto a pagar uma fortuna por ele, certamente teria arranjado uma maneira de fazer o Hardman sair da oficina durante algumas horas. Mas precisaríamos do Astrolábio quando encontrássemos a Lebargan. E o baixinho provavelmente me mataria antes que eu conseguisse chegar à doca.
 
-— Vou arranjar material pra ti.
+— Vou arranjar material pra você.
 
 Hardman apontou pra uma peça pequena, separada dos equipamentos de Seel. Era a única célula de antigravidade que os trabalhadores haviam encontrado nas unidades desmontadas de Tzough. O engenheiro conseguira restaurar parte dos contatos e construíra outro Temparalizador, bem menor do que o da primeira fuga.
 
@@ -318,7 +318,7 @@ Afastei a mão.
 
 — Calma, porra!
 
-— Acabaram de sair da semente! Se tu quebrar, não cresce.
+— Acabaram de sair da semente! Se você quebrar, não cresce.
 
 O grandalhão examinou a bandeja e mostrou os recipientes que aproveitara da antiga cozinha. As lâmpadas de duas bancadas estavam acesas. Um tubo levava água da cozinha até o compartimento.
 
@@ -386,7 +386,7 @@ Havia marcas profundas nas proteções da parede e uma abertura alta, voltada pr
 
 A cabeça negra ergueu-se. Os tentáculos luminosos no centro do rosto começaram a se mexer.
 
-— Vem cá, rapaz. Olha o que eu trouxe pra ti.
+— Vem cá, rapaz. Olha o que eu trouxe pra você.
 
 Dotty me segurou pelo ombro.
 
@@ -404,7 +404,7 @@ Obscuro abocanhou a carne antes que ela atingisse o chão. Porra. Nem sequer tin
 
 Dotty passou a ferramenta pro O’reilly, que pegou um pedaço de carne e deixou-o perto da abertura inferior. Ficou esperando que o bicho viesse buscar. Obscuro abaixou a cabeça e comeu.
 
-— Ué, pra ele tu empresta essa porra?
+— Ué, pra ele você empresta essa porra?
 
 — O O’reilly já veio aqui sozinho mais de uma vez, capitão. Sabe onde deixar a comida.
 
@@ -444,11 +444,11 @@ Dotty me puxou pelo casaco e mandou que esperasse do lado de fora. Um dos ajudan
 
 Passei a porra do resto do turno ajudando a mulher a limpar o que havia caído do recipiente do lado de fora. O’reilly ficou comigo. Quando terminamos, o barbudo deixou mais um pedaço de carne no acesso inferior.
 
-— Irmão, tu mal conseguiu chegar perto do bicho e já quer montar nele. O Tzough conhecia o Obscuro. Deixa ele se acostumar contigo primeiro.
+— Irmão, você mal conseguiu chegar perto do bicho e já quer montar nele. O Tzough conhecia o Obscuro. Deixa ele se acostumar com você primeiro.
 
 — Quer que eu venha cantar pra ele também?
 
-— Do jeito que tu canta? Melhor não.
+— Do jeito que você canta? Melhor não.
 
 O’reilly voltou a rir. Dotty pediu que ele chamasse a criatura pra longe da abertura antes de recolher o recipiente vazio. O barbudo bateu de leve na borda do outro recipiente e se afastou. Obscuro ergueu a cabeça e seguiu o som, dando espaço pra Dotty fechar a proteção. Bati na borda do recipiente também. O filho da puta nem virou a cabeça.
 
@@ -473,7 +473,7 @@ Genrir começou a rir antes de chegar ao fim da canção. Vivian acompanhava a b
 
 Kord olhou pra ela e deu uma gargalhada.
 
-— Quer saber se tu já vendeu essa merda aí também.
+— Quer saber se você já vendeu essa merda aí também.
 
 — Vai tomar no cu, Vivian.
 
@@ -481,7 +481,7 @@ Ela abriu um sorriso. Tava andando muito melhor desde que havíamos saído da re
 
 Peguei a garrafa do Genrir e bebi um gole. Era uma das poucas garrafas de necroriano que tínhamos conseguido comprar no porto.
 
-— Pensei que tu tava ensinando o pessoal a mexer nos canhões, seu merda.
+— Pensei que você tava ensinando o pessoal a mexer nos canhões, seu merda.
 
 — Passei quatro horas lá. O primeiro quase acertou a torre do outro lado. Mandei os desgraçados praticarem no simulador antes que acabem com o que ainda funciona.
 
@@ -497,7 +497,7 @@ Aproximei-me. Reconheci algumas das trajetórias registradas. O instrumento havi
 
 — Vai passar a volta inteira fazendo isso?
 
-— Se tu me pagar.
+— Se você me pagar.
 
 — Esquece.
 
@@ -511,11 +511,11 @@ Kord terminou de beber e foi com ela. Genrir tomou a garrafa da minha mão.
 
 — Que tem?
 
-— O Zekko disse que tu foi lá ver ele.
+— O Zekko disse que você foi lá ver ele.
 
 — Foi tudo muito bem.
 
-— Tem carne grudada na tua bota.
+— Tem carne grudada na sua bota.
 
 Olhei pra baixo. Merda.
 
@@ -529,9 +529,9 @@ O’reilly já tava junto ao painel de comunicação quando chegamos. Uma das as
 
 Hardman chegou pouco depois. O piloto mostrou as leituras dos emissores de campo. As unidades principais permaneciam estáveis. Ainda tínhamos algumas torres de armamento em condições de uso, embora não fosse uma boa ideia gastar o que nos restava de munição.
 
-— Genrir, vai lá ver teus amigos dos canhões.
+— Genrir, vai lá ver seus amigos dos canhões.
 
-— Agora tu quer que eles atirem?
+— Agora você quer que eles atirem?
 
 — Quero que estejam preparados, porra.
 
@@ -599,7 +599,7 @@ Hardman tomou o painel.
 
 — Tem unidades de armazenamento de energia nesta relação.
 
-— Eu disse que ia arranjar material pra ti.
+— Eu disse que ia arranjar material pra você.
 
 — Precisamos saber se a carga continua lá e qual a condição da embarcação.
 
@@ -615,13 +615,13 @@ Olhei novamente pra fotografia. Não gostava muito de ter que procurar uma embar
 
 Passamos o restante da volta preparando a rota. O O’reilly ficou esperando que o pedido entrasse na fila de transmissão do relé. Hardman voltou à oficina pra terminar o serviço na perna de Seel. Quando o sujeito saiu, Genrir veio me perguntar se tinha autorização pra abrir uma garrafa que encontrara nos antigos aposentos dos oficiais.
 
-— E desde quando tu pede autorização pra beber?
+— E desde quando precisa de autorização pra beber?
 
 — Desde que o maldito do O’reilly começou a fazer conta de tudo.
 
 O barbudo ouviu.
 
-— Se comprou a garrafa com o teu dinheiro, pode beber à vontade. Se encontrou nos depósitos, vê primeiro se pertence a alguém.
+— Se comprou a garrafa com o seu dinheiro, pode beber à vontade. Se encontrou nos depósitos, vê primeiro se pertence a alguém.
 
 — Pertencia ao cara que dormia naquela cabine.
 
@@ -649,11 +649,11 @@ O careca começou uma canção de Geores. Conhecia a porra do refrão desde a é
 
 O pessoal começou a rir. Tentei subir no banco pra cantar a segunda parte. O’reilly segurou o copo que eu ainda trazia na mão, e Buni agarrou minha cintura quando o banco começou a virar.
 
-— Jasmey, tu vai cair!
+— Jasmey, você vai cair!
 
 — ME BOTA NO CHÃO, BUNI!
 
-— Mas tu já tá no chão!
+— Mas você já tá no chão!
 
 Olhei pras minhas botas. O grandalhão tinha razão. Genrir quase caiu da cadeira de tanto rir. Peguei o copo de volta e fui cantar perto do careca. A Vivian batia palmas, e o sujeito das máquinas tocava o fundo de uma tigela com uma colher.
 
