@@ -36,11 +36,11 @@ O careca recolheu o braço junto ao corpo.
 
 — E essa é pra esperar.
 
-— Não. Essa é pra tu voltar, porra. A de esperar fica acesa.
+— Não. Essa é pra voltar, porra. A de esperar fica acesa.
 
 Kord tentou outra vez. Hardman havia arranjado os controles e Genrir ensinava os sinais que costumava utilizar quando precisava coordenar os homens das torres sem ocupar o canal do comando. O careca ainda tava tentando decorar aquela merda quando Nox apareceu com um painel debaixo do braço.
 
-— Ô, Badrock, o teu amigo conseguiu uma nave.
+— Ô, Badrock, o seu amigo conseguiu uma nave.
 
 — QUAL DELES?
 
@@ -110,7 +110,7 @@ Stellar voltou acompanhada de Floyd. O sujeito tinha uma mancha de óleo na regi
 
 Floyd examinou meu chapéu e apontou pro painel que O’reilly segurava.
 
-— Então é tu que quer encher minha nave de pirata?
+— Então é você que quer encher minha nave de pirata?
 
 — Pelo preço que tá cobrando, meu caro, a gente devia voltar de lá com a porra da nave.
 
@@ -178,7 +178,7 @@ Ele terminou de mastigar.
 
 — Eu sei. O Hardman perguntou se eu conseguia carregar uma caixa que ele tá fazendo.
 
-— Se tu preferir ficar aqui com os pequenos, o Hardman arranja outro jeito de carregar a caixa.
+— Se preferir ficar aqui com os pequenos, o Hardman arranja outro jeito de carregar a caixa.
 
 Buni ficou mexendo nas folhas.
 
@@ -220,7 +220,7 @@ Ela sorriu.
 
 — O Buni me contou que vai com vocês.
 
-— Se tu precisar dele aqui, Madame, arranjo outro sujeito.
+— Se precisar dele aqui, Madame, arranjo outro sujeito.
 
 — Não precisa falar por ele, querido. A gente já conversou. A June ofereceu um lugar perto das bancadas se precisarmos sair daqui. E a Galáxia vai ficar comigo.
 
@@ -330,7 +330,7 @@ Genrir acompanhou a linha da passagem com o dedo.
 
 Tive vontade de mandar o sujeito à merda. Kord tirou o dedo do painel e ficou olhando pros dois.
 
-— Porra, Genrir. Ele tá falando contigo.
+— Porra, Genrir. Ele tá falando com você.
 
 O caolho pegou o próprio traje.
 
@@ -344,7 +344,7 @@ Hardman tomou o traje da mão dele.
 
 Genrir finalmente olhou pra minha cara.
 
-— Eu vou porque quero ir, Badrock. Mas não vou ficar esperando tu decidir sair de uma merda de lugar depois que já devia ter mandado todo mundo embora.
+— Eu vou porque quero ir, Badrock. Mas não vou ficar esperando você decidir sair de uma merda de lugar depois que já devia ter mandado todo mundo embora.
 
 — Então sai, porra.
 
@@ -370,7 +370,7 @@ Vivian veio me perguntar alguma coisa por sinais. Entendi a parte referente ao S
 
 — Tá perguntando se vai ter lugar pra ela na Viga Verde.
 
-— Tu também quer vir?
+— Também quer vir?
 
 Ela assentiu.
 
@@ -388,7 +388,7 @@ Galáxia foi até a oficina quando Seel terminou de verificar a unidade do braç
 
 Galáxia olhou para o painel que ele acabara de guardar.
 
-— Se precisar deixar a fotografia aqui, eu guardo pra ti.
+— Se precisar deixar a fotografia aqui, eu guardo pra você.
 
 — Conservei uma cópia no meu registro. A original continua com você.
 
