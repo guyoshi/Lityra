@@ -26,19 +26,15 @@ Quando acordei, a primeira merda que vi foi o tricórnio. Tava sobre uma cadeira
 
 Hardman levantou-se da cadeira do outro lado da cama. Tinha os óculos na mão e parecia não ter dormido.
 
-— A Fera? — perguntei.
+— Porra, Hardman... Ainda estamos perto daquela nave?
 
-— Estamos afastados da Lebargan. O piloto conseguiu iniciar a dobra sem que nos alcançassem.
-
-— Mandaram alguém atrás da gente?
-
-— Uma embarcação saiu da barreira, mas não nos acompanhou por muito tempo. Genrir ainda está verificando as leituras.
+— Rigel conseguiu iniciar a dobra. Uma embarcação chegou a sair da barreira, mas não nos acompanhou por muito tempo. Genrir está verificando as leituras.
 
 Passei a mão esquerda sobre a proteção que cobria meu ferimento. O engenheiro explicou que a mulher havia conseguido controlar o sangramento. A ponta da espada tinha atingido tecido muscular, e a avaliação não mostrava lesão nos órgãos internos. Ainda precisaria permanecer sob observação.
 
-— Quanto tempo fiquei aqui?
+Tentei me erguer pra olhar pela janela. Hardman pousou os óculos na cadeira.
 
-— Parte da volta. Você perdeu bastante sangue, Jasmey.
+— Você perdeu bastante sangue, Jasmey. Passou boa parte da volta deitado. Não vai resolver nada levantando agora.
 
 Olhei pra jaqueta.
 
@@ -56,13 +52,9 @@ Hardman puxou a cadeira pra perto.
 
 Tinha pensado no Flint durante a fuga. O sujeito tinha me agarrado pelo braço pouco antes de receber a pancada do Major. Lembrei da arma que Crux conseguira tomar. Se tivéssemos ido embora quando O’reilly pediu...
 
-— Hardman, a gente deixou dois homens lá.
+— Eu devia ter pegado o Flint quando o Seel me mandou sair de lá. Porra, Hardman, e se o sujeito ainda tava vivo?
 
-— Eu sei.
-
-— E se o Flint ainda tava vivo?
-
-O engenheiro colocou os óculos.
+O engenheiro recuperou os óculos e os colocou.
 
 — Seel examinou os sinais dele quando tentou retirá-lo. Não conseguiu detectar atividade vital. O Crux também não teria sobrevivido àquele ferimento sem assistência imediata. O Skip viu o que aconteceu.
 
@@ -84,29 +76,21 @@ Kord apareceu no fim da volta. Sentou-se perto do tricórnio, pegou o chapéu e 
 
 Ele colocou o chapéu sobre a minha barriga. Tirei-o de lá e deixei junto à cama.
 
-— Kord, tu viu a Amanda?
+Passei o dedo pela borda do tricórnio.
+
+— Ela me chamou pelo nome, Kord. Eu até achei que a filha da mãe ia me abraçar.
 
 O careca encostou-se na cadeira.
 
-— Vi.
+— Também achei que ela tava querendo sair de lá quando vi tu correr na direção dela.
 
-— Aquela mulher sabia quem eu era.
+— Pois ela sabia muito bem quem tava tentando matar.
 
-— Sabia.
-
-— E por que caralho fez aquilo?
-
-Kord abriu a boca, pensou um pouco e coçou a cabeça.
-
-— Não sei, Badrock.
+Kord estendeu a mão pra pegar o chapéu outra vez, mas desistiu.
 
 Tinha esperado tanto tempo pra encontrar a Amanda. Nas primeiras voltas depois que o Seel a levou, pensava nela presa em algum lugar, tentando descobrir uma maneira de sair. Depois comecei a imaginar que estaria morta. Em nenhuma daquelas merdas que inventava na cabeça tinha pensado que ela iria me receber com uma espada.
 
-— Foi ela que me disse pra tomar a Lebargan, Kord.
-
-— Eu lembro.
-
-— Tava lá quando ela falou isso. E a Nastácia matou o irmão dela, porra!
+— Foi ela que me disse pra tomar a Lebargan. E quando eu voltei pra fazer aquilo, ela tava defendendo a desgraçada que matou o Eric, Kord!
 
 Lembrei da Amanda em Lylac, agarrada ao meu braço enquanto o Seel tentava me levar. Ela tinha me mandado sair dali. A última coisa que aquela mulher quis fazer foi me tirar de perto daquele sujeito.
 
@@ -126,9 +110,9 @@ Ajeitou a cobertura sobre minhas pernas. Tirou o Cronógrafo da jaqueta e coloco
 
 Era uma pequena embalagem com uns pedaços de fruta. Peguei um deles.
 
-— E cadê ela?
+— Diz pra ela vir comer isso aqui comigo.
 
-— Ajudando o Buni. O cara tava tentando fazer comida pra ti e quase botou fogo numa porra de panela. A Vivian mandou ele sair da cozinha.
+— Tá ajudando o Buni. O cara tava tentando fazer comida pra ti e quase botou fogo numa porra de panela. A Vivian mandou ele sair da cozinha.
 
 Comecei a rir e me arrependi imediatamente. O careca percebeu a cara que fiz e ficou rindo sozinho. Antes de sair, recolheu o Cronógrafo da cadeira e guardou-o na jaqueta.
 
@@ -136,31 +120,21 @@ Passei duas voltas na instalação médica. Na segunda, já conseguia caminhar a
 
 — A gente vai ter que parar por lá — disse ele. — Precisa abastecer e ver se consegue arranjar alguma coisa pra Costurada.
 
-— Quanto temos?
-
-O barbudo mostrou o painel. Ainda havia dinheiro nas reservas que encontramos na Fera, mas não podíamos sair comprando tudo que precisava ser substituído. Tivemos que escolher os reparos mais urgentes.
+Estendi a mão pro painel antes que ele começasse a me falar dos preços. Ainda havia dinheiro nas reservas que encontramos na Fera, mas não podíamos sair comprando tudo que precisava ser substituído. Tivemos que escolher os reparos mais urgentes.
 
 — E tem outra coisa, irmão. Tem gente querendo sair.
 
 Devolvi-lhe o painel.
 
-— Quantos?
+— Porra... Quantos, irmão?
 
-— Até agora, onze me procuraram. Outros ainda tão conversando entre si.
-
-— E o Skip?
-
-— Pediu pra falar contigo.
+— Onze me procuraram. Tem outros conversando entre si. O Skip pediu pra falar contigo antes de desembarcar.
 
 O rapaz veio à instalação médica acompanhado de Genrir. Tinha deixado a espada nos alojamentos. O caolho puxou uma cadeira e perguntou se queria sentar. Skip preferiu ficar de pé.
 
-— Capitão, eu queria sair no posto.
+— Capitão, falei com o Genrir. Queria sair no posto. Eu não vou levar nada da nave, não. Só as minhas coisas.
 
-— Tá bom, cara.
-
-O rapaz olhou pro Genrir.
-
-— Não vou levar nada da nave. Só as minhas coisas.
+O rapaz olhou pro caolho antes de tornar a me encarar.
 
 — Tu pode levar o que é teu. O O’reilly vai conferir o que temos que te pagar.
 
@@ -170,11 +144,17 @@ Skip baixou os olhos.
 
 Olhei pro Genrir. O caolho parou de mexer na ponta da espada que trazia no cinturão.
 
-— Tu fez o que tinha que fazer, Skip — falei.
+— O Crux tinha me dito pra ficar do lado dele, capitão. Eu vi o cara cair e fui embora.
 
-— Ele tava perto de mim. Eu podia ter pegado a arma antes daquele cara...
+Genrir parou de mexer na ponta da espada.
 
-— Se tivesse feito isso, a gente ia ter deixado três homens naquela merda.
+— Foi o Kord que te tirou de lá, não foi, rapaz? Se ele não tivesse feito isso, talvez precisasse carregar teu corpo também.
+
+Skip ficou olhando pro chão.
+
+— Eu sei. Só que o Crux...
+
+— A ideia de ficar naquela merda foi minha, Skip — falei. — Tu não tem que pedir desculpa por ter saído de lá vivo.
 
 Skip passou a mão pela nuca. A voz saiu tão baixa que precisei me inclinar pra ouvir.
 
@@ -182,7 +162,7 @@ Skip passou a mão pela nuca. A voz saiu tão baixa que precisei me inclinar pra
 
 Não conhecia aquele lugar. Queria ter perguntado ao Flint de onde ele vinha enquanto ainda tinha a oportunidade.
 
-— Sinto muito, cara.
+— Se quiser, pede pro Genrir te ajudar a encontrar outro trabalho nos canhões. Sinto muito pelo Flint, cara. Pelo Crux também.
 
 Skip assentiu. Genrir acompanhou-o até a porta. Antes de sair, o rapaz se virou.
 
@@ -238,11 +218,11 @@ O grandalhão abriu um sorriso.
 
 Ainda conservávamos a Costurada, a embarcação que havia ficado atravessada na doca durante o motim e algumas outras que não estavam em condições de viajar. O Hardman pretendia tirar peças de uma delas pra recuperar o apoio da Costurada. Pedi que o sujeito fizesse o que precisava.
 
-— Não vamos vender a Fera, Hardman.
+— Tira as peças que precisar, Hardman. Só não começa a procurar comprador pra Fera.
 
-— Não sugeri que a vendesse.
+O engenheiro ergueu os olhos do painel.
 
-— Só tô avisando.
+— Jasmey, estou tentando consertá-la.
 
 Ele voltou a mexer no painel.
 
@@ -256,13 +236,13 @@ Fomos terminar a entrega da carga. O’reilly ficou no comando enquanto os traba
 
 O’reilly abriu outra mensagem. Vinha de um intermediário que trabalhava com transporte de passageiros e mercadorias. O sujeito perguntava se a Fera Sideral aceitava embarcações de visitantes. O pedido vinha de uma mulher que havia recebido uma consulta antiga a respeito de Geores, encaminhada por outro posto. Ela perguntava por Buni e queria confirmar se ele continuava a bordo. O intermediário não informava o nome da mulher.
 
-— Perguntou pelo Buni?
+— Pelo nome dele? — perguntei.
 
 — Pelo nome, irmão. Vou confirmar que ele tá bem, mas sem informar a posição da Fera.
 
-— E pede a identificação antes de autorizar qualquer aproximação, irmão.
+— Pede a identificação antes de autorizar qualquer aproximação.
 
-Assenti. Tínhamos aprendido alguma coisa em Doldon, pelo menos.
+O barbudo assentiu. Tínhamos aprendido alguma coisa em Doldon, pelo menos.
 
 O barbudo recuperou os outros registros. Um deles havia entrado na fila do posto por meio de uma embarcação comercial, e estava identificado com o meu nome. O remetente usara uma frequência de contato que havíamos informado aos vigias da Lebargan quando solicitamos entrada.
 
@@ -274,9 +254,7 @@ Não havia imagem. Era uma gravação curta, feita num lugar onde dava pra ouvir
 
 A gravação terminou. O’reilly olhou pra mim.
 
-— É o rapaz do salão?
-
-— É.
+— Aquele rapaz que o Vek não deixou prender? — perguntou O’reilly.
 
 Pedi que reproduzisse a mensagem outra vez. A voz parecia mesmo a do sujeito que havia discutido com o guarda. A gravação não dizia onde ele estava nem como tinha conseguido encaminhá-la pra fora da Lebargan. Não sabíamos se o desgraçado havia deixado a nave.
 
@@ -302,19 +280,19 @@ Hardman mostrou o sistema na projeção. Havia um gigante gasoso e uma série de
 
 — É onde se concentra boa parte do comércio do Império Prateado — disse O’reilly. — Já ouvi falar de gente que vai pra lá só pra gastar dinheiro.
 
-— Um império?
+— Império Prateado... Já ouvi esse nome por aí.
 
-— O pessoal dos transportes chama assim. Posso verificar as condições de entrada.
+O’reilly ampliou a rota comercial.
+
+— Posso verificar as condições de entrada com o pessoal dos transportes.
 
 Passei o dedo sobre a representação da lua. Não fazia ideia do que a Nastácia poderia querer num lugar daqueles.
 
-— Estrela Silver. Que porra de nome é esse pra uma arma?
+— Se essa porra for uma arma, quero chegar lá antes da Nastácia.
 
-— Quem disse que é uma arma? — perguntou Hardman.
+Hardman afastou o painel do meu dedo.
 
-— Por que mais a Nastácia ia mandar um monte de gente procurar essa merda?
-
-— Poderia ser uma fonte de energia. Um material, uma instalação, um equipamento de navegação. Até uma embarcação.
+— Ainda não sabemos se é uma arma, Jasmey. Pode ser uma fonte de energia, um material, uma instalação, um equipamento de navegação. Até uma embarcação.
 
 Seel ampliou a relação dos corpos celestes.
 
@@ -344,11 +322,7 @@ A embarcação apareceu no radar antes que O’reilly terminasse de falar. Era p
 
 Genrir entrou no comando com uma porrada de pressa.
 
-— Tem um desgraçado vindo pra cá.
-
-— Tô vendo, cara.
-
-— E o cara sabe que a gente tá aqui?
+— Tem um desgraçado vindo direto pra Fera, Badrock. O pessoal do posto mandou ele pra cá?
 
 O’reilly abriu a comunicação.
 
@@ -436,9 +410,13 @@ O grandalhão parou diante dela. Tinha as mãos erguidas, sem saber onde encosta
 
 — Eu fui te procurar! Eu fui, Madame! Eu fui lá...
 
-— Eu sei, meu amor.
+Ela tentou ajeitar um dos embrulhos sem deixar de encostar o rosto no dele.
 
-— Disseram que você tava lá e depois falaram que não...
+— Eu também fui atrás de você, amor.
+
+— Disseram que tu tava lá e depois falaram que não... Eu achei que tu não queria mais me ver.
+
+Madame afastou-se o suficiente pra que ele pudesse olhar o que trazia nos braços.
 
 — Olha o que eu trouxe pra você.
 
@@ -466,9 +444,9 @@ A mulher começou a rir. O piloto do transporte encostou-se ao casco da própria
 
 A mulher colocou um dos bebês nos braços do grandalhão. Buni ficou tão quieto que precisei me aproximar pra saber se o sujeito ainda tava respirando. O pequeno começou a puxar a gola da camisa de Buni. O grandalhão olhou pra Madame.
 
-— Que que eu faço?
+O pequeno puxou a gola da camisa de Buni com tanta força que o grandalhão ergueu a mão, sem saber se devia afastar aqueles dedinhos.
 
-— Segura o Ziggy por baixo das perninhas. O outro é o Lumo, querido.
+— Segura o Ziggy por baixo das perninhas, amor. Isso. O outro é o Lumo.
 
 O grandalhão ajeitou o braço. Começou a rir e a chorar ao mesmo tempo.
 
@@ -532,7 +510,9 @@ Buni segurou a mão dela.
 
 Olhei pro O’reilly. Aquele maldito anúncio tinha circulado por uma porrada de sistemas.
 
-— E a Fera? — perguntou o barbudo.
+O’reilly apontou pro próprio comunicador.
+
+— Eu mandei uma porrada de consulta pra Geores. Chegou alguma até você?
 
 — Pedi a uma conhecida que deixasse meu contato nos postos onde trabalhava. Já tava com os pequenos quando uma mulher de um dos terminais me mostrou uma consulta que o O’reilly tinha feito procurando por mim. Tinha sido encaminhada por mais de um posto. Ela não sabia onde vocês estavam, mas anotou o nome da embarcação. Fera Sideral. Fui perguntar aos pilotos que faziam aquelas rotas. Um deles tinha recebido uma comunicação de outros sujeitos que encontraram a Fera. Disse que o Badrock agora era capitão.
 
@@ -542,17 +522,17 @@ Lembrei dos três sujeitos que haviam saído correndo quando anunciei meu nome. 
 
 — A dona da Alvorada de Cobre me arranjou uma entrega nessa rota. Deixei meu contato no posto. Quando o homem me avisou que a Fera tinha chegado, pedi que perguntasse pelo Buni.
 
-— Fui eu que respondi — disse O’reilly.
+Madame ergueu o copo na direção do barbudo.
 
-— Pois foi a tua resposta que me fez vir até aqui, querido.
+— Foi a tua resposta que me fez vir até aqui, querido.
 
 Buni apertou a mão dela. Perguntei se a Alvorada de Cobre era dela.
 
 — É da mulher que me contratou. Pedi a um dos pilotos dela que viesse comigo. Tenta cuidar de dois bebês e pousar uma nave ao mesmo tempo, Badrock.
 
-— Então tu pilotava, Madame? — perguntei.
+— Porra, Madame, por que nunca me contou que sabia pilotar?
 
-— Pilotava antes de conhecer você, querido. Não nas porras de naves que vocês vivem arranjando briga, mas consigo levar um carregamento de um porto a outro.
+— Tu tava interessado em outra coisa quando a gente se conheceu, querido. Não piloto essas porras de naves que vocês vivem arranjando briga, mas consigo levar um carregamento de um porto a outro.
 
 Buni abriu um sorriso.
 
@@ -568,7 +548,11 @@ Fomos até lá depois que os pequenos adormeceram nos braços de Madame e Vivian
 
 — Essas aqui eu guardei pra você.
 
-Madame abriu a tampa. Havia umas sementes escuras no fundo. Ela olhou pro Buni e beijou-o. O grandalhão passou a mão pelo rosto e começou a mostrar as outras plantas.
+Madame abriu a tampa. Havia umas sementes escuras no fundo. Buni abriu espaço numa das bancadas, deslocando um recipiente vazio.
+
+— Tu quer plantar essas aqui ou prefere escolher outro lugar?
+
+Madame deixou o recipiente sobre a bancada e beijou-o. O grandalhão passou a mão pelo rosto e começou a mostrar as outras plantas.
 
 Deixei os dois ali. Kord veio comigo até a passagem. Tava sorrindo.
 
