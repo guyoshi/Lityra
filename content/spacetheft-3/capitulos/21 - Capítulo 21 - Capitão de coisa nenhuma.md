@@ -292,7 +292,7 @@ Buni abriu um sorriso.
 
 — E você conhece ela?
 
-— Conheço. A Mera.
+— Conheço. A Senaia.
 
 Silver ficou satisfeita. Perguntou a Vivian se continuariam juntas, e a ruiva assentiu.
 
@@ -472,7 +472,7 @@ Nox continuou examinando os arquivos.
 
 Hardman ofereceu ajuda. Seel veio com os dois pra examinar o equipamento, e eu saí com Tala e Uriah.
 
-Encontramos Mera perto das bancadas de cultivo. Buni havia colocado as sementes num recipiente e tava ajudando a mulher a transportar água. Madame conversava com Galáxia junto à passagem de serviço, onde tinham conseguido espaço num alojamento que ficava afastado da entrada principal.
+Encontramos Senaia perto das bancadas de cultivo. Buni havia colocado as sementes num recipiente e tava ajudando a mulher a transportar água. Madame conversava com Galáxia junto à passagem de serviço, onde tinham conseguido espaço num alojamento que ficava afastado da entrada principal.
 
 Silver tava sentada perto de Vivian. A garota segurava um dos pedaços de tecido que Madame utilizava pra limpar as mãos dos meninos. Tavi estendeu a mão pra pegá-lo. Silver devolveu o tecido e observou Lumo brincar com uma das embalagens vazias.
 
@@ -490,13 +490,13 @@ O sujeito olhou pra Tala, depois voltou a olhar pra menina.
 
 — Oi.
 
-Madame levou Silver e os meninos pro alojamento. Buni mostrou a Uriah a passagem que havia ajudado Mera a desobstruir. Se precisássemos tirar a família dali, conseguiríamos alcançar uma das portas de serviço sem passar pela região das oficinas. A mulher pediu que ninguém utilizasse aquele lugar pra guardar equipamento, como costumavam fazer.
+Madame levou Silver e os meninos pro alojamento. Buni mostrou a Uriah a passagem que havia ajudado Senaia a desobstruir. Se precisássemos tirar a família dali, conseguiríamos alcançar uma das portas de serviço sem passar pela região das oficinas. A mulher pediu que ninguém utilizasse aquele lugar pra guardar equipamento, como costumavam fazer.
 
 Uriah concordou em manter a passagem livre. Ainda queria conversar com as pessoas responsáveis pela entrada da cidade.
 
 Durante as voltas seguintes, Nox passou boa parte do tempo com Hardman, tentando organizar os registros. Kord ajudava o engenheiro a identificar quais leituras estavam associadas à assinatura de Silver. Tínhamos mantido a garota perto dos alojamentos, e Vivian pediu que Nox não tentasse examiná-la sem conversar primeiro com ela.
 
-Saí certa vez com Tala pra buscar material de cultivo que Mera havia encomendado. Encontrei Rell junto a uma das bancadas dos comerciantes. A mulher que costumava acompanhá-lo tava sentada, com a mão esquerda apoiada no colo. Rell havia conseguido arranjar uma peça diferente, mas o vendedor disse que faltava uma parte da conexão.
+Saí certa vez com Tala pra buscar material de cultivo que Senaia havia encomendado. Encontrei Rell junto a uma das bancadas dos comerciantes. A mulher que costumava acompanhá-lo tava sentada, com a mão esquerda apoiada no colo. Rell havia conseguido arranjar uma peça diferente, mas o vendedor disse que faltava uma parte da conexão.
 
 — E quando vai chegar essa merda? — perguntou Rell.
 
@@ -514,7 +514,7 @@ A mulher sentada pediu que ele se acalmasse. Rell guardou o dinheiro que havia s
 
 Tala assentiu. Pegamos o material e voltamos pros alojamentos.
 
-Uriah havia chamado alguns dos moradores responsáveis pela segurança e pelas oficinas pra conversar. Nox pediu que eu fosse junto. Mera chegou com dois trabalhadores que cuidavam da distribuição de água, e reconheci Rell entre os sujeitos que vieram discutir a situação das peças retidas nos terminais. Madame ficou com os meninos. Vivian e Buni levaram Silver pro alojamento.
+Uriah havia chamado alguns dos moradores responsáveis pela segurança e pelas oficinas pra conversar. Nox pediu que eu fosse junto. Senaia chegou com dois trabalhadores que cuidavam da distribuição de água, e reconheci Rell entre os sujeitos que vieram discutir a situação das peças retidas nos terminais. Madame ficou com os meninos. Vivian e Buni levaram Silver pro alojamento.
 
 Depois de conversar a respeito das mercadorias retidas, Uriah explicou aos presentes que o Império havia tentado abordar nossa nave depois de sairmos de uma região interditada. Pediu que não comentassem aquilo nos terminais e que limitassem o acesso aos alojamentos próximos da área de cultivo.
 
@@ -536,7 +536,7 @@ Outra mulher queria saber se teríamos como retirar Silver da cidade caso algué
 
 — E se vierem pra cá? Quem vai levar as minhas coisas?
 
-Mera apontou pra região onde estavam os alojamentos.
+Senaia apontou pra região onde estavam os alojamentos.
 
 — Se vierem pra cá, não vai ter onde guardar tuas coisas. Por enquanto, a menina precisa de um lugar pra dormir.
 
