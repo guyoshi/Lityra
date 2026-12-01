@@ -4,7 +4,7 @@ Quando terminei de ajudar o pessoal a levar os corpos, encontrei uma mulher disc
 
 Ulysses tomou o recipiente das mãos do rapaz que levava a comida.
 
-— Vai. E teu filho também vai comer. Tem gente preparando mais ali.
+— Não vou deixar ninguém passar fome aqui, minha amiga. Já tem gente preparando comida pro seu filho também.
 
 — Eu quero ver a cara daquele desgraçado!
 
@@ -12,9 +12,9 @@ Stellar aproximou-se da mulher e pediu que a acompanhasse até a região dos dep
 
 Clutcher tava sentado num banco. Os dois homens que guardavam a porta ficaram do lado de fora. O sujeito perguntou se podia falar com a companheira. Ulysses respondeu que ela estava com os outros feridos e deixou a comida sobre o banco.
 
-— Quando vamos conversar sobre isso? — perguntei.
+— Quero estar lá quando conversarem com ele, Ulysses.
 
-— Quando o pessoal dos alojamentos chegar. Já mandei chamar.
+— Já mandei chamar o pessoal dos alojamentos. Vem quando a Stellar chamar.
 
 Fui procurar o Hardman. O engenheiro havia encontrado material suficiente pra recuperar a alimentação de uma das bancadas de Nox, e os dois trabalhavam com a unidade em que Nox havia copiado os arquivos antes do ataque. Seel estava sentado perto da Galáxia. Ela havia conseguido uma proteção pra substituir a que recebera o disparo, mas precisava da ajuda do Nox pra ajustar a peça.
 
@@ -26,25 +26,19 @@ Hardman apontou pra uma cadeira vazia.
 
 Sentei perto do androide. Galáxia segurava a peça junto ao ombro dele, tentando acertar a posição dos encaixes.
 
-— Dói? — perguntou ela.
+— Se sentir alguma coisa diferente quando eu encaixar isso, me avisa, querido.
 
-— Não.
+— Não senti nenhuma alteração até agora.
 
-— Então fica quietinho mais um pouco.
-
-Seel obedeceu. Galáxia conseguiu posicionar a placa e pediu que movesse o braço antes de fixá-la. O androide levantou-o devagar.
+Seel manteve o braço imóvel até Galáxia posicionar a placa. Ela pediu que o movesse antes de fixá-la. O androide levantou-o devagar.
 
 — Preciso ajustar uma das fixações.
 
 Ela passou-lhe a ferramenta. Fiquei olhando os dois trabalharem, até que Nox chamou Hardman pra examinar alguma coisa na bancada.
 
-— Quero falar contigo quando terminar — disse o engenheiro.
+— Jasmey, gostaria que visse isto quando terminarmos de verificar os dados — disse o engenheiro.
 
-— Achou alguma merda?
-
-— Acho que sim.
-
-Não deu tempo de perguntar o quê. Stellar apareceu e chamou-me pra acompanhar a discussão a respeito do Clutcher.
+Aproximei-me da bancada, mas Nox ainda tava comparando os registros. Stellar apareceu e chamou-me pra acompanhar a discussão a respeito do Clutcher.
 
 Ulysses havia conseguido reunir alguns dos moradores na área de cultivo. June trouxe duas cadeiras de um dos alojamentos, e Buni ajudou-a a acomodar uma mulher que tinha dificuldade pra se manter de pé. Reconheci a mãe do rapaz ferido.
 
@@ -64,7 +58,7 @@ Clutcher olhou pro chão.
 
 A mulher ergueu a mão, apontando pros alojamentos.
 
-— O meu filho não consegue ficar em pé por causa de ti!
+— Meu filho não consegue ficar em pé, Clutcher! E você tá aqui dizendo que nem recebeu a porra da peça!
 
 Um dos homens junto à parede queria que expulsássemos Clutcher da cidade. Outro disse que podíamos entregá-lo ao Império, já que o sujeito gostava tanto daqueles filhos da puta. Começaram a discutir.
 
@@ -74,11 +68,7 @@ Ulysses mandou que se calassem.
 
 Clutcher negou. Stellar perguntou se havia contado à companheira de onde pretendia obter a peça.
 
-— Falei que tinha encontrado alguém que conseguia arranjar.
-
-— Ela sabia da menina?
-
-— Não.
+— Falei que tinha encontrado alguém que conseguia arranjar. Ela nem sabia que eu tinha falado da menina, Stellar.
 
 June olhou pra Ulysses.
 
@@ -90,17 +80,13 @@ A mãe do rapaz ferido ficou olhando pra Clutcher. Disse que não queria mais o 
 
 Ulysses perguntou o que eu achava. Tive uma vontade do caralho de mandar que tirasse o desgraçado dali. Mas lembrei da quantidade de vezes em que saíra da Lebargan e entrara na casa de alguém porque um capitão me dissera que precisava de alguma coisa.
 
-— Se mandar ele embora, vai pra onde?
+— E depois que mandar ele embora, meu caro? Vai deixar o desgraçado voltar pro mesmo posto onde arranjou aquela merda de acordo? A gente nem sabe se o filho da puta conhece mais gente aqui.
 
-— Problema dele — respondeu o homem.
+O homem junto à parede fez menção de responder, mas Stellar se adiantou. Queria conferir com Clutcher as encomendas e os contatos que ele utilizava antes de permitir que saísse sozinho.
 
-— Vai procurar o cara do posto outra vez? Vai contar onde a menina tá agora? A gente ainda tem que descobrir se aquele filho da puta conhece mais gente aqui.
+Ulysses olhou pros moradores que ainda tinham condições de trabalhar.
 
-Stellar concordou. Queria conferir com Clutcher as encomendas e os contatos que ele utilizava antes de permitir que saísse sozinho.
-
-— E quem vai ficar cuidando dele? — perguntou Ulysses.
-
-— Não tem um monte de coisa quebrada por aí?
+— E quem vai ficar cuidando dele? Já tô com gente demais precisando de ajuda.
 
 June apontou pras bancadas. Disse que precisaria retirar parte dos recipientes danificados e recuperar a passagem antes de voltar a utilizar o lugar. Havia trabalho que podia ser feito sem que o sujeito tivesse acesso aos comunicadores ou aos terminais.
 
@@ -116,17 +102,13 @@ Saí antes de levarem o sujeito.
 
 Encontrei Buni perto dos depósitos, carregando um recipiente de água com uma das mãos. Ziggy vinha segurando um pedaço da roupa dele, tentando acompanhá-lo. O grandalhão colocou o recipiente no chão e pegou o filho.
 
-— O que vão fazer com o Clutcher?
+— Vão mandar o Clutcher embora, Jasmey?
 
 — Vai trabalhar aqui, com alguém tomando conta dele.
 
-— A June disse que a mulher dele tá machucada.
-
-— Eu sei.
-
 O sujeito ajeitou Ziggy no braço.
 
-— Ela me ajudou a levar umas coisas quando a gente chegou aqui.
+— A June disse que a mulher dele tá machucada. Ela me ajudou a levar umas coisas quando a gente chegou aqui. Queria saber se a Madame podia levar comida pra ela.
 
 Não soube o que responder. Buni me pediu que levasse o recipiente pra Madame.
 
@@ -142,9 +124,11 @@ Ele assentiu.
 
 Madame pediu que avisasse o piloto que havia gente precisando sair deitada. O sujeito disse que a cabine da Boêmia era estreita pra caralho, mas que o compartimento de carga tinha bancos removíveis. A nave tinha uma rampa larga, que costumavam utilizar pra subir recipientes de sucata. A mulher pegou o próprio comunicador e começou a separar os nomes das pessoas que Vivian havia indicado.
 
-— Tem bastante gente que precisa ir embora? — perguntei.
+Olhei pra relação que Madame tava preparando.
 
-— Tem. E a gente não sabe quando vão liberar o transporte regular de novo, querido.
+— Cabe todo mundo que precisa sair deitado?
+
+— Talvez precise fazer mais de uma viagem, querido. E não sabemos quando vão liberar o transporte regular de novo.
 
 Deixei a água perto dela. Vivian estava sentada com Silver do outro lado do depósito. Lumo dormia sobre um pedaço de tecido dobrado entre as duas, e a garota observava o peito dele se mexer.
 
@@ -160,9 +144,9 @@ Vivian apontou pra uma das embalagens que havia deixado junto à bancada e a men
 
 A ruiva fez sinal pra mim. Demorei a entender, e ela repetiu os movimentos, apontando pra Silver e depois pra saída.
 
-— Quer tirar ela daqui?
+— Quer levar a Silver pra outro lugar?
 
-Vivian assentiu.
+Vivian assentiu e apontou pros feridos que Madame tava tentando retirar.
 
 — Tô pensando nisso também.
 
@@ -200,15 +184,15 @@ O sujeito abriu outro arquivo e destacou uma sequência na parte de cima. Era a 
 
 — Isso aqui tava no material que o Hardman trouxe. Consegui recuperar parte da relação de contratos. A identificação é de um serviço oferecido pelo Império.
 
-— Que serviço?
+Nox fez a leitura da descrição que havia recuperado.
 
 — Alteração de memória.
 
-Olhei pro Hardman.
+Olhei pro Seel.
 
-— Igual àquela merda que fizeram com o Seel?
+— É a mesma merda que fizeram com ele, Hardman?
 
-— Os registros descrevem procedimentos para organismos vivos — respondeu o engenheiro. — No caso de Seel, foram substituídas informações armazenadas em componentes artificiais.
+— Estes registros descrevem procedimentos para organismos vivos, Jasmey. No caso de Seel, foram substituídas informações armazenadas em componentes artificiais.
 
 Nox mostrou a relação de entregas associadas ao serviço. Várias entradas tinham o mesmo destino. Pedi que ampliasse uma delas.
 
@@ -240,17 +224,17 @@ Do lado havia uma descrição do lugar de onde a criança fora retirada. Não co
 
 Nox mostrou outro registro associado à fotografia. O garoto tinha sido recolhido numa região habitada. A solicitação seguinte dizia respeito ao transporte dele e de outras crianças até uma instalação do Império.
 
-— E de onde saíram esses pirralhos?
+Procurei a indicação do lugar onde haviam encontrado o garoto.
 
-Nox ampliou as informações.
-
-— Esse aqui tava com uma família. Tem uma ordem de retirada sem autorização dos responsáveis, e outro registro da entrega. Olha o que fizeram depois.
+— Tava com uma família, Badrock — disse Nox. — Olha aqui. Tem uma ordem de retirada sem autorização dos responsáveis, e outro registro da entrega.
 
 O sujeito passou por uma relação de procedimentos. Hardman apontou pra descrição de uma intervenção nas lembranças anteriores ao recolhimento. Havia uma parte destinada à introdução de referências novas e outra em que os responsáveis avaliavam se a criança reconhecia essas referências.
 
-— Que porra de referências?
+— Referências? Que porra quer dizer isso, Hardman?
 
-— Nomes, lugares, acontecimentos — respondeu Hardman. — Há uma avaliação de reconhecimento de uma história pessoal que foi inserida após a coleta.
+O engenheiro apontou para os campos da avaliação.
+
+— Nomes, lugares, acontecimentos. Estavam verificando se ele reconhecia uma história pessoal que haviam inserido depois da coleta.
 
 Olhei novamente pra fotografia do garoto. Nox abriu o documento seguinte, onde havia uma imagem da mesma criança com uma roupa diferente.
 
@@ -294,7 +278,7 @@ Nox tentou. Não apareceu nenhuma correspondência. Hardman pediu que procurasse
 
 Nada.
 
-— Procura Amanda. Eric. Vek. Genrir.
+— Tenta o Eric. E a Amanda. O Vek também... o Genrir.
 
 O sujeito tentou cada um dos nomes. Nenhum resultado que conseguisse associar aos registros de entrega.
 
@@ -302,7 +286,7 @@ O sujeito tentou cada um dos nomes. Nenhum resultado que conseguisse associar ao
 
 Passei a mão pelo rosto.
 
-— E o que ganhavam com isso?
+— A Lebargan pagava por essas crianças? Com o quê, porra?
 
 Nox fechou as imagens. Abriu novamente a relação de contratos e indicou o registro de pagamento. Algumas das entregas estavam associadas a serviços prestados pela Lebargan.
 
@@ -310,11 +294,7 @@ O sujeito abriu a identificação de uma embarcação. Tinha a proa destruída e
 
 Nox ampliou o manifesto. Reconheci o nome do transporte e me inclinei sobre a bancada.
 
-— Volta.
-
-— Aqui?
-
-— Não, porra. Na nave.
+— Volta pra imagem da nave, Nox. Puta merda, deixa eu ver aquela abertura outra vez.
 
 O sujeito abriu a imagem anterior. Reconheci a extensão do casco que faltava junto à seção de carga.
 
@@ -322,9 +302,11 @@ O sujeito abriu a imagem anterior. Reconheci a extensão do casco que faltava ju
 
 Kord olhou pra mim.
 
-— Conhece?
+Kord aproximou-se da bancada.
 
-— Eu fui nessa nave.
+— Badrock?
+
+— Eu fui nessa nave, careca.
 
 Nox abriu o registro do serviço. A identificação da missão aparecia junto a uma relação de três volumes.
 
@@ -342,25 +324,25 @@ Nox destacou uma parte do registro. A confirmação de recebimento mencionava a 
 
 Olhei pro engenheiro.
 
-— O que tinha naquela merda?
+— Tem alguma coisa aí dizendo o que tinha dentro das caixas, Hardman?
 
-Hardman examinou a descrição. Havia uma referência a material destinado aos serviços de processamento do Império, mas não constava a identificação do conteúdo de cada caixa.
+O engenheiro examinou a descrição. Havia uma referência a material destinado aos serviços de processamento do Império, mas não constava a identificação do conteúdo de cada caixa.
 
 — Não consigo determinar.
 
-— Mas era pra eles?
+Apontei pro registro de recebimento.
+
+— Pelo menos dá pra saber pra quem a gente levou aquela merda?
 
 Nox abriu o documento ao qual o registro estava associado. O serviço de recuperação constava entre as operações da Lebargan aceitas para compensar o valor de algumas entregas. A mesma identificação aparecia na relação que incluía as crianças.
 
 Afastei a cadeira. Tinha passado tantas voltas tentando aprender a pilotar aquela porra de Desforra de um jeito que impressionasse a Nastácia. Quando consegui, a mulher me botou pra transportar umas caixas e eu quase perdi o Vek pra trazer o carregamento de volta.
 
-— Jasmey — chamou Hardman.
+Hardman esperou que eu tornasse a olhar pra ele.
 
-— Tô ouvindo.
+— Jasmey, não há nada aqui que indique que você sabia.
 
-— Não há nada aqui que indique que você sabia.
-
-— E daí?
+— Pois eu nem perguntei o que a gente tava levando, Hardman.
 
 O sujeito ficou quieto.
 
@@ -386,7 +368,7 @@ Hardman examinou os códigos.
 
 Kord guardou as referências que conseguiu obter. Pedi que fizesse uma cópia pra mim também.
 
-— Tu vai fazer o quê com isso, Badrock?
+— Vai tentar mostrar pra alguém da Lebargan, Badrock?
 
 — Não sei ainda.
 
@@ -402,7 +384,7 @@ Hardman me encontrou ali.
 
 — Você precisa comer alguma coisa.
 
-— Tu acha que fizeram isso com a Amanda?
+— Será que fizeram isso com a Amanda, Hardman?
 
 O engenheiro ficou ao meu lado.
 
@@ -412,7 +394,7 @@ O engenheiro ficou ao meu lado.
 
 — Lembro do que você me contou.
 
-— E agora vem me chamar de traidor. Tu acha que a desgraçada acredita mesmo nisso?
+— E agora vem me chamar de traidor. Será que a desgraçada acredita mesmo nisso?
 
 — Se alteraram as lembranças dela, talvez acredite.
 
@@ -424,7 +406,7 @@ Olhei pro sujeito.
 
 Tinha vontade de pegar o painel do Nox e jogar aquela porra na cara de todos os Dales que conhecia. Queria ver o Vek repetir as mesmas merdas que me dissera na Lebargan depois de olhar pra fotografia daquele menino.
 
-— Guarda tudo, Hardman. Mesmo o que tu acha que não serve pra nada.
+— Guarda tudo, Hardman. Mesmo o que parece não servir pra porra nenhuma.
 
 — Estamos fazendo cópias.
 
@@ -438,15 +420,15 @@ Stellar tinha ajudado Madame a encontrar espaço pra levar Silver, Vivian e os p
 
 Stellar olhou pro sujeito.
 
-— Que conversa é essa?
+— A Madame já tá arranjando lugar pra ela, Ulysses.
 
-— Vocês trouxeram ela pra cá e o Império fez aquela merda toda. Não vou deixar que saiam com a única coisa que a gente pode usar contra eles.
+— Pois diga que espere. Vocês trouxeram a menina pra cá e o Império fez aquela merda toda. Não vou deixar que saiam com a única coisa que talvez faça aqueles caras recuarem.
 
-— Que coisa, porra? — perguntei.
+— Porra, Ulysses, até você com essa merda agora?
 
 O homem apontou pro painel de Nox.
 
-— Esses registros aí dizem que ela tem alguma coisa a ver com o que eles fazem. Descobre como utilizar a menina.
+— Esses registros dizem que ela tem alguma coisa a ver com o que eles fazem. Descobre como utilizar a menina.
 
 — A gente tá tentando descobrir o que ela é.
 
@@ -460,7 +442,7 @@ Hardman tirou os óculos.
 
 Nox fechou a projeção.
 
-— Valor pro Império, Ulysses. Não sei se ela consegue fazer porra nenhuma do que tu tá pensando.
+— Valor pro Império, Ulysses. Não sei se ela consegue fazer porra nenhuma do que você tá pensando.
 
 Ulysses olhou pra nós.
 
@@ -468,7 +450,7 @@ Ulysses olhou pra nós.
 
 — E vai botar uma menina na frente deles?
 
-— Tu me garante que vão deixar a gente em paz depois que vocês saírem?
+— Você me garante que vão deixar a gente em paz depois que vocês saírem?
 
 Não respondi. O sujeito esperou um pouco, depois chamou Stellar pra conversar sobre a próxima viagem da Boêmia.
 
@@ -480,13 +462,13 @@ Ulysses esfregou a testa.
 
 Stellar saiu com ele. Hardman voltou a colocar os óculos e pediu que Nox continuasse a leitura.
 
-— Porra, Hardman, passa uma volta inteira mexendo nessas coisas e na hora que a gente precisa de uma resposta tu não sabe dar nenhuma.
+— Porra, Hardman, a gente passou esse tempo todo mexendo nessas coisas. Não tem um jeito de descobrir logo o que a menina consegue fazer?
 
 Nox ergueu a cabeça. Kord parou de mexer no comunicador.
 
 — Acabei de lhe explicar o que conseguimos descobrir — respondeu o engenheiro.
 
-— Que a gente precisa descobrir mais. Essa porra até o Buni consegue me dizer.
+— Que precisa descobrir mais. Pra me dizer essa porra eu podia ter trazido o Buni.
 
 O careca fez uma careta.
 
@@ -508,7 +490,7 @@ O engenheiro saiu. Fui atrás do desgraçado, que já tava perto das bancadas de
 
 — E quando não tenho a resposta que você quer, faz questão de me ridicularizar na frente de todos.
 
-— Ah, Hardman, a gente se conhece faz um tempão. Tu sabe que eu tô brincando.
+— Ah, Hardman, a gente se conhece faz um tempão. Você sabe que eu tô brincando.
 
 — Eu sei quando está brincando. Também sei quando quer que os outros riam de mim.
 
@@ -516,7 +498,7 @@ O sujeito me olhou por um instante. Tinha uma vermelhidão no rosto que eu já v
 
 — Você me apresentou a gente que mal conhecia dizendo que eu era insuportável. Já me mandou calar a boca quando estava tentando evitar que se machucasse. E eu continuo fazendo o trabalho porque há pessoas que precisam dele. Não deveria ter de suportar isso para ficar com vocês.
 
-— Porra, cara, não é só contigo que eu falo assim.
+— Porra, cara, eu falo assim com todo mundo.
 
 — Então talvez devesse ouvir os outros também.
 
@@ -530,7 +512,7 @@ O sujeito saiu sem responder. Fiquei com vontade de ir atrás dele e mandar que 
 
 Kord tirou o comunicador do bolso. Tinha recebido uma mensagem no horário que O’reilly havia combinado antes de partirmos. Leu o registro, aproximou-se do painel e chamou-me.
 
-— Badrock, o barbudo tá querendo falar contigo.
+— Badrock, o barbudo tá chamando a gente.
 
 O careca abriu a comunicação através do contato que O’reilly deixara, que encaminhou a chamada ao relé utilizado pela Fera. Levou algum tempo até que ouvíssemos a voz dele.
 
@@ -540,7 +522,7 @@ O careca abriu a comunicação através do contato que O’reilly deixara, que e
 
 — A gente conseguiu fechar uns serviços de transporte. A Costurada voltou. O Zekko arranjou mais dois sujeitos pras máquinas.
 
-— Beleza. Tô precisando falar contigo a respeito da menina.
+— Beleza. Preciso te contar uma coisa a respeito da menina.
 
 — Antes disso, olha o que tô te mandando.
 
@@ -548,7 +530,7 @@ A mensagem chegou com uma imagem de uma embarcação e a identificação que O�
 
 Tive vontade de arrancar o painel da mão do careca.
 
-— Onde é que tu tá, porra?
+— Onde é que você tá, porra?
 
 — A Lebargan apareceu perto de uma das rotas que a gente tava usando. Um dos transportes que faz serviço pra nós avisou. Consegui me aproximar o suficiente pra confirmar.
 
@@ -560,7 +542,7 @@ O barbudo encaminhou outra informação. Kord abriu a carta e tentou localizar a
 
 — Tô seguindo a nave, irmão. Queria saber pra onde eles tão indo antes de voltar.
 
-— Tu tá SEGUINDO A LEBARGAN?
+— TÁ SEGUINDO A LEBARGAN, PORRA?
 
 — De longe, Jasmey. Ainda não...
 
@@ -610,7 +592,7 @@ Expliquei ao Buni que O’reilly havia encontrado a Lebargan. O grandalhão olho
 
 — A gente vai ter que ir lá?
 
-— Tu fica aqui, grandalhão. Quero que cuide dos meninos e da Silver.
+— Fica aqui, grandalhão. Quero que cuide dos meninos e da Silver.
 
 Buni olhou pra mim durante um tempo.
 

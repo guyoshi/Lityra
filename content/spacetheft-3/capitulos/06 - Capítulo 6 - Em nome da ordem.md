@@ -382,7 +382,7 @@ O barbudo não soltou meu braço imediatamente.
 
 Seguimos Vek. A passagem que levava ao salão de conselho tinha sido revestida com placas novas. As projeções azuis indicavam os acessos restritos. Em alguns pontos ainda era possível ver as marcas das antigas paredes por baixo das placas. Hardman diminuiu o passo junto a um painel e precisou que Kord o chamasse.
 
-Dock tava esperando diante da porta.
+Dock tava esperando diante da porta, junto a um dos guardas que costumavam fazer serviço naquela entrada.
 
 — Badrock.
 
@@ -394,7 +394,7 @@ O sujeito manteve a mão junto ao cinturão.
 
 — O Vek disse que podíamos entrar com elas.
 
-— A capitã mudou a instrução.
+— O guarda recebeu outra instrução da capitã.
 
 Hardman parou ao meu lado. O’reilly tirou a própria pistola do cinturão e a entregou ao guarda que se encontrava perto de Dock. Kord e Hardman fizeram o mesmo. Os três homens da Fera começaram a retirar as armas. Seel permaneceu onde estava.
 
@@ -402,7 +402,7 @@ Hardman parou ao meu lado. O’reilly tirou a própria pistola do cinturão e a 
 
 — Não vai conseguir tirar os braços dele, cara — respondi.
 
-Dock olhou pro Vek. O sujeito falou alguma coisa em voz baixa, e Dock abriu a passagem. Entreguei minha pistola e a espada. Não tirei a jaqueta. Seel entrou conosco.
+Dock olhou pro guarda. Vek confirmou que o androide podia entrar. Entreguei minha pistola e a espada, e o guarda liberou a passagem. Não tirei a jaqueta. Seel entrou conosco.
 
 A primeira pessoa que vi lá dentro foi o Major. O desgraçado ocupava um espaço do caralho perto da mesa. Tinha placas de metal grossas sobre os ombros e os antebraços, com algumas partes da estrutura interna aparentes junto ao pescoço. O Magistrate permaneceu ao lado da capitã, tão ereto que a lança que segurava quase parecia uma extensão do corpo. Tinha feito missões com os dois quando o Jelles ainda recebia ordens daquela cadeira. O Major podia até ter trocado umas placas desde aquela época, mas continuava com a mesma cara de quem tava esperando alguém fazer merda.
 

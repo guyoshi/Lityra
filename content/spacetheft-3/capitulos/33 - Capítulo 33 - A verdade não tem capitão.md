@@ -812,13 +812,13 @@ Hardman abriu o estojo do Astrolábio. Buni ficou perto da cadeira, olhando na d
 
 O rapaz veio até nós.
 
-— Tem gente tentando voltar pra enfermaria. A Sifra tava cuidando dos meninos quando a gente saiu de lá. Posso te levar até a entrada.
+— Tem gente tentando voltar pra enfermaria. Eu tava de guarda lá quando trouxeram os meninos. A Sifra tava cuidando deles. Posso te levar até a entrada.
 
 Buni olhou pra ele.
 
 — Tu sabe onde eles tão?
 
-— Vi o Vek voltar com os pequenos. A mulher que cuida dos doentes levou eles pra um alojamento de lá. Não sei se a mãe chegou depois.
+— Vi o Vek voltar com os pequenos. A Sifra levou eles pra um alojamento de lá. Não sei se a mãe chegou depois.
 
 O grandalhão agarrou meu braço.
 
@@ -834,7 +834,7 @@ Hardman mostrou o painel.
 
 — Acredito que sim.
 
-Kord abriu o comunicador pra chamar O’reilly. Dock pediu a dois dos Dales que o acompanhassem até o acesso da enfermaria.
+Kord abriu o comunicador pra chamar O’reilly. Dois dos Dales que haviam ficado junto à entrada se ofereceram pra acompanhar Dock até a enfermaria.
 
 Olhei mais uma vez pra Amanda. A menina tinha apoiado a testa sobre a mão do Vek.
 

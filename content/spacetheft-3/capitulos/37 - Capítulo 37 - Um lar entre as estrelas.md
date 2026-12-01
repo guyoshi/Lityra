@@ -38,7 +38,7 @@ Dei um passo pro lado.
 
 — Dá pra sair da frente aí, querido?
 
-Comecei a rir. Os dois levaram a placa até a abertura que haviam deixado disponível junto à parede. A Dalia apareceu do outro lado e mostrou onde pretendia colocá-la. Fiquei um tempinho ajudando o pessoal a segurar a porra da peça, até que o Dock veio me buscar.
+Comecei a rir. Os dois levaram a placa até a abertura que haviam deixado disponível junto à parede. A Dalia apareceu do outro lado e mostrou onde pretendia colocá-la. Fiquei um tempinho ajudando o pessoal a segurar a porra da peça, até que o Dock veio me buscar. O Briggs tinha mandado o rapaz levar ao núcleo a relação das crianças que ainda aguardavam transporte.
 
 — O Hardman tá procurando você.
 
@@ -396,23 +396,23 @@ Sentei perto dele.
 
 Fiquei mais um tempinho com o sujeito. Nox encontrou a peça que procurava e pediu que eu sustentasse a proteção enquanto tentava encaixá-la. O Seel mostrou-me de que lado devia segurar. Fiz o que pediu.
 
-Quando saí da oficina, encontrei Dock com uma relação dos transportes que ainda iam partir. Perguntei se tinha alguma notícia de Amanda.
+Quando saí da oficina, encontrei Samara com uma relação dos transportes que ainda iam partir. Perguntei se tinha alguma notícia de Amanda.
 
 — Ela saiu num dos transportes de passageiros.
 
-O rapaz mostrou-me o registro. A garota tinha partido algumas voltas depois de se despedir do Vek. Havia retirado algumas coisas dos alojamentos e pedido que não encaminhassem informações sobre sua viagem sem autorização.
+A mulher mostrou-me o registro. A garota tinha partido algumas voltas depois de se despedir do Vek. Havia retirado algumas coisas dos alojamentos e pedido que não encaminhassem informações sobre sua viagem sem autorização.
 
 Devolvi o painel.
 
-— Tá bom, Dock.
+— Tá bom, Samara.
 
 — Quer que eu tente falar com ela?
 
-Balancei a cabeça. O rapaz guardou o aparelho.
+Balancei a cabeça. A mulher guardou o aparelho.
 
 — Se ela mandar alguma mensagem, me avisa.
 
-Ele assentiu. Ficou comigo até que chegássemos à escada da cabine e depois foi ajudar o Briggs.
+Ela assentiu e voltou ao posto.
 
 Mandei o Kord escolher o lugar onde a gente ia beber. O sujeito encontrou um alojamento que o pessoal ainda não havia ocupado, com uma mesa grande e um visor que dava pra parte de cima de uma das torres. O O’reilly conseguiu arranjar comida com os trabalhadores da doca. Quando cheguei, Buni tava tentando descobrir como distribuir os bancos.
 
@@ -843,7 +843,7 @@ O engenheiro tava sentado diante da Carta Estelar, com o apoio de caminhada enco
 
 — Claro, cara.
 
-Sentei no posto ao lado do sujeito. O Dock confirmou que os responsáveis pelas torres e pela manutenção estavam preparados pra viagem. Kurt tinha ido ajudar Zekko a verificar uma das conexões perto das máquinas. Hardman abriu a comunicação com ele, recebeu a confirmação e pediu que o pessoal desocupasse as plataformas.
+Sentei no posto ao lado do sujeito. A Samara confirmou que os responsáveis pelas torres e pela manutenção estavam preparados pra viagem. Kurt tinha ido ajudar Zekko a verificar uma das conexões perto das máquinas. Hardman abriu a comunicação com ele, recebeu a confirmação e pediu que o pessoal desocupasse as plataformas.
 
 As velas começaram a se abrir.
 

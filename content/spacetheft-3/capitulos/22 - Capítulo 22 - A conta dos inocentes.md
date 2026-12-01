@@ -10,9 +10,9 @@ Era Kord. O careca apareceu na porta com o comunicador na mão.
 
 Peguei a pistola e o paralisador quântico que tinha trazido da Costurada, vesti a jaqueta e enfiei os pés nas botas antes de sair com ele. Deu tempo de ver Hardman atravessar a passagem que levava à oficina de Nox. Um monte de gente vinha na direção contrária. Uma mulher carregava uma criança que berrava com as mãos sobre as orelhas.
 
-— De onde tão vindo? — perguntei.
+— O que a Stellar falou, Kord? É o Império?
 
-— Do terminal, porra! A Stellar falou que tem nave lá fora.
+— Tem nave lá fora, Badrock! Tão atirando do lado do terminal.
 
 O careca tentou chamar Vivian. A ruiva não respondeu, mas o comunicador do Buni apareceu entre os registros. Kord chamou o grandalhão e ouviu a voz dele no meio de uma porrada de gritos.
 
@@ -24,11 +24,11 @@ Corremos pela passagem. Tinha gente descendo das pontes e um sujeito tentava abr
 
 Encontrei Madame na entrada do alojamento. A mulher tinha colocado Lumo junto ao peito e tentava prender uma das tiras que sustentavam o tecido. Buni veio de dentro com Ziggy nos braços. Vivian tava atrás dele, levando Silver pela mão.
 
-— A gente precisa sair daqui, querido — disse Madame.
+— Vamos levar as crianças pros depósitos, querido. O Buni abriu caminho pra lá — disse Madame.
 
-— Tem como passar por aquele lugar que o Buni limpou?
+— E a porta que dá lá pra fora?
 
-— Tem. Só não sei se a porta lá de fora tá livre.
+— Ainda não consegui falar com o pessoal de lá.
 
 Silver olhou na direção de onde vinham os estrondos.
 
@@ -36,15 +36,11 @@ Silver olhou na direção de onde vinham os estrondos.
 
 Vivian abaixou-se diante dela e fez o sinal que utilizava pra pedir que esperasse. Silver apertou a mão da ruiva.
 
-— Kord, vai com elas — falei.
+— Kord, vai com elas. Vou achar o Ulysses.
 
-O careca olhou na direção da oficina.
+O careca olhou na direção da oficina antes de pegar a bolsa que Madame lhe estendeu.
 
-— E vocês?
-
-— Vou achar o Ulysses.
-
-Madame entregou ao Kord a bolsa que havia preparado pros pequenos. Vivian já havia prendido a bolsa médica ao corpo. Kord guardou o comunicador e ajeitou a alça da outra bolsa sobre o ombro.
+Vivian já havia prendido a bolsa médica ao corpo. Kord guardou o comunicador e ajeitou sobre o ombro a alça da bolsa dos pequenos.
 
 Buni chamou June. O grandalhão queria que a mulher os acompanhasse, mas ela apontou pras pessoas que vinham descendo de uma das pontes.
 
@@ -64,13 +60,13 @@ Nox terminou de copiar os arquivos que vinha examinando pra uma unidade pequena 
 
 O engenheiro guardou a unidade junto ao Astrolábio. Pedi ao Seel que viesse comigo.
 
-— Quero ir até a entrada — respondeu ele.
+— Quero ajudar os trabalhadores que ficaram na entrada — disse ele, conferindo o indicador do braço.
 
-— É pra lá que eu vou, porra.
+— Bora, cara. É pra lá que eu vou.
 
 Galáxia pegou o braço do androide antes que ele passasse pela porta.
 
-— Toma cuidado, querido.
+— Toma cuidado, querido. Se precisar de ajuda, chama a gente.
 
 Seel olhou pra mão dela.
 
@@ -80,19 +76,17 @@ A mulher soltou-o. Nox chamou Galáxia e pediu que o ajudasse a levar algumas co
 
 Encontrei Ulysses perto da primeira ponte. O sujeito tinha um corte na testa e tava discutindo com Stellar, que segurava um comunicador em uma das mãos e uma arma na outra.
 
-— Mandaram a gente entregar a menina — disse ela assim que me viu.
+— Os homens do Império falaram com o pessoal do portão, Badrock. Queriam que a gente entregasse a menina — disse Stellar assim que me viu.
 
-— Quem mandou?
+— Como é que esses filhos da puta sabem que ela tá aqui?
 
-— Os homens do Império. Falaram com o pessoal do portão antes de começar a atirar.
-
-Ulysses apontou pro corredor que levava à superfície.
+Stellar balançou a cabeça. Ulysses apontou pro corredor que levava à superfície.
 
 — Tão vindo por ali.
 
-— Quantos?
+— O pessoal da entrada conseguiu ver quantos eram?
 
-— Sei lá, Badrock! Um bando de filho da puta!
+— Mal conseguiram sair de lá, Badrock!
 
 O sujeito chamou dois moradores que carregavam armas. Mandou que o acompanhassem até a entrada pra retirar quem ainda estava lá. Stellar conseguiu falar com um dos guardas, que explicou que a primeira porta havia sido destruída. Ainda havia uma segunda fechada, mas os homens do Império estavam tentando atravessá-la.
 
@@ -106,11 +100,9 @@ O guarda respondeu que havia dois feridos perto do controle da porta. O sujeito 
 
 Stellar me segurou pelo casaco.
 
-— Tem um monte de gente tentando sair por aquele corredor. Não vai começar a atirar antes de ver quem tá na tua frente.
+— Espera o pessoal passar, querido. Ainda tem morador vindo daquele lado.
 
-— Eu sei, Stellar.
-
-Ela me soltou. Fomos os quatro até a passagem, com os dois moradores. O ar começou a ficar cheio de poeira. Havia uma parte da parede desprendida do teto e as luzes de um dos lados tinham parado de funcionar.
+Baixei a pistola. Ela me soltou. Fomos os quatro até a passagem, com os dois moradores. O ar começou a ficar cheio de poeira. Havia uma parte da parede desprendida do teto e as luzes de um dos lados tinham parado de funcionar.
 
 O primeiro sujeito que encontramos tava sentado no chão, segurando a perna. Seel agachou-se e perguntou se conseguia andar. O homem tentou se levantar e desistiu.
 
@@ -132,7 +124,7 @@ Um pedaço de metal saiu da abertura da porta e bateu no chão. Vi uma luz passa
 
 O disparo arrancou parte do revestimento da parede. Abaixei-me atrás de uma estrutura que sustentava o teto. Ulysses ficou do outro lado da passagem.
 
-— Tão querendo derrubar a porra da porta! — gritou ele.
+— A OUTRA PLACA VAI CAIR! — gritou ele.
 
 Seel olhou pro indicador da própria arma.
 
@@ -152,9 +144,7 @@ Ulysses chamou pelo comunicador. Pediu que o pessoal que ainda estivesse nos ní
 
 Mais dois homens passaram pela abertura. Stellar atirou contra um deles e se abaixou quando ouviu a arma do outro. Seel levantou o braço, mas o indicador ainda estava vermelho.
 
-— Espera, cara!
-
-Peguei a pistola com as duas mãos. Uma descarga atingiu a estrutura atrás da qual eu tava. Senti uns pedaços de material baterem no meu rosto. Porra, tinha saudade nenhuma de ficar preso numa passagem da Lebargan esperando alguém vir buscar a gente.
+Seel tornou a baixar o braço antes que precisasse avisá-lo. Peguei a pistola com as duas mãos. Uma descarga atingiu a estrutura atrás da qual eu tava. Senti uns pedaços de material baterem no meu rosto. Porra, tinha saudade nenhuma de ficar preso numa passagem da Lebargan esperando alguém vir buscar a gente.
 
 Stellar apontou pra uma porta junto à parede.
 
@@ -184,9 +174,9 @@ Nox abriu espaço. O sujeito pediu que não utilizássemos a passagem principal,
 
 — Jasmey, a Vivian está perto da saída de serviço. Buni precisa de ajuda.
 
-— O que aconteceu?
+Hardman apontou pro corredor que levava aos alojamentos.
 
-— Caiu parte de uma estrutura no caminho. Ainda estão tentando liberar a passagem.
+— Caiu parte de uma estrutura no caminho. Buni não consegue deslocá-la sozinho.
 
 Pedi ao Seel que fosse com o engenheiro. O androide examinou a região por onde tínhamos vindo e perguntou se eu conseguiria ficar com Stellar.
 
@@ -202,21 +192,21 @@ Uma mulher caiu perto da escada.
 
 Stellar foi até ela. Tinha gente demais atrás do sujeito que vinha na nossa direção. Peguei o paralisador e acertei-o quando ele passou entre duas pessoas. O desgraçado perdeu os movimentos e caiu sobre a ponte. Ulysses acompanhou o movimento dos outros dois, e o homem da frente recuou. Conseguimos atravessar a plataforma e ajudar a mulher a alcançar a escada.
 
-— Tão querendo chegar nas oficinas — disse Ulysses.
+— Se atravessarem a próxima ponte, vão cair nas oficinas — disse Ulysses.
 
-— Tão querendo chegar na menina.
+— Dá pra chegar na área de cultivo por lá?
 
 O sujeito olhou pra mim.
 
-— Pois é. Eu sei.
+— Dá pra chegar na casa de um monte de gente, Badrock.
 
 Stellar chamou os moradores que estavam perto da escada. Dois deles ajudaram a mulher ferida a descer. Entreguei o paralisador ao sujeito que ficou vigiando o prisioneiro e expliquei que o efeito não durava pra sempre. O Ulysses pediu que deixasse a arma com o pessoal dos alojamentos depois de levar o homem pra um lugar seguro. Ulysses conseguiu falar com o pessoal da outra entrada e descobriu que havia homens do Império impedindo os veículos de se aproximarem da cidade.
 
 A saída de serviço não podia ser nossa única opção.
 
-— Tem outro lugar pra levar o pessoal? — perguntei.
+— A entrada de serviço pode tá cercada também, Ulysses. Tem onde colocar essas pessoas sem precisar sair da cidade?
 
-— Os depósitos mais afastados. A gente consegue chegar lá por dentro.
+— Nos depósitos mais afastados. Dá pra chegar lá por dentro.
 
 Stellar pediu que avisasse Madame. Ulysses chamou Kord pelo comunicador. O careca respondeu que estavam tentando alcançar justamente a região dos depósitos. O grandalhão havia encontrado uma parte da estrutura caída diante da passagem, e June vinha com mais gente.
 
@@ -250,11 +240,11 @@ Descemos da plataforma. Encontrei Clutcher ajudando um homem a carregar um recip
 
 Ela se apoiou no outro homem. Clutcher ficou olhando enquanto os dois seguiam na direção que Stellar havia indicado.
 
-— Cadê a tua mulher? — perguntei.
+— Sua mulher tá com o pessoal do cultivo, Clutcher?
 
-— Tá lá com o pessoal do cultivo.
+— Tá lá. Preciso ir buscar ela.
 
-— Vai pra lá, cara. Não fica no meio dessa merda.
+— Vai pelo lado dos alojamentos, cara. Tem gente saindo das oficinas.
 
 Ele assentiu e saiu. Voltei a acompanhar Ulysses.
 
@@ -262,9 +252,9 @@ Conseguimos alcançar a região das bancadas pouco depois. Havia uma parte da es
 
 Madame tava perto da porta, com Lumo junto ao peito. Ziggy chorava no colo de June, que já havia chegado com os trabalhadores e ajudava Madame. Vivian tinha levado Silver pra uma região afastada da poeira e tentava acalmá-la.
 
-— O que precisa fazer, Hardman?
+Estendi a mão de metal na direção da viga. Hardman mandou que não tocasse nela.
 
-— Não mexa nesta parte. Precisamos de algo que mantenha a estrutura apoiada quando retirarmos as pessoas.
+— Preciso que me ajude a trazer um apoio, Jasmey. Não adianta levantarmos a estrutura se ela cair quando Buni precisar soltá-la.
 
 O engenheiro mostrou a um dos trabalhadores onde poderiam colocar um suporte que June havia recuperado perto das bancadas. Ajudei-o a levar aquela porra até lá. Buni chamou o Seel.
 
@@ -276,7 +266,7 @@ O grandalhão pegou a parte inferior da viga. Hardman pediu que esperasse até q
 
 Tinha gente demais tentando passar ao mesmo tempo.
 
-— DEIXA AS CRIANÇAS, PORRA! — gritei.
+— DEIXEM AS CRIANÇAS PASSAREM, PORRA! — gritei.
 
 Madame pediu que os adultos que conseguiam andar ajudassem os outros a atravessar. Pediu que uma mulher que conhecia pegasse Ziggy no colo de June e passou com Lumo junto ao corpo. Kord veio atrás, levando a bolsa dos pequenos e ajudando a mulher com Ziggy.
 
@@ -298,7 +288,7 @@ Hardman chamou Buni. O suporte havia sido ajustado, e Seel conseguiu baixar a vi
 
 Buni olhou pra passagem.
 
-— Ainda tem gente lá?
+— E o pessoal que tava lá em cima, June? Conseguiu sair?
 
 Ulysses disse que mandara os moradores da região mais alta seguirem por outro caminho. June pediu ao grandalhão que fosse ajudar Madame.
 
@@ -322,13 +312,17 @@ Stellar e Ulysses tinham acabado de chegar. Mostrei aos dois a indicação que K
 
 Galáxia apareceu antes de partirmos. A mulher tinha ajudado Nox a trazer outros moradores e vinha procurar Seel. O androide examinou a proteção do ombro diante dela.
 
-— Isso foi um disparo?
+Galáxia aproximou a mão da marca escura, sem tocar na placa.
 
-— Sim. Não afetou a movimentação.
+— Levanta o braço um pouquinho pra mim, querido.
+
+Seel levantou-o.
+
+— O impacto não afetou a movimentação.
 
 Ela olhou pro Nox.
 
-— Depois a gente arruma, querido.
+— Depois a gente arruma.
 
 Seel assentiu. Antes que pudesse pedir que viesse conosco, ouvi um grito do corredor que levava aos depósitos. Um dos moradores recuou pela porta, e um sujeito armado veio atrás dele.
 
@@ -338,7 +332,7 @@ Galáxia empurrou o morador pro lado da bancada. O homem tentou agarrá-la pelo 
 
 O sujeito apanhou uma corda dos depósitos. Olhei pra Galáxia.
 
-— Porra, não sabia que tu brigava assim.
+— Porra, Galáxia, não sabia que você brigava assim.
 
 — Experimenta cantar em uns bares daqui, Badrock. Aprende rapidinho.
 
@@ -378,19 +372,17 @@ O trabalhador que havia ido verificar as salas voltou com um sujeito que tinha p
 
 Kord avisou que as indicações de alguns dos transmissores haviam se deslocado em relação à posição que registrara antes. Stellar conseguiu falar com os responsáveis pelas entradas que ainda funcionavam. Os moradores continuavam resistindo, e um dos homens que vigiavam a superfície informou que havia embarcações do Império começando a recolher pessoal.
 
-— Eles tão indo embora? — perguntei.
+— Então manda o pessoal esperar mais um pouco, Stellar. Não quero ninguém saindo pra encontrar esses desgraçados.
 
-— Uma parte — respondeu Stellar. — Não sei quanto tempo vão ficar lá fora.
+— Nem sabemos se todas as naves tão indo embora, querido.
 
 Ulysses pediu que ninguém saísse dos depósitos. Os guardas haviam conseguido manter fechados os acessos mais próximos dos alojamentos e os homens do Império estavam deixando de avançar. Ainda precisávamos ter certeza de que não havia mais nenhum deles dentro da cidade.
 
 Encontramos outros moradores perto das oficinas. Tinham conseguido encurralar um guarda, que havia largado a arma depois de ser atingido na perna. Ulysses pediu que o deixassem sentado e chamou uma mulher que trabalhava com Vivian pra examinar o ferimento.
 
-— Pra que tu veio aqui? — perguntei.
+— Quem mandou vocês entrarem na cidade? — perguntei.
 
-O sujeito olhou pra mim e ficou quieto.
-
-— Quer que eu pergunte de novo?
+O sujeito olhou pra mim e ficou quieto. Aproximei-me um pouco mais.
 
 Stellar me afastou um pouquinho. O guarda olhou pro Ulysses.
 
@@ -398,15 +390,13 @@ Stellar me afastou um pouquinho. O guarda olhou pro Ulysses.
 
 Ulysses olhou pra Stellar.
 
-— Como sabia disso?
+— Quem passou esse endereço pra vocês? — perguntou Ulysses.
 
 O homem fez um movimento de cabeça.
 
-— Não sei. A informação veio do posto.
+— A informação veio do posto de controle de carga em Luméria. Não sei quem mandou.
 
-— Que posto?
-
-— O de controle de carga em Luméria. Ulysses perguntou se havia mais homens na cidade. O guarda disse que não sabia, e o sujeito que o vigiava ficou com a arma apontada pro chão, esperando que a mulher terminasse de examinar a perna.
+Ulysses perguntou se havia mais homens na cidade. O guarda disse que não sabia, e o sujeito que o vigiava ficou com a arma apontada pro chão, esperando que a mulher terminasse de examinar a perna.
 
 Deixamos o guarda sob vigilância. Ulysses queria examinar a região do cultivo antes de permitir que as pessoas voltassem aos alojamentos.
 
@@ -436,11 +426,9 @@ Stellar colocou sobre a mesa o comunicador que havíamos recolhido na plataforma
 
 — O guarda disse que sabia onde a menina tava.
 
-Nox olhou pra ela.
+Nox ergueu a cabeça.
 
-— Como?
-
-— Alguém contou.
+— Então eles sabiam mais do que o pessoal do terminal devia saber.
 
 Ulysses passou a mão pela testa. Disse que só tinha informado o pessoal que trabalhava perto dos alojamentos e os que participaram da reunião. Stellar começou a citar as pessoas que haviam comparecido, mas Hardman interrompeu.
 
@@ -470,25 +458,23 @@ Peguei o aparelho. Havia a identificação de uma encomenda de componentes e a c
 
 Tinha escrito o nome de Silver e o lugar onde havíamos levado a menina.
 
-— Tu mandou isso pra quem? — perguntei.
+— Quem é esse filho da puta que tá falando com você, Clutcher?
 
-— Um cara que trabalhava no posto de Luméria.
-
-— Pra quem, porra?!
-
-— Ele trabalha com o pessoal do Império! Eu não sabia que iam vir desse jeito!
+— Um cara do posto de Luméria. Ele trabalha com o pessoal do Império, Badrock. Eu não sabia que iam vir desse jeito!
 
 Stellar pegou o aparelho da minha mão. Leu as mensagens. A mulher voltou ao registro que Clutcher havia recebido.
 
-— Tu pediu uma peça em troca disso?
+— Clutcher, você negociou isso por uma conexão?
 
 O sujeito olhou pra mulher que havia deixado junto aos outros.
 
 — Faz um bocado de tempo que a gente tá procurando. O braço dela tá parando de funcionar. Tem coisa que o Nox não consegue consertar sem a conexão certa. O homem falou que podia liberar uma das que tinham recolhido.
 
-— E contou onde a menina tava em troca da peça?
+Stellar apontou pro lugar onde ele havia escrito o nome de Silver.
 
-— Ele disse que mandaria alguém buscar. Que não precisava envolver mais ninguém.
+— Sabia que viriam buscar a menina.
+
+— Disse que mandaria alguém. Que não precisava envolver mais ninguém.
 
 Ulysses agarrou Clutcher pela roupa.
 
@@ -510,13 +496,13 @@ Tive vontade de enfiar a mão de metal na cara dele. Dei um passo na sua direç�
 
 Olhei pro Clutcher. O sujeito continuava junto à parede, com uma das mãos no lugar onde Ulysses havia agarrado sua roupa.
 
-— Tu viu a garota aqui? — perguntei.
+— Você viu a Silver com os filhos do Buni, não viu?
 
 Clutcher assentiu.
 
 — Ela tava com as crianças.
 
-— E mandou vir buscar ela mesmo assim.
+— Pois é. E mesmo assim falou pra virem buscar ela.
 
 Ele baixou a cabeça.
 
@@ -532,7 +518,7 @@ Fiquei olhando pro sujeito. Tinha atravessado uma porrada de coisa pra tentar en
 
 Lembrei do que tinha perguntado ao Hardman quando encontramos Silver. Se a menina conseguia fazer alguma coisa com a memória da Amanda. Nem tinha passado pela minha cabeça perguntar à garota o que ela queria.
 
-— Por que tu veio contar? — perguntou Stellar.
+— Por que resolveu mostrar isso pra gente agora? — perguntou Stellar.
 
 Clutcher levou uma mão ao rosto.
 
@@ -572,7 +558,7 @@ Silver baixou a cabeça.
 
 A menina ficou quieta.
 
-— Mas tu não vai com eles, Silver.
+— Não vou entregar você pra eles, Silver.
 
 Ela olhou pra mim.
 
@@ -588,7 +574,7 @@ Ulysses apareceu na porta. O sujeito olhou pra Silver e me chamou.
 
 Fui até ele.
 
-— Quero falar contigo quando o Nox terminar de olhar aqueles arquivos — disse.
+— Quando o Nox terminar de olhar aqueles arquivos, quero conversar com você — disse.
 
 — Tá bom.
 
