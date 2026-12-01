@@ -80,7 +80,11 @@ Vek sustentou meu olhar durante alguns instantes.
 
 A imagem desapareceu outra vez.
 
-Fomos preparar a Costurada. Hardman passou na oficina pra buscar a pistola, mas deixou o Astrolábio no compartimento trancado. O equipamento não nos ajudaria a convencer ninguém dentro da Lebargan, e o engenheiro não pretendia entregá-lo àquela mulher. Pedi ao Kord que viesse conosco. O careca fez uma cara do caralho quando ouviu o pedido e foi procurar Vivian.
+Fomos preparar a Costurada. Hardman passou na oficina pra buscar a pistola, mas deixou o Astrolábio no compartimento trancado. Perguntei se conseguira arranjar mais carga pro Temparalizador. O sujeito abriu uma caixa e mostrou a célula inutilizada depois do que acontecera na Arca.
+
+— Ainda não tenho outra, Jasmey. E não haveria como atravessar uma barreira fechada com o aparelho. A primeira vez funcionou porque a passagem já estava liberada.
+
+Deixei também o paralisador na Costurada. Não queria entregar outra arma roubada aos Dales durante a revista. O equipamento não nos ajudaria a convencer ninguém dentro da Lebargan, e o engenheiro não pretendia entregá-lo àquela mulher. Pedi ao Kord que viesse conosco. O careca fez uma cara do caralho quando ouviu o pedido e foi procurar Vivian.
 
 Genrir queria vir também. Precisava que o sujeito ficasse na Fera pra ajudar os pilotos a lidar com os canhões.
 
@@ -140,7 +144,7 @@ O espaço adiante da Costurada foi escurecendo à medida que nos aproximávamos.
 
 — É a barreira?
 
-— É.
+— O campo que esconde a Lebargan. A proteção do convés fica do outro lado. Não passa por ela sem a autorização dos vigias.
 
 Seel confirmou a frequência de aproximação que Vek havia enviado. Reduzi a velocidade e mantive a trajetória indicada. Um laser atravessou o vidro e deixou a cabine vermelha. Kord se encolheu no assento.
 
