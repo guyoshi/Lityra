@@ -32,7 +32,7 @@ Amanda sorriu. Vek guardou o painel.
 
 Ela desejou-lhe boa viagem. Acompanhou o rapaz com os olhos até que entrasse na embarcação e seguiu para o outro lado da doca, onde Nastácia a esperava com o Magistrate.
 
-A capitã pediu que se acomodasse perto dela. Durante a saída, Amanda recebeu os registros da missão. Entre as informações havia uma autorização de pouso em Luméria e a confirmação de uma audiência com o Lorde Prateado.
+A capitã pediu que se acomodasse perto dela. Durante a saída, Amanda recebeu os registros da missão. Entre as informações havia uma autorização de pouso em Luméria e a confirmação de uma audiência com o Lorde Prateado. O bracelete, já no modo missão, registrava a rota e a identificação da embarcação. O campo de recompensas, que costumava consultar antes de aceitar um serviço, estava vazio. Tratava-se de uma ordem direta da capitã.
 
 — Voltamos a negociar com o Império? — perguntou.
 
