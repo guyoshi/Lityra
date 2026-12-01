@@ -10,7 +10,7 @@ Passou o cordão pela cabeça, escondeu as pedras sob a gola e correu até a por
 
 — Ela me pediu que a acompanhasse.
 
-A menina conhecia o homem. Era um daqueles que costumavam ajudá-la a carregar as coisas quando sua mãe não estava por perto. Naquela volta, porém, ele permaneceu no mesmo lugar, impedindo que ela fechasse a porta. Ela alisou o cabelo com os dedos e saiu.
+A menina conhecia o homem. Era um daqueles que costumavam ajudá-la a carregar as coisas quando sua mãe não estava por perto. Naquela volta, porém, ele continuou no vão da porta. Ela alisou o cabelo com os dedos e saiu.
 
 A mãe havia mandado preparar uma mesa perto do grande visor. Havia duas pessoas de pé, uma de cada lado, e uma série de projeções que a menina reconheceu das aulas. As pequenas embarcações coloridas moviam-se diante de uma superfície coberta de pontos. Precisava distribuir as embarcações de modo a proteger três transportes enquanto atravessavam aquele trecho. Tinha resolvido o exercício na volta anterior, mas aparentemente teria de fazê-lo de novo.
 
@@ -20,7 +20,7 @@ A mãe havia mandado preparar uma mesa perto do grande visor. Havia duas pessoas
 
 — Comece.
 
-A menina aproximou-se da mesa e começou a mover as embarcações. Gostava daquela parte da aula quando podia controlar as naves diretamente. Achava terrivelmente chato ter de aguardar a resposta dos transportes enquanto eles completavam cada movimento. Tentou antecipar a chegada do último e deslocou uma das embarcações de proteção antes de receber a confirmação.
+A menina se aproximou da mesa e moveu as primeiras embarcações. Gostava daquela parte da aula quando podia controlar as naves diretamente. Achava terrivelmente chato ter de aguardar a resposta dos transportes enquanto eles completavam cada movimento. Tentou antecipar a chegada do último e deslocou uma das embarcações de proteção antes de receber a confirmação.
 
 A simulação assinalou a perda do transporte.
 
@@ -52,7 +52,7 @@ Ela escondeu o pingente na mão.
 
 — Me deram.
 
-A mãe estendeu a palma. A menina demorou a soltar o cordão. Um dos homens que assistiam ao exercício se afastou um pouco da mesa, deixando espaço entre as duas.
+A mãe estendeu a mão. A menina demorou a soltar o cordão. Um dos homens que assistiam ao exercício se afastou um pouco da mesa, deixando espaço entre as duas.
 
 — Eu posso guardar no quarto. Não vou trazer mais pra cá.
 
@@ -108,9 +108,9 @@ Amanda subiu pela rampa carregando o próprio cinturão de armas. Vek vinha atr�
 
 — Quer que eu vá buscar uns pra ti?
 
-Eric começou a rir. Jasmey esperou que o sujeito se levantasse, mas o desgraçado continuou examinando os indicadores. Estava prestes a puxá-lo da cadeira quando viu o Sr. Peron passar pela escotilha.
+Eric começou a rir. Jasmey esperou que o sujeito se levantasse, mas o desgraçado continuou examinando os indicadores. Já ia puxá-lo da cadeira quando viu o Sr. Peron passar pela escotilha.
 
-O velho trazia um equipamento de vedação debaixo do braço. Aproximou-se dos dois, examinou as luzes do painel principal e pediu a Eric que verificasse um dos propulsores.
+O velho trazia um equipamento de vedação debaixo do braço. Depois de examinar as luzes do painel principal, pediu a Eric que verificasse um dos propulsores.
 
 — Já verifiquei, senhor.
 
@@ -150,13 +150,13 @@ A capitã usava branco. Seus cabelos, negros e atravessados por fios brancos, es
 
 — Foi testado?
 
-— A verificação está concluída, capitã — respondeu Eric.
+— Testamos, capitã — respondeu Eric.
 
 Ela olhou para Jelles, que confirmou o registro no painel.
 
 — Muito bem.
 
-Jasmey teve vontade de mencionar que o Sr. Peron é que havia encontrado a falha na inspeção. Amanda, que já tinha percebido sua intenção, apertou-lhe o cotovelo.
+Jasmey abriu a boca, disposto a contar quem havia encontrado a falha na inspeção. Amanda apertou-lhe o cotovelo.
 
 Jelles abriu uma projeção. Nela aparecia uma embarcação de transporte com a parte dianteira amassada e uma extensa abertura no casco.
 
@@ -174,7 +174,7 @@ O Major se aproximou da projeção e indicou o setor de carga.
 
 O Magistrate examinou o casco.
 
-— A passagem está parcialmente obstruída. Posso removê-la.
+— Há destroços na passagem. Posso retirá-los.
 
 Jelles distribuiu as instruções. Peron coordenaria a retirada da carga, Amanda e Vek preparariam o transporte dos volumes, enquanto o Major e o Magistrate garantiriam o acesso. Jasmey e Eric ficariam encarregados da subnave.
 
@@ -232,7 +232,7 @@ Os primeiros compartimentos da Limiar Estelar conservavam iluminação de emerg�
 
 A porta estava torta. Parte da estrutura que sustentava o teto havia cedido sobre ela. O Major aproximou-se e puxou uma das placas soltas, que acabou se desprendendo inteira. O Magistrate utilizou a extremidade de sua lança para afastar os fragmentos menores. Juntos abriram espaço suficiente para que os Dales passassem com o equipamento de carga.
 
-O Sr. Peron instalou o módulo de tração numa superfície intacta do corredor, junto à passagem. Amanda e Vek levaram os cabos até os recipientes. Eram caixas escuras, de tamanhos semelhantes, dispostas em fila sobre uma plataforma de transporte. Cada uma possuía um lacre metálico com o mesmo número que Jelles lhes mostrara na doca.
+O Sr. Peron instalou o módulo de tração numa superfície intacta do corredor, junto à passagem. Amanda e Vek levaram os cabos até os recipientes, enquanto Jasmey ajudava a guiá-los. Eram caixas escuras, de tamanhos semelhantes, dispostas em fila sobre uma plataforma de transporte. Cada uma possuía um lacre metálico com o mesmo número que Jelles lhes mostrara na doca.
 
 O Major bateu com os nós dos dedos na primeira caixa.
 
@@ -252,7 +252,7 @@ Jasmey riu. O Major olhou para ela, mas Peron já estava pedindo que verificasse
 
 A plataforma chegou à passagem deformada. O Magistrate segurou uma das placas afastadas enquanto Amanda guiava a carga. Vek estava do lado oposto, conferindo se os compensadores não tocavam as bordas da abertura. O primeiro recipiente passou.
 
-No bracelete de Jasmey surgiu um aviso de proximidade. Eric falou antes que ele conseguisse abrir a imagem.
+Um aviso de proximidade surgiu no bracelete de Jasmey. Antes que ele abrisse a imagem, Eric chamou pelo comunicador.
 
 — Temos fragmentos vindo pelo outro lado da Limiar Estelar. Vou ter que corrigir a posição das duas naves antes que cheguem aqui.
 
@@ -278,7 +278,7 @@ O Magistrate sustentava a parte superior da passagem. O Major soltou as fixaçõ
 
 — Carga livre — informou o Major.
 
-Um novo alerta apareceu nos braceletes. A pressão começou a cair. O visor de Jasmey escureceu nas bordas quando o traje começou a compensar a queda de pressão. Do compartimento ao lado, objetos soltos foram arrastados na direção de uma abertura que se formara entre duas placas do casco. Eric chamou pelo comunicador.
+Um novo alerta apareceu nos braceletes. A pressão começou a cair. O visor de Jasmey escureceu nas bordas quando o traje começou a compensar a perda de pressão. Do compartimento ao lado, objetos soltos foram arrastados na direção de uma abertura que se formara entre duas placas do casco. Eric chamou pelo comunicador.
 
 — Vocês precisam voltar. Perdi a compensação do acoplamento. Se continuar puxando esse negócio, vou arrancar uma parte da Desforra junto.
 
@@ -310,7 +310,7 @@ A voz de Jelles voltou ao comunicador.
 
 — Peron, retire os homens disponíveis. Não arrisque os demais.
 
-Jasmey olhou para Vek. O amigo havia parado de tentar tirar a própria perna e segurava a mão de Amanda, que se mantinha agachada perto dele.
+Vek já havia desistido de puxar a própria perna. Segurava a mão de Amanda, agachada perto dele.
 
 — Jasmey, sai daqui — disse Vek. — Leva a Amanda.
 
@@ -340,7 +340,7 @@ O Major puxou Vek para dentro da Desforra e o acomodou junto à parede do compar
 
 — Deixa essa porra pra lá! — berrou Eric.
 
-Jasmey conseguiu passar uma cinta pelo suporte lateral e prendê-la ao piso. Assim que Peron e o Magistrate atravessaram a escotilha, Eric recolheu a estrutura de acoplamento. A parte danificada do corredor não respondeu ao comando. O piloto isolou o acesso e interrompeu o recolhimento, liberando a junção que ainda os mantinha ligados à Limiar Estelar.
+Jasmey conseguiu passar uma cinta pelo suporte lateral e prendê-la ao piso. Assim que Peron e o Magistrate atravessaram a escotilha, Eric acionou o recolhimento da estrutura de acoplamento. A parte danificada do corredor não respondeu ao comando. O piloto isolou o acesso e interrompeu o recolhimento, liberando a junção que ainda os mantinha ligados à Limiar Estelar.
 
 O impulso dos propulsores fez a Desforra recuar. A carga se deslocou dentro das cintas. Jasmey teve de se agarrar ao suporte da parede para não cair sobre Vek. Uma pancada atravessou o casco quando um fragmento atingiu a cobertura externa. Depois veio o aviso de avaria no propulsor direito.
 
@@ -434,7 +434,7 @@ Jasmey demorou um pouco a responder. Tinha visto a imagem da Limiar Estelar se a
 
 — Espero que saiba disso quando precisar dele novamente.
 
-A mulher ordenou que Jasmey e Peron apresentassem um relatório individual e que o rapaz permanecesse na Lebargan até a conclusão dos reparos da Desforra. Depois acompanhou os funcionários que levavam a carga.
+A mulher ordenou que Jasmey e Peron apresentassem relatórios individuais e que o rapaz permanecesse na Lebargan até a conclusão dos reparos da Desforra. Depois acompanhou os funcionários que levavam a carga.
 
 Jasmey observou o último recipiente desaparecer por uma das passagens. Havia esperado que aquela missão lhe rendesse outras viagens com a capitã. Em vez disso, teria de passar boa parte das próximas voltas ajudando os mecânicos a reparar uma nave que nem sequer pilotara na volta.
 
@@ -462,9 +462,9 @@ Jasmey olhou para o velho.
 
 — O senhor vai deixar que ele leia o meu relatório também?
 
-— Se tiver informações que você deixou de perceber, deverá lê-lo. Não pretendo passar a próxima volta inteira ouvindo vocês dois discutirem sobre quem fez o melhor pouso.
+— Se ele viu alguma coisa que você não viu, quero que leia. Não pretendo passar a próxima volta inteira ouvindo vocês dois discutirem sobre quem fez o melhor pouso.
 
-Jasmey começou a rir, mas Peron fechou o painel.
+Jasmey riu, mas Peron fechou o painel.
 
 — Quero que me diga uma coisa. Se eu não estivesse lá com o equipamento, o que teria feito?
 
@@ -554,7 +554,7 @@ O Major esperou que Vek fechasse o arquivo.
 
 Vek confirmou a autorização no painel. Nastácia já havia passado à relação de peças necessárias à doca. Pediu que fossem retiradas duas unidades que ainda estavam em boas condições de uma embarcação que não seria recuperada naquela etapa. O oficial responsável pelos reparos anotou a instrução e deixou o salão.
 
-Vek abriu o segundo arquivo. Entre os registros de acesso recuperados havia uma relação antiga de funcionários retirados do serviço. Reconheceu o nome de Lowell. A autorização da retirada era de Jelles. A ficha terminava ali. Marcou o arquivo para conferência posterior antes de passar à busca solicitada pela capitã, que havia produzido dezenas de registros, muitos deles incompletos. As rotas mais recentes eram fáceis de conferir. O problema estava nos arquivos anteriores, que tinham sido copiados de equipamentos antigos durante a reconstrução de Belzetar.
+Vek abriu o segundo arquivo. Entre os registros de acesso recuperados havia uma relação antiga de funcionários retirados do serviço. Reconheceu o nome de Lowell. A autorização da retirada era de Jelles. A ficha terminava ali. Marcou o arquivo para conferência posterior e passou aos resultados da busca solicitada pela capitã. Eram dezenas de registros, muitos deles incompletos. As rotas mais recentes eram fáceis de conferir. O problema estava nos arquivos anteriores, que tinham sido copiados de equipamentos antigos durante a reconstrução de Belzetar.
 
 — Encontrei outras referências ao sistema de Vésper, capitã. Ainda estamos conferindo os itinerários.
 
@@ -570,7 +570,7 @@ Vek consultou a relação.
 
 Ele abriu a ficha de importação. O arquivo tinha sido incorporado ao sistema durante a restauração. Não havia uma imagem original associada à ficha, apenas uma reconstrução feita a partir de dados parciais.
 
-— Não conseguimos recuperar a fonte completa. Tem uma referência a outro conjunto de arquivos, mas a localização dele não aparece aqui.
+— Não conseguimos recuperar a fonte completa. Tem uma referência a outro conjunto de arquivos, mas não diz onde tá.
 
 Nastácia manteve a projeção aberta.
 
