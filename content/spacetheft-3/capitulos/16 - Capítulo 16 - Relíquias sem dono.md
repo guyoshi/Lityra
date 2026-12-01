@@ -120,7 +120,7 @@ Durante as voltas seguintes, houve pouco que fazer além de ajudar com os servi�
 
 Kord encontrou um jeito de utilizar o tempo livre. Tava ensinando uma canção a dois dos pilotos. Vivian sentava-se perto deles e marcava o ritmo batendo com os dedos sobre a mesa. Certa vez, quando passei pela sala, ouvi Genrir cantando junto. O desgraçado cantava mal pra caralho. Continuei andando.
 
-Várias voltas após deixarmos Silens, o piloto veio me buscar no alojamento. Havíamos alcançado a região indicada nos arquivos, e Hardman pedira que saíssemos da dobra antes de nos aproximarmos mais.
+Várias voltas após deixarmos Silens, o piloto veio me buscar no alojamento. Havíamos alcançado a região indicada nos arquivos, e Hardman pedira que saíssemos da dobra antes de nos aproximarmos mais. O radar não conseguia calcular uma trajetória segura entre os corpos que apareceram no limite da rota. Preferia gastar combustível corrigindo a posição a descobrir o que aconteceria se uma daquelas pedras atingisse a bolha.
 
 Cheguei ao comando com o tricórnio na cabeça.
 
@@ -192,7 +192,7 @@ Olhei pras duas naves. A que o caolho havia escolhido parecia ter um compartimen
 
 O engenheiro ajustou os óculos e voltou a examinar os dados. O’reilly pediu que o Zekko preparasse a Costurada e uma equipe pra receber a carga. Combinamos que os salvados seriam registrados antes de qualquer divisão, conforme as regras que havíamos estabelecido na Fera. Não tinha por que arranjar uma discussão com os trabalhadores por causa de uma merda que ainda nem tínhamos encontrado.
 
-Buni apareceu junto à doca trazendo recipientes de comida. Vivian havia levado a bolsa médica e o traje. Kord ajudou-a a acomodar as coisas na Costurada. Hardman trouxe ferramentas, cabos de segurança e o Astrolábio. Genrir pegou um equipamento de corte e conferiu a carga antes de guardá-lo.
+Buni apareceu junto à doca trazendo recipientes de comida. Vivian havia levado a bolsa médica e o traje. Kord ajudou-a a acomodar as coisas na Costurada. Hardman trouxe ferramentas, cabos de segurança e o Astrolábio. Zekko entregou-lhe o gravitador que havíamos recuperado na Fera. Conseguira restaurar parte da carga, mas pediu que deixássemos o aparelho na Costurada pra movimentar os volumes depois que chegassem. Hardman concordou. No interior dos destroços, onde havia estruturas soltas por todo lado, não queria utilizar os impulsos do gravitador. Genrir pegou um equipamento de corte e conferiu a carga antes de guardá-lo.
 
 — Tu vai querer entrar nessa merda? — perguntei ao Buni.
 
@@ -344,7 +344,7 @@ Vi uma peça enorme girar junto à abertura. O cabo principal desaparecia atrás
 
 Hardman concordou. Kord pediu confirmação antes de liberar o cabo. Genrir indicou que estávamos presos à estrutura interna e o careca soltou a fixação da Costurada. Vi a extremidade livre passar pela abertura e desaparecer no escuro.
 
-Tínhamos perdido a bolsa de ferramentas do Hardman. Seel conservava o equipamento de corte que Genrir lhe passara ao sair da sala. O androide examinou a estrutura que bloqueava a passagem indicada pelo engenheiro. Havia espaço suficiente pra nós, se conseguíssemos deslocar uma das placas.
+Tínhamos perdido a bolsa de ferramentas do Hardman. O gravitador continuava na Costurada e, pelo giro do casco, não havia como o careca nos entregar o aparelho naquela hora. Seel conservava o equipamento de corte que Genrir lhe passara ao sair da sala. O androide examinou a estrutura que bloqueava a passagem indicada pelo engenheiro. Havia espaço suficiente pra nós, se conseguíssemos deslocar uma das placas.
 
 — Posso afastá-la.
 
