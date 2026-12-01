@@ -282,6 +282,12 @@ Antes de sair, ajudei-o a transportar um dos recipientes vazios pro canto da sal
 
 Quando cheguei ao convés, ainda tava tentando imaginar como conseguir terra suficiente pra alimentar uma tripulação inteira. A Fera tinha os mastros negros, as velas estendidas parcialmente e uma porrada de placas de proteção que ainda esperavam substituição. Do lado de fora da barreira, as estrelas se estendiam por todo o céu. Era um espetáculo e tanto, especialmente quando conseguíamos olhar pra nave de longe o suficiente pra não enxergar as partes quebradas.
 
+O’reilly tava levando um carrinho de comida na direção da proa. Pedi que me acompanhasse até o recinto do Obscuro, e o sujeito disse que já tava indo pra lá.
+
+— De novo, irmão? Não arranjou ninguém pra fazer esse serviço?
+
+— A Dotty tá precisando de ajuda. Vou quando consigo.
+
 Dotty tava junto à entrada de um dos compartimentos que ocupavam a base das estruturas de proa. Reconheci a mulher que tinha conseguido tirar Obscuro de perto do corpo de Tzough. Estava puxando um carrinho com um recipiente grande em cima. Dois homens das docas, que ela havia conseguido trazer pra ajudar na alimentação, verificavam a passagem que levava ao recinto.
 
 — Boa volta, Dotty!
@@ -324,7 +330,15 @@ Obscuro abocanhou a carne antes que ela atingisse o chão. Porra. Nem sequer tin
 
 — Me dá isso aqui.
 
-Dotty não me entregou a ferramenta. Explicou que precisava colocar o restante da comida no compartimento de alimentação sem abrir a passagem principal. Ajudamos a posicionar o carrinho junto ao acesso inferior. Um dos homens afastou a proteção, e a mulher empurrou o recipiente até a extremidade interna.
+Dotty não me entregou a ferramenta. O’reilly pegou um pedaço de carne com ela e deixou-o perto da abertura inferior. Ficou esperando que o bicho viesse buscar. Obscuro abaixou a cabeça e comeu.
+
+— Ué, pra ele tu dá essa porra?
+
+— O O’reilly já sabe onde colocar a comida, capitão.
+
+— Eu também sei, porra. Ali dentro.
+
+O barbudo riu. Dotty explicou que precisava colocar o restante da comida no compartimento de alimentação sem abrir a passagem principal. Ajudamos a posicionar o carrinho junto ao acesso inferior. Um dos homens afastou a proteção, e a mulher empurrou o recipiente até a extremidade interna.
 
 Obscuro abaixou a cabeça pra comer. Fiquei admirando aquela merda. Tinha visto Tzough voar sobre o convés montado no bicho. Imaginava o que os Dales pensariam se eu aparecesse na Lebargan daquele jeito.
 
@@ -356,7 +370,19 @@ Dotty me puxou pelo casaco e mandou que esperasse do lado de fora. Um dos ajudan
 
 — Ainda tem que me ajudar a tirar o carrinho.
 
-Passei a porra do resto do turno ajudando a mulher a limpar o que havia caído do recipiente do lado de fora. Obscuro nem sequer virou a cabeça na minha direção.
+Passei a porra do resto do turno ajudando a mulher a limpar o que havia caído do recipiente do lado de fora. O’reilly ficou comigo. Quando terminamos, o barbudo deixou mais um pedaço de carne no acesso inferior.
+
+— Talvez tu esteja tentando do jeito errado, irmão.
+
+— Que jeito errado?
+
+— O Tzough sabia lidar com ele. Tu quer fazer tudo igual ao velho antes mesmo de o bicho acostumar contigo.
+
+— Quer que eu venha cantar pra ele também?
+
+— Do jeito que tu canta? Melhor não.
+
+O’reilly voltou a rir. Obscuro nem sequer virou a cabeça na minha direção.
 
 Quando retornava ao comando, ouvi uma cantoria vindo de uma sala próxima aos alojamentos. Kord tava sentado sobre um banco, batendo a sola da bota contra o piso. Genrir tinha uma garrafa e tentava acompanhar o sujeito, embora não conhecesse a letra. Vivian tava sentada ao lado do careca, com os pés apoiados sobre outro banco.
 
