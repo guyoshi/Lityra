@@ -1,4 +1,4 @@
-Acordei com o colchão se mexendo. Pensei que o Tavi tivesse conseguido sair do alojamento da Madame outra vez e olhei pro chão, esperando encontrar o moleque puxando alguma coisa.
+Acordei com o colchão se mexendo. Pensei que o Ziggy tivesse conseguido sair do alojamento da Madame outra vez e olhei pro chão, esperando encontrar o moleque puxando alguma coisa.
 
 O segundo estrondo fez cair uma das minhas botas, que eu tinha deixado sobre um recipiente junto à parede. A luz apagou e voltou antes que conseguisse me levantar.
 
@@ -12,7 +12,7 @@ Peguei a pistola, vesti a jaqueta e enfiei os pés nas botas antes de sair com e
 
 — De onde tão vindo? — perguntei.
 
-— Do terminal, porra! A Tala falou que tem nave lá fora.
+— Do terminal, porra! A Stellar falou que tem nave lá fora.
 
 O careca tentou chamar Vivian. A ruiva não respondeu, mas o comunicador do Buni apareceu entre os registros. Kord chamou o grandalhão e ouviu a voz dele no meio de uma porrada de gritos.
 
@@ -20,9 +20,9 @@ O careca tentou chamar Vivian. A ruiva não respondeu, mas o comunicador do Buni
 
 — Fica aí, Buni. A gente vai pra lá.
 
-Corremos pela passagem. Tinha gente descendo das pontes e um sujeito tentava abrir a porta de um alojamento enquanto a mulher do outro lado gritava pra ele esperar. Uma parte da proteção junto ao teto caiu perto das bancadas de cultivo. Senaia puxou um dos recipientes de água pro lado e chamou os trabalhadores que estavam com ela.
+Corremos pela passagem. Tinha gente descendo das pontes e um sujeito tentava abrir a porta de um alojamento enquanto a mulher do outro lado gritava pra ele esperar. Uma parte da proteção junto ao teto caiu perto das bancadas de cultivo. June puxou um dos recipientes de água pro lado e chamou os trabalhadores que estavam com ela.
 
-Encontrei Madame na entrada do alojamento. A mulher tinha colocado Lumo junto ao peito e tentava prender uma das tiras que sustentavam o tecido. Buni veio de dentro com Tavi nos braços. Vivian tava atrás dele, levando Silver pela mão.
+Encontrei Madame na entrada do alojamento. A mulher tinha colocado Lumo junto ao peito e tentava prender uma das tiras que sustentavam o tecido. Buni veio de dentro com Ziggy nos braços. Vivian tava atrás dele, levando Silver pela mão.
 
 — A gente precisa sair daqui, querido — disse Madame.
 
@@ -42,15 +42,15 @@ O careca olhou na direção da oficina.
 
 — E vocês?
 
-— Vou achar o Uriah.
+— Vou achar o Ulysses.
 
 Madame entregou ao Kord a bolsa que havia preparado pros pequenos. Vivian já havia prendido a bolsa médica ao corpo. Kord guardou o comunicador e ajeitou a alça da outra bolsa sobre o ombro.
 
-Buni chamou Senaia. O grandalhão queria que a mulher os acompanhasse, mas ela apontou pras pessoas que vinham descendo de uma das pontes.
+Buni chamou June. O grandalhão queria que a mulher os acompanhasse, mas ela apontou pras pessoas que vinham descendo de uma das pontes.
 
 — Tem família lá em cima que ainda não sabe pra onde ir. Leva os meninos, querido. Eu vou atrás.
 
-Madame pediu que avisasse o pessoal a respeito da passagem de serviço. Senaia chamou um dos trabalhadores e mandou que subisse com ela.
+Madame pediu que avisasse o pessoal a respeito da passagem de serviço. June chamou um dos trabalhadores e mandou que subisse com ela.
 
 Deixei os demais e fui procurar Hardman.
 
@@ -78,7 +78,7 @@ Seel olhou pra mão dela.
 
 A mulher soltou-o. Nox chamou Galáxia e pediu que o ajudasse a levar algumas coisas pra região dos alojamentos. Hardman ficou com eles pra retirar os arquivos e o que fosse necessário à instalação médica.
 
-Encontrei Uriah perto da primeira ponte. O sujeito tinha um corte na testa e tava discutindo com Tala, que segurava um comunicador em uma das mãos e uma arma na outra.
+Encontrei Ulysses perto da primeira ponte. O sujeito tinha um corte na testa e tava discutindo com Stellar, que segurava um comunicador em uma das mãos e uma arma na outra.
 
 — Mandaram a gente entregar a menina — disse ela assim que me viu.
 
@@ -86,7 +86,7 @@ Encontrei Uriah perto da primeira ponte. O sujeito tinha um corte na testa e tav
 
 — Os homens do Império. Falaram com o pessoal do portão antes de começar a atirar.
 
-Uriah apontou pro corredor que levava à superfície.
+Ulysses apontou pro corredor que levava à superfície.
 
 — Tão vindo por ali.
 
@@ -94,9 +94,9 @@ Uriah apontou pro corredor que levava à superfície.
 
 — Sei lá, Badrock! Um bando de filho da puta!
 
-O sujeito chamou dois moradores que carregavam armas. Mandou que o acompanhassem até a entrada pra retirar quem ainda estava lá. Tala conseguiu falar com um dos guardas, que explicou que a primeira porta havia sido destruída. Ainda havia uma segunda fechada, mas os homens do Império estavam tentando atravessá-la.
+O sujeito chamou dois moradores que carregavam armas. Mandou que o acompanhassem até a entrada pra retirar quem ainda estava lá. Stellar conseguiu falar com um dos guardas, que explicou que a primeira porta havia sido destruída. Ainda havia uma segunda fechada, mas os homens do Império estavam tentando atravessá-la.
 
-Uriah pegou o comunicador.
+Ulysses pegou o comunicador.
 
 — Tem gente de vocês lá dentro?
 
@@ -104,11 +104,11 @@ O guarda respondeu que havia dois feridos perto do controle da porta. O sujeito 
 
 — Tô indo pra aí — falei.
 
-Tala me segurou pelo casaco.
+Stellar me segurou pelo casaco.
 
 — Tem um monte de gente tentando sair por aquele corredor. Não vai começar a atirar antes de ver quem tá na tua frente.
 
-— Eu sei, Tala.
+— Eu sei, Stellar.
 
 Ela me soltou. Fomos os quatro até a passagem, com os dois moradores. O ar começou a ficar cheio de poeira. Havia uma parte da parede desprendida do teto e as luzes de um dos lados tinham parado de funcionar.
 
@@ -118,19 +118,19 @@ O primeiro sujeito que encontramos tava sentado no chão, segurando a perna. See
 
 O guarda apareceu mais adiante carregando o outro ferido. Seel foi ajudá-lo. O androide levantou o sujeito, que tinha parte da roupa manchada de sangue, e entregou-o ao guarda, que agora conseguia apoiá-lo melhor.
 
-Uriah chamou o guarda. O sujeito mal conseguia falar de tanto tossir.
+Ulysses chamou o guarda. O sujeito mal conseguia falar de tanto tossir.
 
 — A porta tá cedendo. Tem mais gente vindo lá de fora.
 
 — Vai cuidar desses dois.
 
-O guarda quis ficar, mas Uriah mandou que acompanhasse a retirada dos feridos e avisasse pelo próprio comunicador quando estivessem em segurança. O homem obedeceu.
+O guarda quis ficar, mas Ulysses mandou que acompanhasse a retirada dos feridos e avisasse pelo próprio comunicador quando estivessem em segurança. O homem obedeceu.
 
-Um pedaço de metal saiu da abertura da porta e bateu no chão. Vi uma luz passar pelo buraco que havia surgido entre as placas. Tala puxou um dos moradores pro lado quando a luz se tornou mais forte.
+Um pedaço de metal saiu da abertura da porta e bateu no chão. Vi uma luz passar pelo buraco que havia surgido entre as placas. Stellar puxou um dos moradores pro lado quando a luz se tornou mais forte.
 
 — SAI DAÍ!
 
-O disparo arrancou parte do revestimento da parede. Abaixei-me atrás de uma estrutura que sustentava o teto. Uriah ficou do outro lado da passagem.
+O disparo arrancou parte do revestimento da parede. Abaixei-me atrás de uma estrutura que sustentava o teto. Ulysses ficou do outro lado da passagem.
 
 — Tão querendo derrubar a porra da porta! — gritou ele.
 
@@ -138,7 +138,7 @@ Seel olhou pro indicador da própria arma.
 
 — Posso impedir a passagem por algum tempo. Preciso que se afastem.
 
-Tala mandou que o homem que ainda estava com ela recuasse. O androide esperou que ele saísse e levantou o braço. Uma das placas da porta se soltou por completo, e a primeira figura vestida de escuro passou pela abertura.
+Stellar mandou que o homem que ainda estava com ela recuasse. O androide esperou que ele saísse e levantou o braço. Uma das placas da porta se soltou por completo, e a primeira figura vestida de escuro passou pela abertura.
 
 O disparo de Seel atingiu a proteção junto ao sujeito. O homem foi jogado contra a parede e caiu. Outro tentou entrar, disparando contra o androide. A proteção do ombro de Seel recebeu o golpe.
 
@@ -148,37 +148,37 @@ Atirei quando o homem virou a arma na minha direção. Ele caiu junto à porta.
 
 O androide recuou. Havia uma marca escura na proteção do ombro, mas conseguiu movimentar o braço.
 
-Uriah chamou pelo comunicador. Pediu que o pessoal que ainda estivesse nos níveis mais próximos da entrada atravessasse as pontes e seguisse pra região de cultivo.
+Ulysses chamou pelo comunicador. Pediu que o pessoal que ainda estivesse nos níveis mais próximos da entrada atravessasse as pontes e seguisse pra região de cultivo.
 
-Mais dois homens passaram pela abertura. Tala atirou contra um deles e se abaixou quando ouviu a arma do outro. Seel levantou o braço, mas o indicador ainda estava vermelho.
+Mais dois homens passaram pela abertura. Stellar atirou contra um deles e se abaixou quando ouviu a arma do outro. Seel levantou o braço, mas o indicador ainda estava vermelho.
 
 — Espera, cara!
 
 Peguei a pistola com as duas mãos. Uma descarga atingiu a estrutura atrás da qual eu tava. Senti uns pedaços de material baterem no meu rosto. Porra, tinha saudade nenhuma de ficar preso numa passagem da Lebargan esperando alguém vir buscar a gente.
 
-Tala apontou pra uma porta junto à parede.
+Stellar apontou pra uma porta junto à parede.
 
 — Tem outro caminho por aqui. Dá nas oficinas.
 
-Uriah pediu que o morador fosse até lá e avisasse os demais. O sujeito saiu correndo. Seel olhou novamente pro indicador, que continuava vermelho.
+Ulysses pediu que o morador fosse até lá e avisasse os demais. O sujeito saiu correndo. Seel olhou novamente pro indicador, que continuava vermelho.
 
 Quando consegui enxergar a entrada, havia mais três homens do outro lado da porta. Um deles carregava uma proteção grande diante do corpo. Não tinha certeza se ainda conseguiríamos mantê-los ali durante muito tempo.
 
-O comunicador do Uriah começou a emitir um aviso. Era um dos trabalhadores que estavam na região das pontes.
+O comunicador do Ulysses começou a emitir um aviso. Era um dos trabalhadores que estavam na região das pontes.
 
 — Tão entrando na parte de cima também!
 
 — PORRA!
 
-Uriah pediu que ninguém utilizasse as pontes próximas à entrada. Tala olhou pro androide.
+Ulysses pediu que ninguém utilizasse as pontes próximas à entrada. Stellar olhou pro androide.
 
 — A gente precisa sair daqui, querido.
 
-Seel assentiu. Esperou que o indicador ficasse verde e disparou contra a proteção do primeiro homem que conseguiu atravessar. Tivemos tempo de alcançar a porta indicada por Tala antes que os outros conseguissem vir atrás da gente.
+Seel assentiu. Esperou que o indicador ficasse verde e disparou contra a proteção do primeiro homem que conseguiu atravessar. Tivemos tempo de alcançar a porta indicada por Stellar antes que os outros conseguissem vir atrás da gente.
 
-A passagem dava num corredor estreito entre duas oficinas. O morador que Uriah mandara na frente tava ajudando Nox a fechar uma abertura por onde algumas pessoas ainda tentavam passar.
+A passagem dava num corredor estreito entre duas oficinas. O morador que Ulysses mandara na frente tava ajudando Nox a fechar uma abertura por onde algumas pessoas ainda tentavam passar.
 
-— Tem gente vindo aí! — gritou Tala.
+— Tem gente vindo aí! — gritou Stellar.
 
 Nox abriu espaço. O sujeito pediu que não utilizássemos a passagem principal, pois havia um monte de moradores descendo da parte de cima. Hardman vinha na direção da oficina com o comunicador junto ao rosto.
 
@@ -188,21 +188,21 @@ Nox abriu espaço. O sujeito pediu que não utilizássemos a passagem principal,
 
 — Caiu parte de uma estrutura no caminho. Ainda estão tentando liberar a passagem.
 
-Pedi ao Seel que fosse com o engenheiro. O androide examinou a região por onde tínhamos vindo e perguntou se eu conseguiria ficar com Tala.
+Pedi ao Seel que fosse com o engenheiro. O androide examinou a região por onde tínhamos vindo e perguntou se eu conseguiria ficar com Stellar.
 
 — VAI, PORRA!
 
 Os dois seguiram pela passagem.
 
-Uriah me chamou. Subimos uma escada que dava acesso a uma das plataformas intermediárias. Conseguia ver gente correndo lá embaixo, entre as oficinas. Algumas das lâmpadas suspensas haviam caído. Havia uma construção junto à parede da cavidade com uma porrada de fumaça saindo de dentro.
+Ulysses me chamou. Subimos uma escada que dava acesso a uma das plataformas intermediárias. Conseguia ver gente correndo lá embaixo, entre as oficinas. Algumas das lâmpadas suspensas haviam caído. Havia uma construção junto à parede da cavidade com uma porrada de fumaça saindo de dentro.
 
-Um homem do Império apareceu do outro lado de uma ponte. Atrás dele, outros dois apontavam as armas pros moradores que ainda tentavam descer. Uriah gritou pra que as pessoas se abaixassem. O primeiro homem disparou, atingindo uma das proteções que separavam a plataforma da passagem inferior.
+Um homem do Império apareceu do outro lado de uma ponte. Atrás dele, outros dois apontavam as armas pros moradores que ainda tentavam descer. Ulysses gritou pra que as pessoas se abaixassem. O primeiro homem disparou, atingindo uma das proteções que separavam a plataforma da passagem inferior.
 
 Uma mulher caiu perto da escada.
 
-Tala foi até ela. Eu atirei contra o sujeito que vinha na nossa direção, e Uriah acompanhou o movimento dos outros dois. O homem da frente recuou quando seu companheiro caiu sobre a ponte. Conseguimos atravessar a plataforma e ajudar a mulher a alcançar a escada.
+Stellar foi até ela. Eu atirei contra o sujeito que vinha na nossa direção, e Ulysses acompanhou o movimento dos outros dois. O homem da frente recuou quando seu companheiro caiu sobre a ponte. Conseguimos atravessar a plataforma e ajudar a mulher a alcançar a escada.
 
-— Tão querendo chegar nas oficinas — disse Uriah.
+— Tão querendo chegar nas oficinas — disse Ulysses.
 
 — Tão querendo chegar na menina.
 
@@ -210,7 +210,7 @@ O sujeito olhou pra mim.
 
 — Pois é. Eu sei.
 
-Tala chamou os moradores que estavam perto da escada. Dois deles ajudaram a mulher ferida a descer. Uriah conseguiu falar com o pessoal da outra entrada e descobriu que havia homens do Império impedindo os veículos de se aproximarem da cidade.
+Stellar chamou os moradores que estavam perto da escada. Dois deles ajudaram a mulher ferida a descer. Ulysses conseguiu falar com o pessoal da outra entrada e descobriu que havia homens do Império impedindo os veículos de se aproximarem da cidade.
 
 A saída de serviço não podia ser nossa única opção.
 
@@ -218,11 +218,11 @@ A saída de serviço não podia ser nossa única opção.
 
 — Os depósitos mais afastados. A gente consegue chegar lá por dentro.
 
-Tala pediu que avisasse Madame. Uriah chamou Kord pelo comunicador. O careca respondeu que estavam tentando alcançar justamente a região dos depósitos. O grandalhão havia encontrado uma parte da estrutura caída diante da passagem, e Senaia vinha com mais gente.
+Stellar pediu que avisasse Madame. Ulysses chamou Kord pelo comunicador. O careca respondeu que estavam tentando alcançar justamente a região dos depósitos. O grandalhão havia encontrado uma parte da estrutura caída diante da passagem, e June vinha com mais gente.
 
 — Preciso que me digam onde tão os desgraçados — falou Kord.
 
-Uriah indicou a região da ponte. O careca perguntou se havia alguma identificação nos comunicadores dos homens do Império. Não fazia a menor ideia. Mostrei a Tala o equipamento que um dos sujeitos havia deixado cair na plataforma.
+Ulysses indicou a região da ponte. O careca perguntou se havia alguma identificação nos comunicadores dos homens do Império. Não fazia a menor ideia. Mostrei a Stellar o equipamento que um dos sujeitos havia deixado cair na plataforma.
 
 Ela examinou-o.
 
@@ -234,7 +234,7 @@ A mulher aproximou o próprio comunicador e transmitiu o código que aparecia ju
 
 — O começo do código parece com o dos equipamentos de Silens. Vou comparar.
 
-Fiquei esperando a resposta. Kord conseguiu distinguir algumas transmissões que tinham começado a aparecer nas últimas horas e guardou os códigos que coincidiam com o que Tala lhe passara.
+Fiquei esperando a resposta. Kord conseguiu distinguir algumas transmissões que tinham começado a aparecer nas últimas horas e guardou os códigos que coincidiam com o que Stellar lhe passara.
 
 — Tem outros códigos parecidos perto da entrada da cidade. O pessoal de lá consegue confirmar se são eles?
 
@@ -242,13 +242,13 @@ Fiquei esperando a resposta. Kord conseguiu distinguir algumas transmissões que
 
 — Não. Tem sinal repetido e coisa que eu não conheço. Mas tem um grupo se afastando da entrada.
 
-Uriah pediu aos guardas que confirmassem o movimento dos homens e que Kord avisasse se percebesse transmissões semelhantes próximas dos depósitos.
+Ulysses pediu aos guardas que confirmassem o movimento dos homens e que Kord avisasse se percebesse transmissões semelhantes próximas dos depósitos.
 
-Descemos da plataforma. Encontrei Rell ajudando um homem a carregar um recipiente que havia tombado sobre os pés de uma mulher. Fui até os dois. Consegui levantar uma das extremidades com a prótese, e Rell puxou a mulher pra longe.
+Descemos da plataforma. Encontrei Clucther ajudando um homem a carregar um recipiente que havia tombado sobre os pés de uma mulher. Fui até os dois. Consegui levantar uma das extremidades com a prótese, e Clucther puxou a mulher pra longe.
 
 — Dá pra andar? — perguntou ele.
 
-Ela se apoiou no outro homem. Rell ficou olhando enquanto os dois seguiam na direção que Tala havia indicado.
+Ela se apoiou no outro homem. Clucther ficou olhando enquanto os dois seguiam na direção que Stellar havia indicado.
 
 — Cadê a tua mulher? — perguntei.
 
@@ -256,17 +256,17 @@ Ela se apoiou no outro homem. Rell ficou olhando enquanto os dois seguiam na dir
 
 — Vai pra lá, cara. Não fica no meio dessa merda.
 
-Ele assentiu e saiu. Voltei a acompanhar Uriah.
+Ele assentiu e saiu. Voltei a acompanhar Ulysses.
 
 Conseguimos alcançar a região das bancadas pouco depois. Havia uma parte da estrutura que sustentava um dos alojamentos caída junto à entrada da passagem de serviço. Seel segurava uma das vigas enquanto Buni e mais dois moradores tentavam mover a parte de baixo. Hardman examinava o apoio do lado oposto.
 
-Madame tava perto da porta, com Lumo junto ao peito. Tavi chorava no colo de Senaia, que já havia chegado com os trabalhadores e ajudava Madame. Vivian tinha levado Silver pra uma região afastada da poeira e tentava acalmá-la.
+Madame tava perto da porta, com Lumo junto ao peito. Ziggy chorava no colo de June, que já havia chegado com os trabalhadores e ajudava Madame. Vivian tinha levado Silver pra uma região afastada da poeira e tentava acalmá-la.
 
 — O que precisa fazer, Hardman?
 
 — Não mexa nesta parte. Precisamos de algo que mantenha a estrutura apoiada quando retirarmos as pessoas.
 
-O engenheiro mostrou a um dos trabalhadores onde poderiam colocar um suporte que Senaia havia recuperado perto das bancadas. Ajudei-o a levar aquela porra até lá. Buni chamou o Seel.
+O engenheiro mostrou a um dos trabalhadores onde poderiam colocar um suporte que June havia recuperado perto das bancadas. Ajudei-o a levar aquela porra até lá. Buni chamou o Seel.
 
 — Tá dando pra segurar?
 
@@ -278,7 +278,7 @@ Tinha gente demais tentando passar ao mesmo tempo.
 
 — DEIXA AS CRIANÇAS, PORRA! — gritei.
 
-Madame pediu que os adultos que conseguiam andar ajudassem os outros a atravessar. Pediu que uma mulher que conhecia pegasse Tavi no colo de Senaia e passou com Lumo junto ao corpo. Kord veio atrás, levando a bolsa dos pequenos e ajudando a mulher com Tavi.
+Madame pediu que os adultos que conseguiam andar ajudassem os outros a atravessar. Pediu que uma mulher que conhecia pegasse Ziggy no colo de June e passou com Lumo junto ao corpo. Kord veio atrás, levando a bolsa dos pequenos e ajudando a mulher com Ziggy.
 
 Vivian tentou chamar Silver. A menina tinha ficado parada, com os braços apertados contra o peito. Comecei a perceber uma luz saindo debaixo das mangas.
 
@@ -294,13 +294,13 @@ Vivian assentiu.
 
 Conseguiram atravessar. A luz diminuiu quando Silver chegou do outro lado e viu Madame com os pequenos.
 
-Hardman chamou Buni. O suporte havia sido ajustado, e Seel conseguiu baixar a viga aos poucos até que o metal repousasse sobre ele. Senaia passou logo depois, trazendo um dos trabalhadores que tinha machucado a mão.
+Hardman chamou Buni. O suporte havia sido ajustado, e Seel conseguiu baixar a viga aos poucos até que o metal repousasse sobre ele. June passou logo depois, trazendo um dos trabalhadores que tinha machucado a mão.
 
 Buni olhou pra passagem.
 
 — Ainda tem gente lá?
 
-Uriah disse que mandara os moradores da região mais alta seguirem por outro caminho. Senaia pediu ao grandalhão que fosse ajudar Madame.
+Ulysses disse que mandara os moradores da região mais alta seguirem por outro caminho. June pediu ao grandalhão que fosse ajudar Madame.
 
 Acompanhei o grupo até os depósitos. Havia uma saída que levava pra uma área onde os trabalhadores costumavam deixar os veículos quando não estavam fazendo serviço. Madame conversou com os responsáveis pelo lugar. Descobriu que dois dos veículos tinham condição de funcionar, embora não pudessem utilizá-los enquanto os homens do Império estivessem do lado de fora.
 
@@ -316,7 +316,7 @@ Kord chamou minha atenção pro comunicador.
 
 — Tem mais daqueles sinais aqui perto, Badrock.
 
-Tala e Uriah tinham acabado de chegar. Mostrei aos dois a indicação que Kord acompanhava. Não conseguíamos saber por qual das passagens os homens do Império estavam vindo, mas Uriah recebeu o aviso de que haviam chegado a uma das oficinas.
+Stellar e Ulysses tinham acabado de chegar. Mostrei aos dois a indicação que Kord acompanhava. Não conseguíamos saber por qual das passagens os homens do Império estavam vindo, mas Ulysses recebeu o aviso de que haviam chegado a uma das oficinas.
 
 — Conheço o cara que trabalha ali — disse ele. — Vamos buscar o sujeito.
 
@@ -334,7 +334,7 @@ Seel assentiu. Pedi que viesse conosco, e Galáxia foi ajudar Vivian.
 
 Voltamos pela região do cultivo. Tinha água escorrendo de um dos recipientes, e as plantas que Buni havia ajudado a cuidar estavam espalhadas pelo chão. O grandalhão teria ficado puto se tivesse visto aquilo.
 
-Uriah chamou os moradores que conheciam os acessos das oficinas. Alguns estavam armados. Um deles contou que havia conseguido fechar uma das portas antes que os homens chegassem à região dos depósitos. Ainda conseguia ouvir os desgraçados do outro lado.
+Ulysses chamou os moradores que conheciam os acessos das oficinas. Alguns estavam armados. Um deles contou que havia conseguido fechar uma das portas antes que os homens chegassem à região dos depósitos. Ainda conseguia ouvir os desgraçados do outro lado.
 
 Seel aproximou-se da porta. O sujeito que a havia fechado apontou pra uma abertura situada acima da estrutura.
 
@@ -344,13 +344,13 @@ O androide examinou o lugar.
 
 — Há um incêndio próximo. Precisam afastar as pessoas deste corredor.
 
-Hardman veio pelo comunicador quando Kord encaminhou a informação. Pediu que não abrissem a porta enquanto não soubéssemos de onde vinha a fumaça. Uriah mandou dois dos moradores verificar se ainda havia gente nas salas próximas.
+Hardman veio pelo comunicador quando Kord encaminhou a informação. Pediu que não abrissem a porta enquanto não soubéssemos de onde vinha a fumaça. Ulysses mandou dois dos moradores verificar se ainda havia gente nas salas próximas.
 
 Do outro lado, alguém começou a gritar.
 
 — Entreguem a unidade Silver! Não dificultem o recolhimento!
 
-Olhei pro Uriah.
+Olhei pro Ulysses.
 
 — Unidade é o caralho.
 
@@ -360,19 +360,19 @@ O sujeito pegou o comunicador que utilizavam pra falar com os trabalhadores do o
 
 Ouvi outra voz, mais longe. A primeira respondeu que todos os que permanecessem naquele setor seriam considerados colaboradores.
 
-Uriah desligou o aparelho.
+Ulysses desligou o aparelho.
 
 O trabalhador que havia ido verificar as salas voltou com um sujeito que tinha parte do braço queimado. Disse que os homens do Império haviam tentado abrir outra passagem, mas os moradores da região tinham conseguido fazê-los recuar. A fumaça vinha de uma oficina atingida durante a troca de disparos.
 
-Kord avisou que as indicações de alguns dos transmissores haviam se deslocado em relação à posição que registrara antes. Tala conseguiu falar com os responsáveis pelas entradas que ainda funcionavam. Os moradores continuavam resistindo, e um dos homens que vigiavam a superfície informou que havia embarcações do Império começando a recolher pessoal.
+Kord avisou que as indicações de alguns dos transmissores haviam se deslocado em relação à posição que registrara antes. Stellar conseguiu falar com os responsáveis pelas entradas que ainda funcionavam. Os moradores continuavam resistindo, e um dos homens que vigiavam a superfície informou que havia embarcações do Império começando a recolher pessoal.
 
 — Eles tão indo embora? — perguntei.
 
-— Uma parte — respondeu Tala. — Não sei quanto tempo vão ficar lá fora.
+— Uma parte — respondeu Stellar. — Não sei quanto tempo vão ficar lá fora.
 
-Uriah pediu que ninguém saísse dos depósitos. Os guardas haviam conseguido manter fechados os acessos mais próximos dos alojamentos e os homens do Império estavam deixando de avançar. Ainda precisávamos ter certeza de que não havia mais nenhum deles dentro da cidade.
+Ulysses pediu que ninguém saísse dos depósitos. Os guardas haviam conseguido manter fechados os acessos mais próximos dos alojamentos e os homens do Império estavam deixando de avançar. Ainda precisávamos ter certeza de que não havia mais nenhum deles dentro da cidade.
 
-Encontramos outros moradores perto das oficinas. Tinham conseguido encurralar um guarda, que havia largado a arma depois de ser atingido na perna. Uriah pediu que o deixassem sentado e chamou uma mulher que trabalhava com Vivian pra examinar o ferimento.
+Encontramos outros moradores perto das oficinas. Tinham conseguido encurralar um guarda, que havia largado a arma depois de ser atingido na perna. Ulysses pediu que o deixassem sentado e chamou uma mulher que trabalhava com Vivian pra examinar o ferimento.
 
 — Pra que tu veio aqui? — perguntei.
 
@@ -380,11 +380,11 @@ O sujeito olhou pra mim e ficou quieto.
 
 — Quer que eu pergunte de novo?
 
-Tala me afastou um pouquinho. O guarda olhou pro Uriah.
+Stellar me afastou um pouquinho. O guarda olhou pro Ulysses.
 
 — Recebemos a ordem de recolhimento. Disseram que a unidade estava sendo mantida perto da área de cultivo.
 
-Uriah olhou pra Tala.
+Ulysses olhou pra Stellar.
 
 — Como sabia disso?
 
@@ -394,11 +394,11 @@ O homem fez um movimento de cabeça.
 
 — Que posto?
 
-— O de controle de carga em Luméria. Uriah perguntou se havia mais homens na cidade. O guarda disse que não sabia, e o sujeito que o vigiava ficou com a arma apontada pro chão, esperando que a mulher terminasse de examinar a perna.
+— O de controle de carga em Luméria. Ulysses perguntou se havia mais homens na cidade. O guarda disse que não sabia, e o sujeito que o vigiava ficou com a arma apontada pro chão, esperando que a mulher terminasse de examinar a perna.
 
-Deixamos o guarda sob vigilância. Uriah queria examinar a região do cultivo antes de permitir que as pessoas voltassem aos alojamentos.
+Deixamos o guarda sob vigilância. Ulysses queria examinar a região do cultivo antes de permitir que as pessoas voltassem aos alojamentos.
 
-Encontramos uma mulher chorando junto ao lugar onde costumavam distribuir comida. Tinha um homem deitado perto dela, com um pano sobre o peito. Tala foi conversar com a mulher, e um dos trabalhadores pediu que o ajudássemos a levar o corpo pra uma sala mais afastada.
+Encontramos uma mulher chorando junto ao lugar onde costumavam distribuir comida. Tinha um homem deitado perto dela, com um pano sobre o peito. Stellar foi conversar com a mulher, e um dos trabalhadores pediu que o ajudássemos a levar o corpo pra uma sala mais afastada.
 
 Acompanhei-o.
 
@@ -406,9 +406,9 @@ Havia outros corpos naquele lugar. Reconheci o homem que me ajudara a carregar u
 
 Ajudei a cobrir o sujeito e voltei pra procurar os outros.
 
-Os homens que Uriah havia mandado verificar as entradas confirmaram que não encontraram mais guardas do Império nas passagens acessíveis. Ainda havia gente examinando as regiões mais próximas da superfície. Ninguém conseguiu dizer se todas as embarcações haviam partido.
+Os homens que Ulysses havia mandado verificar as entradas confirmaram que não encontraram mais guardas do Império nas passagens acessíveis. Ainda havia gente examinando as regiões mais próximas da superfície. Ninguém conseguiu dizer se todas as embarcações haviam partido.
 
-Buni apareceu perto dos recipientes de cultivo. O grandalhão pegou uma das plantas que tava no chão e tentou colocá-la de volta num pouco de terra que havia se acumulado junto à bancada. Ficou olhando pra coisa antes de chamar Senaia.
+Buni apareceu perto dos recipientes de cultivo. O grandalhão pegou uma das plantas que tava no chão e tentou colocá-la de volta num pouco de terra que havia se acumulado junto à bancada. Ficou olhando pra coisa antes de chamar June.
 
 — A gente consegue salvar essa?
 
@@ -416,11 +416,11 @@ A mulher veio até ele. Olhou pras raízes, colocou a planta num recipiente que 
 
 Madame continuou nos depósitos com os pequenos. A mulher queria saber se podia levar as crianças de volta ao alojamento. Hardman pediu que esperasse até que examinassem os apoios da construção. Vivian também ficaria nos depósitos, pois havia gente precisando de ajuda.
 
-Fui com Uriah e Tala até a oficina de Nox.
+Fui com Ulysses e Stellar até a oficina de Nox.
 
 Uma das bancadas havia sido atingida, mas o painel onde Nox guardara a outra cópia continuava no lugar. Hardman conferiu os arquivos e pediu que o sujeito não tentasse utilizar aquele equipamento antes de examinar as conexões.
 
-Tala colocou sobre a mesa o comunicador que havíamos recolhido na plataforma.
+Stellar colocou sobre a mesa o comunicador que havíamos recolhido na plataforma.
 
 — O guarda disse que sabia onde a menina tava.
 
@@ -430,7 +430,7 @@ Nox olhou pra ela.
 
 — Alguém contou.
 
-Uriah passou a mão pela testa. Disse que só tinha informado o pessoal que trabalhava perto dos alojamentos e os que participaram da reunião. Tala começou a citar as pessoas que haviam comparecido, mas Hardman interrompeu.
+Ulysses passou a mão pela testa. Disse que só tinha informado o pessoal que trabalhava perto dos alojamentos e os que participaram da reunião. Stellar começou a citar as pessoas que haviam comparecido, mas Hardman interrompeu.
 
 — Antes de acusar alguém, precisamos saber se a informação partiu de Noxara. O guarda disse que recebeu do posto. Pode ter sido alguém que viu o transporte chegar.
 
@@ -438,23 +438,23 @@ Uriah passou a mão pela testa. Disse que só tinha informado o pessoal que trab
 
 O engenheiro ficou quieto.
 
-Kord veio nos chamar. Rell estava nos depósitos e queria conversar com Uriah. O careca disse que o sujeito havia procurado Tala antes, mas não conseguiu encontrá-la.
+Kord veio nos chamar. Clucther estava nos depósitos e queria conversar com Ulysses. O careca disse que o sujeito havia procurado Stellar antes, mas não conseguiu encontrá-la.
 
 Fomos até lá.
 
-Rell tava sentado perto da mulher que costumava acompanhá-lo. Ela segurava um pano sobre o lado esquerdo do rosto. Tinha uns cortes pequenos na testa. Vivian havia terminado de examiná-la e mostrou a Madame onde estavam os recipientes de água.
+Clucther tava sentado perto da mulher que costumava acompanhá-lo. Ela segurava um pano sobre o lado esquerdo do rosto. Tinha uns cortes pequenos na testa. Vivian havia terminado de examiná-la e mostrou a Madame onde estavam os recipientes de água.
 
-Quando viu Uriah, Rell levantou-se.
+Quando viu Ulysses, Clucther levantou-se.
 
 — Preciso te mostrar uma coisa.
 
 Ele pediu que saíssemos de perto dos outros. A mulher tentou acompanhá-lo, mas o sujeito disse que voltaria logo. Ela olhou pra cara dele e ficou sentada.
 
-Rell abriu o próprio comunicador e mostrou a Uriah uma mensagem. O homem começou a ler. Quando terminou, ergueu a cabeça devagar.
+Clucther abriu o próprio comunicador e mostrou a Ulysses uma mensagem. O homem começou a ler. Quando terminou, ergueu a cabeça devagar.
 
 — Que porra é essa?
 
-Peguei o aparelho. Havia a identificação de uma encomenda de componentes e a confirmação de que o pedido seria liberado depois de verificarem uma informação. O remetente usava a identificação do posto de controle de carga de Luméria. Rell abriu o registro anterior.
+Peguei o aparelho. Havia a identificação de uma encomenda de componentes e a confirmação de que o pedido seria liberado depois de verificarem uma informação. O remetente usava a identificação do posto de controle de carga de Luméria. Clucther abriu o registro anterior.
 
 Tinha escrito o nome de Silver e o lugar onde havíamos levado a menina.
 
@@ -466,7 +466,7 @@ Tinha escrito o nome de Silver e o lugar onde havíamos levado a menina.
 
 — Ele trabalha com o pessoal do Império! Eu não sabia que iam vir desse jeito!
 
-Tala pegou o aparelho da minha mão. Leu as mensagens. A mulher voltou ao registro que Rell havia recebido.
+Stellar pegou o aparelho da minha mão. Leu as mensagens. A mulher voltou ao registro que Clucther havia recebido.
 
 — Tu pediu uma peça em troca disso?
 
@@ -478,7 +478,7 @@ O sujeito olhou pra mulher que havia deixado junto aos outros.
 
 — Ele disse que mandaria alguém buscar. Que não precisava envolver mais ninguém.
 
-Uriah agarrou Rell pela roupa.
+Ulysses agarrou Clucther pela roupa.
 
 — Tem gente morta lá embaixo, desgraçado!
 
@@ -486,7 +486,7 @@ Uriah agarrou Rell pela roupa.
 
 — TEM GENTE MORTA!
 
-Rell tentou falar alguma coisa. Uriah soltou-o com tanta força que o sujeito bateu contra a parede.
+Clucther tentou falar alguma coisa. Ulysses soltou-o com tanta força que o sujeito bateu contra a parede.
 
 Tive vontade de enfiar a mão de metal na cara dele. Dei um passo na sua direção, e Seel, que havia vindo atrás do Kord, colocou-se entre nós.
 
@@ -496,11 +496,11 @@ Tive vontade de enfiar a mão de metal na cara dele. Dei um passo na sua direç�
 
 — Ele não está tentando fugir.
 
-Olhei pro Rell. O sujeito continuava junto à parede, com uma das mãos no lugar onde Uriah havia agarrado sua roupa.
+Olhei pro Clucther. O sujeito continuava junto à parede, com uma das mãos no lugar onde Ulysses havia agarrado sua roupa.
 
 — Tu viu a garota aqui? — perguntei.
 
-Rell assentiu.
+Clucther assentiu.
 
 — Ela tava com as crianças.
 
@@ -508,11 +508,11 @@ Rell assentiu.
 
 Ele baixou a cabeça.
 
-Tala devolveu o aparelho a Uriah. Pediu que guardasse as mensagens e que não deixasse Rell sair enquanto conversassem com os outros responsáveis pela cidade.
+Stellar devolveu o aparelho a Ulysses. Pediu que guardasse as mensagens e que não deixasse Clucther sair enquanto conversassem com os outros responsáveis pela cidade.
 
 — E a conexão? — perguntou ela.
 
-Rell balançou a cabeça.
+Clucther balançou a cabeça.
 
 — Não chegou.
 
@@ -520,21 +520,21 @@ Fiquei olhando pro sujeito. Tinha atravessado uma porrada de coisa pra tentar en
 
 Lembrei do que tinha perguntado ao Hardman quando encontramos Silver. Se a menina conseguia fazer alguma coisa com a memória da Amanda. Nem tinha passado pela minha cabeça perguntar à garota o que ela queria.
 
-— Por que tu veio contar? — perguntou Tala.
+— Por que tu veio contar? — perguntou Stellar.
 
-Rell levou uma mão ao rosto.
+Clucther levou uma mão ao rosto.
 
 — Vi os caras atirando. Tentei falar com o sujeito do posto, mas não respondeu mais. Eu... eu precisava mostrar o que mandei. Talvez vocês conseguissem saber quem falou com ele.
 
-Tala olhou pro aparelho.
+Stellar olhou pro aparelho.
 
 — A gente vai conferir.
 
-Uriah chamou dois moradores e pediu que acompanhassem Rell até uma sala junto à oficina. Mandou que não o machucassem. Discutiriam o que fazer com ele quando tivessem conseguido retirar os feridos e reunir os responsáveis pelos alojamentos.
+Ulysses chamou dois moradores e pediu que acompanhassem Clucther até uma sala junto à oficina. Mandou que não o machucassem. Discutiriam o que fazer com ele quando tivessem conseguido retirar os feridos e reunir os responsáveis pelos alojamentos.
 
-A mulher de Rell se levantou quando viu os dois homens levando-o. Chamou pelo sujeito, que parou por um instante. Ela veio até nós e perguntou o que havia acontecido.
+A mulher de Clucther se levantou quando viu os dois homens levando-o. Chamou pelo sujeito, que parou por um instante. Ela veio até nós e perguntou o que havia acontecido.
 
-Tala foi conversar com ela.
+Stellar foi conversar com ela.
 
 Afastei-me. Não queria ouvir aquela merda.
 
@@ -566,13 +566,13 @@ Ela olhou pra mim.
 
 — Eu posso ficar aqui?
 
-Olhei pros moradores deitados junto às paredes. Madame tava ajudando uma mulher a arrumar espaço pros filhos, e Buni vinha trazendo os recipientes de água que Senaia havia pedido. Kord sentou-se ao lado de Vivian.
+Olhei pros moradores deitados junto às paredes. Madame tava ajudando uma mulher a arrumar espaço pros filhos, e Buni vinha trazendo os recipientes de água que June havia pedido. Kord sentou-se ao lado de Vivian.
 
 — Por enquanto, fica com a gente, garota.
 
 Ela estendeu a mão pra ruiva. Vivian apertou-a e fez um sinal que a menina conseguiu repetir.
 
-Uriah apareceu na porta. O sujeito olhou pra Silver e me chamou.
+Ulysses apareceu na porta. O sujeito olhou pra Silver e me chamou.
 
 Fui até ele.
 
@@ -580,11 +580,11 @@ Fui até ele.
 
 — Tá bom.
 
-— E precisamos decidir o que fazer com o Rell.
+— E precisamos decidir o que fazer com o Clucther.
 
 Assenti. O sujeito voltou pras oficinas.
 
-Olhei pra menina. Buni havia conseguido fazer Tavi parar de chorar, e Silver tava tentando entregar uma das embalagens vazias ao Lumo. Aquele desgraçadinho ainda tinha força pra puxar a coisa da mão dela.
+Olhei pra menina. Buni havia conseguido fazer Ziggy parar de chorar, e Silver tava tentando entregar uma das embalagens vazias ao Lumo. Aquele desgraçadinho ainda tinha força pra puxar a coisa da mão dela.
 
 Vivian ajeitou o tecido que cobria as pernas do pequeno e deixou que brincassem.
 

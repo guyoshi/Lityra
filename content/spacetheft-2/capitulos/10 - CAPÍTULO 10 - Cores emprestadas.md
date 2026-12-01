@@ -12,7 +12,7 @@ Kurt tinha vindo à Prosépina com um catálogo de equipamentos. O’reilly tava
 
 — Veja até onde desce, O’reilly. Não serve para Valon.
 
-Tessel colocou sobre a mesa um registro da expedição que Daven havia nos vendido. A cabeça do feniciniano inclinou-se até que quase tocasse o painel.
+Tessel colocou sobre a mesa um registro da expedição que Atlas havia nos vendido. A cabeça do feniciniano inclinou-se até que quase tocasse o painel.
 
 — Essa cápsula tinha dois manipuladores externos e uma unidade de propulsão independente da nave de transporte.
 
@@ -20,17 +20,17 @@ Hardman pediu que Tessel deixasse a imagem aberta. Kurt, que já tinha feito as 
 
 — A gente não consegue pagar nem um dos manipuladores, Lias. Se continuar procurando nesses anúncios, vai acabar comprando uma janela.
 
-Luna entrou com Nixara. A mulher de cabelo prateado trazia o recibo da oficina onde tinham deixado o carro.
+Luna entrou com Hex. A mulher de cabelo prateado trazia o recibo da oficina onde tinham deixado o carro.
 
-— E ainda tem uma porta pra pagar — disse Nixara, colocando o recibo bem na frente do meu painel.
+— E ainda tem uma porta pra pagar — disse Hex, colocando o recibo bem na frente do meu painel.
 
 — Porra, a oficina não tinha uma usada?
 
-— Foi o que pedi, querido — respondeu Luna. — A Nixara fez questão de me mostrar quanto custava uma nova. Quase fiquei com pena de você.
+— Foi o que pedi, querido — respondeu Luna. — A Hex fez questão de me mostrar quanto custava uma nova. Quase fiquei com pena de você.
 
 Amanda veio do alojamento e colocou uma jarra de água sobre a mesa.
 
-— E a transportadora que o Daven mencionou?
+— E a transportadora que o Atlas mencionou?
 
 Luna abriu a relação de equipamentos. A Larex levava uma cápsula abissal, suprimentos pra uma colônia de extração e alguns recipientes de instrumentos científicos. O carregamento passaria por um entreposto de transbordo antes de seguir viagem. Hardman examinou a imagem da cápsula.
 
@@ -60,7 +60,7 @@ Hardman ampliou a imagem das janelas da cápsula.
 
 — Então a gente entra lá, toma a cápsula e sai. Nem precisa ter confronto.
 
-Nixara puxou uma cadeira.
+Hex puxou uma cadeira.
 
 — E qual é a parte em que eles abrem a escotilha pra um bando de piratas?
 
@@ -68,7 +68,7 @@ Nixara puxou uma cadeira.
 
 Luna teve que afastar a jarra de água pra não derrubá-la de tanto rir.
 
-Nixara abriu a bolsa e retirou o recipiente de selos que adquirira no leilão.
+Hex abriu a bolsa e retirou o recipiente de selos que adquirira no leilão.
 
 Ela abriu os registros de transporte da Larex. As inspeções comerciais aconteciam na chegada ao entreposto e antes da partida. Ela colocou um dos selos sobre o painel.
 
@@ -92,7 +92,7 @@ Kurt arrastou o mapa e indicou o caminho que os transportes faziam depois da esp
 
 — Eu também, irmão. Por isso vamos pedir pra ver um único volume. Alguma coisa que o comandante consiga resolver sem ter que voltar com aquela nave inteira.
 
-Nixara olhou pro documento de Daven.
+Hex olhou pro documento de Atlas.
 
 — A cápsula entrou em Velas numa nave e vai sair em outra. Tem dois registros diferentes de transporte. Posso usar isso.
 
@@ -120,7 +120,7 @@ Genrir ficou examinando a pintura. Pelo jeito, tava considerando a proposta.
 
 Kurt nos mostrou o interior. O compartimento de carga tinha espaço suficiente pra acomodar a cápsula, desde que retirássemos uma das estruturas usadas pra transportar recipientes menores. Hardman e Tessel fizeram as medições, enquanto Buni ajudava a deslocar as caixas que ocupavam o caminho.
 
-Nixara ligou o projetor de bandeira da nave. Uma imagem apareceu acima do casco, visível através do painel do hangar. Era a estrela vermelha no instante da explosão, com os raios violetas sobre um fundo escuro.
+Hex ligou o projetor de bandeira da nave. Uma imagem apareceu acima do casco, visível através do painel do hangar. Era a estrela vermelha no instante da explosão, com os raios violetas sobre um fundo escuro.
 
 A projeção mudou. Duas faixas brancas cercavam o símbolo azul da autoridade de inspeção comercial.
 
@@ -128,7 +128,7 @@ A projeção mudou. Duas faixas brancas cercavam o símbolo azul da autoridade d
 
 — Não mexe nessa porra, Badrock. O código do comunicador já bate com a bandeira e o registro.
 
-Hardman conferiu os códigos no painel. Nixara indicou uma das tampas de acesso.
+Hardman conferiu os códigos no painel. Hex indicou uma das tampas de acesso.
 
 — Se quiser conferir os registros do motor também, vai ter que abrir isso.
 
@@ -198,7 +198,7 @@ Saímos da dobra a uma distância segura da rota de espera. A Prosépina aparece
 
 As luzes dos veículos de sinalização do corredor comercial formavam uma linha irregular adiante. Uma embarcação de passageiros seguia na direção oposta. Mais distante, havia uma nave enorme com os compartimentos de carga agrupados em torno de uma estrutura central.
 
-— É a Larex — disse Nixara.
+— É a Larex — disse Hex.
 
 Aproximei-me. A bandeira do transporte apareceu acima do casco. Era a imagem de três círculos verdes. A nossa projeção mudou pouco antes de entrarmos em seu campo de comunicação. Luna ocupou o assento ao meu lado.
 
@@ -208,7 +208,7 @@ Aproximei-me. A bandeira do transporte apareceu acima do casco. Era a imagem de 
 
 — Ótimo. Fica aí.
 
-O’reilly sentou-se diante do comunicador. Nixara ativou a identificação que havia preparado.
+O’reilly sentou-se diante do comunicador. Hex ativou a identificação que havia preparado.
 
 Uma mulher apareceu na tela. Tinha pele castanha, cabelo preso sob uma proteção branca e uma pequena marca vermelha na gola do uniforme.
 
@@ -224,7 +224,7 @@ A mulher olhou pra alguém fora do enquadramento.
 
 — O que consta nessa divergência? Tenho mais de cem volumes a bordo.
 
-Nixara mostrou a identificação a O’reilly, que transmitiu o registro.
+Hex mostrou a identificação a O’reilly, que transmitiu o registro.
 
 — É a cápsula de exploração abissal. Pode deixar que envio o número pra senhora.
 
@@ -236,9 +236,9 @@ A mulher desapareceu por um instante da tela.
 
 — Aguardem. Vou consultar o entreposto.
 
-Nixara olhou pra nós.
+Hex olhou pra nós.
 
-— Já encaminhou — disse Nixara, sem tirar os olhos do painel.
+— Já encaminhou — disse Hex, sem tirar os olhos do painel.
 
 O’reilly pediu que ninguém voltasse a chamar a mulher. Fiquei olhando pra Larex. Tinha feito abordagens em que a gente precisava esperar a tripulação de uma nave inteira dormir. Por incrível que pareça, achava mais fácil do que esperar uma resposta de um funcionário de porto.
 
@@ -264,7 +264,7 @@ O mecanismo de acoplamento fechou-se, e Amanda apareceu na cabine assim que o pa
 
 — Vamos.
 
-O homem que recebeu o pessoal da inspeção chamava-se Iven Sar. Tinha uma barba curta, os cabelos presos num rabo pequeno e um olho esquerdo de cor dourada. O outro era castanho. Usava uma roupa verde com diversos bolsos e carregava um painel no qual constavam as informações da carga. Conferiu os rostos de Amanda, Nixara, Hardman e Vivian, depois examinou o documento que Nixara mostrou. Ela indicou Hardman.
+O homem que recebeu o pessoal da inspeção chamava-se Iven Sar. Tinha uma barba curta, os cabelos presos num rabo pequeno e um olho esquerdo de cor dourada. O outro era castanho. Usava uma roupa verde com diversos bolsos e carregava um painel no qual constavam as informações da carga. Conferiu os rostos de Amanda, Hex, Hardman e Vivian, depois examinou o documento que Hex mostrou. Ela indicou Hardman.
 
 — O técnico e a auxiliar precisam examinar a placa da cápsula.
 
@@ -298,11 +298,11 @@ Uma das criaturas encostou-se às barras. Era um bicho comprido, de seis pernas,
 
 — Não ponha a mão nas barras — acrescentou Iven, afastando Amanda da jaula.
 
-Hardman chamou Vivian. A ruiva segurou a lanterna enquanto ele examinava o conjunto de conexões na lateral da cápsula. Nixara recebeu uma notificação no painel.
+Hardman chamou Vivian. A ruiva segurou a lanterna enquanto ele examinava o conjunto de conexões na lateral da cápsula. Hex recebeu uma notificação no painel.
 
-— A consulta voltou. Puta merda. — Nixara mostrou a notificação pra Amanda antes de falar pelo canal. — Pediram outra identificação. O relé deve estar mais perto do que estimamos.
+— A consulta voltou. Puta merda. — Hex mostrou a notificação pra Amanda antes de falar pelo canal. — Pediram outra identificação. O relé deve estar mais perto do que estimamos.
 
-Nixara fechou o documento. Iven recebeu uma chamada.
+Hex fechou o documento. Iven recebeu uma chamada.
 
 — Um instante.
 
@@ -326,7 +326,7 @@ O homem virou-se, sem entender. Quando viu a pistola de Amanda, afastou a mão d
 
 — Eu não quero machucar ninguém, Iven. Só preciso que largue isso.
 
-Nixara fechou a entrada do compartimento pelo comando local. Iven olhou pra porta, depois pro Hardman.
+Hex fechou a entrada do compartimento pelo comando local. Iven olhou pra porta, depois pro Hardman.
 
 — Vocês são piratas.
 
@@ -508,7 +508,7 @@ Grall e Kord puxaram o suporte com toda a força. Genrir tentou ajudar e quase p
 
 A peça soltou. Buni empurrou a plataforma e a cápsula finalmente atravessou a abertura.
 
-De volta à Supernova de Antares, Hardman e Vivian começaram a fixar a cápsula nos pontos de carga. Nixara levou o painel de inspeção à cabine. Grall ajudou Kord a recolher a conexão externa. Genrir veio atrás dos outros e começou a contar o pessoal. Amanda o interrompeu quando viu O’reilly chegando com Iven, que tava com um corte na testa.
+De volta à Supernova de Antares, Hardman e Vivian começaram a fixar a cápsula nos pontos de carga. Hex levou o painel de inspeção à cabine. Grall ajudou Kord a recolher a conexão externa. Genrir veio atrás dos outros e começou a contar o pessoal. Amanda o interrompeu quando viu O’reilly chegando com Iven, que tava com um corte na testa.
 
 — Espera, meu amigo. A Vivian pode cuidar desse corte.
 
@@ -538,7 +538,7 @@ Corri pra cabine. Luna se afastou do assento assim que cheguei. A estrutura de a
 
 A mulher desligou. A Larex começou a se afastar. Kurt avisou que duas assinaturas de embarcações comerciais haviam surgido perto do corredor, mas nenhuma delas parecia estar vindo atrás de nós.
 
-Recolhi a bandeira emprestada. Nixara restaurou os registros originais da nave depois que nos afastamos do transporte. A Supernova de Antares voltou a exibir a própria bandeira.
+Recolhi a bandeira emprestada. Hex restaurou os registros originais da nave depois que nos afastamos do transporte. A Supernova de Antares voltou a exibir a própria bandeira.
 
 — Vamos sair daqui — disse Luna.
 
@@ -616,9 +616,9 @@ Genrir abriu um sorriso, mostrando a falta do dente.
 
 — Porque eu o impedi — completou Hardman.
 
-Genrir fechou a boca. O’reilly chegou com Luna e Nixara. Trazia um painel com a resposta de Daven à mensagem que havíamos enviado antes de sair de Velas.
+Genrir fechou a boca. O’reilly chegou com Luna e Hex. Trazia um painel com a resposta de Atlas à mensagem que havíamos enviado antes de sair de Velas.
 
-— O contato conseguiu falar com o Vardek. Ele tá disposto a receber a gente no entreposto.
+— O contato conseguiu falar com o Mizar. Ele tá disposto a receber a gente no entreposto.
 
 Luna mostrou a localização.
 
@@ -628,9 +628,9 @@ Hardman olhou pra mim.
 
 — Primeiro consertamos a cápsula. Depois, Valon.
 
-— Tá bom, Hardman. A gente fala com o Vardek primeiro e depois procura uma oficina. Não vou meter essa cápsula na água sem saber se aguenta.
+— Tá bom, Hardman. A gente fala com o Mizar primeiro e depois procura uma oficina. Não vou meter essa cápsula na água sem saber se aguenta.
 
-Nixara abriu o painel de despesas.
+Hex abriu o painel de despesas.
 
 — E antes de tudo isso, tem uma porta pra pagar.
 

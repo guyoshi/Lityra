@@ -64,7 +64,7 @@ Genrir largou o assento quando viu Vivian e Kord subirem. A ruiva tinha decidido
 
 — A gente sabe.
 
-Vivian deu um tapinha no ombro dele e apontou pro cinturão que ainda tava solto. O careca obedeceu. Assumi os controles e pedi autorização de saída. A Costurada desceu pela doca que ainda estava em funcionamento. Hardman confirmou pelo comunicador que a plataforma havia sido recolhida, e Lessa nos liberou pra atravessar a barreira.
+Vivian deu um tapinha no ombro dele e apontou pro cinturão que ainda tava solto. O careca obedeceu. Assumi os controles e pedi autorização de saída. A Costurada desceu pela doca que ainda estava em funcionamento. Hardman confirmou pelo comunicador que a plataforma havia sido recolhida, e Vega nos liberou pra atravessar a barreira.
 
 Fazia algumas voltas que não pilotava uma nave daquele tamanho. A primeira mudança de direção foi suficiente pra fazer Genrir parar de reclamar do assento e segurar uma das alças acima da cabeça.
 
@@ -154,7 +154,7 @@ O homem colocou o chapéu novamente. Faltava-lhe parte de uma das bochechas, e o
 
 — Jasmey Badrock, capitão da Fera Sideral — apresentei-me, sem sair da Costurada.
 
-— Malvo Riss, primeiro imediato do capitão. Vieram pra festa?
+— Malvox Riss, primeiro imediato do capitão. Vieram pra festa?
 
 — Viemos buscar uma carga.
 
@@ -168,13 +168,13 @@ Kord segurou a minha jaqueta.
 
 — Espera um pouquinho.
 
-Seel passou pela abertura e examinou o corredor. Malvo tinha parado alguns passos adiante.
+Seel passou pela abertura e examinou o corredor. Malvox tinha parado alguns passos adiante.
 
 — Há alguma instalação médica a bordo? — perguntou o androide.
 
 — Lá no fundo. O doutor tá jogando cartas.
 
-Seel aproximou-se do homem e pediu que permanecesse parado. O sujeito estendeu os braços, aparentemente acostumado a ser revistado. O androide levou dois dedos ao pulso dele. Malvo esperou.
+Seel aproximou-se do homem e pediu que permanecesse parado. O sujeito estendeu os braços, aparentemente acostumado a ser revistado. O androide levou dois dedos ao pulso dele. Malvox esperou.
 
 — Já acabou, rapaz?
 
@@ -196,7 +196,7 @@ Pedi ao pessoal que levasse os equipamentos de emergência e mantivesse a comuni
 
 A Arca tinha corredores largos, próprios pra transportar mercadoria. Alguns estavam parcialmente bloqueados por caixas que haviam se deslocado do lugar. Havia um cheiro de tecido úmido e metal velho. As luzes de emergência davam ao teto uma cor alaranjada. O curioso era que ouvíamos música mais adiante.
 
-Malvo empurrou uma das portas e abriu os braços.
+Malvox empurrou uma das portas e abriu os braços.
 
 — Capitão! Temos visita!
 
@@ -210,7 +210,7 @@ Genrir puxou uma cadeira antes mesmo que o sujeito terminasse de falar.
 
 — Tem bebida?
 
-— Malvo, traz a garrafa dos convidados.
+— Malvox, traz a garrafa dos convidados.
 
 O primeiro imediato foi buscar alguma coisa junto à parede. Kord continuava de pé, e Vivian observava uma mulher que tentava costurar um pedaço do próprio casaco. A agulha passou por um buraco perto do ombro e saiu do outro lado. A ruiva fez sinal pra Kord olhar. O careca fechou os olhos.
 
@@ -220,13 +220,13 @@ O’reilly aproximou-se da mesa.
 
 — Meu nome é O’reilly. Encontramos a embarcação através de um pedido de recuperação de carga. Os responsáveis pelo transporte estão procurando vocês.
 
-— Responsáveis? — O capitão puxou um dos recipientes de bebida que estavam sobre a mesa. — Eu sou responsável por esta nave, meu caro. Capitão Evar Noll.
+— Responsáveis? — O capitão puxou um dos recipientes de bebida que estavam sobre a mesa. — Eu sou responsável por esta nave, meu caro. Capitão Ruby Noll.
 
-— Evar Noll? — O barbudo consultou o painel. — Na relação que recebemos consta outro capitão.
+— Ruby Noll? — O barbudo consultou o painel. — Na relação que recebemos consta outro capitão.
 
 O homem estalou a língua.
 
-— Aquele merda do Vardo não é mais capitão de coisa nenhuma.
+— Aquele merda do Volt não é mais capitão de coisa nenhuma.
 
 Um dos sujeitos que jogavam cartas começou a rir.
 
@@ -234,7 +234,7 @@ Um dos sujeitos que jogavam cartas começou a rir.
 
 — Entregou, porra nenhuma. Saiu correndo.
 
-Evar tomou um gole. Genrir recebeu uma caneca de Malvo e cheirou o conteúdo. Fez uma careta tão feia que comecei a rir.
+Ruby tomou um gole. Genrir recebeu uma caneca de Malvox e cheirou o conteúdo. Fez uma careta tão feia que comecei a rir.
 
 — Que merda é essa?
 
@@ -252,9 +252,9 @@ O’reilly colocou o manifesto sobre a mesa.
 
 — Precisamos encontrar estes volumes. Os donos autorizaram o pagamento de uma parte da carga, desde que apresentemos o registro de recuperação.
 
-Evar puxou o painel. Tentou ampliá-lo com dois dedos, mas um deles tinha uma proteção metálica presa na ponta e não conseguiu fazer a porra da tela responder.
+Ruby puxou o painel. Tentou ampliá-lo com dois dedos, mas um deles tinha uma proteção metálica presa na ponta e não conseguiu fazer a porra da tela responder.
 
-— Malvo, vê aí.
+— Malvox, vê aí.
 
 O imediato examinou o registro.
 
@@ -266,7 +266,7 @@ O imediato examinou o registro.
 
 — Por que me traz uma lista de coisas que estão numa porra de lugar fechado?
 
-O’reilly explicou que tínhamos ferramentas e poderíamos avaliar as condições do compartimento. Evar pediu que lhe mostrasse a parte da carga que pretendíamos receber. Ficou discutindo com o barbudo enquanto Genrir tentava convencer um dos piratas a lhe emprestar o baralho.
+O’reilly explicou que tínhamos ferramentas e poderíamos avaliar as condições do compartimento. Ruby pediu que lhe mostrasse a parte da carga que pretendíamos receber. Ficou discutindo com o barbudo enquanto Genrir tentava convencer um dos piratas a lhe emprestar o baralho.
 
 Kord aproximou-se de mim.
 
@@ -286,17 +286,17 @@ A mulher que costurava a roupa levantou a cabeça.
 
 Vivian cobriu a boca pra rir. A mulher pediu que ela se aproximasse, mostrou-lhe a agulha e o pedaço de tecido que tentava prender. A ruiva examinou o trabalho e indicou o lado por onde a linha devia passar. As duas ficaram ali até que a mulher conseguiu fechar o rasgo.
 
-Evar acabou concordando em nos levar até o compartimento de carga, desde que ajudássemos a trazer de lá um recipiente que pertencia à tripulação. Queria também que O’reilly entregasse uma mensagem aos contratantes. O barbudo pediu que a gravasse no painel.
+Ruby acabou concordando em nos levar até o compartimento de carga, desde que ajudássemos a trazer de lá um recipiente que pertencia à tripulação. Queria também que O’reilly entregasse uma mensagem aos contratantes. O barbudo pediu que a gravasse no painel.
 
 — Posso gravar depois. Primeiro vamos buscar a porra das coisas.
 
-Seguimos o capitão por uma passagem que descia em direção à popa. Malvo ficou na sala com os outros. Genrir veio atrás carregando o baralho que havia conseguido ganhar num jogo que eu nem sequer vira começar.
+Seguimos o capitão por uma passagem que descia em direção à popa. Malvox ficou na sala com os outros. Genrir veio atrás carregando o baralho que havia conseguido ganhar num jogo que eu nem sequer vira começar.
 
 Quando chegamos à escotilha, Seel pediu que todos aguardassem. Verificou a diferença de pressão e abriu a tampa de um dos controles locais. O mecanismo de vedação ainda funcionava, mas o compartimento do outro lado não conservava atmosfera.
 
 — Precisaremos utilizar trajes de proteção — disse ele.
 
-Evar soltou um resmungo.
+Ruby soltou um resmungo.
 
 — A gente entra por aqui toda volta.
 
@@ -310,21 +310,21 @@ Kord virou-se pra mim.
 
 — Vai buscar os trajes, então. O Genrir te ajuda.
 
-O careca ficou tão feliz com a porra da tarefa que saiu imediatamente. O’reilly pediu que Evar mostrasse o registro dos compartimentos. O capitão conhecia bem a Arca, embora não soubesse operar o painel que o barbudo lhe entregou. Indicou a disposição das bancadas de armazenamento e explicou onde ficava a caixa que procurava.
+O careca ficou tão feliz com a porra da tarefa que saiu imediatamente. O’reilly pediu que Ruby mostrasse o registro dos compartimentos. O capitão conhecia bem a Arca, embora não soubesse operar o painel que o barbudo lhe entregou. Indicou a disposição das bancadas de armazenamento e explicou onde ficava a caixa que procurava.
 
 Seel encontrou uma passagem de manutenção que permitiria transferir a carga até a região pressurizada sem abrir a escotilha principal. Tínhamos de liberar espaço e usar a pequena plataforma que corria por um trilho junto à parede. O motor da plataforma ainda recebia energia, mas o controle não respondia.
 
 O capitão chutou o suporte.
 
-— Vardo trouxe um monte de coisas pra essa porra e não arranjou um sujeito que soubesse consertar nada.
+— Volt trouxe um monte de coisas pra essa porra e não arranjou um sujeito que soubesse consertar nada.
 
-— Quem é Vardo? — perguntei.
+— Quem é Volt? — perguntei.
 
 — O homem que tomou a nave antes de nós.
 
 — Ah. Então roubaram essa merda também.
 
-Evar abriu um sorriso.
+Ruby abriu um sorriso.
 
 — Gosto de você, Badrock.
 
@@ -350,9 +350,9 @@ A voz de O’reilly saiu do comunicador.
 
 — A nave tá girando, irmãos!
 
-Pela abertura no casco vi uma das rochas mudar de posição. A Arca estava começando a se afastar dos destroços que a cercavam. O’reilly disse que havia gente gritando no corredor. Evar respondeu pelo canal local.
+Pela abertura no casco vi uma das rochas mudar de posição. A Arca estava começando a se afastar dos destroços que a cercavam. O’reilly disse que havia gente gritando no corredor. Ruby respondeu pelo canal local.
 
-— Malvo! Desliga a porra do motor!
+— Malvox! Desliga a porra do motor!
 
 Ouvi outro sujeito berrar que não tinha ligado motor nenhum.
 
@@ -368,11 +368,11 @@ O cabo que mantinha nosso suporte preso à parede começou a se esticar. Seel em
 
 Genrir conseguiu prender um dos recipientes menores ao cabo que carregava. Empurrei o que tava mais perto da entrada. O’reilly abriu a câmara pelo controle do outro lado. Kord entrou primeiro, seguido por Genrir, e Seel ajudou a passar os dois volumes. Uma das caixas maiores bateu na parede atrás de mim. O cabo puxou meu corpo, e consegui me apoiar na moldura da escotilha. Seel segurou a parte traseira do meu traje e me empurrou pra dentro.
 
-Quando o indicador permitiu abrir a porta interna, Evar tava esperando por nós. Tinha uma porrada de gente atrás dele, alguns com armas, outros tentando descobrir o que havia acontecido. Vivian se aproximou de Kord assim que o careca tirou o capacete. O sujeito tava com a respiração pesada, mas conseguiu se levantar sozinho.
+Quando o indicador permitiu abrir a porta interna, Ruby tava esperando por nós. Tinha uma porrada de gente atrás dele, alguns com armas, outros tentando descobrir o que havia acontecido. Vivian se aproximou de Kord assim que o careca tirou o capacete. O sujeito tava com a respiração pesada, mas conseguiu se levantar sozinho.
 
 — Algum idiota ligou os propulsores? — perguntei.
 
-— O leme tá solto desde a última batalha — respondeu Evar. — Tem uma unidade que dispara quando tentamos recuperar a energia da popa. Mandei desligar aquela merda.
+— O leme tá solto desde a última batalha — respondeu Ruby. — Tem uma unidade que dispara quando tentamos recuperar a energia da popa. Mandei desligar aquela merda.
 
 O’reilly mostrou-me a imagem que recebera das câmeras externas da Costurada. Uma parte da estrutura externa da Arca havia se deslocado e batido numa das rochas. A embarcação continuava girando lentamente. O acoplamento ainda permanecia estável, mas não devia suportar outra pancada daquela.
 
@@ -380,31 +380,31 @@ O’reilly mostrou-me a imagem que recebera das câmeras externas da Costurada. 
 
 Olhei pros dois volumes que tínhamos conseguido tirar do compartimento. Genrir colocou o baralho no bolso e começou a soltar a correia que prendia um deles ao suporte.
 
-— Porra, Evar. Que tal a gente parar essa merda antes que perca a tua nave?
+— Porra, Ruby. Que tal a gente parar essa merda antes que perca a tua nave?
 
-— O Malvo conhece os controles.
+— O Malvox conhece os controles.
 
-— E onde tá o Malvo?
+— E onde tá o Malvox?
 
 O capitão chamou pelo comunicador. Recebeu uma resposta tão ruim que não consegui entender metade do que o sujeito disse.
 
-Seel examinou a projeção da Arca. Indicou os setores que ainda recebiam energia e perguntou se havia controles de propulsão independentes. Evar apontou uma passagem. Fui com Seel e Genrir até lá, enquanto O’reilly e os outros levavam a carga pra Costurada.
+Seel examinou a projeção da Arca. Indicou os setores que ainda recebiam energia e perguntou se havia controles de propulsão independentes. Ruby apontou uma passagem. Fui com Seel e Genrir até lá, enquanto O’reilly e os outros levavam a carga pra Costurada.
 
-Encontramos Malvo junto a um painel que tinha parte da cobertura arrancada. Um dos piratas tentava mover uma alavanca que não respondia. Seel examinou o equipamento e pediu que soltasse o controle. O sujeito se afastou reclamando.
+Encontramos Malvox junto a um painel que tinha parte da cobertura arrancada. Um dos piratas tentava mover uma alavanca que não respondia. Seel examinou o equipamento e pediu que soltasse o controle. O sujeito se afastou reclamando.
 
-Aproximei-me do visor. A orientação da nave mudava a cada ecton. Não tínhamos como corrigir o giro utilizando apenas aquele painel. Malvo explicou que havia outros controles na cabine, mas a unidade auxiliar tinha sido isolada durante a batalha. O androide pediu que mostrasse a ligação correspondente.
+Aproximei-me do visor. A orientação da nave mudava a cada ecton. Não tínhamos como corrigir o giro utilizando apenas aquele painel. Malvox explicou que havia outros controles na cabine, mas a unidade auxiliar tinha sido isolada durante a batalha. O androide pediu que mostrasse a ligação correspondente.
 
-O pirata abriu uma tampa. Seel verificou o registro do circuito e encontrou a unidade que permanecia ativa. Com a ajuda de Malvo, isolou a alimentação do propulsor avariado. O giro continuou. Pedi que me mostrassem a cabine.
+O pirata abriu uma tampa. Seel verificou o registro do circuito e encontrou a unidade que permanecia ativa. Com a ajuda de Malvox, isolou a alimentação do propulsor avariado. O giro continuou. Pedi que me mostrassem a cabine.
 
 Tinha uma cadeira enorme diante de um painel estreito. A proteção do assento havia sido remendada com pedaços de tecido. O lugar me lembrou um pouco as porcarias que os Dales faziam nas embarcações que precisavam consertar longe da Lebargan.
 
 — Dá pra usar os propulsores laterais? — perguntei.
 
-Malvo apontou dois controles. Seel confirmou que uma das unidades ainda respondia. Sentei-me e pedi que Genrir mantivesse contato com O’reilly pra acompanhar as condições do acoplamento.
+Malvox apontou dois controles. Seel confirmou que uma das unidades ainda respondia. Sentei-me e pedi que Genrir mantivesse contato com O’reilly pra acompanhar as condições do acoplamento.
 
 Fizemos uma correção pequena primeiro. A Arca demorou a responder, e precisei interromper o impulso antes que o giro se invertesse. Repeti a operação. O radar mostrou que continuávamos nos afastando dos destroços mais próximos, mas a rotação diminuiu o suficiente pra que O’reilly informasse que a Costurada já podia se soltar sem arriscar a estrutura.
 
-Malvo bateu a mão no meu ombro.
+Malvox bateu a mão no meu ombro.
 
 — Belo trabalho, capitão!
 
@@ -416,7 +416,7 @@ O barbudo tinha razão. A plataforma estava avariada, as caixas continuavam solt
 
 — A unidade defeituosa permanece isolada. A embarcação está em trajetória estável neste momento.
 
-Evar entrou na cabine acompanhado de dois homens. Malvo contou o que havíamos feito. O capitão me ofereceu a cadeira, dizendo que podia ficar com ela se quisesse pilotar a Arca até o próximo porto.
+Ruby entrou na cabine acompanhado de dois homens. Malvox contou o que havíamos feito. O capitão me ofereceu a cadeira, dizendo que podia ficar com ela se quisesse pilotar a Arca até o próximo porto.
 
 — Já tenho uma merda maior pra consertar, cara.
 
@@ -424,9 +424,9 @@ Ele caiu na risada.
 
 — Pois fique com os volumes que tiraram. E leva uma coisa pra mim.
 
-Evar abriu o compartimento junto ao assento. Tirou um pequeno registro de navegação, com uma proteção de couro escurecida, e procurou entre os arquivos. Mostrou-me um conjunto de imagens de embarcações que haviam cruzado a região.
+Ruby abriu o compartimento junto ao assento. Tirou um pequeno registro de navegação, com uma proteção de couro escurecida, e procurou entre os arquivos. Mostrou-me um conjunto de imagens de embarcações que haviam cruzado a região.
 
-— Se for encontrar o Vardo, diz que o capitão Evar Noll ainda tá procurando ele.
+— Se for encontrar o Volt, diz que o capitão Ruby Noll ainda tá procurando ele.
 
 — Onde esse cara tá?
 
@@ -436,7 +436,7 @@ O capitão me mostrou uma das imagens. Havia uma subnave de casco comprido, com 
 
 — Espera aí. Volta nessa aqui.
 
-Seel veio até meu lado. Evar ampliou a imagem. A identificação não estava completa, mas o androide reconheceu a configuração do transponder registrado junto à passagem.
+Seel veio até meu lado. Ruby ampliou a imagem. A identificação não estava completa, mas o androide reconheceu a configuração do transponder registrado junto à passagem.
 
 — Esse formato de identificação corresponde ao utilizado pelas unidades auxiliares da Lebargan.
 
@@ -450,11 +450,11 @@ O capitão me olhou.
 
 — Talvez. Quando ela passou aqui?
 
-Evar procurou a data. Havia registros repetidos em várias partes do arquivo, alguns sem identificação de origem. Malvo encontrou a sequência de navegação associada à imagem. A passagem fora registrada antes que a Arca deixasse de responder aos contratantes.
+Ruby procurou a data. Havia registros repetidos em várias partes do arquivo, alguns sem identificação de origem. Malvox encontrou a sequência de navegação associada à imagem. A passagem fora registrada antes que a Arca deixasse de responder aos contratantes.
 
 — Posso levar uma cópia disso?
 
-— Se encontrar o Vardo, leva até a porra do Vardo.
+— Se encontrar o Volt, leva até a porra do Volt.
 
 Seel transferiu os dados para o equipamento portátil. O registro continha uma trajetória parcial e a referência de uma transmissão intermediária. Não indicava onde a embarcação se encontrava agora, mas eu tava bastante feliz por ter alguma coisa pra mostrar ao Hardman.
 
@@ -464,7 +464,7 @@ O’reilly chamou de novo pelo comunicador.
 
 — Já tô indo.
 
-Evar pediu que esperássemos enquanto gravava a mensagem. Disse aos contratantes que a Arca do Poente estava sob seu comando e que não pretendia devolver o transporte a Vardo. Pediu também que mandassem mais bebida. O’reilly ouviu a gravação quando chegamos à passagem e perguntou se o capitão queria acrescentar alguma informação sobre o estado da nave.
+Ruby pediu que esperássemos enquanto gravava a mensagem. Disse aos contratantes que a Arca do Poente estava sob seu comando e que não pretendia devolver o transporte a Volt. Pediu também que mandassem mais bebida. O’reilly ouviu a gravação quando chegamos à passagem e perguntou se o capitão queria acrescentar alguma informação sobre o estado da nave.
 
 — Tá maravilhosa, meu caro.
 
@@ -472,7 +472,7 @@ O barbudo olhou pra mim.
 
 — Vou mandar o nosso relatório junto.
 
-Malvo nos acompanhou até a Costurada. Atrás dele, os piratas começavam a voltar pra sala onde os encontramos. Um deles trazia uma cadeira quebrada na mão. A mulher que costurara o casaco veio entregar a Vivian uma pequena tira de tecido que havia sobrado. A ruiva amarrou-a junto à alça da bolsa e fez um gesto de agradecimento.
+Malvox nos acompanhou até a Costurada. Atrás dele, os piratas começavam a voltar pra sala onde os encontramos. Um deles trazia uma cadeira quebrada na mão. A mulher que costurara o casaco veio entregar a Vivian uma pequena tira de tecido que havia sobrado. A ruiva amarrou-a junto à alça da bolsa e fez um gesto de agradecimento.
 
 Genrir apertou a mão do primeiro imediato.
 
@@ -480,9 +480,9 @@ Genrir apertou a mão do primeiro imediato.
 
 — Vou esperar, rapaz.
 
-Kord entrou na Costurada antes de nós. Ajudei O’reilly a verificar as correias dos dois volumes e pedi que Seel conferisse a vedação. Quando fechamos a passagem, Malvo permaneceu do outro lado da escotilha, acenando pelo visor.
+Kord entrou na Costurada antes de nós. Ajudei O’reilly a verificar as correias dos dois volumes e pedi que Seel conferisse a vedação. Quando fechamos a passagem, Malvox permaneceu do outro lado da escotilha, acenando pelo visor.
 
-Afastamo-nos da Arca com cuidado. As luzes das janelas ainda brilhavam. Evar abriu uma comunicação pelo canal local.
+Afastamo-nos da Arca com cuidado. As luzes das janelas ainda brilhavam. Ruby abriu uma comunicação pelo canal local.
 
 — Boa viagem, capitão Badrock!
 

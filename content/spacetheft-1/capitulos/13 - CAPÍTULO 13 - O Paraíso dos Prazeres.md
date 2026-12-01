@@ -686,13 +686,13 @@ Estendi a mão pra pegá-lo. Assim que toquei nas penas, o bicho se desfez numa 
 
 — ISSO É MUITO BOM! — ri, enquanto olhava para todas as cores ao redor de mim.
 
-Fui atrás dos sapatos até atravessar as nuvens. A estrela tava bem na minha frente. Estiquei a mão, esperando que queimasse, e encontrei água gelada. Fui puxado pra dentro e comecei a nadar. Tinha peixe por toda parte. Um deles virou a cabeça e reconheci o Vek. Depois vieram Amanda, Saezi e, por último, o Jelles.
+Fui atrás dos sapatos até atravessar as nuvens. A estrela tava bem na minha frente. Estiquei a mão, esperando que queimasse, e encontrei água gelada. Fui puxado pra dentro e comecei a nadar. Tinha peixe por toda parte. Um deles virou a cabeça e reconheci o Vek. Depois vieram Amanda, Zia e, por último, o Jelles.
 
 — Você... Vou te matar.
 
 — Não vai, não — disse o peixe-Vek. — Eu vou te matar primeiro.
 
-— Deixa, Vek. Ele já tá acostumado a matar os outros — disse o peixe-Saezi.
+— Deixa, Vek. Ele já tá acostumado a matar os outros — disse o peixe-Zia.
 
 — Alguém arranja um balde pra mim? — pediu Amanda.
 

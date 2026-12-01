@@ -192,7 +192,7 @@ Olhei pra mulher.
 
 — A Amanda contou isso pra vocês? E acreditaram nela?
 
-— Estou aguardando o relatório do Dr. Halverin.
+— Estou aguardando o relatório do Dr. Kelvin.
 
 Fiquei olhando a imagem da nossa carga.
 
@@ -284,7 +284,7 @@ Hardman acompanhou seu olhar.
 
 Ficamos detidos por mais de uma volta. Toda vez que perguntávamos quando poderíamos sair, os guardas diziam que a investigação ainda não tinha terminado.
 
-O Dr. Halverin confirmou que a amostra apresentava propriedades compatíveis com os registros antigos do gerbe. Cyrus ordenou que mantivessem a carga sob apreensão até verificarem sua origem. Hardman foi chamado novamente para falar sobre a Aurora e os registros do buraco negro.
+O Dr. Kelvin confirmou que a amostra apresentava propriedades compatíveis com os registros antigos do gerbe. Cyrus ordenou que mantivessem a carga sob apreensão até verificarem sua origem. Hardman foi chamado novamente para falar sobre a Aurora e os registros do buraco negro.
 
 Quando voltou, esfregou os olhos antes de se sentar.
 

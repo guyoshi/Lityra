@@ -164,7 +164,7 @@ Jelles olhou pra mim por um instante. Depois riu.
 
 — Salvar minha vida? Aquilo era uma projeção. Eu não estava naquele asteroide, Jasmey. Acha que um capitão deve arriscar a vida numa missão daquelas? Queria saber o que você faria quando a situação fugisse do controle. Poderia ter preservado seus irmãos. Escolheu salvar o homem que lhe dava ordens. E agora pretende dizer que nunca foi leal a mim.
 
-Senti a boca secar. Lembrei do tanque, das explosões, da Saezi. Tentei encontrar na memória o instante em que tinha tocado Jelles. Não tinha tocado. Nem uma vez.
+Senti a boca secar. Lembrei do tanque, das explosões, da Zia. Tentei encontrar na memória o instante em que tinha tocado Jelles. Não tinha tocado. Nem uma vez.
 
 — O senhor sabia que eles iam morrer?
 
@@ -312,7 +312,7 @@ Parei. A perna doía pra caralho.
 
 — Não me chama assim.
 
-— Eu devia ter salvado a Saezi. Devia ter salvado todos eles. O Jelles nem merecia ter sido salvo, Vek.
+— Eu devia ter salvado a Zia. Devia ter salvado todos eles. O Jelles nem merecia ter sido salvo, Vek.
 
 — E acha que isso traz ela de volta? Minha briga não é com ele.
 

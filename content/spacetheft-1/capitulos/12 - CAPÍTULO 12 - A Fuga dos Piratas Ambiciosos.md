@@ -96,7 +96,7 @@ No convés, encontrei Tzough montado na criatura, cercado de piratas. Um homem e
 
 — O que está acontecendo? Ora, Jasmey, ando tendo certos problemas com a minha tripulação.
 
-Olhei pros dois ajoelhados. Eram Vivian e Leitham, os sujeitos que tinha conhecido na prisão.
+Olhei pros dois ajoelhados. Eram Vivian e Lennox, os sujeitos que tinha conhecido na prisão.
 
 — Estes dois tentaram roubar uma de minhas naves. Nada de muito original. Já tive incontáveis rebeldes por aqui. Mas, curiosamente, desde que você chegou, os homens parecem ter recuperado uma coragem que eu julgava extinta. Inspirador, não acha?
 
@@ -104,7 +104,7 @@ Tzough passeou o olhar pelos piratas ao redor.
 
 — E quanto mais coragem lhes sobra, menos respeito demonstram pelo capitão. Que situação desagradável.
 
-Vivian encarava Tzough. As mãos dela tavam apertadas uma contra a outra, no colo. Leitham mantinha a cabeça baixa. Um dos piratas puxou outro pelo braço quando o sujeito tentou sair da roda. Ninguém queria chamar a atenção do capitão. Tzough viu o movimento e fez sinal para os dois se aproximarem. Os desgraçados obedeceram sem dizer uma palavra.
+Vivian encarava Tzough. As mãos dela tavam apertadas uma contra a outra, no colo. Lennox mantinha a cabeça baixa. Um dos piratas puxou outro pelo braço quando o sujeito tentou sair da roda. Ninguém queria chamar a atenção do capitão. Tzough viu o movimento e fez sinal para os dois se aproximarem. Os desgraçados obedeceram sem dizer uma palavra.
 
 — Bastante. Se fosse eu, botava os homens pra decidir as coisas junto comigo. Mas o problema é teu, capitão. Não meu.
 
@@ -124,9 +124,9 @@ A criatura urrou. Tzough desceu dela e veio até mim.
 
 — Meu caro, já lhe dei tantas oportunidades de aprender.
 
-Tzough pousou a mão na cabeça do Obscuro. Leitham levantou os olhos. O capitão esperou que o homem percebesse o que ia acontecer antes de afastar a mão da criatura.
+Tzough pousou a mão na cabeça do Obscuro. Lennox levantou os olhos. O capitão esperou que o homem percebesse o que ia acontecer antes de afastar a mão da criatura.
 
-Tzough ergueu o braço. Obscuro avançou e abocanhou Leitham. Ouvi o grito do homem antes de a criatura engoli-lo. Tinha dividido uma cela com aquele sujeito. Nem sabia de onde tinha tirado a história da Lebargan dourada. Olhei pro capitão e fechei a mão de metal. Foi então que senti alguém me tocar por trás.
+Tzough ergueu o braço. Obscuro avançou e abocanhou Lennox. Ouvi o grito do homem antes de a criatura engoli-lo. Tinha dividido uma cela com aquele sujeito. Nem sabia de onde tinha tirado a história da Lebargan dourada. Olhei pro capitão e fechei a mão de metal. Foi então que senti alguém me tocar por trás.
 
 — Vamos, irmão. Agora — disse O’reilly.
 

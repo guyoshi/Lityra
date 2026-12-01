@@ -50,7 +50,7 @@ Tiramos os cintos. Luna pegou a jaqueta.
 
 — E deixa que eu falo com ele, tá? Quero que o sujeito continue falando comigo depois que a gente sair.
 
-O homem que procurávamos se chamava Daven. Vendia refeições num daqueles estabelecimentos em que as pessoas sentavam diante de uma janela e recebiam a comida numa bandeja que saía da própria mesa.
+O homem que procurávamos se chamava Atlas. Vendia refeições num daqueles estabelecimentos em que as pessoas sentavam diante de uma janela e recebiam a comida numa bandeja que saía da própria mesa.
 
 Tinha o cabelo grisalho cortado rente à cabeça, um bigode fino e uma barriga bastante maior do que o avental permitia esconder. Vi o sujeito erguer dois dedos na direção da Luna quando chegamos. Ela sentou-se diante dele, e me acomodei ao seu lado.
 
@@ -58,23 +58,23 @@ Tinha o cabelo grisalho cortado rente à cabeça, um bigode fino e uma barriga b
 
 — Ele veio comigo. Eu pago.
 
-Luna colocou algumas fichas sobre a mesa. Daven contou as fichas uma por uma.
+Luna colocou algumas fichas sobre a mesa. Atlas contou as fichas uma por uma.
 
 — Tá faltando, Luna. Te passei a imagem da cápsula e ainda tenho que falar do resto.
 
-— A imagem foi paga, Daven. Essas aí são pelo que você ainda não me contou. Vai querer que eu devolva alguma coisa?
+— A imagem foi paga, Atlas. Essas aí são pelo que você ainda não me contou. Vai querer que eu devolva alguma coisa?
 
 O sujeito guardou as fichas e olhou pra mim.
 
-— Que tipo de transporte tu faz? — perguntou Daven, olhando pro meu braço.
+— Que tipo de transporte tu faz? — perguntou Atlas, olhando pro meu braço.
 
 — O que pagar melhor.
 
 Luna encostou o joelho no meu por baixo da mesa.
 
-— Ele pilota. O negócio aqui é comigo, Daven.
+— Ele pilota. O negócio aqui é comigo, Atlas.
 
-Daven colocou um painel entre nós. Havia uma imagem de uma nave comercial, bastante feia, com dois compartimentos cilíndricos presos ao casco.
+Atlas colocou um painel entre nós. Havia uma imagem de uma nave comercial, bastante feia, com dois compartimentos cilíndricos presos ao casco.
 
 — Levei material dessa expedição até o último posto de abastecimento. Não fui a Valon. Eles descarregaram parte dos suprimentos e abasteceram a própria nave. O velho ficou lá dentro a maior parte do tempo.
 
@@ -82,19 +82,19 @@ Luna indicou o compartimento da nave na imagem.
 
 — Mostra onde tava o Astrolábio.
 
-— O velho levou pro alojamento. Nem deixou o pessoal da carga tocar no recipiente. — Daven abriu a relação de equipamentos declarados no embarque. — Tá registrado aqui. Se sumisse alguma coisa, iam querer receber de mim.
+— O velho levou pro alojamento. Nem deixou o pessoal da carga tocar no recipiente. — Atlas abriu a relação de equipamentos declarados no embarque. — Tá registrado aqui. Se sumisse alguma coisa, iam querer receber de mim.
 
-Luna estendeu o próprio aparelho pra receber o arquivo. Daven segurou o painel.
+Luna estendeu o próprio aparelho pra receber o arquivo. Atlas segurou o painel.
 
 — Só te mando depois de tirar o meu nome dessa merda.
 
-Daven retirou um cartão do bolso. Antes de entregá-lo, olhou pro corredor.
+Atlas retirou um cartão do bolso. Antes de entregá-lo, olhou pro corredor.
 
-— Tem um velho militar que conhecia o projetista. O Vardek. Já ouvi os dois falando de inspeção de nave. Ele ficava enchendo o saco do pessoal do porto porque sabia mais sobre as embarcações do que os donos delas.
+— Tem um velho militar que conhecia o projetista. O Mizar. Já ouvi os dois falando de inspeção de nave. Ele ficava enchendo o saco do pessoal do porto porque sabia mais sobre as embarcações do que os donos delas.
 
-— Onde a gente encontra o Vardek? — perguntei.
+— Onde a gente encontra o Mizar? — perguntei.
 
-Daven virou o cartão entre os dedos.
+Atlas virou o cartão entre os dedos.
 
 — Tenho um contato que faz entrega num entreposto fora de Velas. Posso mandar uma mensagem, mas não sei se o velho ainda tá lá. Não vou sair procurando ele pra vocês.
 
@@ -102,15 +102,15 @@ Luna aceitou o cartão.
 
 — E o equipamento de mergulho?
 
-Daven deu uma risadinha.
+Atlas deu uma risadinha.
 
 — Cê acha que eu transportava isso todo turno? Aquela cápsula custava mais que minha nave. Tem um carregamento de material de exploração saindo de Velas no próximo turno. Vi a relação quando ofereceram o serviço de transporte. Mas não fui eu quem pegou o trabalho.
 
-Daven abriu outro registro comercial. Uma transportadora de pesquisa chamada Larex levaria o equipamento até uma colônia de extração.
+Atlas abriu outro registro comercial. Uma transportadora de pesquisa chamada Larex levaria o equipamento até uma colônia de extração.
 
 — Se quiserem comprar, procurem quem encomendou a cápsula. Não tenho nada a ver com essa carga.
 
-Luna tirou mais duas fichas do bolso. Daven pegou a primeira e olhou pra segunda.
+Luna tirou mais duas fichas do bolso. Atlas pegou a primeira e olhou pra segunda.
 
 — Se forem fazer outra merda com isso, esqueçam meu nome.
 
@@ -454,13 +454,13 @@ Corri atrás dela, que desviou por trás de uma das bobinas. Consegui agarrá-la
 
 Ela me puxou pela gola. Abracei-a pela cintura e correspondi ao beijo. A música continuava tocando sobre a bobina.
 
-Quando voltamos ao porto, Kurt e Nixara estavam esperando perto da plataforma. Hardman veio atrás deles, carregando uma bolsa de ferramentas. Luna estacionou com cuidado. Kurt examinou a lateral do veículo.
+Quando voltamos ao porto, Kurt e Hex estavam esperando perto da plataforma. Hardman veio atrás deles, carregando uma bolsa de ferramentas. Luna estacionou com cuidado. Kurt examinou a lateral do veículo.
 
 — Cadê a porta?
 
 — Ficou em algum lugar da cidade.
 
-Nixara olhou pro espaço onde deveria estar a porta, depois pra Luna.
+Hex olhou pro espaço onde deveria estar a porta, depois pra Luna.
 
 — Esse veículo é alugado. No meu nome, Luna.
 
@@ -476,13 +476,13 @@ Ela apontou pra mim.
 
 — Conversa com o Badrock.
 
-Nixara começou a listar as despesas no painel.
+Hex começou a listar as despesas no painel.
 
 — Vou botar na conta dele.
 
 — Na minha, não — falei. — Foi o outro desgraçado que arrancou a porta!
 
-Nixara virou o painel na minha direção. Tinha uma imagem do carro inteiro, tirada no momento da entrega, e outra que acabara de fazer. Não consegui pensar em nenhuma coisa útil pra dizer. Luna passou o braço pelos meus ombros.
+Hex virou o painel na minha direção. Tinha uma imagem do carro inteiro, tirada no momento da entrega, e outra que acabara de fazer. Não consegui pensar em nenhuma coisa útil pra dizer. Luna passou o braço pelos meus ombros.
 
 — Querido, lembra dos artigos de bordo?
 

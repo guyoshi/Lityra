@@ -34,7 +34,7 @@ O barbudo levantou a cabeça.
 
 — Tem uma porrada de naves que ninguém tá usando. Alguma coisa deve prestar.
 
-Antes de sairmos daquela região, o piloto encontrou um relé comercial que ainda conseguíamos alcançar. O’reilly aproveitou a comunicação pra encaminhar ao contato de Tala a mensagem destinada à Madame. Chamou Buni, que havia ido verificar as plantas, e deixou que o grandalhão gravasse a própria voz.
+Antes de sairmos daquela região, o piloto encontrou um relé comercial que ainda conseguíamos alcançar. O’reilly aproveitou a comunicação pra encaminhar ao contato de Stellar a mensagem destinada à Madame. Chamou Buni, que havia ido verificar as plantas, e deixou que o grandalhão gravasse a própria voz.
 
 — Oi, Madame. A gente conseguiu sair. O Jasmey disse que tem um lugar longe daqui que a gente precisa ir. Eu vou junto, tá? Cuida dos meus meninos. Dá um beijo nos dois. Vou levar alguma coisa pra eles.
 
@@ -44,7 +44,7 @@ Buni ficou olhando pro painel depois de terminar.
 
 O barbudo reiniciou a gravação, acrescentando a nova parte à primeira.
 
-— Tavi, não come as coisas que o Lumo deixa cair, tá?
+— Ziggy, não come as coisas que o Lumo deixa cair, tá?
 
 O’reilly sorriu e enviou a mensagem. Esperamos até que o relé confirmasse o recebimento do arquivo. O operador ainda teria de encaminhá-lo ao transporte que servia Noxara.
 
@@ -454,9 +454,9 @@ O sujeito apoiou o capacete na perna.
 
 O caolho riu baixinho. Depois ficou olhando pro painel.
 
-— Eu gostei daqueles caras, Badrock. O Rovan passava metade do turno querendo aprender a mexer nos outros canhões. O Sarek vivia reclamando quando não deixavam ele ajudar. Tavam felizes pra caralho naquela nave.
+— Eu gostei daqueles caras, Badrock. O Flint passava metade do turno querendo aprender a mexer nos outros canhões. O Crux vivia reclamando quando não deixavam ele ajudar. Tavam felizes pra caralho naquela nave.
 
-— Não consegui nem chegar perto do Sarek, Genrir.
+— Não consegui nem chegar perto do Crux, Genrir.
 
 — Pois é. Não quero ter que voltar sem mais ninguém.
 

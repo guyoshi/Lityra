@@ -162,7 +162,7 @@ O engenheiro abriu uma gaveta pra buscar uma ferramenta. Reconheci o Astrolábio
 
 — Encontrei uma maneira de aproveitar as unidades de refrigeração das armas que estão desmontando no convés. Também encontrei registros de mecanismos que não tenho a menor ideia de como fabricar. Posso estudar o que temos, Jasmey. Continuo precisando de material.
 
-O engenheiro abriu uma mensagem ao lado dos registros. Daven tinha conseguido encaminhar ao Vardek o relato do que encontramos em Valon. O velho respondeu pedindo que lhe avisássemos caso um dia conseguíssemos recuperar as gravações da expedição. Não disse mais nada.
+O engenheiro abriu uma mensagem ao lado dos registros. Atlas tinha conseguido encaminhar ao Mizar o relato do que encontramos em Valon. O velho respondeu pedindo que lhe avisássemos caso um dia conseguíssemos recuperar as gravações da expedição. Não disse mais nada.
 
 Pensei em quanto custara conseguir aquele negócio em Valon. Se tivesse um sujeito lá fora disposto a pagar uma fortuna por ele, certamente teria arranjado uma maneira de fazer o Hardman sair da oficina durante algumas horas. Mas precisaríamos do Astrolábio quando encontrássemos a Lebargan. E o baixinho provavelmente me mataria antes que eu conseguisse chegar à doca.
 
@@ -196,7 +196,7 @@ Havia dois espaços em branco no turno seguinte. Um deles correspondia ao posto 
 
 — Cadê o resto do pessoal?
 
-— O cara que fazia a ronda já tá trabalhando na torre de trás. E a Nera perdeu os dois ajudantes que carregavam comida pro bicho do Tzough. Pediu que deixassem um sujeito com ela pelo menos quando precisar abrir o recinto.
+— O cara que fazia a ronda já tá trabalhando na torre de trás. E a Dotty perdeu os dois ajudantes que carregavam comida pro bicho do Tzough. Pediu que deixassem um sujeito com ela pelo menos quando precisar abrir o recinto.
 
 — Põe outro cara na ronda.
 
@@ -218,7 +218,7 @@ Já ia dizer que sim quando lembrei do Kurt em Valon, esperando a plataforma con
 
 Zekko olhou pro painel e chamou Dalia de volta pra discutir os horários. Aproveitei pra perguntar onde ficava o recinto do Obscuro. Pelo jeito que me olhou, acho que o sujeito preferia que eu fosse embora da nave.
 
-Passei pelo corredor das celas. O Ederos tinha saído no segundo porto em que paramos. Não chegou a se despedir de mim. Deixou um dos recipientes de comida que o Buni costumava levar pra ele bem junto à porta, lavado e com a tampa no lugar.
+Passei pelo corredor das celas. O Eldon tinha saído no segundo porto em que paramos. Não chegou a se despedir de mim. Deixou um dos recipientes de comida que o Buni costumava levar pra ele bem junto à porta, lavado e com a tampa no lugar.
 
 Subi alguns níveis e encontrei Buni no caminho. Carregava um recipiente cheio de pequenas embalagens, que apoiava sobre a barriga pra conseguir abrir as portas.
 
@@ -282,9 +282,9 @@ Antes de sair, ajudei-o a transportar um dos recipientes vazios pro canto da sal
 
 Quando cheguei ao convés, ainda tava tentando imaginar como conseguir terra suficiente pra alimentar uma tripulação inteira. A Fera tinha os mastros negros, as velas estendidas parcialmente e uma porrada de placas de proteção que ainda esperavam substituição. Do lado de fora da barreira, as estrelas se estendiam por todo o céu. Era um espetáculo e tanto, especialmente quando conseguíamos olhar pra nave de longe o suficiente pra não enxergar as partes quebradas.
 
-Nera tava junto à entrada de um dos compartimentos que ocupavam a base das estruturas de proa. Reconheci a mulher que tinha conseguido tirar Obscuro de perto do corpo de Tzough. Estava puxando um carrinho com um recipiente grande em cima. Dois homens das docas, que ela havia conseguido trazer pra ajudar na alimentação, verificavam a passagem que levava ao recinto.
+Dotty tava junto à entrada de um dos compartimentos que ocupavam a base das estruturas de proa. Reconheci a mulher que tinha conseguido tirar Obscuro de perto do corpo de Tzough. Estava puxando um carrinho com um recipiente grande em cima. Dois homens das docas, que ela havia conseguido trazer pra ajudar na alimentação, verificavam a passagem que levava ao recinto.
 
-— Boa volta, Nera!
+— Boa volta, Dotty!
 
 Ela examinou meu chapéu.
 
@@ -296,7 +296,7 @@ Ela examinou meu chapéu.
 
 — Quero dizer, agora que ele tá sob os meus cuidados.
 
-Nera apontou pro carrinho.
+Dotty apontou pro carrinho.
 
 — Então puxa isso aqui.
 
@@ -310,7 +310,7 @@ A cabeça negra ergueu-se. Os tentáculos luminosos no centro do rosto começara
 
 — Vem cá, rapaz. Olha o que eu trouxe pra ti.
 
-Nera me segurou pelo ombro.
+Dotty me segurou pelo ombro.
 
 — Deixa o carrinho aqui.
 
@@ -318,19 +318,19 @@ Nera me segurou pelo ombro.
 
 — O senhor trouxe carne. É melhor que ele perceba a diferença entre as duas coisas antes que se aproxime.
 
-O bicho caminhou até a abertura, apoiando-se nas extremidades das asas. Os chifres passaram por cima da proteção que separava o compartimento da área onde estávamos. Nera abriu o recipiente e pegou um pedaço de carne com uma ferramenta comprida. Atirou-o pra dentro.
+O bicho caminhou até a abertura, apoiando-se nas extremidades das asas. Os chifres passaram por cima da proteção que separava o compartimento da área onde estávamos. Dotty abriu o recipiente e pegou um pedaço de carne com uma ferramenta comprida. Atirou-o pra dentro.
 
 Obscuro abocanhou a carne antes que ela atingisse o chão. Porra. Nem sequer tinha olhos.
 
 — Me dá isso aqui.
 
-Nera não me entregou a ferramenta. Explicou que precisava colocar o restante da comida no compartimento de alimentação sem abrir a passagem principal. Ajudamos a posicionar o carrinho junto ao acesso inferior. Um dos homens afastou a proteção, e a mulher empurrou o recipiente até a extremidade interna.
+Dotty não me entregou a ferramenta. Explicou que precisava colocar o restante da comida no compartimento de alimentação sem abrir a passagem principal. Ajudamos a posicionar o carrinho junto ao acesso inferior. Um dos homens afastou a proteção, e a mulher empurrou o recipiente até a extremidade interna.
 
 Obscuro abaixou a cabeça pra comer. Fiquei admirando aquela merda. Tinha visto Tzough voar sobre o convés montado no bicho. Imaginava o que os Dales pensariam se eu aparecesse na Lebargan daquele jeito.
 
 — Como é que o velho fazia pra montar nele?
 
-Nera apontou pra um suporte junto à parede. Havia uma estrutura que parecia uma porrada de correias presas a duas placas curvas. Reconheci parte do equipamento que Tzough utilizava no dorso da criatura.
+Dotty apontou pra um suporte junto à parede. Havia uma estrutura que parecia uma porrada de correias presas a duas placas curvas. Reconheci parte do equipamento que Tzough utilizava no dorso da criatura.
 
 — O capitão fazia o bicho baixar o corpo. Só ele conseguia colocar isso aí. Eu ajudava a limpar quando precisava.
 
@@ -344,13 +344,13 @@ Obscuro parou de comer.
 
 — Capitão, não faça isso.
 
-O bicho levantou a cabeça e veio depressa em nossa direção. Dei um passo pra trás. Nera mandou que os ajudantes se afastassem da abertura inferior. A criatura bateu com o focinho na proteção, e uma das peças metálicas soltou-se do encaixe.
+O bicho levantou a cabeça e veio depressa em nossa direção. Dei um passo pra trás. Dotty mandou que os ajudantes se afastassem da abertura inferior. A criatura bateu com o focinho na proteção, e uma das peças metálicas soltou-se do encaixe.
 
 — PUTA MERDA!
 
 Saí de perto da grade. Obscuro abriu as asas e acertou a parede de um lado. A outra extremidade atingiu o recipiente de comida, que virou. Os pedaços de carne se espalharam pelo chão.
 
-Nera me puxou pelo casaco e mandou que esperasse do lado de fora. Um dos ajudantes utilizou o controle do acesso pra fechar a abertura inferior. Só depois de alguns instantes a criatura voltou a se interessar pela comida.
+Dotty me puxou pelo casaco e mandou que esperasse do lado de fora. Um dos ajudantes utilizou o controle do acesso pra fechar a abertura inferior. Só depois de alguns instantes a criatura voltou a se interessar pela comida.
 
 — Tá bom, tá bom. Eu vou embora.
 
@@ -447,7 +447,7 @@ Hardman chegou pouco depois. O piloto mostrou as leituras dos emissores de campo
 
 O sujeito saiu. O piloto pediu que eu assumisse o assento principal. Tínhamos levado um bom tempo pra aprender a trabalhar juntos. Eu conseguia comandar as mudanças de trajetória da Fera, mas precisava que os outros cuidassem da distribuição de energia, das velas e de uma porrada de sistemas que não existiam nas naves menores que costumava pilotar.
 
-Virei a Fera devagar na direção das embarcações. Lessa transferiu parte da energia aos emissores e pediu que aguardássemos até que a nave completasse o movimento. Barek conferiu o ângulo da vela antes de liberar os controles pra mim. Lá estavam os três desgraçados, pequenos pra caralho no visor.
+Virei a Fera devagar na direção das embarcações. Vega transferiu parte da energia aos emissores e pediu que aguardássemos até que a nave completasse o movimento. Rigel conferiu o ângulo da vela antes de liberar os controles pra mim. Lá estavam os três desgraçados, pequenos pra caralho no visor.
 
 — Abre uma comunicação, O’reilly.
 

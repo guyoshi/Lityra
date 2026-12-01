@@ -142,7 +142,7 @@ Kord se aproximou.
 
 — Saiu daqui faz muito tempo? — perguntou Kord.
 
-— O Marn levou ele lá no alojamento dos trabalhadores. Posso chamar os dois.
+— O Fritz levou ele lá no alojamento dos trabalhadores. Posso chamar os dois.
 
 Ela indicou um corredor entre os prédios, na direção do setor dos antigos depósitos.
 
@@ -158,7 +158,7 @@ Mostrou à mulher o registro da viagem que o intermediário havia enviado.
 
 A mulher olhou para a imagem.
 
-— Não tenho acesso a todos os registros. O Marn conhece o pessoal dos alojamentos. Pode perguntar pra ele.
+— Não tenho acesso a todos os registros. O Fritz conhece o pessoal dos alojamentos. Pode perguntar pra ele.
 
 Vivian fez um sinal a O’reilly. Ele olhou para a placa junto à porta.
 
@@ -226,9 +226,9 @@ Buni riu e abraçou o caolho também. O homem de colete se aproximou.
 
 Buni confirmou com entusiasmo e virou-se para Kord.
 
-— O Marn disse que sabe onde a Madame pode estar. Tem umas mulheres que foram levadas pra trabalhar aqui, mas já mudaram de alojamento.
+— O Fritz disse que sabe onde a Madame pode estar. Tem umas mulheres que foram levadas pra trabalhar aqui, mas já mudaram de alojamento.
 
-Marn estendeu a mão.
+Fritz estendeu a mão.
 
 — Boa viagem.
 
@@ -242,7 +242,7 @@ O’reilly olhou para o prédio.
 
 — Me mostra o nome da companhia, por favor. Posso falar com o pessoal que trouxe ela.
 
-Marn sorriu.
+Fritz sorriu.
 
 — Posso procurar lá dentro.
 
@@ -250,17 +250,17 @@ Kord olhou para o amigo.
 
 — Grandão, você foi nesses alojamentos sozinho?
 
-— Fui com o Marn. Já procuramos em dois. Ninguém conhecia ela, mas ele disse que tem uma fotografia.
+— Fui com o Fritz. Já procuramos em dois. Ninguém conhecia ela, mas ele disse que tem uma fotografia.
 
 Kord olhou para o sujeito de colete.
 
 — Dessa vez a gente entra contigo, tá?
 
-Marn fez sinal para que o acompanhassem. O’reilly ficou um instante parado. Vivian apontou para o comunicador e fez um sinal.
+Fritz fez sinal para que o acompanhassem. O’reilly ficou um instante parado. Vivian apontou para o comunicador e fez um sinal.
 
 — Tem razão — disse ele. — Vamos avisar a Luna que encontramos o Buni.
 
-Marn voltou a cabeça.
+Fritz voltou a cabeça.
 
 — Podem usar o terminal do depósito. O sinal aqui é ruim.
 
@@ -268,11 +268,11 @@ O’reilly enviou a mensagem mesmo assim. O aparelho não confirmou a entrega.
 
 — Depois tento de novo.
 
-O interior do depósito tinha dois pisos. No primeiro, havia recipientes empilhados e uma mesa junto à parede. Uma porta larga levava a outro compartimento. O segundo piso era acessível por uma escada de metal. Marn chamou alguém. Uma mulher robusta desceu a escada. Tinha uma cicatriz grossa junto à boca e carregava um painel.
+O interior do depósito tinha dois pisos. No primeiro, havia recipientes empilhados e uma mesa junto à parede. Uma porta larga levava a outro compartimento. O segundo piso era acessível por uma escada de metal. Fritz chamou alguém. Uma mulher robusta desceu a escada. Tinha uma cicatriz grossa junto à boca e carregava um painel.
 
 — Encontrou os outros? — perguntou.
 
-Marn olhou para ela.
+Fritz olhou para ela.
 
 — São os amigos dele.
 
@@ -286,9 +286,9 @@ Buni aproximou-se da mesa.
 
 — A Madame.
 
-Ela olhou para Marn.
+Ela olhou para Fritz.
 
-— A de Geores, Marn?
+— A de Geores, Fritz?
 
 Ele assentiu. A funcionária abriu um registro e disse que tinha ali uma trabalhadora que usava o nome de Madame. Buni inclinou-se tanto sobre a mesa que Kord teve de puxá-lo pela manga.
 
@@ -312,19 +312,19 @@ O’reilly guardou o comunicador.
 
 — Pode deixar o endereço com a gente. A gente vai lá.
 
-Marn sorriu e começou a explicar por onde sairiam do depósito, mas não disse o nome de nenhuma rua.
+Fritz sorriu e começou a explicar por onde sairiam do depósito, mas não disse o nome de nenhuma rua.
 
 — Mas qual é a rua?
 
-A mulher fechou o painel. Kord viu Marn levar a mão para dentro do colete. Chamou Buni, que ainda tentava ver a fotografia. O grandalhão se virou no instante em que a porta do depósito começou a fechar. Genrir sacou a pistola.
+A mulher fechou o painel. Kord viu Fritz levar a mão para dentro do colete. Chamou Buni, que ainda tentava ver a fotografia. O grandalhão se virou no instante em que a porta do depósito começou a fechar. Genrir sacou a pistola.
 
 — Que porra é essa?
 
-Marn ergueu as mãos. A mulher recuou para a escada. Do compartimento ao lado saíram três homens armados.
+Fritz ergueu as mãos. A mulher recuou para a escada. Do compartimento ao lado saíram três homens armados.
 
 — Larga a arma — disse um deles.
 
-Genrir apontou para Marn.
+Genrir apontou para Fritz.
 
 — Abre a porta.
 
@@ -342,7 +342,7 @@ O homem que estava mais perto apontou a arma para Vivian.
 
 Kord sacou a pistola. Genrir disparou.
 
-O primeiro disparo atingiu a proteção de metal junto à porta. O homem que ameaçara Vivian se abaixou. Kord puxou a ruiva para trás de um recipiente enquanto O’reilly empurrava a mesa de lado. Buni caiu junto à parede. Marn correu em direção à escada. Genrir atirou novamente e avançou até uma das estruturas de carga.
+O primeiro disparo atingiu a proteção de metal junto à porta. O homem que ameaçara Vivian se abaixou. Kord puxou a ruiva para trás de um recipiente enquanto O’reilly empurrava a mesa de lado. Buni caiu junto à parede. Fritz correu em direção à escada. Genrir atirou novamente e avançou até uma das estruturas de carga.
 
 — VEM PRA CÁ, KORD!
 
@@ -422,7 +422,7 @@ Kord passou um braço em torno dela. O’reilly subiu os primeiros degraus da es
 
 — Espera.
 
-Kord olhou para os outros lados. Os homens haviam cercado os veículos. Marn vinha atrás deles. A mulher de cicatriz carregava um pequeno comunicador.
+Kord olhou para os outros lados. Os homens haviam cercado os veículos. Fritz vinha atrás deles. A mulher de cicatriz carregava um pequeno comunicador.
 
 — Acabou — disse ela.
 
@@ -468,7 +468,7 @@ O grandalhão tentou falar de novo, mas O’reilly se aproximou o quanto pôde.
 
 — Ninguém aqui foi obrigado a vir, irmão.
 
-Buni olhou para as próprias mãos. Marn entrou acompanhado da mulher de cicatriz. Trazia os comunicadores que haviam tirado do grupo.
+Buni olhou para as próprias mãos. Fritz entrou acompanhado da mulher de cicatriz. Trazia os comunicadores que haviam tirado do grupo.
 
 — Qual deles é o de Geores?
 
@@ -476,13 +476,13 @@ A mulher apontou para Buni, que ergueu a cabeça.
 
 — O senhor disse que tinha a fotografia da Madame. Onde ela tá?
 
-Marn olhou para ele.
+Fritz olhou para ele.
 
 — Não sei.
 
 Buni ficou esperando que completasse a frase. A mulher abriu um registro no painel e colocou um dos comunicadores junto à tela.
 
-— Marn, confirma a parte do sujeito de Geores. Foi ele que conseguiu a informação do grandão.
+— Fritz, confirma a parte do sujeito de Geores. Foi ele que conseguiu a informação do grandão.
 
 Kord reconheceu as fotografias de Badrock e Hardman nos anúncios de Velas. Havia uma imagem dos companheiros abaixo delas, ao lado de uma relação de pagamentos.
 
@@ -498,13 +498,13 @@ Buni ficou olhando para ela.
 
 Buni abriu a boca e tornou a fechá-la. Kord conhecia aquela expressão do amigo. Buni não parecia disposto a aceitar que a história toda sobre Madame era mentira. O’reilly respirou fundo e olhou para a relação de pagamentos. A mulher apontou para uma linha.
 
-— Já pode pagar o intermediário também, Marn. Vieram cinco.
+— Já pode pagar o intermediário também, Fritz. Vieram cinco.
 
 Kord tentou se levantar. Um dos guardas o empurrou de volta.
 
 — SEUS FILHOS DA PUTA!
 
-Marn olhou para ele.
+Fritz olhou para ele.
 
 — É melhor guardar a energia.
 
@@ -514,7 +514,7 @@ A mulher abriu os registros dos comunicadores.
 
 — Que comprador? Pra onde vão levar esse pessoal? — perguntou O’reilly.
 
-A mulher não respondeu. Buni baixou a cabeça. Kord continuou olhando para Marn até que o sujeito saiu. Teria dado tudo para poder acertá-lo na cara.
+A mulher não respondeu. Buni baixou a cabeça. Kord continuou olhando para Fritz até que o sujeito saiu. Teria dado tudo para poder acertá-lo na cara.
 
 Levaram os cinco para um compartimento junto à área de embarque. Havia outras pessoas esperando, algumas com as mãos presas, outras sentadas junto a pequenas bolsas. Uma mulher de cabelos curtos segurava o braço de um homem mais velho que mal conseguia ficar de pé.
 

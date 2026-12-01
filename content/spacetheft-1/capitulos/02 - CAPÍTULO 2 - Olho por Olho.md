@@ -318,7 +318,7 @@ Jelles voltou a andar entre as cadeiras.
 
 — O olho contém uma informação. Segundo minhas fontes, essa informação pode nos dar a localização exata da Aurora.
 
-— E como é que conseguiremos essa informação de um olho? — perguntou Saezi.
+— E como é que conseguiremos essa informação de um olho? — perguntou Zia.
 
 — Num planeta chamado Dekraaz. Os Dekraazianos são capazes de interpretar o olho.
 

@@ -222,7 +222,7 @@ O sujeito me olhou, aparentemente surpreso por eu não ter começado a discutir.
 
 — Nada.
 
-Fui até o convés. Tinha poucas pessoas naquele lugar, e haviam fechado os acessos que levavam às áreas desocupadas da proa. Passei pelo recinto do Obscuro. Nera me deixou ficar junto à grade enquanto terminava de distribuir a comida. Quando a criatura chegou perto, estendi a mão devagar, tentando não fazer o barulho que havia irritado o bicho na outra ocasião. Obscuro ergueu a cabeça, soprou uma porrada de ar quente na minha cara e bateu uma das extremidades das asas contra a proteção. Nera mandou que recolhesse a mão e utilizou a ferramenta de alimentação pra oferecer a carne que eu pretendia dar ao bicho. O filho da puta só quis comer quando me afastei.
+Fui até o convés. Tinha poucas pessoas naquele lugar, e haviam fechado os acessos que levavam às áreas desocupadas da proa. Passei pelo recinto do Obscuro. Dotty me deixou ficar junto à grade enquanto terminava de distribuir a comida. Quando a criatura chegou perto, estendi a mão devagar, tentando não fazer o barulho que havia irritado o bicho na outra ocasião. Obscuro ergueu a cabeça, soprou uma porrada de ar quente na minha cara e bateu uma das extremidades das asas contra a proteção. Dotty mandou que recolhesse a mão e utilizou a ferramenta de alimentação pra oferecer a carne que eu pretendia dar ao bicho. O filho da puta só quis comer quando me afastei.
 
 Na segunda volta, O’reilly começou a organizar os serviços junto ao Zekko. O barbudo havia encontrado trabalhadores que aceitavam fazer mais de uma função, desde que pudessem descansar entre os turnos. Um dos pilotos se ofereceu pra acompanhar as embarcações menores durante as horas em que o outro estivesse no comando. Hardman pediu que ninguém tentasse reativar os setores que havíamos isolado sem falar com o pessoal das máquinas.
 
@@ -274,9 +274,9 @@ Buni apontou pra si mesmo.
 
 O grandalhão tinha razão. Madame tava lá, Nox conhecia os equipamentos do Império e o pessoal da cidade conseguia receber mercadorias sem depender inteiramente dos terminais de Luméria.
 
-— Tem o Uriah também — falei. — O cara não vai gostar muito.
+— Tem o Ulysses também — falei. — O cara não vai gostar muito.
 
-— Podemos conversar com a Tala antes de descermos — sugeriu O’reilly. — Ela conhece o pessoal que faz os transportes e talvez consiga ajudar a levar Silver pra cidade.
+— Podemos conversar com a Stellar antes de descermos — sugeriu O’reilly. — Ela conhece o pessoal que faz os transportes e talvez consiga ajudar a levar Silver pra cidade.
 
 Vivian fez alguns sinais. Kord esperou que terminasse.
 
@@ -292,7 +292,7 @@ Buni abriu um sorriso.
 
 — E você conhece ela?
 
-— Conheço. A Senaia.
+— Conheço. A June.
 
 Silver ficou satisfeita. Perguntou a Vivian se continuariam juntas, e a ruiva assentiu.
 
@@ -306,7 +306,7 @@ O piloto auxiliar havia voltado às funções na Fera. Concordamos em deixá-lo 
 
 — E como eu falo contigo?
 
-— Vou deixar dois horários com a Tala, se ela conseguir arranjar alguém que faça o serviço de mensagens. Se não chegar nada num deles, tenta no outro. Vou manter a Fera onde os transportes consigam nos encontrar.
+— Vou deixar dois horários com a Stellar, se ela conseguir arranjar alguém que faça o serviço de mensagens. Se não chegar nada num deles, tenta no outro. Vou manter a Fera onde os transportes consigam nos encontrar.
 
 — Não vai arranjar uma porra de trabalho que precise sair daqui.
 
@@ -314,9 +314,9 @@ O’reilly sorriu.
 
 — Pode deixar, capitão.
 
-A Fera prosseguiu até uma região próxima de Vésper onde conseguíamos utilizar os serviços de transporte. O’reilly enviou à Tala uma mensagem através do contato que utilizáramos quando estávamos em Noxara. Pediu que ela não mencionasse nossa carga a ninguém do terminal e que procurasse Madame antes de responder.
+A Fera prosseguiu até uma região próxima de Vésper onde conseguíamos utilizar os serviços de transporte. O’reilly enviou à Stellar uma mensagem através do contato que utilizáramos quando estávamos em Noxara. Pediu que ela não mencionasse nossa carga a ninguém do terminal e que procurasse Madame antes de responder.
 
-Recebemos a confirmação na volta seguinte. Tala e Madame haviam encontrado uma mulher que levava peças de reposição a Noxara e conseguido negociar alguns lugares na embarcação. Tala encontraria a Costurada numa plataforma comercial afastada da Cidade das Luzes. Deixaríamos nossa subnave a cargo de um dos pilotos da Fera, que faria a viagem de volta depois de nos desembarcarmos.
+Recebemos a confirmação na volta seguinte. Stellar e Madame haviam encontrado uma mulher que levava peças de reposição a Noxara e conseguido negociar alguns lugares na embarcação. Stellar encontraria a Costurada numa plataforma comercial afastada da Cidade das Luzes. Deixaríamos nossa subnave a cargo de um dos pilotos da Fera, que faria a viagem de volta depois de nos desembarcarmos.
 
 — Levem o que precisam — disse O’reilly. — Não contem que terão como voltar aqui na mesma hora.
 
@@ -324,7 +324,7 @@ O sujeito entregou ao Hardman uma relação dos contatos que havia conseguido du
 
 Deixamos a Fera a bordo da Costurada, com o piloto auxiliar nos controles. Hardman, Kord, Vivian, Buni, Seel, Silver e eu seguimos até a plataforma. A menina vestia uma roupa que Vivian havia conseguido ajustar pra ela, com uma cobertura sobre os cabelos. Tava bem diferente da garota que havíamos encontrado debaixo daquela porra de chuva. Ainda trazia a embalagem com as coisas de Abissar, que não deixava longe de si por muito tempo.
 
-Tala tava esperando perto da plataforma de carga quando chegamos ao posto. O piloto ficou na Costurada, aguardando a liberação pra voltar à Fera. Abriu um sorriso ao ver Buni.
+Stellar tava esperando perto da plataforma de carga quando chegamos ao posto. O piloto ficou na Costurada, aguardando a liberação pra voltar à Fera. Abriu um sorriso ao ver Buni.
 
 — Tua mulher tá querendo te matar, grandão.
 
@@ -338,9 +338,9 @@ Ela olhou pro Hardman, depois pra mim.
 
 — O Genrir não veio?
 
-Kord explicou baixinho. Tala parou de sorrir e abraçou o careca. Depois perguntou se podia ajudar com alguma coisa. O sujeito disse que já tínhamos resolvido o que era possível.
+Kord explicou baixinho. Stellar parou de sorrir e abraçou o careca. Depois perguntou se podia ajudar com alguma coisa. O sujeito disse que já tínhamos resolvido o que era possível.
 
-Tala nos conduziu até o transporte. Havia outros passageiros, todos ligados às oficinas de Noxara. A responsável pelo transporte havia deixado espaço entre os recipientes pra acomodar nossas bolsas. Madame conseguira reservar assentos pra Silver, Vivian e Buni junto aos passageiros. Tala nos apresentou como ajudantes das oficinas, de acordo com o que havia acertado com a responsável pelo embarque. Ninguém precisou informar o nome da Fera. Tala pediu que eu guardasse o tricórnio antes de chegarmos à plataforma de Noxara.
+Stellar nos conduziu até o transporte. Havia outros passageiros, todos ligados às oficinas de Noxara. A responsável pelo transporte havia deixado espaço entre os recipientes pra acomodar nossas bolsas. Madame conseguira reservar assentos pra Silver, Vivian e Buni junto aos passageiros. Stellar nos apresentou como ajudantes das oficinas, de acordo com o que havia acertado com a responsável pelo embarque. Ninguém precisou informar o nome da Fera. Stellar pediu que eu guardasse o tricórnio antes de chegarmos à plataforma de Noxara.
 
 — Essa porra já tá me dando prejuízo — reclamei.
 
@@ -348,9 +348,9 @@ Tala nos conduziu até o transporte. Havia outros passageiros, todos ligados às
 
 Kord começou a rir.
 
-Dessa vez não passamos pelo mesmo terminal de passageiros da Carvoeira. A carga foi entregue numa plataforma utilizada pelas oficinas, e Tala nos levou por uma passagem que dava acesso aos veículos locais. Precisamos esperar que dois homens terminassem de examinar um recipiente antes de prosseguir.
+Dessa vez não passamos pelo mesmo terminal de passageiros da Carvoeira. A carga foi entregue numa plataforma utilizada pelas oficinas, e Stellar nos levou por uma passagem que dava acesso aos veículos locais. Precisamos esperar que dois homens terminassem de examinar um recipiente antes de prosseguir.
 
-Uma mulher saiu do posto reclamando. Tinha levado três unidades pra consertar e os responsáveis pelo controle haviam retido duas delas. Tala perguntou o motivo.
+Uma mulher saiu do posto reclamando. Tinha levado três unidades pra consertar e os responsáveis pelo controle haviam retido duas delas. Stellar perguntou o motivo.
 
 — Disseram que não tenho autorização pra trabalhar com equipamento do Império.
 
@@ -358,13 +358,13 @@ Uma mulher saiu do posto reclamando. Tinha levado três unidades pra consertar e
 
 — Desde a volta passada, porra!
 
-Ela saiu levando a unidade que restara. Tala nos chamou e fomos até o veículo que nos esperava.
+Ela saiu levando a unidade que restara. Stellar nos chamou e fomos até o veículo que nos esperava.
 
 Durante o caminho, percebi que havia mais gente junto às montanhas de sucata do que da última vez. Alguns trabalhadores carregavam os próprios equipamentos em direção aos alojamentos. O motorista contou que dois transportes haviam deixado de passar naquela região depois que os homens de Luméria começaram a exigir documentos dos responsáveis pelas oficinas.
 
 — Conheço um cara que entregava peça em Silens — disse ele. — Mandaram o sujeito esperar lá no terminal durante uma volta inteira. Voltou sem carga.
 
-Tala perguntou se sabia do Darel. Ele disse que não.
+Stellar perguntou se sabia do Floyd. Ele disse que não.
 
 A poeira luminosa atravessou a estrada. Silver ficou olhando pela janela até que Buni precisou lhe pedir que não encostasse no metal. Quando chegamos à entrada da cidade, a garota apontou pra uma das pequenas descargas que surgiram junto à carroceria.
 
@@ -378,9 +378,9 @@ Ela se encolheu.
 
 Buni mostrou a ela uma das marcas que havia na lateral do veículo. A menina ficou examinando a superfície sem tocá-la.
 
-Madame aguardava junto à entrada com Galáxia. Tavi tava no chão, agarrado à roupa da mãe, e Lumo vinha no colo da androide.
+Madame aguardava junto à entrada com Galáxia. Ziggy tava no chão, agarrado à roupa da mãe, e Lumo vinha no colo da androide.
 
-Buni desceu assim que o motorista abriu a porta. O grandalhão foi até Madame, ajoelhou-se e abraçou Tavi. O pequeno começou a reclamar porque não conseguia pegar o rosto do pai com as duas mãos. Galáxia aproximou-se com Lumo, e Buni segurou os dois enquanto Madame passava a mão pelo cabelo dele.
+Buni desceu assim que o motorista abriu a porta. O grandalhão foi até Madame, ajoelhou-se e abraçou Ziggy. O pequeno começou a reclamar porque não conseguia pegar o rosto do pai com as duas mãos. Galáxia aproximou-se com Lumo, e Buni segurou os dois enquanto Madame passava a mão pelo cabelo dele.
 
 — Tá inteiro, meu amor?
 
@@ -402,7 +402,7 @@ Madame apresentou-se e apontou pro Buni.
 
 — Ah, então já são amigos.
 
-A menina sorriu. Tavi viu meu chapéu quando o tirei da bolsa e estendeu os braços.
+A menina sorriu. Ziggy viu meu chapéu quando o tirei da bolsa e estendeu os braços.
 
 — Nem tenta, seu merdinha.
 
@@ -416,13 +416,13 @@ Galáxia cumprimentou Seel. O androide perguntou se Nox ainda utilizava a mesma 
 
 Ela sorriu e indicou o caminho dos alojamentos.
 
-Madame percebeu a ausência de Genrir antes de perguntar por O’reilly. Buni explicou o que havia acontecido. A mulher colocou a mão sobre o braço de Kord, que tava junto à Vivian, e ficou ali um pouco. Depois pegou Tavi e pediu que fôssemos pra dentro.
+Madame percebeu a ausência de Genrir antes de perguntar por O’reilly. Buni explicou o que havia acontecido. A mulher colocou a mão sobre o braço de Kord, que tava junto à Vivian, e ficou ali um pouco. Depois pegou Ziggy e pediu que fôssemos pra dentro.
 
-Uriah veio falar conosco quando Tala encaminhou o aviso de chegada. O sujeito queria saber se o transporte havia sido acompanhado. Hardman explicou que nenhuma das embarcações que havíamos registrado durante a perseguição apareceu nos instrumentos durante a volta, e que a Fera permanecia afastada dos terminais do Império.
+Ulysses veio falar conosco quando Stellar encaminhou o aviso de chegada. O sujeito queria saber se o transporte havia sido acompanhado. Hardman explicou que nenhuma das embarcações que havíamos registrado durante a perseguição apareceu nos instrumentos durante a volta, e que a Fera permanecia afastada dos terminais do Império.
 
-— Que perseguição? — perguntou Uriah.
+— Que perseguição? — perguntou Ulysses.
 
-Tala pediu que conversássemos num lugar reservado. O homem nos levou até a região das oficinas. Madame ficou com Buni, os meninos, Vivian e Silver perto dos alojamentos. Galáxia se ofereceu pra ajudar a preparar um espaço pra menina.
+Stellar pediu que conversássemos num lugar reservado. O homem nos levou até a região das oficinas. Madame ficou com Buni, os meninos, Vivian e Silver perto dos alojamentos. Galáxia se ofereceu pra ajudar a preparar um espaço pra menina.
 
 Na oficina, Nox reconheceu o Hardman pela bolsa antes mesmo de olhar pra cara dele.
 
@@ -438,7 +438,7 @@ Nox ampliou as informações.
 
 — É uma menina, porra.
 
-O sujeito me olhou. Pedi ao Hardman que mostrasse a imagem de uma parte dos registros que tinha conseguido recuperar. Uriah ficou em pé atrás do Nox, acompanhando a conversa.
+O sujeito me olhou. Pedi ao Hardman que mostrasse a imagem de uma parte dos registros que tinha conseguido recuperar. Ulysses ficou em pé atrás do Nox, acompanhando a conversa.
 
 Kord abriu o Cronógrafo e mostrou as variações de intensidade que registrara. Nox pediu que encaminhasse uma cópia ao painel da bancada. O careca fez a transferência e conservou os registros no instrumento.
 
@@ -450,7 +450,7 @@ Kord abriu o Cronógrafo e mostrou as variações de intensidade que registrara.
 
 — Aqui — falei.
 
-Uriah se afastou da bancada.
+Ulysses se afastou da bancada.
 
 — Tu trouxe ela pra cá?
 
@@ -462,21 +462,21 @@ Uriah se afastou da bancada.
 
 — E vocês acharam uma boa ideia trazer pra minha casa?
 
-Tala veio até ele.
+Stellar veio até ele.
 
-— A nave deles não tem condição de manter a garota lá em cima, Uriah. A gente precisa conversar antes de sair mandando todo mundo embora.
+— A nave deles não tem condição de manter a garota lá em cima, Ulysses. A gente precisa conversar antes de sair mandando todo mundo embora.
 
 Nox continuou examinando os arquivos.
 
 — Tem coisa aqui que não consigo abrir. Preciso organizar isso primeiro.
 
-Hardman ofereceu ajuda. Seel veio com os dois pra examinar o equipamento, e eu saí com Tala e Uriah.
+Hardman ofereceu ajuda. Seel veio com os dois pra examinar o equipamento, e eu saí com Stellar e Ulysses.
 
-Encontramos Senaia perto das bancadas de cultivo. Buni havia colocado as sementes num recipiente e tava ajudando a mulher a transportar água. Madame conversava com Galáxia junto à passagem de serviço, onde tinham conseguido espaço num alojamento que ficava afastado da entrada principal.
+Encontramos June perto das bancadas de cultivo. Buni havia colocado as sementes num recipiente e tava ajudando a mulher a transportar água. Madame conversava com Galáxia junto à passagem de serviço, onde tinham conseguido espaço num alojamento que ficava afastado da entrada principal.
 
-Silver tava sentada perto de Vivian. A garota segurava um dos pedaços de tecido que Madame utilizava pra limpar as mãos dos meninos. Tavi estendeu a mão pra pegá-lo. Silver devolveu o tecido e observou Lumo brincar com uma das embalagens vazias.
+Silver tava sentada perto de Vivian. A garota segurava um dos pedaços de tecido que Madame utilizava pra limpar as mãos dos meninos. Ziggy estendeu a mão pra pegá-lo. Silver devolveu o tecido e observou Lumo brincar com uma das embalagens vazias.
 
-Uriah olhou pra menina durante um tempo.
+Ulysses olhou pra menina durante um tempo.
 
 — Essa é ela?
 
@@ -486,37 +486,37 @@ A garota ergueu a mão.
 
 — Oi.
 
-O sujeito olhou pra Tala, depois voltou a olhar pra menina.
+O sujeito olhou pra Stellar, depois voltou a olhar pra menina.
 
 — Oi.
 
-Madame levou Silver e os meninos pro alojamento. Buni mostrou a Uriah a passagem que havia ajudado Senaia a desobstruir. Se precisássemos tirar a família dali, conseguiríamos alcançar uma das portas de serviço sem passar pela região das oficinas. A mulher pediu que ninguém utilizasse aquele lugar pra guardar equipamento, como costumavam fazer.
+Madame levou Silver e os meninos pro alojamento. Buni mostrou a Ulysses a passagem que havia ajudado June a desobstruir. Se precisássemos tirar a família dali, conseguiríamos alcançar uma das portas de serviço sem passar pela região das oficinas. A mulher pediu que ninguém utilizasse aquele lugar pra guardar equipamento, como costumavam fazer.
 
-Uriah concordou em manter a passagem livre. Ainda queria conversar com as pessoas responsáveis pela entrada da cidade.
+Ulysses concordou em manter a passagem livre. Ainda queria conversar com as pessoas responsáveis pela entrada da cidade.
 
 Durante as voltas seguintes, Nox passou boa parte do tempo com Hardman, tentando organizar os registros. Kord ajudava o engenheiro a identificar quais leituras estavam associadas à assinatura de Silver. Tínhamos mantido a garota perto dos alojamentos, e Vivian pediu que Nox não tentasse examiná-la sem conversar primeiro com ela.
 
-Saí certa vez com Tala pra buscar material de cultivo que Senaia havia encomendado. Encontrei Rell junto a uma das bancadas dos comerciantes. A mulher que costumava acompanhá-lo tava sentada, com a mão esquerda apoiada no colo. Rell havia conseguido arranjar uma peça diferente, mas o vendedor disse que faltava uma parte da conexão.
+Saí certa vez com Stellar pra buscar material de cultivo que June havia encomendado. Encontrei Clucther junto a uma das bancadas dos comerciantes. A mulher que costumava acompanhá-lo tava sentada, com a mão esquerda apoiada no colo. Clucther havia conseguido arranjar uma peça diferente, mas o vendedor disse que faltava uma parte da conexão.
 
-— E quando vai chegar essa merda? — perguntou Rell.
+— E quando vai chegar essa merda? — perguntou Clucther.
 
 — Quando liberarem o transporte.
 
 — Foi o que tu falou da outra vez.
 
-Tala aproximou-se. Perguntou se o sujeito queria que procurasse o componente entre as peças que estavam separando nas oficinas.
+Stellar aproximou-se. Perguntou se o sujeito queria que procurasse o componente entre as peças que estavam separando nas oficinas.
 
-— Já procurei lá, Tala.
+— Já procurei lá, Stellar.
 
-A mulher sentada pediu que ele se acalmasse. Rell guardou o dinheiro que havia separado e ajudou-a a levantar.
+A mulher sentada pediu que ele se acalmasse. Clucther guardou o dinheiro que havia separado e ajudou-a a levantar.
 
 — Se achar uma conexão daquelas, me avisa.
 
-Tala assentiu. Pegamos o material e voltamos pros alojamentos.
+Stellar assentiu. Pegamos o material e voltamos pros alojamentos.
 
-Uriah havia chamado alguns dos moradores responsáveis pela segurança e pelas oficinas pra conversar. Nox pediu que eu fosse junto. Senaia chegou com dois trabalhadores que cuidavam da distribuição de água, e reconheci Rell entre os sujeitos que vieram discutir a situação das peças retidas nos terminais. Madame ficou com os meninos. Vivian e Buni levaram Silver pro alojamento.
+Ulysses havia chamado alguns dos moradores responsáveis pela segurança e pelas oficinas pra conversar. Nox pediu que eu fosse junto. June chegou com dois trabalhadores que cuidavam da distribuição de água, e reconheci Clucther entre os sujeitos que vieram discutir a situação das peças retidas nos terminais. Madame ficou com os meninos. Vivian e Buni levaram Silver pro alojamento.
 
-Depois de conversar a respeito das mercadorias retidas, Uriah explicou aos presentes que o Império havia tentado abordar nossa nave depois de sairmos de uma região interditada. Pediu que não comentassem aquilo nos terminais e que limitassem o acesso aos alojamentos próximos da área de cultivo.
+Depois de conversar a respeito das mercadorias retidas, Ulysses explicou aos presentes que o Império havia tentado abordar nossa nave depois de sairmos de uma região interditada. Pediu que não comentassem aquilo nos terminais e que limitassem o acesso aos alojamentos próximos da área de cultivo.
 
 — É por isso que vocês pediram pra gente liberar o alojamento pra menina? — perguntou uma mulher que trabalhava junto aos portões.
 
@@ -530,17 +530,17 @@ Um dos homens abriu um sorriso.
 
 — Eu tô falando de poder utilizar o que vocês encontraram. Mandaram tomar o equipamento de metade do pessoal aqui. Se a menina consegue derrubar uma das naves deles...
 
-— Ela não derrubou nave nenhuma, meu amigo — disse Tala.
+— Ela não derrubou nave nenhuma, meu amigo — disse Stellar.
 
-Outra mulher queria saber se teríamos como retirar Silver da cidade caso alguém descobrisse sua presença. Uriah respondeu que conversaríamos sobre isso depois. A mulher não ficou contente.
+Outra mulher queria saber se teríamos como retirar Silver da cidade caso alguém descobrisse sua presença. Ulysses respondeu que conversaríamos sobre isso depois. A mulher não ficou contente.
 
 — E se vierem pra cá? Quem vai levar as minhas coisas?
 
-Senaia apontou pra região onde estavam os alojamentos.
+June apontou pra região onde estavam os alojamentos.
 
 — Se vierem pra cá, não vai ter onde guardar tuas coisas. Por enquanto, a menina precisa de um lugar pra dormir.
 
-Uriah pediu que parassem de discutir. O sujeito olhou pra mim.
+Ulysses pediu que parassem de discutir. O sujeito olhou pra mim.
 
 — Quero saber o que ela consegue fazer.
 
@@ -548,11 +548,11 @@ Uriah pediu que parassem de discutir. O sujeito olhou pra mim.
 
 — Pois quando souberem, me avisem.
 
-O homem voltou a conversar com os responsáveis pela segurança. Antes de sairmos, Rell perguntou se poderiam voltar a tratar das mercadorias retidas, pois precisava saber quando haveria outra entrega. Hardman pegou o próprio painel e saiu comigo.
+O homem voltou a conversar com os responsáveis pela segurança. Antes de sairmos, Clucther perguntou se poderiam voltar a tratar das mercadorias retidas, pois precisava saber quando haveria outra entrega. Hardman pegou o próprio painel e saiu comigo.
 
 A caminho do alojamento, passei por um sujeito que tava distribuindo alimentos entre duas famílias. Tinha gente deitada sobre uns tecidos junto às paredes. A maioria deles havia acabado de chegar das regiões próximas aos terminais.
 
-Encontrei Vivian sentada com Silver. A ruiva havia ensinado a garota a fazer mais um sinal. Buni vinha trazendo um recipiente de comida enquanto Madame tentava fazer Tavi parar de puxar a roupa do irmão.
+Encontrei Vivian sentada com Silver. A ruiva havia ensinado a garota a fazer mais um sinal. Buni vinha trazendo um recipiente de comida enquanto Madame tentava fazer Ziggy parar de puxar a roupa do irmão.
 
 Silver levantou a cabeça.
 
@@ -574,6 +574,6 @@ Olhei pra Silver. A menina tentava ensinar o sinal ao Lumo. O pequeno fechou os 
 
 — Acho que gostou de ti, garota.
 
-Ela ficou olhando a mão do pequeno. Buni trouxe outro recipiente, e Madame chamou Tavi pra perto deles.
+Ela ficou olhando a mão do pequeno. Buni trouxe outro recipiente, e Madame chamou Ziggy pra perto deles.
 
 Fiquei ali até terminarmos de comer.

@@ -94,7 +94,7 @@ Kord tava sentado no chão, junto à Vivian. Buni havia arranjado uma manta pra 
 
 Kord ergueu a cabeça.
 
-— E o Nosteratos?
+— E o Nosterato?
 
 Abaixei-me perto dele.
 
@@ -150,7 +150,7 @@ Enquanto Buni foi buscar uma faixa, o engenheiro abriu a cobertura danificada, r
 
 Buni me ajudou a ajeitar a faixa.
 
-Tivemos de procurar O’reilly quando os oficiais começaram a recolher os homens que haviam sido detidos pelos trabalhadores. Nosteratos vinha pelo corredor com as mãos presas. Reconheci o jeito de andar do desgraçado antes de enxergar a cara dele.
+Tivemos de procurar O’reilly quando os oficiais começaram a recolher os homens que haviam sido detidos pelos trabalhadores. Nosterato vinha pelo corredor com as mãos presas. Reconheci o jeito de andar do desgraçado antes de enxergar a cara dele.
 
 Zekko tava junto aos oficiais. Um deles perguntou se tinha sido responsável pela captura.
 
@@ -160,9 +160,9 @@ O pirata olhou pra nós.
 
 — Acham que vão ficar com a nave, vermes? Aquela mulher vai prender vocês assim que terminar de pegar o que quer.
 
-O’reilly pediu ao oficial que registrasse o depoimento de Kord e de Vivian antes de encaminhar Nosteratos. O homem confirmou que recolheriam os testemunhos quando os dois estivessem disponíveis.
+O’reilly pediu ao oficial que registrasse o depoimento de Kord e de Vivian antes de encaminhar Nosterato. O homem confirmou que recolheriam os testemunhos quando os dois estivessem disponíveis.
 
-Nosteratos voltou a olhar pra mim. Não disse mais nada. Os oficiais o levaram.
+Nosterato voltou a olhar pra mim. Não disse mais nada. Os oficiais o levaram.
 
 Tinha passado tanta porra de tempo querendo ver aquele desgraçado preso numa corrente que, quando aconteceu, senti vontade de chamar Kord pra assistir. Mas o careca tava cuidando da Vivian. Era bem melhor que ficasse onde estava.
 
@@ -386,11 +386,11 @@ Ela me olhou por um instante, deu um tapa de leve no meu ombro bom e voltou a tr
 
 — Cuida dessa porcaria de braço, Badrock.
 
-Quando a última equipe de inspeção deixou os alojamentos, fui procurar Ederos.
+Quando a última equipe de inspeção deixou os alojamentos, fui procurar Eldon.
 
 O sujeito permanecia sentado na mesma cela em que o conhecera. A porta tava aberta, e havia uma embalagem de comida no chão, junto aos pés dele. Aproximei-me das grades.
 
-— Ô, Ederos. Sabe que pode sair daí, né?
+— Ô, Eldon. Sabe que pode sair daí, né?
 
 O velho olhou pra mim.
 
@@ -412,9 +412,9 @@ Sentei-me junto à entrada.
 
 O velho olhou para a passagem. Perguntou se podia levar a comida. Disse que podia levar até o recipiente.
 
-Quando saí, Ederos ainda tava sentado. Tive vontade de entrar naquela cela e puxar o velho dali, mas deixei a embalagem de comida ao alcance dele e fui embora. Não voltei pra buscá-lo.
+Quando saí, Eldon ainda tava sentado. Tive vontade de entrar naquela cela e puxar o velho dali, mas deixei a embalagem de comida ao alcance dele e fui embora. Não voltei pra buscá-lo.
 
-Encontrei Nera no convés. A mulher tinha trabalhado no transporte de alimentos para Obscuro e sabia onde ficava o recinto utilizado pela criatura. Com ajuda de outros dois trabalhadores, conseguiu atraí-la pra longe do corpo de Tzough. Não gostei muito da ideia de passar pelo bicho quando ele chegou perto da passagem. A mulher pediu que permanecêssemos afastados e conduziu a criatura até o recinto.
+Encontrei Dotty no convés. A mulher tinha trabalhado no transporte de alimentos para Obscuro e sabia onde ficava o recinto utilizado pela criatura. Com ajuda de outros dois trabalhadores, conseguiu atraí-la pra longe do corpo de Tzough. Não gostei muito da ideia de passar pelo bicho quando ele chegou perto da passagem. A mulher pediu que permanecêssemos afastados e conduziu a criatura até o recinto.
 
 — Ele precisa comer — explicou ela. — E não vai aceitar que fiquem mexendo nele só porque o capitão morreu.
 
@@ -446,7 +446,7 @@ Kord riu e se abaixou pra falar com ela. Fez dois sinais, e a ruiva apontou pro 
 
 O’reilly pediu que nos reuníssemos com os trabalhadores que pretendiam ficar. Encontramos uma sala próxima às máquinas onde havia bancos suficientes. Genrir chegou com o tricórnio de Tzough numa mão e uma garrafa na outra. Pedi que colocasse as duas coisas sobre a mesa.
 
-Hardman trouxe uma relação dos problemas da nave. Antes de abrir os registros, pediu ao O’reilly que encaminhasse uma mensagem ao Daven quando estivéssemos ao alcance de um relé comercial. Precisava avisar Vardek sobre o homem que tínhamos encontrado em Valon. Tinha proteção externa danificada, torres inoperantes, velas que não podiam ser recolhidas normalmente e uma porrada de unidades que precisavam de reparo. Não tinha dinheiro suficiente pra resolver metade daquelas merdas.
+Hardman trouxe uma relação dos problemas da nave. Antes de abrir os registros, pediu ao O’reilly que encaminhasse uma mensagem ao Atlas quando estivéssemos ao alcance de um relé comercial. Precisava avisar Mizar sobre o homem que tínhamos encontrado em Valon. Tinha proteção externa danificada, torres inoperantes, velas que não podiam ser recolhidas normalmente e uma porrada de unidades que precisavam de reparo. Não tinha dinheiro suficiente pra resolver metade daquelas merdas.
 
 — E não podemos contar com tudo que está nos depósitos. Ainda estão examinando parte da carga.
 
@@ -538,7 +538,7 @@ Bebi um gole. Era uma merda de bebida, mas não reclamei.
 
 Fomos até o comando assim que Cyrus confirmou a conclusão da retirada e enviou a autorização temporária de passagem. Hardman havia desativado a projeção da bandeira de Tzough. Olhei pelo painel externo. A vela negra continuava lá, mas o símbolo do velho já não aparecia sobre a nave. Teríamos tempo pra decidir o que colocar no lugar.
 
-O painel diante do assento principal era enorme. Havia controles para os campos gravitacionais, as velas, as unidades de propulsão e os sistemas de navegação. Barek, um dos pilotos que tinha permanecido, me mostrou o que precisava verificar antes de movimentar a nave. A outra piloto, Lessa, ficou conferindo as leituras da popa. Hardman ficou junto às unidades de energia. O’reilly examinava a relação das rotas que estávamos autorizados a percorrer.
+O painel diante do assento principal era enorme. Havia controles para os campos gravitacionais, as velas, as unidades de propulsão e os sistemas de navegação. Rigel, um dos pilotos que tinha permanecido, me mostrou o que precisava verificar antes de movimentar a nave. A outra piloto, Vega, ficou conferindo as leituras da popa. Hardman ficou junto às unidades de energia. O’reilly examinava a relação das rotas que estávamos autorizados a percorrer.
 
 Buni trouxe meu chapéu branco e o deixou num compartimento junto ao assento. Kord acomodou Vivian perto da entrada. Genrir ficou olhando os controles de armamento até que o engenheiro o proibiu de mexer neles. Seel veio por último, apoiando-se numa das estruturas da passagem. A perna ainda precisava de reparos.
 

@@ -10,7 +10,7 @@ O entreposto ficava no meio de um campo de destroços. Tinham aproveitado os ped
 
 — Será que aquele negócio todo tá à venda? — perguntou Genrir, praticamente debruçado sobre o assento.
 
-— Algumas peças, outras tão aí pra reparo — explicou O’reilly. — O Daven mandou o número da doca, irmão. A Luna já acertou a entrada das duas naves. Melhor não arranjar problema antes de falar com o velho.
+— Algumas peças, outras tão aí pra reparo — explicou O’reilly. — O Atlas mandou o número da doca, irmão. A Luna já acertou a entrada das duas naves. Melhor não arranjar problema antes de falar com o velho.
 
 Buni tava junto à janela, tentando identificar uma embarcação que trazia uma figura enorme pintada na lateral.
 
@@ -48,27 +48,27 @@ Acoplei a Prosépina. Hardman levantou-se e pegou a bolsa de ferramentas.
 
 Amanda passou por mim rindo.
 
-Vardek morava dentro da parte dianteira de uma nave que havia sido cortada ao meio.
+Mizar morava dentro da parte dianteira de uma nave que havia sido cortada ao meio.
 
 Tivemos que andar por um corredor cheio de cabos até chegar à porta. Luna apertou um botão junto à entrada. Do outro lado, ouvimos o barulho de alguma coisa pesada sendo arrastada. A porta abriu. Vi um sujeito de ombros largos, com o cabelo branco tão curto que mal escondia as cicatrizes no couro cabeludo. Uma das mãos era de metal. Usava uma camisa sem mangas e tinha uma série de números tatuados na parte superior do braço esquerdo. Cutuquei o Hardman e apontei discretamente pra mão de metal do velho.
 
-O engenheiro fingiu não ter percebido. Vardek olhou de um pro outro até Luna estender a mão.
+O engenheiro fingiu não ter percebido. Mizar olhou de um pro outro até Luna estender a mão.
 
-— Sou a Luna. O Daven disse que talvez pudesse nos ajudar com o Astrolábio de Arcturus.
+— Sou a Luna. O Atlas disse que talvez pudesse nos ajudar com o Astrolábio de Arcturus.
 
 — Disse, sim. Entrem, mas cuidado com o que pisam.
 
-Vardek abriu espaço pra entrarmos. Hardman foi o primeiro a passar. Tessel veio atrás, com a bolsa cheia das merdas que carregava de uma nave pra outra.
+Mizar abriu espaço pra entrarmos. Hardman foi o primeiro a passar. Tessel veio atrás, com a bolsa cheia das merdas que carregava de uma nave pra outra.
 
 O alojamento tinha uma janela comprida que dava vista pro campo de destroços. Havia pedaços de máquinas por toda parte, mas a mesa central tava impecável. Sobre ela descansava a miniatura de uma embarcação de guerra. O casco ainda não tinha sido encaixado na estrutura. Genrir se abaixou pra examinar o modelo.
 
 — Ô, velho, aquela parte do casco abre?
 
-Vardek ficou olhando pros dedos de Genrir.
+Mizar ficou olhando pros dedos de Genrir.
 
 — Abre. Tô há três voltas tentando fazer ela encaixar direito, rapaz. Se quiser continuar dentro da minha casa, não mexe.
 
-Genrir tirou a mão. Luna colocou o registro de Daven sobre a mesa.
+Genrir tirou a mão. Luna colocou o registro de Atlas sobre a mesa.
 
 — Um cara que levou a carga do velho me passou isso. Tu chegou a ver o Astrolábio com ele?
 
@@ -76,7 +76,7 @@ O velho olhou a imagem da cápsula.
 
 — Possuía. Foi ele mesmo que me mostrou.
 
-Vardek ergueu o casco da miniatura e indicou o compartimento que ficava atrás dos canhões.
+Mizar ergueu o casco da miniatura e indicou o compartimento que ficava atrás dos canhões.
 
 — Olha aqui, rapaz. O velho me mostrou que bastava acertar esse pedaço. Nem precisava dar um tiro nos canhões pra eu perder todo o armamento.
 
@@ -90,13 +90,13 @@ Hardman inclinou-se sobre a miniatura.
 
 — Interessante. Os sistemas não ficam aqui no modelo original.
 
-Vardek abriu um sorriso.
+Mizar abriu um sorriso.
 
 — O fabricante da miniatura nunca viu a porra da minha nave por dentro. Tô corrigindo do jeito que o velho fez quando remodelou o armamento.
 
-Hardman perguntou se poderia examinar a peça. Vardek a entregou.
+Hardman perguntou se poderia examinar a peça. Mizar a entregou.
 
-— E da Fera Sideral, Vardek? O velho chegou a examinar aquela belezinha com o Astrolábio?
+— E da Fera Sideral, Mizar? O velho chegou a examinar aquela belezinha com o Astrolábio?
 
 O sorriso do comandante desapareceu. Pegou o copo junto à janela, bebeu e voltou à mesa. Por um instante achei que tivesse acabado de estragar a conversa.
 
@@ -106,7 +106,7 @@ Puta merda! Tinha vontade de pegar Hardman pelos ombros e sacudir o sujeito, mas
 
 — Lembra por onde passavam os sistemas principais?
 
-Vardek passou o dedo pelo suporte central da miniatura.
+Mizar passou o dedo pelo suporte central da miniatura.
 
 — Não lembro do desenho inteiro. A Fera tinha uma estrutura que sustentava os conveses mesmo quando perdiam seções inteiras. O velho chamava aquilo de ossos. Passava de tudo por dentro dos suportes: cabos, sistemas de distribuição, gente fazendo manutenção. Não precisava desmontar metade da nave num estaleiro pra trocar uma máquina.
 
@@ -114,7 +114,7 @@ Kord tava parado perto da porta. Aproximou-se devagar.
 
 — Tinha um corredor atrás das fornalhas. A gente entrava lá pra consertar uns tubos que subiam até a parte de cima da nave.
 
-Vardek olhou pra ele.
+Mizar olhou pra ele.
 
 — Trabalhou lá?
 
@@ -122,15 +122,15 @@ Kord soltou o ar pelo nariz.
 
 — Dez momentos, velho. Às vezes nem sabia pra que servia a máquina que mandavam consertar. Só sabia o que acontecia comigo se ela continuasse parada.
 
-Vardek ficou olhando pro rosto do careca. Ia perguntar alguma coisa, mas Kord apontou pra nós.
+Mizar ficou olhando pro rosto do careca. Ia perguntar alguma coisa, mas Kord apontou pra nós.
 
 — Esses desgraçados me tiraram de lá.
 
 O comandante deixou o assunto morrer. O’reilly aproximou-se da mesa.
 
-— A gente viu o pessoal instalando equipamento novo lá dentro, Vardek. Faz quanto tempo que o senhor viu esse registro?
+— A gente viu o pessoal instalando equipamento novo lá dentro, Mizar. Faz quanto tempo que o senhor viu esse registro?
 
-Vardek balançou a cabeça.
+Mizar balançou a cabeça.
 
 — Muito. Não confunda aquele desenho com a nave que existe agora, rapaz.
 
@@ -140,7 +140,7 @@ Hardman recolocou a miniatura sobre a mesa.
 
 Luna afastou a miniatura com cuidado pra mostrar de novo a imagem da cápsula.
 
-— Ele te contou o que pretendia fazer em Valon, Vardek?
+— Ele te contou o que pretendia fazer em Valon, Mizar?
 
 — Queria estudar estruturas naturais lá embaixo. Já tinha aproveitado um monte de coisa que viu em bicho vivo pra resolver problema de engenharia. Mas nunca me explicou direito o que esperava encontrar naquele planeta.
 
@@ -152,7 +152,7 @@ Hardman ergueu o olhar.
 
 — Recebeu alguma mensagem depois que ele chegou ao sistema?
 
-Vardek puxou uma pequena caixa de dentro de um compartimento da mesa e retirou um cartão.
+Mizar puxou uma pequena caixa de dentro de um compartimento da mesa e retirou um cartão.
 
 — Recebi isso por um relé quando ele chegou. Depois nunca mais ouvi a voz daquele desgraçado.
 
@@ -162,13 +162,13 @@ Tessel examinou o cartão e pediu autorização pra copiar o registro.
 
 Hardman conectou o cartão ao painel. Apareceu a imagem de um velho de cabelo escuro com algumas mechas brancas. Tava sentado diante de uma janela. Atrás dele, havia uma extensão azul que ocupava quase todo o visor.
 
-— Vardek, seu desgraçado. Cheguei inteiro.
+— Mizar, seu desgraçado. Cheguei inteiro.
 
 Genrir soltou uma risada. O homem da gravação também riu.
 
 — A cápsula tá funcionando. Testamos tudo quando chegamos. Agora vamos procurar um lugar pra descer. Quando voltar, quero ver aquela miniatura pronta. E não põe a porra das armas no lugar errado de novo.
 
-A gravação terminou. Vardek pegou o cartão assim que Hardman terminou de copiar o registro.
+A gravação terminou. Mizar pegou o cartão assim que Hardman terminou de copiar o registro.
 
 — A comunicação com o posto era ruim mesmo quando estavam na superfície. Se eu soubesse onde desceram, não estaria sentado aqui esperando notícia do homem. Comecem por onde a expedição chegou.
 
@@ -178,7 +178,7 @@ O velho olhou pra miniatura.
 
 — Se encontrarem o aparelho, procurem o homem também, rapaz.
 
-Luna prometeu que procuraríamos. Eu não sabia se o velho tinha sobrevivido, mas reconheci o jeito que Vardek segurava aquele cartão. Tinha guardado o presente do Sr. Peron comigo por muito tempo antes de descobrir pra que servia. Vardek se levantou.
+Luna prometeu que procuraríamos. Eu não sabia se o velho tinha sobrevivido, mas reconheci o jeito que Mizar segurava aquele cartão. Tinha guardado o presente do Sr. Peron comigo por muito tempo antes de descobrir pra que servia. Mizar se levantou.
 
 — Agora, se não se importam, tenho uma nave pra terminar.
 
@@ -240,7 +240,7 @@ Não achei nada de útil pra dizer ao engenheiro. Kord voltou a andar, e Genrir 
 
 O’reilly soltou uma risada.
 
-Tivemos que aguardar a liberação dos registros de saída do entreposto. Nixara aproveitou o tempo pra procurar peças que servissem à cápsula. Luna foi com ela. Tessel apareceu carregando um pedaço de metal que, segundo ele, tinha feito parte de uma nave de pesquisa.
+Tivemos que aguardar a liberação dos registros de saída do entreposto. Hex aproveitou o tempo pra procurar peças que servissem à cápsula. Luna foi com ela. Tessel apareceu carregando um pedaço de metal que, segundo ele, tinha feito parte de uma nave de pesquisa.
 
 — Tessel, pelo amor do Cosmos, me diz que não pagou por isso — pediu Kurt.
 
@@ -420,7 +420,7 @@ Buni ficou quieto. Kord chegou perto dele.
 
 — Ei, grandão. Pelo menos alguém ouviu falar dela.
 
-O sujeito assentiu. Vivian segurou a mão dele. Luna apareceu na entrada da cabine junto de Nixara.
+O sujeito assentiu. Vivian segurou a mão dele. Luna apareceu na entrada da cabine junto de Hex.
 
 — Conseguimos localizar um porto onde podem fazer os testes da cápsula. Não é perto de Valon, mas fica na rota.
 
@@ -428,7 +428,7 @@ Hardman examinou a localização.
 
 — Se a cápsula couber na câmara de pressão, serve.
 
-Nixara mostrou o orçamento preliminar.
+Hex mostrou o orçamento preliminar.
 
 — Tem. Veja quanto custa colocar aquela cápsula dentro dela.
 
@@ -460,7 +460,7 @@ Luna olhou pra Vivian.
 
 — De qualquer lugar da galáxia — disse Hardman. — Desde que Vivian o ative. Ela é a única que consegue.
 
-A ruiva apontou pro orçamento que Nixara segurava.
+A ruiva apontou pro orçamento que Hex segurava.
 
 — Porra, Vivian, imagina se a gente conseguisse recuperar aquela carga.
 
@@ -474,7 +474,7 @@ Kord soltou o ar. Hardman fez sinal pra Vivian deixar o Olho onde estava.
 
 — Não há motivo para utilizá-lo agora. Não temos como recuperar a carga.
 
-Nixara colocou o orçamento sobre a mesa.
+Hex colocou o orçamento sobre a mesa.
 
 — Ótimo. Continuamos sem dinheiro.
 

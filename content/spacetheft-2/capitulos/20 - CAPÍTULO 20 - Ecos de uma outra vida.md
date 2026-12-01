@@ -172,7 +172,7 @@ Ele baixou os olhos.
 
 — Sinto muito pelo Eric.
 
-— Não foi isso que perguntei. Quando a Saezi morreu, você nem queria ouvir o nome do Jasmey. E agora vem me dizer que sente muito?
+— Não foi isso que perguntei. Quando a Zia morreu, você nem queria ouvir o nome do Jasmey. E agora vem me dizer que sente muito?
 
 Vek ergueu a cabeça.
 
@@ -258,9 +258,9 @@ Os alojamentos de observação não eram celas. Amanda tinha uma cama, um lugar 
 
 Antes que trouxessem a primeira refeição, já havia examinado tudo que havia no quarto. O painel junto à cama continha apenas informações sobre o procedimento médico. A janela não abria e dava para uma seção interna do casco. Seel aparecia toda vez que alguém entrava.
 
-Uma mulher chamada Sira trouxe o uniforme que Amanda deveria vestir depois do banho. Tinha sido aprendiz na origem oeste quando Amanda ainda trabalhava naquela seção. Lembrava-se dela porque a garota sempre tentava esconder as marcas que os instrutores deixavam em seus braços.
+Uma mulher chamada Sifra trouxe o uniforme que Amanda deveria vestir depois do banho. Tinha sido aprendiz na origem oeste quando Amanda ainda trabalhava naquela seção. Lembrava-se dela porque a garota sempre tentava esconder as marcas que os instrutores deixavam em seus braços.
 
-— Não precisa trocar se não quiser — disse Sira, colocando a roupa na cama. — Vi que sua blusa rasgou.
+— Não precisa trocar se não quiser — disse Sifra, colocando a roupa na cama. — Vi que sua blusa rasgou.
 
 Amanda olhou para Seel, que aguardava junto à porta.
 
@@ -270,7 +270,7 @@ O androide examinou a posição das duas.
 
 — Permanecerei do lado de fora.
 
-Sira esperou que a porta se fechasse.
+Sifra esperou que a porta se fechasse.
 
 — Não demora muito. Tenho mais gente pra atender.
 
@@ -284,27 +284,27 @@ Amanda lembrou-se da moça que desviara o rosto na doca.
 
 — E o pessoal que ajudou a gente a sair?
 
-Sira abriu o armário de roupas, tirou uma toalha e colocou-a sobre a cama. Ficou de costas para a porta.
+Sifra abriu o armário de roupas, tirou uma toalha e colocou-a sobre a cama. Ficou de costas para a porta.
 
 — Lembra do Kole, da manutenção? Foi ele que abriu uma das saídas pra vocês.
 
 Amanda assentiu. Não tinha falado diretamente com todos os que colaboraram com a fuga, mas conhecia alguns dos nomes.
 
-— Prenderam ele. A Taryn também foi levada, e ninguém mais viu ela.
+— Prenderam ele. A Zella também foi levada, e ninguém mais viu ela.
 
 A mulher falava tão baixo que Amanda teve de se aproximar.
 
 — E não tem ninguém procurando eles?
 
-Sira olhou para a porta. Abaixou-se para recolher uma das peças de roupa que Amanda deixara sobre o leito.
+Sifra olhou para a porta. Abaixou-se para recolher uma das peças de roupa que Amanda deixara sobre o leito.
 
 — Nos avisos da manutenção, lá da origem oeste... Tem umas mensagens estranhas nos que o Kole atualizava. Continuaram aparecendo depois que prenderam ele. Dá uma olhada se conseguir entrar no arquivo.
 
-Amanda olhou para o terminal junto à cama. Sira negou com a cabeça.
+Amanda olhou para o terminal junto à cama. Sifra negou com a cabeça.
 
 — Esse daqui não tem acesso, não. Só no arquivo.
 
-Sira pegou a roupa que Amanda havia tirado.
+Sifra pegou a roupa que Amanda havia tirado.
 
 — Eu não sei se ainda tão usando aquilo. Não fala meu nome, por favor.
 
@@ -314,7 +314,7 @@ Naquela hora, pela primeira vez desde que entrara na Lebargan, Amanda conseguiu 
 
 Nastácia veio buscá-la na volta seguinte.
 
-Não trouxe o Major nem o Magistrate. Seel acompanhava a capitã, mas permaneceu a certa distância enquanto as duas atravessavam o corredor. Amanda não sabia para onde estavam indo. Tinha vestido a roupa que Sira lhe dera, sem colocar as insígnias que a acompanhavam.
+Não trouxe o Major nem o Magistrate. Seel acompanhava a capitã, mas permaneceu a certa distância enquanto as duas atravessavam o corredor. Amanda não sabia para onde estavam indo. Tinha vestido a roupa que Sifra lhe dera, sem colocar as insígnias que a acompanhavam.
 
 Nastácia olhou para as mãos de Amanda durante o caminho.
 
@@ -352,7 +352,7 @@ O aviso tinha recebido uma atualização recente.
 
 Havia uma resposta de outro usuário, informando que aguardava a próxima conferência. Outra solicitava que os nomes fossem verificados nos alojamentos de detenção.
 
-Amanda leu os registros duas vezes. Eram poucos, mas correspondiam ao que Sira havia contado. Tentou abrir o campo de resposta. A autorização não permitia modificações. Podia apenas consultar o conteúdo.
+Amanda leu os registros duas vezes. Eram poucos, mas correspondiam ao que Sifra havia contado. Tentou abrir o campo de resposta. A autorização não permitia modificações. Podia apenas consultar o conteúdo.
 
 Anotou mentalmente a identificação dos avisos. Precisava encontrar uma maneira de falar com aquelas pessoas, saber onde Kole estava e descobrir se poderiam ajudá-la a deixar a Lebargan. Não tinha como procurar Jasmey enquanto não conseguisse enviar alguma informação para fora.
 

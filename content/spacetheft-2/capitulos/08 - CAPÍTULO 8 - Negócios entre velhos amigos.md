@@ -4,7 +4,7 @@
 
 — Conheço você. Vai atrás daquela mulher. E não quero estar perto quando ela roubar outra nave nossa.
 
-Hardman tava verificando a pistola que Mera nos mandara de volta. Dersa tinha concordado em devolver nossos pertences, menos algumas fichas que, segundo ela, cobriam as despesas de transporte. Pelo menos o comunicador, as ferramentas do engenheiro e minhas armas continuavam nas mesmas condições em que tinham sido levadas.
+Hardman tava verificando a pistola que Mera nos mandara de volta. Delta tinha concordado em devolver nossos pertences, menos algumas fichas que, segundo ela, cobriam as despesas de transporte. Pelo menos o comunicador, as ferramentas do engenheiro e minhas armas continuavam nas mesmas condições em que tinham sido levadas.
 
 Amanda tomou o painel da minha mão.
 
@@ -386,11 +386,11 @@ Kurt conferiu os valores.
 
 Ela sentou-se e apontou pra mulher.
 
-— Nixara. Se tiver problema com algum documento, não tenta mostrar pra ela um que você mesmo fez.
+— Hex. Se tiver problema com algum documento, não tenta mostrar pra ela um que você mesmo fez.
 
-Nixara olhou pro meu chapéu.
+Hex olhou pro meu chapéu.
 
-— Qual nave estão usando? — perguntou Nixara.
+— Qual nave estão usando? — perguntou Hex.
 
 — Prosépina.
 
@@ -416,7 +416,7 @@ Hardman olhou pra garrafa.
 
 — Obrigado.
 
-Kurt sentou-se. Nixara lhe passou o painel, e os dois voltaram a discutir o lote perdido. Luna me ofereceu o copo. Peguei.
+Kurt sentou-se. Hex lhe passou o painel, e os dois voltaram a discutir o lote perdido. Luna me ofereceu o copo. Peguei.
 
 — Então, querido, o que quer comprar?
 
@@ -428,7 +428,7 @@ Ela tomou um gole enquanto eu respondia:
 
 — Fera Sideral.
 
-Grall parou de rir. Kurt deixou uma das fichas cair sobre as outras. Nixara ergueu as lentes da testa e olhou diretamente pra mim. Tessel foi o primeiro a falar.
+Grall parou de rir. Kurt deixou uma das fichas cair sobre as outras. Hex ergueu as lentes da testa e olhou diretamente pra mim. Tessel foi o primeiro a falar.
 
 — A do Tzough?
 
@@ -504,7 +504,7 @@ Hardman pediu pra ver o cartão. Tessel o entregou, mas ficou acompanhando com a
 
 — De um sujeito que fazia os transportes pra expedição — respondeu Luna. — Ele pode falar com a gente. Tenho que ir encontrá-lo.
 
-Nixara desligou o painel.
+Hex desligou o painel.
 
 — Se ainda estiver no endereço combinado.
 
@@ -540,7 +540,7 @@ Hardman cruzou os braços.
 
 — O aparelho pode estar no fundo do oceano, se ainda funcionar. Têm como descer até lá?
 
-Nixara virou o painel com o lote retirado da venda.
+Hex virou o painel com o lote retirado da venda.
 
 — Tínhamos uma parte encaminhada. Perdemos.
 
@@ -572,7 +572,7 @@ Enquanto voltávamos pro salão, um dos painéis começou a apresentar uma nova 
 
 — Tão vendendo gente?
 
-Nixara abriu a ficha da mulher. O contrato de trabalho tinha o nome de um intermediário no lugar da assinatura dela. Havia uma relação de transferências, e o valor da suposta dívida aumentava a cada novo comprador.
+Hex abriu a ficha da mulher. O contrato de trabalho tinha o nome de um intermediário no lugar da assinatura dela. Havia uma relação de transferências, e o valor da suposta dívida aumentava a cada novo comprador.
 
 Grall se aproximou.
 
@@ -582,7 +582,7 @@ Hardman tentou abrir o campo destinado à assinatura da mulher. Não havia docum
 
 — Isto é uma venda de pessoas.
 
-Nixara fechou a ficha. No palco, o leiloeiro já apresentava um lote de pistolas.
+Hex fechou a ficha. No palco, o leiloeiro já apresentava um lote de pistolas.
 
 Fiquei olhando as fotografias até a lista mudar. Lembrei das máquinas da Fera e do Kord berrando pra não falar em voltar pra lá.
 
@@ -594,9 +594,9 @@ Luna me chamou junto à passagem.
 
 Ela ergueu um pequeno recipiente que tinha acabado de receber de um dos funcionários.
 
-— Já comprei. Os selos de inspeção que a Nixara pediu.
+— Já comprei. Os selos de inspeção que a Hex pediu.
 
-Nixara pegou o recipiente da mão dela e abriu a tampa pra conferir o conteúdo.
+Hex pegou o recipiente da mão dela e abriu a tampa pra conferir o conteúdo.
 
 Convidamos Luna e os quatro companheiros pra Prosépina. O’reilly pediu que aguardássemos perto da cabine de acesso até que ele confirmasse com Amanda a área em que poderiam receber os visitantes. Não queria que ninguém circulasse sozinho pela nave. Luna olhou em volta assim que entrou.
 
@@ -692,7 +692,7 @@ Kord passou o instrumento pro Grall, mas O’reilly ergueu a mão.
 
 — Depois. Primeiro vamos ouvir a proposta.
 
-Luna explicou o que tinha descoberto sobre Valon. Hardman repetiu algumas das informações técnicas e deixou bem claro que ainda não tínhamos confirmação de que o aparelho possuía registros da Fera. Amanda fez perguntas sobre a expedição. Nixara mostrou a identificação comercial da imagem, e Tessel explicou quais informações faltavam. Kord ficou um tempão sem dizer nada.
+Luna explicou o que tinha descoberto sobre Valon. Hardman repetiu algumas das informações técnicas e deixou bem claro que ainda não tínhamos confirmação de que o aparelho possuía registros da Fera. Amanda fez perguntas sobre a expedição. Hex mostrou a identificação comercial da imagem, e Tessel explicou quais informações faltavam. Kord ficou um tempão sem dizer nada.
 
 — Vocês tão falando de ir buscar um aparelho. Não tão falando de abordar o Tzough.
 
@@ -732,7 +732,7 @@ O’reilly puxou o painel pra si.
 
 — Quero essa parte aqui. — O’reilly indicou a regra que permitia recusar uma expedição.
 
-Nixara puxou o painel pra perto.
+Hex puxou o painel pra perto.
 
 — Desde que a gente combine quem fica na nave. Quem cuida dela também trabalha e recebe. Quem não quiser participar não recebe pelo serviço.
 
@@ -778,7 +778,7 @@ Luna olhou pra mim.
 
 — Então a gente combina quem usa e quando — disse Amanda.
 
-Nixara fez uma anotação.
+Hex fez uma anotação.
 
 — Melhor. Nem sabemos quanto vale. A gente recupera junto e acerta o uso depois de examinar o aparelho.
 
@@ -788,7 +788,7 @@ O’reilly assentiu.
 
 Hardman assentiu. Olhei pros dois. Melhor guardar o resto do negócio pra outra volta.
 
-Enquanto Nixara ainda anotava as condições, o aparelho de O’reilly vibrou sobre a mesa.
+Enquanto Hex ainda anotava as condições, o aparelho de O’reilly vibrou sobre a mesa.
 
 — Buni, acho que chegou alguma coisa pra você.
 

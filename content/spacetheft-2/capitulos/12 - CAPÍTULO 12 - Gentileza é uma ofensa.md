@@ -76,13 +76,13 @@ O vendedor fez uma careta.
 
 O’reilly olhou pra mim. Dei de ombros.
 
-Quando chegamos à oficina que Nixara havia encontrado, descobrimos que a dona era da mesma espécie da mulher dos frascos. Tinha os quatro olhos de cor amarela, uma faixa vermelha amarrada em torno da cabeça e um avental que chegava quase até o chão. Dois sujeitos trabalhavam atrás dela, desmontando um emissor de campo. Nixara mostrou a confirmação do orçamento.
+Quando chegamos à oficina que Hex havia encontrado, descobrimos que a dona era da mesma espécie da mulher dos frascos. Tinha os quatro olhos de cor amarela, uma faixa vermelha amarrada em torno da cabeça e um avental que chegava quase até o chão. Dois sujeitos trabalhavam atrás dela, desmontando um emissor de campo. Hex mostrou a confirmação do orçamento.
 
 — Procuro a Suri. Pedi um orçamento pelo comunicador.
 
 — Quem quer saber, cara de bunda?
 
-Nixara ergueu uma sobrancelha e deu o nome. A mulher abriu um sorriso.
+Hex ergueu uma sobrancelha e deu o nome. A mulher abriu um sorriso.
 
 — Ah, sim! A desgraçada da cápsula. Entra, menina, deixa eu ver quem trouxe contigo.
 
@@ -124,7 +124,7 @@ Não consegui segurar a risada.
 
 — Que porra foi essa, O’reilly?
 
-Ele ainda tentou se desculpar, mas Nixara recolheu o painel, puxou Hardman pelo braço e nos levou pra fora antes que o sujeito tivesse a chance de elogiar mais alguma coisa.
+Ele ainda tentou se desculpar, mas Hex recolheu o painel, puxou Hardman pelo braço e nos levou pra fora antes que o sujeito tivesse a chance de elogiar mais alguma coisa.
 
 Do outro lado da passagem, Amanda começou a rir.
 
@@ -154,7 +154,7 @@ O’reilly olhou pro sujeito.
 
 — Então vai ter que achar outra oficina.
 
-Nixara passou o dedo pelo painel.
+Hex passou o dedo pelo painel.
 
 — Tem outras duas que fazem teste de pressão. Uma não tem horário disponível. A outra cobra quase o dobro.
 
@@ -192,7 +192,7 @@ A entrada do cassino era cercada por duas figuras gigantescas que projetavam moe
 
 — Vem, idiota!
 
-Luna tava esperando do outro lado com Grall e Tessel. Kurt veio atrás, acompanhado de Hardman. Nixara ficou junto à recepção, verificando as condições de troca das fichas.
+Luna tava esperando do outro lado com Grall e Tessel. Kurt veio atrás, acompanhado de Hardman. Hex ficou junto à recepção, verificando as condições de troca das fichas.
 
 O salão tinha uma parte central rebaixada, onde havia dezenas de mesas de jogos. As luzes desciam do teto por cabos finos e mudavam de cor conforme as apostas. Alguns jogos usavam peças de metal, outros tinham imagens que se moviam sobre a mesa. Em torno de uma das plataformas, vi um grupo de pessoas olhando pra pequenas criaturas que nadavam dentro de um recipiente transparente.
 
@@ -212,9 +212,9 @@ Buni ficou observando uma das criaturas que mal saía do lugar. Grall disse que 
 
 Grall deu uma risada tão alta que o sujeito responsável pelo jogo olhou na nossa direção.
 
-O’reilly encontrou um painel com a relação das mesas. Enquanto examinava os nomes, entreguei uma ficha a Nixara.
+O’reilly encontrou um painel com a relação das mesas. Enquanto examinava os nomes, entreguei uma ficha a Hex.
 
-— Nixara, troca essa aqui pra mim.
+— Hex, troca essa aqui pra mim.
 
 Ela examinou a ficha e depois a minha cara.
 
@@ -230,7 +230,7 @@ Hardman apareceu ao meu lado. Fez questão de conferir se a ficha saíra da minh
 
 — Triplicar, então.
 
-Nixara colocou a ficha no equipamento. Uma pequena imagem surgiu na superfície de um disco que ela me entregou.
+Hex colocou a ficha no equipamento. Uma pequena imagem surgiu na superfície de um disco que ela me entregou.
 
 — Tá aí teu saldo. Encosta o disco no leitor quando for apostar.
 
@@ -440,7 +440,7 @@ Vivian deu um tapa de leve no braço dele.
 
 O’reilly perdeu parte das fichas na última rodada. O que sobrou mal pagava as bebidas, mas conseguiu levar Suri até a doca. A mulher examinou o suporte, o manipulador danificado e o casco. Deu uma olhada nos nossos registros e chamou Hardman pra conhecer a câmara de pressão.
 
-O desconto dependia de consertarmos a unidade de teste. Hardman e Kord passaram boa parte do turno debaixo dela, com Vivian separando as ferramentas e conferindo as conexões. Grall e Genrir carregaram as peças, enquanto Kurt e Nixara acertavam o valor dos materiais. O’reilly ficou acompanhando o serviço e negociando o combustível.
+O desconto dependia de consertarmos a unidade de teste. Hardman e Kord passaram boa parte do turno debaixo dela, com Vivian separando as ferramentas e conferindo as conexões. Grall e Genrir carregaram as peças, enquanto Kurt e Hex acertavam o valor dos materiais. O’reilly ficou acompanhando o serviço e negociando o combustível.
 
 Eu também ajudei. Fiquei segurando uma lanterna por quase quarenta ectons, o que provavelmente foi a parte mais difícil do trabalho.
 
@@ -506,7 +506,7 @@ Soltou-me depressa, pediu desculpa e voltou a olhar pra declaração. Nunca tinh
 
 O’reilly pediu que o intermediário encaminhasse o restante dos dados assim que conseguisse obtê-los. Buni quis ficar perto do comunicador. Amanda convenceu-o a ir comer alguma coisa com ela, prometendo que o chamaria se chegasse resposta.
 
-Quando voltaram, trouxeram comida pra todos. O’reilly precisava levar os registros de abastecimento ao pessoal das docas e deixou o comunicador na cabine. Buni foi comer com Kord e Vivian. Fiquei ali por algum tempo, acertando com Nixara o horário em que poderíamos sair da estação.
+Quando voltaram, trouxeram comida pra todos. O’reilly precisava levar os registros de abastecimento ao pessoal das docas e deixou o comunicador na cabine. Buni foi comer com Kord e Vivian. Fiquei ali por algum tempo, acertando com Hex o horário em que poderíamos sair da estação.
 
 Já era tarde quando Suri autorizou a transferência da cápsula de volta pra Supernova de Antares.
 
@@ -540,7 +540,7 @@ O engenheiro pegou a bolsa.
 
 — Aparece lá. A gente toma alguma coisa.
 
-Hardman sorriu antes de voltar à Prosépina. Kurt ficou perto da entrada, esperando Nixara trazer os últimos documentos.
+Hardman sorriu antes de voltar à Prosépina. Kurt ficou perto da entrada, esperando Hex trazer os últimos documentos.
 
 Acompanhei Hardman até a outra nave. Queria pegar uma garrafa que havia deixado no alojamento.
 
@@ -604,7 +604,7 @@ Luna me encontrou na passagem entre as docas. Tinha acabado de se despedir de Su
 
 Luna riu. A estação tava mais silenciosa. Algumas das lojas haviam desligado as luzes. Do outro lado do visor, uma nave de transporte começava a se afastar das docas.
 
-— A Nixara conseguiu uma rota boa — disse ela. — Tem um planeta antes de Valon onde dá pra abastecer sem pagar uma fortuna.
+— A Hex conseguiu uma rota boa — disse ela. — Tem um planeta antes de Valon onde dá pra abastecer sem pagar uma fortuna.
 
 — Se for mais um porto cheio de oficina, Luna, eu juro...
 

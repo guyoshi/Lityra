@@ -62,7 +62,7 @@ Nox apontou pra um armário. O caolho abriu a porta e encontrou uma garrafa vazi
 
 — Tava começando a gostar de ti, cara.
 
-Tala riu. Tirou uma chave do bolso e pediu que a acompanhasse até a saída. Genrir foi atrás dela.
+Stellar riu. Tirou uma chave do bolso e pediu que a acompanhasse até a saída. Genrir foi atrás dela.
 
 Kord tava olhando as projeções que Nox havia aberto. O sujeito tinha dois equipamentos diferentes trabalhando juntos sobre a bancada. Hardman mostrou ao careca a identificação do aparelho que se comunicava com o Seel. Kord tirou o Cronógrafo da jaqueta e tentou localizar aquele sinal entre os outros que apareciam na projeção.
 
@@ -92,7 +92,7 @@ Voltei aos alojamentos com O’reilly. Encontramos Buni tentando convencer Madam
 
 — Então pergunta de quem são antes de levar.
 
-O grandalhão voltou correndo. Tavi começou a reclamar quando viu o pai se afastar. Vivian pegou o pequeno e levou-o até a abertura de onde conseguia enxergar Buni.
+O grandalhão voltou correndo. Ziggy começou a reclamar quando viu o pai se afastar. Vivian pegou o pequeno e levou-o até a abertura de onde conseguia enxergar Buni.
 
 O’reilly saiu pra conversar com o pessoal que trabalhava junto aos transportes. Precisávamos encontrar alguém disposto a encaminhar uma mensagem à Fera sem que tivéssemos de ir ao terminal. O barbudo levou consigo a identificação da Carvoeira.
 
@@ -104,7 +104,7 @@ Madame me perguntou se podia deixar os pequenos comigo durante um tempinho. Quer
 
 — Eu sei, porra!
 
-Ela colocou Lumo sentado no colchão. Tavi veio logo atrás. O pequeno conseguiu se levantar segurando a lateral da cama e começou a bater com a mão no tecido.
+Ela colocou Lumo sentado no colchão. Ziggy veio logo atrás. O pequeno conseguiu se levantar segurando a lateral da cama e começou a bater com a mão no tecido.
 
 — Se quiserem alguma coisa, tem comida naquela bolsa — disse Madame.
 
@@ -112,7 +112,7 @@ Ela colocou Lumo sentado no colchão. Tavi veio logo atrás. O pequeno conseguiu
 
 A mulher me mostrou os recipientes, pediu que não oferecesse nada que não estivesse ali e saiu com Vivian.
 
-Lumo ficou sentado, tentando tirar uma das meias. Tavi foi até a borda do colchão e olhou pro chão. Peguei-o antes que tentasse descer de cabeça.
+Lumo ficou sentado, tentando tirar uma das meias. Ziggy foi até a borda do colchão e olhou pro chão. Peguei-o antes que tentasse descer de cabeça.
 
 — Vai pra onde, cara?
 
@@ -120,7 +120,7 @@ O moleque começou a rir. Coloquei-o no piso, e ele saiu andando até a minha bo
 
 — Não, porra. Aí tem as minhas coisas.
 
-Tavi sentou-se e começou a chorar.
+Ziggy sentou-se e começou a chorar.
 
 Lumo levantou a cabeça. Olhou pro irmão, depois pra mim. Abriu a boca e começou a chorar também.
 
@@ -132,13 +132,13 @@ Kord apareceu na porta com o instrumento preso às costas.
 
 — Não fiz porra nenhuma!
 
-O careca sentou-se perto do Lumo e começou a tocar. O pequeno parou de chorar aos poucos. Tavi continuou berrando até que Kord mudou a música. Aí o moleque se levantou e foi tentar pegar as cordas.
+O careca sentou-se perto do Lumo e começou a tocar. O pequeno parou de chorar aos poucos. Ziggy continuou berrando até que Kord mudou a música. Aí o moleque se levantou e foi tentar pegar as cordas.
 
 — Devagar, desgraçadinho.
 
 Kord colocou o instrumento sobre os joelhos. Deixou que o pequeno tocasse uma das cordas, segurando a mão dele pra que não puxasse com força. Lumo ficou olhando pro rosto do careca e bateu os dedos sobre o colchão.
 
-Madame voltou trazendo duas roupas dobradas. Encontrou-me sentado no chão, com Tavi agarrado a uma das minhas botas.
+Madame voltou trazendo duas roupas dobradas. Encontrou-me sentado no chão, com Ziggy agarrado a uma das minhas botas.
 
 — Viu? Sobreviveram.
 
@@ -160,13 +160,13 @@ O grandalhão deixou os recipientes perto da entrada e foi abraçar os filhos.
 
 Nas voltas seguintes, passei boa parte do tempo entre a oficina de Nox e as coisas que o pessoal de Noxara tava tentando consertar. Hardman ganhou a amizade de um sujeito que fabricava conexões com pedaços de equipamentos velhos. Quando tentei perguntar se podiam arranjar um canhão pra Fera, os dois começaram a discutir a capacidade das unidades de armazenamento que tinham disponíveis. Saí antes que me pedissem pra ajudar.
 
-Buni conseguiu recuperar três recipientes pro cultivo. A mulher das plantas, que se chamava Senaia, mostrou-lhe a região onde costumavam retirar água. O grandalhão passou uma volta carregando recipientes de um lado pro outro, porque o tubo que deveria alimentar as bancadas não chegava até lá.
+Buni conseguiu recuperar três recipientes pro cultivo. A mulher das plantas, que se chamava June, mostrou-lhe a região onde costumavam retirar água. O grandalhão passou uma volta carregando recipientes de um lado pro outro, porque o tubo que deveria alimentar as bancadas não chegava até lá.
 
 Quando voltei a vê-lo, o sujeito tava coberto de terra até os cotovelos.
 
 — Olha, Jasmey! A gente conseguiu abrir essa passagem aqui.
 
-Tinha retirado uns pedaços de metal que ocupavam o caminho entre as bancadas e uma porta de serviço. Senaia vinha atrás dele, empurrando um recipiente de água sobre uma pequena plataforma.
+Tinha retirado uns pedaços de metal que ocupavam o caminho entre as bancadas e uma porta de serviço. June vinha atrás dele, empurrando um recipiente de água sobre uma pequena plataforma.
 
 — Agora não precisa dar a volta toda vez — disse ela.
 
@@ -180,15 +180,15 @@ Buni pegou o recipiente e levou-o pra perto das plantas. Perguntou se queria que
 
 O sujeito olhou pra mim. Começou a rir.
 
-Encontrei Rell perto da saída da oficina. Tava tentando convencer um comerciante a aceitar uma peça que havia recuperado de uma embarcação. A mulher que eu vira com ele segurava a mão esquerda junto ao corpo.
+Encontrei Clucther perto da saída da oficina. Tava tentando convencer um comerciante a aceitar uma peça que havia recuperado de uma embarcação. A mulher que eu vira com ele segurava a mão esquerda junto ao corpo.
 
-— Preciso da conexão menor — disse Rell.
+— Preciso da conexão menor — disse Clucther.
 
 O comerciante abriu uma caixa e mostrou-lhe uma peça.
 
 — Essa?
 
-Rell pegou-a, virou de lado e devolveu.
+Clucther pegou-a, virou de lado e devolveu.
 
 — Não é essa, porra. Tem que ser a que encaixa aqui.
 
@@ -198,7 +198,7 @@ O comerciante balançou a cabeça.
 
 — Só se vier de Luméria.
 
-Rell guardou sua peça. A mulher puxou-lhe o braço direito e os dois saíram.
+Clucther guardou sua peça. A mulher puxou-lhe o braço direito e os dois saíram.
 
 O’reilly me encontrou perto de uma das escadas. Conseguira enviar uma mensagem à Fera por intermédio de um transporte de carga. Não tínhamos confirmação de que o Zekko havia recebido, mas o piloto do transporte prometera encaminhar uma resposta na viagem seguinte.
 
@@ -284,7 +284,7 @@ Os dois saíram. Nox ficou olhando a porta durante alguns instantes. Hardman rec
 
 Nox olhou pra mim.
 
-— A Tala disse que tu tava perguntando por isso.
+— A Stellar disse que tu tava perguntando por isso.
 
 — Tô procurando essa merda há um bom tempo.
 
@@ -348,7 +348,7 @@ Kord olhou pra minha cara.
 
 — Vem beber, Badrock.
 
-Encontramos O’reilly e Genrir num alojamento maior que o nosso. Tala havia conseguido uma mesa comprida com o proprietário do lugar. Havia uns trabalhadores sentados do outro lado, e a garrafa de necroriano que o barbudo arranjara já tava aberta.
+Encontramos O’reilly e Genrir num alojamento maior que o nosso. Stellar havia conseguido uma mesa comprida com o proprietário do lugar. Havia uns trabalhadores sentados do outro lado, e a garrafa de necroriano que o barbudo arranjara já tava aberta.
 
 — AÍ, PORRA! — gritou Genrir.
 
@@ -412,7 +412,7 @@ Genrir largou o copo.
 
 — Com vocês, porra.
 
-— O Rovan e o Sarek não vão.
+— O Flint e o Crux não vão.
 
 Olhei pro sujeito. Kord diminuiu o volume da música.
 
@@ -422,7 +422,7 @@ Olhei pro sujeito. Kord diminuiu o volume da música.
 
 — Não esqueci, porra.
 
-— O Rilen contou o que aconteceu lá dentro. O barbudo mandou vocês saírem, não mandou?
+— O Skip contou o que aconteceu lá dentro. O barbudo mandou vocês saírem, não mandou?
 
 O’reilly colocou a mão sobre a mesa.
 
@@ -434,7 +434,7 @@ O filho da puta tava olhando pra mim com aquela cara que fazia quando queria me 
 
 — A Amanda tava lá, cara.
 
-— O Rovan trabalhou comigo na torre, Badrock. O sujeito foi lá porque acreditava em ti. E tu não quis sair quando ainda dava.
+— O Flint trabalhou comigo na torre, Badrock. O sujeito foi lá porque acreditava em ti. E tu não quis sair quando ainda dava.
 
 — TU NÃO SABE O QUE ACONTECEU!
 

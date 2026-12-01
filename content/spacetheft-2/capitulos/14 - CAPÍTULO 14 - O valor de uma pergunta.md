@@ -1,4 +1,4 @@
-— Vinte e três, contando o que tá chegando — disse Nixara.
+— Vinte e três, contando o que tá chegando — disse Hex.
 
 Olhei pros recipientes na plataforma. Tinha contado vinte e dois. Já ia falar que a mulher tinha errado a conta quando ela apontou pra um sujeito que vinha dirigindo um veículo de carga.
 
@@ -8,7 +8,7 @@ Tínhamos abastecido as duas naves, mas faltava transferir as reservas para a Su
 
 — Aposta quanto que esse não é o último, Badrock? — perguntou Genrir.
 
-— Vai apostar com a Nixara. Ela tem a relação da carga e ainda por cima tá doida pra tirar dinheiro de alguém.
+— Vai apostar com a Hex. Ela tem a relação da carga e ainda por cima tá doida pra tirar dinheiro de alguém.
 
 O sujeito me mostrou o dedo do meio. Hardman veio da nave de Luna acompanhado de Kurt. Trazia um painel com os registros das unidades de energia da cápsula.
 
@@ -20,13 +20,13 @@ Kurt apontou pro compartimento.
 
 — O Tessel tá preparando as sondas. Vem, eu te ajudo a conferir isso.
 
-Nixara ergueu a cabeça.
+Hex ergueu a cabeça.
 
 — Kurt, eu ainda tô com a porra do teu serviço aqui. — Apontou pro Hardman. — Me devolve o piloto antes da partida, engenheiro.
 
 O engenheiro ficou vermelho. Luna apareceu atrás dos dois, carregando uma sacola.
 
-— Deixa o rapaz, Nixara. Ele nunca pede nada pra gente.
+— Deixa o rapaz, Hex. Ele nunca pede nada pra gente.
 
 Kurt pegou a sacola da mão dela.
 
@@ -262,7 +262,7 @@ O androide avançou entre as caixas. Atirei com a mão esquerda. O desgraçado s
 
 Perdi o sujeito de vista por um instante. Uma caixa veio voando na nossa direção antes que conseguisse descobrir onde ele tava.
 
-Hardman se jogou no chão. Amanda desviou, e a caixa atingiu a parede do depósito. O sujeito apareceu do outro lado da passagem. Ouvi Luna gritar meu nome. Ela vinha correndo pela plataforma acompanhada de Grall. Nixara apareceu na entrada da Supernova de Antares, mais distante, fazendo sinal pra que voltassem.
+Hardman se jogou no chão. Amanda desviou, e a caixa atingiu a parede do depósito. O sujeito apareceu do outro lado da passagem. Ouvi Luna gritar meu nome. Ela vinha correndo pela plataforma acompanhada de Grall. Hex apareceu na entrada da Supernova de Antares, mais distante, fazendo sinal pra que voltassem.
 
 — VAI PRA NAVE! — gritei.
 
@@ -342,7 +342,7 @@ Kord olhou pra porta.
 
 — O filho da puta levou ela — respondi. — Vou atrás dele.
 
-Nixara falou pelo comunicador.
+Hex falou pelo comunicador.
 
 — Tem uma nave solicitando saída da plataforma doze. A segurança tá tentando impedir.
 
@@ -356,7 +356,7 @@ Chegamos à janela que dava vista pras plataformas inferiores. Uma subnave escur
 
 Genrir pegou o comunicador.
 
-— Nixara, tá vendo aquela subnave?
+— Hex, tá vendo aquela subnave?
 
 — É ela. Saiu sem autorização. A segurança não conseguiu segurar.
 
@@ -370,7 +370,7 @@ O’reilly já tinha soltado a Prosépina dos suportes. Entrei na cabine e me jo
 
 — Mostra onde tá aquele desgraçado, Hardman!
 
-O engenheiro indicou a assinatura no painel. Acabava de deixar a área de cobertura do porto. Puxei a Prosépina pra cima. A Supernova de Antares saiu logo atrás. Kurt transmitiu a posição que Nixara havia conseguido registrar.
+O engenheiro indicou a assinatura no painel. Acabava de deixar a área de cobertura do porto. Puxei a Prosépina pra cima. A Supernova de Antares saiu logo atrás. Kurt transmitiu a posição que Hex havia conseguido registrar.
 
 A subnave seguia pra fora da atmosfera. Aumentei a velocidade.
 
@@ -428,7 +428,7 @@ Olhei pro painel. Tinha procurado aquela assinatura tantas vezes que continuava 
 
 Passamos um bom tempo tentando encontrar alguma coisa nos registros do porto.
 
-Nixara conseguiu uma cópia da autorização utilizada pela subnave, mas a identificação pertencia a uma embarcação que havia sido desativada havia vários momentos. A segurança de Lylac tinha informações sobre os disparos, a saída sem autorização e os danos à área de carga. Não sabia pra onde a nave tinha ido.
+Hex conseguiu uma cópia da autorização utilizada pela subnave, mas a identificação pertencia a uma embarcação que havia sido desativada havia vários momentos. A segurança de Lylac tinha informações sobre os disparos, a saída sem autorização e os danos à área de carga. Não sabia pra onde a nave tinha ido.
 
 Tessel examinou os dados da última trajetória. Encontrou três sistemas que poderiam servir de primeira parada, mas não havia como saber se o sujeito seguiria por algum deles.
 
@@ -488,7 +488,7 @@ Bati com a mão esquerda no painel. Tinha tentado bater com as duas, mas o braç
 
 Luna aproximou-se.
 
-— A Nixara pode ir consultando os postos enquanto a gente segue pra Valon. Se acharmos alguma coisa, paramos e conversamos.
+— A Hex pode ir consultando os postos enquanto a gente segue pra Valon. Se acharmos alguma coisa, paramos e conversamos.
 
 Kurt assentiu.
 

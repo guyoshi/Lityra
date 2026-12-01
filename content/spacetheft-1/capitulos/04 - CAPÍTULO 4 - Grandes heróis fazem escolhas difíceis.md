@@ -1,6 +1,6 @@
 Passei boa parte do descanso sonhando com o Sr. Peron. Já tinha visto muita gente morrer e mandado uma quantidade considerável delas pro vazio. Normalmente conseguia dormir depois. Mas aquele velho tinha me ensinado a viver fora da Ala 66. Tínhamos ido juntos pra um monte de missões e, toda vez que eu fechava os olhos, lá estava ele de novo, na cadeira, olhando pra mim.
 
-Quando as luzes acenderam no dormitório, desisti de tentar dormir mais um pouco e fui pro refeitório. Encontrei Vek e Saezi, a namorada dele, conversando à mesa.
+Quando as luzes acenderam no dormitório, desisti de tentar dormir mais um pouco e fui pro refeitório. Encontrei Vek e Zia, a namorada dele, conversando à mesa.
 
 — Boa viagem!
 
@@ -8,7 +8,7 @@ Quando as luzes acenderam no dormitório, desisti de tentar dormir mais um pouco
 
 — A mesma de sempre, Vek, só que com menos descanso. Tô parecendo um sujeito de ressaca e nem tive o prazer de beber.
 
-— Come alguma coisa, Jasmey — disse Saezi. — Vai te fazer bem.
+— Come alguma coisa, Jasmey — disse Zia. — Vai te fazer bem.
 
 Vek passou a mão pelos cabelos escuros e curtos e empurrou um dos pães recheados na minha direção. Tava com aquele nariz meio grande franzido, a pintinha do lado dele bem visível. Conhecia aquela cara. Tava preocupado comigo.
 
@@ -24,7 +24,7 @@ Fiquei olhando pro pão. Sabia que Vek gostava daqueles pães.
 
 — Pois é. Eu achava que ainda tinha um tempo.
 
-— Detesto essas coisas — disse Saezi. — Fico pensando em como vai ser quando chegar a minha vez.
+— Detesto essas coisas — disse Zia. — Fico pensando em como vai ser quando chegar a minha vez.
 
 — Você tem medo de morrer, amor?
 
@@ -36,7 +36,7 @@ Fiquei olhando pro pão. Sabia que Vek gostava daqueles pães.
 
 — Ele pelo menos conseguiu se despedir, Jasmey. Tem gente que sai daqui pra trabalhar e nem sabe que não vai voltar.
 
-Dei a primeira mordida no pão e fiquei mastigando. Saezi tinha voltado a mexer no bracelete.
+Dei a primeira mordida no pão e fiquei mastigando. Zia tinha voltado a mexer no bracelete.
 
 — Você também tá metida naquela merda da Unidale? Por favor, não tira foto da minha cara hoje.
 
@@ -46,7 +46,7 @@ Ela terminou de mexer no bracelete antes de olhar pra mim.
 
 — Opa! Qual, amor?
 
-Enquanto esperava a resposta, apanhei a garrafa de rum necroriano do Vek e bebi direto do gargalo. Ele olhou pra minha mão. Eu olhei pra Saezi. Se não fizesse contato visual com o dono da garrafa, talvez pudesse beber mais um pouco.
+Enquanto esperava a resposta, apanhei a garrafa de rum necroriano do Vek e bebi direto do gargalo. Ele olhou pra minha mão. Eu olhei pra Zia. Se não fizesse contato visual com o dono da garrafa, talvez pudesse beber mais um pouco.
 
 — É de rotina. Vamos extrair água de um asteroide aqui perto.
 
@@ -58,7 +58,7 @@ Dei mais um gole antes de devolver a garrafa.
 
 — Cuidado com os campos de meteoros. Os detritos pequenos são os mais chatos de enxergar.
 
-Saezi sorriu de lado.
+Zia sorriu de lado.
 
 — Tá querendo ensinar o dragão a voar, Badrock?
 
@@ -70,29 +70,29 @@ Estendi a mão pra pegar a garrafa outra vez, mas Vek me segurou pelo pulso.
 
 Soltei o braço. Rum necroriano é a melhor bebida que existe, e também uma das mais caras. Se eu bebesse o dele, o meu durava mais. Era matemática básica.
 
-Me levantei pra pegar a minha garrafa e o bracelete vibrou. Outra missão? Abri a mensagem achando que ia poder voltar a dormir depois de beber. Extração de água de asteroide. Puta merda, era a mesma missão da Saezi.
+Me levantei pra pegar a minha garrafa e o bracelete vibrou. Outra missão? Abri a mensagem achando que ia poder voltar a dormir depois de beber. Extração de água de asteroide. Puta merda, era a mesma missão da Zia.
 
 Voltei pra mesa sem o rum.
 
 — Adivinha quem vai junto na extração de água.
 
-Mostrei o aviso no bracelete. Vek olhou pra Saezi e depois pra mim.
+Mostrei o aviso no bracelete. Vek olhou pra Zia e depois pra mim.
 
 — Mas você não voltou de uma missão ontem?
 
 — Pois é. Eu tinha planos pra hoje, sabia? Nenhum deles envolvia água.
 
-— Só não me atrapalha — disse Saezi.
+— Só não me atrapalha — disse Zia.
 
 — Pode deixar, querida. Digo o mesmo pra você.
 
-Ela puxou o visor da missão pro meio da mesa e começou a conferir as informações. Enquanto eu conversava com o Vek, Saezi já tinha anotado a posição do asteroide e o equipamento que pretendia levar. Era assim que trabalhava. Nunca precisei esperar por ela numa doca.
+Ela puxou o visor da missão pro meio da mesa e começou a conferir as informações. Enquanto eu conversava com o Vek, Zia já tinha anotado a posição do asteroide e o equipamento que pretendia levar. Era assim que trabalhava. Nunca precisei esperar por ela numa doca.
 
 Mordi o pão e estendi a mão pro lado da minha cadeira. Nada. Puta merda, tinha voltado sem a garrafa.
 
 — Vai lá buscar — disse Vek. — Quer saber? Vou contigo.
 
-Ele entregou a garrafa pra Saezi, que teve que afastar o pão pra abrir espaço na mesa.
+Ele entregou a garrafa pra Zia, que teve que afastar o pão pra abrir espaço na mesa.
 
 — Amor, se ele chegar perto disso, quebra a mão dele.
 
@@ -146,9 +146,9 @@ Amanda chegou a tempo de ver o sujeito se afastando.
 
 — Você é um filho da puta mesmo. — Amanda caiu na risada. — Fez o Genrir te buscar rum. Nunca achei que ia ver isso.
 
-— Nem eu. — Vek pegou a própria garrafa de volta, das mãos de Saezi, e bebeu até a última gota. Tinha certeza de que, se deixasse alguma coisa ali, eu ia dar um jeito de beber também.
+— Nem eu. — Vek pegou a própria garrafa de volta, das mãos de Zia, e bebeu até a última gota. Tinha certeza de que, se deixasse alguma coisa ali, eu ia dar um jeito de beber também.
 
-Antes da missão ainda consegui aproveitar um pouco a sauna. Dessa vez saí de lá sem perder nenhum fio de cabelo. Fui pra cabine de ação, onde encontrei Saezi, Nemes e mais quatro Dales.
+Antes da missão ainda consegui aproveitar um pouco a sauna. Dessa vez saí de lá sem perder nenhum fio de cabelo. Fui pra cabine de ação, onde encontrei Zia, Nemes e mais quatro Dales.
 
 — Precisava desse povo todo pra buscar água? — perguntou Nemes.
 
@@ -158,9 +158,9 @@ Ele riu e eu cumprimentei o resto da equipe.
 
 Jelles chegou pouco depois e se posicionou diante de nós.
 
-— Senhores, o reservatório está no vermelho. Os vigias localizaram um meteoro com núcleo rico em água. Vamos usar o megatanque 2 e mangueiras de aço para a extração. Hella e Nemes ficam responsáveis pela mangueira, da instalação à bomba. Denio e Chesi, pela perfuração. Jasmey e Saezi, pela segurança.
+— Senhores, o reservatório está no vermelho. Os vigias localizaram um meteoro com núcleo rico em água. Vamos usar o megatanque 2 e mangueiras de aço para a extração. Hella e Nemes ficam responsáveis pela mangueira, da instalação à bomba. Denio e Chesi, pela perfuração. Jasmey e Zia, pela segurança.
 
-— Quem vai comandar a missão, capitão? — perguntou Saezi.
+— Quem vai comandar a missão, capitão? — perguntou Zia.
 
 — Eu.
 
@@ -176,15 +176,15 @@ Ele olhou pra mim e esboçou um sorriso.
 
 Hella e Nemes saíram. Denio e Chesi foram verificar a tribritadeira. Nemes vinha contando alguma história e Hella interrompeu o sujeito só pra perguntar se ele tinha conferido as conexões do tanque. Ouvi o desgraçado garantir que sim enquanto os dois se afastavam.
 
-— Jasmey, Saezi, quero os dois armados e prontos para qualquer eventualidade.
+— Jasmey, Zia, quero os dois armados e prontos para qualquer eventualidade.
 
-— Entendido, capitão — Saezi respondeu.
+— Entendido, capitão — Zia respondeu.
 
-Assenti e fui com Saezi pra doca. Já tinha uma boa ideia do que levar.
+Assenti e fui com Zia pra doca. Já tinha uma boa ideia do que levar.
 
 — Pega um canhão espaço-quântico. É bom contra objetos em alta velocidade. E não esquece a teleguiada átomo-explosiva.
 
-Saezi parou e se virou pra mim.
+Zia parou e se virou pra mim.
 
 — Jasmey, cuida da tua parte que eu cuido da minha.
 
@@ -192,7 +192,7 @@ Saezi parou e se virou pra mim.
 
 Ela saiu pelo corredor. Vek, com aquela personalidade de porta, devia penar nas discussões com a namorada.
 
-No arsenal, liberei minhas armas com o bracelete e vi Saezi escolhendo as dela. Não pegou a teleguiada átomo-explosiva. Cheguei a abrir a boca pra falar, mas lembrei da resposta que tinha acabado de receber. Ela sabia se virar.
+No arsenal, liberei minhas armas com o bracelete e vi Zia escolhendo as dela. Não pegou a teleguiada átomo-explosiva. Cheguei a abrir a boca pra falar, mas lembrei da resposta que tinha acabado de receber. Ela sabia se virar.
 
 Na doca, os Dales das máquinas terminavam os preparativos.
 
@@ -200,7 +200,7 @@ A Prosépina era a nave que eu mais gostava de ver ali. Toda de metal brilhante,
 
 A Afrélia nos esperava com o megatanque 2 acoplado. O MT2 tinha uns dez metros de altura e o nome já tava desbotando na lateral.
 
-Saezi chegou mais perto do tanque e ergueu a cabeça pra enxergar o topo. Olhou pro tamanho dele, depois pro engate que o prendia à Afrélia.
+Zia chegou mais perto do tanque e ergueu a cabeça pra enxergar o topo. Olhou pro tamanho dele, depois pro engate que o prendia à Afrélia.
 
 — Como é que a gente vai colocar cem mil litros de água nisso?
 
@@ -216,11 +216,11 @@ Ela olhou de novo pro megatanque.
 
 — De extração, sim. Já fiz um monte de outras.
 
-— Eu sei. Se você tá aqui, é porque sabe trabalhar. Não precisa provar nada pra mim, Saezi.
+— Eu sei. Se você tá aqui, é porque sabe trabalhar. Não precisa provar nada pra mim, Zia.
 
 — Fácil falar quando se é o queridinho do Jelles. O Vek diz que você não cala a boca depois de uma missão.
 
-— O Vek fala demais. — Dei uma risada. — Tá, eu me gabo mesmo. Mas já te vi trabalhar, Saezi. Se precisar de ajuda, chama. Não vou ficar contando vantagem em cima de ti.
+— O Vek fala demais. — Dei uma risada. — Tá, eu me gabo mesmo. Mas já te vi trabalhar, Zia. Se precisar de ajuda, chama. Não vou ficar contando vantagem em cima de ti.
 
 Hella e Nemes chegaram com a mangueira preparada. Logo depois vieram Denio e Chesi, com a tribritadeira pronta.
 
@@ -232,13 +232,13 @@ Entramos na Afrélia. O corredor era estreito e a cabine de comando não tinha m
 
 Fui pro painel.
 
-Saezi apertou o cinto atrás de mim. Trocamos um olhar e as portas da doca se abriram. Saí com a Afrélia e atravessei a barreira temporal quântica.
+Zia apertou o cinto atrás de mim. Trocamos um olhar e as portas da doca se abriram. Saí com a Afrélia e atravessei a barreira temporal quântica.
 
 Seguimos um pouco a noroeste da anã vermelha do sistema. Tentei relaxar enquanto a nave seguia o curso.
 
 Ectons depois, Jelles projetou a imagem do asteroide no vidro da cabine e destacou o ponto da perfuração.
 
-— A tribritadeira vai perfurar aqui, a cem metros de onde vamos pousar. A camada de rocha é mais fina. Devemos chegar à água em aproximadamente 180 ectons. Esperaremos o tanque expandir e a água se condensar no interior. Depois quero a mangueira recolhida e a tribritadeira bem presa na nave. Jasmey e Saezi, fiquem atentos ao redor durante toda a operação. A segurança depende de vocês.
+— A tribritadeira vai perfurar aqui, a cem metros de onde vamos pousar. A camada de rocha é mais fina. Devemos chegar à água em aproximadamente 180 ectons. Esperaremos o tanque expandir e a água se condensar no interior. Depois quero a mangueira recolhida e a tribritadeira bem presa na nave. Jasmey e Zia, fiquem atentos ao redor durante toda a operação. A segurança depende de vocês.
 
 — Vamos nessa! — disse Nemes.
 
@@ -272,11 +272,11 @@ A luz da estrela bateu na nossa cara quando a comporta abriu. Ativamos os filtro
 
 — Esse mesmo! O desgraçado tirava comida e água do asteroide, montou uma nave com o que encontrou e, na hora de embarcar, descobriu que a escotilha era pequena demais. Passou cento e tantas voltas de dieta pra caber na própria nave. — Nemes olhou em volta. — Eu não aguentaria nem umas horas num lugar desses.
 
-— Vamos trabalhar — interrompeu Jelles. — Preparem a mangueira e coloquem a tribritadeira na posição. Jasmey, defenda a Afrélia. Saezi, a tribritadeira.
+— Vamos trabalhar — interrompeu Jelles. — Preparem a mangueira e coloquem a tribritadeira na posição. Jasmey, defenda a Afrélia. Zia, a tribritadeira.
 
 — Entendido, capitão.
 
-— Entendido — disse Saezi.
+— Entendido — disse Zia.
 
 Hella e Nemes conectaram a mangueira à tribritadeira enquanto Denio e Chesi conduziam o equipamento sobre as esteiras pelo terreno irregular.
 
@@ -302,7 +302,7 @@ Voltei a vigiar o perímetro. Tinha feito tanto esforço pra conseguir rum naque
 
 — Pessoal, deu problema aqui — chamou Hella.
 
-— O que foi? — perguntou Saezi.
+— O que foi? — perguntou Zia.
 
 — Alguém vem ver a mangueira.
 
@@ -328,7 +328,7 @@ Assim que ela saiu, a mangueira me acertou com um jato no rosto. Perdi o equilí
 
 Um pouco do líquido atingiu o bracelete. Ele identificou a substância e mostrou C6H6. Li de novo. Aquilo não era água.
 
-Ergui a cabeça. Hella, Nemes e Saezi vinham na minha direção.
+Ergui a cabeça. Hella, Nemes e Zia vinham na minha direção.
 
 — Vamos dar mais folga pra mangueira — sugeriu Denio.
 
@@ -340,7 +340,7 @@ Denio e Chesi viraram na minha direção e um clarão me obrigou a fechar os olh
 
 — Minha perna... — ouvi Nemes dizer.
 
-Saezi foi até ele e, com a ajuda de Hella, começou a levá-lo pra nave. Vi os três tentando avançar sem perder o equilíbrio naquela gravidade.
+Zia foi até ele e, com a ajuda de Hella, começou a levá-lo pra nave. Vi os três tentando avançar sem perder o equilíbrio naquela gravidade.
 
 — Capitão! Tá me ouvindo? A missão deu errado!
 
@@ -350,15 +350,15 @@ A voz vinha da esquerda.
 
 Virei procurando pelo capitão e vi uma rocha enorme se desprender na direção dos meus companheiros. Saquei a teleguiada átomo-explosiva.
 
-— MERDA! ATIRA NA ROCHA, JASMEY! — gritou Saezi.
+— MERDA! ATIRA NA ROCHA, JASMEY! — gritou Zia.
 
 Antes que eu disparasse, ouvi Jelles gritar. Outra rocha vinha pra cima dele.
 
 — JASMEY, ME AJUDE! — gritou o capitão.
 
-Olhei pro capitão, depois pros três. Eu só tinha uma teleguiada. Saezi e Hella ainda tentavam carregar Nemes, e a rocha tava quase em cima deles. Saezi gritou meu nome. Por um instante fiquei ali, com a arma na mão, sem saber pra que lado virar. Se disparasse na direção dos três, Jelles ia morrer. Eu conhecia a segunda regra do Código dos Dales desde moleque. Corri na direção do capitão, apontei pra rocha e disparei. Ela explodiu e Jelles se jogou no chão pra escapar do impacto.
+Olhei pro capitão, depois pros três. Eu só tinha uma teleguiada. Zia e Hella ainda tentavam carregar Nemes, e a rocha tava quase em cima deles. Zia gritou meu nome. Por um instante fiquei ali, com a arma na mão, sem saber pra que lado virar. Se disparasse na direção dos três, Jelles ia morrer. Eu conhecia a segunda regra do Código dos Dales desde moleque. Corri na direção do capitão, apontei pra rocha e disparei. Ela explodiu e Jelles se jogou no chão pra escapar do impacto.
 
-Quando virei, a outra rocha já tinha atingido o lugar onde estavam Saezi, Hella e Nemes. Tentei enxergar alguma coisa por entre os detritos. Vinham na nossa direção, cada vez mais perto. Corri até Jelles e estendi a mão. Ele se afastou e levantou sozinho.
+Quando virei, a outra rocha já tinha atingido o lugar onde estavam Zia, Hella e Nemes. Tentei enxergar alguma coisa por entre os detritos. Vinham na nossa direção, cada vez mais perto. Corri até Jelles e estendi a mão. Ele se afastou e levantou sozinho.
 
 — Precisamos sair daqui!
 
@@ -382,7 +382,7 @@ Esperei alguma resposta. Jelles não disse nada. Como é que uma análise daquel
 
 Quando chegamos à Lebargan, a Afrélia voltou sem o megatanque. Vek tava na doca, esperando por nós.
 
-— Jasmey...? Cadê a Saezi?
+— Jasmey...? Cadê a Zia?
 
 Abri a boca e não consegui dizer nada. Vek olhou por cima do meu ombro, pra entrada da Afrélia, e depois pra mim. Deu um passo pra trás.
 

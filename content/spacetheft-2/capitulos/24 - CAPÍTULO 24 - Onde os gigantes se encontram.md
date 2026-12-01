@@ -92,7 +92,7 @@ A imagem que apareceu no painel era muito diferente da Fera que eu conhecia.
 
 Havia uma estrutura central comprida, sustentando várias seções que se ligavam por corredores e elevadores. Uma parte da nave parecia ter sido construída pra transportar minério. Hardman apontou para as regiões em que a estrutura original correspondia à imagem que os sensores conseguiam obter.
 
-— Aqui estão os suportes que Vardek mostrou. Sustentam os compartimentos e distribuem energia. Veja quanto acrescentaram do lado de fora.
+— Aqui estão os suportes que Mizar mostrou. Sustentam os compartimentos e distribuem energia. Veja quanto acrescentaram do lado de fora.
 
 — Hardman, se o pessoal conseguir chegar nessas máquinas aqui, dá pra desligar os canhões?
 
@@ -124,7 +124,7 @@ O engenheiro acompanhou a trajetória da embarcação. A subnave tinha perdido p
 
 Olhei para o aviso da lateral danificada, que continuava no painel.
 
-— Se a gente conseguir entrar, dá um jeito de sair depois. Eu não vim aqui buscar a nave do Rask.
+— Se a gente conseguir entrar, dá um jeito de sair depois. Eu não vim aqui buscar a nave do Razor.
 
 O engenheiro olhou novamente pro arquivo do Astrolábio. Guardou uma cópia dos registros no painel e desconectou o instrumento.
 
@@ -132,7 +132,7 @@ O engenheiro olhou novamente pro arquivo do Astrolábio. Guardou uma cópia dos 
 
 Guardei o aparelho na parte interna da jaqueta. Hardman começou a procurar a proteção de pressão que os caçadores mantinham junto aos compartimentos de serviço. Encontrou dois trajes de emergência. O meu tava tão apertado nos ombros que o sujeito precisou me ajudar a fechar a parte de cima.
 
-— Rask e os filhos da puta dos caçadores devem ser tudo do seu tamanho, Hardman.
+— Razor e os filhos da puta dos caçadores devem ser tudo do seu tamanho, Hardman.
 
 Ele puxou o último fecho do meu traje e me entregou o capacete.
 
@@ -360,7 +360,7 @@ Kord virou-se, pegou a barra de metal e deu uma olhada no corredor.
 
 — Se veio buscar a gente, vai ter que ajudar a tirar uns filhos da puta das máquinas primeiro, Badrock.
 
-O engenheiro se aproximou dos controles. Kord apontou para as correntes que os trabalhadores haviam deixado junto à bancada e mostrou no mapa os setores que o O’reilly tinha conseguido reunir. Quando começaram os disparos lá fora, os guardas abandonaram parte das passagens. Os trabalhadores aproveitaram pra tomar aquela sala. Nosteratos ainda tinha homens nos elevadores principais.
+O engenheiro se aproximou dos controles. Kord apontou para as correntes que os trabalhadores haviam deixado junto à bancada e mostrou no mapa os setores que o O’reilly tinha conseguido reunir. Quando começaram os disparos lá fora, os guardas abandonaram parte das passagens. Os trabalhadores aproveitaram pra tomar aquela sala. Nosterato ainda tinha homens nos elevadores principais.
 
 — Onde tá a Vivian? — perguntei.
 

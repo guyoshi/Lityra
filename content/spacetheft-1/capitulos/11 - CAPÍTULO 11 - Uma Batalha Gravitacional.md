@@ -84,7 +84,7 @@ Ela respirava depressa. Balançou a cabeça de um lado pro outro, ainda com as m
 
 O homem não respondeu. Pela cara dele, entendi. Olhei pros outros dois. Não perguntei mais nada.
 
-— Leitham — disse ele, estendendo a mão.
+— Lennox — disse ele, estendendo a mão.
 
 — Jasmey. Não tem como sair por ali? — Apontei pro elevador.
 
@@ -100,7 +100,7 @@ Olhei pra mulher. Ela ainda me observava.
 
 Ela apontou pra si mesma, meio sem jeito.
 
-— É Vivian. Ela não fala — explicou Leitham.
+— É Vivian. Ela não fala — explicou Lennox.
 
 — Há quanto tempo vocês tão aqui embaixo?
 
@@ -122,7 +122,7 @@ Voltei-me para os outros dois homens.
 
 — Devem vir buscar a gente mais tarde. Depois dessa bagunça, sei lá o que vão fazer.
 
-Foi aí que reparei numa tatuagem no pescoço de Leitham.
+Foi aí que reparei numa tatuagem no pescoço de Lennox.
 
 — Você é da Federação?
 
@@ -450,7 +450,7 @@ Ouvi Tzough gargalhar. Por um instante pensei em aproveitar pra matar o velho, m
 
 Corri até os tubos de plasma e bati neles com a espada até a lâmina se partir. Continuei com a mão de metal até abrir fissuras por onde o plasma começou a escapar. A gravidade artificial diminuiu. Na volta pro convés, meus pés demoravam a tocar o chão a cada passo.
 
-Um canhão de chamas da Fera queimava os invasores. Com a gravidade baixa, os homens saltavam alto e lutavam no ar. As explosões arremessavam alguns pra fora da nave, direto contra a barreira quântica. Vi Zekko berrando e golpeando um inimigo que já tava morto. Lembrei do que tinha me contado na prisão. Desviei o olhar. Nosteratos cortou a cabeça de outro homem perto de mim. Apanhei uma pistola e uma espada do chão. Um golpe acertou meu braço de metal. Se fosse o outro, provavelmente teria perdido mais um.
+Um canhão de chamas da Fera queimava os invasores. Com a gravidade baixa, os homens saltavam alto e lutavam no ar. As explosões arremessavam alguns pra fora da nave, direto contra a barreira quântica. Vi Zekko berrando e golpeando um inimigo que já tava morto. Lembrei do que tinha me contado na prisão. Desviei o olhar. Nosterato cortou a cabeça de outro homem perto de mim. Apanhei uma pistola e uma espada do chão. Um golpe acertou meu braço de metal. Se fosse o outro, provavelmente teria perdido mais um.
 
 Uma explosão lançou Zekko e outros homens pra longe. O disparo vinha da nave inimiga. Enxerguei o capitão deles e procurei um lugar onde pudesse me agarrar ao casco. Conferi a pistola, recuei até a outra ponta do convés e corri. Desviei de uma espada e saltei da elevação em direção à popa esquerda da outra nave.
 
@@ -498,7 +498,7 @@ O último era um sujeito de cabelos e bigode compridos. Antes de ser empurrado p
 
 Jogaram os mortos no espaço. Os feridos se amontoavam pelo convés. Os dois médicos da Fera, dois velhinhos que quase nunca apareciam, tentavam atender a todos.
 
-Recolheram a prancha e Nosteratos mandou todo mundo voltar ao trabalho. Já tinham instalado os explosivos na outra nave. A Fera se afastou e, quando chegou a uma distância segura, vi um clarão silencioso no espaço. Não sobrou muita coisa da nave que tinha nos abordado.
+Recolheram a prancha e Nosterato mandou todo mundo voltar ao trabalho. Já tinham instalado os explosivos na outra nave. A Fera se afastou e, quando chegou a uma distância segura, vi um clarão silencioso no espaço. Não sobrou muita coisa da nave que tinha nos abordado.
 
 Tava indo pras máquinas quando ouvi alguém fazer psiu. Hardman espiava de trás de um pilar.
 

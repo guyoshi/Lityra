@@ -40,11 +40,11 @@ Mandei o sujeito buscar o traje.
 
 Antes de descermos, Hardman conseguiu obter duas indicações da região de onde vinha a transmissão. O próprio Kord colocou os registros sobre a projeção do planeta. Havia uma diferença considerável entre eles, mas ambos apontavam pra mesma área.
 
-O’reilly acertou com Lessa o período em que manteríamos comunicação durante a descida. O barbudo queria que Zekko soubesse a hora aproximada em que voltaríamos a ficar ao alcance da nave, caso perdêssemos o contato.
+O’reilly acertou com Vega o período em que manteríamos comunicação durante a descida. O barbudo queria que Zekko soubesse a hora aproximada em que voltaríamos a ficar ao alcance da nave, caso perdêssemos o contato.
 
 — E se vocês não chamarem? — perguntou Zekko.
 
-— Aguarda a passagem seguinte. Se não conseguir falar com a gente, vê se a Lessa consegue localizar a Costurada. O Hardman vai deixar a última posição registrada.
+— Aguarda a passagem seguinte. Se não conseguir falar com a gente, vê se a Vega consegue localizar a Costurada. O Hardman vai deixar a última posição registrada.
 
 — Vou deixar outra subnave pronta, então.
 

@@ -82,7 +82,7 @@ Agradeci e seguimos pelas passagens que os trabalhadores haviam recuperado, enqu
 
 O’reilly acompanhou a gente até o posto que os trabalhadores haviam ocupado perto de um dos elevadores. Genrir apareceu carregando a pistola e uma espada que parecia ter encontrado em algum lugar particularmente sujo. Tava com um pedaço de tecido amarrado em torno da cabeça.
 
-— O Kord quebrou o nariz do Nosteratos, porra!
+— O Kord quebrou o nariz do Nosterato, porra!
 
 — E o filho da puta tá onde?
 
@@ -150,7 +150,7 @@ Olhei pro comunicador.
 
 Deixei o comunicador ligado.
 
-Nosteratos saiu de trás de um dos suportes da torre. Trazia a espada curva numa mão e o chicote na outra. O nariz tava coberto de sangue.
+Nosterato saiu de trás de um dos suportes da torre. Trazia a espada curva numa mão e o chicote na outra. O nariz tava coberto de sangue.
 
 — Capitão, esse aqui é o sujeito que tá falando com os vermes.
 
@@ -158,11 +158,11 @@ Tzough olhou para os homens que o acompanhavam.
 
 — Então me parece que deveriam ter trazido o rapaz até mim antes que precisasse vir buscá-lo.
 
-Nosteratos avançou. Tirei a pistola, mas Seel chegou primeiro. O androide segurou a espada do pirata pela parte protegida junto ao cabo e empurrou o sujeito contra a estrutura. Nosteratos bateu com o chicote na proteção da cabeça dele. Não fez muita diferença.
+Nosterato avançou. Tirei a pistola, mas Seel chegou primeiro. O androide segurou a espada do pirata pela parte protegida junto ao cabo e empurrou o sujeito contra a estrutura. Nosterato bateu com o chicote na proteção da cabeça dele. Não fez muita diferença.
 
 Obscuro ergueu a cabeça.
 
-Tzough soltou um assobio. A criatura avançou na direção de Seel. O androide largou Nosteratos e puxou um dos trabalhadores que havia caído perto da base da torre. Jogou o homem pra trás da proteção e segurou a criatura quando ela tentou alcançá-lo.
+Tzough soltou um assobio. A criatura avançou na direção de Seel. O androide largou Nosterato e puxou um dos trabalhadores que havia caído perto da base da torre. Jogou o homem pra trás da proteção e segurou a criatura quando ela tentou alcançá-lo.
 
 — BADROCK! — gritou Tzough.
 
@@ -238,7 +238,7 @@ Mantive a espada erguida. O velho olhou para a torre outra vez.
 
 O velho ergueu o cutelo.
 
-Genrir apareceu do outro lado do convés acompanhado por Zekko e alguns trabalhadores. Pelo visto, o O’reilly havia conseguido manter o elevador aberto tempo suficiente pra que subissem. Nosteratos correu na direção deles, ainda com o chicote. Vi Genrir se abaixar quando o sujeito tentou acertá-lo. Zekko e outros dois homens foram atrás do pirata. Não consegui acompanhar o restante. Tzough tava novamente perto de mim.
+Genrir apareceu do outro lado do convés acompanhado por Zekko e alguns trabalhadores. Pelo visto, o O’reilly havia conseguido manter o elevador aberto tempo suficiente pra que subissem. Nosterato correu na direção deles, ainda com o chicote. Vi Genrir se abaixar quando o sujeito tentou acertá-lo. Zekko e outros dois homens foram atrás do pirata. Não consegui acompanhar o restante. Tzough tava novamente perto de mim.
 
 Seel tinha conseguido afastar Obscuro da escada, mas a criatura continuava tentando alcançá-lo. O androide não tinha condições de correr. Cada vez que precisava apoiar o peso na perna que havíamos danificado, a articulação cedia um pouco. Ainda assim, mantinha-se entre a criatura e os trabalhadores que tentavam descer do convés.
 
@@ -358,7 +358,7 @@ Olhei pro pessoal junto à torre. Alguns tinham deixado as armas no chão. Outro
 
 O anúncio foi repetido por um dos trabalhadores. O sujeito correu em direção à outra torre, e logo ouvi mais gente gritando a mesma coisa.
 
-Nosteratos tava caído perto da escada, com as mãos presas por uma corrente. Zekko segurava a espada do pirata.
+Nosterato tava caído perto da escada, com as mãos presas por uma corrente. Zekko segurava a espada do pirata.
 
 — Deixa esse cara vivo — disse Genrir. — O Kord vai querer ver a porra da cara dele depois.
 

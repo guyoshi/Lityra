@@ -1,16 +1,16 @@
-Quando terminei de ajudar o pessoal a levar os corpos, encontrei uma mulher discutindo com Uriah junto à entrada da oficina de Nox. Queria saber por que estavam levando comida pra sala onde haviam trancado Rell. O filho dela havia sido ferido durante o ataque, e a mulher parecia particularmente interessada em fazer o sujeito passar fome.
+Quando terminei de ajudar o pessoal a levar os corpos, encontrei uma mulher discutindo com Ulysses junto à entrada da oficina de Nox. Queria saber por que estavam levando comida pra sala onde haviam trancado Clucther. O filho dela havia sido ferido durante o ataque, e a mulher parecia particularmente interessada em fazer o sujeito passar fome.
 
 — Vai comer enquanto meu filho tá lá deitado? — perguntou ela.
 
-Uriah tomou o recipiente das mãos do rapaz que levava a comida.
+Ulysses tomou o recipiente das mãos do rapaz que levava a comida.
 
 — Vai. E teu filho também vai comer. Tem gente preparando mais ali.
 
 — Eu quero ver a cara daquele desgraçado!
 
-Tala aproximou-se da mulher e pediu que a acompanhasse até a região dos depósitos. Uriah entrou na sala com o recipiente. Esperei junto à porta.
+Stellar aproximou-se da mulher e pediu que a acompanhasse até a região dos depósitos. Ulysses entrou na sala com o recipiente. Esperei junto à porta.
 
-Rell tava sentado num banco. Os dois homens que guardavam a porta ficaram do lado de fora. O sujeito perguntou se podia falar com a companheira. Uriah respondeu que ela estava com os outros feridos e deixou a comida sobre o banco.
+Clucther tava sentado num banco. Os dois homens que guardavam a porta ficaram do lado de fora. O sujeito perguntou se podia falar com a companheira. Ulysses respondeu que ela estava com os outros feridos e deixou a comida sobre o banco.
 
 — Quando vamos conversar sobre isso? — perguntei.
 
@@ -44,15 +44,15 @@ Ela passou-lhe a ferramenta. Fiquei olhando os dois trabalharem, até que Nox ch
 
 — Acho que sim.
 
-Não deu tempo de perguntar o quê. Tala apareceu e chamou-me pra acompanhar a discussão a respeito do Rell.
+Não deu tempo de perguntar o quê. Stellar apareceu e chamou-me pra acompanhar a discussão a respeito do Clucther.
 
-Uriah havia conseguido reunir alguns dos moradores na área de cultivo. Senaia trouxe duas cadeiras de um dos alojamentos, e Buni ajudou-a a acomodar uma mulher que tinha dificuldade pra se manter de pé. Reconheci a mãe do rapaz ferido.
+Ulysses havia conseguido reunir alguns dos moradores na área de cultivo. June trouxe duas cadeiras de um dos alojamentos, e Buni ajudou-a a acomodar uma mulher que tinha dificuldade pra se manter de pé. Reconheci a mãe do rapaz ferido.
 
 Madame permanecia junto aos depósitos com os meninos. Buni pediu que eu avisasse se precisássemos de alguma coisa e voltou pra lá.
 
-Trouxeram Rell pouco depois. O sujeito parou diante dos moradores. Alguém começou a xingá-lo antes que Uriah conseguisse falar.
+Trouxeram Clucther pouco depois. O sujeito parou diante dos moradores. Alguém começou a xingá-lo antes que Ulysses conseguisse falar.
 
-Tala mostrou o registro das mensagens que havia copiado do comunicador com a autorização de Uriah. Explicou que a identificação do posto correspondia àquela que aparecia em algumas solicitações de trabalho encaminhadas aos comerciantes. Rell confirmou que tinha enviado a informação e disse que não recebera o componente.
+Stellar mostrou o registro das mensagens que havia copiado do comunicador com a autorização de Ulysses. Explicou que a identificação do posto correspondia àquela que aparecia em algumas solicitações de trabalho encaminhadas aos comerciantes. Clucther confirmou que tinha enviado a informação e disse que não recebera o componente.
 
 — E se tivesse recebido? — perguntou a mulher que eu vira junto à oficina.
 
@@ -60,19 +60,19 @@ Ele ficou quieto.
 
 — Se tivesse recebido, vinha aqui contar pra gente?
 
-Rell olhou pro chão.
+Clucther olhou pro chão.
 
 A mulher ergueu a mão, apontando pros alojamentos.
 
 — O meu filho não consegue ficar em pé por causa de ti!
 
-Um dos homens junto à parede queria que expulsássemos Rell da cidade. Outro disse que podíamos entregá-lo ao Império, já que o sujeito gostava tanto daqueles filhos da puta. Começaram a discutir.
+Um dos homens junto à parede queria que expulsássemos Clucther da cidade. Outro disse que podíamos entregá-lo ao Império, já que o sujeito gostava tanto daqueles filhos da puta. Começaram a discutir.
 
-Uriah mandou que se calassem.
+Ulysses mandou que se calassem.
 
 — Quero saber se tem mais alguém metido nisso.
 
-Rell negou. Tala perguntou se havia contado à companheira de onde pretendia obter a peça.
+Clucther negou. Stellar perguntou se havia contado à companheira de onde pretendia obter a peça.
 
 — Falei que tinha encontrado alguém que conseguia arranjar.
 
@@ -80,15 +80,15 @@ Rell negou. Tala perguntou se havia contado à companheira de onde pretendia obt
 
 — Não.
 
-Senaia olhou pra Uriah.
+June olhou pra Ulysses.
 
 — Ela continua precisando daquela conexão. Não tem culpa do que esse idiota fez.
 
 — Se quiser procurar a peça pra ela, procura — respondeu um dos homens. — Mas não quero ver a cara dele aqui.
 
-A mãe do rapaz ferido ficou olhando pra Rell. Disse que não queria mais o sujeito trabalhando perto dos alojamentos.
+A mãe do rapaz ferido ficou olhando pra Clucther. Disse que não queria mais o sujeito trabalhando perto dos alojamentos.
 
-Uriah perguntou o que eu achava. Tive uma vontade do caralho de mandar que tirasse o desgraçado dali. Mas lembrei da quantidade de vezes em que saíra da Lebargan e entrara na casa de alguém porque um capitão me dissera que precisava de alguma coisa.
+Ulysses perguntou o que eu achava. Tive uma vontade do caralho de mandar que tirasse o desgraçado dali. Mas lembrei da quantidade de vezes em que saíra da Lebargan e entrara na casa de alguém porque um capitão me dissera que precisava de alguma coisa.
 
 — Se mandar ele embora, vai pra onde?
 
@@ -96,35 +96,35 @@ Uriah perguntou o que eu achava. Tive uma vontade do caralho de mandar que tiras
 
 — Vai procurar o cara do posto outra vez? Vai contar onde a menina tá agora? A gente ainda tem que descobrir se aquele filho da puta conhece mais gente aqui.
 
-Tala concordou. Queria conferir com Rell as encomendas e os contatos que ele utilizava antes de permitir que saísse sozinho.
+Stellar concordou. Queria conferir com Clucther as encomendas e os contatos que ele utilizava antes de permitir que saísse sozinho.
 
-— E quem vai ficar cuidando dele? — perguntou Uriah.
+— E quem vai ficar cuidando dele? — perguntou Ulysses.
 
 — Não tem um monte de coisa quebrada por aí?
 
-Senaia apontou pras bancadas. Disse que precisaria retirar parte dos recipientes danificados e recuperar a passagem antes de voltar a utilizar o lugar. Havia trabalho que podia ser feito sem que o sujeito tivesse acesso aos comunicadores ou aos terminais.
+June apontou pras bancadas. Disse que precisaria retirar parte dos recipientes danificados e recuperar a passagem antes de voltar a utilizar o lugar. Havia trabalho que podia ser feito sem que o sujeito tivesse acesso aos comunicadores ou aos terminais.
 
-Uriah olhou pros demais.
+Ulysses olhou pros demais.
 
 — Por enquanto, fica aqui sob vigilância. Vai ajudar a consertar o que conseguir, e a gente conversa de novo quando os feridos puderem vir falar. Ninguém vai sair por aí batendo nele. Entenderam?
 
-A mulher que havia reclamado da comida não respondeu. Levantou-se com dificuldade e pediu que Tala a ajudasse a voltar até o filho.
+A mulher que havia reclamado da comida não respondeu. Levantou-se com dificuldade e pediu que Stellar a ajudasse a voltar até o filho.
 
-Rell quis saber se podia visitar a companheira. Uriah disse que alguém o acompanharia até lá.
+Clucther quis saber se podia visitar a companheira. Ulysses disse que alguém o acompanharia até lá.
 
 Saí antes de levarem o sujeito.
 
-Encontrei Buni perto dos depósitos, carregando um recipiente de água com uma das mãos. Tavi vinha segurando um pedaço da roupa dele, tentando acompanhá-lo. O grandalhão colocou o recipiente no chão e pegou o filho.
+Encontrei Buni perto dos depósitos, carregando um recipiente de água com uma das mãos. Ziggy vinha segurando um pedaço da roupa dele, tentando acompanhá-lo. O grandalhão colocou o recipiente no chão e pegou o filho.
 
-— O que vão fazer com o Rell?
+— O que vão fazer com o Clucther?
 
 — Vai trabalhar aqui, com alguém tomando conta dele.
 
-— A Senaia disse que a mulher dele tá machucada.
+— A June disse que a mulher dele tá machucada.
 
 — Eu sei.
 
-O sujeito ajeitou Tavi no braço.
+O sujeito ajeitou Ziggy no braço.
 
 — Ela me ajudou a levar umas coisas quando a gente chegou aqui.
 
@@ -168,9 +168,9 @@ Vivian assentiu.
 
 Madame havia terminado de conversar com os trabalhadores. Veio sentar-se perto de Lumo e olhou na direção da menina.
 
-— Tenho que falar com a Tala. A gente pode conseguir um lugar fora dos terminais. Só não quero que saiam daqui sem saber onde vão desembarcar.
+— Tenho que falar com a Stellar. A gente pode conseguir um lugar fora dos terminais. Só não quero que saiam daqui sem saber onde vão desembarcar.
 
-Buni chegou com Tavi. Pedi ao grandalhão que ajudasse a mulher a conferir as provisões que precisariam levar. Ele perguntou se pretendia mandar Silver pra Fera.
+Buni chegou com Ziggy. Pedi ao grandalhão que ajudasse a mulher a conferir as provisões que precisariam levar. Ele perguntou se pretendia mandar Silver pra Fera.
 
 — A Fera continua uma merda, Buni. Temos que achar outro lugar.
 
@@ -428,13 +428,13 @@ Tinha vontade de pegar o painel do Nox e jogar aquela porra na cara de todos os 
 
 Assenti. Fomos procurar Nox e Kord.
 
-Uriah estava na oficina quando voltamos. Tala vinha atrás dele. Tinham acabado de receber uma confirmação a respeito da Boêmia. O veículo que levava os primeiros feridos conseguira desviar da estrada bloqueada. A Boêmia aguardava numa plataforma externa.
+Ulysses estava na oficina quando voltamos. Stellar vinha atrás dele. Tinham acabado de receber uma confirmação a respeito da Boêmia. O veículo que levava os primeiros feridos conseguira desviar da estrada bloqueada. A Boêmia aguardava numa plataforma externa.
 
-Tala tinha ajudado Madame a encontrar espaço pra levar Silver, Vivian e os pequenos a outro alojamento numa região afastada daquela comunidade. A Boêmia faria outra viagem depois de deixar os feridos. Precisávamos decidir se o restante de nós iria junto.
+Stellar tinha ajudado Madame a encontrar espaço pra levar Silver, Vivian e os pequenos a outro alojamento numa região afastada daquela comunidade. A Boêmia faria outra viagem depois de deixar os feridos. Precisávamos decidir se o restante de nós iria junto.
 
-— A menina fica aqui — disse Uriah.
+— A menina fica aqui — disse Ulysses.
 
-Tala olhou pro sujeito.
+Stellar olhou pro sujeito.
 
 — Que conversa é essa?
 
@@ -458,9 +458,9 @@ Hardman tirou os óculos.
 
 Nox fechou a projeção.
 
-— Valor pro Império, Uriah. Não sei se ela consegue fazer porra nenhuma do que tu tá pensando.
+— Valor pro Império, Ulysses. Não sei se ela consegue fazer porra nenhuma do que tu tá pensando.
 
-Uriah olhou pra nós.
+Ulysses olhou pra nós.
 
 — Eu tenho gente morta lá fora. E tenho um monte de gente que não consegue mais trabalhar porque aqueles desgraçados não deixam entrar material. Quero alguma coisa que faça eles pensarem duas vezes antes de voltar.
 
@@ -468,15 +468,15 @@ Uriah olhou pra nós.
 
 — Tu me garante que vão deixar a gente em paz depois que vocês saírem?
 
-Não respondi. O sujeito esperou um pouco, depois chamou Tala pra conversar sobre a próxima viagem da Boêmia.
+Não respondi. O sujeito esperou um pouco, depois chamou Stellar pra conversar sobre a próxima viagem da Boêmia.
 
-— A gente não vai prender a garota aqui, Uriah — disse ela.
+— A gente não vai prender a garota aqui, Ulysses — disse ela.
 
-Uriah esfregou a testa.
+Ulysses esfregou a testa.
 
 — Ainda tem gente que precisa daquele transporte. Vamos tirar os feridos primeiro. Depois conversamos.
 
-Tala saiu com ele. Hardman voltou a colocar os óculos e pediu que Nox continuasse a leitura.
+Stellar saiu com ele. Hardman voltou a colocar os óculos e pediu que Nox continuasse a leitura.
 
 Kord tirou o comunicador do bolso. Tinha recebido uma mensagem no horário que O’reilly havia combinado antes de partirmos. Leu o registro, aproximou-se do painel e chamou-me.
 
@@ -534,9 +534,9 @@ Hardman aproximou-se do painel e examinou a última posição recebida.
 
 Kord tentou outra vez.
 
-Fui procurar Tala. Encontrei-a perto dos depósitos, conversando com a responsável pelo serviço de mensagens. A mulher verificou os registros dos horários que O’reilly havia deixado e tentou encaminhar nosso aviso por outro contato.
+Fui procurar Stellar. Encontrei-a perto dos depósitos, conversando com a responsável pelo serviço de mensagens. A mulher verificou os registros dos horários que O’reilly havia deixado e tentou encaminhar nosso aviso por outro contato.
 
-— Preciso de uma nave, Tala.
+— Preciso de uma nave, Stellar.
 
 — A Boêmia ainda tá levando os feridos.
 
@@ -548,7 +548,7 @@ A mulher olhou pra mim.
 
 — Pergunta. Por favor.
 
-Tala foi atrás do responsável pelo serviço. Voltei com o Hardman até o depósito onde estavam os demais.
+Stellar foi atrás do responsável pelo serviço. Voltei com o Hardman até o depósito onde estavam os demais.
 
 Expliquei ao Buni que O’reilly havia encontrado a Lebargan. O grandalhão olhou pra Madame.
 
@@ -574,7 +574,7 @@ Silver perguntou pra onde íamos.
 
 Madame pediu que deixássemos com ela os contatos necessários caso precisassem sair do alojamento. Hardman encaminhou a lista, e Kord conservou os registros que Nox havia separado. O engenheiro colocou o Astrolábio e a unidade de armazenamento na bolsa. Seel despediu-se de Galáxia e veio conosco.
 
-Tala voltou pouco depois. O piloto da Carvoeira, que aguardava autorização pra retomar o serviço das oficinas, concordara em nos levar até a região da última posição da Fera, se não houvesse embarcações hostis nas proximidades. Precisava que conseguíssemos embarcar na Fera ou voltássemos com ele.
+Stellar voltou pouco depois. O piloto da Carvoeira, que aguardava autorização pra retomar o serviço das oficinas, concordara em nos levar até a região da última posição da Fera, se não houvesse embarcações hostis nas proximidades. Precisava que conseguíssemos embarcar na Fera ou voltássemos com ele.
 
 Passei no alojamento pra buscar o tricórnio e seguimos até a plataforma. O compartimento de carga do transporte tava ocupado por recipientes vazios que seriam utilizados no serviço seguinte. Ajudei o piloto a prendê-los junto à parede enquanto Hardman lhe mostrava a trajetória.
 

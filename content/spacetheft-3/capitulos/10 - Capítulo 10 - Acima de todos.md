@@ -1,8 +1,8 @@
-O Tavi tava tentando roubar a porra do meu chapéu.
+O Ziggy tava tentando roubar a porra do meu chapéu.
 
 Toda vez que passava perto dele, o moleque estendia as duas mãos na direção do tricórnio. Acabei me abaixando ao lado do Buni pra deixar que pegasse numa das pontas. Ele agarrou o chapéu e não quis mais soltar.
 
-— É do Jasmey, Tavi — disse Buni.
+— É do Jasmey, Ziggy — disse Buni.
 
 — Dá pra ele um pedaço de pano, grandalhão. Qualquer merda.
 
@@ -12,7 +12,7 @@ Madame conseguiu recuperar o tricórnio oferecendo ao pequeno uma das meias que 
 
 — Até chegar a hora de comer — disse Madame. — Aí o irmão consegue tirar tudo dele.
 
-Buni abriu um sorriso. Devolvi o chapéu à cabeça e pedi que os dois ficassem longe dos meus pertences. Tavi soltou a meia e estendeu os braços novamente.
+Buni abriu um sorriso. Devolvi o chapéu à cabeça e pedi que os dois ficassem longe dos meus pertences. Ziggy soltou a meia e estendeu os braços novamente.
 
 — Nem vem, cara.
 
@@ -34,7 +34,7 @@ Olhei pro Buni. Havia uma marca de saliva na região em que o pequeno tinha agar
 
 Hardman concordou. O Seel pediu pra vir conosco. Queria saber se conseguiria obter informações a respeito de suas operações anteriores, já que a administração de Luméria controlava boa parte dos registros da região.
 
-Kord tava sentado na entrada do quarto, mexendo no comunicador. A Nemi havia se oferecido pra encaminhar nosso contato à Galáxia. O careca ainda não tinha recebido resposta da mulher.
+Kord tava sentado na entrada do quarto, mexendo no comunicador. A Vinyl havia se oferecido pra encaminhar nosso contato à Galáxia. O careca ainda não tinha recebido resposta da mulher.
 
 — Se ela falar contigo, Kord, pergunta se pode mandar a fotografia pro Seel — falei.
 
@@ -428,13 +428,13 @@ O engenheiro ajeitou os óculos.
 
 — E não pretendo permitir que pertença.
 
-O’reilly recebeu uma mensagem do Kord. A Nemi tinha conseguido falar com Galáxia. A mulher não desejava retornar ao hotel naquela volta, mas pedira que entrássemos em contato com uma amiga que conhecia os registros das oficinas de Noxara. Ela se chamava Tala.
+O’reilly recebeu uma mensagem do Kord. A Vinyl tinha conseguido falar com Galáxia. A mulher não desejava retornar ao hotel naquela volta, mas pedira que entrássemos em contato com uma amiga que conhecia os registros das oficinas de Noxara. Ela se chamava Stellar.
 
 Seel pediu que o barbudo lhe mostrasse a mensagem.
 
 — Galáxia informou que posso procurá-la?
 
-— Disse que a Tala conhece gente que pode ajudar você.
+— Disse que a Stellar conhece gente que pode ajudar você.
 
 O androide leu o texto novamente. O’reilly encaminhou-lhe o contato e informou ao Kord que estávamos voltando.
 
@@ -446,11 +446,11 @@ Quando chegamos ao hotel, Genrir tava sentado no refeitório com uma tigela de c
 
 — Não.
 
-O caolho voltou a comer. Buni veio atrás de Madame, carregando Tavi, que insistia em tocar nas luzes da parede. Lumo tava no colo da mãe, observando o movimento do irmão. Quando Kord começou a cantarolar, o pequeno virou a cabeça na direção dele. Quando Buni se aproximou de mim, Tavi estendeu a mão pro tricórnio.
+O caolho voltou a comer. Buni veio atrás de Madame, carregando Ziggy, que insistia em tocar nas luzes da parede. Lumo tava no colo da mãe, observando o movimento do irmão. Quando Kord começou a cantarolar, o pequeno virou a cabeça na direção dele. Quando Buni se aproximou de mim, Ziggy estendeu a mão pro tricórnio.
 
 Tirei-o da cabeça e coloquei-o sobre a mesa, longe do alcance dele.
 
-— Nem tenta, Tavi.
+— Nem tenta, Ziggy.
 
 Madame perguntou como havia sido a visita. O’reilly explicou o que acontecera com o homem no palácio. Ela perdeu o sorriso e se sentou ao lado de Vivian.
 
@@ -472,11 +472,11 @@ Seel levantou a cabeça.
 
 Kord começou a mexer no comunicador. Vivian tocou no ombro dele e apontou pra Seel. O careca mostrou ao androide a mensagem que acabara de receber.
 
-— A Tala tá vindo pra Luméria. Pediu que a gente encontre ela perto do terminal de transporte.
+— A Stellar tá vindo pra Luméria. Pediu que a gente encontre ela perto do terminal de transporte.
 
 O’reilly perguntou se a mulher tinha explicado o motivo. Kord virou o painel.
 
-— Diz que precisa falar com o Seel. E que a Nemi contou o que a gente tava procurando.
+— Diz que precisa falar com o Seel. E que a Vinyl contou o que a gente tava procurando.
 
 Aproximei-me.
 
@@ -486,7 +486,7 @@ O careca assentiu.
 
 Madame ajudou o barbudo a identificar o terminal no mapa da cidade. O lugar ficava longe da região comercial em que estávamos hospedados. Combinamos que iríamos até lá quando a mulher confirmasse sua chegada. Hardman queria conversar com ela antes de tomar qualquer decisão sobre a viagem.
 
-A Tala apareceu junto a uma das plataformas quando os passageiros do último transporte que chegara de Noxara começaram a atravessar o terminal. Tinha os cabelos escuros cortados perto do pescoço e usava um casaco que já tinha sido remendado mais de uma vez. Reconheceu o Seel antes que Kord conseguisse apresentar-se.
+A Stellar apareceu junto a uma das plataformas quando os passageiros do último transporte que chegara de Noxara começaram a atravessar o terminal. Tinha os cabelos escuros cortados perto do pescoço e usava um casaco que já tinha sido remendado mais de uma vez. Reconheceu o Seel antes que Kord conseguisse apresentar-se.
 
 — Galáxia me falou de você.
 
@@ -498,11 +498,11 @@ Seel virou-se pra ela.
 
 A mulher olhou pras câmeras que ficavam junto à cobertura da plataforma. Pediu que nos afastássemos da região de embarque. Seguimos até uma passagem onde algumas pessoas aguardavam os veículos da cidade.
 
-— A Nemi disse que tão procurando um projeto do Império — disse ela.
+— A Vinyl disse que tão procurando um projeto do Império — disse ela.
 
 — Estrela Silver.
 
-Tala olhou pro O’reilly.
+Stellar olhou pro O’reilly.
 
 — Quem deu esse nome pra vocês?
 
@@ -520,7 +520,7 @@ Hardman se aproximou.
 
 — Então a gente vai até lá — falei.
 
-Tala guardou o comunicador.
+Stellar guardou o comunicador.
 
 — Se saírem daqui dizendo que pretendem visitar as oficinas, vão ter que explicar pra administração por que querem ir lá. Tenho um lugar onde podem conversar sem precisar pedir licença a ninguém.
 
@@ -534,6 +534,6 @@ Contei nos dedos. Tinha uma porrada de gente, dois meninos e um sujeito que não
 
 — Quanto vai custar essa merda?
 
-Tala deu uma risadinha.
+Stellar deu uma risadinha.
 
 — A primeira coisa que vou ensinar a vocês é a não pagar por tudo.

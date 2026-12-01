@@ -64,7 +64,7 @@ A ordem de serviço indicava uma sala no nível inferior. Havia outras solicita�
 
 — Acho que é por aqui.
 
-Saímos da sala. O’reilly mandou uma mensagem ao Darel avisando que ainda estávamos trabalhando na instalação. O piloto respondeu que tinha de recolher duas unidades antes de partir e queria saber se precisaríamos voltar com ele.
+Saímos da sala. O’reilly mandou uma mensagem ao Floyd avisando que ainda estávamos trabalhando na instalação. O piloto respondeu que tinha de recolher duas unidades antes de partir e queria saber se precisaríamos voltar com ele.
 
 — Diz que sim — falei.
 
@@ -92,7 +92,7 @@ Olhei novamente pro recipiente. O homem que trabalhava lá dentro levantou a cab
 
 — Depois tu pergunta o que é.
 
-Hardman tava examinando uma porta junto a uma fileira de equipamentos. Havia um leitor de identificação e uma pequena placa com a inscrição ARQUIVO TÉCNICO. O engenheiro tentou utilizar a autorização que Darel lhe arranjara. O painel recusou.
+Hardman tava examinando uma porta junto a uma fileira de equipamentos. Havia um leitor de identificação e uma pequena placa com a inscrição ARQUIVO TÉCNICO. O engenheiro tentou utilizar a autorização que Floyd lhe arranjara. O painel recusou.
 
 O’reilly abriu a ordem de serviço que havia recebido no hangar.
 
@@ -252,9 +252,9 @@ Kord apontou pro corredor.
 
 A passagem terminava numa sala onde havia equipamentos ligados a uma estrutura que atravessava o teto. Hardman abriu o Astrolábio. A porta mais próxima dava pra um corredor que se estendia até a região externa dos hangares.
 
-O’reilly tentou falar com Darel. O piloto respondeu que haviam ordenado a suspensão das partidas. Tava aguardando um funcionário que deveria examinar a carga da Viga.
+O’reilly tentou falar com Floyd. O piloto respondeu que haviam ordenado a suspensão das partidas. Tava aguardando um funcionário que deveria examinar a carga da Viga.
 
-— Não espera pela gente, Darel — disse o barbudo. — Sai daí quando deixarem.
+— Não espera pela gente, Floyd — disse o barbudo. — Sai daí quando deixarem.
 
 O sujeito quis saber o que havia acontecido. O’reilly pediu que guardasse o comunicador e encerrou a conversa.
 
@@ -390,7 +390,7 @@ O caolho apontou pra uma rocha.
 
 Dessa vez fui.
 
-A Costurada surgiu acima da elevação. Reconheci a proteção amassada assim que virou o casco na nossa direção. Lessa baixou a embarcação até que os apoios tocassem o chão. A poeira se ergueu em torno da subnave e caiu devagar.
+A Costurada surgiu acima da elevação. Reconheci a proteção amassada assim que virou o casco na nossa direção. Vega baixou a embarcação até que os apoios tocassem o chão. A poeira se ergueu em torno da subnave e caiu devagar.
 
 Kord guardou o Cronógrafo e acenou. A abertura da câmara de entrada se iluminou. O’reilly mandou Buni seguir com Vivian. O grandalhão entrou primeiro, levando as bolsas. Hardman e Kord foram atrás dos dois.
 
@@ -402,7 +402,7 @@ Genrir acompanhou Seel até a nave. Um dos guardas disparou. A proteção da Cos
 
 O caolho empurrou Seel pra dentro da câmara e fez sinal pra mim. Saí de trás da rocha e entrei na nave. Genrir veio logo atrás. O’reilly atravessou a abertura por último e acionou o fechamento. A porta externa se fechou a poucos passos de um dos guardas.
 
-Lessa acionou os propulsores antes que a câmara terminasse de pressurizar. Buni apoiou as costas contra a parede. Kord soltou um grito e agarrou uma das alças junto à porta. A nave começou a subir.
+Vega acionou os propulsores antes que a câmara terminasse de pressurizar. Buni apoiou as costas contra a parede. Kord soltou um grito e agarrou uma das alças junto à porta. A nave começou a subir.
 
 — Todo mundo aí? — perguntou o piloto.
 
@@ -414,11 +414,11 @@ O indicador de pressão ficou verde. Hardman abriu a porta interna, e passamos p
 
 Havia uma deformação no antebraço do androide. Hardman pediu que não utilizasse o armamento até conseguir examinar aquela merda.
 
-O’reilly chamou Darel novamente. A resposta demorou. O piloto da Viga disse que continuava no hangar, mas tinham terminado de conferir a carga e mandado que aguardasse a liberação da partida.
+O’reilly chamou Floyd novamente. A resposta demorou. O piloto da Viga disse que continuava no hangar, mas tinham terminado de conferir a carga e mandado que aguardasse a liberação da partida.
 
 — A gente saiu, irmão. Não precisa mais esperar.
 
-Darel soltou um palavrão e encerrou a comunicação.
+Floyd soltou um palavrão e encerrou a comunicação.
 
 Kord recuperou o Cronógrafo do traje e veio até mim.
 

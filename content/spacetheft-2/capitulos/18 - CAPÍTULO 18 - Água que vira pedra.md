@@ -170,7 +170,7 @@ Olhei pra Luna. A desgraçada tava sorrindo.
 
 — Parece que a gente achou o equipamento do velho, querido.
 
-Tava quase tão animado quanto ela. Lembrei da imagem que Vardek nos mostrara e da última mensagem do projetista.
+Tava quase tão animado quanto ela. Lembrei da imagem que Mizar nos mostrara e da última mensagem do projetista.
 
 — Vamos ver se o desgraçado tá perto da máquina.
 

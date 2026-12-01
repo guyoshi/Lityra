@@ -42,7 +42,7 @@ Kord procurou algum rosto conhecido. Encontrou um sujeito que costumava trabalha
 
 — Puta merda! — gritou alguém atrás deles. — Olha quem resolveu voltar!
 
-Nosteratos vinha andando com o chicote na mão. Kord teve vontade de acertar aquele rosto antes mesmo de o sujeito terminar de falar. O pirata passou por Genrir, examinou Buni e parou diante de O’reilly.
+Nosterato vinha andando com o chicote na mão. Kord teve vontade de acertar aquele rosto antes mesmo de o sujeito terminar de falar. O pirata passou por Genrir, examinou Buni e parou diante de O’reilly.
 
 — Cadê o baixinho? Até hoje tem coisa lá embaixo que ninguém sabe consertar.
 
@@ -52,17 +52,17 @@ O’reilly olhou para o sujeito.
 
 — Que pena. O capitão ia gostar de ver todo mundo de novo.
 
-Nosteratos sorriu e passou o chicote de uma mão para a outra.
+Nosterato sorriu e passou o chicote de uma mão para a outra.
 
 Vivian apertou a mão de Kord. Ele a puxou para perto de si e esperou que o desgraçado terminasse de examinar os cinco.
 
-— E esse aí? — perguntou Nosteratos, apontando para Genrir. — Trouxeram um amigo novo?
+— E esse aí? — perguntou Nosterato, apontando para Genrir. — Trouxeram um amigo novo?
 
 Genrir levantou a cabeça.
 
 — Prazer. Vai tomar no cu.
 
-Nosteratos começou a rir. Deu uma pancada na proteção de metal junto ao ombro do guarda.
+Nosterato começou a rir. Deu uma pancada na proteção de metal junto ao ombro do guarda.
 
 — Gostei dele. Manda os cinco pro capitão antes de distribuir o resto. Quero ver a cara dele.
 
@@ -76,7 +76,7 @@ Buni levantou os olhos.
 
 Obscuro desceu sobre a plataforma exterior. O capitão Tzough montava a criatura, segurando-se à estrutura que usava para se manter sobre o dorso. O velho trazia o chapéu de três pontas, a lente vermelha sobre o olho direito e a barba cinzenta trançada com contas turquesa. Quando entrou no salão, os homens abandonaram as apostas.
 
-— Capitão! — chamou Nosteratos. — Trouxe um presente.
+— Capitão! — chamou Nosterato. — Trouxe um presente.
 
 Tzough olhou para os prisioneiros. A ponta de sua perna metálica bateu duas vezes no piso antes que ele parasse diante de Kord.
 
@@ -86,13 +86,13 @@ Abriu os braços e soltou uma gargalhada.
 
 — Por onde andaram? Pensei que não gostassem de nossa hospitalidade.
 
-Kord ficou olhando para o velho. A última vez que estivera naquele salão, vira o capitão mandar Obscuro avançar contra Leitham. Lembrava-se de Vivian tentando se afastar quando perceberam que ela seria a próxima.
+Kord ficou olhando para o velho. A última vez que estivera naquele salão, vira o capitão mandar Obscuro avançar contra Lennox. Lembrava-se de Vivian tentando se afastar quando perceberam que ela seria a próxima.
 
 Tzough inclinou-se diante da ruiva.
 
 — Minha cara, que prazer encontrá-la inteira.
 
-Kord avançou um passo. Nosteratos colocou o chicote entre os dois.
+Kord avançou um passo. Nosterato colocou o chicote entre os dois.
 
 — Deixa ela em paz, filho da puta.
 
@@ -106,7 +106,7 @@ O’reilly aproximou-se antes que o careca pudesse responder.
 
 — Imagino. O sujeito que vendeu vocês não me informou que eram convidados.
 
-O velho voltou-se para Nosteratos.
+O velho voltou-se para Nosterato.
 
 — Quanto nos custaram?
 
@@ -120,11 +120,11 @@ O capitão olhou para Genrir.
 
 — Piloto nave, velho. Posso te ensinar se quiser.
 
-Tzough riu e olhou para Nosteratos.
+Tzough riu e olhou para Nosterato.
 
 — Arranje-lhe alguma coisa pesada para carregar. Seria uma pena desperdiçar tanto talento.
 
-O velho fez sinal a Nosteratos.
+O velho fez sinal a Nosterato.
 
 — Quero os antigos trabalhadores nos respectivos setores. O novo pode acompanhá-los até que descubram o que sabe fazer. Temos uma operação em breve e ainda não recuperamos a capacidade das últimas fornalhas.
 
@@ -136,7 +136,7 @@ Tzough colocou a mão sobre o ombro dele.
 
 — Meu amigo, já paguei pelo transporte. Se quiser me devolver o dinheiro, terá bastante oportunidade de fazê-lo trabalhando.
 
-O velho afastou-se. Nosteratos mandou que os cinco voltassem para o elevador.
+O velho afastou-se. Nosterato mandou que os cinco voltassem para o elevador.
 
 Genrir esperou até que a porta se fechasse para perguntar:
 
@@ -150,7 +150,7 @@ O sujeito parou de fazer perguntas.
 
 A sala das máquinas estava mais quente do que Kord lembrava.
 
-Parte dos equipamentos havia sido substituída. Havia cabos suspensos acima dos postos de trabalho, e algumas das alavancas que costumavam operar tinham sido deslocadas para acomodar uma estrutura nova. O arquimestre conferia a pressão dos reservatórios junto a um painel. Quando Nosteratos entrou, o sujeito mandou que os trabalhadores desocupassem uma das bancadas.
+Parte dos equipamentos havia sido substituída. Havia cabos suspensos acima dos postos de trabalho, e algumas das alavancas que costumavam operar tinham sido deslocadas para acomodar uma estrutura nova. O arquimestre conferia a pressão dos reservatórios junto a um painel. Quando Nosterato entrou, o sujeito mandou que os trabalhadores desocupassem uma das bancadas.
 
 — Olha o que o capitão recebeu.
 
@@ -162,7 +162,7 @@ Kord agarrou a mão de Vivian.
 
 — A gente consegue botar a Vivian pra trabalhar aqui, junto da bancada. Ela sabe...
 
-Nosteratos ergueu o chicote antes que terminasse.
+Nosterato ergueu o chicote antes que terminasse.
 
 — Você não escolhe onde trabalha, verme.
 
@@ -318,7 +318,7 @@ Ela ajeitou uma das lâminas no cinturão.
 
 Antes de se afastar, olhou para a passagem que levava aos alojamentos de detenção.
 
-— O velho Ederos ainda tá lá embaixo. Se disserem que vão libertar todo mundo, não contem com ele. Já pediu pra voltar pra cela duas vezes desde que vocês fugiram.
+— O velho Eldon ainda tá lá embaixo. Se disserem que vão libertar todo mundo, não contem com ele. Já pediu pra voltar pra cela duas vezes desde que vocês fugiram.
 
 Alekta entrou no elevador.
 

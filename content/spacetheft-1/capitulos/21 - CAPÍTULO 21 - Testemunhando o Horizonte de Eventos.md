@@ -368,7 +368,7 @@ Jelles sorriu.
 
 Os homens começaram a recuar. Jelles não se mexeu.
 
-Lembrei do Vek tentando me matar, do Dock com a espada e da Saezi estendida naquele asteroide. Enquanto o capitão pudesse ordenar que uns morressem pra preservar os outros, sempre teria alguém ali fazendo aquilo que eu fizera.
+Lembrei do Vek tentando me matar, do Dock com a espada e da Zia estendida naquele asteroide. Enquanto o capitão pudesse ordenar que uns morressem pra preservar os outros, sempre teria alguém ali fazendo aquilo que eu fizera.
 
 — Por que não veio pessoalmente, Jelles?
 

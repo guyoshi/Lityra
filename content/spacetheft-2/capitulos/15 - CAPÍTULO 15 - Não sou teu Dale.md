@@ -14,7 +14,7 @@ Ele começou a trabalhar. Kurt estava sentado do outro lado da mesa, com dois pa
 
 — Kurt, nenhum daqueles teus contatos viu a porra da nave?
 
-— Só um respondeu. Nunca viu essa identificação. A Nixara tá procurando naves parecidas.
+— Só um respondeu. Nunca viu essa identificação. A Hex tá procurando naves parecidas.
 
 Era a terceira vez que perguntava alguma coisa ao sujeito desde que o engenheiro começou a mexer no meu braço.
 
@@ -86,7 +86,7 @@ Voltou a mexer nas bandejas.
 
 Buni baixou a cabeça e voltou a limpar a terra que tinha caído da bandeja. Saí do alojamento.
 
-O’reilly estava verificando os comunicadores quando a voz de Nixara saiu do painel.
+O’reilly estava verificando os comunicadores quando a voz de Hex saiu do painel.
 
 — O pessoal do posto de Doldon respondeu. Vão mandar o que ficou pendente.
 
@@ -128,7 +128,7 @@ Vivian tocou no braço dele. Kord olhou pra ela, deixou o copo sobre a mesa e sa
 
 A primeira coisa que vimos quando chegamos ao sistema de Doldon foi uma instalação de comunicação. Ficava perto de uma lua acinzentada, cercada por pequenas plataformas onde as embarcações comerciais podiam aguardar a transmissão de dados.
 
-O’reilly solicitou a recuperação das mensagens que havíamos perdido durante as viagens. Nixara fez o mesmo da Supernova.
+O’reilly solicitou a recuperação das mensagens que havíamos perdido durante as viagens. Hex fez o mesmo da Supernova.
 
 Tinha uma porrada de coisa que não interessava a ninguém. Avisos de abastecimento, alterações nas rotas comerciais, uma resposta do pessoal da oficina de Nacar sobre um dos instrumentos que Hardman havia comprado. Então O’reilly parou de mexer no painel.
 
@@ -310,13 +310,13 @@ Ela ficou olhando pra mim.
 
 — E ele tem dinheiro pra voltar?
 
-Dei de ombros. Luna chamou Nixara pelo comunicador e pediu que verificasse o preço dos transportes entre o posto e Doldon.
+Dei de ombros. Luna chamou Hex pelo comunicador e pediu que verificasse o preço dos transportes entre o posto e Doldon.
 
 — Deixa isso, Luna.
 
 — Deixa nada, querido. O cara vai pra um planeta que não conhece.
 
-Nixara respondeu que havia uma passagem disponível em uma embarcação que partiria logo. O retorno só estava previsto para a volta seguinte.
+Hex respondeu que havia uma passagem disponível em uma embarcação que partiria logo. O retorno só estava previsto para a volta seguinte.
 
 Luna pediu que reservasse a passagem de volta, se ainda fosse possível. Olhei pra ela.
 
@@ -458,7 +458,7 @@ Guardei a pistola no cinturão.
 
 Kurt apareceu na entrada, com uma pequena bolsa de equipamentos. Entregou-a ao engenheiro.
 
-— O receptor da Supernova tá configurado. Se quiser testar, a Nixara pode confirmar do outro lado.
+— O receptor da Supernova tá configurado. Se quiser testar, a Hex pode confirmar do outro lado.
 
 Hardman assentiu. Retirou de uma gaveta o cronógrafo que Sargas havia nos dado. Abriu a tampa e ajustou um dos anéis.
 

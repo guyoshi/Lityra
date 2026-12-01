@@ -56,11 +56,11 @@ Grall colocou uma toalha sobre a cadeira e fez uma reverência pro sujeito.
 
 Genrir sentou e estendeu a mão na direção da bandeja que vinha chegando.
 
-Kord pegou o instrumento e começou a tocar. Tessel tinha se acomodado perto da água, segurando um pequeno recipiente onde observava alguma coisa se mexer. Nixara chegou com uma bandeja.
+Kord pegou o instrumento e começou a tocar. Tessel tinha se acomodado perto da água, segurando um pequeno recipiente onde observava alguma coisa se mexer. Hex chegou com uma bandeja.
 
 — Não derrubem nada nas minhas roupas.
 
-Grall estendeu a mão pra pegar um copo e derramou parte da bebida na cadeira. Nixara afastou a bandeja sem dizer nada. O sujeito procurou a toalha que acabara de dar ao Genrir.
+Grall estendeu a mão pra pegar um copo e derramou parte da bebida na cadeira. Hex afastou a bandeja sem dizer nada. O sujeito procurou a toalha que acabara de dar ao Genrir.
 
 Vivian e Amanda estavam sentadas na areia, mexendo numa caixa que a ruiva trouxera da nave. De dentro dela, Vivian retirou um pequeno recipiente com as sementes que Buni havia comprado. Amanda mostrou à ruiva onde a sombra da construção alcançava a areia e as duas colocaram o recipiente ali.
 
@@ -174,7 +174,7 @@ Buni veio andando na nossa direção, com os pés molhados.
 
 — Ainda nada, irmão. Assim que chegar, te chamo.
 
-O grandalhão se sentou perto de nós. O’reilly mostrou-lhe o enfeite. Buni ficou um tempão virando o troço de um lado pro outro, enquanto a luz se movia dentro do vidro. Levantei-me. Luna tava junto ao estabelecimento, falando com Nixara. Quando me viu, fez sinal pra que eu fosse até lá.
+O grandalhão se sentou perto de nós. O’reilly mostrou-lhe o enfeite. Buni ficou um tempão virando o troço de um lado pro outro, enquanto a luz se movia dentro do vidro. Levantei-me. Luna tava junto ao estabelecimento, falando com Hex. Quando me viu, fez sinal pra que eu fosse até lá.
 
 — Vem andar um pouco comigo, querido. Ainda não te mostrei a melhor parte da praia.
 
@@ -380,7 +380,7 @@ Luna sorriu e encostou a testa na minha.
 
 Ela me beijou e voltou a fechar os olhos. Fiquei deitado mais um pouco. Não tava com a menor pressa de levantar.
 
-Voltamos quando o pessoal já tava recolhendo as coisas. Nixara nos recebeu com um painel na mão.
+Voltamos quando o pessoal já tava recolhendo as coisas. Hex nos recebeu com um painel na mão.
 
 — O abastecimento acabou. A cápsula tá carregada. Falta só vocês dois.
 

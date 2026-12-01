@@ -106,7 +106,7 @@ Acabei rindo. Aquele homem ainda falava do código.
 
 — Engraçado você falar do código. A gente também não devia abandonar um irmão. Nós dois fizemos isso, não fizemos? Se é pra seguir essa porra à risca, quem aqui vai matar o capitão?
 
-Olhei pros Dales. Klest desviou os olhos e Onomar ajeitou a arma. Procurei o Vek no meio deles. Tava tão acostumado a encontrar o sujeito do meu lado que ainda fiz menção de virar a cabeça antes de lembrar que, dessa vez, não podia contar com ele. Jelles tirou o Olho de Domongo de dentro das vestes.
+Olhei pros Dales. Klest desviou os olhos e Onyx ajeitou a arma. Procurei o Vek no meio deles. Tava tão acostumado a encontrar o sujeito do meu lado que ainda fiz menção de virar a cabeça antes de lembrar que, dessa vez, não podia contar com ele. Jelles tirou o Olho de Domongo de dentro das vestes.
 
 — Vamos fazer diferente. Você levará o olho e completará a missão. Depois decidiremos o seu destino.
 
@@ -204,7 +204,7 @@ O líder me examinou por um tempo.
 
 Ouvi um grito que o tradutor não conseguiu interpretar. Um dekraaziano saiu do mato carregando uma criança morta. Os outros correram até ele. Olhei pro olho na minha mão e tive certeza de que ninguém mais ia querer ouvir o que eu tinha pra dizer.
 
-Um deles veio pra cima de mim. Arranquei a arma da mão de outro e me defendi do ataque. Quando olhei pro lado, vi Onomar ser atingido por uma flecha. Os Dales abriram fogo antes que eu conseguisse gritar qualquer coisa.
+Um deles veio pra cima de mim. Arranquei a arma da mão de outro e me defendi do ataque. Quando olhei pro lado, vi Onyx ser atingido por uma flecha. Os Dales abriram fogo antes que eu conseguisse gritar qualquer coisa.
 
 Os dekraazianos lutavam bem, mas não tinham armas pra enfrentar os Dales. Rolei pelo chão, com o olho apertado contra o corpo, e corri pro mato. Dei de cara com Jelles. Ele disparou a imobilizadora contra os que vinham atrás de mim e depois os reduziu a pó com a Atômica.
 
@@ -242,7 +242,7 @@ Um som agudo começou a crescer. Apertava tanto os ouvidos que mal conseguia pen
 
 Desliguei a audição pelo bracelete, assim como quase todos os Dales. Fender caiu no chão, se contorcendo.
 
-Onomar se ajoelhou pra mexer no bracelete dele. Antes que conseguisse, a cabeça de Fender estourou e cobriu Onomar de sangue e miolos. A partir dali só ouvíamos o que vinha pelo rádio. Podia ter qualquer coisa vindo de trás e a gente nem perceberia.
+Onyx se ajoelhou pra mexer no bracelete dele. Antes que conseguisse, a cabeça de Fender estourou e cobriu Onyx de sangue e miolos. A partir dali só ouvíamos o que vinha pelo rádio. Podia ter qualquer coisa vindo de trás e a gente nem perceberia.
 
 Procurei movimento entre as plantas. Uma criatura enorme surgiu de dentro da mata, escura, com tentáculos e uma boca cheia de dentes. Lá em cima, entre os chifres, o líder dekraaziano conduzia o bicho.
 
@@ -266,7 +266,7 @@ Os dekraazianos dispararam contra Jelles. Ele ergueu o cadáver na frente do cor
 
 — Olhem para ele! — Jelles jogou o corpo no chão. — Não pode mais ajudá-los. Larguem as armas e terão a chance de sair vivos. Quero apenas uma informação.
 
-Os outros Dales saíram do mato atrás do capitão. Klest e Onomar me agarraram pelos braços.
+Os outros Dales saíram do mato atrás do capitão. Klest e Onyx me agarraram pelos braços.
 
 — Se voltarem a me atacar, matarei todos os dekraazianos que encontrar. Do primeiro recém-nascido ao mais velho entre vocês.
 
@@ -288,7 +288,7 @@ Um deles se adiantou.
 
 — O conhecimento se perdeu quando...
 
-Jelles atirou antes que o sujeito terminasse. Me desvencilhei de Klest e Onomar e fui pra cima dele. Vek entrou na minha frente.
+Jelles atirou antes que o sujeito terminasse. Me desvencilhei de Klest e Onyx e fui pra cima dele. Vek entrou na minha frente.
 
 — SAI DA FRENTE, VEK!
 
@@ -296,7 +296,7 @@ Jelles atirou antes que o sujeito terminasse. Me desvencilhei de Klest e Onomar 
 
 Ele ainda apontava a arma pra mim. Tava com a mesma cara que tinha feito no quarto.
 
-— Foi o Jelles, Vek! Ele mandou falsificar a análise do asteroide. A Saezi morreu por causa dele!
+— Foi o Jelles, Vek! Ele mandou falsificar a análise do asteroide. A Zia morreu por causa dele!
 
 Eu precisava que ele ouvisse aquilo. Mesmo que não acreditasse em mim.
 

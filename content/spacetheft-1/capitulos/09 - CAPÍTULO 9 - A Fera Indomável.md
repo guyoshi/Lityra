@@ -80,7 +80,7 @@ De repente, meu corpo inteiro deu um tranco. Até meus dentes bateram uns nos ou
 
 — Opa, mais um forte! Precisamos carregar titânio na proa — disse um grandalhão coberto de tatuagens.
 
-— Pera aí, Nosteratos. O prisioneiro ainda não foi inspecionado — reclamou o careca.
+— Pera aí, Nosterato. O prisioneiro ainda não foi inspecionado — reclamou o careca.
 
 — Enfia a inspeção no cu. Preciso de braço lá em cima.
 
@@ -96,7 +96,7 @@ Olhei pro sujeito, depois pras pedras. Já ia perguntar quanto pagavam quando ou
 
 — AAAH, FILHO DA PUTA!
 
-Me virei. Nosteratos segurava um chicote e tava rindo.
+Me virei. Nosterato segurava um chicote e tava rindo.
 
 Levantei e peguei uma pedra mais leve. Subi atrás dos homens, até o convés superior, uns dez metros acima. A Fera era enorme, mas nem se comparava à Lebargan. Dali de cima dava pra enxergar uma boa parte do convés, os homens minúsculos lá embaixo e o espaço negro além das bordas. Tentei descobrir por onde se chegava às naves menores. Não consegui ver entrada nenhuma. Tava calculando quantas vezes ia ter que subir aquela escada quando ouvi uma voz atrás de mim:
 
@@ -242,7 +242,7 @@ Quando finalmente paramos, ouvi alguém se mexer atrás das grades. Puta merda. 
 
 — Que porra é essa? — Um homem se levantou numa das celas fechadas. — Vadia! Não pode ver um homem que já quer dar o rabo.
 
-— Tá com inveja, Ederos? Cala a boca antes que eu encontre outro uso pra tua.
+— Tá com inveja, Eldon? Cala a boca antes que eu encontre outro uso pra tua.
 
 — Puta suja.
 

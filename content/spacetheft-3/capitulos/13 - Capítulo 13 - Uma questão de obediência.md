@@ -102,11 +102,11 @@ Amanda puxou o prato para perto do corpo.
 
 — Nem pensar.
 
-Vek sorriu. Continuaram comendo até que um dos homens da mesa vizinha se levantou. Amanda reconheceu-o. Teren trabalhava no transporte de mercadorias para as subnaves, e tinha discutido com os guardas na ocasião em que Jasmey retornara à Lebargan.
+Vek sorriu. Continuaram comendo até que um dos homens da mesa vizinha se levantou. Amanda reconheceu-o. Finch trabalhava no transporte de mercadorias para as subnaves, e tinha discutido com os guardas na ocasião em que Jasmey retornara à Lebargan.
 
 O sujeito passou por eles carregando o prato. Vek chamou-o pelo nome.
 
-— Teren, tão precisando de dois homens no depósito da origem leste. Você consegue arranjar alguém?
+— Finch, tão precisando de dois homens no depósito da origem leste. Você consegue arranjar alguém?
 
 — Consigo.
 
@@ -128,7 +128,7 @@ Amanda largou o garfo.
 
 Vek examinou um pedaço de comida na ponta do garfo. Levou-o à boca antes de responder.
 
-— Teren perdeu o irmão. O Klest queria tirar ele do serviço depois daquela discussão.
+— Finch perdeu o irmão. O Klest queria tirar ele do serviço depois daquela discussão.
 
 — E tirou?
 
@@ -186,7 +186,7 @@ Amanda terminou a bebida e se levantou.
 
 Amanda pegou a jaqueta. Deixou quase metade do filé no prato.
 
-No caminho para o núcleo, passaram diante da instalação onde eram realizadas as avaliações médicas. Sira vinha saindo de uma das salas com algumas roupas dobradas. Reconheceu Amanda e parou.
+No caminho para o núcleo, passaram diante da instalação onde eram realizadas as avaliações médicas. Sifra vinha saindo de uma das salas com algumas roupas dobradas. Reconheceu Amanda e parou.
 
 — Oi, Amanda.
 
@@ -198,7 +198,7 @@ A mulher examinou o braço que Dock havia atingido.
 
 — Foi só no treino.
 
-Sira sorriu. Vek afastou-se para deixar que um grupo de trabalhadores atravessasse a passagem. Uma das mulheres empurrava uma plataforma de ferramentas. O bracelete tinha uma proteção adicional, diferente da que Amanda usava.
+Sifra sorriu. Vek afastou-se para deixar que um grupo de trabalhadores atravessasse a passagem. Uma das mulheres empurrava uma plataforma de ferramentas. O bracelete tinha uma proteção adicional, diferente da que Amanda usava.
 
 — Elara — chamou Vek. — Conseguiram terminar o serviço?
 
@@ -210,9 +210,9 @@ Vlad vinha atrás dos trabalhadores. Vek pediu que acompanhasse a mulher até o 
 
 — Depois que guardar as ferramentas. Se perguntarem, fui eu que mandei.
 
-Vlad fez sinal para que Elara continuasse andando. Sira acompanhou os dois com os olhos.
+Vlad fez sinal para que Elara continuasse andando. Sifra acompanhou os dois com os olhos.
 
-— O pessoal do alojamento tá perguntando por você — disse Sira. — Faz tempo que não passa lá.
+— O pessoal do alojamento tá perguntando por você — disse Sifra. — Faz tempo que não passa lá.
 
 — Tive muita coisa pra fazer.
 
@@ -222,7 +222,7 @@ Amanda ajeitou a jaqueta.
 
 — Depois eu passo.
 
-Sira assentiu. Antes de seguir, olhou para o bracelete de Amanda. A projeção de uma mensagem acabava de aparecer sobre o pulso. Amanda fechou-a. A capitã esperava por ela.
+Sifra assentiu. Antes de seguir, olhou para o bracelete de Amanda. A projeção de uma mensagem acabava de aparecer sobre o pulso. Amanda fechou-a. A capitã esperava por ela.
 
 Vek acompanhou-a até a entrada do Salão de Conselho. O Major vinha saindo, discutindo com um homem a respeito de uma embarcação que havia retornado sem parte da carga.
 
@@ -354,7 +354,7 @@ Amanda sorriu.
 
 Continuaram pelo corredor. Uma das salas tinha projeções que mostravam regiões de um planeta. Amanda viu um menino levantar-se para alcançar a imagem de uma criatura que passava diante dele. A mão atravessou a projeção. O garoto tentou novamente, rindo. Uma das crianças chamou-o para sentar.
 
-Mais adiante, a sala era ocupada por aprendizes maiores. Um instrutor caminhava entre eles enquanto os dois primeiros executavam um exercício com armas de treinamento. Era Boriges. Amanda reconheceu a maneira como o velho corrigia a posição dos pés. Tinha ouvido aquelas palavras tantas vezes que conseguia acompanhar a boca dele através do vidro.
+Mais adiante, a sala era ocupada por aprendizes maiores. Um instrutor caminhava entre eles enquanto os dois primeiros executavam um exercício com armas de treinamento. Era Briggs. Amanda reconheceu a maneira como o velho corrigia a posição dos pés. Tinha ouvido aquelas palavras tantas vezes que conseguia acompanhar a boca dele através do vidro.
 
 Quando Nastácia abriu a porta, o instrutor interrompeu o exercício.
 
@@ -526,7 +526,7 @@ Elenko olhou pro encarregado antes de responder.
 
 — Fala com ele quando sair de lá.
 
-Elenko assentiu. Amanda voltou os olhos ao terminal. O encarregado abriu outra solicitação. Ela viu o nome de Teren junto a uma entrega de componentes. Havia uma observação sobre um recipiente que não fora recolhido.
+Elenko assentiu. Amanda voltou os olhos ao terminal. O encarregado abriu outra solicitação. Ela viu o nome de Finch junto a uma entrega de componentes. Havia uma observação sobre um recipiente que não fora recolhido.
 
 — Mais alguma coisa?
 

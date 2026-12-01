@@ -50,23 +50,23 @@ Pedi que me entregasse a jaqueta. Encontrei a chave no bolso interno e fechei o 
 
 Hardman puxou a cadeira pra perto.
 
-— O Rilen está bem?
+— O Skip está bem?
 
 — Fisicamente, sim. Seel está com ele.
 
-Tinha pensado no Rovan durante a fuga. O sujeito tinha me agarrado pelo braço pouco antes de receber a pancada do Major. Lembrei da arma que Sarek conseguira tomar. Se tivéssemos ido embora quando O’reilly pediu...
+Tinha pensado no Flint durante a fuga. O sujeito tinha me agarrado pelo braço pouco antes de receber a pancada do Major. Lembrei da arma que Crux conseguira tomar. Se tivéssemos ido embora quando O’reilly pediu...
 
 — Hardman, a gente deixou dois homens lá.
 
 — Eu sei.
 
-— E se o Rovan ainda tava vivo?
+— E se o Flint ainda tava vivo?
 
 O engenheiro colocou os óculos.
 
-— Seel examinou os sinais dele quando tentou retirá-lo. Não conseguiu detectar atividade vital. O Sarek também não teria sobrevivido àquele ferimento sem assistência imediata. O Rilen viu o que aconteceu.
+— Seel examinou os sinais dele quando tentou retirá-lo. Não conseguiu detectar atividade vital. O Crux também não teria sobrevivido àquele ferimento sem assistência imediata. O Skip viu o que aconteceu.
 
-Fiquei olhando pra parede. Tinha convidado aqueles três sujeitos pra uma aventura. Lembrei do Rilen tentando arrumar a porra da bainha antes de entrarmos na Costurada.
+Fiquei olhando pra parede. Tinha convidado aqueles três sujeitos pra uma aventura. Lembrei do Skip tentando arrumar a porra da bainha antes de entrarmos na Costurada.
 
 — A gente devia ter trazido os corpos.
 
@@ -148,11 +148,11 @@ Devolvi-lhe o painel.
 
 — Até agora, onze me procuraram. Outros ainda tão conversando entre si.
 
-— E o Rilen?
+— E o Skip?
 
 — Pediu pra falar contigo.
 
-O rapaz veio à instalação médica acompanhado de Genrir. Tinha deixado a espada nos alojamentos. O caolho puxou uma cadeira e perguntou se queria sentar. Rilen preferiu ficar de pé.
+O rapaz veio à instalação médica acompanhado de Genrir. Tinha deixado a espada nos alojamentos. O caolho puxou uma cadeira e perguntou se queria sentar. Skip preferiu ficar de pé.
 
 — Capitão, eu queria sair no posto.
 
@@ -164,27 +164,27 @@ O rapaz olhou pro Genrir.
 
 — Tu pode levar o que é teu. O O’reilly vai conferir o que temos que te pagar.
 
-Rilen baixou os olhos.
+Skip baixou os olhos.
 
-— Eu não ajudei o Sarek.
+— Eu não ajudei o Crux.
 
 Olhei pro Genrir. O caolho parou de mexer na ponta da espada que trazia no cinturão.
 
-— Tu fez o que tinha que fazer, Rilen — falei.
+— Tu fez o que tinha que fazer, Skip — falei.
 
 — Ele tava perto de mim. Eu podia ter pegado a arma antes daquele cara...
 
 — Se tivesse feito isso, a gente ia ter deixado três homens naquela merda.
 
-Rilen passou a mão pela nuca. A voz saiu tão baixa que precisei me inclinar pra ouvir.
+Skip passou a mão pela nuca. A voz saiu tão baixa que precisei me inclinar pra ouvir.
 
-— O Rovan tinha me ensinado a trabalhar nos canhões. Falou que ia me levar pra conhecer um lugar onde os caras pagavam bem pra gente que sabia fazer aquilo.
+— O Flint tinha me ensinado a trabalhar nos canhões. Falou que ia me levar pra conhecer um lugar onde os caras pagavam bem pra gente que sabia fazer aquilo.
 
-Não conhecia aquele lugar. Queria ter perguntado ao Rovan de onde ele vinha enquanto ainda tinha a oportunidade.
+Não conhecia aquele lugar. Queria ter perguntado ao Flint de onde ele vinha enquanto ainda tinha a oportunidade.
 
 — Sinto muito, cara.
 
-Rilen assentiu. Genrir acompanhou-o até a porta. Antes de sair, o rapaz se virou.
+Skip assentiu. Genrir acompanhou-o até a porta. Antes de sair, o rapaz se virou.
 
 — Espero que consiga trazer a sua amiga, capitão.
 
@@ -200,7 +200,7 @@ Consegui descer até a doca com a ajuda do Buni. O grandalhão insistiu em andar
 
 Ele continuou me seguindo.
 
-Lessa tava conferindo os últimos volumes que seriam levados ao posto. Rilen aguardava com outros trabalhadores perto da plataforma. Uma mulher que cuidava dos alojamentos me entregou as chaves de dois compartimentos que utilizava. Disse que havia deixado algumas roupas limpas numa das bancadas.
+Vega tava conferindo os últimos volumes que seriam levados ao posto. Skip aguardava com outros trabalhadores perto da plataforma. Uma mulher que cuidava dos alojamentos me entregou as chaves de dois compartimentos que utilizava. Disse que havia deixado algumas roupas limpas numa das bancadas.
 
 — Não quero continuar viajando numa nave que vai entrar em guerra, capitão.
 
@@ -248,7 +248,7 @@ Ele voltou a mexer no painel.
 
 Fomos terminar a entrega da carga. O’reilly ficou no comando enquanto os trabalhadores do posto transferiam os volumes. Aproveitou a conexão com a instalação pra recuperar as mensagens que haviam ficado pendentes durante a viagem. Quando me encontrei com ele, estava examinando um aviso de pagamento da Arca.
 
-— O nosso amigo Evar não vai ficar feliz quando descobrir que não mandaram bebida pra ele — disse o barbudo.
+— O nosso amigo Ruby não vai ficar feliz quando descobrir que não mandaram bebida pra ele — disse o barbudo.
 
 — Manda uma garrafa quando a gente tiver dinheiro.
 
@@ -270,7 +270,7 @@ O barbudo recuperou os outros registros. Um deles havia entrado na fila do posto
 
 Não havia imagem. Era uma gravação curta, feita num lugar onde dava pra ouvir alguém falando mais longe.
 
-— Badrock, sou o Teren. Não sei se essa porra vai chegar até você. Tô trabalhando com as cargas que mandam pras subnaves. Ouvi o pessoal da capitã falando de Vésper. Tão enviando gente pra procurar uma coisa que chamam de Estrela Silver. Não sei o que é. Se quiser enfrentar aquela mulher, talvez seja melhor descobrir por que tá gastando tanta coisa atrás disso. Não volta pra cá agora.
+— Badrock, sou o Finch. Não sei se essa porra vai chegar até você. Tô trabalhando com as cargas que mandam pras subnaves. Ouvi o pessoal da capitã falando de Vésper. Tão enviando gente pra procurar uma coisa que chamam de Estrela Silver. Não sei o que é. Se quiser enfrentar aquela mulher, talvez seja melhor descobrir por que tá gastando tanta coisa atrás disso. Não volta pra cá agora.
 
 A gravação terminou. O’reilly olhou pra mim.
 
@@ -286,7 +286,7 @@ Pedi que reproduzisse a mensagem outra vez. A voz parecia mesmo a do sujeito que
 
 — E a gente não vai responder por esse mesmo caminho, irmão. Não sabemos quem pode receber a mensagem.
 
-Chamei Seel e Hardman. O androide ouviu a gravação e pediu que o barbudo lhe mostrasse os dados que acompanhavam a mensagem. Havia uma identificação de transporte comercial, mas nada que provasse que Teren era o remetente.
+Chamei Seel e Hardman. O androide ouviu a gravação e pediu que o barbudo lhe mostrasse os dados que acompanhavam a mensagem. Havia uma identificação de transporte comercial, mas nada que provasse que Finch era o remetente.
 
 Hardman abriu a representação das rotas próximas à Lebargan.
 
@@ -334,7 +334,7 @@ Se aquela coisa pudesse dar à Nastácia mais poder do que já tinha, queria enc
 
 Levamos a Fera pra longe das plataformas depois que o transporte dos nossos antigos companheiros partiu. Zekko e Hardman continuaram trabalhando nas máquinas. A iluminação dos corredores inferiores foi desligada, e os trabalhadores transferiram suas coisas pros alojamentos que ficariam em funcionamento. Pela primeira vez desde que havia tomado a Fera, conseguia atravessar alguns daqueles corredores sem encontrar ninguém.
 
-Tava descansando no comando quando O’reilly recebeu uma nova comunicação do posto. O intermediário dos passageiros havia respondido. Conferira a documentação de um transporte particular e encaminhara a solicitação de encontro pelo canal do posto. Lessa confirmou que a embarcação poderia aguardar na área de tráfego da instalação. O’reilly autorizou que o posto transmitisse apenas a posição de espera externa da Fera, sem liberar a entrada.
+Tava descansando no comando quando O’reilly recebeu uma nova comunicação do posto. O intermediário dos passageiros havia respondido. Conferira a documentação de um transporte particular e encaminhara a solicitação de encontro pelo canal do posto. Vega confirmou que a embarcação poderia aguardar na área de tráfego da instalação. O’reilly autorizou que o posto transmitisse apenas a posição de espera externa da Fera, sem liberar a entrada.
 
 — Conseguiu a identificação? — perguntei.
 
@@ -380,7 +380,7 @@ Genrir foi buscar as armas. Hardman me mandou ficar no comando. Acabei descendo 
 
 — Tô bem, porra.
 
-Kord nos encontrou perto da plataforma, trazendo a pistola. Seel veio atrás dele. O’reilly pediu que ninguém disparasse sem necessidade. Lessa autorizou a entrada da embarcação no setor externo da doca, e Zekko manteve fechada a passagem que dava acesso aos alojamentos.
+Kord nos encontrou perto da plataforma, trazendo a pistola. Seel veio atrás dele. O’reilly pediu que ninguém disparasse sem necessidade. Vega autorizou a entrada da embarcação no setor externo da doca, e Zekko manteve fechada a passagem que dava acesso aos alojamentos.
 
 Buni apareceu do outro lado da porta interna. Vivian tava com ele. O grandalhão queria saber se precisava ajudar a movimentar alguma carga. Kord fez sinal pra que aguardasse.
 
@@ -468,7 +468,7 @@ A mulher colocou um dos bebês nos braços do grandalhão. Buni ficou tão quiet
 
 — Que que eu faço?
 
-— Segura a cabecinha do Tavi. O outro é o Lumo, querido.
+— Segura a cabecinha do Ziggy. O outro é o Lumo, querido.
 
 O grandalhão ajeitou a mão. Começou a rir e a chorar ao mesmo tempo.
 

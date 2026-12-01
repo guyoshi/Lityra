@@ -54,7 +54,7 @@ Kord se afastou do visor.
 
 Amanda olhou pra mim. Fiz sinal pra que aceitasse a transmissão.
 
-Reconheci o pirata assim que apareceu na tela. Nosteratos, com uma faixa escura sobre a testa, examinava nossos dados.
+Reconheci o pirata assim que apareceu na tela. Nosterato, com uma faixa escura sobre a testa, examinava nossos dados.
 
 — Identifique sua embarcação.
 
@@ -76,7 +76,7 @@ O pirata me encarou antes de mandar que aguardasse. A transmissão ficou sem ima
 
 Eu já tinha aumentado.
 
-Quando a imagem voltou, Nosteratos havia sido substituído por uma figura que ocupava quase toda a tela.
+Quando a imagem voltou, Nosterato havia sido substituído por uma figura que ocupava quase toda a tela.
 
 A lente vermelha brilhava sobre o olho direito. A barba cinza, presa em pequenas tranças, descia sobre o casaco ornamentado. O capitão Tzough segurava um copo de rum numa mão e apoiava a outra no cabo de uma arma que provavelmente não gostava de emprestar a ninguém. O velho abriu um sorriso quando me viu.
 
@@ -104,7 +104,7 @@ Ajeitei o chapéu.
 
 Ele olhou pra mim por um instante. Depois virou-se na direção de alguém.
 
-— Ouviu, Nosteratos? O rapaz é capitão!
+— Ouviu, Nosterato? O rapaz é capitão!
 
 A gargalhada dele foi acompanhada por outras vozes. Genrir soltou uma risada no comunicador interno.
 
@@ -152,7 +152,7 @@ O capitão bebeu um gole de rum.
 
 Ele sorriu.
 
-— Nosteratos, faça a gentileza de trazer a embarcação. Se o nosso pequeno capitão se comportar, talvez até o convide para beber conosco.
+— Nosterato, faça a gentileza de trazer a embarcação. Se o nosso pequeno capitão se comportar, talvez até o convide para beber conosco.
 
 Amanda interrompeu a transmissão.
 

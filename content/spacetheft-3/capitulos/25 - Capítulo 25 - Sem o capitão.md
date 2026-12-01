@@ -116,9 +116,7 @@ Buni olhou na direção da passagem.
 
 — Mas o O’reilly tá com ele?
 
-Kord demorou a responder.
-
-— A plataforma onde ele tava se soltou da Fera, Buni. Antes de a gente sair.
+— A gente não sabe onde o barbudo tá, Buni.
 
 Madame aproximou-se do companheiro e tomou Ziggy de seus braços. O grandalhão permaneceu olhando para Kord até Vivian aparecer acompanhada de Silver.
 
@@ -178,29 +176,15 @@ O grandalhão assentiu sem se afastar.
 
 Passaram o restante da volta acompanhando as informações das equipes que procuravam sobreviventes. Ulysses enviou trabalhadores aos lugares em que haviam encontrado destroços, e June ajudou a receber os que chegavam. Clucther participou da preparação dos suportes de transporte sob a supervisão dos moradores. Nox tentou organizar as identificações das embarcações que haviam deixado a região antes da queda.
 
-Vega encaminhou as imagens que recuperara dos instrumentos da Costurada. Hardman reconheceu a estrutura inferior da Fera entre os primeiros destroços a atingir a superfície. A equipe que examinara aquela região não encontrara sobreviventes. Um trabalhador que havia saído do setor antes de sua destruição confirmou que O’reilly ficara na plataforma para buscar os últimos feridos. Não havia registro de chegada da Teimosa em nenhum dos postos consultados.
-
-Hardman pediu que Nox ampliasse a imagem. A região de embarque havia sido destruída. Na relação provisória de perdas, Nox incluiu O’reilly entre os mortos presumidos. Hardman tentou calcular quanto tempo o barbudo teria tido para alcançar a nave, mas não conseguiu terminar o cálculo. Fechou o painel.
+Não encontraram o nome de O’reilly entre os sobreviventes que conseguiram localizar.
 
 Na volta seguinte, Hardman pediu que Kord o levasse à oficina de Nox. O rapaz havia conseguido uma cadeira com rodas pequenas, recuperada de um dos alojamentos. O engenheiro utilizou-a para se deslocar sem apoiar a perna.
 
 Nox mostrou-lhe as informações que haviam chegado durante o período de descanso. Algumas partes da Fera estavam espalhadas por uma região extensa de Noxara. Havia trabalhadores mortos entre os destroços, e as equipes ainda não conseguiam alcançar certas seções.
 
-— E a Teimosa? — perguntou Hardman.
+— O pessoal do transporte da doca de baixo não respondeu? — perguntou Hardman.
 
-Nox balançou a cabeça.
-
-— O pessoal procurou até agora. Encontraram mais corpos perto da plataforma. Não conseguiram identificar todos.
-
-Hardman permaneceu olhando para os dados. Kord estava sentado do outro lado da bancada. O engenheiro sabia que o rapaz não havia dormido direito. Pediu que o acompanhasse até os alojamentos.
-
-Buni havia separado uma porção de comida a mais. Madame olhou para o recipiente e se sentou ao lado dele. O grandalhão tentou explicar que tinha contado errado, mas começou a chorar antes de terminar. Kord pousou a mão em seu ombro.
-
-— O barbudo ia querer que a gente comesse, grandão.
-
-Buni empurrou o recipiente para o centro da mesa. Madame segurou a mão dele, e Hardman ouviu Kord repetir baixinho uma das orações que O’reilly costumava fazer antes das refeições. Nenhum deles tinha certeza de todas as palavras.
-
-Voltaram à oficina mais tarde.
+— Até agora, nada.
 
 Nox abriu outra relação de mensagens. Tinha recebido uma solicitação de entrada de um piloto que procurava os sobreviventes da Fera.
 
@@ -244,7 +228,7 @@ Kurt olhou para Kord.
 
 — Cadê o Badrock?
 
-O careca contou-lhe o que sabiam. Mostrou a confirmação de custódia. Quando Kurt perguntou pelo barbudo, Kord respondeu que o haviam perdido na queda. Kurt ficou diante do painel, ouvindo o registro outra vez.
+O careca contou-lhe o que sabiam. Mostrou a confirmação de custódia e explicou que ainda procuravam O’reilly. Kurt ficou diante do painel, ouvindo o registro outra vez.
 
 — Posso mandar isso pra uma pessoa?
 
@@ -286,7 +270,9 @@ Quando Nox saiu para verificar uma das bancadas, Kurt puxou um banco e sentou-se
 
 — Preciso conferir estes registros de chegada.
 
-Kurt aproximou o banco. Leu os nomes junto com ele, procurando aqueles que conhecia. Kurt parou ao encontrar a identificação de O’reilly entre os trabalhadores dados como mortos. O rapaz conhecia o barbudo. Ficou algum tempo olhando para o nome antes de voltar a ler.
+Kurt aproximou o banco. Leu os nomes junto com ele, procurando aqueles que conhecia. Não encontraram O’reilly.
+
+O rapaz demorou a falar outra vez.
 
 — Quando eu entrei naquela oficina da Fera, achei que tu ia me mandar embora.
 
@@ -344,4 +330,4 @@ Hardman ajeitou os óculos.
 
 O rapaz sorriu e saiu.
 
-Hardman voltou à relação de sobreviventes. Registrou Jasmey e Seel entre os recolhidos pelos Dales. Ao chegar ao nome de O’reilly, Hardman lembrou-se de quantas vezes o homem havia conseguido convencer Jasmey a ouvir os outros. Precisaria encontrar uma maneira de fazer isso sem ele.
+Hardman voltou à relação de sobreviventes. Registrou Jasmey e Seel entre os recolhidos pelos Dales. Quando chegou ao nome de O’reilly, deixou-o na lista de pessoas que ainda procuravam.

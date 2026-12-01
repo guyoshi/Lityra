@@ -44,7 +44,7 @@ Kord tentou outra vez. Hardman havia arranjado os controles e Genrir ensinava os
 
 — O barbudo.
 
-Deixei os dois trabalhando e fui com Nox. Encontrei O’reilly do outro lado da oficina, conversando com Tala e Uriah. A mulher tinha aberto a imagem de uma embarcação sobre a mesa. Era curta, com uma cabine larga e dois compartimentos de carga montados de um lado do casco.
+Deixei os dois trabalhando e fui com Nox. Encontrei O’reilly do outro lado da oficina, conversando com Stellar e Ulysses. A mulher tinha aberto a imagem de uma embarcação sobre a mesa. Era curta, com uma cabine larga e dois compartimentos de carga montados de um lado do casco.
 
 — Quanto? — perguntei.
 
@@ -54,7 +54,7 @@ O’reilly mostrou-me a conta.
 
 — O dono leva peças pra Silens. Pedi pra ele arranjar espaço pra gente na próxima entrega.
 
-Uriah apontou pro registro da embarcação.
+Ulysses apontou pro registro da embarcação.
 
 — Conheço o piloto. Se vocês fizerem alguma merda lá dentro, vão atrás dele também.
 
@@ -62,17 +62,17 @@ Uriah apontou pro registro da embarcação.
 
 — É o que todo mundo diz antes de fazer merda.
 
-Tala riu. O’reilly ampliou a identificação do transporte. Chamava-se Viga. Seu piloto, um sujeito chamado Darel, tinha autorização pra entregar peças e recolher equipamentos que precisavam de reparo. Precisávamos conhecer o carregamento antes de decidir o que levar.
+Stellar riu. O’reilly ampliou a identificação do transporte. Chamava-se Viga. Seu piloto, um sujeito chamado Floyd, tinha autorização pra entregar peças e recolher equipamentos que precisavam de reparo. Precisávamos conhecer o carregamento antes de decidir o que levar.
 
 — O cara sabe que a gente tá procurando alguma coisa? — perguntei.
 
 — Sabe que precisamos entrar na instalação. Não contei o que estamos procurando.
 
-Uriah apoiou os braços sobre a mesa.
+Ulysses apoiou os braços sobre a mesa.
 
 — E ninguém vai contar. Tem gente daqui que depende desse trabalho.
 
-O’reilly concordou e pediu a Tala que chamasse Darel. A mulher saiu da oficina. Aproveitei pra perguntar ao Nox se tinha encontrado alguma coisa a respeito dos registros que pretendíamos roubar.
+O’reilly concordou e pediu a Stellar que chamasse Floyd. A mulher saiu da oficina. Aproveitei pra perguntar ao Nox se tinha encontrado alguma coisa a respeito dos registros que pretendíamos roubar.
 
 O sujeito abriu uma imagem da instalação de Silens. Havia estruturas que se estendiam por uma região coberta de crateras. Os hangares ocupavam boa parte da superfície, e uma série de construções menores acompanhava o contorno de uma elevação.
 
@@ -102,7 +102,7 @@ O engenheiro fechou o Astrolábio.
 
 — Ah, vai à merda.
 
-Tala voltou acompanhada de Darel. O sujeito tinha uma mancha de óleo na região do pescoço e usava uma roupa que parecia ter pertencido a um homem bem mais largo que ele.
+Stellar voltou acompanhada de Floyd. O sujeito tinha uma mancha de óleo na região do pescoço e usava uma roupa que parecia ter pertencido a um homem bem mais largo que ele.
 
 — Tu é o Badrock?
 
@@ -114,7 +114,7 @@ Apontei pra cadeira.
 
 — Senta aí, filho da puta.
 
-Darel soltou uma risada. Mostrou ao O’reilly a relação dos equipamentos que deveria entregar. Tinha conseguido autorização pra levar mais dois trabalhadores, porque um dos responsáveis pela instalação havia solicitado ajuda pra transferir uma unidade de refrigeração.
+Floyd soltou uma risada. Mostrou ao O’reilly a relação dos equipamentos que deveria entregar. Tinha conseguido autorização pra levar mais dois trabalhadores, porque um dos responsáveis pela instalação havia solicitado ajuda pra transferir uma unidade de refrigeração.
 
 — Posso cadastrar dois de vocês. O resto vai ter que ficar na Viga até chegar lá.
 
@@ -124,13 +124,13 @@ Hardman pediu que mostrasse a parte da carga onde havia espaço. O piloto abriu 
 
 — E atrás dessa estrutura? — perguntou Hardman.
 
-Darel aproximou a imagem.
+Floyd aproximou a imagem.
 
 — Tem espaço ali. Dá pra acessar pela cabine.
 
-O’reilly pediu que o sujeito mostrasse os registros de identificação dos trabalhadores. Darel tinha dois lugares disponíveis, e o barbudo conseguiu convencê-lo a incluir os nomes dele e de Hardman. Seel poderia ser apresentado junto aos equipamentos, mas o androide não gostou muito da ideia quando contamos o que pretendíamos fazer.
+O’reilly pediu que o sujeito mostrasse os registros de identificação dos trabalhadores. Floyd tinha dois lugares disponíveis, e o barbudo conseguiu convencê-lo a incluir os nomes dele e de Hardman. Seel poderia ser apresentado junto aos equipamentos, mas o androide não gostou muito da ideia quando contamos o que pretendíamos fazer.
 
-— O registro me identificaria como propriedade de Darel.
+— O registro me identificaria como propriedade de Floyd.
 
 — É só no papel, cara — falei.
 
@@ -138,7 +138,7 @@ Seel olhou pro piloto.
 
 — Prefiro permanecer na embarcação até que encontre outra maneira de entrar.
 
-Darel deu de ombros.
+Floyd deu de ombros.
 
 — Por mim, tudo bem.
 
@@ -146,11 +146,11 @@ O’reilly perguntou ao Hardman se havia necessidade de levar algum equipamento 
 
 — Os trajes. Quero conferir as reservas antes de aceitarmos a viagem.
 
-Darel apontou pro preço que havia apresentado. O barbudo puxou a projeção pra perto.
+Floyd apontou pro preço que havia apresentado. O barbudo puxou a projeção pra perto.
 
 — Vamos conversar um pouquinho sobre isso, irmão.
 
-Deixei os dois negociando. Tava com fome e queria saber se o Buni tinha encontrado alguma coisa que prestasse pra comer. Passei pela região onde o grandalhão ajudava Senaia com as plantas e encontrei-o carregando um recipiente de água.
+Deixei os dois negociando. Tava com fome e queria saber se o Buni tinha encontrado alguma coisa que prestasse pra comer. Passei pela região onde o grandalhão ajudava June com as plantas e encontrei-o carregando um recipiente de água.
 
 — BUNI!
 
@@ -188,9 +188,9 @@ Buni ficou mexendo nas folhas.
 
 O sujeito pegou outro pedaço de comida. Do outro lado da passagem, uma mulher tentava levantar um recipiente que havia colocado perto da porta. Buni terminou de comer e foi ajudá-la. Fiquei esperando até que voltasse.
 
-Madame tava no alojamento com Vivian e Galáxia. Tavi arrastava pelo chão um pedaço de tecido que devia ter tirado de alguma roupa. Lumo tava sentado perto da Galáxia, olhando pro instrumento que Kord deixara encostado na parede.
+Madame tava no alojamento com Vivian e Galáxia. Ziggy arrastava pelo chão um pedaço de tecido que devia ter tirado de alguma roupa. Lumo tava sentado perto da Galáxia, olhando pro instrumento que Kord deixara encostado na parede.
 
-Quando Buni entrou, Tavi jogou o tecido e foi na direção dele.
+Quando Buni entrou, Ziggy jogou o tecido e foi na direção dele.
 
 — PAPÁ!
 
@@ -220,7 +220,7 @@ Ela sorriu.
 
 — Se tu precisar dele aqui, Madame, arranjo outro sujeito.
 
-— Eu e o Buni já conversamos. A Senaia ofereceu um lugar perto das bancadas se precisarmos sair daqui. E a Galáxia vai ficar comigo.
+— Eu e o Buni já conversamos. A June ofereceu um lugar perto das bancadas se precisarmos sair daqui. E a Galáxia vai ficar comigo.
 
 Olhei pra mulher sentada junto à Vivian.
 
@@ -236,13 +236,13 @@ Ela chamou Buni. O sujeito veio com os dois meninos nos braços. Madame pegou Lu
 
 — Vai lá ajudar o Hardman, meu amor. Eu fico com eles.
 
-Buni deu um beijo nela. Depois colocou Tavi junto ao irmão. O moleque agarrou a perna dele antes que conseguisse sair.
+Buni deu um beijo nela. Depois colocou Ziggy junto ao irmão. O moleque agarrou a perna dele antes que conseguisse sair.
 
-— Já volto, Tavi.
+— Já volto, Ziggy.
 
 Vivian pegou o pequeno e levou-o até o colchão. Fez um sinal pra Madame, que respondeu com um movimento meio desajeitado dos dedos. A ruiva corrigiu-lhe a mão. As duas começaram a rir.
 
-Buni ficou na porta até Tavi encontrar outra coisa pra fazer.
+Buni ficou na porta até Ziggy encontrar outra coisa pra fazer.
 
 Voltei à oficina com ele. Hardman tinha arranjado uma unidade de armazenamento de energia do tamanho da minha cabeça. Seel segurava um conjunto de peças junto ao antebraço, e Nox tentava localizar uma ferramenta no fundo de uma gaveta.
 
@@ -282,7 +282,7 @@ Buni apontou pra placa.
 
 O grandalhão mostrou o suporte da placa. Uma das alças tinha se soltado. Pedi que ajudasse Nox a retirá-lo do caminho enquanto Hardman guardava os registros do teste.
 
-O’reilly apareceu trazendo o painel de Darel.
+O’reilly apareceu trazendo o painel de Floyd.
 
 — Consegui baixar o preço se ajudarmos a recolher a carga na instalação. E vamos precisar de uma nave pra sair de lá caso o sujeito tenha de partir antes da gente.
 
@@ -294,7 +294,7 @@ Hardman abriu o mapa do sistema de Vésper. Indicou uma região fora das trajet�
 
 — Pode deixar a Fera nesta região. A Costurada se aproxima quando receber nosso aviso. Não quero que entre no alcance da instalação antes disso.
 
-O barbudo registrou as instruções e marcou um horário de aproximação da Costurada, caso não conseguíssemos mandar aviso. O transporte que levava mensagens à Fera precisava partir antes da Viga. Nox disse que conhecia o responsável pelo serviço daquela volta. Uriah pediu que O’reilly o acompanhasse.
+O barbudo registrou as instruções e marcou um horário de aproximação da Costurada, caso não conseguíssemos mandar aviso. O transporte que levava mensagens à Fera precisava partir antes da Viga. Nox disse que conhecia o responsável pelo serviço daquela volta. Ulysses pediu que O’reilly o acompanhasse.
 
 — Quero falar com o piloto também. Se ele não conseguir mandar resposta, tem que avisar alguém daqui.
 
@@ -356,7 +356,7 @@ A proteção que o engenheiro havia colocado sobre o ferimento da Lebargan ainda
 
 Seel trouxe dois recipientes e começou a separar as reservas de energia dos equipamentos. Buni carregou os trajes maiores até a porta. Hardman pediu que deixasse espaço pra passagem. O grandalhão colocou as caixas junto à parede, afastadas da saída, e voltou pra buscar o restante.
 
-O’reilly ainda não tinha conseguido uma resposta da Fera quando Darel apareceu na oficina. O piloto queria iniciar o carregamento na volta seguinte. Acertamos com ele que esperaríamos o retorno do mensageiro antes de partir.
+O’reilly ainda não tinha conseguido uma resposta da Fera quando Floyd apareceu na oficina. O piloto queria iniciar o carregamento na volta seguinte. Acertamos com ele que esperaríamos o retorno do mensageiro antes de partir.
 
 Nessa volta, comprei uma garrafa de necroriano de um sujeito que trabalhava perto do terminal. Quando voltei ao alojamento, Genrir tava sentado do lado de fora, conversando com Kord. Tive vontade de oferecer um copo àquele desgraçado. Acabei entrando e guardando a garrafa na bolsa.
 
@@ -402,11 +402,11 @@ O androide guardou o painel. Galáxia abriu os braços, esperou que ele se aprox
 
 Deixei os dois conversando.
 
-Na volta seguinte, O’reilly recebeu a confirmação da Fera. Zekko já tinha combinado a rota com Lessa. Ficaria responsável por mandar a Costurada ao ponto combinado no horário marcado. Se conseguíssemos falar com a subnave antes disso, poderíamos antecipar a retirada. O barbudo acrescentou a identificação da Viga à resposta que o mensageiro levaria de volta.
+Na volta seguinte, O’reilly recebeu a confirmação da Fera. Zekko já tinha combinado a rota com Vega. Ficaria responsável por mandar a Costurada ao ponto combinado no horário marcado. Se conseguíssemos falar com a subnave antes disso, poderíamos antecipar a retirada. O barbudo acrescentou a identificação da Viga à resposta que o mensageiro levaria de volta.
 
-Tala apareceu antes de partirmos. Trouxe dois uniformes de trabalhadores e um recipiente com ferramentas. Hardman conferiu os documentos que Darel havia conseguido. O nome dele e o de O’reilly constavam na relação dos trabalhadores adicionais.
+Stellar apareceu antes de partirmos. Trouxe dois uniformes de trabalhadores e um recipiente com ferramentas. Hardman conferiu os documentos que Floyd havia conseguido. O nome dele e o de O’reilly constavam na relação dos trabalhadores adicionais.
 
-Buni se despediu de Madame na saída do alojamento. Tavi tentou segui-lo até a passagem, e Lumo ficou agarrado ao tecido que a mãe havia colocado junto ao ombro. O grandalhão voltou pra beijar os dois antes que Madame os levasse pra dentro.
+Buni se despediu de Madame na saída do alojamento. Ziggy tentou segui-lo até a passagem, e Lumo ficou agarrado ao tecido que a mãe havia colocado junto ao ombro. O grandalhão voltou pra beijar os dois antes que Madame os levasse pra dentro.
 
 — BORA, BUNI! — chamou Kord.
 
@@ -414,11 +414,11 @@ Buni se despediu de Madame na saída do alojamento. Tavi tentou segui-lo até a 
 
 Madame acenou pra ele. Vivian abraçou-a antes de seguir com o careca.
 
-O carregamento da Viga ocupava quase toda a área junto à plataforma. Darel veio nos receber e começou a reclamar porque o pessoal de Silens tinha solicitado outra unidade de refrigeração. Havia uma caixa enorme bloqueando a abertura do compartimento de carga.
+O carregamento da Viga ocupava quase toda a área junto à plataforma. Floyd veio nos receber e começou a reclamar porque o pessoal de Silens tinha solicitado outra unidade de refrigeração. Havia uma caixa enorme bloqueando a abertura do compartimento de carga.
 
 — Preciso colocar isso aí junto das outras.
 
-Buni pegou uma das alças. Seel segurou a extremidade oposta e os dois levantaram a caixa. Darel apontou pro lugar onde deveria ficar. O grandalhão pediu que afastasse o recipiente que ocupava parte da passagem. O piloto foi empurrá-lo.
+Buni pegou uma das alças. Seel segurou a extremidade oposta e os dois levantaram a caixa. Floyd apontou pro lugar onde deveria ficar. O grandalhão pediu que afastasse o recipiente que ocupava parte da passagem. O piloto foi empurrá-lo.
 
 Uma pequena plataforma de carga começou a descer junto à nave vizinha. Um dos trabalhadores tentou retirar o cabo que prendia um recipiente ao veículo. O cabo ficou preso debaixo do apoio, e o sujeito se abaixou pra soltá-lo.
 
@@ -426,7 +426,7 @@ Uma pequena plataforma de carga começou a descer junto à nave vizinha. Um dos 
 
 O homem não ouviu. O barbudo correu até ele e puxou-o pelo ombro. O recipiente deslizou quando a plataforma atingiu o chão. O’reilly caiu sentado, e o sujeito que ele havia puxado bateu contra seu peito.
 
-Darel desligou o movimento da plataforma pelo controle que o trabalhador tinha largado.
+Floyd desligou o movimento da plataforma pelo controle que o trabalhador tinha largado.
 
 — Tá bem, irmão? — perguntei.
 
@@ -436,9 +436,9 @@ O barbudo ajudou o homem a levantar.
 
 O trabalhador abriu os dedos e examinou o próprio pulso. Agradeceu ao O’reilly e foi chamar o responsável pela carga.
 
-Darel nos apressou. Hardman e O’reilly entraram pela cabine com o piloto. O restante de nós levou as bolsas e os trajes pra região de serviço que ficava atrás dos recipientes. Havia correias presas à parede e espaço suficiente pra Buni sentar sem ocupar os assentos dos outros. Kord guardou o instrumento musical e prendeu a bolsa junto ao corpo. Vivian fez sinal pra que ele apertasse uma das correias. O careca obedeceu.
+Floyd nos apressou. Hardman e O’reilly entraram pela cabine com o piloto. O restante de nós levou as bolsas e os trajes pra região de serviço que ficava atrás dos recipientes. Havia correias presas à parede e espaço suficiente pra Buni sentar sem ocupar os assentos dos outros. Kord guardou o instrumento musical e prendeu a bolsa junto ao corpo. Vivian fez sinal pra que ele apertasse uma das correias. O careca obedeceu.
 
-A viagem levou algumas horas. Darel chamou Hardman quando nos aproximamos de Silens. Consegui acompanhar parte da imagem externa por um painel que o piloto havia deixado no compartimento. Vi uma região cinzenta, cheia de pequenas crateras. A sombra das elevações era tão escura que mal conseguia distinguir o lugar onde terminava a superfície.
+A viagem levou algumas horas. Floyd chamou Hardman quando nos aproximamos de Silens. Consegui acompanhar parte da imagem externa por um painel que o piloto havia deixado no compartimento. Vi uma região cinzenta, cheia de pequenas crateras. A sombra das elevações era tão escura que mal conseguia distinguir o lugar onde terminava a superfície.
 
 — Puta que pariu, que lugar bonito — disse Kord.
 
@@ -446,13 +446,13 @@ Genrir apontou pro painel.
 
 — Vê ali? Aquelas luzes perto dos hangares. Deve ter um acesso do outro lado da construção.
 
-Kord abriu o Cronógrafo e começou a registrar as transmissões que conseguia captar. Uma delas correspondia à identificação da Viga. Mostrou-a ao Seel, que confirmou o registro que Darel havia enviado antes de pousar.
+Kord abriu o Cronógrafo e começou a registrar as transmissões que conseguia captar. Uma delas correspondia à identificação da Viga. Mostrou-a ao Seel, que confirmou o registro que Floyd havia enviado antes de pousar.
 
 A comunicação do piloto chegou ao compartimento.
 
 — O pessoal pediu pra gente descer no segundo hangar. Tem um trabalhador esperando as caixas.
 
-Hardman respondeu pelo comunicador. A Viga mudou de direção e entrou numa abertura junto à base de uma das construções. A plataforma se aproximou devagar do casco. Darel desligou os propulsores quando os apoios tocaram o piso.
+Hardman respondeu pelo comunicador. A Viga mudou de direção e entrou numa abertura junto à base de uma das construções. A plataforma se aproximou devagar do casco. Floyd desligou os propulsores quando os apoios tocaram o piso.
 
 O indicador de pressão começou a subir. Esperamos até que a luz da escotilha ficasse verde. O piloto abriu a passagem, e ouvimos a voz de alguém reclamando do atraso.
 
@@ -464,7 +464,7 @@ O’reilly saiu com Hardman. Esperei junto à porta interna. Seel examinou a pro
 
 Genrir ergueu a mão. A luz da manga de Kord piscou. O careca segurou Buni pelo braço antes que o grandalhão abrisse a passagem. Havia outro trabalhador vindo buscar uma das caixas.
 
-O sujeito entrou na Viga, conferiu a identificação do recipiente e chamou Darel. Esperamos que saíssem juntos.
+O sujeito entrou na Viga, conferiu a identificação do recipiente e chamou Floyd. Esperamos que saíssem juntos.
 
 O’reilly voltou pouco depois.
 

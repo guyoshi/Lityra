@@ -122,7 +122,7 @@ Era o que restava de um homem.
 
 Ela ficou parada um instante. Tessel pediu que aproximássemos a luz da identificação junto à cadeira. O equipamento do projetista ainda emitia aquele sinal de dentro de um compartimento mais atrás. O corpo devia ter permanecido ali porque o cinto, a cadeira e o casco deformado impediam que fosse levado junto com o resto da comida. Não dava pra reconhecer o rosto.
 
-Lembrei do velho Vardek pedindo que procurássemos o amigo, não só a máquina.
+Lembrei do velho Mizar pedindo que procurássemos o amigo, não só a máquina.
 
 — Tessel, tá recebendo a imagem?
 
@@ -186,7 +186,7 @@ Esperava encontrar uma máquina enorme. Depois de toda aquela confusão, pelo me
 
 O engenheiro conectou o instrumento ao painel. Uma pequena imagem surgiu na tela. Parecia a estrutura de uma embarcação sem o revestimento externo. Tessel encontrou a identificação junto à imagem e abriu a relação dos registros. Havia informações de dezenas de naves, algumas bastante antigas. Hardman encontrou a Fera Sideral e abriu o arquivo.
 
-Reconheci a estrutura central que Vardek tinha mostrado no entreposto. Faltava uma porrada de compartimentos que lembrava ter visto quando estava preso lá dentro.
+Reconheci a estrutura central que Mizar tinha mostrado no entreposto. Faltava uma porrada de compartimentos que lembrava ter visto quando estava preso lá dentro.
 
 — Hardman, olha ali. Aquela parte que o Kord...
 
@@ -302,17 +302,17 @@ Tava vivo.
 
 Luna abriu um sorriso. Hardman verificou mais uma vez a pressão e esperou que o movimento da cápsula diminuísse antes de permitir que soltássemos os cintos.
 
-A Supernova de Antares apareceu sobre o oceano, seguida pela Prosépina, que Nixara conduzia. Nunca tinha achado duas naves tão bonitas na minha vida. Grall chamou pelo comunicador, berrando que não acreditava que aqueles quatro filhos da puta ainda estavam inteiros.
+A Supernova de Antares apareceu sobre o oceano, seguida pela Prosépina, que Hex conduzia. Nunca tinha achado duas naves tão bonitas na minha vida. Grall chamou pelo comunicador, berrando que não acreditava que aqueles quatro filhos da puta ainda estavam inteiros.
 
-Kurt aproximou a Supernova e lançou o equipamento de recolhimento. Ouvi Grall confirmar os encaixes e Nixara informar a posição da Prosépina. Luna nem precisou pedir que nenhum deles fizesse aquilo. A cápsula foi presa ao suporte, e Hardman esperou que o casco se estabilizasse antes de autorizar a abertura da passagem. Pelo visor, vi Grall acender a luz de inspeção. O sujeito apontou pra uma massa de resíduos presa ao suporte da cápsula e levou a mão ao nariz. Mesmo com toda aquela água atravessada na subida, ainda havia uma camada de muco em torno das articulações e dentro das proteções dos propulsores.
+Kurt aproximou a Supernova e lançou o equipamento de recolhimento. Ouvi Grall confirmar os encaixes e Hex informar a posição da Prosépina. Luna nem precisou pedir que nenhum deles fizesse aquilo. A cápsula foi presa ao suporte, e Hardman esperou que o casco se estabilizasse antes de autorizar a abertura da passagem. Pelo visor, vi Grall acender a luz de inspeção. O sujeito apontou pra uma massa de resíduos presa ao suporte da cápsula e levou a mão ao nariz. Mesmo com toda aquela água atravessada na subida, ainda havia uma camada de muco em torno das articulações e dentro das proteções dos propulsores.
 
-Nixara acoplou a Prosépina à Supernova assim que Kurt confirmou que o recolhimento estava concluído. Saí da cápsula com as pernas tremendo. Grall me agarrou pelo ombro, começou a rir e se afastou depressa.
+Hex acoplou a Prosépina à Supernova assim que Kurt confirmou que o recolhimento estava concluído. Saí da cápsula com as pernas tremendo. Grall me agarrou pelo ombro, começou a rir e se afastou depressa.
 
 — PORRA, BADROCK! Que cheiro é esse?
 
 — Tava com saudade de você também, desgraçado.
 
-Tessel veio atrás com os registros de fauna. Grall tirou um pedaço de matéria escura do lado da bota do feniciniano usando uma ferramenta e ficou examinando a porra no ar, até Nixara mandar que largasse aquilo no recipiente de resíduos. Luna foi abraçá-la, mas a mulher ergueu os braços e apontou pra própria roupa.
+Tessel veio atrás com os registros de fauna. Grall tirou um pedaço de matéria escura do lado da bota do feniciniano usando uma ferramenta e ficou examinando a porra no ar, até Hex mandar que largasse aquilo no recipiente de resíduos. Luna foi abraçá-la, mas a mulher ergueu os braços e apontou pra própria roupa.
 
 — Depois do banho, querida. Não encosta em mim.
 
@@ -320,7 +320,7 @@ Kurt nem se deu ao trabalho de perguntar de onde vinha o cheiro. Foi direto ao H
 
 — Nunca mais me faz uma merda dessas, Lias.
 
-Hardman tentou responder, mas o sujeito o abraçou antes que conseguisse. Deixei os dois ali. Nixara mandou que ninguém passasse do compartimento de carga antes de tirar pelo menos a parte mais suja da roupa. Lavei as mãos e o rosto na pia de serviço. Passei um pano no chapéu, mas o fedor continuou. O banho teria de esperar até que terminassem de recolher o equipamento. Queria uma bebida, uma cadeira que não tivesse cinto e uma volta inteira sem ouvir falar de pressão.
+Hardman tentou responder, mas o sujeito o abraçou antes que conseguisse. Deixei os dois ali. Hex mandou que ninguém passasse do compartimento de carga antes de tirar pelo menos a parte mais suja da roupa. Lavei as mãos e o rosto na pia de serviço. Passei um pano no chapéu, mas o fedor continuou. O banho teria de esperar até que terminassem de recolher o equipamento. Queria uma bebida, uma cadeira que não tivesse cinto e uma volta inteira sem ouvir falar de pressão.
 
 Luna veio comigo até a cabine. A Prosépina continuava acoplada à Supernova. Apontei pro painel.
 
@@ -332,7 +332,7 @@ Luna abriu um sorriso.
 
 — Só tô com saudade de pilotar uma porra que não tenha sido engolida.
 
-Eu tava pensando em como contar aos outros o que tínhamos encontrado quando Nixara se aproximou dos controles.
+Eu tava pensando em como contar aos outros o que tínhamos encontrado quando Hex se aproximou dos controles.
 
 — Kurt, tem duas assinaturas chegando.
 

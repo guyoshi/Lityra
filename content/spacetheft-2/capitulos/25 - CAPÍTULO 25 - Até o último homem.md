@@ -138,7 +138,7 @@ Não deu tempo. Ouvi o estalo de um chicote, seguido por um grito. Um dos trabal
 
 — Tão descendo!
 
-Genrir empurrou duas caixas pra junto da entrada. O’reilly começou a mandar o pessoal recuar pelas passagens que ainda controlávamos. Nosteratos apareceu acompanhado de uma porrada de homens armados. Tinham descido pelo elevador principal e atravessado uma das ligações com o corredor de serviço. Os trabalhadores que ainda vinham por ali começaram a voltar correndo.
+Genrir empurrou duas caixas pra junto da entrada. O’reilly começou a mandar o pessoal recuar pelas passagens que ainda controlávamos. Nosterato apareceu acompanhado de uma porrada de homens armados. Tinham descido pelo elevador principal e atravessado uma das ligações com o corredor de serviço. Os trabalhadores que ainda vinham por ali começaram a voltar correndo.
 
 — Bonita reunião, vermes! O capitão mandou buscar vocês!
 
@@ -152,13 +152,13 @@ Eu tava tentando manter os piratas longe da bancada quando ouvi Kord gritar.
 
 — VIVIAN!
 
-Olhei pro lado. A ruiva tinha acabado de empurrar um trabalhador ferido pra trás de uma das máquinas. Nosteratos surgiu por outra passagem. Reconheceu Vivian e agarrou a roupa dela, puxando-a pra longe da proteção.
+Olhei pro lado. A ruiva tinha acabado de empurrar um trabalhador ferido pra trás de uma das máquinas. Nosterato surgiu por outra passagem. Reconheceu Vivian e agarrou a roupa dela, puxando-a pra longe da proteção.
 
 — Já devia ter virado comida, vadia.
 
-Vivian acertou a ferramenta no pulso do desgraçado e conseguiu se livrar da mão que a segurava. Fez sinal pro trabalhador continuar rastejando. Antes que pudesse alcançar a proteção, Nosteratos bateu na ferramenta e a espada curva atingiu o lado do corpo dela. A ruiva caiu junto à parede.
+Vivian acertou a ferramenta no pulso do desgraçado e conseguiu se livrar da mão que a segurava. Fez sinal pro trabalhador continuar rastejando. Antes que pudesse alcançar a proteção, Nosterato bateu na ferramenta e a espada curva atingiu o lado do corpo dela. A ruiva caiu junto à parede.
 
-Kord passou por mim berrando. Atirei contra o pirata que tentou interceptá-lo. O careca chegou perto do Nosteratos, acertou-o no rosto e recebeu uma pancada no estômago. Tentei ir atrás dele, mas outro homem apareceu entre nós.
+Kord passou por mim berrando. Atirei contra o pirata que tentou interceptá-lo. O careca chegou perto do Nosterato, acertou-o no rosto e recebeu uma pancada no estômago. Tentei ir atrás dele, mas outro homem apareceu entre nós.
 
 Genrir veio pela lateral, segurou o sujeito e os dois bateram contra a bancada. O’reilly gritou pra que tirássemos a Vivian dali.
 
@@ -168,7 +168,7 @@ A ruiva tava com a mão pressionada contra o lado do corpo. O sangue continuava 
 
 O grandalhão segurou a compressa que Hardman lhe entregou. A ruiva tava tão pálida que mal conseguia distinguir as sardas.
 
-Kord ainda lutava com Nosteratos. O desgraçado do pirata havia conseguido chegar à passagem do elevador. Genrir agarrou Kord antes que o careca fosse atrás dele.
+Kord ainda lutava com Nosterato. O desgraçado do pirata havia conseguido chegar à passagem do elevador. Genrir agarrou Kord antes que o careca fosse atrás dele.
 
 — ME SOLTA, PORRA!
 
@@ -176,7 +176,7 @@ Kord ainda lutava com Nosteratos. O desgraçado do pirata havia conseguido chega
 
 O careca virou a cabeça. Foi até Vivian. Hardman pediu que o ajudasse a carregá-la pra um lugar onde não houvesse tanto calor.
 
-Nosteratos voltou a aparecer do outro lado da passagem. Dessa vez, trazia mais homens.
+Nosterato voltou a aparecer do outro lado da passagem. Dessa vez, trazia mais homens.
 
 O’reilly mandou que recuássemos.
 

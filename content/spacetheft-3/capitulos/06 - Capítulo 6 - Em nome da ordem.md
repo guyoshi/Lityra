@@ -110,21 +110,21 @@ Vivian apontou pra mim e continuou movendo as mãos. O careca começou a rir.
 
 — Nada que tu precise saber.
 
-Os três homens que tinham se oferecido pra acompanhar a abordagem nos esperavam perto da escotilha. Um deles se chamava Rovan. Tinha trabalhado nos canhões da Fera antes de Tzough morrer. O outro era Sarek, que costumava ajudar a movimentar as cargas nas docas. O terceiro, Rilen, era o mais jovem dos três e trazia uma espada que havia encontrado entre os pertences dos antigos oficiais. Tinha passado parte da volta tentando descobrir como prendê-la sem bater com a bainha nas pernas.
+Os três homens que tinham se oferecido pra acompanhar a abordagem nos esperavam perto da escotilha. Um deles se chamava Flint. Tinha trabalhado nos canhões da Fera antes de Tzough morrer. O outro era Crux, que costumava ajudar a movimentar as cargas nas docas. O terceiro, Skip, era o mais jovem dos três e trazia uma espada que havia encontrado entre os pertences dos antigos oficiais. Tinha passado parte da volta tentando descobrir como prendê-la sem bater com a bainha nas pernas.
 
-— Capitão, a gente vai entrar armado? — perguntou Rovan.
+— Capitão, a gente vai entrar armado? — perguntou Flint.
 
 — Vamos levar as armas, mas ninguém começa a atirar sem motivo. Vim buscar gente pra nossa tripulação, não pra matar os Dales.
 
-Sarek conferiu o fecho do cinturão.
+Crux conferiu o fecho do cinturão.
 
 — Se alguém quiser sair de lá, capitão, tem espaço na Costurada?
 
 — A gente arranja, cara.
 
-— Só não me pede pra trabalhar no depósito deles — disse Rovan. — Já carreguei caixa suficiente na vida.
+— Só não me pede pra trabalhar no depósito deles — disse Flint. — Já carreguei caixa suficiente na vida.
 
-O’reilly pediu que os três mantivessem as pistolas nos cinturões. Seel verificou as correias do compartimento de carga. Tínhamos retirado os volumes da Arca durante os reparos e havia espaço pra acomodar os homens. O androide sentou-se junto a Rilen, que tentou puxar conversa com ele a respeito dos Dales.
+O’reilly pediu que os três mantivessem as pistolas nos cinturões. Seel verificou as correias do compartimento de carga. Tínhamos retirado os volumes da Arca durante os reparos e havia espaço pra acomodar os homens. O androide sentou-se junto a Skip, que tentou puxar conversa com ele a respeito dos Dales.
 
 — Tu já lutou com todos os caras de lá?
 
@@ -234,7 +234,7 @@ Um homem se levantou.
 
 — Badrock!
 
-Era o Ildren. Tinha participado comigo de uma missão nas rotas de Deion, muito antes de eu conseguir a Prosépina. O sujeito veio até a porta, com um recipiente de bebida na mão. Estendeu a outra.
+Era o Io. Tinha participado comigo de uma missão nas rotas de Deion, muito antes de eu conseguir a Prosépina. O sujeito veio até a porta, com um recipiente de bebida na mão. Estendeu a outra.
 
 — Disseram que tu tinha morrido naquela merda.
 
@@ -252,9 +252,9 @@ Era Samara. Tinha me tirado até o chapéu quando o Jelles mandou prender o Eric
 
 — Ainda não recebi ordem pra isso.
 
-Ela sorriu. Outros se aproximaram, alguns dos quais eu não via desde antes da batalha contra Jelles. Ildren perguntou se Genrir continuava vivo. Disse que tava na Fera. Quis saber do Kord, e o careca se apresentou antes que eu pudesse responder.
+Ela sorriu. Outros se aproximaram, alguns dos quais eu não via desde antes da batalha contra Jelles. Io perguntou se Genrir continuava vivo. Disse que tava na Fera. Quis saber do Kord, e o careca se apresentou antes que eu pudesse responder.
 
-— Disseram que fizeram um baita estrago naquele olho dele — comentou Ildren.
+— Disseram que fizeram um baita estrago naquele olho dele — comentou Io.
 
 — Eu sei. Fui eu que fiz.
 
@@ -262,21 +262,21 @@ O homem soltou uma risada. Vek pediu que continuássemos até o salão de consel
 
 — Espera um pouquinho, Vek.
 
-Entrei no salão. Havia pelo menos umas quarenta pessoas ali. Reconheci uns dez Dales. Outros eram bem mais novos, e alguns usavam as roupas dos trabalhadores que haviam participado dos reparos da nave. Ildren abriu espaço junto à mesa.
+Entrei no salão. Havia pelo menos umas quarenta pessoas ali. Reconheci uns dez Dales. Outros eram bem mais novos, e alguns usavam as roupas dos trabalhadores que haviam participado dos reparos da nave. Io abriu espaço junto à mesa.
 
 — Arranja uma bebida pro capitão aí!
 
 — Depois a gente bebe, meu caro.
 
-Subi no banco. Rilen ficou junto à porta, olhando o pessoal que começava a se reunir. O’reilly se aproximou da mesa. Hardman continuava perto do Vek.
+Subi no banco. Skip ficou junto à porta, olhando o pessoal que começava a se reunir. O’reilly se aproximou da mesa. Hardman continuava perto do Vek.
 
 — Meus amigos, vim aqui porque tenho uma nave. Uma puta nave, aliás. Alguns de vocês já devem ter ouvido falar da Fera Sideral.
 
-Ildren assobiou. Um dos homens que tava perto da parede perguntou se eu tinha matado Tzough.
+Io assobiou. Um dos homens que tava perto da parede perguntou se eu tinha matado Tzough.
 
 — Matei, cara. E agora tenho uma tripulação de gente que escolheu ficar comigo. Preciso de pilotos, de gente que conheça as máquinas, de gente que saiba lutar. Principalmente de Dales que tão cansados de receber ordem daquela porra de conselho.
 
-Ildren deixou a bebida sobre a mesa. A mulher que havia me reconhecido se afastou um pouco, dando lugar a um homem mais velho.
+Io deixou a bebida sobre a mesa. A mulher que havia me reconhecido se afastou um pouco, dando lugar a um homem mais velho.
 
 — Não vim aqui pra mandar nenhum de vocês fazer merda por mim. Quando quiserem sair da Fera, podem sair. Quando a gente pegar uma carga, todo mundo vai receber a parte que tiver acertado com o O’reilly. E não vão precisar pedir autorização de um filho da puta do conselho pra viver em outro lugar.
 
@@ -284,7 +284,7 @@ Uma moça perto da entrada perguntou se era verdade que eu pretendia voltar pra 
 
 — O Sr. Peron me falou uma porrada de vezes de como era viver nessa nave quando os Dales podiam escolher a própria vida. Porra, alguns dos mais velhos aqui chegaram a conhecer aquela Lebargan. A gente pode recuperar essa merda! Quero que venham comigo. Vamos tirar a Nastácia do comando e fazer isso direito.
 
-Esperei que Ildren dissesse alguma coisa. O homem esfregou a mão na lateral do recipiente.
+Esperei que Io dissesse alguma coisa. O homem esfregou a mão na lateral do recipiente.
 
 — Jasmey, tem gente aqui que perdeu a família quando tu atacou Belzetar.
 
@@ -302,11 +302,11 @@ Abri a boca. Não sabia o nome da irmã dela. Talvez a conhecesse. Tentei me lem
 
 Ninguém falou durante um tempo. Vek permaneceu perto da entrada. Um dos guardas olhava pra ele, aguardando alguma instrução.
 
-Ildren pegou a bebida.
+Io pegou a bebida.
 
 — A capitã arranjou trabalho pra minha companheira depois que a gente perdeu o alojamento. Tem comida pros nossos filhos. Tu acha que vou tirar os dois daqui e botar naquela nave do Tzough?
 
-— O Tzough tá morto, Ildren.
+— O Tzough tá morto, Io.
 
 — E tu tá vivo. Beleza. Minha vida tá aqui, Badrock.
 
@@ -316,17 +316,17 @@ Um dos homens junto à parede empurrou o banco pra trás.
 
 A mulher olhou pra ele.
 
-— Cala a boca, Teren.
+— Cala a boca, Finch.
 
 — Por quê? O cara disse que não vai obrigar ninguém.
 
-Um guarda deu um passo na direção da mesa. Teren pegou o próprio recipiente e se afastou da parede. Era um sujeito magro, com uma cicatriz perto da orelha. Eu lembrava dele dos exercícios, embora não tivéssemos feito nenhuma missão juntos.
+Um guarda deu um passo na direção da mesa. Finch pegou o próprio recipiente e se afastou da parede. Era um sujeito magro, com uma cicatriz perto da orelha. Eu lembrava dele dos exercícios, embora não tivéssemos feito nenhuma missão juntos.
 
-— Tu tem família aqui, Teren? — perguntei.
+— Tu tem família aqui, Finch? — perguntei.
 
 — Tinha um irmão.
 
-O guarda mandou que se sentasse. Teren continuou de pé.
+O guarda mandou que se sentasse. Finch continuou de pé.
 
 — Posso conversar com ele, porra!
 
@@ -334,9 +334,9 @@ Mais dois Dales começaram a discutir com o guarda. O’reilly aproximou-se de m
 
 — Irmão, acho melhor sairmos daqui.
 
-Desci do banco. Ildren não olhou pra mim quando passei por ele. A mulher tinha voltado pro lugar onde estava quando entrei no salão.
+Desci do banco. Io não olhou pra mim quando passei por ele. A mulher tinha voltado pro lugar onde estava quando entrei no salão.
 
-Klest apareceu à entrada e apontou para Teren.
+Klest apareceu à entrada e apontou para Finch.
 
 — Leva esse aí pro posto.
 
@@ -362,7 +362,7 @@ O’reilly segurou meu braço esquerdo.
 
 — Nós combinamos uma coisa, irmão.
 
-Olhei de novo pro salão. Teren ainda discutia com um dos guardas. Eu tinha acabado de encontrar a Lebargan depois de tanto tempo procurando aquela merda. Precisava falar com a Nastácia. Precisava saber onde tava a Amanda.
+Olhei de novo pro salão. Finch ainda discutia com um dos guardas. Eu tinha acabado de encontrar a Lebargan depois de tanto tempo procurando aquela merda. Precisava falar com a Nastácia. Precisava saber onde tava a Amanda.
 
 — Só vou conversar com ela.
 
@@ -494,35 +494,35 @@ O androide não se moveu.
 
 — Não recebo mais instruções suas.
 
-O Major inclinou a cabeça. Vi o movimento do braço dele antes que entendesse o que pretendia fazer. Seel empurrou Rilen pra longe e recebeu o golpe no antebraço. A pancada deslocou os dois contra a mesa.
+O Major inclinou a cabeça. Vi o movimento do braço dele antes que entendesse o que pretendia fazer. Seel empurrou Skip pra longe e recebeu o golpe no antebraço. A pancada deslocou os dois contra a mesa.
 
 — AGORA! — gritou Hardman.
 
-Rovan tentou alcançar o guarda mais próximo. O’reilly puxou Kord na direção da porta. Eu agarrei a cadeira com a mão de metal e joguei-a contra Dock, que conseguiu desviar. Vek afastou-se da trajetória quando Seel empurrou o Major contra uma das estruturas do salão.
+Flint tentou alcançar o guarda mais próximo. O’reilly puxou Kord na direção da porta. Eu agarrei a cadeira com a mão de metal e joguei-a contra Dock, que conseguiu desviar. Vek afastou-se da trajetória quando Seel empurrou o Major contra uma das estruturas do salão.
 
-Sarek tomou a arma que um dos guardas havia deixado cair. Disparou na direção do Magistrate. A armadura do desgraçado recebeu o disparo, e ele avançou antes que Sarek pudesse atirar novamente. A lança atingiu o homem no peito. Tentei alcançá-lo, mas o Magistrate retirou a arma e se colocou entre nós.
+Crux tomou a arma que um dos guardas havia deixado cair. Disparou na direção do Magistrate. A armadura do desgraçado recebeu o disparo, e ele avançou antes que Crux pudesse atirar novamente. A lança atingiu o homem no peito. Tentei alcançá-lo, mas o Magistrate retirou a arma e se colocou entre nós.
 
 — SAREK!
 
-Rovan agarrou meu braço.
+Flint agarrou meu braço.
 
 — CAPITÃO!
 
-O Major tinha se livrado do Seel. Acertou Rovan de lado com o braço protegido. O homem bateu com a cabeça contra a parede e caiu. Seel tentou puxá-lo, mas o Major voltou a avançar. Rovan não reagiu. O androide segurou o braço dele com as duas mãos e o manteve longe do corpo de Rovan.
+O Major tinha se livrado do Seel. Acertou Flint de lado com o braço protegido. O homem bateu com a cabeça contra a parede e caiu. Seel tentou puxá-lo, mas o Major voltou a avançar. Flint não reagiu. O androide segurou o braço dele com as duas mãos e o manteve longe do corpo de Flint.
 
-Rilen conseguiu abrir espaço perto da porta. Kord puxou o rapaz pra passagem. Hardman me chamou. O Magistrate tinha se deslocado em minha direção, e precisei recuar pra não ser atingido pela lança.
+Skip conseguiu abrir espaço perto da porta. Kord puxou o rapaz pra passagem. Hardman me chamou. O Magistrate tinha se deslocado em minha direção, e precisei recuar pra não ser atingido pela lança.
 
 Seel soltou o Major e empurrou uma das cadeiras contra ele. Passou por mim.
 
 — Jasmey, saia.
 
-Olhei pro Rovan. O sujeito tava imóvel. Sarek permanecia junto à mesa, com a arma ao lado da mão. Não tive tempo de chegar perto de nenhum dos dois.
+Olhei pro Flint. O sujeito tava imóvel. Crux permanecia junto à mesa, com a arma ao lado da mão. Não tive tempo de chegar perto de nenhum dos dois.
 
 Nastácia continuava ao fundo do salão.
 
 Corremos.
 
-O’reilly alcançou o posto onde haviam recolhido nossas armas e apanhou a própria pistola. Dock vinha atrás de nós com dois guardas. Kord puxou o suporte das pistolas e jogou uma na minha direção. Peguei-a com a mão esquerda. Hardman conseguiu recuperar a sua. Rilen apanhou uma das armas do chão, embora tremesse tanto que mal conseguia segurá-la.
+O’reilly alcançou o posto onde haviam recolhido nossas armas e apanhou a própria pistola. Dock vinha atrás de nós com dois guardas. Kord puxou o suporte das pistolas e jogou uma na minha direção. Peguei-a com a mão esquerda. Hardman conseguiu recuperar a sua. Skip apanhou uma das armas do chão, embora tremesse tanto que mal conseguia segurá-la.
 
 — PRA DOCA! — gritei.
 
@@ -532,7 +532,7 @@ Vek apareceu do outro lado do corredor. Tinha a espada na mão.
 
 — SAI DA FRENTE, VEK!
 
-O sujeito ergueu a arma. Hardman disparou contra a parede perto dele. Vek recuou. Passei pela abertura com O’reilly, e Seel ficou atrás de nós até que Kord e Rilen atravessassem. Dock continuava gritando pelo comunicador.
+O sujeito ergueu a arma. Hardman disparou contra a parede perto dele. Vek recuou. Passei pela abertura com O’reilly, e Seel ficou atrás de nós até que Kord e Skip atravessassem. Dock continuava gritando pelo comunicador.
 
 Conhecia aquelas passagens. Virei em direção à escada que dava acesso aos alojamentos, porque a rota por onde tínhamos vindo já tava sendo ocupada pelos guardas. Havia Dales saindo das salas, alguns com armas, outros tentando retirar as crianças do caminho. Uma moça puxou um moleque pra dentro de uma cabine quando me viu.
 
@@ -542,7 +542,7 @@ O’reilly tentou chamar a Fera pelo comunicador. O canal que Vivian conservava 
 
 A resposta chegou cheia de ruído. O caolho perguntou se precisávamos que aproximasse a Fera. Gritei que não.
 
-Chegamos à passagem que dava acesso à doca. Havia dois guardas perto da escada. Seel avançou e desviou a primeira arma. O’reilly disparou contra o piso junto ao outro, que se afastou atrás de uma coluna. Rilen quase caiu ao descer. Hardman segurou-lhe a roupa e o empurrou na direção da porta.
+Chegamos à passagem que dava acesso à doca. Havia dois guardas perto da escada. Seel avançou e desviou a primeira arma. O’reilly disparou contra o piso junto ao outro, que se afastou atrás de uma coluna. Skip quase caiu ao descer. Hardman segurou-lhe a roupa e o empurrou na direção da porta.
 
 Ouvi alguém chamar meu nome.
 
@@ -606,7 +606,7 @@ Tentei me soltar.
 
 A mulher permanecia junto à passagem. Não veio atrás de nós. Vek apareceu perto dela, com outros guardas. Ouvi o Major berrar alguma coisa mais acima.
 
-Kord abriu a escotilha da Costurada. Hardman ajudou Rilen a subir e voltou pra me pegar. O’reilly colocou-me no assento junto à parede. Seel entrou por último e fechou a passagem.
+Kord abriu a escotilha da Costurada. Hardman ajudou Skip a subir e voltou pra me pegar. O’reilly colocou-me no assento junto à parede. Seel entrou por último e fechou a passagem.
 
 — Deixa eu pilotar — falei.
 
@@ -616,7 +616,7 @@ Hardman empurrou minha mão pra longe do painel.
 
 O sujeito assumiu os controles. Seel abriu a imagem externa. A plataforma começou a se recolher, embora a Costurada ainda estivesse apoiada nela. Hardman acionou os propulsores e levantou a nave antes que a estrutura saísse debaixo de nós.
 
-Um disparo atingiu a proteção lateral. O apoio esquerdo bateu contra a borda da plataforma. Kord segurou Rilen quando o rapaz foi jogado contra o assento. O engenheiro conseguiu virar a Costurada na direção da abertura. Seel indicou a passagem entre duas embarcações que estavam sendo movimentadas na doca.
+Um disparo atingiu a proteção lateral. O apoio esquerdo bateu contra a borda da plataforma. Kord segurou Skip quando o rapaz foi jogado contra o assento. O engenheiro conseguiu virar a Costurada na direção da abertura. Seel indicou a passagem entre duas embarcações que estavam sendo movimentadas na doca.
 
 — O acesso está fechando.
 
@@ -626,11 +626,11 @@ O’reilly pressionava uma compressa contra o meu lado. Tentei afastar a mão de
 
 — Fica quieto, irmão.
 
-A comunicação voltou quando atravessamos a barreira. Genrir berrava pelo canal. Hardman pediu ao Barek que preparasse a plataforma de manutenção e mantivesse a nave em trajetória de afastamento. Não tínhamos condições de enfrentar os canhões da Lebargan.
+A comunicação voltou quando atravessamos a barreira. Genrir berrava pelo canal. Hardman pediu ao Rigel que preparasse a plataforma de manutenção e mantivesse a nave em trajetória de afastamento. Não tínhamos condições de enfrentar os canhões da Lebargan.
 
 — Quantos tão aí? — perguntou Genrir.
 
-O careca olhou pros assentos. Rilen tava com as mãos apoiadas na cabeça.
+O careca olhou pros assentos. Skip tava com as mãos apoiadas na cabeça.
 
 — Seis — respondeu Kord.
 

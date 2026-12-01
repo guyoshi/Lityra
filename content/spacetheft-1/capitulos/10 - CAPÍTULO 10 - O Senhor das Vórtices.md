@@ -6,9 +6,9 @@
 
 — É por isso que chamam esse desgraçado de Senhor dos Vórtices? Todo mundo aqui tem medo dele?
 
-— Tá vendo o Ederos ali? — Ela apontou com a cabeça pra outra cela. — Podia sair dali se quisesse. Tem gente que prefere ficar atrás das grades a andar por esta nave. O pessoal tem mais medo do Tzough do que de morrer.
+— Tá vendo o Eldon ali? — Ela apontou com a cabeça pra outra cela. — Podia sair dali se quisesse. Tem gente que prefere ficar atrás das grades a andar por esta nave. O pessoal tem mais medo do Tzough do que de morrer.
 
-Olhei pro Ederos. O sujeito fez questão de virar a cara.
+Olhei pro Eldon. O sujeito fez questão de virar a cara.
 
 — E você tem medo dele?
 
@@ -48,7 +48,7 @@ Ela tirou uma pulseira escura do pulso e me entregou.
 
 — O Hardman tem um. É melhor achar ele logo. Vai dar um jeito de deixar o hall vazio na hora certa.
 
-Ela sorriu e saiu pelo corredor. Ouvi umas batidas atrás de mim. Ederos tava segurando as grades.
+Ela sorriu e saiu pelo corredor. Ouvi umas batidas atrás de mim. Eldon tava segurando as grades.
 
 — Não escuta essa mulher. É uma pirata traiçoeira.
 

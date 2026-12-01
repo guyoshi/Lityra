@@ -174,7 +174,7 @@ Hardman olhou pra oficina. A maior parte do que vinha utilizando pra construir o
 
 — Precisamos primeiro verificar a nave — disse Hardman. — Há uma unidade de energia que eles conseguiram desconectar antes de nos prender. Espero que não tenham levado o restante.
 
-O’reilly chamou pelo comunicador. Tinha encontrado Barek perto do comando, ajudando dois trabalhadores a retirar um sujeito ferido de uma das passagens. A nave que os amotinados haviam tentado tomar tava atravessada na doca. Lessa conseguiu recolher parcialmente a plataforma antes que partissem com ela, mas havia danificado um dos apoios da embarcação.
+O’reilly chamou pelo comunicador. Tinha encontrado Rigel perto do comando, ajudando dois trabalhadores a retirar um sujeito ferido de uma das passagens. A nave que os amotinados haviam tentado tomar tava atravessada na doca. Vega conseguiu recolher parcialmente a plataforma antes que partissem com ela, mas havia danificado um dos apoios da embarcação.
 
 — Quantas levaram, irmão?
 
@@ -198,7 +198,7 @@ O sujeito fechou a tampa e o apertou contra o peito.
 
 Ajudei-o a levantar a bandeja que havia caído. Genrir procurou um balde na passagem, mas voltou com uma tigela grande da cozinha. Buni agradeceu e pediu que a deixasse junto à torneira.
 
-— A Nera ainda tá lá em cima? — perguntei ao Zekko.
+— A Dotty ainda tá lá em cima? — perguntei ao Zekko.
 
 — Tava quando saí das máquinas. Ela fechou a passagem pro recinto quando ouviu o barulho.
 
@@ -210,7 +210,7 @@ Kord ergueu a cabeça.
 
 O desgraçado começou a rir. Deixamos Buni e Genrir na estufa enquanto eu e Hardman subíamos pro comando. Zekko ficou de verificar o circuito da iluminação e tentar encontrar os trabalhadores que ainda estavam nos setores inferiores.
 
-Barek e Lessa tinham conseguido manter a propulsão e os emissores principais em funcionamento. O problema era que não havia gente suficiente pra verificar todos os postos. Os sujeitos que haviam fugido levaram três subnaves em condições de viagem e tentaram levar a quarta. Desmontaram duas unidades auxiliares de energia, esvaziaram boa parte dos recipientes de combustível do setor inferior e roubaram ferramentas, armas e alimentos. Algumas das mercadorias ainda estavam sendo identificadas pelo O’reilly.
+Rigel e Vega tinham conseguido manter a propulsão e os emissores principais em funcionamento. O problema era que não havia gente suficiente pra verificar todos os postos. Os sujeitos que haviam fugido levaram três subnaves em condições de viagem e tentaram levar a quarta. Desmontaram duas unidades auxiliares de energia, esvaziaram boa parte dos recipientes de combustível do setor inferior e roubaram ferramentas, armas e alimentos. Algumas das mercadorias ainda estavam sendo identificadas pelo O’reilly.
 
 O barbudo chegou acompanhado da Vivian. A ruiva tinha ajudado a levar dois trabalhadores pra instalação médica e entregou ao Hardman a relação que o pessoal havia preparado. Ninguém tinha morrido, pelo que sabíamos até aquele momento. Havia três feridos, incluindo Zekko. Os outros dois precisavam descansar.
 
@@ -274,13 +274,13 @@ O sujeito parou.
 
 Hardman tirou os óculos e apertou a parte de cima do nariz. Pedi que fosse comigo encontrar o Seel.
 
-Passamos algumas horas verificando os equipamentos que tinham sobrado. O piloto conseguiu retirar a embarcação atravessada na doca com ajuda de Seel e de dois trabalhadores. Um dos apoios tinha se partido, mas o casco permanecia inteiro. Zekko conseguiu recuperar o circuito de comunicação do setor inferior e isolou as conexões que os sujeitos haviam danificado durante a fuga. O’reilly enviou o relatório da Arca com a identificação dos dois volumes e a mensagem de Evar. Ainda teríamos de aguardar a resposta dos contratantes pelo relé. O barbudo aproveitou o envio pra pedir à Mera, em Velas, uma relação de fornecedores de peças usadas. Se passássemos pela região de Nacar, também queria consultar a Suri. Não tínhamos dinheiro pra comprar tudo novo.
+Passamos algumas horas verificando os equipamentos que tinham sobrado. O piloto conseguiu retirar a embarcação atravessada na doca com ajuda de Seel e de dois trabalhadores. Um dos apoios tinha se partido, mas o casco permanecia inteiro. Zekko conseguiu recuperar o circuito de comunicação do setor inferior e isolou as conexões que os sujeitos haviam danificado durante a fuga. O’reilly enviou o relatório da Arca com a identificação dos dois volumes e a mensagem de Ruby. Ainda teríamos de aguardar a resposta dos contratantes pelo relé. O barbudo aproveitou o envio pra pedir à Mera, em Velas, uma relação de fornecedores de peças usadas. Se passássemos pela região de Nacar, também queria consultar a Suri. Não tínhamos dinheiro pra comprar tudo novo.
 
 Encontrei Hardman na oficina perto do fim da volta. Seel tava com o equipamento portátil conectado ao painel. O engenheiro havia colocado a imagem que encontramos na Arca ao lado de uma série de registros de navegação do androide.
 
 — Veja isto, Jasmey.
 
-Reconheci a subnave de casco comprido. Hardman ampliou a identificação que Evar tinha conseguido registrar. Seel destacou a parte que correspondia ao código utilizado pelas embarcações auxiliares da Lebargan.
+Reconheci a subnave de casco comprido. Hardman ampliou a identificação que Ruby tinha conseguido registrar. Seel destacou a parte que correspondia ao código utilizado pelas embarcações auxiliares da Lebargan.
 
 — Essa sequência era atribuída às unidades que realizavam comunicações intermediárias — explicou o androide. — Eu utilizava registros semelhantes para receber instruções durante algumas missões.
 
@@ -344,7 +344,7 @@ Kord se encostou na bancada.
 
 — E quantos sabem que tu tá vivo?
 
-Olhei pro careca. A última vez que estivera na Lebargan, os desgraçados tinham visto a merda que acontecera em Saezi. Não sabia o que Nastácia havia contado depois daquilo. Vek tava com ela, Eric morto, Amanda tinha sido levada de volta pelo Seel. Tinha passado tanto tempo imaginando o momento em que pisaria naquela nave outra vez que não gostava muito de pensar no que encontraria quando chegasse.
+Olhei pro careca. A última vez que estivera na Lebargan, os desgraçados tinham visto a merda que acontecera em Zia. Não sabia o que Nastácia havia contado depois daquilo. Vek tava com ela, Eric morto, Amanda tinha sido levada de volta pelo Seel. Tinha passado tanto tempo imaginando o momento em que pisaria naquela nave outra vez que não gostava muito de pensar no que encontraria quando chegasse.
 
 — Vou ter que conversar com eles.
 
@@ -384,7 +384,7 @@ Zekko soltou uma risada. O homem tava com uma proteção sobre o corte na testa.
 
 — Pois fica, Zekko. Se o Hardman vier comigo, vou precisar de ti aqui.
 
-O sujeito concordou. Barek e Lessa também preferiram permanecer na Fera. Três dos homens que tinham trabalhado nas torres disseram que estariam dispostos a acompanhar uma abordagem. Um deles perguntou se os Dales possuíam armas melhores que as nossas.
+O sujeito concordou. Rigel e Vega também preferiram permanecer na Fera. Três dos homens que tinham trabalhado nas torres disseram que estariam dispostos a acompanhar uma abordagem. Um deles perguntou se os Dales possuíam armas melhores que as nossas.
 
 — Possuem — respondeu Seel.
 

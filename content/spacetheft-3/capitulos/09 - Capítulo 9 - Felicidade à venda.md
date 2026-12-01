@@ -270,13 +270,13 @@ Pedi a Genrir que nos arranjasse mais bebida. O’reilly proibiu o sujeito de pe
 
 — Tinha.
 
-O engenheiro ficou pensativo. Não quis interromper outra vez. Midas terminou a história, e Kord voltou trazendo a mulher com quem havia tocado. Ela se chamava Nemi e trabalhava em vários salões daquela região.
+O engenheiro ficou pensativo. Não quis interromper outra vez. Midas terminou a história, e Kord voltou trazendo a mulher com quem havia tocado. Ela se chamava Vinyl e trabalhava em vários salões daquela região.
 
 — O Badrock tá procurando uma coisa — disse Kord. — Fala pra ela aí, cara.
 
 — Já ouviu falar da Estrela Silver?
 
-Nemi olhou pro homem que havia nos recebido.
+Vinyl olhou pro homem que havia nos recebido.
 
 — Não. É uma cantora?
 
@@ -284,13 +284,13 @@ Nemi olhou pro homem que havia nos recebido.
 
 — Tem muita gente que vem tocar aqui e usa nome diferente. Posso perguntar ao pessoal.
 
-O’reilly explicou que estávamos procurando um equipamento ou alguma informação a respeito de um projeto. Nemi disse que tinha um amigo que trabalhava numa casa de experiências e poderia lhe perguntar. O homem dos dentes luminosos pediu que não incomodássemos os clientes com perguntas sobre produtos que não estavam no catálogo.
+O’reilly explicou que estávamos procurando um equipamento ou alguma informação a respeito de um projeto. Vinyl disse que tinha um amigo que trabalhava numa casa de experiências e poderia lhe perguntar. O homem dos dentes luminosos pediu que não incomodássemos os clientes com perguntas sobre produtos que não estavam no catálogo.
 
 — E se for alguma coisa que não tá no catálogo? — perguntei.
 
 — Aí eu recomendaria procurar a administração do Império.
 
-Kord fez um gesto pra que eu não insistisse. Pediu a Nemi que nos avisasse caso descobrisse alguma coisa. Ela aceitou e voltou pro palco.
+Kord fez um gesto pra que eu não insistisse. Pediu a Vinyl que nos avisasse caso descobrisse alguma coisa. Ela aceitou e voltou pro palco.
 
 A mulher que veio cantar depois dela tinha um vestido escuro, atravessado por umas linhas luminosas que se acendiam devagar. Carregava um pequeno instrumento de cordas junto ao peito. Os músicos começaram a tocar antes que ela chegasse ao centro. Havia uma parte da melodia que se repetia, com pequenas mudanças toda vez que ela voltava a cantar. Kord parou de conversar com Genrir e ficou ouvindo.
 
@@ -312,11 +312,11 @@ Ela deixou o instrumento que segurava cair sobre o palco. O músico tentou alcan
 
 A mulher levou a mão à boca. Tinha começado a chorar.
 
-— Galáxia! — chamou Nemi do palco.
+— Galáxia! — chamou Vinyl do palco.
 
 Ela não respondeu. Seel levantou-se, aparentemente sem entender por que a mulher se aproximava tanto. Galáxia estendeu uma das mãos. Antes que tocasse nele, virou a cabeça e correu pela passagem que levava aos bastidores.
 
-Os músicos pararam. Houve algumas reclamações no salão. Nemi subiu ao palco e pediu desculpas aos clientes.
+Os músicos pararam. Houve algumas reclamações no salão. Vinyl subiu ao palco e pediu desculpas aos clientes.
 
 Seel sentou-se novamente.
 
@@ -398,7 +398,7 @@ Seel permaneceu diante dela.
 
 A mulher procurou alguma coisa no bolso do casaco. Tirou um pequeno painel e abriu uma imagem. Tinha dois sujeitos sentados perto de uma janela. Reconheci Galáxia pelo sorriso. O outro era Seel.
 
-— Olha. Foi quando a Tala arranjou aquela coisa pra gente tirar fotografia. Lembra dela? E do Uriah?
+— Olha. Foi quando a Stellar arranjou aquela coisa pra gente tirar fotografia. Lembra dela? E do Ulysses?
 
 Seel examinou a imagem.
 
@@ -468,7 +468,7 @@ Hardman disse que poderia examinar a estrutura disponível, mas não sabia se te
 
 Seel concordou.
 
-O’reilly apareceu com o comunicador. Nemi havia enviado uma resposta ao Kord, que a encaminhara pro barbudo antes de entrar no quarto do Buni. O amigo da mulher não encontrara nenhuma referência pública à Estrela Silver. Dissera que alguns projetos do Império não apareciam nos catálogos disponíveis aos comerciantes.
+O’reilly apareceu com o comunicador. Vinyl havia enviado uma resposta ao Kord, que a encaminhara pro barbudo antes de entrar no quarto do Buni. O amigo da mulher não encontrara nenhuma referência pública à Estrela Silver. Dissera que alguns projetos do Império não apareciam nos catálogos disponíveis aos comerciantes.
 
 — E sugeriu que a gente solicite uma audiência no palácio — explicou O’reilly. — Tem um setor que recebe representantes de embarcações comerciais.
 
@@ -504,7 +504,7 @@ Quando Kord terminou de cantar, pedi que viesse comigo. Queria que me encaminhas
 
 O careca pegou o comunicador.
 
-— Vou pedir pra Nemi.
+— Vou pedir pra Vinyl.
 
 Voltei pro quarto. O’reilly havia recebido a confirmação de que o pedido fora registrado. Teríamos de comparecer ao setor de atendimento do palácio na volta seguinte.
 

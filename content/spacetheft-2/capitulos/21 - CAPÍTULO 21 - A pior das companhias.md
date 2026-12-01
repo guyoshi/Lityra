@@ -1,8 +1,8 @@
-— Nixara, tira a Prosépina daqui. A gente sai com a Supernova.
+— Hex, tira a Prosépina daqui. A gente sai com a Supernova.
 
 Nem terminei de falar e a mulher já tava abrindo os controles do acoplamento. Kurt atravessou a cabine e olhou pro radar. As duas naves tinham se aproximado bastante. Uma descia na direção da Prosépina, e a outra tava com o casco voltado pra nossa cabine.
 
-— Nixara, consegue liberar o acoplamento sem entrar no raio de ação dos canhões?
+— Hex, consegue liberar o acoplamento sem entrar no raio de ação dos canhões?
 
 A mulher já tinha aberto a imagem externa. Mostrou a passagem da Prosépina, que se encontrava praticamente debaixo de uma das naves. Ainda precisávamos recolher o suporte da cápsula.
 
@@ -62,7 +62,7 @@ Kurt virou o painel na direção de Luna.
 
 — Não vou deixar levarem ele, Luna.
 
-Nixara se afastou dos controles. Grall olhou pro Kurt, depois pra Luna.
+Hex se afastou dos controles. Grall olhou pro Kurt, depois pra Luna.
 
 — Se esses caras subirem armados, querida, não vou garantir o que vai acontecer aqui dentro.
 
@@ -200,7 +200,7 @@ O homem apertou a proteção, tentou dobrar o cotovelo e me fez sentir uma dor d
 
 Prendeu minha mão esquerda e o punho de metal com uma contenção larga. Hardman recebeu outra igual.
 
-Nixara trouxe nossas jaquetas, conforme o caçador havia permitido. Tinha passado um pano na minha, mas não adiantara muita coisa. O sujeito verificou os bolsos, passou a mão pela gola e me devolveu a minha. Até o chapéu examinou. Fiquei esperando que fizesse alguma piada, mas só colocou a porra do chapéu na minha cabeça.
+Hex trouxe nossas jaquetas, conforme o caçador havia permitido. Tinha passado um pano na minha, mas não adiantara muita coisa. O sujeito verificou os bolsos, passou a mão pela gola e me devolveu a minha. Até o chapéu examinou. Fiquei esperando que fizesse alguma piada, mas só colocou a porra do chapéu na minha cabeça.
 
 Luna tava perto do acesso à Prosépina. Trazia um pequeno embrulho de tecido que guardou na parte de dentro da jaqueta quando o homem lhe entregou um painel. Ela conferiu o registro e confirmou a operação com a mão.
 
@@ -234,9 +234,9 @@ Levaram o Hardman primeiro. Luna se aproximou de mim antes que eu atravessasse a
 
 Entrei na unidade de embarque.
 
-O homem do queixo de metal se chamava Rask. Descobri o nome porque o sujeito que pilotava a unidade começou a reclamar que ele tinha prometido uma transferência mais rápida. O piloto tava preocupado com o tempo que precisaríamos passar sobre a atmosfera de Valon. Rask mandou que se preocupasse com a própria função.
+O homem do queixo de metal se chamava Razor. Descobri o nome porque o sujeito que pilotava a unidade começou a reclamar que ele tinha prometido uma transferência mais rápida. O piloto tava preocupado com o tempo que precisaríamos passar sobre a atmosfera de Valon. Razor mandou que se preocupasse com a própria função.
 
-A nave em que nos levaram tinha uma cabine estreita e vários compartimentos internos protegidos por grades. Havia caixas de provisões junto ao acesso. O teto era tão baixo perto das celas que Rask precisou se abaixar pra entrar.
+A nave em que nos levaram tinha uma cabine estreita e vários compartimentos internos protegidos por grades. Havia caixas de provisões junto ao acesso. O teto era tão baixo perto das celas que Razor precisou se abaixar pra entrar.
 
 — Vão viajar aqui até o ponto de entrega. Não quero ter que voltar por causa de alguma besteira que vocês inventem.
 
@@ -244,7 +244,7 @@ A nave em que nos levaram tinha uma cabine estreita e vários compartimentos int
 
 — Porque temos dois prisioneiros que já conseguiram fugir de uma prisão.
 
-O sujeito mandou que nos soltassem dentro da cela. A grade fechou, e Rask voltou pra cabine.
+O sujeito mandou que nos soltassem dentro da cela. A grade fechou, e Razor voltou pra cabine.
 
 Hardman ficou em pé durante bastante tempo. Tinha os olhos voltados pro chão. Tentei imaginar o que devia estar pensando. Na Supernova, antes de a gente descer, o Kurt tinha pedido que o sujeito não se arriscasse só pra concluir o trabalho. Tinha passado a porra da viagem toda preocupado com ele.
 
@@ -292,7 +292,7 @@ Quando abri a mão, o sujeito ficou olhando pros três anéis.
 
 — Você tirou o Astrolábio do estojo?
 
-— Enquanto recolhiam a cápsula. Quando a Nixara mandou a gente limpar aquela sujeira antes de entrar na cabine, abri o estojo e peguei o negócio.
+— Enquanto recolhiam a cápsula. Quando a Hex mandou a gente limpar aquela sujeira antes de entrar na cabine, abri o estojo e peguei o negócio.
 
 Hardman olhou na direção da grade. Pegou o instrumento e o examinou debaixo da jaqueta.
 
@@ -312,15 +312,15 @@ Hardman fechou os olhos por um instante.
 
 Consegui prender o Astrolábio novamente. Tinha sido uma puta sorte aquele caçador não arrancar a cobertura inteira. O pulso esquerdo ainda ardia, e a mão de metal demorava a fechar. Hardman ajustou a proteção de maneira que a peça não encostasse na articulação.
 
-Hardman se levantou e examinou a grade. Perguntou se eu tinha reparado no tipo de trava que Rask utilizou. Não tinha. Fui olhar o painel com ele.
+Hardman se levantou e examinou a grade. Perguntou se eu tinha reparado no tipo de trava que Razor utilizou. Não tinha. Fui olhar o painel com ele.
 
 A nave já havia deixado a atmosfera quando ouvimos os primeiros gritos vindos da cabine.
 
-Um dos guardas passou diante da cela com o comunicador na mão. Atrás dele, Rask discutia com o piloto. Alguma coisa tinha aparecido nas frequências comerciais. O sujeito da outra nave pediu que compartilhassem os dados antes de decidirem o rumo.
+Um dos guardas passou diante da cela com o comunicador na mão. Atrás dele, Razor discutia com o piloto. Alguma coisa tinha aparecido nas frequências comerciais. O sujeito da outra nave pediu que compartilhassem os dados antes de decidirem o rumo.
 
 — A identificação da transmissão não consta no registro — disse o piloto. — Veio de um aparelho particular. O relé encaminhou como pedido de emergência.
 
-Rask reclamou que não tinham tempo pra atender pedido nenhum. O piloto insistiu que olhasse as imagens.
+Razor reclamou que não tinham tempo pra atender pedido nenhum. O piloto insistiu que olhasse as imagens.
 
 Do lugar em que eu tava sentado, conseguia enxergar apenas uma parte do monitor junto à entrada da cabine. Hardman se aproximou da grade.
 
@@ -340,7 +340,7 @@ A imagem virou de lado.
 
 Kord.
 
-A transmissão terminou. Um conjunto de dados apareceu junto à imagem. Rask pediu que o piloto ampliasse a rota.
+A transmissão terminou. Um conjunto de dados apareceu junto à imagem. Razor pediu que o piloto ampliasse a rota.
 
 — De onde veio isso?
 
@@ -348,11 +348,11 @@ Hardman segurou a grade.
 
 — Jasmey, é o cronógrafo que demos ao O’reilly! Veja as posições.
 
-O piloto exibiu os dados que acompanhavam a mensagem. Havia posições registradas em momentos diferentes e uma indicação de rumo. Rask chamou o responsável pela outra embarcação.
+O piloto exibiu os dados que acompanhavam a mensagem. Havia posições registradas em momentos diferentes e uma indicação de rumo. Razor chamou o responsável pela outra embarcação.
 
 — Verifique os avisos da Sombra. Se esse negócio chegou a nós, chegou a mais gente.
 
-A resposta veio alguns ectons depois. Uma patrulha da Sombra acabara de solicitar ao relé a preservação dos dados da transmissão. Rask mandou que o piloto encerrasse a comunicação.
+A resposta veio alguns ectons depois. Uma patrulha da Sombra acabara de solicitar ao relé a preservação dos dados da transmissão. Razor mandou que o piloto encerrasse a comunicação.
 
 Olhei pro Hardman. Tinha passado a viagem inteira imaginando o Buni com a Madame e os outros desgraçados bebendo em algum lugar.
 
@@ -362,4 +362,4 @@ O engenheiro continuava examinando a parte do mapa que conseguia enxergar.
 
 — Preciso daquele registro, Jasmey.
 
-Aproximei-me da grade. Rask acabava de mandar fechar a imagem, e eu tinha que arranjar um jeito de vê-la de novo. Já não tava tão interessado em descobrir pra onde o sujeito pretendia nos levar.
+Aproximei-me da grade. Razor acabava de mandar fechar a imagem, e eu tinha que arranjar um jeito de vê-la de novo. Já não tava tão interessado em descobrir pra onde o sujeito pretendia nos levar.

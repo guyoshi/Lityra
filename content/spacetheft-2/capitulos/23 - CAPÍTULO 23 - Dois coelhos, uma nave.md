@@ -1,14 +1,14 @@
-Rask não tinha gostado muito daquela transmissão.
+Razor não tinha gostado muito daquela transmissão.
 
 O sujeito passou o restante da viagem perguntando ao piloto quais eram as embarcações que costumavam fazer a fiscalização nas rotas próximas a Valon. O piloto não sabia. Aparentemente, os dois tinham trabalhado pouco naquela região. A nave que nos acompanhava informou que havia recebido um aviso de inspeção do relé comercial.
 
-— Diga que estamos realizando um transporte particular — ordenou Rask.
+— Diga que estamos realizando um transporte particular — ordenou Razor.
 
 — Pediram a identificação dos passageiros.
 
 — Não temos passageiros, porra!
 
-O piloto olhou na nossa direção. Rask fez sinal pra que fechasse a porta que separava a cabine do compartimento de detenção.
+O piloto olhou na nossa direção. Razor fez sinal pra que fechasse a porta que separava a cabine do compartimento de detenção.
 
 Hardman tava sentado no chão, perto da grade, e tinha passado um bom tempo olhando pra um painel do outro lado do corredor. Abaixei-me junto ao sujeito.
 
@@ -48,13 +48,13 @@ Reconheci o uniforme preto. Depois reconheci a mulher.
 
 — CARALHO, HARDMAN! É A VELHA DO NIX!
 
-Rask veio até a cela e mandou que calasse a boca. Hardman levantou-se, tentando enxergar a tela por cima do ombro do sujeito.
+Razor veio até a cela e mandou que calasse a boca. Hardman levantou-se, tentando enxergar a tela por cima do ombro do sujeito.
 
 A almirante Cyrus não parecia particularmente interessada nas desculpas que o piloto apresentava.
 
 — A rota que declararam ao posto de navegação não corresponde ao destino informado agora. Precisamos verificar a identidade dos dois detidos e a autorização para o transporte.
 
-Rask afastou o piloto.
+Razor afastou o piloto.
 
 — Trabalhamos para o Mestre Estelar. As recompensas estão registradas.
 
@@ -64,25 +64,25 @@ Rask afastou o piloto.
 
 — Não. Desative a propulsão e aguarde a equipe de inspeção.
 
-O sujeito da outra nave chamou Rask por um canal interno.
+O sujeito da outra nave chamou Razor por um canal interno.
 
 — Tem mais uma vindo do outro lado.
 
-Rask voltou a olhar pro mapa. Havia duas embarcações da Sombra nas proximidades, acompanhadas por unidades menores. Uma delas tinha acabado de lançar uma equipe de abordagem.
+Razor voltou a olhar pro mapa. Havia duas embarcações da Sombra nas proximidades, acompanhadas por unidades menores. Uma delas tinha acabado de lançar uma equipe de abordagem.
 
-— Prepara a dobra — ordenou Rask.
+— Prepara a dobra — ordenou Razor.
 
 O piloto apontou pro indicador.
 
 — A outra nave tá se afastando.
 
-Rask xingou o companheiro pelo comunicador. A escolta acelerou na direção oposta, e uma das unidades da Sombra foi atrás dela. Nossa nave começou a girar. Hardman segurou a grade, e o guarda junto à passagem precisou apoiar as duas mãos na parede.
+Razor xingou o companheiro pelo comunicador. A escolta acelerou na direção oposta, e uma das unidades da Sombra foi atrás dela. Nossa nave começou a girar. Hardman segurou a grade, e o guarda junto à passagem precisou apoiar as duas mãos na parede.
 
 O sujeito do queixo de metal gritou que disparassem contra a unidade de abordagem.
 
-Rask ainda tava berrando com o piloto quando a nave inteira deu um tranco.
+Razor ainda tava berrando com o piloto quando a nave inteira deu um tranco.
 
-O guarda correu pra cabine e voltou logo depois, berrando que tinham perdido parte da proteção lateral. O sujeito que estava sentado perto da entrada abriu um armário e distribuiu armas. Rask mandou que preparassem a escotilha pra impedir a abordagem.
+O guarda correu pra cabine e voltou logo depois, berrando que tinham perdido parte da proteção lateral. O sujeito que estava sentado perto da entrada abriu um armário e distribuiu armas. Razor mandou que preparassem a escotilha pra impedir a abordagem.
 
 Hardman me puxou pelo braço.
 
@@ -92,7 +92,7 @@ Uma luz vermelha apareceu junto à porta. O campo de gravidade oscilou, e meu ch
 
 Ouvi uma pancada transmitida pelo casco. A gravidade voltou com tanta força que caí de joelhos.
 
-O guarda que carregava a ferramenta veio até o painel. Tentou liberar uma porta interna que havia ficado bloqueada. Reclamou de alguma coisa, deixou a ferramenta encaixada no painel e saiu correndo quando Rask chamou pelo comunicador.
+O guarda que carregava a ferramenta veio até o painel. Tentou liberar uma porta interna que havia ficado bloqueada. Reclamou de alguma coisa, deixou a ferramenta encaixada no painel e saiu correndo quando Razor chamou pelo comunicador.
 
 Hardman apontou.
 
@@ -124,7 +124,7 @@ Hardman pediu que eu segurasse a ferramenta enquanto ele verificava a proteção
 
 Apoiei a mão boa na grade e empurrei. O engenheiro me ajudou. Conseguimos uma abertura suficiente pra passar de lado. Tive que tirar o chapéu novamente.
 
-Do outro lado do corredor, alguém gritou que a equipe da Sombra havia acoplado uma unidade. Rask mandou que não abrissem a escotilha.
+Do outro lado do corredor, alguém gritou que a equipe da Sombra havia acoplado uma unidade. Razor mandou que não abrissem a escotilha.
 
 Hardman olhou pra mim.
 
@@ -136,7 +136,7 @@ Voltei a vestir a jaqueta. Assim que saímos da cela, fui atrás do compartiment
 
 Hardman pegou o próprio painel e o comunicador. Pediu que não ligasse o meu até estarmos longe da equipe policial.
 
-A voz da almirante saiu dos alto-falantes. Dava aos homens a oportunidade de largar as armas antes que os oficiais entrassem. Rask respondeu com um disparo. A partir daí, não consegui entender mais porra nenhuma do que gritavam.
+A voz da almirante saiu dos alto-falantes. Dava aos homens a oportunidade de largar as armas antes que os oficiais entrassem. Razor respondeu com um disparo. A partir daí, não consegui entender mais porra nenhuma do que gritavam.
 
 Hardman me puxou para uma passagem lateral.
 
@@ -188,19 +188,19 @@ Uma voz respondeu que havia oficiais dentro da nave e ordenou que permanecêssem
 
 — Não vou desconectar enquanto houver alguém na estrutura de transferência — disse Hardman.
 
-Eu tava vendo a nave da Sombra pelo visor e ouvindo o Rask berrar atrás de nós. Lembrei da Luna esperando o Hardman conferir o casco em Valon, mesmo com o sinal do velho lá embaixo. Se mandasse o Hardman soltar aquela merda agora, o baixinho ia ter que escolher entre me escutar e matar alguém.
+Eu tava vendo a nave da Sombra pelo visor e ouvindo o Razor berrar atrás de nós. Lembrei da Luna esperando o Hardman conferir o casco em Valon, mesmo com o sinal do velho lá embaixo. Se mandasse o Hardman soltar aquela merda agora, o baixinho ia ter que escolher entre me escutar e matar alguém.
 
 — Avisa quando puder soltar. Eu cuido da porta.
 
-Rask apareceu no corredor, com dois homens atrás dele. Um deles carregava a arma com dificuldade. Quando me viu nos controles, o desgraçado do queixo de metal começou a berrar.
+Razor apareceu no corredor, com dois homens atrás dele. Um deles carregava a arma com dificuldade. Quando me viu nos controles, o desgraçado do queixo de metal começou a berrar.
 
-Atirei na proteção da porta antes que conseguisse apontar sua pistola. Hardman fechou a divisão da cabine e ativou o bloqueio local. Rask bateu contra o outro lado da porta.
+Atirei na proteção da porta antes que conseguisse apontar sua pistola. Hardman fechou a divisão da cabine e ativou o bloqueio local. Razor bateu contra o outro lado da porta.
 
 — ABRE ESSA MERDA, BADROCK!
 
 Não respondi. Mantive a pistola perto dos controles.
 
-Ouvi o Rask gritar mais uma vez. Depois os disparos cessaram. O pessoal da Sombra anunciou pelo comunicador interno que havia detido os caçadores, que o setor comprometido precisava ser evacuado e que os responsáveis pela nave deveriam aguardar o retorno da equipe. Hardman esperou que confirmassem a retirada dos últimos homens, incluindo os feridos, para a unidade de abordagem. O indicador de transferência confirmou o fechamento da escotilha externa. O engenheiro recolheu a estrutura de acoplamento.
+Ouvi o Razor gritar mais uma vez. Depois os disparos cessaram. O pessoal da Sombra anunciou pelo comunicador interno que havia detido os caçadores, que o setor comprometido precisava ser evacuado e que os responsáveis pela nave deveriam aguardar o retorno da equipe. Hardman esperou que confirmassem a retirada dos últimos homens, incluindo os feridos, para a unidade de abordagem. O indicador de transferência confirmou o fechamento da escotilha externa. O engenheiro recolheu a estrutura de acoplamento.
 
 — Pode sair, Jasmey. A escotilha está fechada.
 
@@ -248,7 +248,7 @@ Desliguei a transmissão.
 
 — Se a gente parar, vai ficar preso de novo, Hardman. Ela não esqueceu aquela merda da prisão.
 
-O engenheiro abriu os registros de navegação da nave. O piloto de Rask havia mantido os dados do pedido de emergência no painel. Hardman copiou o arquivo enquanto eu tentava manter distância da unidade que nos acompanhava. Pedi que voltasse a gravação até o momento em que o O’reilly apareceu. Reconheci a estrutura dos suportes de energia atrás do barbudo, aquela mesma porra de metal atravessando o teto das máquinas. O Hardman tinha trabalhado perto dali. Ele abriu também os registros da Fera que Sargas havia nos entregado, com a imagem externa da embarcação e a identificação do ataque.
+O engenheiro abriu os registros de navegação da nave. O piloto de Razor havia mantido os dados do pedido de emergência no painel. Hardman copiou o arquivo enquanto eu tentava manter distância da unidade que nos acompanhava. Pedi que voltasse a gravação até o momento em que o O’reilly apareceu. Reconheci a estrutura dos suportes de energia atrás do barbudo, aquela mesma porra de metal atravessando o teto das máquinas. O Hardman tinha trabalhado perto dali. Ele abriu também os registros da Fera que Sargas havia nos entregado, com a imagem externa da embarcação e a identificação do ataque.
 
 — Temos três posições e um trecho da rota que eles mandaram. Veja aqui.
 

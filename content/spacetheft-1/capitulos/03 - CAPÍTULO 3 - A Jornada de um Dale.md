@@ -26,7 +26,7 @@ Deitei pensando no que faria na volta seguinte. Talvez uma visita a Arnedany. Ta
 
 As luzes do dormitório acenderam e fiquei mais meia hora na cama, fazendo uso de um dos poucos direitos que ainda tinha. Levantei quando a fome apertou. No refeitório oeste só tinham deterorgis e beterrabas grelhadas. Não, obrigado. Atravessei pro lado direito, encarei a fila do filé de medusas e encostei o bracelete no visor pra pegar a minha porção. Quando me virei, vi Genrir do outro lado do refeitório, de tapa-olho. O estrago tinha sido permanente. Por um instante, pensei em acenar. Achei melhor não desperdiçar o gesto se ele estivesse olhando pro lado errado.
 
-Depois de comer, escolhi o treino de esgrima das 1:300, dali a sessenta ectons. Ainda tava pensando naquele tapa-olho. O Genrir finalmente parecia um pirata. Aposto que ia inventar uma história do caralho sobre como tinha perdido o olho. Subi a rampa, contornei a torre de Belzetar e encontrei os outros Dales na área de treinamento, junto com Boriges, que se julgava o maior mestre de lâminas da Lebargan.
+Depois de comer, escolhi o treino de esgrima das 1:300, dali a sessenta ectons. Ainda tava pensando naquele tapa-olho. O Genrir finalmente parecia um pirata. Aposto que ia inventar uma história do caralho sobre como tinha perdido o olho. Subi a rampa, contornei a torre de Belzetar e encontrei os outros Dales na área de treinamento, junto com Briggs, que se julgava o maior mestre de lâminas da Lebargan.
 
 — Jasmey! Veio treinar hoje?
 
@@ -34,13 +34,13 @@ Depois de comer, escolhi o treino de esgrima das 1:300, dali a sessenta ectons. 
 
 — Pega a espada, Badrock.
 
-Pelo visto ele não sabia onde ficava o banheiro. Fui até o arsenal buscar a minha. Eras e eras de tecnologia e continuávamos treinando pra matar uns aos outros com pedaços de metal. Adorava aquela parte. Vi alguns dos Dales me acompanharem com os olhos. Deviam estar calculando as chances de ganhar de mim. Podiam continuar calculando. Boriges, com aquela espada de cabo em forma de serpente, era o único ali que podia me dar algum trabalho.
+Pelo visto ele não sabia onde ficava o banheiro. Fui até o arsenal buscar a minha. Eras e eras de tecnologia e continuávamos treinando pra matar uns aos outros com pedaços de metal. Adorava aquela parte. Vi alguns dos Dales me acompanharem com os olhos. Deviam estar calculando as chances de ganhar de mim. Podiam continuar calculando. Briggs, com aquela espada de cabo em forma de serpente, era o único ali que podia me dar algum trabalho.
 
-Taryn tava terminando um treino com outro Dale. O sujeito deixou a espada cair e ela a devolveu pelo cabo, antes de se juntar à roda.
+Zella tava terminando um treino com outro Dale. O sujeito deixou a espada cair e ela a devolveu pelo cabo, antes de se juntar à roda.
 
 — Que comecem os jogos — anunciei.
 
-Boriges pegou a espada na parede, parou no centro do grupo e olhou para um dos membros que eu não reconhecia: um jovem de cabelos ruivos.
+Briggs pegou a espada na parede, parou no centro do grupo e olhou para um dos membros que eu não reconhecia: um jovem de cabelos ruivos.
 
 — Hoje temos um rapaz novo. Esse aqui é o Dock. Ainda não passou pela cerimônia de ingresso, mas o capitão pediu pra adiantarmos o treinamento dele. Quem se oferece pra ensinar alguma coisa ao moleque?
 
@@ -48,7 +48,7 @@ Olhei em volta. Os desgraçados estavam todos muito interessados nas próprias e
 
 — Deixa comigo. Vem cá, moleque.
 
-Fui pro meio da roda e fiz sinal pro garoto se aproximar. Boriges deu um passo pra trás. Ótimo, dava pra todo mundo enxergar. O ruivinho segurava a espada de um jeito que me preocupou mais com os dedos dele do que com os meus.
+Fui pro meio da roda e fiz sinal pro garoto se aproximar. Briggs deu um passo pra trás. Ótimo, dava pra todo mundo enxergar. O ruivinho segurava a espada de um jeito que me preocupou mais com os dedos dele do que com os meus.
 
 — Nervoso?
 
@@ -104,13 +104,13 @@ O moleque demorou um pouco, depois veio gritando na minha direção. Me abaixei 
 
 — Nunca seja o motivo da risada dos outros. Se não conseguir evitar, quebra o nariz de quem riu.
 
-Estendi a mão pra ajudar, mas ele preferiu levantar sozinho. Quando veio de novo, desviei e apanhei minha espada do chão. O moleque começou a me atacar de todos os lados. Alguns golpes passavam perto demais pro meu gosto. Quando ele acertou minha lâmina com força, ouvi um Dale gritar pelo moleque. Dei um passo pra frente. Já tava ficando divertido quando Boriges resolveu interromper.
+Estendi a mão pra ajudar, mas ele preferiu levantar sozinho. Quando veio de novo, desviei e apanhei minha espada do chão. O moleque começou a me atacar de todos os lados. Alguns golpes passavam perto demais pro meu gosto. Quando ele acertou minha lâmina com força, ouvi um Dale gritar pelo moleque. Dei um passo pra frente. Já tava ficando divertido quando Briggs resolveu interromper.
 
 — Basta! Isso é o espírito, Dock!
 
 Acenei pro garoto. Ainda tava com uma cara de quem queria me matar. Ótimo. Antes de sair da roda, ele ajeitou a empunhadura exatamente do jeito que eu tinha mostrado. Pelo menos uma coisa tinha entrado naquela cabeça.
 
-O resto do treino foi em duplas. Derrubei um, depois outro, até chegar a minha vez com Boriges. Finalmente alguém que me obrigava a prestar atenção na espada em vez de no rosto da plateia. O sujeito sabia usar aquela lâmina, por mais que eu gostasse de encher o saco dele. Quando os Dales começaram a gritar meu nome, esqueci até que tinha levado uma bronca do capitão na volta anterior. Jasmey! Jasmey! Jasmey! Podiam gritar mais alto que eu não ia reclamar. Adorava aquilo.
+O resto do treino foi em duplas. Derrubei um, depois outro, até chegar a minha vez com Briggs. Finalmente alguém que me obrigava a prestar atenção na espada em vez de no rosto da plateia. O sujeito sabia usar aquela lâmina, por mais que eu gostasse de encher o saco dele. Quando os Dales começaram a gritar meu nome, esqueci até que tinha levado uma bronca do capitão na volta anterior. Jasmey! Jasmey! Jasmey! Podiam gritar mais alto que eu não ia reclamar. Adorava aquilo.
 
 Algumas horas depois, o capitão me mandou uma mensagem pedindo que eu o encontrasse na ponte da torre de Belzetar. Cruzei com Vek no caminho.
 

@@ -6,7 +6,7 @@ No refeitório, comi as salsichas e fiquei olhando pra cadeira onde Vek costumav
 
 Reconheci a voz de Amanda num dos quartos abandonados da nave. Parei na porta.
 
-— Ela morreu, Amanda... A Saezi morreu.
+— Ela morreu, Amanda... A Zia morreu.
 
 — Eu sei, Vek.
 
@@ -42,7 +42,7 @@ Ele deu um soco na parede, bem do lado da minha cabeça, e se virou.
 
 — Era o capitão, Vek. Tinha três Dales de um lado e o capitão do outro. Se eu deixasse o Jelles morrer, o que ia acontecer com a Lebargan? A gente tem um código, cara.
 
-— Não me vem com essa merda! Você não é um bracelete, Jasmey. Você escolhe! Se fosse você lá embaixo, a Saezi teria te salvado.
+— Não me vem com essa merda! Você não é um bracelete, Jasmey. Você escolhe! Se fosse você lá embaixo, a Zia teria te salvado.
 
 — Eu…
 
@@ -128,13 +128,13 @@ Já ia embora quando vi o símbolo do conselho no uniforme dele. A missão do as
 
 — Me diz quem fez as medições, Eric.
 
-— Loen. Geoquímica, dormitório leste.
+— Lowell. Geoquímica, dormitório leste.
 
 Fui embora antes que ele cobrasse o resto da informação.
 
 O dormitório leste cheirava a suor velho e óleo queimado. Havia mochilas jogadas entre as camas e uns Dales que ficaram muito interessados no que estavam fazendo quando entrei.
 
-— Alguém viu o Loen?
+— Alguém viu o Lowell?
 
 Um sujeito de óculos redondos e cabelo lambido pra trás ficou me encarando. Pela cara, podia muito bem ser ele.
 
@@ -142,13 +142,13 @@ Saiu correndo. Pronto, tinha acabado de me poupar a pergunta.
 
 — Ei! — gritei, disparando atrás dele.
 
-Loen tentou me despistar pelos corredores. Eu não tava nem um pouco a fim de correr, mas, se aquele idiota achava que ia fugir de mim, tinha escolhido a profissão errada.
+Lowell tentou me despistar pelos corredores. Eu não tava nem um pouco a fim de correr, mas, se aquele idiota achava que ia fugir de mim, tinha escolhido a profissão errada.
 
 Quando tentou se esconder atrás de uma pilastra, alcancei o desgraçado e o empurrei contra a parede. Os óculos caíram no chão. Pelo visto, o sujeito que tinha confundido água com benzeno ia precisar de óculos novos.
 
 — Me solta! Eu tenho autorização pra sair, juro!
 
-— Loen? Geoquímica?
+— Lowell? Geoquímica?
 
 — S-sou.
 
@@ -168,7 +168,7 @@ Ele balançou a cabeça.
 
 — Eu... eu não sei...
 
-Dei um soco na cara dele. O nariz começou a sangrar e Loen caiu de joelhos.
+Dei um soco na cara dele. O nariz começou a sangrar e Lowell caiu de joelhos.
 
 — FALA, PORRA!
 
@@ -176,7 +176,7 @@ Dei um soco na cara dele. O nariz começou a sangrar e Loen caiu de joelhos.
 
 Fiquei olhando pra ele. Então o desgraçado sabia que não havia água.
 
-Soltei a camisa dele. Loen caiu sentado, tentando recuperar o fôlego.
+Soltei a camisa dele. Lowell caiu sentado, tentando recuperar o fôlego.
 
 — Por favor, não conta que eu falei. Ele mandou guardar sigilo. Vai me retirar se souber...
 
@@ -190,7 +190,7 @@ Quando passou perto de mim, dei um empurrão com o ombro e ele caiu de lado.
 
 Soquei a parede. Doeu pra caralho. Olhei pros nós dos dedos e lembrei do soco do Vek no quarto.
 
-Loen apanhou os óculos e correu na direção oposta.
+Lowell apanhou os óculos e correu na direção oposta.
 
 Fui ao refeitório buscar minha dose de necroriano. Já tinham dado o toque de recolher e era melhor voltar pro dormitório antes que alguém me arranjasse mais um problema.
 
@@ -276,7 +276,7 @@ Soltei o sujeito quando meu bracelete piscou.
 
 Amanda olhou pra nós e seguimos pra sala do conselho.
 
-— Badrock. Achou o Loen?
+— Badrock. Achou o Lowell?
 
 Continuei andando.
 
@@ -288,7 +288,7 @@ Eric chegou mais perto e baixou a voz.
 
 — Não foi nem preciso que Jelles inventasse uma desculpa. Reparou?
 
-Lembrei das letras no bracelete. C6H6. O filho da puta tinha mandado falsificar a medição. Denio, Chesi, Saezi... Cinco pessoas. Pra quê?
+Lembrei das letras no bracelete. C6H6. O filho da puta tinha mandado falsificar a medição. Denio, Chesi, Zia... Cinco pessoas. Pra quê?
 
 Eric me olhou de lado.
 
@@ -318,11 +318,11 @@ Olhei pro Eric. Ele puxou o canto da boca num sorriso.
 
 — Um Dale avaliou mal nossos recursos. O responsável acaba de ser enviado ao retiro. Imagine as consequências se cometesse o mesmo erro em meio a um combate. Lamentamos as perdas, mas a missão serviu para identificar um problema que poderia ter nos custado muito mais no futuro.
 
-Loen tinha sido retirado?
+Lowell tinha sido retirado?
 
 Jelles continuou antes que eu pudesse perguntar.
 
-— Com a perda de Nemes e Saezi, precisamos recompor o conselho. — Indicou a entrada, e um homem se aproximou da mesa.
+— Com a perda de Nemes e Zia, precisamos recompor o conselho. — Indicou a entrada, e um homem se aproximou da mesa.
 
 — Vek?
 
@@ -332,7 +332,7 @@ Ele se sentou sem dizer nada. Quando olhou pra mim, baixei os olhos pra mesa. Nu
 
 — Nosso destino é habitado pelos dekraazianos. Sabemos pouco sobre eles. A tecnologia deles é rudimentar em comparação com a nossa, mas há entre eles quem consiga decifrar o Olho e nos conduzir à Aurora. É essa pessoa que vamos encontrar.
 
-— Entendido. Vamos todos, capitão? — perguntou Cestillo.
+— Entendido. Vamos todos, capitão? — perguntou Cisco.
 
 — Sim. Quero todos ao meu lado.
 
@@ -390,7 +390,7 @@ A vegetação cobria quase toda a paisagem. As plantas mal chegavam a um metro d
 
 Soltei o cinto e me levantei. Parecia que tinha outro Jasmey pendurado nas minhas costas.
 
-— Gravidade 1,67, bebê — disse Onomar, quando Eric quase caiu.
+— Gravidade 1,67, bebê — disse Onyx, quando Eric quase caiu.
 
 Seguimos Jelles até a saída. Lá fora, o céu permanecia escuro, iluminado de vez em quando pelos relâmpagos.
 
@@ -420,7 +420,7 @@ Os dekraazianos começaram a gritar e correr. Alguns soltavam esporos, que forma
 
 As casas pareciam feitas de palha. Os habitantes não tinham mais de um metro e meio, com quatro pares de membros pra se locomover, pelos na parte inferior do corpo, três esferas negras na parte de cima e espinhos ao longo das costas. Não vi boca nem nariz. Tinham braços nas laterais.
 
-Vi os Dales atirarem em quem tentava fugir. Os que conseguiam alcançar eram interrogados à força. Cestillo segurava um dekraaziano pelos braços enquanto Fender tentava obter alguma resposta pelo tradutor. A criatura gritava e se debatia, e não dava pra entender se estava tentando responder ou implorando pra que a soltassem.
+Vi os Dales atirarem em quem tentava fugir. Os que conseguiam alcançar eram interrogados à força. Cisco segurava um dekraaziano pelos braços enquanto Fender tentava obter alguma resposta pelo tradutor. A criatura gritava e se debatia, e não dava pra entender se estava tentando responder ou implorando pra que a soltassem.
 
 Vi uma figura parada na entrada de uma cabana, olhando pra mim. Fui até lá e afastei as cortinas de material borrachoso que serviam de porta.
 

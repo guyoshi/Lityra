@@ -308,7 +308,7 @@ Ravel ergueu a arma e parei de forçar o pulso. A mulher abriu a pequena janela 
 
 — O agente só recebe na próxima volta. Tá pedindo confirmação de vida.
 
-— Então confirma logo, Dersa.
+— Então confirma logo, Delta.
 
 — Quer vídeo do engenheiro falando.
 
@@ -328,7 +328,7 @@ Ravel desligou o aparelho.
 
 — Pronto.
 
-Dersa parou o veículo junto a um elevador de carga. Ouvi o gordo xingar lá na frente.
+Delta parou o veículo junto a um elevador de carga. Ouvi o gordo xingar lá na frente.
 
 — A gente devia receber a confirmação antes de tirar os dois daqui.
 
@@ -346,7 +346,7 @@ Ravel levantou a cabeça.
 
 — Eu identifiquei os dois.
 
-Dersa deu um soco no volante.
+Delta deu um soco no volante.
 
 — A porra do depósito é meu. A nave só sai quando tiver pagamento acertado. Depois vocês discutem.
 
@@ -396,7 +396,7 @@ Molt começou a rir. Ravel apontou a arma pra mim.
 
 — Créditos. Pago de uma vez, se quiser.
 
-Dersa começou a rir na cabine. Hardman ficou vermelho. Até Ravel começou a rir, e a cicatriz no lábio dele se esticou.
+Delta começou a rir na cabine. Hardman ficou vermelho. Até Ravel começou a rir, e a cicatriz no lábio dele se esticou.
 
 — Senhor Badrock — disse Hardman, muito devagar. — Continue.
 
@@ -404,11 +404,11 @@ Dersa começou a rir na cabine. Hardman ficou vermelho. Até Ravel começou a ri
 
 — Continue. Estou interessado em descobrir por quanto mais pretende vender a minha dignidade.
 
-Hardman virou o rosto pro lado. Molt parou de rir quando viu o painel de despesas preso à cabine e olhou pra Dersa.
+Hardman virou o rosto pro lado. Molt parou de rir quando viu o painel de despesas preso à cabine e olhou pra Delta.
 
 — A gente devia falar com o agente. Se o cara que paga não é o mesmo que fez o anúncio, pode ter condição que não tão contando pra nós.
 
-Dersa parou de rir.
+Delta parou de rir.
 
 — Você vai ficar discutindo preço com o comprador agora?
 
@@ -418,7 +418,7 @@ O elevador começou a subir.
 
 — Eu tô levando vocês até o depósito — disse ela. — Se não gostarem do negócio, peguem os dois e atravessem a cidade a pé.
 
-O depósito de Dersa ficava num dos andares de transbordo. Era um salão comprido, com plataformas de carga suspensas junto ao teto e uma porta enorme que dava acesso a uma via de serviço. Molt nos fez descer do veículo. Dersa apontou pra duas cadeiras numa área de embalagem. Ravel prendeu nossos fechos às estruturas das cadeiras e pediu que o gordo ficasse vigiando. Depois os dois entraram num escritório envidraçado. Vi Dersa falar com alguém através de uma tela.
+O depósito de Delta ficava num dos andares de transbordo. Era um salão comprido, com plataformas de carga suspensas junto ao teto e uma porta enorme que dava acesso a uma via de serviço. Molt nos fez descer do veículo. Delta apontou pra duas cadeiras numa área de embalagem. Ravel prendeu nossos fechos às estruturas das cadeiras e pediu que o gordo ficasse vigiando. Depois os dois entraram num escritório envidraçado. Vi Delta falar com alguém através de uma tela.
 
 Molt arrastou uma caixa pra perto da gente e sentou nela. Era um sujeito enorme, mas parecia cansado. Tinha duas marcas vermelhas no pescoço, onde a gola da camisa roçava.
 
@@ -488,7 +488,7 @@ Molt levantou-se. Ravel abriu a porta.
 
 — Então ele que pague a espera! — disse Molt.
 
-Dersa veio atrás de Ravel.
+Delta veio atrás de Ravel.
 
 — Eu falei que vocês não iam receber antes da entrega.
 
@@ -504,7 +504,7 @@ Hardman soltou a segunda mão. Abaixou-se e tirou a lingueta debaixo da cadeira.
 
 — Depende de quanto o senhor Molt tenha a dizer.
 
-Molt tinha bastante coisa a dizer. Pegou um painel de despesas e mostrou os valores à Dersa.
+Molt tinha bastante coisa a dizer. Pegou um painel de despesas e mostrou os valores à Delta.
 
 Hardman conseguiu soltar da cadeira o fecho que prendia meus pulsos. Passou-me a lingueta e indicou o pedal.
 
@@ -514,7 +514,7 @@ O engenheiro se agachou perto da base da balança. Desconectou o cabo de leitura
 
 — Ô!
 
-Hardman bateu com a mão no meu joelho. Pisei no pedal. Uma sirene tocou. A plataforma começou a descer vazia, bem entre nós e Ravel. O sujeito recuou pra não levar a estrutura na cabeça. Dersa saiu do escritório com a pistola.
+Hardman bateu com a mão no meu joelho. Pisei no pedal. Uma sirene tocou. A plataforma começou a descer vazia, bem entre nós e Ravel. O sujeito recuou pra não levar a estrutura na cabeça. Delta saiu do escritório com a pistola.
 
 Hardman empurrou a caixa da balança. Ela caiu sobre a borda da plataforma e bloqueou um dos sensores. O equipamento parou e a sirene mudou de tom.
 
@@ -660,7 +660,7 @@ O’reilly se aproximou.
 
 — Consigo. E se não me atender, consigo falar com a mulher que aluga o espaço dele.
 
-Hardman explicou o que tinha acontecido. Mera escutou até o fim. Quando ouviu o nome de Dersa, soltou um suspiro.
+Hardman explicou o que tinha acontecido. Mera escutou até o fim. Quando ouviu o nome de Delta, soltou um suspiro.
 
 — Ela tem um depósito no transbordo. Não gosta de perder dinheiro. Vou mandar uma proposta pra que devolva as coisas e desconte do que o Ravel me deve. Não quero esses três achando que podem ferrar meus clientes.
 
