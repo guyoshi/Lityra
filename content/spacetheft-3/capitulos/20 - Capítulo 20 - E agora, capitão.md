@@ -430,7 +430,7 @@ Silver ficou junto de Vivian, observando uma das cápsulas. A menina perguntou s
 
 Kord chamou a mulher mais algumas vezes. O’reilly foi examinar a passagem que havíamos utilizado pra entrar, procurando alguma indicação de alojamentos ou de outra saída. Buni ficou perto das escadas, com a bolsa de comida junto ao corpo.
 
-Hardman tentou interpretar os controles de uma das bancadas. Lembrei-me do decodificador de dados que a gente usava nos registros das missões Dale. Tinha conseguido ler uma mensagem do Sr. Peron com ele. Sugeri que o Seel tentasse alguma coisa parecida com o material que encontrássemos ali.
+Hardman tentou interpretar os controles de uma das bancadas. Lembrei-me do decodificador de dados que a gente usava nos registros das missões Dale. Tinha conseguido decifrar uma mensagem anônima com ele. Sugeri que o Seel tentasse alguma coisa parecida com o material que encontrássemos ali.
 
 — Posso examinar os dados que conseguirmos extrair — respondeu o androide.
 
