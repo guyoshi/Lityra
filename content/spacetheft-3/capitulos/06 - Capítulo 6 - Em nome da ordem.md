@@ -1,4 +1,4 @@
-— Tu quer que eu bote a Fera diante daquela porra de nave? — perguntou Genrir.
+— Se tu tá pensando em meter a Fera lá dentro, Badrock, vê se me avisa antes de os caras começarem a atirar — disse Genrir.
 
 O caolho ainda tava olhando pro visor. Hardman havia pedido ao piloto que mantivesse a distância enquanto examinava as leituras da região.
 
@@ -10,11 +10,7 @@ Pedi que O’reilly abrisse uma comunicação na frequência Dale. A Fera perman
 
 O barbudo encontrou a frequência entre os registros que Seel havia separado.
 
-— O que quer que eu diga, irmão?
-
-— Me dá essa merda.
-
-Aproximei o comunicador da boca.
+O barbudo me ofereceu o comunicador. Aproximei-o da boca.
 
 — Aqui é Jasmey Badrock. Tô a bordo da Fera Sideral e quero conversar com os Dales. Alguém me ouvindo aí?
 
@@ -24,7 +20,7 @@ A voz que respondeu não era a dele.
 
 — Fera Sideral, identifique o responsável pela embarcação.
 
-— Já identifiquei, meu caro.
+— Jasmey Badrock, porra. É minha voz mesmo.
 
 Houve uma pausa.
 
@@ -90,15 +86,15 @@ Genrir queria vir também. Precisava que o sujeito ficasse na Fera pra ajudar os
 
 — Se aquela merda de nave começar a se mexer, tu tira a Fera daqui.
 
-— E deixo vocês lá?
+Genrir passou a mão pela barba.
 
-— A gente vai ter que sair antes disso, porra.
+— Não vou deixar tu e o careca lá dentro, porra. Se der merda, me chama antes de precisar que eu tire a Fera daqui.
 
-— Não gosto desse plano, Badrock.
+— A gente vai voltar pela Costurada. Não aproxima a nave sem falar comigo.
 
-— Nem eu gosto muito da tua cara.
+— Vou deixar o pessoal dos canhões a postos. Vê se não me faz esperar a volta inteira.
 
-O sujeito me mostrou os dentes que ainda tinha e foi até o comando. Zekko ficou de manter as máquinas disponíveis, e Buni trouxe umas coisas pra comermos durante a viagem. O grandalhão queria saber se poderia acompanhar Genrir na torre. Disse que podia ajudá-lo a carregar o que fosse necessário, desde que não mexesse nos controles.
+O caolho foi até o comando. Zekko ficou de manter as máquinas disponíveis, e Buni trouxe umas coisas pra comermos durante a viagem. O grandalhão queria saber se poderia acompanhar Genrir na torre. Disse que podia ajudá-lo a carregar o que fosse necessário, desde que não mexesse nos controles.
 
 Vivian apareceu com Kord quando estávamos perto da doca. Tinha a pequena tira de tecido da Arca do Poente amarrada à bolsa. Tirou o Cronógrafo da mão do careca e mostrou-lhe o painel. Kord conferiu o registro e guardou o instrumento dentro da jaqueta.
 
@@ -126,19 +122,23 @@ Crux conferiu o fecho do cinturão.
 
 — A gente arranja, cara.
 
-— Só não me pede pra trabalhar no depósito deles — disse Flint. — Já carreguei caixa suficiente na vida.
+Flint deu um tapa no ombro dele.
+
+— O cara passou metade da volta me pedindo pra deixar ele trabalhar na torre. Agora quer encher a Costurada de gente.
+
+— É que nos depósitos sempre sobra trabalho pra mim, porra — respondeu Crux. — Lá pelo menos eu posso escolher com quem carregar as caixas.
+
+Skip tentou ajeitar a bainha outra vez. Flint segurou a fivela e mostrou onde prendê-la pra espada não bater na perna.
 
 O’reilly pediu que os três mantivessem as pistolas nos cinturões. Seel verificou as correias do compartimento de carga. Tínhamos retirado os volumes da Arca durante os reparos e havia espaço pra acomodar os homens. O androide sentou-se junto a Skip, que tentou puxar conversa com ele a respeito dos Dales.
 
-— Tu já lutou com todos os caras de lá?
+— Nunca entrei numa nave cheia de gente que sabe usar uma espada — confessou Skip, mexendo na bainha. — Se um daqueles caras vier pra cima de mim, tu me avisa, né?
 
-— Não.
+— Recomendo que permaneça próximo dos seus companheiros. Não conheço as capacidades de todos os Dales.
 
-— Mas sabe lutar com eles, né?
+Crux deu um tapinha no joelho do rapaz.
 
-— Depende do indivíduo.
-
-O rapaz pareceu satisfeito com a resposta. Pedi que fechassem a escotilha e saímos.
+— Tu vai ficar do meu lado, cara. Deixa essa porra quieta um pouquinho. Pedi que fechassem a escotilha e saímos.
 
 O espaço adiante da Costurada foi escurecendo à medida que nos aproximávamos. Hardman acompanhava o radar. Quando os instrumentos começaram a apresentar leituras inconsistentes, o engenheiro se aproximou do visor.
 
@@ -184,7 +184,7 @@ Aproximei a Costurada da doca. A passagem abriu-se diante de nós, deixando à m
 
 Havia uma mulher trabalhando ali. Ela consultou o painel e fez sinal pra que desligássemos os propulsores.
 
-Vek nos esperava perto da escotilha, acompanhado de quatro Dales. Tinha uma espada no cinturão. Desci e estendi a mão.
+Vek nos esperava perto da escotilha, acompanhado de quatro Dales. Tinha uma espada no cinturão. Desci e estendi a mão esquerda.
 
 — Vek, seu filho da mãe!
 
@@ -226,7 +226,7 @@ Subimos por uma passagem que eu tinha atravessado uma porrada de vezes carregand
 
 O’reilly teve de se afastar pra deixar passar um grupo de crianças. Uma delas olhou pro tricórnio, depois pro meu braço. Tava com uma faixa da Ala 66 presa à roupa.
 
-— Quantas voltas tem esse aí, Vek? — perguntei.
+— Quantos momentos tem esse aí, Vek? — perguntei.
 
 — Não faço ideia.
 
@@ -266,7 +266,7 @@ O rapaz fechou a projeção. Io perguntou se Genrir continuava vivo. Disse que t
 
 — Disseram que fizeram um baita estrago naquele olho dele — comentou Io.
 
-— Eu sei. Fui eu que fiz.
+— Eu sei. Fui eu que fiz — respondi.
 
 O homem soltou uma risada. Vek pediu que continuássemos até o salão de conselho.
 
@@ -304,11 +304,13 @@ Olhei pra mulher que havia se afastado da mesa.
 
 — Minha irmã tava naquela torre — disse ela.
 
-Abri a boca. Não sabia o nome da irmã dela. Talvez a conhecesse. Tentei me lembrar de quem trabalhava junto aos mecanismos de Belzetar na época em que havia saído da nave.
+Abri a boca. Talvez conhecesse a irmã dela. Tentei me lembrar de quem trabalhava junto aos mecanismos de Belzetar na época em que saí da nave.
 
-— A gente tava numa batalha, cara. O Jelles...
+— Eu tava tentando chegar ao Jelles. Se soubesse que ela tava lá...
 
-— Ela não tava lutando contigo.
+— Tu nem sabe o nome dela, Badrock.
+
+Tinha razão.
 
 Ninguém falou durante um tempo. Vek permaneceu perto da entrada. Um dos guardas olhava pra ele, aguardando alguma instrução.
 
@@ -332,9 +334,9 @@ A mulher olhou pra ele.
 
 Um guarda deu um passo na direção da mesa. Finch pegou o próprio recipiente e se afastou da parede. Era um sujeito magro, com uma cicatriz perto da orelha. Eu lembrava dele dos exercícios, embora não tivéssemos feito nenhuma missão juntos.
 
-— Tu tem família aqui, Finch? — perguntei.
+Finch ergueu o recipiente na direção do Io.
 
-— Tinha um irmão.
+— Tu tem tua família aqui, Io. E quem perdeu a sua? Eu tinha um irmão também, porra.
 
 O guarda mandou que se sentasse. Finch continuou de pé.
 
@@ -364,9 +366,7 @@ Vek afastou os dois guardas da passagem.
 
 — A capitã quer vê-lo, Jasmey.
 
-— Tava ficando bastante claro, Vek.
-
-— Venha comigo.
+Vek indicou a passagem. Não parecia disposto a esperar outra discussão.
 
 O’reilly segurou meu braço esquerdo.
 
@@ -396,7 +396,7 @@ O sujeito manteve a mão junto ao cinturão.
 
 — A capitã mudou a instrução.
 
-Hardman parou ao meu lado. O’reilly tirou a própria pistola do cinturão e a entregou ao guarda que se encontrava perto de Dock. Kord fez o mesmo. Os três homens da Fera começaram a retirar as armas. Seel permaneceu onde estava.
+Hardman parou ao meu lado. O’reilly tirou a própria pistola do cinturão e a entregou ao guarda que se encontrava perto de Dock. Kord e Hardman fizeram o mesmo. Os três homens da Fera começaram a retirar as armas. Seel permaneceu onde estava.
 
 — E o androide? — perguntou Dock.
 
@@ -404,7 +404,7 @@ Hardman parou ao meu lado. O’reilly tirou a própria pistola do cinturão e a 
 
 Dock olhou pro Vek. O sujeito falou alguma coisa em voz baixa, e Dock abriu a passagem. Entreguei minha pistola e a espada. Não tirei a jaqueta. Seel entrou conosco.
 
-A primeira pessoa que vi lá dentro foi o Major. O desgraçado ocupava um espaço do caralho perto da mesa. Tinha placas de metal grossas sobre os ombros e os antebraços, com algumas partes da estrutura interna aparentes junto ao pescoço. O Magistrate permaneceu ao lado da capitã, tão ereto que a lança que segurava quase parecia uma extensão do corpo.
+A primeira pessoa que vi lá dentro foi o Major. O desgraçado ocupava um espaço do caralho perto da mesa. Tinha placas de metal grossas sobre os ombros e os antebraços, com algumas partes da estrutura interna aparentes junto ao pescoço. O Magistrate permaneceu ao lado da capitã, tão ereto que a lança que segurava quase parecia uma extensão do corpo. Tinha feito missões com os dois quando o Jelles ainda recebia ordens daquela cadeira. O Major podia até ter trocado umas placas desde aquela época, mas continuava com a mesma cara de quem tava esperando alguém fazer merda.
 
 Nastácia tava sentada.
 
@@ -416,9 +416,9 @@ Usava branco. Tinha os cabelos negros e brancos presos atrás da cabeça, deixan
 
 Ela indicou a cadeira mais próxima.
 
-— Ouvi dizer que se tornou capitão da Fera Sideral.
+— A Fera Sideral. Confesso que esperava receber notícias de Tzough, não de você.
 
-— Ouviu certo.
+— Vai ter que se contentar comigo, capitã.
 
 — Tzough sempre teve dificuldade para distinguir os homens que lhe eram úteis daqueles que poderiam tomar o seu lugar.
 
@@ -430,17 +430,13 @@ Nastácia olhou pra ele. O sujeito ficou quieto.
 
 — Onde tá a Amanda? — perguntei.
 
-— Amanda está na Lebargan.
-
-— Quero falar com ela.
-
-— Primeiro gostaria de saber o que pretende fazer com a minha tripulação.
+— Amanda está na Lebargan. Antes de recebê-lo, ouvi parte do seu discurso no salão. Gostaria de saber o que pretende fazer com a minha tripulação.
 
 Não sentei. O’reilly permaneceu à minha esquerda. Hardman examinava as duas saídas do salão.
 
 — Tô oferecendo uma vida melhor pra quem quiser sair daqui.
 
-— Escutei parte do seu discurso. Ainda acredita que os Dales o aguardavam?
+— Uma vida melhor, com uma embarcação que mal consegue manter em funcionamento? Ainda acredita que os Dales o aguardavam?
 
 — Tem gente que acredita em mim, capitã.
 
@@ -450,9 +446,9 @@ O jeito que a desgraçada falava me dava vontade de atravessar aquela mesa.
 
 — E o Eric? Era isso que o Eric merecia?
 
-— Eric participou de uma ação contra esta embarcação.
+— Você sabe o que Eric fez em Belzetar.
 
-— ERA O ERIC, PORRA!
+— Ele cresceu aqui, capitã! Tu segurou o filho da puta pelos cabelos na minha frente!
 
 O Major avançou um passo. Nastácia não se moveu.
 
@@ -512,13 +508,13 @@ Flint tentou alcançar o guarda mais próximo. O’reilly puxou Kord na direçã
 
 Crux tomou a arma que um dos guardas havia deixado cair. Disparou na direção do Magistrate. A armadura do desgraçado recebeu o disparo, e ele avançou antes que Crux pudesse atirar novamente. A lança atingiu o homem no peito. Tentei alcançá-lo, mas o Magistrate retirou a arma e se colocou entre nós.
 
-— SAREK!
+— CRUX!
 
 Flint agarrou meu braço.
 
 — CAPITÃO!
 
-O Major tinha se livrado do Seel. Acertou Flint de lado com o braço protegido. O homem bateu com a cabeça contra a parede e caiu. Seel tentou puxá-lo, mas o Major voltou a avançar. Flint não reagiu. O androide segurou o braço dele com as duas mãos e o manteve longe do corpo de Flint.
+O Major tinha se livrado do Seel. Acertou Flint de lado com o braço protegido. O homem bateu com a cabeça contra a parede e caiu. Seel tentou puxá-lo, mas o Major voltou a avançar. Flint não reagiu. Seel conseguiu tocar-lhe o pescoço antes de precisar voltar a segurar o braço do Major com as duas mãos.
 
 Skip conseguiu abrir espaço perto da porta. Kord puxou o rapaz pra passagem. Hardman me chamou. O Magistrate tinha se deslocado em minha direção, e precisei recuar pra não ser atingido pela lança.
 
@@ -614,13 +610,15 @@ Tentei me soltar.
 
 — Amanda!
 
-A mulher permanecia junto à passagem. Não veio atrás de nós. Vek apareceu perto dela, com outros guardas. Ouvi o Major berrar alguma coisa mais acima.
+A mulher permaneceu junto à passagem. Vek apareceu perto dela, com outros guardas, e Amanda voltou a erguer a espada. Ouvi o Major berrar alguma coisa mais acima.
 
-Kord abriu a escotilha da Costurada. Hardman ajudou Skip a subir e voltou pra me pegar. O’reilly colocou-me no assento junto à parede. Seel entrou por último e fechou a passagem.
+Kord abriu a escotilha da Costurada. Hardman ajudou Skip a subir e voltou pra me pegar. O’reilly guardou minha pistola no próprio cinturão e colocou-me no assento junto à parede. Seel entrou por último e fechou a passagem.
 
-— Deixa eu pilotar — falei.
+Tentei me levantar quando vi Hardman ir para os controles.
 
-Hardman empurrou minha mão pra longe do painel.
+— Deixa eu pilotar, cara.
+
+O sujeito me empurrou de volta pro assento.
 
 — Fique sentado.
 
