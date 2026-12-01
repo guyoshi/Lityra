@@ -188,6 +188,8 @@ Nastácia aproximou-se da imagem e destacou os três recipientes.
 
 — Nenhum deles deve ser aberto. A entrega depende da integridade dos lacres.
 
+Peron examinou a relação de armamentos que recebera. Excluiu as Atômicas e as incendiárias da seleção de sua equipe. A tarefa consistia em retirar os volumes de um casco já avariado, e não em destruí-lo. Os Dales encarregados da retirada receberiam equipamento de contenção e ferramentas de corte.
+
 — E se a carga estiver avariada, capitã? — perguntou Peron.
 
 — Traga o que restar e registre o estado em que encontrou os volumes.
