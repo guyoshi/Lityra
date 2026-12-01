@@ -46,7 +46,7 @@ Ela passou-lhe a ferramenta. Fiquei olhando os dois trabalharem, até que Nox ch
 
 Não deu tempo de perguntar o quê. Tala apareceu e chamou-me pra acompanhar a discussão a respeito do Rell.
 
-Uriah havia conseguido reunir alguns dos moradores na área de cultivo. Mera trouxe duas cadeiras de um dos alojamentos, e Buni ajudou-a a acomodar uma mulher que tinha dificuldade pra se manter de pé. Reconheci a mãe do rapaz ferido.
+Uriah havia conseguido reunir alguns dos moradores na área de cultivo. Senaia trouxe duas cadeiras de um dos alojamentos, e Buni ajudou-a a acomodar uma mulher que tinha dificuldade pra se manter de pé. Reconheci a mãe do rapaz ferido.
 
 Madame permanecia junto aos depósitos com os meninos. Buni pediu que eu avisasse se precisássemos de alguma coisa e voltou pra lá.
 
@@ -80,7 +80,7 @@ Rell negou. Tala perguntou se havia contado à companheira de onde pretendia obt
 
 — Não.
 
-Mera olhou pra Uriah.
+Senaia olhou pra Uriah.
 
 — Ela continua precisando daquela conexão. Não tem culpa do que esse idiota fez.
 
@@ -102,7 +102,7 @@ Tala concordou. Queria conferir com Rell as encomendas e os contatos que ele uti
 
 — Não tem um monte de coisa quebrada por aí?
 
-Mera apontou pras bancadas. Disse que precisaria retirar parte dos recipientes danificados e recuperar a passagem antes de voltar a utilizar o lugar. Havia trabalho que podia ser feito sem que o sujeito tivesse acesso aos comunicadores ou aos terminais.
+Senaia apontou pras bancadas. Disse que precisaria retirar parte dos recipientes danificados e recuperar a passagem antes de voltar a utilizar o lugar. Havia trabalho que podia ser feito sem que o sujeito tivesse acesso aos comunicadores ou aos terminais.
 
 Uriah olhou pros demais.
 
@@ -120,7 +120,7 @@ Encontrei Buni perto dos depósitos, carregando um recipiente de água com uma d
 
 — Vai trabalhar aqui, com alguém tomando conta dele.
 
-— A Mera disse que a mulher dele tá machucada.
+— A Senaia disse que a mulher dele tá machucada.
 
 — Eu sei.
 
