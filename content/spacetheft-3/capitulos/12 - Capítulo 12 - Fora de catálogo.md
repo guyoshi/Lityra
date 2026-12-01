@@ -276,7 +276,11 @@ O androide pensou um pouco.
 
 Galáxia abriu um sorriso.
 
-— Vamos lá.
+— Vamos lá. Mas depois cê vai conhecer o lugar onde eu trabalho aqui. O Midas vive falando que eu devia cantar outra coisa além das mesmas três músicas. Quero ver se ele aceita sugestão de outro sujeito.
+
+— Não disponho de repertório musical suficiente para avaliá-lo.
+
+— Melhor ainda, querido. Aí ele não tem como reclamar.
 
 Os dois saíram. Nox ficou olhando a porta durante alguns instantes. Hardman recolheu o equipamento.
 
