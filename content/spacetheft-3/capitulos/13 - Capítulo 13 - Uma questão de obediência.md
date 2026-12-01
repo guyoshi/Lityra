@@ -6,11 +6,11 @@ O rapaz desviou do golpe, segurou o pulso do outro Dale e bateu com o cabo da pr
 
 O rapaz pegou a espada do chão e entregou-a ao companheiro. Quando viu Amanda junto à parede, abriu um sorriso.
 
-— Quer tentar?
+— Amanda! Viu o que eu fiz com o braço dele?
 
-Ela terminou de prender os cabelos.
+Ela terminou de prender os cabelos e apontou para o suporte.
 
-— Pega uma arma pra mim.
+— Vi. Pega uma espada pra mim. Quero ver se consegue fazer comigo também.
 
 Dock correu até o suporte. Trouxe duas espadas, deixou que Amanda escolhesse uma e foi até o centro da área de treinamento.
 
@@ -24,13 +24,9 @@ Dock soltou um gemido.
 
 — Porra, Amanda!
 
-— Você tá lutando muito bem. Mas olha o teu pé.
+— Você tá lutando bem. Só precisa ver onde tá colocando esse pé.
 
-Ele baixou a cabeça.
-
-— Que tem?
-
-Amanda aproveitou a distração e tocou com a ponta da espada no peito dele.
+Dock baixou a cabeça. Amanda tocou com a ponta da espada no peito dele antes que voltasse a olhar para ela.
 
 — Agora tá morto.
 
@@ -56,11 +52,9 @@ Amanda deixou que o instrutor continuasse a explicação. Vek apareceu junto à 
 
 Um dos aprendizes chamou Dock e mostrou-lhe uma publicação da Unidale. Alguém havia colocado a gravação do rapaz desarmando o adversário ao lado de uma antiga demonstração de Jasmey. Dock olhou para o próprio pulso, depois para Vek.
 
-— Dá pra pedir que tirem isso daí?
+Dock ampliou o nome de Jasmey na publicação e mostrou o bracelete a Vek.
 
-— Fala com quem publicou.
-
-— É o Briggs. Ele vai dizer que é pra gente estudar o movimento.
+— O Briggs podia ter colocado qualquer gravação minha, né? Se eu pedir pra tirar, vai dizer que é pra gente estudar o movimento.
 
 Amanda pegou o uniforme de Dock no banco e entregou-o ao rapaz.
 
@@ -68,11 +62,11 @@ Amanda pegou o uniforme de Dock no banco e entregou-o ao rapaz.
 
 Dock riu e vestiu a peça. Vek acompanhou-o com os olhos até que desaparecesse na rampa.
 
-— Tá ficando bom, hein? — comentou Amanda.
+— Qualquer dia ele vai começar a me dar trabalho de verdade — comentou Amanda.
 
-— Melhor que eu quando saí da ala.
+— Já dá mais trabalho do que eu dava quando saí da ala.
 
-— Não era muito difícil.
+— Você não dava trabalho nem pro pessoal que limpava as armas, Vek.
 
 Vek soltou uma risada. Entregou a roupa que carregava a Amanda.
 
@@ -84,27 +78,25 @@ Era uma jaqueta nova, com as insígnias da Lebargan costuradas sobre o peito. Am
 
 Caminharam juntos até a origem oeste. Algumas das lâmpadas que costumavam falhar naquela passagem haviam sido substituídas. Perto dos alojamentos, dois homens instalavam a última placa de revestimento sobre a parede. Vek perguntou se Amanda queria comer alguma coisa. Ela encostou o bracelete no painel do refeitório e examinou as opções.
 
-— Filé de medusa?
+— Pega dois filés de medusa, Vek.
 
-— De novo?
+Ele percorreu as opções do refeitório.
 
-— Você pode comer aquela coisa verde que o pessoal da cozinha adora fazer.
+— De novo, Amanda? Vou experimentar os deterorgis.
+
+— Tem aquela coisa verde também.
 
 — Nem fodendo.
 
 Sentaram-se junto à parede. Amanda havia acabado de cortar um pedaço do filé quando Vek empurrou o recipiente de molho na direção dela.
 
-— A capitã perguntou se você já tá pronta pra voltar às missões.
+— A capitã me perguntou se você já voltou a treinar. Parece que vai precisar de mais gente nas equipes de reconhecimento.
 
-— Tô. Por quê?
+Amanda molhou a ponta do garfo no molho.
 
-— Talvez precise de mais gente nas equipes de reconhecimento.
+— Se for pra Vésper, já posso começar a preparar minhas coisas.
 
-Amanda molhou a ponta do garfo.
-
-— De Vésper?
-
-— Ainda não passaram as ordens.
+— Não passaram as ordens ainda. Mas acho melhor deixar tudo pronto.
 
 Ela comeu um pouco. Vek tinha pedido deterorgis e parecia arrependido.
 
@@ -122,21 +114,19 @@ Vek sorriu. Continuaram comendo até que um dos homens da mesa vizinha se levant
 
 O sujeito passou por eles carregando o prato. Vek chamou-o pelo nome.
 
-— Finch, tão precisando de dois homens no depósito da origem leste. Você consegue arranjar alguém?
+— Finch! Tão precisando de dois homens no depósito da origem leste. Dá uma passada lá quando puder?
 
-— Consigo.
+O homem ergueu a mão sem parar.
 
-O homem não parou. Deixou o prato perto da saída e desapareceu pelo corredor. Amanda observou a porta durante alguns instantes.
+— Mando alguém, Vek.
 
-— Ele tava lá no salão, não tava?
+Deixou o prato perto da saída e desapareceu pelo corredor. Amanda observou a porta durante alguns instantes.
 
-Vek assentiu.
+— Lembro desse cara. Tava lá no salão quando o Jasmey apareceu, não tava?
 
-— Tava.
+Vek olhou para a porta.
 
-— O que ele queria com o Jasmey?
-
-— Queria ir embora.
+— Foi um dos que disseram que aceitariam sair com ele.
 
 Amanda largou o garfo.
 
@@ -146,9 +136,9 @@ Vek examinou um pedaço de comida na ponta do garfo. Levou-o à boca antes de re
 
 — Finch perdeu o irmão. O Klest queria tirar ele do serviço depois daquela discussão.
 
-— E tirou?
+— Se o Klest ouviu o que ele disse, deve ter arranjado problema pro cara.
 
-— Não deixei. Ele tem gente pra sustentar.
+— Queria tirar ele do serviço. Não deixei. Ele tem gente pra sustentar.
 
 Amanda voltou a cortar o filé. A faca raspou contra o fundo do prato.
 
@@ -166,27 +156,25 @@ Um dos trabalhadores da mesa vizinha virou o rosto na direção dos dois. Vek es
 
 Amanda ergueu a cabeça.
 
-— Você viu?
+Amanda empurrou o prato para a frente.
 
-— Vi quando tiraram ele da cela.
-
-— Ele falou alguma coisa?
+— Você tava com ele antes de levarem ele pra capitã? Porra, Vek, o Eric chegou a falar alguma coisa contigo?
 
 Vek olhou para o próprio copo.
 
-— Perguntou de você. Eu disse que não sabia onde tava.
+— Perguntou de você quando tiraram ele da cela. Eu disse que não sabia onde tava.
 
 Amanda ficou esperando que continuasse. Vek não voltou a falar.
 
 O sabor do molho ficou forte demais em sua boca. Por um instante, viu os cabelos do irmão presos entre os dedos de uma mão. A imagem desapareceu quando Vek afastou o prato.
 
-— Você tá bem?
+Vek empurrou o copo para mais perto dela.
 
-— Tô.
+— Bebe um pouco, Amanda.
 
 Ela pegou o copo. Lembrava-se de Eric empurrando um prato de deterorgis na direção de Jasmey, enquanto os dois discutiam sobre uma manobra que haviam feito durante um exercício. O irmão tinha escondido alguma coisa debaixo do filé do outro sujeito. Uma porca pequena, provavelmente retirada de algum equipamento da doca. Jasmey quase quebrou um dente.
 
-Amanda ainda se lembrava da risada de Eric.
+Amanda ainda se lembrava da risada de Eric. Lembrava-se também de ter segurado a mão de Jasmey diante do visor, quando os dois viram o irmão pela última vez. Apertou o copo. Não conseguia conciliar o homem daquela lembrança com o que desejara fazer quando o encontrou no corredor da doca.
 
 — O desgraçado gostava tanto dele — disse.
 
@@ -196,23 +184,21 @@ Vek não respondeu. Passou o polegar pela borda do copo.
 
 Amanda terminou a bebida e se levantou.
 
-— Vamos falar com a capitã?
+— Já devia ter ido falar com a capitã. Ela pediu que eu fosse depois do treino.
 
-— Pediu que você comparecesse depois do treino. Posso te acompanhar até lá.
+Vek olhou para o filé que ela deixara.
+
+— Vou contigo.
 
 Amanda pegou a jaqueta. Deixou quase metade do filé no prato.
 
 No caminho para o núcleo, passaram diante da instalação onde eram realizadas as avaliações médicas. Sifra vinha saindo de uma das salas com algumas roupas dobradas. Reconheceu Amanda e parou.
 
-— Oi, Amanda.
+— Amanda! Deixa eu ver esse braço.
 
-— Oi.
+Amanda ergueu a manga antes que Sifra se aproximasse.
 
-A mulher examinou o braço que Dock havia atingido.
-
-— Quer que eu veja isso?
-
-— Foi só no treino.
+— Foi o Dock, no treino. O moleque tá começando a acertar uns golpes.
 
 Sifra sorriu. Vek afastou-se para deixar que um grupo de trabalhadores atravessasse a passagem. Uma das mulheres empurrava uma plataforma de ferramentas. O bracelete tinha uma proteção adicional, diferente da que Amanda usava.
 
@@ -222,9 +208,9 @@ Sifra sorriu. Vek afastou-se para deixar que um grupo de trabalhadores atravessa
 
 Vlad vinha atrás dos trabalhadores. Vek pediu que acompanhasse a mulher até o depósito.
 
-— Tenho ordem de levar ela direto pro alojamento — respondeu Vlad.
+— Mandaram levar ela direto pro alojamento, Vek. Não tô a fim de voltar aqui pra explicar por que demorei.
 
-— Depois que guardar as ferramentas. Se perguntarem, fui eu que mandei.
+— Leva ela até o depósito primeiro. Se perguntarem, fui eu que mandei.
 
 Vlad fez sinal para que Elara continuasse andando.
 
@@ -262,11 +248,9 @@ Ela fechou a projeção.
 
 A garota aproximou-se. Nastácia olhou para a jaqueta dobrada em seu braço.
 
-— Ainda não a vestiu?
+Nastácia indicou a peça com a mão.
 
-— Acabei de receber.
-
-— Pode experimentar.
+— Experimente. Quero ver se acertaram o tamanho.
 
 Amanda colocou a jaqueta. Era um pouco larga nos ombros. Nastácia levantou-se e ajeitou a gola.
 
@@ -292,21 +276,19 @@ O bracelete de Amanda recebeu uma autorização de serviço, mas a descrição d
 
 Nastácia abriu o registro do treinamento. Encontrou as avaliações mais recentes de Amanda e passou pelas informações sem comentar o resultado.
 
-— Sentiu alguma dificuldade durante os exercícios?
+— Suas avaliações recentes estão boas. Há alguma dificuldade que o instrutor não registrou?
 
-— Não.
+— Não, capitã.
 
-— E quando enfrentou Badrock?
+Nastácia passou para outro arquivo.
+
+— Gostaria de saber como foi o confronto com Badrock.
 
 Amanda olhou para a mão que repousava sobre a mesa. Lembrou-se da espada presa abaixo das costelas de Jasmey, da pistola caindo no piso e do braço metálico segurando sua roupa.
 
-— Ele conseguiu fugir.
+— Ele conseguiu fugir. O Seel me segurou quando tentei acertar ele de novo.
 
-— Estou perguntando se encontrou alguma dificuldade.
-
-— O Seel me segurou.
-
-— E antes disso?
+— Antes de Seel intervir, Amanda. O que percebeu durante a luta?
 
 Amanda tentou lembrar a posição em que Jasmey estava quando ela o atingiu. Ele conhecia seus golpes. Sabia a maneira como costumava segurar a espada antes de avançar. Ainda assim, tinha deixado o lado do corpo aberto.
 
@@ -354,9 +336,11 @@ Amanda observou o garoto que estava mais próximo da parede. Ele tinha conseguid
 
 A capitã olhou para ela.
 
-— Reconheceu o exercício?
+— Você também costumava olhar o trabalho dos outros — comentou Nastácia.
 
-— Lembro de um parecido.
+Amanda observou o menino endireitar as costas.
+
+— Lembro de um exercício parecido.
 
 A menina finalmente encaixou a peça. Ergueu os braços e olhou para o garoto. Ele sorriu sem sair do lugar.
 
@@ -364,17 +348,15 @@ A voz anunciou o término da atividade. As pequenas mesas recolheram-se junto ao
 
 Amanda acompanhou o movimento com os olhos.
 
-— Eu era assim?
+— Eu também ficava toda feliz quando conseguia terminar essas coisas?
 
 Nastácia olhou para a menina que havia comemorado.
 
-— Você falava bastante.
+— Você falava bastante. Os instrutores tinham dificuldade para passar à atividade seguinte.
 
 Amanda sorriu.
 
-— Ainda falo.
-
-— Sim.
+— Ainda falo, capitã.
 
 Continuaram pelo corredor. Uma das salas tinha projeções que mostravam regiões de um planeta. Amanda viu um menino levantar-se para alcançar a imagem de uma criatura que passava diante dele. A mão atravessou a projeção. O garoto tentou novamente, rindo. Uma das crianças chamou-o para sentar.
 
@@ -390,17 +372,13 @@ Os aprendizes recolheram as armas e se agacharam. Amanda ficou junto à entrada 
 
 O menino obedeceu. Tinha uma marca avermelhada na bochecha.
 
-— O que aconteceu?
+— Levou uma pancada no rosto?
 
-Ele olhou para o instrutor.
+O menino olhou para o instrutor.
 
-— Caí durante o exercício, capitã.
+— Caí durante o exercício, capitã. Já consigo treinar de novo.
 
 Nastácia passou os dedos sobre a marca. O menino ficou imóvel.
-
-— Dói?
-
-— Não, capitã.
 
 A mulher afastou os cabelos da testa dele. Amanda acompanhou o gesto. Lembrou-se de uma mão junto ao próprio rosto e de uma pequena peça azul que não conseguia encaixar. A imagem foi tão rápida que, quando tentou lembrar onde estava, viu apenas o garoto à sua frente.
 
@@ -418,11 +396,7 @@ Nastácia devolveu o painel ao instrutor.
 
 Saíram da sala. Amanda olhou para trás antes que a porta fechasse. O menino de cabelos escuros havia recuperado a arma e aguardava junto à parede.
 
-— O Dock também passou por essa sala?
-
-— Passou.
-
-— Engraçado. Ele parecia um moleque assustado quando chegou lá em cima. Agora tá dando trabalho pro pessoal da origem leste.
+— Lembro de quando o Dock chegou lá em cima. Veio dessa sala, não veio? Parecia um moleque assustado. Agora tá dando trabalho pro pessoal da origem leste.
 
 A capitã continuou andando.
 
@@ -434,9 +408,9 @@ Amanda pensou no rapaz tentando acertá-la durante o exercício.
 
 Nastácia olhou para ela.
 
-— Desde que não comprometa a missão.
+— Desde que saiba distinguir quando deve improvisar e quando deve obedecer.
 
-A garota não respondeu.
+Amanda pensou em Dock olhando para o próprio pé. Preferiu não responder.
 
 Pararam diante de uma sala menor. Havia dois terminais e uma série de compartimentos embutidos na parede. Nastácia abriu uma relação de registros. Pediu a Amanda que localizasse a avaliação de um dos aprendizes que haviam acabado de ver.
 
@@ -448,15 +422,11 @@ A garota encontrou o nome e abriu o documento. Havia registros de várias ativid
 
 Nastácia procurou outra identificação no próprio painel. Amanda viu uma fotografia antiga aparecer junto a uma relação de arquivos. Não conseguiu distinguir o rosto. A capitã ampliou duas linhas e permaneceu olhando para elas durante alguns instantes.
 
-— Esta data foi modificada?
+— Veja esta data, Amanda. Consegue encontrar alguma alteração no registro?
 
-Amanda aproximou-se.
+Amanda aproximou-se, mas a capitã já havia fechado a imagem anterior para abrir a ficha de origem.
 
-— Qual?
-
-Nastácia fechou a imagem anterior e abriu a ficha de origem do arquivo.
-
-— Não há registro de atualização.
+— Não há registro de atualização — disse Nastácia.
 
 Amanda examinou as informações que a capitã mantinha abertas. O documento havia sido incorporado durante a recuperação dos sistemas de Belzetar. O campo destinado à fonte original estava incompleto.
 
@@ -478,15 +448,13 @@ Nastácia parou.
 
 Amanda tentou recordar o terminal onde tinha visto as imagens. Lembrou-se de uma cadeira junto à mesa e de uma tela com o próprio rosto quando ainda era pequena.
 
-— Queria ver as do Eric também.
+— Queria ver as do Eric também. Deve ter alguma imagem da época em que a gente treinava junto.
 
 A capitã observou-a.
 
-— Para quê?
-
 Amanda apertou os dedos em torno do painel que segurava.
 
-— Não sei. Faz tempo que não vejo ele.
+— Faz tempo que não vejo ele, capitã.
 
 Nastácia estendeu a mão. Amanda entregou-lhe o painel.
 
@@ -508,15 +476,15 @@ Amanda atravessou a origem oeste até a sala de arquivos. Encontrou o responsáv
 
 — Preciso consultar umas imagens antigas.
 
-— De que seção?
-
-— Da Ala 66.
+— Umas avaliações antigas da Ala 66. É do meu grupo, não preciso dos outros.
 
 O homem conferiu o bracelete dela.
 
 — Não tem autorização para consulta geral.
 
-— Só queria ver as do meu grupo.
+Amanda apontou para o campo de identificação no terminal.
+
+— Nem se eu passar os nomes?
 
 Ele balançou a cabeça.
 
@@ -528,15 +496,17 @@ A relação dos ausentes continua incompleta.
 
 A mesma expressão lhe pareceu familiar. Aproximou-se do terminal.
 
-— Esse Kole ainda trabalha nas máquinas?
+Amanda apontou para o nome de Kole.
 
-O homem olhou para o registro.
+— Conheço esse cara. Ainda trabalha nas máquinas?
 
 — Faz tempo que não aparece aqui.
 
-— E quem tá fazendo as atualizações?
+— Mas atualizaram o registro dele há pouco tempo.
 
-— O pessoal que usa a passagem.
+O homem examinou a informação.
+
+— O pessoal que usa a passagem pode atualizar esses avisos.
 
 Elenko apareceu junto à entrada com um painel de solicitações. O encarregado pediu que esperasse. Quando Amanda se afastou do balcão, o rapaz aproximou-se dela.
 
