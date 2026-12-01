@@ -182,7 +182,9 @@ Hardman pediu que Nox ampliasse a imagem. A região de embarque havia sido destr
 
 Na volta seguinte, Hardman pediu que Kord o levasse à oficina de Nox. O rapaz havia conseguido uma cadeira com rodas pequenas, recuperada de um dos alojamentos. O engenheiro utilizou-a para se deslocar sem apoiar a perna.
 
-Nox mostrou-lhe as informações que haviam chegado durante o período de descanso. Algumas partes da Fera estavam espalhadas por uma região extensa de Noxara. Havia trabalhadores mortos entre os destroços, e as equipes ainda não conseguiam alcançar certas seções.
+Nox mostrou-lhe as informações que haviam chegado durante o período de descanso. Vega tinha encaminhado aos contatos de O’reilly uma relação dos trabalhadores que haviam conseguido desembarcar. Alekta respondeu pedindo os nomes daqueles que ainda procuravam suas famílias. Podia deixar avisos nos postos de passageiros da rota do cargueiro. Vega separava as identificações com Dalia, que reconhecia boa parte do pessoal das máquinas pelas antigas escalas de serviço.
+
+Algumas partes da Fera estavam espalhadas por uma região extensa de Noxara. Havia trabalhadores mortos entre os destroços, e as equipes ainda não conseguiam alcançar certas seções.
 
 — E a Teimosa? — perguntou Hardman.
 
