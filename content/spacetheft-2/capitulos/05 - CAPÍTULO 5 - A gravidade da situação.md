@@ -392,7 +392,7 @@ Genrir soltou o tecido, e Buni conseguiu atravessar.
 
 O’reilly mandou que parassem de berrar. Chegamos à área de inspeção. A passagem dava pra uma varanda de serviço acima do hangar. Vi a Princesa na baía principal, presa por estruturas de contenção. Havia veículos de carga perto dela. A Prosépina aparecia através de uma abertura do hangar vizinho. Amanda apontou pras caixas numeradas. Descemos. Recuperei meu chapéu antes de qualquer outra coisa. Vivian encontrou o recipiente de seus instrumentos e retirou um embrulho que reconheci. Era o Olho de Domongo. Estava coberto por tecido, sem nenhum brilho. Ela o guardou junto às demais coisas que pegara da Princesa.
 
-Hardman recuperou o cronógrafo. O’reilly e Kord trouxeram as armas e os equipamentos que conseguiram encontrar. Peguei minha bolsa e enfiei-a por dentro da roupa.
+Hardman recuperou o cronógrafo. O’reilly e Kord trouxeram as armas e os equipamentos que conseguiram encontrar. O barbudo me entregou o paralisador quântico que eu havia deixado com as armas na Prosépina. O gravitador estava registrado entre os equipamentos de extração apreendidos, junto da Princesa. Não havia tempo pra procurá-lo. Peguei minha bolsa e enfiei-a por dentro da roupa.
 
 — Vamos pra Princesa! — gritei.
 
@@ -414,7 +414,7 @@ Os guardas apareceram na varanda acima de nós.
 
 — Puta merda. Vai!
 
-Tive vontade de correr na outra direção. A Princesa tinha custado uma porrada de trabalho, e o pessoal da Sombra ainda tava com tudo lá dentro. Mas os guardas já tinham chegado à varanda. Corri pra Prosépina atrás de Amanda. Genrir atirou contra o piso próximo aos oficiais. Os homens recuaram atrás da proteção da varanda e responderam. Um disparo atingiu a caixa que Kord carregava, espalhando parte do conteúdo pela plataforma. Kord deixou a caixa cair e agarrou Vivian. Buni recolheu um dos recipientes. Amanda abriu a escotilha.
+Tive vontade de correr na outra direção. A Princesa tinha custado uma porrada de trabalho, e o pessoal da Sombra ainda tava com tudo lá dentro. Mas os guardas já tinham chegado à varanda. Corri pra Prosépina atrás de Amanda. Um oficial desceu a escada antes dos outros. Acertei o sujeito com o paralisador. Ele perdeu os movimentos e caiu sentado nos últimos degraus, obrigando os companheiros a desviar. O indicador da arma ficou vermelho. Genrir atirou contra o piso próximo aos oficiais. Os homens recuaram atrás da proteção da varanda e responderam. Um disparo atingiu a caixa que Kord carregava, espalhando parte do conteúdo pela plataforma. Kord deixou a caixa cair e agarrou Vivian. Buni recolheu um dos recipientes. Amanda abriu a escotilha.
 
 — Entra!
 
