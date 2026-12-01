@@ -44,9 +44,9 @@ Stellar abriu outro registro. Havia duas embarcações que faziam a ligação en
 
 — Essa leva o pessoal das oficinas e traz os que terminaram o turno. Conheço uma mulher que trabalha no embarque.
 
-— Se conhece a mulher, não é mais fácil mandar a gente falar com ela, porra?
+— Ela consegue arranjar lugar pra todo mundo, porra?
 
-— Pra quem tá voltando pra casa, talvez. Tu não mora lá, querido.
+— Consegue pra quem tá voltando pra casa. O resto de vocês vai precisar de outra solução.
 
 Madame conferiu a identificação do transporte e perguntou se havia assentos disponíveis. Stellar assentiu.
 
@@ -86,7 +86,9 @@ Stellar apontou pra ele.
 
 Stellar apontou pra minha bolsa.
 
-— Então guarda aí dentro. Tu pode vestir de novo quando chegarmos. A mulher me ofereceu uma cobertura de tecido que os trabalhadores usavam pra proteger a cabeça durante as viagens. Guardei o tricórnio dentro da minha bolsa.
+— Então guarda aí dentro. Tu pode vestir de novo quando chegarmos.
+
+A mulher me ofereceu uma cobertura de tecido que os trabalhadores usavam pra proteger a cabeça durante as viagens. Guardei o tricórnio dentro da minha bolsa.
 
 Kord começou a rir quando coloquei aquela merda.
 
@@ -276,13 +278,11 @@ Seel se colocou à frente de Madame. O’reilly ergueu as mãos. Stellar passou 
 
 — Amigos da Galáxia.
 
-O sujeito olhou pra mim.
+O homem olhou pro tricórnio e depois pra minha prótese.
 
-O homem olhou para o tricórnio e depois para a minha prótese.
+— Esse aí também é amigo da Galáxia?
 
-— Esse sujeito não tava com vocês da última vez.
-
-— Pois pode começar a se acostumar, meu caro.
+— Vim com o amigo dela, meu caro.
 
 O’reilly me deu uma cotovelada.
 
@@ -300,9 +300,7 @@ Ele olhou pra Seel. O androide sustentou o olhar.
 
 — Não ia deixar o resto no terminal.
 
-O sujeito examinou o tricórnio.
-
-Ulysses voltou os olhos para Stellar.
+Ulysses examinou o tricórnio e voltou os olhos pra Stellar.
 
 — Esse é o Badrock que tomou a nave do Tzough?
 
