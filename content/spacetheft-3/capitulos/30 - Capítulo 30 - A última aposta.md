@@ -18,9 +18,9 @@ Reconheci uma das estruturas que sustentavam as velas. Tinha caído bem longe do
 
 Kurt diminuiu a velocidade quando o responsável pela plataforma informou que podia pousar.
 
-— Quer que eu vá contigo? — perguntou.
+— Se quiser, posso ficar mais um pouco em Noxara — disse Kurt.
 
-— O pessoal da Luna ainda precisa de ti, cara.
+— O pessoal da Luna ainda precisa de você, cara.
 
 Ele olhou pra carga.
 
@@ -38,13 +38,13 @@ O careca deixou as coisas sobre a bancada e veio até mim. Agarrou-me pelo braç
 
 — Pensei que já tivesse consertado.
 
-— Tu podia ter perguntado!
+— Podia ter perguntado, porra!
 
 Ele começou a rir.
 
 Hardman aproximou-se. Abaixei-me pra abraçá-lo, e o sujeito segurou meu ombro durante um bocado de tempo. Quando me afastei, percebi que os óculos dele estavam molhados.
 
-— Que foi, porra? A Vivian descobriu que vai ter que cortar a tua perna?
+— Que foi, porra? A Vivian descobriu que vai ter que cortar sua perna?
 
 — Não.
 
@@ -52,9 +52,9 @@ O sujeito passou a mão pelo rosto e sorriu. Ainda me segurava pelo braço.
 
 — Fico contente que tenha voltado.
 
-— Deixa eu ver essa merda aí.
+Apontei pra proteção que havia colocado junto à perna.
 
-Ele mostrou a proteção que havia colocado junto à perna. Perguntei se conseguia andar.
+— Já dá pra andar com essa merda?
 
 — Consigo me levantar com apoio. Vivian pediu que evitasse esforços por enquanto.
 
@@ -80,7 +80,7 @@ Hardman olhou pro material que ainda estavam descarregando.
 
 O rapaz passou a mão pelo ombro do engenheiro.
 
-— Vê se cuida dessa perna, tá bom?
+— Não fica tentando levantar sozinho, Lias. Pede ajuda pro Kord.
 
 Hardman segurou a mão dele.
 
@@ -102,13 +102,11 @@ Kurt abaixou-se e abraçou-o. O engenheiro passou os braços pelas costas do rap
 
 O rapaz sorriu e pegou a bolsa que havia deixado junto à bancada. Acompanhei-o até a entrada.
 
-— Obrigado, Kurt.
+— Valeu por ter ido atrás da gente, Kurt.
 
-— Não precisa agradecer.
+O sujeito olhou na direção da oficina.
 
-O sujeito olhou pra mim.
-
-— Cuida do Lias aí.
+— Cuida do Lias aí, Badrock.
 
 — Pode deixar.
 
@@ -140,9 +138,11 @@ Stellar disse que alguns transportes haviam saído antes de perderem contato com
 
 Nox abriu a relação das solicitações.
 
-— Tem gente pedindo pouso aqui. A gente não tem espaço nem pra quem tirou dos destroços da tua nave.
+— Tem gente pedindo pouso aqui. Ainda tem sobrevivente da Fera dormindo nas oficinas, Badrock.
 
-— Pois vamos ter que arranjar — respondeu Stellar.
+Stellar examinou a relação.
+
+— Vamos ver quem consegue receber mais gente nos depósitos.
 
 O homem que estava com ela saiu pra falar com Ulysses. Nox pediu que encaminhasse as solicitações aos responsáveis pelas plataformas mais afastadas.
 
@@ -154,7 +154,7 @@ Havia gente dormindo perto das entradas dos alojamentos. Algumas das bancadas de
 
 — Voltou, querido.
 
-— Voltei. Cadê o Buni?
+— Cadê o Buni, June? Quero ver os pequenos.
 
 — Tava ajudando a levar umas coisas pro alojamento de cima. Não vi ele desde que o pessoal começou a chegar das oficinas.
 
@@ -162,7 +162,7 @@ Kord pegou dois recipientes que a mulher entregava aos moradores. Deixamos um de
 
 Vivian tava guardando uma porrada de embalagens dentro de um armário. Assim que me viu, deixou o que segurava sobre a bancada e veio me abraçar.
 
-— Tô bem, ruiva. Tô bem.
+— Cuidado com esse lado aqui, ruiva. Ainda dói um pouquinho.
 
 Ela afastou-se um pouquinho e apontou pra faixa que aparecia junto à minha camisa.
 
@@ -178,13 +178,13 @@ Vivian parou de mexer na faixa.
 
 A ruiva olhou pro Kord. Fiz o sinal que ela utilizava quando queria perguntar alguma coisa.
 
-— Ela quer conversar contigo. Disse que tem gente que consegue fazer umas coisas parecidas com o que tu faz. Mexer nas células e entender o que tem lá dentro. Disse que talvez consiga te ajudar a entender melhor.
+— Ela quer conversar com você, Vivian. Disse que tem gente que consegue fazer umas coisas parecidas com o que você faz. Mexer nas células e entender o que tem lá dentro. Talvez consiga te ajudar a entender melhor.
 
 Vivian apontou pra si mesma e fez alguns sinais.
 
 — Quer saber se ela conhece alguém da espécie dela — traduziu Kord.
 
-— Não sabe de onde tu veio, ruiva. Mas pode perguntar um monte de coisa pra ela quando se encontrarem.
+— Ainda não sabe de onde você veio, ruiva. Mas quer te conhecer.
 
 A mulher assentiu devagar. Tirou a faixa e examinou a região do ferimento. Depois fez um sinal que eu conhecia bastante bem.
 
@@ -210,17 +210,15 @@ Buni apareceu junto à entrada. Tinha o rosto molhado e uma das mangas da roupa 
 
 A voz dele falhou. Tentou falar de novo e começou a chorar.
 
-— Que foi, grandalhão?
-
-Ele agarrou minha jaqueta com as duas mãos.
+Ele agarrou minha jaqueta com as duas mãos. Tentei segurá-lo pelos ombros.
 
 — Eles pegaram os meus meninos, Jasmey!
 
 Kord aproximou-se.
 
-— Quem pegou, Buni?
+— Buni, cadê a Madame? — perguntou Kord.
 
-— Os... os Dales, Kord!
+— Foram os Dales, Kord! Os Dales!
 
 O sujeito soltou minha roupa e bateu com a mão na bancada. Os recipientes que Vivian tinha acabado de guardar caíram no chão. Kord tentou segurar-lhe o braço, e o grandalhão empurrou o careca com tanta força que ele bateu contra o armário.
 
@@ -258,7 +256,7 @@ A mulher de merda queria Silver.
 
 O sujeito dizia que os dois estavam em boas condições e que seriam devolvidos quando entregassem a menina. Kord voltou a reproduzir uma parte do registro e ampliou a identificação.
 
-— Tu viu isso quando? — perguntei.
+— Quando recebeu essa mensagem, Buni?
 
 — A Madame recebeu... Me mostrou antes de eu sair pra procurar o Ulysses. Eu tava ajudando a levar as coisas. Ela tinha ido com os meninos buscar umas roupas no alojamento. Os caras vieram quando o pessoal tava saindo. Ela tentou ficar com os pequenos, Jasmey. Tiraram eles dela. Fui atrás dos caras, mas não achei a nave. Não achei nada!
 
@@ -268,7 +266,7 @@ O grandalhão começou a soluçar.
 
 Segurei o braço dele.
 
-— Vamos procurar a Madame.
+— Vem comigo. A gente precisa achar a Madame primeiro.
 
 Kord devolveu o comunicador a Buni e pediu que Vivian viesse conosco. A ruiva colocou a bolsa junto ao corpo. O grandalhão levantou-se, limpou o rosto com a manga e seguiu na frente.
 
@@ -280,7 +278,7 @@ O grandalhão parou.
 
 — Pra onde?
 
-— Disse que precisava encontrar uma embarcação. Pediu que avisasse o teu pessoal se viesse alguém procurar por ela.
+— Disse que precisava encontrar uma embarcação. Pediu que avisasse o pessoal da oficina se viesse alguém procurar por ela.
 
 Kord pegou o comunicador. Tentou chamar Madame, mas não conseguiu estabelecer contato. Vivian apontou pro comunicador do careca e pediu que chamasse Silver também. Kord tentou o contato que os moradores utilizavam no alojamento. Ninguém respondeu.
 
@@ -292,7 +290,9 @@ Stellar perguntou o que tinha acontecido. Buni mostrou o comunicador. Enquanto e
 
 — Ela falou com o pessoal da plataforma de cima — respondeu ele. — Pediu um transporte.
 
-— Com a Silver?
+Aproximei-me do painel.
+
+— Tem registro de quem embarcou com ela?
 
 O sujeito abriu a relação de comunicações. Stellar chamou o responsável pela plataforma. O homem confirmou que uma mulher acompanhada de uma garota tinha saído em uma embarcação de passageiros. Madame havia pedido que a deixassem num posto de encontro fora da comunidade.
 
@@ -302,9 +302,9 @@ O sujeito abriu a relação de comunicações. Stellar chamou o responsável pel
 
 Kord aproximou-se do painel.
 
-— Onde foi?
+— Passa a posição pra gente, meu caro.
 
-O homem indicou a posição que o piloto havia transmitido. Ficava perto de um dos postos de transporte que já não eram utilizados com frequência desde os ataques do Império.
+O homem encaminhou a posição que o piloto havia transmitido. Ficava perto de um dos postos de transporte que já não eram utilizados com frequência desde os ataques do Império.
 
 O careca pediu que Buni abrisse novamente as instruções que acompanhavam a mensagem. Comparou as posições.
 
@@ -318,9 +318,7 @@ Agarrou a lateral da mesa. Dessa vez não conseguiu levantar a estrutura. Baixou
 
 Fiquei olhando pra posição do posto. A mulher tinha arranjado uma maneira de levar Silver até os Dales enquanto o Buni procurava ajuda.
 
-— Kord, consegue falar com o piloto?
-
-— Tô tentando.
+Kord abriu o canal do transporte assim que recebeu a posição.
 
 Hardman aproximou-se da bancada. Pediu que Nox lhe mostrasse a hora em que a solicitação de desembarque fora registrada.
 
@@ -344,9 +342,9 @@ O engenheiro voltou a olhar pro registro da mensagem.
 
 Buni ergueu a cabeça.
 
-— A Madame também?
+— E a Madame, Hardman?
 
-— Vamos procurar por ela também. Ainda não sabemos se a Madame conseguiu voltar.
+— Ainda não sabemos se conseguiu voltar, Buni. Precisamos procurar por ela também.
 
 O grandalhão limpou o rosto com as mãos. Vivian aproximou-se e fez sinal de que queria ver a mensagem novamente. Kord passou o registro pra ruiva.
 
@@ -354,21 +352,19 @@ O grandalhão limpou o rosto com as mãos. Vivian aproximou-se e fez sinal de qu
 
 Buni olhou pra mim.
 
-— E a Madame?
+— Não deixa a Madame lá, Jasmey.
 
-— A Madame também. E a Silver.
+— Vamos atrás dela e da Silver também, grandalhão.
 
 O sujeito assentiu várias vezes.
 
 Ulysses puxou uma cadeira e sentou-se perto da bancada.
 
-— O que tu pretende fazer, Badrock?
+— Se for procurar essas pessoas, Badrock, vai precisar de uma embarcação.
 
 Olhei pra imagem de Luméria que Nox havia deixado aberta em outro painel.
 
-— Ir até a Lebargan.
-
-— Com que nave?
+— Quero chegar à Lebargan. É pra lá que levaram os meninos.
 
 Não respondi imediatamente. A Costurada tinha voltado com uma porrada de feridos e ainda tava sendo utilizada pelas equipes que procuravam gente nos destroços. A Fera era aquela montanha de metal que eu tinha visto durante a descida.
 
@@ -380,9 +376,9 @@ Ulysses virou-se pra ela.
 
 — Já levou o último grupo pro posto de baixo. O piloto vai voltar pra buscar material.
 
-— Não é uma nave de guerra.
+— Não é uma nave de guerra, Stellar.
 
-— E quem aqui tem uma nave de guerra, Ulysses? O pessoal já começou a preparar a Boêmia pra levar carga fora de Noxara. Vamos falar com o piloto.
+— Nenhuma das nossas é, Ulysses. O pessoal já começou a preparar a Boêmia pra levar carga fora de Noxara. Vamos falar com o piloto.
 
 O homem não respondeu.
 
@@ -390,9 +386,11 @@ Nox perguntou ao Hardman se havia conseguido identificar os pontos de acesso da 
 
 — Tenho parte da estrutura. Algumas regiões foram modificadas durante a recuperação de Belzetar. Só poderei verificar as diferenças quando estivermos suficientemente próximos.
 
-— E se a gente chegar perto? — perguntei.
+Apontei para os registros que Hardman havia separado.
 
-— Precisaremos descobrir por onde entrar. E de uma forma de sair.
+— Dá pra usar essas coisas pra achar uma entrada quando chegar perto?
+
+— Sim, Jasmey. Mas não adianta encontrar uma passagem sem planejarmos a retirada.
 
 Olhei pro Buni. O sujeito tava sentado ao lado de Vivian, tentando fazer o que a ruiva pedia pra conseguir respirar melhor. Galáxia apareceu na oficina e perguntou por que tinham chamado o pessoal das plataformas.
 
@@ -426,7 +424,7 @@ Hardman virou-se pra Ulysses.
 
 Ulysses levantou-se e foi até o painel que ainda mostrava Luméria. Ficou examinando a imagem.
 
-— Tu acha que aquela mulher vai parar lá? — perguntou.
+— Será que aquela mulher vai parar em Luméria? — perguntou.
 
 Ninguém respondeu.
 
@@ -434,7 +432,7 @@ Ninguém respondeu.
 
 Stellar cruzou os braços.
 
-— E tu quer continuar esperando pra descobrir?
+— E vamos continuar esperando pra descobrir?
 
 Ulysses olhou pra projeção durante mais um tempo. Depois chamou dois homens que aguardavam junto à entrada.
 
@@ -444,7 +442,7 @@ Os dois saíram.
 
 O sujeito virou-se pra mim.
 
-— Vou ajudar a tirar teu pessoal de lá. Mas não vou deixar essa comunidade sem gente pra proteger os moradores.
+— Vou ajudar a tirar seu pessoal de lá, Badrock. Mas não vou deixar a comunidade sem gente pra proteger os moradores.
 
 — Nem quero que deixe, cara.
 
@@ -464,7 +462,7 @@ Buni levantou-se.
 
 Segurei o braço dele.
 
-— E vai. Só preciso que tu faça uma coisa antes. Ajuda a carregar o que a Vivian separar. Quando a gente entrar naquela nave, tu vai precisar das duas mãos livres pra tirar os pequenos de lá.
+— Vem me ajudar a preparar as coisas, grandalhão. Carrega o que a Vivian separar agora. Lá dentro, vai precisar das duas mãos livres pra tirar os pequenos de lá.
 
 Ele assentiu. Pegou a primeira embalagem que a ruiva lhe ofereceu e ficou esperando a próxima.
 
@@ -518,9 +516,9 @@ Hardman chegou acompanhado de Zekko. O engenheiro trouxe a bolsa consigo, e o ou
 
 Rigel foi ver o que podia retirar da cabine. Ajudei Zekko a carregar o carrinho pela rampa e pedi a Galáxia que trouxesse um dos bancos que haviam tirado do compartimento de carga. Colocamos o banco junto à parede, onde Hardman podia apoiar a perna durante a viagem.
 
-— Tá confortável aí, engenheiro?
+— Dá pra viajar com a perna desse jeito, Hardman?
 
-— Estaria mais confortável se a nave tivesse condições de nos proteger.
+— Dá, Jasmey. Estaria mais confortável se a nave tivesse condições de nos proteger.
 
 Olhei pela abertura da cabine. A Boêmia devia ter passado boa parte da existência transportando coisas que ninguém mais queria.
 
@@ -532,13 +530,9 @@ Hardman assentiu. Pedi que me mostrasse o que havia conseguido separar dos regis
 
 — Dependerá das embarcações que estiverem na região. E da reação dos Dales.
 
-— Tá bom. Quando precisar de mim, me chama.
+— Então vamos conferir os acessos juntos quando chegar a hora, Hardman. Me chama quando estiver pronto.
 
-O engenheiro levantou a cabeça.
-
-— Podemos começar a verificar o acesso assim que nos aproximarmos?
-
-— Claro, cara.
+O engenheiro levantou a cabeça e assentiu.
 
 Fui até a rampa. Ulysses conversava com Stellar sobre os transportes que permaneceriam em Noxara. June havia deixado mais alguns recipientes de água perto da entrada da plataforma. Ajudei a mulher a colocá-los no compartimento de carga.
 
@@ -560,11 +554,11 @@ Buni estava junto à rampa.
 
 Ele olhou pra nave.
 
-— A gente vai conseguir pegar eles, né?
+— Os meninos devem tá esperando a gente, Jasmey.
 
 Pensei no que tinha prometido ao sujeito antes de sair de Noxara da outra vez. Dessa vez não consegui responder logo.
 
-— Vou fazer tudo que puder, Buni.
+— Vou fazer tudo que puder pra trazer vocês de volta juntos, Buni.
 
 O grandalhão assentiu. Passei o braço pelo ombro dele e entramos juntos. Vivian indicou o banco junto ao dela. Buni foi se sentar com a ruiva, e eu segui até a cabine.
 
