@@ -2,7 +2,7 @@ A Galáxia desceu antes de mim. Dois Dales vinham na direção da Boêmia, e a m
 
 — Larga isso aí — disse o sujeito.
 
-— Larga tu.
+— Larga a sua primeiro.
 
 O outro Dale tentou chegar ao lado da rampa. Saí da embarcação e apontei a pistola pra ele.
 
@@ -12,7 +12,7 @@ Reconheci o rapaz quando virou a cabeça. Era o Cisco. Tinha uma proteção junt
 
 — Badrock?
 
-— O próprio.
+— Abaixa essa porra aí, Cisco.
 
 Cisco recuou um pouco, procurando alguma coisa atrás de mim. O companheiro dele abriu a comunicação pelo bracelete.
 
@@ -58,7 +58,7 @@ Nox examinou as leituras.
 
 — Consigo comparar com os arquivos de Silens.
 
-— Pois leva essa porra contigo.
+— Então fica com o Cronógrafo. Eu já guardei as frequências no comunicador.
 
 O careca entregou-lhe o Cronógrafo. Nox guardou-o junto ao painel. Kord pegou uma das armas que os moradores tinham trazido e prendeu-a à cintura. Hardman abriu a bolsa e retirou o estojo do Astrolábio.
 
@@ -66,9 +66,9 @@ O careca entregou-lhe o Cronógrafo. Nox guardou-o junto ao painel. Kord pegou u
 
 Zekko pegou o estojo.
 
-— Não vou desmontar essa coisa pra fazer passar por uma porta, engenheiro.
+— Avisa o Nox que não vou desmontar essa coisa pra fazer passar por uma porta, engenheiro.
 
-— Ninguém está pedindo que a desmonte.
+— Peço que a protejam, Zekko. Não que a desmontem.
 
 — Melhor ainda.
 
@@ -80,7 +80,7 @@ Nox confirmou que tinha as referências necessárias. Pedi a Stellar que levasse
 
 — Se a gente não responder, não venham atrás de nós sem saber onde estamos — disse ela.
 
-— Tô ligado, querida — respondeu o careca.
+— Se conseguir, manda a última posição antes de fechar o canal, querida — respondeu o careca.
 
 Zekko olhou pro Hardman.
 
@@ -94,9 +94,9 @@ Fiquei com Kord, Vivian, Buni, Galáxia e o engenheiro. Alguns moradores tinham 
 
 Buni aproximou-se.
 
-— Os meninos podem tá lá?
+— Será que o Vek levou os meninos pra enfermaria, Jasmey?
 
-— Podem. A gente vai ter que perguntar pra alguém.
+— Não sei, grandalhão. Se encontrar alguém que tava lá, a gente pergunta.
 
 O grandalhão apertou as mãos uma contra a outra. Vivian fez sinal pra que ele a acompanhasse.
 
@@ -106,15 +106,15 @@ Galáxia foi até a saída. Tinha escutado alguma coisa do outro lado da parede.
 
 A mulher me mostrou uma escada que levava à passagem superior. Dois Dales atravessavam o corredor acima da gente. Um deles carregava uma caixa, e o outro tinha uma arma apoiada contra o peito.
 
-— Tem como chegar perto daquele lugar sem passar pela doca? — perguntou ela.
+— Aquela escada dá pros alojamentos, Jasmey?
 
-— Tem. Quando eu era moleque, saía por aí pra não ter que passar pelos instrutores.
+— Dá pra chegar por ali. Quando eu era moleque, passava por lá pra não encontrar os instrutores.
 
 Apontei pra passagem junto à escada. A mulher olhou pra cadeira do Hardman.
 
-— E por baixo?
+— O Hardman não vai subir essa escada na cadeira.
 
-— Dá pra chegar pelo elevador de carga.
+— Tem um elevador de carga do outro lado, querida.
 
 Hardman pediu que eu mostrasse a região no painel. Indiquei o lugar onde ficavam os elevadores e a passagem que dava acesso aos alojamentos. O engenheiro encontrou uma das estruturas nos registros que havíamos guardado.
 
@@ -158,7 +158,7 @@ O homem olhou pra Buni. Reconheci a expressão que costumava fazer quando um ins
 
 — Não devia ter voltado, Badrock.
 
-— Pois voltei.
+— Tem dois moleques esperando o pai aqui, Vlad.
 
 Vlad veio pra cima de mim. Consegui afastar a espada com o braço de metal, mas o impacto fez a dor do meu lado esquerdo voltar. O sujeito tentou agarrar minha roupa. Dei uma pancada no peito dele com o ombro e ouvi um disparo atrás de mim.
 
@@ -206,15 +206,17 @@ O sujeito guardou o aparelho quando a plataforma parou. A porta abriu um pouco, 
 
 Hardman tentou acionar o controle de novo. O indicador se apagou.
 
-— Que foi isso?
+Apontei pro indicador apagado.
 
-— Perdemos alimentação.
+— Conseguiram desligar essa porra com a gente aqui dentro?
+
+— Perdemos alimentação, Jasmey.
 
 Buni colocou as mãos entre as duas partes da porta.
 
-— Dá pra abrir, Jasmey.
+— Se puxar aqui, dá pra abrir, Jasmey.
 
-— Espera um pouco, grandalhão.
+— Espera o Hardman olhar onde paramos, grandalhão.
 
 O Hardman verificou se a plataforma havia parado na altura correta. Conseguíamos enxergar parte do corredor pela abertura, mas o piso do elevador ficara um pouquinho abaixo do outro. O engenheiro pediu que Buni tentasse afastar uma das partes da porta. O grandalhão conseguiu abrir espaço suficiente pra passarmos.
 
@@ -272,7 +274,7 @@ Um deles tinha o tricórnio branco. Reconheci o Dock.
 
 — Jasmey!
 
-— Ô, Dock! Dá pra gente passar?
+— Ô, Dock! Tem gente ferida com a gente!
 
 O sujeito olhou pra mim e pros homens que estavam comigo. Tinha a espada na mão.
 
@@ -308,19 +310,19 @@ O Kord olhou na direção da torre.
 
 — Dá pra chegar ali, Badrock.
 
-— E depois?
+— Não quero ficar preso de novo, careca.
 
 — Tem um acesso do lado de trás. Vi os caras descendo por lá.
 
 A Galáxia examinou o lugar.
 
-— Eu consigo ir contigo.
+— Posso ir junto, Kord.
 
 O careca pediu que aguardasse. Tentou chamar Stellar mais uma vez e recebeu uma resposta interrompida. Ouvi o nome do Zekko antes que a voz desaparecesse. Kord encaminhou a posição em que estávamos e pediu que não retornassem pelo convés.
 
 — Vou ver se consigo liberar a passagem — disse ele.
 
-— Eu vou contigo.
+— Fica com o Hardman, Galáxia. Eu vou com o careca.
 
 Corremos até uma das estruturas que sustentavam as velas. Galáxia ficou junto ao pessoal enquanto atravessávamos. Tinha uma porrada de cabos presos ao piso. Kord precisou pular um deles e quase perdeu o equilíbrio. Alcancei o sujeito perto da base da torre.
 
@@ -426,17 +428,17 @@ O desgraçado abriu os braços. Abracei-o com tanta força que o sujeito começo
 
 Afastou-se um pouquinho e olhou pro meu rosto.
 
-— E tu também, pelo jeito.
+— E você também, pelo jeito.
 
 Comecei a rir. O filho da puta tinha voltado.
 
 O careca chamou-o de longe. O’reilly virou a cabeça, e eu consegui enxergar a parte da orelha que faltava junto à proteção. O sujeito levou a mão até o lugar quando percebeu que tava olhando.
 
-— Não faz essa cara, irmão. Ainda consigo ouvir tu falando merda.
+— Não faz essa cara, irmão. Ainda consigo ouvir você falando merda.
 
 Dei outra risada. Tinha vontade de xingar o desgraçado por ter passado tanto tempo sem dar notícia, mas a voz não saiu direito. Abracei-o outra vez.
 
-— Achei que tu tinha morrido, cara.
+— Achei que tivesse morrido, cara.
 
 Ele apertou minhas costas.
 
@@ -456,7 +458,7 @@ A mulher sorriu. Apontou pra proteção junto à orelha, e ele fez sinal de que 
 
 Hardman aproximou-se na cadeira. O barbudo se abaixou pra abraçá-lo.
 
-— O que fizeram com a tua perna, meu amigo?
+— Que porra fizeram com sua perna, meu amigo?
 
 — Posso perguntar o mesmo sobre sua orelha.
 
@@ -468,7 +470,7 @@ Kord ergueu uma mão.
 
 O’reilly foi até ele e apertou-lhe o ombro.
 
-— Tava pensando em te deixar ali pra ver se tu parava de cantar.
+— Tava pensando em te deixar ali pra ver se parava de cantar.
 
 O careca agarrou-lhe o braço e puxou-o pra perto. O barbudo o abraçou. Fiquei olhando pros dois. Tinha uma porrada de coisa que queria perguntar ao sujeito. Galáxia, que vigiava a passagem, chamou o pessoal.
 
@@ -490,11 +492,11 @@ Hardman abriu o painel.
 
 Olhei pro bicho. Tinha umas correias de carga presas à armação que o barbudo utilizava.
 
-— Tu trouxe essa porra dentro da nave?
+— Trouxe essa porra dentro do cargueiro?
 
 — Não ia deixar o cara em Noxara, irmão.
 
-— Como é que tu saiu da Fera?
+— Como conseguiu sair da Fera, irmão?
 
 O’reilly olhou pra criatura.
 
@@ -514,7 +516,7 @@ O barbudo fez uma pausa.
 
 Olhou pro Kord.
 
-— Soube que vocês tavam vivos quando ela me mostrou as mensagens do pessoal da Vega. A gente tava indo pra um posto quando chegou o aviso da Lebargan. Tentei falar contigo, mas ninguém respondeu.
+— Soube que vocês tavam vivos quando ela me mostrou as mensagens do pessoal da Vega. A gente tava indo pra um posto quando chegou o aviso da Lebargan. Tentei falar com vocês, mas ninguém respondeu.
 
 O careca mostrou o comunicador.
 
@@ -566,7 +568,7 @@ Fiquei olhando praquela porra.
 
 Ele olhou pra mim.
 
-— Desde quando tu sabe fazer isso?
+— Desde quando sabe montar essa porra, irmão?
 
 — Depois eu te conto, irmão!
 
