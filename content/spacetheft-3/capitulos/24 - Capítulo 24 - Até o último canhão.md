@@ -1,1 +1,617 @@
+O piloto da Carvoeira perguntou se a gente tinha um modo de entrar em contato com a Fera que não dependesse dos relés. Kord mostrou-lhe a identificação que havia guardado e disse que tentaria estabelecer uma comunicação direta assim que estivesse ao alcance.
 
+Passamos algumas horas examinando os registros que o O’reilly havia encaminhado. O piloto calculou a região em que poderíamos encontrar a Fera caso ela ainda estivesse próxima da trajetória indicada pelo barbudo. Hardman pediu que mantivesse distância do local em que haviam avistado a Lebargan.
+
+— Não adianta nada chegar lá e não conseguir voltar, Jasmey.
+
+— Eu sei.
+
+O sujeito olhou pra mim. Devia estar esperando que reclamasse.
+
+Quando nos aproximamos da região indicada, o piloto recebeu uma transmissão de um dos transportes que faziam serviço pra Fera. O homem havia sido instruído a não prosseguir até o ponto de entrega. Tinha ouvido O’reilly falar a respeito de embarcações dos Dales, mas não sabia onde estava a nave.
+
+Kord mostrou ao piloto uma das leituras do Cronógrafo. O sujeito comparou-a com as informações do radar e encontrou um sinal que se deslocava na direção de Vésper.
+
+— É a Fera, Badrock.
+
+O careca abriu a comunicação.
+
+— Ô, barbudo! Tá ouvindo?
+
+A resposta veio depois de algumas tentativas.
+
+— Aqui é a Fera. Identifique-se.
+
+Reconheci a voz do Barek.
+
+— SOU EU, PORRA!
+
+— Capitão?
+
+— Cadê o O’reilly?
+
+— Tá aqui. A gente precisa sair dessa região.
+
+O piloto da Carvoeira olhou pra imagem que acabara de aparecer no painel. Havia duas embarcações seguindo a Fera, e uma terceira indicação desapareceu quando o radar tentou examinar a região mais afastada.
+
+— É a Lebargan — falei.
+
+O homem começou a reduzir o impulso.
+
+— A gente não combinou isso.
+
+Hardman perguntou ao Barek se conseguiriam receber a Carvoeira. O piloto respondeu que estavam tentando alcançar uma região em que seria possível abrir a passagem da doca sem expor o transporte aos disparos.
+
+— Não vou botar minha nave no meio disso — disse o homem da Carvoeira.
+
+— Se tiver como chegar numa doca sem passar por aquelas naves, deixa a gente lá. Depois tu sai.
+
+Barek pediu que esperássemos. Lessa apareceu na comunicação e mandou o piloto afastar-se da trajetória que havia escolhido. A Fera começou a mudar de direção. O careca acompanhou a indicação no painel e mostrou ao homem a posição que Lessa havia encaminhado.
+
+Conseguimos nos aproximar pelo lado da Fera que ainda conservava os emissores de barreira em funcionamento. O piloto da Carvoeira xingava a cada aviso que surgia no painel. Hardman conferiu com ele o código de autorização de entrada que Lessa havia encaminhado.
+
+Vi um dos mastros da Fera passar acima de nós. Havia uma parte da vela enrolada em torno de uma das estruturas que sustentavam o tecido. A plataforma da doca tava livre, e um dos trabalhadores havia acendido as luzes de aproximação.
+
+A Carvoeira pousou. Seel abriu a escotilha e desceu primeiro. Kord veio atrás dele.
+
+— Valeu, cara — falei ao piloto.
+
+— Eu não conheço vocês.
+
+— Melhor ainda.
+
+Hardman entregou-lhe a confirmação do desembarque. O sujeito pediu que saíssemos logo e chamou Lessa pra combinar a retirada da nave.
+
+O’reilly apareceu no fim da plataforma. Corri até ele.
+
+— Que porra tu tava fazendo, irmão?
+
+— Tentando descobrir pra onde eles iam.
+
+— E achou?
+
+O barbudo apontou na direção da popa.
+
+— Encontraram a gente antes.
+
+A Fera estremeceu. O piloto da Carvoeira pediu autorização pra partir, e O’reilly abriu a comunicação com Lessa. A mulher conseguiu preparar uma saída que mantinha a Carvoeira afastada das embarcações que nos acompanhavam.
+
+Fomos pro comando. Passei por Dalia e dois trabalhadores que levavam um conjunto de peças na direção das máquinas. A mulher pediu que avisasse o Hardman de que ainda não conseguia alimentar as unidades de correção do lado esquerdo. O engenheiro foi com ela.
+
+Barek estava no assento principal. Lessa acompanhava a indicação das embarcações que nos seguiam.
+
+— Como tá a nave? — perguntei.
+
+O piloto mostrou a relação dos danos. Tínhamos perdido parte da proteção da popa durante a fuga, e uma das unidades de propulsão não conseguia manter a potência. Zekko havia isolado a região atingida.
+
+— Dá pra usar os canhões?
+
+Lessa apontou pros três postos que ainda respondiam.
+
+— Temos gente em dois. O outro tá vazio.
+
+— Pois arranja alguém.
+
+O’reilly abriu a relação dos trabalhadores.
+
+— Jasmey, a gente tá tentando sair daqui.
+
+— E pra onde vocês tão indo?
+
+— Pra região de Noxara. Temos gente que pode receber a tripulação se precisar.
+
+Barek levantou-se quando me aproximei. Sentei no lugar dele e coloquei o tricórnio sobre o painel.
+
+— Continua aqui comigo, cara.
+
+Ele assentiu e ocupou o assento auxiliar. Lessa foi até o outro painel. Pedi ao Kord que verificasse os sinais das embarcações menores e encaminhasse as posições ao pessoal dos canhões.
+
+A região escura apareceu na imagem da popa. Aos poucos consegui distinguir as torres da Lebargan. A nave havia deixado parte da barreira de ocultação aberta e vinha acompanhando nosso deslocamento.
+
+Puta merda. Tinha passado tantas voltas imaginando como voltaria praquela nave. Nunca tinha imaginado que estaria sentado nos controles da Fera, com uma porrada de canhões apontados pra minha antiga casa.
+
+— Abre a comunicação na frequência Dale, irmão.
+
+O’reilly tentou. Recebemos a identificação de um posto da Lebargan, seguida de uma solicitação de abordagem.
+
+— Aqui é o capitão Jasmey Badrock. Quero falar com a capitã.
+
+A imagem de Nastácia apareceu no painel. A mulher estava sentada, com uma das mãos sobre o apoio da cadeira. O lado desfigurado do rosto permanecia voltado pra projeção.
+
+— Badrock.
+
+— Boa volta, capitã.
+
+Ela examinou alguma coisa que lhe mostraram fora da imagem.
+
+— Sua nave acompanhou nossas embarcações de reconhecimento sem autorização.
+
+— É, o meu amigo tava curioso. Tu sabe como é.
+
+— Entregue o comando da nave. Enviarei uma equipe para recolhê-lo.
+
+— E o pessoal daqui?
+
+— Não sofrerá consequências se atenderem às instruções.
+
+O’reilly se aproximou do painel.
+
+— Podemos acertar a saída do pessoal, minha amiga. Tem gente aqui que não tem nada a ver com os Dales.
+
+Nastácia olhou pra ele.
+
+— Não negociarei com sua tripulação. O Badrock conhece as condições.
+
+Olhei pro tricórnio. A mulher queria a porra da chave que eu carregava dentro da jaqueta. Se entrasse na Lebargan, não teria garantia de que deixaria os outros em paz. Nem de que conseguiria voltar pra buscar Silver.
+
+— Vai ter que vir me buscar, então, capitã.
+
+Desliguei a comunicação.
+
+— Irmão — disse O’reilly.
+
+— Manda o pessoal dos canhões ficar pronto.
+
+O barbudo não saiu do lugar.
+
+— Não temos gente suficiente.
+
+— Temos dois canhões funcionando. Dá pra tirar aquelas naves do caminho.
+
+Ele olhou pro Barek. O piloto continuava examinando as leituras.
+
+— Vou organizar a saída de quem não estiver trabalhando nos postos — disse O’reilly. — Se precisarmos abandonar a Fera, não quero ficar procurando gente pelos alojamentos.
+
+— Faz isso, irmão.
+
+O barbudo chamou Lessa e combinou com ela a utilização das docas. Depois encaminhou uma mensagem aos contatos de Noxara. Pediu que mantivessem os transportes afastados da nossa posição e que preparassem um lugar pra receber os trabalhadores.
+
+Hardman chamou pelo comunicador.
+
+— Jasmey, recuperamos parte da alimentação. Não tente utilizar todas as unidades de correção de uma vez.
+
+— Tá bom.
+
+— E não consigo garantir que os emissores continuarão funcionando caso recebamos novos disparos.
+
+Barek indicou as duas embarcações que se aproximavam. Uma delas havia começado a vir pelo lado de onde a Carvoeira acabara de sair.
+
+— Fechar a entrada — mandei.
+
+Lessa recebeu a confirmação da doca. A Carvoeira já havia deixado a região, e a mulher pediu que o responsável pelo posto fechasse o acesso.
+
+Virei a Fera na direção da embarcação mais próxima. A porra da nave demorava muito mais pra responder que qualquer subnave que eu conhecia, mas o Barek sabia distribuir o impulso entre as unidades. Pedi que me ajudasse a concluir a curva.
+
+— Canhão de proa, tá me ouvindo?
+
+— Tô, capitão.
+
+Reconheci a voz do sujeito que Genrir havia colocado pra trabalhar na torre durante nossos primeiros serviços. Disse a ele que acompanhasse a embarcação que apareceria na frente da Fera.
+
+Kord confirmou a posição do outro sinal. Lessa orientou o trabalhador da torre lateral enquanto eu mantinha a nave inclinada.
+
+A embarcação dos Dales disparou. Vi a proteção da proa se iluminar diante de nós.
+
+— Agora, cara!
+
+O canhão da Fera acertou a parte dianteira da nave. O sujeito da torre gritou pelo comunicador. A embarcação se afastou da nossa trajetória, com uma parte da cobertura aberta. A outra tentou acompanhá-la e recebeu um disparo da torre lateral.
+
+— AÍ, PORRA!
+
+Barek começou a sorrir. Acionei os propulsores e mandei que Lessa mantivesse a comunicação com os dois postos.
+
+A Lebargan virou-se. As torres que antes estavam escondidas atrás do casco apareceram na projeção. Kord me avisou de que as duas embarcações menores estavam retornando na direção dela.
+
+— A gente tem que sair do alcance daquela merda — disse o careca.
+
+— É o que eu tô fazendo.
+
+A Fera recebeu um golpe na região lateral. O painel piscou, e Barek precisou compensar o movimento da nave. O homem da torre de proa avisou que havia perdido a leitura do alvo.
+
+— Hardman!
+
+— A barreira está interrompida naquele setor. Vou tentar recuperar a alimentação.
+
+Outro golpe atingiu a proteção junto à base de um dos mastros. Lessa chamou os trabalhadores que estavam no convés. Um deles respondeu que parte do caminho até a torre tava obstruída.
+
+— Manda eles descerem — falei.
+
+A mulher encaminhou a ordem. Barek mostrou que uma das unidades de correção começava a apresentar falhas.
+
+— Capitão, não temos como manter essa trajetória com a Lebargan atrás.
+
+Olhei pra carta. A órbita de Noxara aparecia junto à indicação da nossa posição. Se conseguisse alcançar a região onde nos esperavam os transportes, talvez pudesse tirar os trabalhadores dali antes que a mulher acabasse com os emissores de proteção.
+
+— Vamos pra Noxara.
+
+Lessa ergueu a cabeça.
+
+— Capitão, tem gente lá embaixo.
+
+— Quero passar longe dos terminais. Fala com o pessoal que vai buscar a gente.
+
+O’reilly voltou ao comando. Tinha mandado os trabalhadores que não precisávamos nos canhões ou nas máquinas seguirem pras docas.
+
+— A Tala recebeu nosso aviso — disse ele. — Tem dois transportes que podem vir buscar gente assim que a gente sair de perto da Lebargan.
+
+— Manda que fiquem longe dos disparos.
+
+Hardman entrou no comando com uma ferramenta na mão. O sujeito tinha uma mancha de graxa no rosto.
+
+— Jasmey, as unidades que ainda funcionam não vão suportar a aproximação se continuarmos recebendo disparos. Precisamos começar a retirar a tripulação.
+
+— Ainda dá pra manter eles longe das docas enquanto a gente tira o pessoal.
+
+— E há pessoas dentro dessa nave.
+
+Olhei pro engenheiro.
+
+— Eu não vou entregar a Fera pra aquela mulher.
+
+O sujeito apoiou a ferramenta sobre o painel.
+
+— Você não precisa entregá-la. Precisa tirar as pessoas daqui.
+
+Barek pediu que olhássemos a imagem da Lebargan. A nave havia alterado a trajetória. Uma parte do casco tava virada na nossa direção, e as torres começaram a se mover.
+
+— Jasmey! — gritou Kord.
+
+O disparo passou perto da popa. O seguinte atingiu a região onde os emissores de proteção haviam parado de funcionar.
+
+A cadeira se deslocou debaixo de mim. O tricórnio caiu no chão, e uma das projeções desapareceu. Ouvi o barulho de uma placa que se soltou junto à entrada do comando.
+
+Barek tentou recuperar a indicação das unidades. Lessa chamou o posto das máquinas.
+
+Dalia respondeu. A mulher disse que Zekko havia fechado os acessos próximos à popa e que Seel tinha conseguido retirar os trabalhadores que alcançara antes do fechamento. Dois homens não tinham conseguido sair. Um dos trabalhadores havia visto os corpos perto do posto.
+
+— A gente perdeu a alimentação das torres de trás — disse Dalia.
+
+— E a de proa?
+
+— Ainda tá funcionando.
+
+Pedi que Barek voltasse a colocar a Fera na trajetória de Noxara. Hardman chamou Zekko e perguntou se conseguiriam manter os sistemas de navegação separados das unidades danificadas.
+
+— Tô tentando, porra! — respondeu o sujeito.
+
+O’reilly chamou a doca pelo próprio comunicador.
+
+— Lessa, vai pra doca. Quero que prepare a Costurada. Barek, quando conseguir sair daqui, vai atrás dela.
+
+A mulher assentiu. Antes de deixar o comando, mostrou a posição dos dois transportes que haviam respondido ao aviso.
+
+— Eles vão aguardar do outro lado de Noxara. Vou falar com o pessoal quando sair da nave.
+
+O barbudo veio até mim.
+
+— Vou verificar a passagem inferior, irmão. Tem gente tentando sair por lá.
+
+— Tá bom. Me avisa.
+
+Ele deu um tapinha no meu ombro e saiu atrás da Lessa.
+
+A superfície de Noxara apareceu no visor. Conhecia aquelas porras de montanhas feitas de pedaços de nave, mas daquela altura conseguia distinguir apenas as regiões mais iluminadas perto dos terminais. Pedi ao Barek que procurasse uma área afastada das construções.
+
+Kord veio até o meu assento.
+
+— A Lebargan continua vindo, Badrock.
+
+— Manda o cara da proa virar o canhão.
+
+— Tá quase todo mundo nas docas!
+
+— Então manda o que ainda tá lá!
+
+O careca chamou o posto. O trabalhador respondeu que não conseguia acompanhar a posição da Lebargan pelo painel. Parte das conexões havia sido danificada.
+
+Kord abriu a imagem externa. Comparou-a com a posição que aparecia nos instrumentos do comando e encaminhou ao sujeito a indicação de onde estava a nave. Pediu que aguardasse a confirmação antes de disparar.
+
+A Fera virou com o pouco impulso que ainda conseguíamos distribuir. Por alguns ectons, tive a porra da Lebargan inteira diante de mim.
+
+O canhão disparou.
+
+A descarga desapareceu junto à proteção da outra nave. Houve uma alteração de luz na região atingida. O sujeito da torre perguntou se havia acertado.
+
+— Acertou, cara! — gritei.
+
+Barek mostrou a indicação de temperatura de uma das unidades.
+
+— Não consigo manter isso, capitão.
+
+Hardman pediu ao trabalhador da torre que deixasse o posto e seguisse pra doca.
+
+— Não manda ele sair, porra!
+
+O engenheiro virou-se pra mim.
+
+— Jasmey, não temos mais condições de lutar!
+
+— A porra do canhão ainda tá funcionando!
+
+— E o que vai fazer quando esse canhão parar?
+
+O sujeito apontou pra imagem da nave. Havia uma porrada de regiões em vermelho, e as informações de algumas delas já nem apareciam.
+
+Olhei pra Lebargan. A mulher nem precisava se aproximar mais. Tínhamos ficado perto o suficiente de Noxara pra que os instrumentos mostrassem a superfície, e ainda recebíamos disparos.
+
+Pensei no Buni lá embaixo. Na Madame, nos meninos e na menina que tínhamos tirado de Abissar.
+
+— Barek, tira a gente da direção da cidade.
+
+O piloto começou a corrigir a trajetória. Acionei os propulsores que ainda respondiam. A porra da Fera mal se moveu.
+
+Zekko chamou Hardman. O homem havia conseguido isolar mais um dos setores, mas precisava sair das máquinas antes que a passagem fosse fechada. Dalia vinha com ele e alguns trabalhadores.
+
+— Saiam daí — respondeu o engenheiro. — Não tentem reativar nada.
+
+O’reilly entrou na comunicação.
+
+— Consegui liberar o acesso inferior. Tem gente vindo pra cá. A Lessa tá preparando a Costurada.
+
+— Vai com ela, irmão.
+
+— Tem mais um transporte perto da plataforma de serviço. Vou tentar levar o pessoal até lá.
+
+O sinal ficou ruim.
+
+— O’reilly?
+
+— Tô ouvindo. Vai tirando o pessoal daí, Jasmey.
+
+Nera chamou por outro canal. A mulher havia conseguido tirar os trabalhadores do recinto de Obscuro, mas a criatura continuava lá dentro. Um dos controles da abertura não funcionava mais.
+
+Hardman pediu que não tentasse se aproximar do bicho.
+
+— Eu só quero abrir a passagem. O bicho vai ficar preso aí, porra!
+
+Zekko respondeu que ainda conseguia liberar o acesso pelo controle de serviço. Nera disse que esperaria do lado de fora até que a abertura começasse a se mover.
+
+Hardman olhou pra mim.
+
+— Jasmey, vá para a doca.
+
+Balancei a cabeça.
+
+— Ainda dá pra desviar praquela região ali.
+
+Barek examinou a projeção da superfície.
+
+— A gente não tem como pousar isso, capitão.
+
+— Eu não falei em pousar! Dá pra tirar a porra da nave de cima da cidade!
+
+O homem tentou recuperar a indicação do último propulsor. Hardman chamou Kord e pediu que o ajudasse a encaminhar a posição aos contatos de Noxara.
+
+O disparo que atingiu a Fera em seguida fez desaparecer a imagem do visor.
+
+Bati contra o painel antes que conseguisse me segurar. Senti uma dor do caralho no lado esquerdo do corpo e caí junto ao assento. Alguma coisa atingiu a parte de trás da minha cabeça. Ouvi o Barek gritar, e a luz do comando apagou.
+
+Demorei um pouco pra conseguir abrir os olhos. Havia uma luz vermelha perto do chão. A porra da cadeira tava caída do meu lado, e o painel que ficava diante dela havia se partido.
+
+Kord tava chamando Hardman.
+
+Tentei me levantar e senti a perna ceder. Seel apareceu na entrada do comando. O androide levantou uma das placas que havia caído junto à passagem e veio na minha direção.
+
+— Jasmey, consegue mover a perna?
+
+— Consigo, porra.
+
+Mexi o pé. O sujeito ajudou-me a sentar.
+
+Hardman tava caído perto do painel auxiliar. Kord havia conseguido tirar uma parte da estrutura que prendia o casaco do engenheiro, mas ainda não conseguia mover a placa que repousava sobre a perna dele.
+
+— SEEL!
+
+O androide foi até os dois. Levantou a placa enquanto Kord puxava Hardman pelos ombros. O engenheiro soltou um grito e agarrou a perna.
+
+Barek conseguiu se levantar junto ao outro assento. Tinha sangue na boca. O piloto procurou os controles que ainda estavam funcionando.
+
+— Perdemos os propulsores, capitão.
+
+Olhei pro painel. Não conseguia enxergar mais porra nenhuma da superfície. As indicações que permaneciam acesas mostravam uma diminuição constante da altura.
+
+— Tenta o auxiliar.
+
+O homem fez o que pedi. Não houve resposta.
+
+Kord pegou a bolsa do Hardman. A alça havia ficado presa sob uma das peças do painel. O careca cortou a alça com a faca, abriu a bolsa e conferiu se o estojo do Astrolábio e a unidade de armazenamento continuavam dentro dela. Fechou-a e amarrou o que restara da alça em torno do próprio corpo.
+
+— Badrock, a gente tem que ir.
+
+Tentei chamar O’reilly. O comunicador tava no bolso da jaqueta, e precisei usar a mão boa pra tirá-lo.
+
+— Irmão?
+
+Nenhuma resposta.
+
+Chamei o sujeito de novo. O indicador de conexão nem sequer acendeu.
+
+Barek recebeu uma mensagem pelo aparelho que trazia preso à cintura. Lessa estava junto à Costurada e ainda conseguia utilizar a passagem da doca. Pediu que levasse os sobreviventes do comando até lá.
+
+Seel me ajudou a levantar. O careca colocou o braço do Hardman sobre os ombros e tentou fazê-lo andar. O engenheiro conseguiu apoiar um pé no chão, mas soltou outro grito quando tentou utilizar a outra perna.
+
+Barek apontou pra saída.
+
+— Vamos, capitão.
+
+Peguei o tricórnio do chão. Tinha uma parte da borda amassada. Coloquei-o na cabeça e saí com eles.
+
+A iluminação das passagens havia parado de funcionar. Barek levava uma lâmpada pequena e chamava pelos trabalhadores que ainda pudessem ouvi-lo. Encontramos dois perto da escada. Um deles tinha um ferimento no braço e não conseguia abrir a porta que levava à doca. Havia um homem caído junto à parede. Barek chamou-o pelo nome e se abaixou pra examiná-lo. Levantou-se e pediu que ajudássemos os dois que ainda conseguiam andar.
+
+Seel afastou a proteção deformada. Kord esperou que Barek confirmasse a passagem do trabalhador e veio com Hardman. Tinha aprendido um bocado de coisa com o Genrir, aquele desgraçado. Quando a Fera voltou a balançar e parte do piso cedeu, o careca conseguiu fazer o engenheiro se apoiar numa estrutura enquanto esperava que Seel encontrasse outro caminho.
+
+Atravessamos uma oficina. Dalia vinha do lado oposto com Zekko. O sujeito das máquinas carregava uma bolsa de ferramentas, e a mulher ajudava um trabalhador a manter-se de pé.
+
+— A Costurada tá lá embaixo! — disse Barek.
+
+Zekko mostrou outra passagem.
+
+— A escada caiu. Tem que ir por aqui.
+
+Seguimos com eles. Pedi a Dalia que tentasse chamar O’reilly. A mulher fez duas tentativas e balançou a cabeça.
+
+— O posto inferior não responde, capitão.
+
+— E o transporte?
+
+— Não sei. O barbudo tava indo pra lá quando saí das máquinas.
+
+Nera apareceu perto da entrada da doca. A mulher tinha um corte no braço e vinha acompanhada de um dos homens que a ajudavam a alimentar Obscuro.
+
+— Conseguiu abrir? — perguntou Zekko.
+
+— Começou a abrir. Aí caiu uma porrada de coisa na passagem. Não deu pra voltar.
+
+O sujeito olhou pra região de onde tínhamos vindo. Nera agarrou-lhe a roupa.
+
+— Não vai voltar lá, Zekko.
+
+Lessa apareceu junto à plataforma e mandou que entrássemos. A Costurada estava com a escotilha aberta, e havia trabalhadores acomodados junto às paredes do compartimento de carga. Lessa e os trabalhadores tinham retirado os recipientes que ocupavam parte do espaço pra conseguir levar mais gente.
+
+Seel ajudou Hardman a subir. Kord foi atrás dele. Barek levou o trabalhador ferido e voltou pra ajudar Dalia. Zekko chamou Nera, que entrou com o outro homem.
+
+Olhei pra passagem que levava às docas inferiores.
+
+— O’REILLY!
+
+Kord apareceu de novo junto à escotilha.
+
+— VEM, BADROCK!
+
+Tentei chamar o barbudo pelo comunicador. Nada.
+
+— Vai com o Hardman, careca.
+
+— Tu vem também!
+
+Olhei pra plataforma. Precisava encontrar o O’reilly. Precisava tirar aquela porra de nave de cima de Noxara. Nem sabia mais qual das duas coisas pretendia fazer primeiro.
+
+— Jasmey! — chamou Lessa. — Não vou conseguir manter a plataforma aberta!
+
+Abaixei-me junto à escotilha. Kord estendeu a mão.
+
+Do lado de dentro, Hardman havia conseguido se acomodar junto ao piso. O sujeito olhava pra mim, com os óculos tortos sobre o rosto.
+
+— Entre na nave, Jasmey.
+
+Fui entrar quando ouvi um estrondo do outro lado da doca. Uma parte do teto desceu entre a plataforma e a passagem. A Costurada balançou. Lessa gritou alguma coisa da cabine.
+
+Seel puxou-me pra longe da estrutura que caía. O androide ficou entre mim e a proteção da nave. Kord tentou alcançar meu braço, mas a plataforma começou a se mover.
+
+— CARECA, FECHA ESSA PORRA!
+
+— NÃO!
+
+A Costurada deslizou um pouco. Barek agarrou o Kord pela cintura e puxou-o pra dentro antes que o sujeito caísse pela abertura. Lessa acionou os propulsores pra impedir que a subnave tombasse.
+
+Seel me arrastou pra perto da parede. A plataforma cedeu junto à extremidade. Kord ainda tava berrando quando a escotilha começou a fechar.
+
+A Costurada se afastou. Vi a parte traseira da nave passar pela abertura da doca e desaparecer.
+
+— Temos que sair daqui — disse Seel.
+
+Havia uma abertura na proteção junto à passagem de serviço. O androide examinou a região. Indicou a câmara que os trabalhadores utilizavam pra acessar o exterior e abriu o armário de emergência. Ainda tinha dois trajes dentro dele.
+
+— Consegue vestir?
+
+— Consigo.
+
+O sujeito ajudou-me a colocar o traje. Guardei o tricórnio no compartimento externo do traje. Seel conferiu a vedação e colocou a própria proteção. Fechamos a porta interna. O painel da câmara indicava que a pressão exterior havia caído.
+
+Tentei chamar O’reilly mais uma vez, mas o comunicador nem conseguiu estabelecer a conexão. Seel abriu o canal do traje.
+
+— Há uma embarcação aproximando-se.
+
+Olhei pelo visor da câmara. Uma das naves dos Dales tava perto da Fera. O sujeito que a pilotava conseguiu manter a posição enquanto uma estrutura de acoplamento se estendia na direção de um dos acessos que ainda permaneciam inteiros.
+
+— Vai tentar entrar — disse o androide.
+
+A comunicação do traje emitiu um aviso. Reconheci a frequência.
+
+— Badrock. Identifique sua posição.
+
+Era o Vek.
+
+Fechei os olhos. Tinha vontade de falar um monte de merda praquele filho da puta. Tinha vontade de perguntar se ele sabia de onde a Lebargan tirava as crianças que treinávamos pra morrer por ela.
+
+Olhei pro Seel.
+
+— Se eu disser pra ele que a gente vai entrar, consegue me acompanhar?
+
+— Sim.
+
+— Não atira em ninguém.
+
+O androide olhou pra mim.
+
+— Jasmey, não temos como garantir nossa segurança.
+
+— Eu sei.
+
+Abri a comunicação.
+
+— Vek.
+
+Houve uma pausa.
+
+— Jasmey?
+
+— Tô na câmara perto da doca de manutenção. Tem um androide comigo. Não manda atirar, porra.
+
+— Permaneça aí.
+
+— Tem gente saindo da Fera. Deixa eles irem, cara. Fui eu que mandei continuar lutando.
+
+Vek pediu que repetisse a posição. Fiz o que mandou. A comunicação foi interrompida por alguns ectons.
+
+— Estamos abrindo o acesso. Desative suas armas.
+
+Retirei a pistola do suporte e deixei-a no chão da câmara. Seel desligou a unidade do braço. A abertura do outro lado se deslocou depois que os homens completaram o acoplamento e o painel confirmou a equalização da pressão.
+
+Vek entrou acompanhado de dois Dales. Tava com a arma na mão.
+
+Ergui os braços.
+
+O sujeito parou diante de mim.
+
+— O que foi que tu fez, Jasmey?
+
+Olhei pra ele. Atrás dos Dales, conseguia enxergar a parte interna da subnave.
+
+— Tira a gente daqui, irmão.
+
+Vek fez sinal pros dois homens. Um deles segurou meu braço, e o outro mandou que Seel mantivesse as mãos onde conseguia enxergá-las. O androide obedeceu. Passamos pela estrutura de acoplamento. Vek veio atrás e pediu que o piloto se afastasse.
+
+Quando conseguimos ver a Fera pelo visor, havia pedaços da nave se desprendendo do casco. Uma das torres começou a girar em torno do próprio suporte antes de se soltar. O piloto afastou a subnave dos destroços.
+
+Tentei encontrar a Costurada entre as indicações que apareciam na projeção. Não consegui. Perguntei ao Vek se tinha visto outro transporte sair da nave.
+
+— Qual transporte?
+
+— O O’reilly tava lá embaixo. Perto da plataforma inferior.
+
+O sujeito olhou pra imagem.
+
+— A gente não conseguiu alcançar aquela parte.
+
+— Mas tinha um transporte, Vek.
+
+Ele não respondeu.
+
+A Fera desapareceu por baixo de uma camada de nuvens. Ainda consegui distinguir uma parte do mastro de proa durante alguns instantes. Depois não consegui ver porra nenhuma.
+
+O Dale que estava comigo pediu que retirasse o traje quando o piloto confirmou a pressão interna. Tirou o tricórnio do compartimento e jogou-o junto às armas que haviam recolhido. Encontrou a chave quando examinou o bolso interno da minha jaqueta. Tentei afastar a mão dele por reflexo. Vek segurou meu pulso.
+
+— Chega, Jasmey.
+
+O homem retirou a peça e mostrou-a ao Vek. O sujeito guardou-a, tomou minha jaqueta e abriu a comunicação com a Lebargan.
+
+— Capitã, estamos com Badrock. Encontramos a chave.
+
+Ouvi a voz de Nastácia.
+
+— Traga-os a bordo. Entregue a chave diretamente a mim.
+
+Vek confirmou. Pedi que me deixasse olhar mais uma vez pra imagem externa. O sujeito não respondeu, mas também não fechou a projeção.
+
+Procurei o sinal da Fera. Procurei também o do transporte que o O’reilly havia mencionado. Não encontrei nenhum dos dois até que o piloto virou a nave.
