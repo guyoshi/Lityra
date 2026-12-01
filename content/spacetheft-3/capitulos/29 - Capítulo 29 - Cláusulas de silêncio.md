@@ -1,12 +1,10 @@
 Amanda encontrou Vek na doca quando desceu para receber as instruções da capitã. O rapaz conferia a identificação dos homens que o acompanhariam. Vlad estava junto à embarcação, esperando que terminassem de carregar o material.
 
-— Não era pra você vir com a gente? — perguntou ela.
+— Vek! Não era pra você vir com a gente?
 
-Vek fechou a relação.
+O rapaz fechou a relação.
 
 — Mudaram a missão. Vou pra Noxara.
-
-— Atrás do Badrock?
 
 — Atrás do pessoal dele. A capitã acha que esconderam alguma coisa naquela lua. Se a gente não encontrar o que ela quer, tenho ordem de procurar a família dos piratas.
 
@@ -18,11 +16,11 @@ Amanda olhou para a embarcação. Os dois últimos homens subiram a rampa.
 
 Vek encaminhou uma autorização a Vlad e pediu que aguardasse a conclusão dos preparativos. Amanda aproximou-se do rapaz.
 
-— O Major ainda tá te enchendo o saco?
+— O Major já arranjou outra merda de relatório pra você?
 
 — Tá tentando descobrir alguém pra culpar pela fuga do Badrock.
 
-— Você não tinha como impedir aquela mulher de trazer uma frota inteira.
+— Queria ver ele lá na doca quando aquela mulher chegou com a frota inteira.
 
 — Explica isso pra ele.
 
@@ -34,31 +32,23 @@ Ela desejou-lhe boa viagem. Acompanhou o rapaz com os olhos até que entrasse na
 
 A capitã pediu que se acomodasse perto dela. Durante a saída, Amanda recebeu os registros da missão. Entre as informações havia uma autorização de pouso em Luméria e a confirmação de uma audiência com o Lorde Prateado. O bracelete, já no modo missão, registrava a rota e a identificação da embarcação. O campo de recompensas, que costumava consultar antes de aceitar um serviço, estava vazio. Tratava-se de uma ordem direta da capitã.
 
-— Voltamos a negociar com o Império? — perguntou.
+— Pensei que não tivéssemos mais serviços com o Império, capitã.
 
-— Depende do que ele tiver a oferecer.
+— Veremos o que o Lorde tem a oferecer.
 
 Amanda examinou a relação dos contratos disponíveis. Não reconheceu nenhum dos documentos que a capitã pretendia discutir.
 
-— O Jasmey falou do Império quando tava preso.
+— O Jasmey disse que o Império modifica as lembranças das pessoas. Falou que tinha documentos de um lugar chamado Silens.
 
 Nastácia virou a cabeça.
 
-— O que lhe disse?
-
-— Que eles modificam as lembranças das pessoas. Disse que tinha documentos.
-
 — É um dos serviços oferecidos pelo Lorde.
-
-— E a Ala 66?
-
-A capitã permaneceu olhando para ela.
-
-— O que tem a Ala 66?
 
 Amanda recolheu o painel.
 
-— Ele disse umas coisas a respeito da ala também.
+— Ele falou da Ala 66 também. Queria saber se havia algum registro nosso nesses contratos.
+
+A capitã permaneceu olhando para ela.
 
 — Se Badrock tivesse interesse em seu bem-estar, poderia ter procurado você de outra maneira.
 
@@ -92,11 +82,11 @@ Ao atravessarem Neonópolis, ela viu um androide trabalhando junto a uma das via
 
 Amanda tentou acompanhar os dois com os olhos. O veículo virou antes que conseguisse vê-los novamente.
 
-— Recebem muitos visitantes? — perguntou a Oberon.
+— A maior parte do pessoal que vi nas ruas mora aqui? — perguntou a Oberon.
 
-— A cidade depende deles. Boa parte das mercadorias que circulam por esta região passa por nossos postos de comércio.
+— Muitos são visitantes. A cidade depende deles. Boa parte das mercadorias que circulam por esta região passa por nossos postos de comércio.
 
-— E todos podem morar aqui?
+— E se quiserem ficar?
 
 Oberon virou a cabeça.
 
@@ -110,11 +100,9 @@ Um funcionário os acompanhou durante a subida. Amanda viu as torres de Neonópo
 
 O Lorde Prateado levantou-se assim que entraram em sua sala. A roupa comprida e a máscara lisa refletiam a luz que vinha do teto. Amanda procurou distinguir seus olhos por trás das duas aberturas escuras. Não conseguiu.
 
-— Minha querida capitã!
+— Minha querida capitã! Faz tempo que não nos visitava.
 
 O homem estendeu as mãos. Nastácia apertou apenas uma delas.
-
-— Faz tempo que não nos visitava.
 
 — Estive ocupada.
 
@@ -136,11 +124,9 @@ Nastácia olhou para a bebida.
 
 Ele virou a máscara na direção de Amanda.
 
-— E a jovem?
+— Não me recordo de ter recebido esta jovem antes.
 
-— Minha acompanhante.
-
-— Naturalmente.
+— Minha acompanhante — disse Nastácia.
 
 O Lorde voltou a sentar-se. Abriu a relação de produtos disponíveis e mostrou à capitã alguns registros comerciais que Amanda não teve tempo de ler.
 
@@ -148,9 +134,7 @@ O Lorde voltou a sentar-se. Abriu a relação de produtos disponíveis e mostrou
 
 — Foi justamente para discutir as condições dos nossos acordos que vim até aqui.
 
-— Encontrou alguma dificuldade?
-
-— Seus funcionários atacaram uma embarcação que estava sob minha observação.
+— Seus funcionários atacaram uma embarcação que estava sob minha observação, Lorde. Gostaria de compreender por quê.
 
 O homem inclinou a cabeça.
 
@@ -162,13 +146,11 @@ O homem inclinou a cabeça.
 
 Nastácia passou os dedos sobre a mesa.
 
-— O que ele lhe fez?
+— O Badrock esteve aqui?
 
 — Visitou esta cidade e demonstrou interesse por mercadorias que não comercializamos. Desde então, tivemos problemas em algumas de nossas instalações.
 
-— Parece uma situação bastante inconveniente.
-
-— Para nós dois.
+— Não foi por esse motivo que seus homens atacaram uma nave fora de Luméria, suponho.
 
 Amanda percebeu que o Lorde não mencionara os motivos pelos quais procurava Jasmey. Nastácia fechou o catálogo.
 
@@ -178,15 +160,13 @@ Amanda percebeu que o Lorde não mencionara os motivos pelos quais procurava Jas
 
 A capitã ergueu a cabeça.
 
-— Que propriedade?
+Nastácia deixou o catálogo sobre a mesa.
 
-O Lorde permaneceu em silêncio por alguns instantes.
+— Que propriedade, Lorde?
 
-— Um projeto que não chegou a ser comercializado.
+O homem permaneceu em silêncio por alguns instantes.
 
-— Tem nome?
-
-— Silver.
+— Um projeto que não chegou a ser comercializado. Silver.
 
 Amanda voltou os olhos para Nastácia. A capitã permaneceu com a mão apoiada sobre a mesa.
 
@@ -194,7 +174,7 @@ Amanda voltou os olhos para Nastácia. A capitã permaneceu com a mão apoiada s
 
 — Vejo que conhece as histórias que circulam por aí.
 
-— Conheço algumas.
+— O suficiente para que me interesse pelo que está oferecendo.
 
 — Boa parte delas é fruto da imaginação de pessoas que esperam enriquecer encontrando o que perdemos.
 
@@ -210,7 +190,7 @@ O Lorde afastou o recipiente que tinha diante de si.
 
 Nastácia olhou pela janela. A chuva continuava caindo sobre os edifícios.
 
-— Luméria?
+— Qual região?
 
 — Noxara.
 
@@ -220,11 +200,13 @@ Amanda tentou lembrar a posição da lua em relação a Vésper. Era justamente 
 
 — É uma propriedade cuja existência pode interferir na segurança de algumas das operações que realizamos.
 
-— As operações que realizam para mim?
+— Isso inclui os serviços que já contratei?
 
-— Entre outras.
+— Entre outros.
 
-— Quanto pretende oferecer pela recuperação?
+Nastácia tornou a abrir o catálogo.
+
+— Mostre-me quanto pretende oferecer pela recuperação.
 
 O Lorde abriu um registro e fez algumas alterações antes de mostrá-lo à capitã. Amanda viu a quantidade de créditos indicada na parte inferior. Nastácia mal olhou para ela.
 
@@ -234,13 +216,13 @@ O Lorde abriu um registro e fez algumas alterações antes de mostrá-lo à capi
 
 Amanda ergueu os olhos. Até então, imaginara que estivessem discutindo algum equipamento.
 
-— Uma garota? — perguntou Amanda.
+— Pensei que estivéssemos falando de um equipamento — disse Amanda.
 
 O Lorde virou a máscara em sua direção.
 
 — É a aparência que possui.
 
-— Ela tá viva?
+— Uma garota de verdade? Ela tá viva?
 
 O homem demorou a responder.
 
@@ -258,19 +240,15 @@ A capitã abriu um arquivo no próprio bracelete. Amanda reconheceu o formato do
 
 O homem inclinou-se sobre a mesa.
 
-— Trata-se de um registro bastante antigo.
+— Trata-se de um registro bastante antigo. Precisarei solicitar uma avaliação ao setor responsável.
 
-— Sim.
-
-— Precisarei solicitar uma avaliação ao setor responsável.
-
-— Solicite.
+— Tenho tempo para aguardar a resposta.
 
 O Lorde abriu outro painel.
 
 — Nem todas as informações que chegam ao Império permanecem disponíveis após a conclusão de um serviço. Alguns clientes exigem que sejam retiradas dos arquivos.
 
-— Foi o que aconteceu neste caso?
+— Quero saber se foi o caso deste atendimento.
 
 — Preciso verificar as cláusulas do acordo.
 
@@ -298,21 +276,17 @@ Amanda sentiu vontade de perguntar o que ele queria dizer com aquilo. A capitã 
 
 O Lorde aproximou-se da tela.
 
-— Há muitos motivos para que isso aconteça.
+— Há muitos motivos para que isso aconteça. Não necessariamente relacionados aos nossos serviços.
 
-— Quero saber qual deles se aplica ao meu caso.
+— Então permita-me consultar os dados deste atendimento.
 
 — Receio que não possua autorização para fornecer essa informação.
 
 Nastácia ficou olhando para o homem. Amanda nunca tinha ouvido a capitã falar sobre a própria memória daquela maneira.
 
-— Reconheceu o documento assim que o mostrei — disse Nastácia.
+— Primeiro reconheceu o documento, depois quis saber se eu tinha autorização. Não perguntou em que poderia me ajudar — disse Nastácia.
 
-— Reconheci o formato.
-
-— E pediu que confirmasse uma autorização.
-
-— É o procedimento adequado.
+— Reconheci o formato. A confirmação da autorização é parte do procedimento.
 
 A capitã recolheu o braço. O Lorde fechou o painel e tornou a aproximar o recipiente.
 
@@ -328,7 +302,7 @@ O Lorde levantou-se. Caminhou até a janela e contemplou a cidade.
 
 — A senhora deve compreender o valor da confidencialidade. Muitos dos nossos clientes possuem razões bastante particulares para adquirir os serviços que oferecemos.
 
-— Inclusive eu?
+— Se existe um contrato em meu nome, por que não me permite consultá-lo?
 
 Ele não respondeu.
 
@@ -340,13 +314,9 @@ O Lorde virou-se.
 
 — Há um atendimento associado à sua identificação. Não posso lhe dizer mais sem consultar as condições do contrato.
 
-— Quando?
+— Quero a data e a identificação de quem solicitou o atendimento.
 
-— A data não é uma informação que possa fornecer.
-
-— Quem o solicitou?
-
-— Capitã.
+— Não são informações que possa fornecer, capitã.
 
 Amanda percebeu a mão de Nastácia fechar-se junto à cintura.
 
@@ -384,11 +354,9 @@ Oberon levou a mão à arma. Amanda deu um passo na direção dele, mas o Magist
 
 — Não seja precipitada.
 
-— Onde estão os arquivos?
+— Quero saber onde estão os arquivos. Se não pode fornecê-los, diga-me quem tem acesso.
 
 — Não tenho como lhe oferecer os arquivos.
-
-— Quem mais tem acesso?
 
 O Lorde olhou na direção de Oberon.
 
@@ -408,9 +376,11 @@ Nastácia limpou a lâmina com o tecido da roupa do Lorde e guardou a arma.
 
 — Vamos embora.
 
-— E os arquivos?
+Amanda apontou para o painel apagado sobre a mesa.
 
-A mulher olhou para o painel apagado sobre a mesa.
+— A gente não veio buscar os arquivos, capitã?
+
+A mulher olhou para o painel.
 
 — Não temos como saber quais registros encontraríamos aqui. Precisamos de Silver.
 
@@ -452,21 +422,17 @@ Amanda ergueu a cabeça.
 
 Vek ficou parado.
 
-— A senhora quer que tragam a garota em troca dos meninos?
+— Então os meninos vão ficar na Lebargan até entregarem a garota?
 
-— Sim.
+— Essa é a condição, Vek.
 
 O rapaz assentiu.
 
-— Vou providenciar. Mas preciso de alguém que consiga cuidar deles quando a gente chegar.
+— Vou providenciar. Mas preciso que a Sifra receba os dois quando a gente chegar.
 
 A comunicação terminou. Amanda voltou a olhar para a capitã.
 
-— São crianças?
-
-— Sim.
-
-— E se o Badrock não entregar a garota?
+— Capitã, e se o Badrock não entregar a garota? O que vai acontecer com os meninos?
 
 Nastácia fechou o registro.
 
@@ -528,35 +494,25 @@ O Major olhou para os dois meninos.
 
 Sifra acomodou uma das crianças no colo de Amanda enquanto ajustava a outra. O menino tentou agarrar a insígnia presa à jaqueta da garota. Amanda fechou a mão em torno da pequena peça de metal para que ele não a arrancasse.
 
-— Como eles se chamam? — perguntou a Vek.
+— Sabe como eles se chamam, Vek?
 
-— Ziggy e Lumo.
-
-— E qual é esse?
-
-Vek olhou para o menino.
-
-— Ziggy.
+— Ziggy e Lumo. Esse aí que tá querendo arrancar sua insígnia é o Ziggy.
 
 Amanda afastou o cabelo que caía sobre a testa dele. O pequeno voltou a procurar a insígnia.
 
 Sifra levou os dois para uma sala onde havia preparado um berço improvisado e alguns recipientes de alimentação. Amanda deixou Ziggy perto do irmão. Lumo estendeu a mão na direção de uma pequena peça de tecido que Sifra havia dobrado junto à lateral do berço e segurou-a contra o corpo.
 
-— Cadê a mãe deles? — perguntou Amanda.
+— A mãe deles ficou em Noxara? — perguntou Amanda.
 
 Vek permaneceu perto da porta.
 
-— Em Noxara.
+— Ficou. Mandei uma mensagem dizendo que os dois tão bem.
 
-— Ela sabe que tão bem?
-
-— Mandei uma mensagem.
-
-— Mas sabe?
+— Te respondeu alguma coisa?
 
 O rapaz olhou para as crianças.
 
-— Não sei se já recebeu.
+— Não sei nem se já recebeu.
 
 Amanda ficou junto ao berço. Ziggy tinha começado a chorar novamente. Sifra pegou-o e tentou distraí-lo com um dos recipientes vazios.
 
@@ -568,11 +524,9 @@ Os dois saíram quando o bracelete dele anunciou uma convocação da capitã. Am
 
 — As crianças estão na enfermaria, sob guarda — informou Vek.
 
-— Ótimo.
+— Ótimo. E a solicitação de entrega?
 
-A capitã perguntou se a solicitação de entrega havia sido encaminhada.
-
-— Sim.
+— Encaminhei junto com o registro dos meninos.
 
 Samara abriu um registro das comunicações. Havia uma série de avisos de Luméria. As autoridades do Império exigiam esclarecimentos sobre o que acontecera no palácio.
 
@@ -588,7 +542,7 @@ Nastácia autorizou a utilização da maior arma da Lebargan.
 
 Amanda virou a cabeça. Conhecia aquela designação desde as avaliações dos Dales. Nunca havia participado de uma operação em que a arma fosse utilizada.
 
-— Capitã, a gente vai usar isso contra Luméria? — perguntou Vek.
+— Capitã, essa arma tá sendo preparada pra Luméria? — perguntou Vek.
 
 — O Império teve acesso a informações que pertencem à Lebargan. Não terá outra oportunidade de utilizá-las.
 
@@ -610,7 +564,9 @@ Samara recebeu uma transmissão de uma embarcação que se encontrava na região
 
 Outra solicitação apareceu. Amanda viu as identificações se acumularem no painel de Samara. Algumas desapareceram antes que a mulher conseguisse abri-las.
 
-— Capitã — chamou Vek. — A gente pode pelo menos autorizar os transportes a sair.
+Vek aproximou-se do posto de Samara.
+
+— Capitã, pelo menos deixa a gente autorizar os transportes a sair.
 
 O Major virou-se para ele.
 
