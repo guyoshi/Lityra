@@ -82,7 +82,7 @@ Aproximei-me. Eram uns bichinhos compridos, com várias patas, que se mexiam den
 
 Olhei novamente pro recipiente. O homem que trabalhava lá dentro levantou a cabeça. Afastei o grandalhão da janela.
 
-— Depois tu pergunta o que é.
+— Depois pergunta o que é.
 
 Hardman tava examinando uma porta junto a uma fileira de equipamentos. Havia um leitor de identificação e uma pequena placa com a inscrição ARQUIVO TÉCNICO. O engenheiro tentou utilizar a autorização que Floyd lhe arranjara. O painel recusou.
 
@@ -136,7 +136,7 @@ Hardman puxou o painel que trouxera na bolsa e começou a copiar o que conseguia
 
 — Esta identificação também consta nos registros de minhas operações anteriores. Nastácia pediu que verificássemos as consultas referentes a ela.
 
-— Se a Nastácia te mandou atrás desses registros, talvez tu saiba pra onde queria ir depois.
+— Se a Nastácia te mandou atrás desses registros, talvez saiba pra onde ela queria ir depois.
 
 — Não recebi a posição do objeto, Jasmey. Minha instrução era verificar a disponibilidade dos registros.
 
@@ -446,11 +446,11 @@ Olhei pra indicação do cinturão. Havia destroços pra caralho naquela região
 
 Buni voltou do banheiro quando o piloto começou a corrigir a trajetória. Sentou-se perto da Vivian.
 
-— Jasmey, tu disse que a gente ia tentar voltar pra Noxara.
+— Jasmey, você disse que a gente ia tentar voltar pra Noxara.
 
 O sujeito olhava pra minha cara. Tirei o chapéu.
 
-— Acho que não vai dar pra voltar agora, Buni. Tem nave saindo de Silens atrás da gente. Mas se tu quiser ficar com o pessoal da Fera até conseguir uma passagem, a gente dá um jeito.
+— Acho que não vai dar pra voltar agora, Buni. Tem nave saindo de Silens atrás da gente. Mas se quiser ficar com o pessoal da Fera até conseguir uma passagem, a gente dá um jeito.
 
 Buni olhou pro O’reilly. O barbudo guardou o comunicador e sentou-se junto dele.
 
