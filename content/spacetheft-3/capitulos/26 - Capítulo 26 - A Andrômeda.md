@@ -204,7 +204,7 @@ Nastácia chamou o Major pelo comunicador.
 
 — Leve-o à instalação de detenção. Quero os registros das comunicações da Fera e a identificação dos transportes que deixaram a região.
 
-Vek acompanhou-me até a porta. Antes de sairmos, olhei pra mesa onde a mulher havia deixado as chaves.
+Vek acompanhou-me até a porta. Antes de sairmos, olhei pro compartimento onde a mulher havia guardado as chaves.
 
 O velho tinha conseguido me entregar uma delas sem que ninguém percebesse. Eu tinha perdido a porra da peça junto com a minha nave.
 
@@ -262,7 +262,7 @@ Vek veio na volta seguinte. Trazia um painel com algumas perguntas que a capitã
 
 — Se me disser onde conseguiu esses registros, posso encaminhar a informação pra capitã.
 
-Deixei o painel sobre o banco.
+Nem olhei pras perguntas.
 
 — Lembra das caixas que a gente trouxe da Limiar Estelar, Vek?
 
@@ -312,7 +312,7 @@ Vek apertou o painel contra o corpo.
 
 — Eu lembro, porra.
 
-— Pois é. A gente ficou lá pra tirar você debaixo daquela merda.
+— A gente ficou lá pra tirar sua perna debaixo daquela merda.
 
 O sujeito virou-se.
 
@@ -382,7 +382,7 @@ Vek permaneceu no corredor.
 
 — Da próxima vez, tenta não provocar o Major.
 
-— Não foi eu que chamei aquele filho da puta aqui.
+— Eu nem chamei aquele filho da puta aqui.
 
 Ele deu uma risadinha pelo nariz. Voltou a caminhar.
 
@@ -412,7 +412,7 @@ Apontei pro banco.
 
 Ela não se mexeu.
 
-— Amanda, lembra do que a gente conversou em Lylac? Depois que o Eric morreu, foi você que me pediu pra voltar pra Lebargan.
+— Amanda, lembra da nossa conversa em Lylac? Da última vez que a gente falou do Eric?
 
 A mulher fechou os dedos em torno do painel.
 
@@ -440,7 +440,7 @@ Amanda ergueu os olhos.
 
 — O que está insinuando?
 
-— Você me conhecia, porra. A gente cresceu junto. Você tava lá quando o Eric morreu. Sabia por que eu tinha feito o que fiz.
+— Porra, Amanda, a gente cresceu junto. Você tava lá quando o Eric morreu. Sabia por que eu tinha feito o que fiz.
 
 — Eu conheço a minha história, Jasmey.
 
@@ -826,7 +826,7 @@ Olhei pra mulher. Lembrei da desgraçada apontando a arma pra Vivian na minha pr
 
 — Um dos transportes deles tava levando uma parte do material pra outro posto. Consegui chegar perto antes que terminassem a transferência.
 
-— Conseguiu levar o material antes dos caras da Sombra chegarem?
+— Conseguiu roubar o material daquele transporte?
 
 — Claro. Você queria que eu pedisse emprestado?
 
