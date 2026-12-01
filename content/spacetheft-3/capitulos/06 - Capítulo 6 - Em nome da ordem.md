@@ -1,4 +1,4 @@
-— Se tu tá pensando em meter a Fera lá dentro, Badrock, vê se me avisa antes de os caras começarem a atirar — disse Genrir.
+— Se você tá pensando em meter a Fera lá dentro, Badrock, vê se me avisa antes de os caras começarem a atirar — disse Genrir.
 
 O caolho ainda tava olhando pro visor. Hardman havia pedido ao piloto que mantivesse a distância enquanto examinava as leituras da região.
 
@@ -50,9 +50,9 @@ O sujeito olhou pra alguém que se encontrava fora do alcance da câmera.
 
 A transmissão terminou. Fiquei olhando pra projeção vazia. Genrir se inclinou sobre o painel.
 
-— Que belo amigo tu tem aí.
+— Que belo amigo você tem aí.
 
-— Vai cuidar dos teus canhões.
+— Vai cuidar dos seus canhões.
 
 O caolho saiu reclamando. Hardman perguntou o que pretendia fazer caso Nastácia se recusasse a nos receber. Expliquei que não queria entrar com a Fera. Se permitissem, iríamos com a Costurada, e o restante da tripulação permaneceria afastado.
 
@@ -84,11 +84,11 @@ Deixei também o paralisador na Costurada. Não queria entregar outra arma rouba
 
 Genrir queria vir também. Precisava que o sujeito ficasse na Fera pra ajudar os pilotos a lidar com os canhões.
 
-— Se aquela merda de nave começar a se mexer, tu tira a Fera daqui.
+— Se aquela merda de nave começar a se mexer, tira a Fera daqui.
 
 Genrir largou a alça da espada.
 
-— Não vou deixar tu e o careca lá dentro, porra. Se der merda, me chama antes de precisar que eu tire a Fera daqui.
+— Não vou deixar você e o careca lá dentro, porra. Se der merda, me chama antes de precisar que eu tire a Fera daqui.
 
 — A gente vai voltar pela Costurada. Não aproxima a nave sem falar comigo.
 
@@ -98,7 +98,7 @@ O caolho foi até o comando. Zekko ficou de manter as máquinas disponíveis, e 
 
 Vivian apareceu com Kord quando estávamos perto da doca. Tinha a pequena tira de tecido da Arca do Poente amarrada à bolsa. Tirou o Cronógrafo da mão do careca e mostrou-lhe o painel. Kord conferiu o registro e guardou o instrumento dentro da jaqueta.
 
-— Vou deixar contigo o canal da Costurada, tá? — disse ele.
+— O canal da Costurada fica com você, tá? — disse ele.
 
 Ela fez alguns sinais.
 
@@ -108,7 +108,7 @@ Vivian apontou pra mim e continuou movendo as mãos. O careca começou a rir.
 
 — Que foi? — perguntei.
 
-— Nada que tu precise saber.
+— Nada que você precise saber.
 
 Os três homens que tinham se oferecido pra acompanhar a abordagem nos esperavam perto da escotilha. Um deles se chamava Flint. Tinha trabalhado nos canhões da Fera antes de Tzough morrer. O outro era Crux, que costumava ajudar a movimentar as cargas nas docas. O terceiro, Skip, era o mais jovem dos três e trazia uma espada que havia encontrado entre os pertences dos antigos oficiais. Tinha passado parte da volta tentando descobrir como prendê-la sem bater com a bainha nas pernas.
 
@@ -132,13 +132,13 @@ Skip tentou ajeitar a bainha outra vez. Flint segurou a fivela e mostrou onde pr
 
 O’reilly pediu que os três mantivessem as pistolas nos cinturões. Seel verificou as correias do compartimento de carga. Tínhamos retirado os volumes da Arca durante os reparos e havia espaço pra acomodar os homens. O androide sentou-se junto a Skip, que tentou puxar conversa com ele a respeito dos Dales.
 
-— Nunca entrei numa nave cheia de gente que sabe usar uma espada — confessou Skip, mexendo na bainha. — Se um daqueles caras vier pra cima de mim, tu me avisa, né?
+— Nunca entrei numa nave cheia de gente que sabe usar uma espada — confessou Skip, mexendo na bainha. — Se um daqueles caras vier pra cima de mim, você me avisa, né?
 
 — Recomendo que permaneça próximo dos seus companheiros. Não conheço as capacidades de todos os Dales.
 
 Crux deu um tapinha no joelho do rapaz.
 
-— Tu vai ficar do meu lado, cara. Deixa essa porra quieta um pouquinho. Pedi que fechassem a escotilha e saímos.
+— Fica do meu lado, cara. Deixa essa porra quieta um pouquinho. Pedi que fechassem a escotilha e saímos.
 
 O espaço adiante da Costurada foi escurecendo à medida que nos aproximávamos. Hardman acompanhava o radar. Quando os instrumentos começaram a apresentar leituras inconsistentes, o engenheiro se aproximou do visor.
 
@@ -240,7 +240,7 @@ Um homem se levantou.
 
 Era o Io. Tinha participado comigo de uma missão nas rotas de Deion, muito antes de eu conseguir a Prosépina. O sujeito veio até a porta, com um recipiente de bebida na mão. Estendeu a outra.
 
-— Disseram que tu tinha morrido naquela merda.
+— Disseram que você tinha morrido naquela merda.
 
 — Pois disseram uma porrada de coisas erradas.
 
@@ -296,7 +296,7 @@ Uma moça perto da entrada perguntou se era verdade que eu pretendia voltar pra 
 
 Esperei que Io dissesse alguma coisa. O homem esfregou a mão na lateral do recipiente.
 
-— Jasmey, tem gente aqui que perdeu a família quando tu atacou Belzetar.
+— Jasmey, tem gente aqui que perdeu a família quando você atacou Belzetar.
 
 Olhei pra mulher que havia se afastado da mesa.
 
@@ -308,7 +308,7 @@ Abri a boca. Talvez conhecesse a irmã dela. Tentei me lembrar de quem trabalhav
 
 — Eu tava tentando chegar ao Jelles. Se soubesse que ela tava lá...
 
-— Tu nem sabe o nome dela, Badrock.
+— Você nem sabe o nome dela, Badrock.
 
 Tinha razão.
 
@@ -316,11 +316,11 @@ Ninguém falou durante um tempo. Vek permaneceu perto da entrada. Um dos guardas
 
 Io pegou a bebida.
 
-— A capitã arranjou trabalho pra minha companheira depois que a gente perdeu o alojamento. Tem comida pros nossos filhos. Tu acha que vou tirar os dois daqui e botar naquela nave do Tzough?
+— A capitã arranjou trabalho pra minha companheira depois que a gente perdeu o alojamento. Tem comida pros nossos filhos. Você acha que vou tirar os dois daqui e botar naquela nave do Tzough?
 
 — O Tzough tá morto, Io.
 
-— E tu tá vivo. Beleza. Minha vida tá aqui, Badrock.
+— E você tá vivo. Beleza. Minha vida tá aqui, Badrock.
 
 Um dos homens junto à parede empurrou o banco pra trás.
 
@@ -336,7 +336,7 @@ Um guarda deu um passo na direção da mesa. Finch pegou o próprio recipiente e
 
 Finch ergueu o recipiente na direção do Io.
 
-— Tu tem tua família aqui, Io. E quem perdeu a sua? Eu tinha um irmão também, porra.
+— Você tem sua família aqui, Io. E quem perdeu a própria família? Eu tinha um irmão também, porra.
 
 O guarda mandou que se sentasse. Finch continuou de pé.
 
@@ -448,7 +448,7 @@ O jeito que a desgraçada falava me dava vontade de atravessar aquela mesa.
 
 — Você sabe o que Eric fez em Belzetar.
 
-— Ele cresceu aqui, capitã! Tu segurou o filho da puta pelos cabelos na minha frente!
+— Ele cresceu aqui, capitã! Você segurou o filho da puta pelos cabelos na minha frente!
 
 O Major avançou um passo. Nastácia não se moveu.
 
@@ -458,7 +458,7 @@ Ela tocou o painel junto à cadeira. A projeção mostrou a Fera do lado de fora
 
 — Seus campos estão incompletos — disse Nastácia. — Parte das torres não possui guarnição. E você veio pedir os meus homens.
 
-— Não tô pedindo a ti. Tô pedindo a eles.
+— Não tô pedindo a você. Tô pedindo a eles.
 
 O Magistrate deslocou a ponta da lança até o chão.
 
@@ -474,7 +474,7 @@ Fiquei quieto.
 
 — Não faz ideia do que está carregando, não é?
 
-— Sei que tu tá bastante interessada nela.
+— Sei que você tá bastante interessada nela.
 
 O Major abriu um sorriso.
 
@@ -592,7 +592,7 @@ A ponta da espada entrou de lado, abaixo das costelas, antes que eu conseguisse 
 
 Perdi o ar. A pistola caiu. Agarrei a roupa dela com a mão de metal antes que a lâmina saísse. Amanda puxou a espada, e senti o calor do sangue escorrendo por dentro da camisa.
 
-— Que porra fizeram contigo?
+— Que porra fizeram com você?
 
 Ela tentou me atingir outra vez.
 
