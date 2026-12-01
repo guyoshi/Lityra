@@ -2,7 +2,7 @@ Se não fosse pelo painel, eu não saberia dizer de que lado do planeta estávam
 
 A primeira coisa que quis saber era se conseguiríamos pousar com a Fera. Tinha acabado de encontrar um planeta que mal conseguia enxergar, e não tava particularmente interessado em deixar minha nave em cima de uma pedra que eu não conseguia ver.
 
-— Prefiro que desçamos com a Costurada — disse Hardman. — Há uma atmosfera bastante densa. Ainda estamos tentando identificar a composição.
+— Prefiro que desçamos com a Costurada — disse Hardman. — Há uma atmosfera bastante densa. Ainda estamos tentando identificar a composição. As velas da Fera praticamente não recebem radiação suficiente nesta região. Se descermos com a nave inteira, teremos de gastar uma parte considerável das reservas só para tirá-la de lá.
 
 — Tem tempestade lá embaixo?
 
@@ -190,7 +190,7 @@ O piloto manteve uma das mãos sobre os controles.
 
 Buni perguntou se já podia tirar as correias. Hardman pediu que todos esperassem. O engenheiro examinou a pressão externa, a temperatura e os resultados das leituras atmosféricas que conseguíamos realizar naquele momento.
 
-— Mantenham os trajes fechados. Não posso garantir que seja seguro respirar lá fora. E quero que protejam os equipamentos da precipitação.
+— Mantenham os trajes fechados. Não posso garantir que seja seguro respirar lá fora. Os filtros moleculares não foram testados com a composição que encontramos. E quero que protejam os equipamentos da precipitação.
 
 — Tá chovendo? — perguntou Buni.
 
