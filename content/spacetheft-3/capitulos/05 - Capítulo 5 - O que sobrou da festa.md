@@ -100,7 +100,7 @@ Veio outro ruído. Dessa vez ouvi direito. Parecia alguém tentando falar com a 
 
 — Tá vindo dali — disse Kord.
 
-O careca apontou a parede atrás da bancada caída. Tinha uma porta estreita que dava acesso a um antigo compartimento de armazenamento. Empurramos a bancada até conseguirmos abrir espaço. A porta tava travada por uma barra colocada entre a maçaneta e uma das estruturas da parede. Seel retirou a barra e Genrir puxou a porta.
+O careca apontou a parede atrás da bancada caída. Tinha uma porta estreita que dava acesso a um antigo compartimento de armazenamento. Zekko foi buscar o gravitador que recuperáramos nas fornalhas. Tinha deixado o aparelho escondido junto às ferramentas de manutenção antes da confusão. Aliviou o peso da bancada enquanto Seel e eu a arrastávamos até a parede. O indicador de carga começou a piscar, e Zekko desligou o aparelho assim que conseguimos abrir espaço. A porta tava travada por uma barra colocada entre a maçaneta e uma das estruturas da parede. Seel retirou a barra e Genrir puxou a porta.
 
 Buni estava sentado no chão com as mãos e os pés presos. Tinha um pano amarrado em volta da boca. Hardman tava atrás dele, na mesma posição, com os óculos tortos sobre o nariz. Os dois estavam presos um ao outro por uma correia que passava por trás de suas costas.
 
@@ -249,6 +249,10 @@ Olhei pro barbudo. Tava tão puto que tinha vontade de mandar todos aqueles desg
 O engenheiro examinou as leituras durante um bom tempo.
 
 — Podemos iniciar uma viagem, desde que não utilizemos simultaneamente todas as unidades de propulsão e armamento. Precisamos desativar os setores que não conseguiremos manter e distribuir melhor a energia que resta.
+
+Rigel perguntou se podíamos desligar os emissores de proteção durante a dobra.
+
+— Não. O campo de dobra é outra coisa. Ainda precisamos da barreira quântica nos setores abertos, a menos que os esvaziemos e isolemos antes.
 
 — Quanto tempo?
 
