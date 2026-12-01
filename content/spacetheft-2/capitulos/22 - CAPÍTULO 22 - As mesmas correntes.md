@@ -310,9 +310,13 @@ Alekta olhou para os guardas perto do elevador.
 
 — Da última vez, você saiu numa nave e eu fiquei aqui pagando pela merda que fiz ajudando vocês.
 
-— E vai continuar trabalhando pra ele?
+— E depois que a gente te deixou aqui? O velho ainda deixa você chegar perto das naves?
 
 Ela ajeitou uma das lâminas no cinturão.
+
+— Depois daquela fuga, botou dois caras pra me vigiar. Passei voltas sem poder levar uma caixa pra doca sozinha.
+
+— Porra, Alekta.
 
 — Quero ir embora, Kord. Mas não vou ficar seguindo outro idiota que promete derrotar o Tzough e não sabe nem onde vai arranjar uma nave.
 
