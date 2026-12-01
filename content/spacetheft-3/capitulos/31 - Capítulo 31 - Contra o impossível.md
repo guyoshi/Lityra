@@ -418,7 +418,7 @@ Ele agarrou meu braço.
 
 Apertei a mão dele e voltei pra frente.
 
-O piloto tinha conseguido estabilizar a Boêmia. As quatro embarcações que conseguíamos identificar permaneciam ao redor da gente. Uma delas veio pra perto do vidro e virou até que pudéssemos distinguir as armas do lado de fora.
+O piloto tinha conseguido estabilizar a Boêmia. As quatro embarcações que conseguíamos identificar permaneciam ao redor da gente. Uma delas veio pra perto do vidro e virou até que pudéssemos distinguir as armas do lado de fora. Reconheci o suporte de um canhão espaço-quântico, do tipo que os Dales disponibilizavam para missões em que precisávamos atingir corpos velozes. Tinha usado aquela merda quando ainda vestia o uniforme deles.
 
 Kord mostrou uma mensagem que acabara de chegar.
 
@@ -470,7 +470,7 @@ A comunicação chegou incompleta. O careca tentou repetir a mensagem e recebeu 
 
 O careca ficou esperando a confirmação de recebimento. Pedi ao piloto que não fizesse mais nada enquanto eu conversava com o pessoal.
 
-Fui até o compartimento de carga. Tinha uma arma curta que um dos moradores havia emprestado pra mim antes de sairmos de Noxara. Peguei-a no recipiente em que havíamos guardado os equipamentos e coloquei-a junto à cintura.
+Fui até o compartimento de carga. Tinha uma arma curta que um dos moradores havia emprestado pra mim antes de sairmos de Noxara. O paralisador quântico continuara com o pessoal que protegia os alojamentos. Hardman nem quis ouvir falar em tirar o gravitador das equipes de resgate enquanto ainda houvesse gente procurando sobreviventes da Fera. Peguei-a no recipiente em que havíamos guardado os equipamentos e coloquei-a junto à cintura.
 
 Galáxia percebeu o que tava fazendo.
 
