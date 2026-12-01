@@ -366,7 +366,7 @@ Pensei nos homens que haviam deixado a Fera enquanto procurávamos a Arca. Se ti
 
 Pedi que o barbudo chamasse Buni, Vivian e Genrir pra oficina. Quando o caolho chegou, fechou a porta atrás de si, e Buni colocou a comida que trazia sobre um canto da bancada. Tirei a peça que carregava no bolso interno da jaqueta.
 
-— Ô, Genrir. Lembra dessa merda?
+— Ô, Genrir. Lembra da pergunta que me fez em Lylac? Da outra chave da Lebargan?
 
 O caolho se inclinou sobre a bancada. O sorriso desapareceu da cara dele.
 
@@ -384,7 +384,7 @@ O barbudo examinou as marcas. Em vez de devolver a peça, estendeu-a na direçã
 
 — Jasmey me mostrou a chave antes de chegarmos à Fera. Ainda não sabemos exatamente o que ela permite fazer. Precisaríamos examinar o mecanismo correspondente na Lebargan.
 
-Vivian apontou pro Seel e depois pra peça. O Kord percebeu o que a ruiva queria saber.
+O engenheiro devolveu a peça ao barbudo. Vivian apontou pro Seel e depois pra peça. O Kord percebeu o que a ruiva queria saber.
 
 — Foi atrás do Badrock por causa disso, Seel?
 
