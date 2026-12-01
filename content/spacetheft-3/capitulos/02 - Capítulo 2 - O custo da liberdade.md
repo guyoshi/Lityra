@@ -210,6 +210,16 @@ Pensei em quanto custara conseguir aquele negócio em Valon. Se tivesse um sujei
 
 — Vou arranjar material pra ti.
 
+Hardman apontou pra uma peça pequena, separada dos equipamentos de Seel. Era a única célula de antigravidade que os trabalhadores haviam encontrado nas unidades desmontadas de Tzough. O engenheiro conseguira restaurar parte dos contatos e construíra outro Temparalizador, bem menor do que o da primeira fuga.
+
+— Não quero que conte com mais de doze ectons no nosso ritmo de tempo. A carga restante é insuficiente para manter um campo grande. Se ampliar o raio, a duração diminui ainda mais.
+
+— Doze ectons? Que merda.
+
+— São doze ectons que não teríamos sem o aparelho.
+
+Também consegui recuperar a alimentação do paralisador quântico com o equipamento de manutenção que encontramos nas antigas salas de armas. Hardman pediu que eu o testasse antes de sair com ele. Deixei-o junto ao material da Costurada, pois preferia ter alguma maneira de pegar um sujeito vivo.
+
 — Seria ótimo. Enquanto estiver fazendo isso, veja se encontra o Zekko. Preciso que alguém verifique a distribuição de energia perto das docas de manutenção.
 
 Saí da oficina. Tava começando a conhecer as passagens da Fera, principalmente as que tinham uma porra de porta fechada no fim. Mandáramos desativar uma série de alojamentos, depósitos e áreas de trabalho. O Hardman dizia que economizávamos bastante energia quando isolávamos os setores desocupados. Pelo menos agora os indicadores avisavam antes que entrássemos numa passagem onde não havia ar suficiente pra respirar.
