@@ -272,7 +272,7 @@ Um deles tinha o tricórnio branco. Reconheci o Dock.
 
 — Jasmey!
 
-— Ô, Dock! Manda esses desgraçados parar de atirar!
+— Ô, Dock! Dá pra gente passar?
 
 O sujeito olhou pra mim e pros homens que estavam comigo. Tinha a espada na mão.
 

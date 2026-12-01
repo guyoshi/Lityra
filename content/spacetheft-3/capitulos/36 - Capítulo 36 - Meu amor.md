@@ -310,11 +310,9 @@ A primeira volta que passei de novo na Lebargan terminou numa das porras das cad
 
 Quando consegui sair da enfermaria, já tinham trazido o corpo do Vek e o da Nastácia. A Samara havia conseguido que os Dales parassem de combater naquela região, embora ainda houvesse homens tentando saber quem iria comandar a nave. Alguns permaneceram nos alojamentos. Outros se ofereceram pra trabalhar com o pessoal que retirava os feridos.
 
-Pedi a Dock que procurasse Amanda. O rapaz voltou mais tarde e disse que a garota havia ido até o lugar onde deixaram o Vek. Tinha pedido que a deixassem sozinha durante o tempo em que pudesse permanecer ali.
+Perguntei à Sifra se tinha visto a Amanda. A mulher disse que a garota havia ido até o lugar onde deixaram o Vek. Tinha pedido que a deixassem sozinha durante o tempo em que pudesse permanecer ali.
 
-— Deixa ela, Dock.
-
-O rapaz assentiu.
+— Deixa ela, querida.
 
 Na volta seguinte, Hardman conseguiu ir comigo até o núcleo de comando. Zekko e Samara nos acompanharam. Tive de andar devagar, pois a Sifra havia mandado que não fizesse força. O engenheiro havia comparado os registros antigos do Astrolábio com a estrutura que ainda existia no interior da Lebargan. Encontramos a entrada que a chave permitia liberar.
 
@@ -334,7 +332,7 @@ Hardman pediu que aguardasse. A Samara chamou os responsáveis pela manutenção
 
 — Precisaremos verificar cada modelo. A suspensão do comando não remove os dispositivos que as pessoas carregam.
 
-Olhei pro Dock, que tinha vindo até a entrada.
+Olhei pros dois Dales que aguardavam junto à entrada. Dock tinha vindo com eles trazer a relação dos pequenos que continuavam a bordo.
 
 — E aquela merda do retiro?
 
@@ -378,7 +376,7 @@ O Dock abriu um sorriso.
 
 — Eu quero.
 
-— Então vai ajudar o Briggs com os pequenos.
+— Pois vê se o Briggs ainda tá precisando de ajuda com os pequenos.
 
 O rapaz saiu. Fiquei olhando pro lugar onde tinha colocado a chave. O Hardman pediu que eu a retirasse e guardasse junto com a outra.
 

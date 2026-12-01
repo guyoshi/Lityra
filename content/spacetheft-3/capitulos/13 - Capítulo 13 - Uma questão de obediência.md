@@ -1,16 +1,16 @@
-Dock conseguiu tirar a espada das mãos do adversário antes que Amanda terminasse de amarrar os cabelos.
+Briggs havia incluído Amanda nos exercícios com os Dales mais novos antes de ela voltar às missões. Dock conseguiu tirar a espada das mãos do adversário antes que ela terminasse de amarrar os cabelos.
 
 O rapaz desviou do golpe, segurou o pulso do outro Dale e bateu com o cabo da própria arma no cotovelo dele. A espada caiu. Dock afastou-a com o pé e esperou que o instrutor anunciasse o fim do exercício.
 
 — Tá bom, Dock. Pode passar pro próximo.
 
-O rapaz pegou a espada do chão e entregou-a ao companheiro. Quando viu Amanda junto à parede, abriu um sorriso.
+O rapaz pegou a espada do chão e entregou-a ao companheiro. O instrutor apontou para Amanda, que esperava sua vez junto à parede.
 
-— Amanda! Viu o que eu fiz com o braço dele?
+— Agora com ela, Dock.
 
-Ela terminou de prender os cabelos e apontou para o suporte.
+O rapaz abriu um sorriso. Amanda terminou de prender os cabelos e apontou para o suporte.
 
-— Vi. Pega uma espada pra mim. Quero ver se consegue fazer comigo também.
+— Pega uma espada pra mim. Quero ver se consegue fazer isso comigo também.
 
 Dock correu até o suporte. Trouxe duas espadas, deixou que Amanda escolhesse uma e foi até o centro da área de treinamento.
 
@@ -40,13 +40,9 @@ Dessa vez precisou fazer um esforço bem maior para alcançá-lo. O rapaz defend
 
 — Melhorou.
 
-O instrutor chamou Dock antes que o rapaz devolvesse a espada. Um dos aprendizes tinha terminado de configurar o bracelete no modo de exercício. Dock ajudou o sujeito a selecionar a gravação certa e apontou para o suporte das imobilizadoras.
+O instrutor chamou os aprendizes para a demonstração seguinte e pediu a Dock que recolhesse as espadas de exercício. Apontou para o suporte das imobilizadoras enquanto explicava por que nem toda missão terminava com o adversário morto. Vek apareceu junto à entrada quando os dois devolviam as armas. Trazia uma peça de roupa dobrada sobre o antebraço e esperou que Dock se despedisse dos companheiros.
 
-— Na hora de capturar alguém vivo, não adianta treinar só com espada — disse o rapaz.
-
-Amanda deixou que o instrutor continuasse a explicação. Vek apareceu junto à entrada quando os dois devolviam as armas. Trazia uma peça de roupa dobrada sobre o antebraço e esperou que Dock se despedisse dos companheiros.
-
-— O pessoal da origem leste tá te esperando, Dock. Pediram que ajude com o treinamento da equipe nova.
+— O pessoal da origem leste tá te esperando, Dock. Você tá escalado pra acompanhar a guarda lá na enfermaria.
 
 — Já vou.
 
@@ -54,17 +50,15 @@ Um dos aprendizes chamou Dock e mostrou-lhe uma publicação da Unidale. Alguém
 
 — O Briggs podia ter colocado qualquer gravação minha, né? Se eu pedir pra tirar, vai dizer que é pra gente estudar o movimento.
 
-Amanda pegou o uniforme de Dock no banco e entregou-o ao rapaz.
+— Então mostra pra ele a parte em que eu te acerto no peito — disse Amanda.
 
-— Então mostra pra ele a parte em que eu te acerto no peito.
-
-Dock riu e vestiu a peça. Vek acompanhou-o com os olhos até que desaparecesse na rampa.
+Dock riu, pegou o uniforme no banco e vestiu a peça. Vek acompanhou-o com os olhos até que desaparecesse na rampa.
 
 — Qualquer dia ele vai começar a me dar trabalho de verdade — comentou Amanda.
 
-— Já dá mais trabalho do que eu dava quando saí da ala.
+— Ainda tá aprendendo. Pedi que acompanhasse os guardas mais antigos antes de sair em missão.
 
-— Você não dava trabalho nem pro pessoal que limpava as armas, Vek.
+— Você devia ter feito a mesma coisa quando saiu da ala, Vek.
 
 Vek soltou uma risada. Entregou a roupa que carregava a Amanda.
 
@@ -190,7 +184,7 @@ No caminho para o núcleo, passaram diante da instalação onde eram realizadas 
 
 Amanda ergueu a manga antes que Sifra se aproximasse.
 
-— Foi o Dock, no treino. O moleque tá começando a acertar uns golpes.
+— Foi no treino. Não é nada.
 
 Sifra sorriu. Vek afastou-se para deixar que um grupo de trabalhadores atravessasse a passagem. Uma das mulheres empurrava uma plataforma de ferramentas. O bracelete tinha uma proteção adicional, diferente da que Amanda usava.
 
@@ -388,7 +382,7 @@ Nastácia devolveu o painel ao instrutor.
 
 Saíram da sala. Amanda olhou para trás antes que a porta fechasse. O menino de cabelos escuros havia recuperado a arma e aguardava junto à parede.
 
-— Lembro de quando o Dock chegou lá em cima. Veio dessa sala, não veio? Parecia um moleque assustado. Agora tá dando trabalho pro pessoal da origem leste.
+— O Dock veio dessa sala, não veio? Treinei com ele lá em cima hoje. Tá melhorando.
 
 A capitã continuou andando.
 
@@ -402,7 +396,7 @@ Nastácia olhou para ela.
 
 — Desde que saiba distinguir quando deve improvisar e quando deve obedecer.
 
-Amanda pensou em Dock olhando para o próprio pé. Preferiu não responder.
+Amanda preferiu não responder.
 
 Pararam diante de uma sala menor. Havia dois terminais e uma série de compartimentos embutidos na parede. Nastácia abriu uma relação de registros. Pediu a Amanda que localizasse a avaliação de um dos aprendizes que haviam acabado de ver.
 

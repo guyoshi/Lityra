@@ -46,7 +46,7 @@ Sifra abriu o painel que trazia consigo. Mostrou-lhes uma mensagem de transferê
 
 — Levaram os três pro compartimento de observação. Não me deixaram ir com eles.
 
-Sifra tentou abrir a identificação do compartimento, mas o acesso já não estava disponível em seu painel. Dock reconheceu a designação que aparecia junto à ordem.
+Sifra tentou abrir a identificação do compartimento, mas o acesso já não estava disponível em seu painel. Mostrou-lhes a designação que aparecia junto à ordem. Dock reconheceu o setor das rondas que fazia com os outros guardas.
 
 — Eu sei onde é.
 
@@ -56,7 +56,7 @@ A mulher segurou o braço dele.
 
 Dock chamou os dois Dales pelo bracelete. Um deles respondeu que os guardas tinham recebido novas instruções e estavam tentando fechar a enfermaria.
 
-— Vem pra cá, Sifra — disse Dock.
+— Vou com vocês — disse Sifra.
 
 Ela pegou a bolsa que havia deixado junto à cadeira. Os dois Dales alcançaram o grupo, e os cinco avançaram pelo corredor que ligava a enfermaria aos alojamentos de observação. Buni já não conseguia ficar atrás deles. Perguntava o tempo todo se estavam perto, e Dock teve de segurá-lo quando chegaram a uma divisão onde ainda havia dois guardas.
 
@@ -74,7 +74,7 @@ O homem olhou para o companheiro. Sifra aproximou o painel e mostrou a identific
 
 — Se me mostrar o registro, eu volto pra enfermaria.
 
-O guarda abriu a relação que tinha no bracelete. Dock foi até ele e pediu que liberasse o acesso dos funcionários aos alojamentos. O sujeito olhou para o tricórnio do rapaz.
+O guarda abriu a relação que tinha no bracelete. Dock ficou ao lado de Sifra e pediu ao guarda que permitisse a entrada dela. O sujeito olhou para o tricórnio do rapaz.
 
 — É uma ordem?
 
@@ -136,9 +136,9 @@ Dock apareceu junto à entrada.
 
 Madame limpou o rosto com a manga. Levantou-se com Lumo, pediu a Buni que pegasse a bolsa das crianças e mostrou onde havia deixado uma manta. Sifra veio ajudá-la a acomodar o pequeno junto ao peito.
 
-— Tem gente nas outras salas — disse Madame a Dock. — Eu ouvi eles quando trouxeram a comida.
+— Tem gente nas outras salas — disse Madame a Sifra. — Eu ouvi eles quando trouxeram a comida.
 
-O rapaz voltou ao corredor. Pediu ao guarda que abrisse os alojamentos. O homem olhou para a relação que ainda estava aberta em seu bracelete.
+Sifra voltou ao corredor com Dock e pediu ao guarda que abrisse os alojamentos. O homem olhou para a relação que ainda estava aberta em seu bracelete.
 
 — Tem ordem direta do Major.
 
@@ -148,13 +148,11 @@ O guarda ergueu a cabeça.
 
 Dock esperou que o sujeito assimilasse a notícia.
 
-— Não vou deixar essas pessoas aqui.
+— A gente não vai deixar essas pessoas aqui — disse Sifra.
 
-O homem olhou para Madame e as crianças. Depois se afastou do controle.
+O homem olhou para Madame e as crianças. Voltou ao painel do posto e liberou os compartimentos um por um, enquanto o companheiro permanecia junto à entrada do setor.
 
-Dock não conseguiu abrir as portas pelo próprio bracelete. O guarda voltou ao painel do posto e liberou os compartimentos um por um, enquanto o companheiro permanecia junto à entrada do setor.
-
-Saíram uma mulher com o braço imobilizado, dois homens que usavam roupas de trabalho e outros prisioneiros que Buni não conhecia. Sifra procurou alguém que precisasse de atendimento urgente. Madame pediu que todos permanecessem perto dela até que Dock encontrasse uma saída.
+Saíram uma mulher com o braço imobilizado, dois homens que usavam roupas de trabalho e outros prisioneiros que Buni não conhecia. Sifra procurou alguém que precisasse de atendimento urgente. Madame pediu que todos permanecessem perto dela enquanto os Dales procuravam uma saída.
 
 Buni tentou carregar Ziggy com uma mão e uma das bolsas com a outra. O menino continuava a agarrar-lhe a camisa. Madame ajeitou a manta em torno de Lumo.
 
