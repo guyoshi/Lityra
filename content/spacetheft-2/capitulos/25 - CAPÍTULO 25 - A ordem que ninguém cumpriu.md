@@ -98,7 +98,17 @@ Ele olhou pra mim.
 
 — Desculpa, Buni.
 
-O grandalhão apertou de leve meu ombro. Não disse nada. Zekko chamou o Buni pra ajudar a retirar a proteção da passagem. Fui junto. Enfiei os dedos de metal sob uma das pontas e tentei erguê-la. A dor subiu até o ombro. Buni tomou o peso de mim sem dizer nada, e Zekko conseguiu arrastar a proteção o suficiente pra abrir espaço. Fiquei segurando a ponta enquanto os dois terminavam.
+O grandalhão apertou de leve meu ombro. Não disse nada. Zekko chamou o Buni pra ajudar a retirar a proteção da passagem. Fui junto. Enfiei os dedos de metal sob uma das pontas e tentei erguê-la. A dor subiu até o ombro.
+
+— Kord, aquele gravitador que o guarda levou, ainda tá nas ferramentas? — perguntou Zekko.
+
+— Tá na sala que a gente tomou. Vou buscar.
+
+Buni sustentou a ponta enquanto o careca foi atrás do aparelho. Quando voltou, Zekko mandou que nos afastássemos das tubulações. Usou um pulso curto pra aliviar o peso da proteção. Buni arrastou-a até a parede, e eu segurei a borda pra não deixar que batesse no posto de controle.
+
+— Guarda isso aí, Zekko. Vamos precisar de abrir mais passagem — falei.
+
+— Se a carga durar, abre.
 
 Vivian apareceu trazendo um recipiente de água. Havia manchas de sangue seco na roupa dela. Fez um sinal pra que olhasse na direção de uma das bancadas, onde estavam alguns trabalhadores feridos.
 
