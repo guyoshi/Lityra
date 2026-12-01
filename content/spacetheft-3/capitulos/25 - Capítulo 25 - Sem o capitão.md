@@ -34,19 +34,15 @@ Reconheceu uma das torres que Zekko vinha tentando recuperar. Havia uma parte do
 
 Vega afastou a Costurada de um fragmento que passara perto do visor. Hardman agarrou a alça mais próxima. Kord ajudou um trabalhador a recolocar a correia que havia se soltado de seu assento.
 
-Uma grande seção do convés se abriu. Por um instante, Hardman acreditou ter visto uma subnave tentando sair daquela região.
+Uma grande seção do convés se abriu. Hardman reconheceu a estrutura de proa que abrigava o recinto de Obscuro antes que os destroços encobrissem aquela parte da nave.
 
-Uma criatura de asas escuras caiu entre as placas de metal. Já estava abaixo das nuvens mais altas quando conseguiu abrir as asas.
+Dotty se aproximou do painel com o braço ferido junto ao corpo.
 
-— Obscuro! — exclamou Dotty.
+— Zekko, dá pra ver a abertura do recinto?
 
-A mulher aproximou-se do painel com o braço ferido junto ao corpo. A criatura se afastou dos destroços, recolheu as asas e perdeu altura até desaparecer por trás de uma parte do casco. Surgiu novamente mais abaixo. Dessa vez conseguiu mantê-las abertas e virou em direção às montanhas de sucata.
+O homem tentou recuperar a imagem. As placas de metal continuavam se desprendendo, e a Costurada precisou se afastar dos destroços. Quando Vega voltou a apontar os instrumentos para a Fera, a região da proa já estava sob as nuvens.
 
-Dotty acompanhou a figura até que a imagem da Costurada deixasse de mostrá-la.
-
-— Saiu, Zekko! Viu?
-
-O homem assentiu. Ajudou-a a se acomodar antes de voltar à cabine.
+Zekko ajudou Dotty a se acomodar antes de retornar à cabine.
 
 Hardman procurou a projeção da superfície. A Fera havia descido entre as nuvens, e Vega não conseguia obter uma imagem completa do terreno onde ela cairia. Rigel indicou uma região de depósitos afastados das áreas habitadas.
 
