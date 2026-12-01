@@ -6,9 +6,9 @@ A Costurada demorou um pouquinho pra sair do chão. Aumentei o impulso e senti a
 
 O sujeito sorriu e abriu a representação do terreno. Segui pelo corredor que havia preparado durante nossa ausência, mantendo a velocidade baixa até passarmos pelas elevações mais próximas. Hardman ficou atrás dos nossos assentos, conferindo as leituras.
 
-Quando a Costurada começou a subir com mais vontade, ouvi Silver perguntar ao Buni por que o chão tava inclinado. O grandalhão tentou explicar que era a nave, mas a menina pareceu ficar ainda mais confusa.
+Quando a Costurada começou a subir com mais vontade, ouvi Silver falando com Buni. O grandalhão tava tentando explicar a inclinação da nave.
 
-— Por que o chão mudou de posição? As coisas não deveriam cair para aquele lado?
+— Mas as coisas não deveriam cair para aquele lado?
 
 Buni mostrou a correia que passava sobre a barriga dela.
 
@@ -230,7 +230,7 @@ O careca conferiu o Cronógrafo, ainda preso ao suporte de sua roupa. Hardman ab
 
 — Vai precisar compensar a diferença com as unidades restantes. Não force os controles.
 
-— Logo agora que esses filhos da puta resolveram atirar.
+Olhei pros controles e tentei calcular quanto impulso ainda conseguiria obter.
 
 A nave do Império apareceu na imagem lateral. Virei a Costurada usando o impulso que ainda conseguia obter da unidade oposta. O piloto compensou a inclinação. Por um instante achei que fosse perder o controle, mas consegui trazer o eixo da nave de volta antes que os indicadores atingissem a região de alerta.
 
@@ -410,7 +410,7 @@ Hardman ainda tava conferindo os indicadores.
 
 — Vi a abertura, Jasmey. E também a indicação da unidade de correção quando você entrou nela.
 
-— Pois agora pode até mandar desligar essa porra!
+— Mas passei, porra!
 
 O engenheiro tirou os óculos e limpou-os na roupa.
 
@@ -488,7 +488,7 @@ O sujeito respirava depressa. Vivian fez sinal pro Hardman, que tirou o aparelho
 
 Buni se afastou pra dar espaço ao engenheiro. Silver havia se levantado e Kord pediu que permanecesse junto ao assento. Voltei a olhar pro Genrir. O caolho tentou puxar o ar e abriu a boca sem conseguir dizer nada.
 
-— Vivian, olha pra ele, porra! Ele não tá conseguindo respirar!
+— Ele não tá conseguindo respirar, Vivian!
 
 A ruiva tirou uma das luvas que ainda usava e colocou a mão sobre a pele de Genrir, tentando ajudá-lo a regenerar o ferimento. Hardman acompanhava a leitura, chamando Genrir pelo nome.
 
@@ -496,7 +496,7 @@ A ruiva tirou uma das luvas que ainda usava e colocou a mão sobre a pele de Gen
 
 O sujeito mexeu a cabeça. Segurei sua mão.
 
-— Tô aqui, cara. Tô aqui.
+— Aperta minha mão, cara.
 
 O’reilly preparou o material que Hardman pediu. A ruiva fez um sinal brusco. O engenheiro mudou a posição do aparelho e chamou Seel pra ajudá-lo. Genrir soltou o ar de uma vez. Senti os dedos dele afrouxarem entre os meus.
 
