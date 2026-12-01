@@ -88,7 +88,7 @@ O careca encostou-se na cadeira.
 
 Kord estendeu a mão pra pegar o chapéu outra vez, mas desistiu.
 
-Tinha esperado tanto tempo pra encontrar a Amanda. Nas primeiras voltas depois que o Seel a levou, pensava nela presa em algum lugar, tentando descobrir uma maneira de sair. Depois comecei a imaginar que estaria morta. Em nenhuma daquelas merdas que inventava na cabeça tinha pensado que ela iria me receber com uma espada.
+Tinha esperado tanto tempo pra encontrar a Amanda. Antes de conseguir conversar com o Seel na Fera, passava boa parte das voltas imaginando o que a Nastácia faria com ela. Depois que o desgraçado me contou que a capitã mandara cuidar da mulher, comecei a pensar em como tirá-la de lá. Em nenhuma daquelas merdas que inventava na cabeça tinha pensado que ela iria me receber com uma espada.
 
 — Foi ela que me disse pra tomar a Lebargan. E quando eu voltei pra fazer aquilo, ela tava defendendo a desgraçada que matou o Eric, Kord!
 
@@ -308,7 +308,7 @@ Hardman tirou os óculos.
 
 O engenheiro recolocou os óculos. Pedi ao O’reilly que guardasse uma cópia da gravação fora do painel de comunicação e verificasse se conseguia encontrar alguma referência pública à Estrela Silver. O barbudo concordou.
 
-Se aquela coisa pudesse dar à Nastácia mais poder do que já tinha, queria encontrá-la antes dela. E, porra, precisava de alguma vantagem quando voltasse à Lebargan. A chave de Peron continuava comigo, mas tinha acabado de descobrir o quanto ela valia quando havia dois desgraçados armados entre mim e a capitã.
+Se aquela coisa pudesse dar à Nastácia mais poder do que já tinha, queria encontrá-la antes dela. Não podia voltar à Lebargan só pra deixar mais gente morrer tentando me ajudar a buscar Amanda. Precisava de alguma vantagem contra a capitã, e não sabia nem se conseguiria convencer aquela filha da mãe a vir comigo. A chave de Peron continuava comigo, mas tinha acabado de descobrir o quanto ela valia quando havia dois desgraçados armados entre mim e a capitã.
 
 Levamos a Fera pra longe das plataformas depois que o transporte dos nossos antigos companheiros partiu. Zekko e Hardman continuaram trabalhando nas máquinas. A iluminação dos corredores inferiores foi desligada, e os trabalhadores transferiram suas coisas pros alojamentos que ficariam em funcionamento. Pela primeira vez desde que havia tomado a Fera, conseguia atravessar alguns daqueles corredores sem encontrar ninguém.
 
