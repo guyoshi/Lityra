@@ -420,6 +420,16 @@ Encontrei Dotty no convés. A mulher tinha trabalhado no transporte de alimentos
 
 — Pois pode deixar que não vou mexer naquela porra.
 
+O’reilly apareceu trazendo um recipiente que um dos homens deixara junto à escada. Perguntou à Dotty onde podia deixá-lo. A mulher indicou o acesso inferior do recinto.
+
+O barbudo esperou que ela terminasse de falar antes de aproximar o recipiente. Obscuro ergueu a cabeça e soltou um grunhido. O’reilly parou, deixou a carne onde a mulher indicara e voltou pra perto de mim.
+
+— Tem que dar um nome pra esse nosso novo tripulante? — perguntei.
+
+— Já tem nome, irmão. Só perdeu o dono.
+
+Olhei pro bicho. O barbudo foi ajudar Dotty a buscar o restante da comida.
+
 Os oficiais recolheram o corpo de Tzough depois que Obscuro se afastou. O cutelo foi entregue com as outras armas que estavam sendo registradas. Pedi à mulher que continuasse cuidando da criatura se pretendesse permanecer na Fera. Disse que gostava do trabalho, desde que não precisasse voltar a servir de comida pro bicho toda vez que alguém esquecesse de alimentá-lo.
 
 Concordei.
