@@ -34,7 +34,7 @@ Hardman concordou. O Seel pediu pra vir conosco. Queria saber se conseguiria obt
 
 Kord tava sentado na entrada do quarto, mexendo no comunicador. A Vinyl havia se oferecido pra encaminhar nosso contato à Galáxia. O careca ainda não tinha recebido resposta da mulher.
 
-— Se ela falar contigo, Kord, pergunta se pode mandar a fotografia pro Seel — falei.
+— Se ela falar com você, Kord, pergunta se pode mandar a fotografia pro Seel — falei.
 
 O androide se aproximou.
 
@@ -102,7 +102,7 @@ A mulher indicou a mesa mais próxima e confirmou que poderia fazê-lo. Seel vir
 
 — Vou aguardar aqui.
 
-— Se alguém encher teu saco, chama a gente, cara.
+— Se alguém encher seu saco, chama a gente, cara.
 
 — Não pretendo causar problemas.
 
@@ -114,7 +114,7 @@ O lugar tinha um banco branco que se estendia por quase toda a parede e duas pla
 
 Hardman pediu que eu não tocasse.
 
-— Tu acha que vão cobrar?
+— Acha que vão cobrar?
 
 — Considerando os últimos acontecimentos, provavelmente.
 
@@ -418,7 +418,7 @@ Saímos do palácio. Hardman carregava o estojo junto ao corpo. O Seel ficou per
 
 Flexionei os dedos da mão de metal enquanto esperava que o veículo se afastasse.
 
-— Imagina se tu tivesse que vir toda volta cobrar pela porra desse braço, Hardman.
+— Imagina se você tivesse que vir toda volta cobrar pela porra desse braço, Hardman.
 
 — Eu o fiz para você, Jasmey. Não para revendê-lo.
 
