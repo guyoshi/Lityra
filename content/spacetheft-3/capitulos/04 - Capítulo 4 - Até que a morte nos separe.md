@@ -1,18 +1,14 @@
-— Tu quer ficar com o meu chapéu?
+— Tu quer ficar com o meu chapéu? Já que vai ficar no comando da Fera...
 
 Hardman olhou pra mim por cima dos óculos.
 
-— Pra quê?
-
-— Vai ficar no comando da Fera.
-
-— Pode levar o chapéu, Jasmey.
+— Dê-me a relação dos trabalhadores que estão de turno. O chapéu pode levar.
 
 Buni, que havia nos acompanhado até a doca, pediu que eu entregasse o chapéu a ele. Colocou-o na cabeça. Uma das pontas ficou em cima da orelha, e as outras duas quase desapareceram no meio daquela cabeleira. O grandalhão tentou ajeitá-lo, mas desistiu quando começou a cair.
 
 — Eu posso ficar no comando também, Hardman?
 
-— Pode me ajudar a organizar o pessoal que vai trabalhar nas plataformas. Precisamos recolher as ferramentas antes de testar as conexões.
+— Preciso que alguém recolha as ferramentas das plataformas antes do teste. Aceita esse serviço, capitão Buni?
 
 Buni me devolveu o tricórnio.
 
@@ -52,9 +48,9 @@ O’reilly passou entre nós com um recipiente de comida e pediu que resolvêsse
 
 — O compartimento traseiro pode acomodar oito dos recipientes descritos no manifesto — informou ele.
 
-— Por viagem? — perguntou O’reilly.
+O’reilly examinou o manifesto e arrastou o dedo pelos números.
 
-— Dependendo das dimensões dos volumes, sim.
+— Se os maiores couberem, dá pra fazer a viagem de uma vez só.
 
 Genrir largou o assento quando viu Vivian e Kord subirem. A ruiva tinha decidido vir conosco depois de passar pela instalação médica. Trazia a bolsa presa ao cinturão e uma manta fina que Kord lhe emprestara. O careca colocou o Cronógrafo no painel e passou a verificar o fecho do próprio assento.
 
@@ -98,9 +94,9 @@ Seel examinou os indicadores da Costurada. Havia pressão em parte da embarcaç�
 
 — Não detecto respostas de organismos vivos na região que conseguimos examinar — disse ele.
 
-— E a luz?
+Apontei pras janelas iluminadas. Seel ampliou a imagem das unidades que ainda recebiam energia.
 
-— Há sistemas ativos.
+— A iluminação funciona. Continuo sem detectar sinais de vida.
 
 O’reilly abriu o canal de comunicação. Informou a identificação da nossa subnave, explicou que havíamos sido contratados pra verificar o estado da carga e pediu que confirmassem as condições de aproximação. Esperamos alguns ectons. O barbudo repetiu o pedido.
 
@@ -126,13 +122,9 @@ Pedi que O’reilly avisasse à Fera que tínhamos encontrado a Arca. Hardman re
 
 — Já estamos conversando com eles, Hardman.
 
-— Com quem?
+— Jasmey, peça que se identifiquem. E mantenham a Costurada pronta para partir.
 
-— Ainda não perguntei o nome do sujeito.
-
-O engenheiro ficou quieto durante alguns instantes.
-
-— Mantenham a Costurada pronta para partir.
+O’reilly tornou a chamar a Arca, mas o sujeito já havia encerrado a comunicação.
 
 Terminei a aproximação. A unidade de acoplamento da Arca respondeu quando Seel enviou a solicitação pelo painel. A abertura permanecia torta junto à parte inferior, mas o anel de vedação conseguiu se ajustar. Conferimos a pressão dos dois lados antes de abrir a passagem.
 
@@ -156,9 +148,9 @@ O homem colocou o chapéu novamente. Faltava-lhe parte de uma das bochechas, e o
 
 — Malvox Riss, primeiro imediato do capitão. Vieram pra festa?
 
-— Viemos buscar uma carga.
+— Viemos buscar uma carga, meu caro.
 
-— Também temos carga. Venham conversar com o capitão.
+— Serviço, então! Venham conversar com o capitão. Ele tá querendo alguém que entenda de carga mesmo.
 
 O sujeito virou-se e entrou na Arca. Uma das botas fazia um barulho estranho no piso.
 
@@ -170,17 +162,21 @@ Kord segurou a minha jaqueta.
 
 Seel passou pela abertura e examinou o corredor. Malvox tinha parado alguns passos adiante.
 
-— Há alguma instalação médica a bordo? — perguntou o androide.
+Seel apontou para a abertura no casaco do imediato.
 
-— Lá no fundo. O doutor tá jogando cartas.
+— O senhor precisa de assistência médica?
 
-Seel aproximou-se do homem e pediu que permanecesse parado. O sujeito estendeu os braços, aparentemente acostumado a ser revistado. O androide levou dois dedos ao pulso dele. Malvox esperou.
+Malvox baixou os olhos e ajeitou o tecido.
+
+— Se for procurar o doutor, tá lá no fundo jogando cartas. Mas deixa o sujeito ganhar pelo menos uma.
+
+Seel pediu licença para examiná-lo. Malvox estendeu o braço, e o androide levou dois dedos ao pulso dele.
 
 — Já acabou, rapaz?
 
 — Não identifico circulação.
 
-— Ah, sim. Já me disseram.
+— Pois é. O doutor vive reclamando disso.
 
 O sujeito ajeitou a manga do casaco e continuou andando.
 
@@ -220,9 +216,11 @@ O’reilly aproximou-se da mesa.
 
 — Meu nome é O’reilly. Encontramos a embarcação através de um pedido de recuperação de carga. Os responsáveis pelo transporte estão procurando vocês.
 
-— Responsáveis? — O capitão puxou um dos recipientes de bebida que estavam sobre a mesa. — Eu sou responsável por esta nave, meu caro. Capitão Ruby Noll.
+— Responsáveis? — O capitão puxou um dos recipientes de bebida que estavam sobre a mesa. — Tá olhando pra um deles, meu caro. Capitão Ruby Noll.
 
-— Ruby Noll? — O barbudo consultou o painel. — Na relação que recebemos consta outro capitão.
+O’reilly consultou o painel.
+
+— Peço desculpas, capitão. Aqui consta o nome de Volt.
 
 O homem estalou a língua.
 
@@ -260,13 +258,11 @@ O imediato examinou o registro.
 
 — Tem coisa da popa nessa lista, capitão.
 
-— A popa tá fechada.
+Ruby empurrou o painel de volta pro O’reilly.
 
-— Eu sei.
+— A popa tá fechada desde que o Volt fez merda com o leme. Se os donos querem essas caixas, vão ter que mandar alguém buscar.
 
-— Por que me traz uma lista de coisas que estão numa porra de lugar fechado?
-
-O’reilly explicou que tínhamos ferramentas e poderíamos avaliar as condições do compartimento. Ruby pediu que lhe mostrasse a parte da carga que pretendíamos receber. Ficou discutindo com o barbudo enquanto Genrir tentava convencer um dos piratas a lhe emprestar o baralho.
+— Foi por isso que nos contrataram, capitão. Temos ferramentas na nossa nave. Se a gente conseguir entrar lá, pode aproveitar pra buscar alguma coisa que esteja fazendo falta pro senhor também. Ruby pediu que lhe mostrasse a parte da carga que pretendíamos receber. Ficou discutindo com o barbudo enquanto Genrir tentava convencer um dos piratas a lhe emprestar o baralho.
 
 Kord aproximou-se de mim.
 
@@ -300,9 +296,11 @@ Ruby soltou um resmungo.
 
 — A gente entra por aqui toda volta.
 
-— Sem traje?
+Kord apontou pro indicador vermelho de pressão.
 
-— O doutor perdeu o dele.
+— Tu entra nessa porra sem traje?
+
+— Às vezes. O doutor perdeu o dele e nunca mais achou.
 
 Kord virou-se pra mim.
 
@@ -318,17 +316,17 @@ O capitão chutou o suporte.
 
 — Volt trouxe um monte de coisas pra essa porra e não arranjou um sujeito que soubesse consertar nada.
 
-— Quem é Volt? — perguntei.
+— Pelo jeito tu gostava bastante desse Volt, hein?
 
-— O homem que tomou a nave antes de nós.
+— O filho da puta tomou a nave antes de nós. E ainda deixou essa merda toda pra eu consertar.
 
-— Ah. Então roubaram essa merda também.
+— Porra, cara. Tô passando pela mesma coisa.
 
 Ruby abriu um sorriso.
 
 — Gosto de você, Badrock.
 
-O’reilly pediu que não começássemos a comparar as embarcações. Quando Kord e Genrir retornaram, trouxeram os trajes, as ferramentas e dois suportes de carga. O careca me entregou o Temparalizador que Hardman havia mandado incluir no material de emergência.
+O’reilly pediu que não começássemos a comparar as embarcações. Quando Kord e Genrir retornaram, trouxeram os trajes, as ferramentas e dois suportes de carga. Genrir guardou o baralho no bolso interno da jaqueta antes de vestir o traje. O careca me entregou o Temparalizador que Hardman havia mandado incluir no material de emergência.
 
 — O baixinho disse que é pra guardar essa merda caso aconteça alguma coisa. Não é pra ficar brincando com o tempo.
 
@@ -348,7 +346,7 @@ Tive de recolher a perna antes que uma das caixas passasse por ela. O cabo de se
 
 — KORD!
 
-Seel abandonou o motor e alcançou o volume. Outra caixa vinha na direção dos dois. Consegui chegar perto o suficiente pra puxar o Temparalizador e ativá-lo. A caixa do outro lado do campo pareceu quase parar.
+Seel abandonou o motor e alcançou o volume. Outra caixa vinha na direção dos dois. Consegui chegar perto o suficiente pra puxar o Temparalizador e ativá-lo. A caixa que vinha em nossa direção pareceu quase parar assim que fiquei dentro do campo.
 
 — SEEL, TIRA ELE DAÍ!
 
@@ -368,13 +366,9 @@ Ouvi outro sujeito berrar que não tinha ligado motor nenhum.
 
 O cabo que mantinha nosso suporte preso à parede começou a se esticar. Seel empurrou Kord até a entrada e pediu que os outros se afastassem dos volumes soltos. O androide tentou manter a plataforma no trilho, mas um dos recipientes bateu na lateral do equipamento e entortou a proteção.
 
-— Tem como tirar a gente daqui, Seel?
+— Seel, me ajuda com o suporte!
 
-— Sim. Devemos retornar à câmara.
-
-— E a carga?
-
-— A menos que queira permanecer aqui, sugiro que solte o suporte.
+— Precisamos retornar à câmara, Jasmey. Se continuar preso a esse volume, poderá ser arrastado junto com ele.
 
 Genrir conseguiu prender um dos recipientes menores ao cabo que carregava. Empurrei o que tava mais perto da entrada. O’reilly abriu a câmara pelo controle do outro lado. Kord entrou primeiro, seguido por Genrir, e Seel ajudou a passar os dois volumes. Uma das caixas maiores bateu na parede atrás de mim. O cabo puxou meu corpo, e consegui me apoiar na moldura da escotilha. Seel segurou a parte traseira do meu traje e me empurrou pra dentro.
 
@@ -392,11 +386,9 @@ Olhei pros dois volumes que tínhamos conseguido tirar do compartimento. Genrir 
 
 — Porra, Ruby. Que tal a gente parar essa merda antes que perca a tua nave?
 
-— O Malvox conhece os controles.
+Ruby pegou o comunicador.
 
-— E onde tá o Malvox?
-
-O capitão chamou pelo comunicador. Recebeu uma resposta tão ruim que não consegui entender metade do que o sujeito disse.
+— Malvox, responde aí! Esses caras tão querendo ajudar com a nave. Recebeu uma resposta tão ruim que não consegui entender metade do que o sujeito disse.
 
 Seel examinou a projeção da Arca. Indicou os setores que ainda recebiam energia e perguntou se havia controles de propulsão independentes. Ruby apontou uma passagem. Fui com Seel e Genrir até lá, enquanto O’reilly e os outros levavam a carga pra Costurada.
 
@@ -438,9 +430,7 @@ Ruby abriu o compartimento junto ao assento. Tirou um pequeno registro de navega
 
 — Se for encontrar o Volt, diz que o capitão Ruby Noll ainda tá procurando ele.
 
-— Onde esse cara tá?
-
-— Se soubesse, ia buscar o filho da puta.
+— Se o filho da puta aparecer numa dessas rotas, talvez eu consiga entregar o recado.
 
 O capitão me mostrou uma das imagens. Havia uma subnave de casco comprido, com duas estruturas na parte inferior. Aproximei o registro do rosto. Reconheci uma marca parcialmente encoberta pelo brilho de um dos propulsores.
 
@@ -450,9 +440,9 @@ Seel veio até meu lado. Ruby ampliou a imagem. A identificação não estava co
 
 — Esse formato de identificação corresponde ao utilizado pelas unidades auxiliares da Lebargan.
 
-— Tem certeza?
+Seel aproximou o rosto da imagem antes que eu conseguisse fazer outra pergunta.
 
-— Há elementos compatíveis. Preciso comparar com meus registros.
+— A identificação está incompleta. Preciso comparar com meus registros.
 
 O capitão me olhou.
 
@@ -504,13 +494,11 @@ Desliguei o canal. Genrir começou a rir. O’reilly manteve os olhos voltados p
 
 Kord olhou pra ele.
 
-— Tu vai me explicar que porra de gente era aquela?
+— O’reilly, tu viu o sujeito da mesa? O cara tava sem metade da barriga. E ainda queria jogar carta comigo!
 
-— Não sei te explicar, irmão.
+O barbudo demorou um pouquinho pra responder.
 
-— O cara não tinha nem barriga, O’reilly!
-
-— Eu vi.
+— Não sei o que aconteceu com eles, Kord. Mas nos trataram melhor que muita gente viva.
 
 Vivian fez alguns sinais. Kord ficou olhando pras mãos dela durante um instante e começou a rir.
 
