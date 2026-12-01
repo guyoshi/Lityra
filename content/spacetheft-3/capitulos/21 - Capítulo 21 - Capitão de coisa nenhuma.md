@@ -146,7 +146,7 @@ Silver perguntou se todas as naves tinham plantas.
 
 Silver olhou pro recipiente que Buni havia mostrado.
 
-— O Jasmey deixou você plantar isso aqui?
+— Jasmey, você deixou ele plantar isso aqui?
 
 — Deixei, menina. Principalmente porque dá pra comer.
 
@@ -202,9 +202,7 @@ Vivian confirmou com um sinal. Silver apontou pro colchão.
 
 — Eu posso mudar isso também quando ela acabar?
 
-Kord olhou pra ruiva, que já tava começando a sorrir.
-
-Kord abriu a boca pra responder. Vivian começou a rir e puxou o sujeito pela cintura. Ele beijou a testa dela e foi guardar o recipiente.
+Kord abriu a boca pra responder, mas Vivian começou a rir e puxou o sujeito pela cintura. Ele beijou a testa dela e foi guardar o recipiente.
 
 Deixei os três discutindo.
 
@@ -346,7 +344,7 @@ O sujeito entregou ao Hardman uma relação dos contatos que havia conseguido du
 
 Deixamos a Fera a bordo da Costurada, com o piloto auxiliar nos controles. Hardman, Kord, Vivian, Buni, Seel, Silver e eu seguimos até a plataforma. A menina vestia uma roupa que Vivian havia conseguido ajustar pra ela, com uma cobertura sobre os cabelos. Tava bem diferente da garota que havíamos encontrado debaixo daquela porra de chuva. Ainda trazia a embalagem com as coisas de Abissar, que não deixava longe de si por muito tempo.
 
-Stellar tava esperando perto da plataforma de carga quando chegamos ao posto. O piloto ficou na Costurada, aguardando a liberação pra voltar à Fera. Abriu um sorriso ao ver Buni.
+Stellar tava esperando perto da plataforma de carga quando chegamos ao posto. O piloto ficou na Costurada, aguardando a liberação pra voltar à Fera. A mulher abriu um sorriso ao ver Buni.
 
 — Sua mulher tá querendo te matar, grandão.
 
@@ -452,13 +450,11 @@ Stellar pediu que conversássemos num lugar reservado. O homem nos levou até a 
 
 Na oficina, Nox reconheceu o Hardman pela bolsa antes mesmo de olhar pra cara dele.
 
-— Hardman! Pensei que não iam voltar mais. O Floyd não passou por aqui desde aquela viagem.
+— Hardman! Pensei que não iam voltar mais. Conseguiu alguma coisa lá em Silens?
 
 O engenheiro colocou a bolsa na bancada e abriu o painel. Mostrou a cópia dos dados que retiráramos de Silens e, em seguida, os registros do abrigo em Abissar.
 
 — A assinatura corresponde à mesma referência — explicou ele. — Mas não encontramos a arma que imaginávamos.
-
-Nox ampliou as informações.
 
 Nox ampliou o nome que aparecia junto à assinatura.
 
@@ -474,7 +470,7 @@ Kord abriu o Cronógrafo e mostrou as variações de intensidade que registrara.
 
 — Não sabemos — respondeu Hardman.
 
-— Onde está essa menina agora? — perguntou Nox.
+— Onde tá essa menina agora? — perguntou Nox.
 
 — Com a Vivian, lá nos alojamentos.
 
@@ -588,9 +584,7 @@ Silver levantou a cabeça.
 
 — O Nox tá vendo os negócios que trouxemos. Foi ele que examinou o Seel quando viemos aqui da outra vez.
 
-Silver olhou na direção da oficina.
-
-A menina mostrou o sinal que acabara de aprender. Vivian assentiu. Sentei perto das duas e aceitei o recipiente de comida que Buni me ofereceu.
+Silver olhou na direção da oficina e depois mostrou o sinal que acabara de aprender. Vivian assentiu. Sentei perto das duas e aceitei o recipiente de comida que Buni me ofereceu.
 
 Tinha ido até Abissar pensando no que faria se encontrasse alguma coisa que pudesse utilizar contra a Nastácia. Lembrei da cara do sujeito na reunião quando falou em derrubar uma nave do Império.
 
