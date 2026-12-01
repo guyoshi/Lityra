@@ -4,11 +4,11 @@ O segundo estrondo fez cair uma das minhas botas, que eu tinha deixado sobre um 
 
 — BADROCK!
 
-Era Kord. O careca apareceu na porta com o instrumento de comunicação na mão.
+Era Kord. O careca apareceu na porta com o comunicador na mão.
 
 — Tão atacando a entrada!
 
-Peguei a pistola, enfiei os pés nas botas e saí com ele. Deu tempo de ver Hardman atravessar a passagem que levava à oficina de Nox. Um monte de gente vinha na direção contrária. Uma mulher carregava uma criança que berrava com as mãos sobre as orelhas.
+Peguei a pistola, vesti a jaqueta e enfiei os pés nas botas antes de sair com ele. Deu tempo de ver Hardman atravessar a passagem que levava à oficina de Nox. Um monte de gente vinha na direção contrária. Uma mulher carregava uma criança que berrava com as mãos sobre as orelhas.
 
 — De onde tão vindo? — perguntei.
 
@@ -44,7 +44,7 @@ O careca olhou na direção da oficina.
 
 — Vou achar o Uriah.
 
-Madame entregou ao Kord a bolsa que havia preparado pros pequenos. Pediu que ele levasse também a da Vivian. A ruiva mostrou que já havia prendido a sua bolsa ao corpo e fez sinal de que conseguia carregá-la.
+Madame entregou ao Kord a bolsa que havia preparado pros pequenos. Vivian já havia prendido a bolsa médica ao corpo. Kord guardou o comunicador e ajeitou a alça da outra bolsa sobre o ombro.
 
 Buni chamou Mera. O grandalhão queria que a mulher os acompanhasse, mas ela apontou pras pessoas que vinham descendo de uma das pontes.
 
@@ -58,11 +58,11 @@ O engenheiro tava perto da oficina, ajudando Nox a desligar alguns equipamentos 
 
 — O pessoal dos portões não tá respondendo — disse ela.
 
-Nox transferiu os arquivos que vinha examinando pra um recipiente pequeno de armazenamento e entregou-o ao Hardman.
+Nox terminou de copiar os arquivos que vinha examinando pra uma unidade pequena de armazenamento e entregou-a ao Hardman.
 
 — Guarda isso. Tem uma cópia no outro painel, mas não sei se vou conseguir voltar aqui.
 
-O engenheiro guardou o recipiente junto ao Astrolábio. Pedi ao Seel que viesse comigo.
+O engenheiro guardou a unidade junto ao Astrolábio. Pedi ao Seel que viesse comigo.
 
 — Quero ir até a entrada — respondeu ele.
 
@@ -94,7 +94,7 @@ Uriah apontou pro corredor que levava à superfície.
 
 — Sei lá, Badrock! Um bando de filho da puta!
 
-O sujeito chamou dois moradores que carregavam armas. Mandou que levassem as pessoas que ainda estavam perto da entrada pra região das oficinas. Tala conseguiu falar com um dos guardas, que explicou que a primeira porta havia sido destruída. Ainda havia uma segunda fechada, mas os homens do Império estavam tentando atravessá-la.
+O sujeito chamou dois moradores que carregavam armas. Mandou que o acompanhassem até a entrada pra retirar quem ainda estava lá. Tala conseguiu falar com um dos guardas, que explicou que a primeira porta havia sido destruída. Ainda havia uma segunda fechada, mas os homens do Império estavam tentando atravessá-la.
 
 Uriah pegou o comunicador.
 
@@ -110,13 +110,13 @@ Tala me segurou pelo casaco.
 
 — Eu sei, Tala.
 
-Ela me soltou. Fomos os quatro até a passagem, com dois dos moradores que Uriah havia chamado. O ar começou a ficar cheio de poeira. Havia uma parte da parede desprendida do teto e as luzes de um dos lados tinham parado de funcionar.
+Ela me soltou. Fomos os quatro até a passagem, com os dois moradores. O ar começou a ficar cheio de poeira. Havia uma parte da parede desprendida do teto e as luzes de um dos lados tinham parado de funcionar.
 
 O primeiro sujeito que encontramos tava sentado no chão, segurando a perna. Seel agachou-se e perguntou se conseguia andar. O homem tentou se levantar e desistiu.
 
 — Leva ele pra oficina — pedi a um dos moradores.
 
-O guarda apareceu mais adiante carregando o outro ferido. Seel foi ajudá-lo. O androide levantou o sujeito, que tinha parte da roupa manchada de sangue, e levou-o até o homem que vinha atrás da gente.
+O guarda apareceu mais adiante carregando o outro ferido. Seel foi ajudá-lo. O androide levantou o sujeito, que tinha parte da roupa manchada de sangue, e entregou-o ao guarda, que agora conseguia apoiá-lo melhor.
 
 Uriah chamou o guarda. O sujeito mal conseguia falar de tanto tossir.
 
@@ -124,7 +124,7 @@ Uriah chamou o guarda. O sujeito mal conseguia falar de tanto tossir.
 
 — Vai cuidar desses dois.
 
-O guarda quis ficar, mas Uriah entregou-lhe o comunicador e mandou que acompanhasse a retirada dos feridos. O homem obedeceu.
+O guarda quis ficar, mas Uriah mandou que acompanhasse a retirada dos feridos e avisasse pelo próprio comunicador quando estivessem em segurança. O homem obedeceu.
 
 Um pedaço de metal saiu da abertura da porta e bateu no chão. Vi uma luz passar pelo buraco que havia surgido entre as placas. Tala puxou um dos moradores pro lado quando a luz se tornou mais forte.
 
@@ -154,7 +154,7 @@ Mais dois homens passaram pela abertura. Tala atirou contra um deles e se abaixo
 
 — Espera, cara!
 
-Peguei a pistola com as duas mãos. Uma descarga atingiu a estrutura atrás da qual eu tava. Senti uns pedaços de material baterem no meu rosto. Porra, tinha saudade nenhuma de ficar preso numa passagem da Lebargan esperando o Jelles mandar alguém vir buscar a gente.
+Peguei a pistola com as duas mãos. Uma descarga atingiu a estrutura atrás da qual eu tava. Senti uns pedaços de material baterem no meu rosto. Porra, tinha saudade nenhuma de ficar preso numa passagem da Lebargan esperando alguém vir buscar a gente.
 
 Tala apontou pra uma porta junto à parede.
 
@@ -232,17 +232,17 @@ Ela examinou-o.
 
 A mulher aproximou o próprio comunicador e transmitiu o código que aparecia junto à luz. O careca pediu que repetisse o registro.
 
-— É parecido com aquele que a gente viu em Silens. Só um pouquinho.
+— O começo do código parece com o dos equipamentos de Silens. Vou comparar.
 
 Fiquei esperando a resposta. Kord conseguiu distinguir algumas transmissões que tinham começado a aparecer nas últimas horas e guardou os códigos que coincidiam com o que Tala lhe passara.
 
-— Tem mais desses sinais perto da entrada da cidade.
+— Tem outros códigos parecidos perto da entrada da cidade. O pessoal de lá consegue confirmar se são eles?
 
 — Consegue saber quantos?
 
 — Não. Tem sinal repetido e coisa que eu não conheço. Mas tem um grupo se afastando da entrada.
 
-Uriah pediu que avisasse se percebesse alguma transmissão próxima da região dos depósitos.
+Uriah pediu aos guardas que confirmassem o movimento dos homens e que Kord avisasse se percebesse transmissões semelhantes próximas dos depósitos.
 
 Descemos da plataforma. Encontrei Rell ajudando um homem a carregar um recipiente que havia tombado sobre os pés de uma mulher. Fui até os dois. Consegui levantar uma das extremidades com a prótese, e Rell puxou a mulher pra longe.
 
@@ -260,7 +260,7 @@ Ele assentiu e saiu. Voltei a acompanhar Uriah.
 
 Conseguimos alcançar a região das bancadas pouco depois. Havia uma parte da estrutura que sustentava um dos alojamentos caída junto à entrada da passagem de serviço. Seel segurava uma das vigas enquanto Buni e mais dois moradores tentavam mover a parte de baixo. Hardman examinava o apoio do lado oposto.
 
-Madame tava perto da porta, com Lumo junto ao peito. Tavi chorava no colo de Mera. Vivian tinha levado Silver pra uma região afastada da poeira e tentava acalmá-la.
+Madame tava perto da porta, com Lumo junto ao peito. Tavi chorava no colo de Mera, que já havia chegado com os trabalhadores e ajudava Madame. Vivian tinha levado Silver pra uma região afastada da poeira e tentava acalmá-la.
 
 — O que precisa fazer, Hardman?
 
@@ -278,7 +278,7 @@ Tinha gente demais tentando passar ao mesmo tempo.
 
 — DEIXA AS CRIANÇAS, PORRA! — gritei.
 
-Madame pediu que os adultos que conseguiam andar ajudassem os outros a atravessar. Entregou Tavi a uma mulher que conhecia e passou com Lumo junto ao corpo. Kord veio atrás, levando a bolsa dos pequenos e ajudando a mulher com Tavi.
+Madame pediu que os adultos que conseguiam andar ajudassem os outros a atravessar. Pediu que uma mulher que conhecia pegasse Tavi no colo de Mera e passou com Lumo junto ao corpo. Kord veio atrás, levando a bolsa dos pequenos e ajudando a mulher com Tavi.
 
 Vivian tentou chamar Silver. A menina tinha ficado parada, com os braços apertados contra o peito. Comecei a perceber uma luz saindo debaixo das mangas.
 
@@ -294,7 +294,7 @@ Vivian assentiu.
 
 Conseguiram atravessar. A luz diminuiu quando Silver chegou do outro lado e viu Madame com os pequenos.
 
-Hardman chamou Buni. O suporte havia sido ajustado, e Seel conseguiu baixar a viga aos poucos até que o metal repousasse sobre ele. Mera passou por último, trazendo um dos trabalhadores que tinha machucado a mão.
+Hardman chamou Buni. O suporte havia sido ajustado, e Seel conseguiu baixar a viga aos poucos até que o metal repousasse sobre ele. Mera passou logo depois, trazendo um dos trabalhadores que tinha machucado a mão.
 
 Buni olhou pra passagem.
 
@@ -310,11 +310,11 @@ Ela pediu que os deixassem preparados mesmo assim.
 
 O sujeito que cuidava dos veículos chamou outro trabalhador. Madame mostrou-lhe as pessoas que precisariam de ajuda pra embarcar e pediu que reservassem espaço pras crianças e pros feridos.
 
-Vivian instalou-se junto a uma bancada, onde havia luz suficiente pra examinar o homem que Seel ajudara a retirar da entrada. Hardman abriu uma das embalagens que Nox havia levado da oficina. Silver tentou ajudar, entregando as coisas que a ruiva indicava. Buni ficou perto dos meninos até que a Madame voltasse.
+Vivian instalou-se junto a uma bancada, onde havia luz suficiente pra examinar o homem que Seel ajudara a retirar da entrada. Hardman abriu uma das embalagens de material médico que Nox havia levado da oficina. Silver tentou ajudar, entregando as coisas que a ruiva indicava. Buni ficou perto dos meninos até que a Madame voltasse.
 
 Kord chamou minha atenção pro comunicador.
 
-— Tem mais sinal vindo pra cá, Badrock.
+— Tem mais daqueles sinais aqui perto, Badrock.
 
 Tala e Uriah tinham acabado de chegar. Mostrei aos dois a indicação que Kord acompanhava. Não conseguíamos saber por qual das passagens os homens do Império estavam vindo, mas Uriah recebeu o aviso de que haviam chegado a uma das oficinas.
 
@@ -364,13 +364,13 @@ Uriah desligou o aparelho.
 
 O trabalhador que havia ido verificar as salas voltou com um sujeito que tinha parte do braço queimado. Disse que os homens do Império haviam tentado abrir outra passagem, mas os moradores da região tinham conseguido fazê-los recuar. A fumaça vinha de uma oficina atingida durante a troca de disparos.
 
-Kord avisou que algumas das transmissões estavam se afastando. Tala conseguiu falar com os responsáveis pelas entradas que ainda funcionavam. Os moradores continuavam resistindo, e um dos homens que vigiavam a superfície informou que havia embarcações do Império começando a recolher pessoal.
+Kord avisou que as indicações de alguns dos transmissores haviam se deslocado em relação à posição que registrara antes. Tala conseguiu falar com os responsáveis pelas entradas que ainda funcionavam. Os moradores continuavam resistindo, e um dos homens que vigiavam a superfície informou que havia embarcações do Império começando a recolher pessoal.
 
 — Eles tão indo embora? — perguntei.
 
 — Uma parte — respondeu Tala. — Não sei quanto tempo vão ficar lá fora.
 
-Uriah pediu que ninguém saísse dos depósitos. Precisávamos ter certeza de que não havia mais homens dentro da cidade.
+Uriah pediu que ninguém saísse dos depósitos. Os guardas haviam conseguido manter fechados os acessos mais próximos dos alojamentos e os homens do Império estavam deixando de avançar. Ainda precisávamos ter certeza de que não havia mais nenhum deles dentro da cidade.
 
 Encontramos outros moradores perto das oficinas. Tinham conseguido encurralar um guarda, que havia largado a arma depois de ser atingido na perna. Uriah pediu que o deixassem sentado e chamou uma mulher que trabalhava com Vivian pra examinar o ferimento.
 
@@ -394,7 +394,7 @@ O homem fez um movimento de cabeça.
 
 — Que posto?
 
-Ele não respondeu. Uriah perguntou se havia mais homens na cidade. O guarda disse que não sabia, e o sujeito que o vigiava ficou com a arma apontada pro chão, esperando que a mulher terminasse de examinar a perna.
+— O de controle de carga em Luméria. Uriah perguntou se havia mais homens na cidade. O guarda disse que não sabia, e o sujeito que o vigiava ficou com a arma apontada pro chão, esperando que a mulher terminasse de examinar a perna.
 
 Deixamos o guarda sob vigilância. Uriah queria examinar a região do cultivo antes de permitir que as pessoas voltassem aos alojamentos.
 
@@ -420,9 +420,9 @@ Fui com Uriah e Tala até a oficina de Nox.
 
 Uma das bancadas havia sido atingida, mas o painel onde Nox guardara a outra cópia continuava no lugar. Hardman conferiu os arquivos e pediu que o sujeito não tentasse utilizar aquele equipamento antes de examinar as conexões.
 
-Tala colocou o comunicador do guarda sobre a mesa.
+Tala colocou sobre a mesa o comunicador que havíamos recolhido na plataforma.
 
-— O cara disse que sabia onde a menina tava.
+— O guarda disse que sabia onde a menina tava.
 
 Nox olhou pra ela.
 
@@ -454,7 +454,7 @@ Rell abriu o próprio comunicador e mostrou a Uriah uma mensagem. O homem começ
 
 — Que porra é essa?
 
-Peguei o aparelho. Havia a identificação de uma encomenda de componentes e a confirmação de que o pedido seria liberado depois de verificarem uma informação. Rell abriu o registro anterior.
+Peguei o aparelho. Havia a identificação de uma encomenda de componentes e a confirmação de que o pedido seria liberado depois de verificarem uma informação. O remetente usava a identificação do posto de controle de carga de Luméria. Rell abriu o registro anterior.
 
 Tinha escrito o nome de Silver e o lugar onde havíamos levado a menina.
 
@@ -474,7 +474,7 @@ O sujeito olhou pra mulher que havia deixado junto aos outros.
 
 — Faz um bocado de tempo que a gente tá procurando. O braço dela tá parando de funcionar. Tem coisa que o Nox não consegue consertar sem a conexão certa. O homem falou que podia liberar uma das que tinham recolhido.
 
-— E tu deu a menina pra ele?
+— E contou onde a menina tava em troca da peça?
 
 — Ele disse que mandaria alguém buscar. Que não precisava envolver mais ninguém.
 
@@ -518,7 +518,7 @@ Rell balançou a cabeça.
 
 Fiquei olhando pro sujeito. Tinha atravessado uma porrada de coisa pra tentar encontrar uma arma que me ajudasse a recuperar Amanda. Se alguém tivesse me oferecido a garota em troca daquilo que eu queria, não sabia direito o que teria respondido antes de ir a Abissar.
 
-Silver nem tinha aparecido naquela conversa. Nenhum de nós tinha ido perguntar a ela se queria participar de qualquer merda que pretendíamos fazer.
+Lembrei do que tinha perguntado ao Hardman quando encontramos Silver. Se a menina conseguia fazer alguma coisa com a memória da Amanda. Nem tinha passado pela minha cabeça perguntar à garota o que ela queria.
 
 — Por que tu veio contar? — perguntou Tala.
 
@@ -586,6 +586,6 @@ Assenti. O sujeito voltou pras oficinas.
 
 Olhei pra menina. Buni havia conseguido fazer Tavi parar de chorar, e Silver tava tentando entregar uma das embalagens vazias ao Lumo. Aquele desgraçadinho ainda tinha força pra puxar a coisa da mão dela.
 
-Vivian começou a rir baixinho.
+Vivian ajeitou o tecido que cobria as pernas do pequeno e deixou que brincassem.
 
-Deixei os três ali e fui ajudar o pessoal a carregar os mortos.
+Deixei-os ali e fui ajudar o pessoal a carregar os mortos.
