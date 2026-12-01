@@ -2,7 +2,7 @@ Vivian conservou a mão estendida. A menina acompanhava os movimentos da ruiva e
 
 Olhei para o espaço atrás dela. Não parecia haver lugar suficiente ali pra mais ninguém.
 
-— Tem alguém contigo, garota?
+— Tem mais alguém aí, garota?
 
 O careca abriu a projeção do Cronógrafo. O movimento chamou a atenção da menina, que se encolheu.
 
@@ -32,9 +32,7 @@ A voz era baixinha. Ela repetiu a última sílaba até conseguir dizer o nome in
 
 A menina tentou repetir o movimento que Vivian havia feito pra se apresentar. A ruiva corrigiu a posição de dois dedos dela e sorriu quando a garota conseguiu.
 
-Olhei pro Hardman.
-
-— Hardman, tu ouviu o que ela disse?
+— Hardman, ouviu o que ela disse?
 
 Silver olhou na minha direção.
 
@@ -112,7 +110,7 @@ Silver olhou na minha direção.
 
 — Arma?
 
-— A gente tá procurando um negócio que tem o mesmo nome que tu.
+— A gente tá procurando um negócio que tem o mesmo nome que você.
 
 — Só eu tenho esse nome aqui.
 
@@ -206,9 +204,7 @@ Buni havia conseguido chegar ao aposento por onde passáramos. Tava sentado no c
 
 — Eu mesmo fiz.
 
-Silver tava sentada perto de Vivian.
-
-Silver examinou os pedacinhos escuros na superfície do pão.
+Silver tava sentada perto de Vivian e examinou os pedacinhos escuros na superfície do pão.
 
 — São organismos que você cultivou?
 
@@ -232,7 +228,7 @@ A menina passou a língua pelos dentes.
 
 — A textura mudou.
 
-— É porque tu mastigou. Se comer a casquinha, faz um barulho diferente.
+— É porque mastigou. Se comer a casquinha, faz um barulho diferente.
 
 Silver tirou outro pedaço. Buni abriu um sorriso e ofereceu o restante. Genrir, que se encontrava perto da porta, pegou a bolsa antes que o grandalhão começasse a tirar tudo de lá.
 
@@ -328,7 +324,7 @@ Silver aproximou o rosto da leitura.
 
 O’reilly puxou uma cadeira para perto de Buni.
 
-— Alguém que morava aqui contigo, irmã?
+— Alguém que morava aqui com você, irmã?
 
 Ela continuou olhando pro aparelho.
 
@@ -366,7 +362,7 @@ Buni perguntou à menina se ela tinha mais comida. Silver apontou pra um recipie
 
 Buni examinou o recipiente fechado.
 
-— Tu tem comido disso aqui desde que ele saiu?
+— Tem comido disso aqui desde que ele saiu?
 
 — Às vezes. Aprendi que posso esperar mais do que ele esperava.
 
@@ -434,7 +430,7 @@ Tive vontade de continuar discutindo, mas ouvi Buni falando com a menina.
 
 Buni olhou pra mim, depois pra menina.
 
-— A nossa tá funcionando, Silver. A gente pode levar tu de volta quando ele vier.
+— A nossa tá funcionando, Silver. Se ele voltar, a gente pode tentar falar com ele.
 
 — Eu não sei quando ele vem. Eu tenho que esperar.
 
@@ -460,7 +456,7 @@ Silver segurou a manta contra o corpo.
 
 Vivian apontou pra si mesma, fez o sinal de partir e o de voltar. Kord, sentado junto à passagem, traduziu quando Silver olhou pra ele.
 
-— Ela tá perguntando se tu quer levar alguma coisa. Não precisa deixar tudo.
+— Ela tá perguntando se quer levar alguma coisa. Não precisa deixar tudo.
 
 — Mas se ele voltar?
 
@@ -508,7 +504,7 @@ Genrir olhou pra mim.
 
 — A minhoca, Badrock.
 
-— Tu já viu a porra daquela coisa, Silver?
+— Já viu a porra daquela coisa, Silver?
 
 A menina balançou a cabeça.
 
@@ -552,7 +548,7 @@ Quando conseguimos alcançar a região do pouso, Seel chamou o piloto pelo comun
 
 A menina ergueu a cabeça. A luz da nave permitia distinguir uma pequena parte do casco.
 
-Silver acompanhou a abertura da escotilha com os olhos.
+Silver acompanhou as luzes da escotilha com os olhos.
 
 — Você construiu ela, Jasmey?
 
@@ -594,7 +590,7 @@ Genrir veio até o meu assento antes de se prender à própria cadeira.
 
 Olhei pra trás. Silver tava passando os dedos pela correia do assento, e Vivian tinha se sentado do lado dela. Buni explicava alguma coisa a respeito da estufa. A garota ouvia o grandalhão com os olhos bem abertos.
 
-— Tu sabe muito bem o que eu tava procurando.
+— Você sabe muito bem o que eu tava procurando.
 
 — Quer que eu volte lá pra pegar outra?
 
