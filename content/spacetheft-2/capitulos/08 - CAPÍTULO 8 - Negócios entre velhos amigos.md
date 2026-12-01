@@ -620,7 +620,11 @@ Amanda apareceu no corredor e me perguntou, em voz baixa, por que eu tinha trazi
 
 — E precisava trazer todo mundo? Jasmey, não quero mais ninguém entrando nos alojamentos. A gente acabou de recuperar as coisas que roubaram de vocês.
 
-Antes que respondesse, Amanda chamou O’reilly e pediu que arranjasse lugar pra conversa perto da cabine. Pelo jeito, eu tinha convidado cinco pessoas pra dentro de uma nave que não era só minha sem perguntar a ninguém.
+Antes que respondesse, Amanda chamou O’reilly e pediu que arranjasse lugar pra conversa perto da cabine. O barbudo olhou pro meu chapéu.
+
+— E aí, irmão? Foi você que convidou esse pessoal ou foi o cabide?
+
+Pelo jeito, eu tinha convidado cinco pessoas pra dentro de uma nave que não era só minha sem perguntar a ninguém.
 
 Genrir vinha atrás dela. Olhou pra Luna, abriu um sorriso e estendeu a mão.
 

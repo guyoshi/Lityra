@@ -350,7 +350,7 @@ Ouvi uma voz.
 
 — Tire-o.
 
-A menina passou o cordão pela cabeça. Três pedras de vidro caíram sobre a mesa. Uma rolou até a borda.
+A menina passou o cordão pela cabeça e entregou-o a alguém do outro lado da mesa. Vi uma mão desfazer o nó da pequena armação de cobre. Três pedras de vidro caíram sobre a mesa. Uma rolou até a borda e desapareceu.
 
 A imagem desapareceu.
 
@@ -362,7 +362,7 @@ Silver manteve os dedos sobre o rosto dela.
 
 Uma pedra rachada apareceu entre os dedos de uma mão pequena. A rachadura ficava branca quando aproximavam a pedra da luz. A imagem mudou tão depressa que mal consegui acompanhar.
 
-Vi a mesma mesa de outro lugar. Havia uma mão adulta sobre ela, segurando um cordão de cobre. Do outro lado, a menina baixava a cabeça. Dessa vez consegui enxergar parte do rosto da criança.
+Vi a mesma mesa de outro lugar. Havia uma mão adulta sobre ela, segurando o cordão com a armação de cobre desfeita. Do outro lado, a menina baixava a cabeça. Dessa vez consegui enxergar parte do rosto da criança.
 
 Nastácia virou a cabeça.
 
@@ -620,7 +620,7 @@ O’reilly desceu de Obscuro e ergueu a mão.
 
 Outras vozes se juntaram à dele.
 
-Tinha ouvido meu nome daquele jeito antes. Lembrava de procurar o rosto do Eric no meio dos Dales. Do Vek, da Amanda, do Genrir. Tinha gostado tanto daquela porra de barulho que queria ouvir de novo toda vez que voltava de uma missão.
+Tinha ouvido meu nome daquele jeito antes. Lembrei da volta em que o Jelles me chamou ao palco. Procurei o Vek no meio dos Dales, esperando que também estivesse gritando. O sujeito ficou olhando pra mim sem abrir a boca.
 
 Olhei pras escadas.
 

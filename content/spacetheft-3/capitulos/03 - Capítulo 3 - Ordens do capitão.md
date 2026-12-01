@@ -244,7 +244,7 @@ Entrei.
 
 Luna tava de pé junto a uma das camas. Tinha uma pistola na mão e segurava um pequeno painel com a outra. A roupa parecia um pouco mais larga nela do que da última vez que a vi. Vivian estava encostada à bancada, com as mãos erguidas. Tessel permanecia perto da outra porta, junto ao equipamento de comunicação, com uma pistola no cinturão.
 
-Sobre a bancada, junto à bolsa de Vivian, tava o Olho de Domongo. Luna tinha deixado um pedaço de tecido dobrado ao lado do objeto.
+Sobre a bancada, junto à bolsa de Vivian, tava o Olho de Domongo. Reconheci o pedaço de tecido em que a ruiva costumava guardá-lo na Prosépina. Luna tinha trazido aquela porra pra cá.
 
 — LUNA!
 

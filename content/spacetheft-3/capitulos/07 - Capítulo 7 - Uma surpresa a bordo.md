@@ -464,13 +464,13 @@ A mulher começou a rir. O piloto do transporte encostou-se ao casco da própria
 
 — Não vai, meu amor. Vem cá.
 
-A mulher colocou um dos bebês nos braços do grandalhão. Buni ficou tão quieto que precisei me aproximar pra saber se o sujeito ainda tava respirando. O pequeno abriu a boca e começou a fazer um barulhinho. Buni olhou pra Madame.
+A mulher colocou um dos bebês nos braços do grandalhão. Buni ficou tão quieto que precisei me aproximar pra saber se o sujeito ainda tava respirando. O pequeno começou a puxar a gola da camisa de Buni. O grandalhão olhou pra Madame.
 
 — Que que eu faço?
 
-— Segura a cabecinha do Ziggy. O outro é o Lumo, querido.
+— Segura o Ziggy por baixo das perninhas. O outro é o Lumo, querido.
 
-O grandalhão ajeitou a mão. Começou a rir e a chorar ao mesmo tempo.
+O grandalhão ajeitou o braço. Começou a rir e a chorar ao mesmo tempo.
 
 — Jasmey, olha!
 
@@ -534,7 +534,7 @@ Olhei pro O’reilly. Aquele maldito anúncio tinha circulado por uma porrada de
 
 — E a Fera? — perguntou o barbudo.
 
-— Pedi a uma conhecida que deixasse meu contato nos postos onde trabalhava. Quando os pequenos nasceram, uma mulher de um dos terminais me mostrou uma consulta que o O’reilly tinha feito procurando por mim. Tinha sido encaminhada por mais de um posto. Ela não sabia onde vocês estavam, mas anotou o nome da embarcação. Fera Sideral. Fui perguntar aos pilotos que faziam aquelas rotas. Um deles tinha recebido uma comunicação de outros sujeitos que encontraram a Fera. Disse que o Badrock agora era capitão.
+— Pedi a uma conhecida que deixasse meu contato nos postos onde trabalhava. Já tava com os pequenos quando uma mulher de um dos terminais me mostrou uma consulta que o O’reilly tinha feito procurando por mim. Tinha sido encaminhada por mais de um posto. Ela não sabia onde vocês estavam, mas anotou o nome da embarcação. Fera Sideral. Fui perguntar aos pilotos que faziam aquelas rotas. Um deles tinha recebido uma comunicação de outros sujeitos que encontraram a Fera. Disse que o Badrock agora era capitão.
 
 Lembrei dos três sujeitos que haviam saído correndo quando anunciei meu nome. Hardman me olhou por cima dos óculos.
 

@@ -190,7 +190,7 @@ A luz não tomou o compartimento inteiro, como tinha acontecido com a Nastácia.
 
 Seel fechou os olhos.
 
-Pela primeira vez desde que conhecera Galáxia, Seel viu o próprio rosto através dos olhos dela.
+Seel viu o próprio rosto através dos olhos de Galáxia.
 
 Estava junto a uma bancada, segurando uma peça que os dedos da mulher tentavam encaixar numa pequena armação. Ele reconheceu a estrutura de sua mão esquerda e uma marca no revestimento que já não existia.
 
@@ -260,7 +260,7 @@ O Kord se abaixou perto do androide.
 
 Ele levantou a cabeça. Tinha os olhos molhados.
 
-— Ela me esperava naquele lugar enquanto eu trabalhava.
+— Ela me procurava no salão enquanto cantava.
 
 O careca colocou a mão sobre seu ombro. Não disse nada.
 
@@ -499,6 +499,8 @@ Abaixei a cabeça.
 Tinha uma porrada de informação ali que eu teria adorado receber quando tava procurando a Aurora. Passei o dedo pela identificação da Luna e fiquei olhando pra tela até que a Hex me perguntou se queria que guardasse o registro por enquanto.
 
 — Deixa comigo, querida.
+
+Kurt ainda tava com o comunicador na mão. Disse que havia encontrado alguns arquivos no painel da Luna e perguntou se queria ficar com alguma coisa. Pedi a Última Luz. O rapaz encaminhou a música sem me perguntar por quê.
 
 Pedi ao Hardman que me ajudasse a conferir uma coisa. O engenheiro abriu os documentos que ainda conservava do contrato do Mestre Estelar.
 

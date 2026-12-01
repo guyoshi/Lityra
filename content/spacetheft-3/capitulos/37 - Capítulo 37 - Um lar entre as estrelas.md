@@ -400,7 +400,7 @@ Quando saí da oficina, encontrei Dock com uma relação dos transportes que ain
 
 — Ela saiu num dos transportes de passageiros.
 
-O rapaz mostrou-me o registro. A garota tinha partido algumas voltas depois de visitar o Vek. Havia retirado algumas coisas dos alojamentos e pedido que não encaminhassem informações sobre sua viagem sem autorização.
+O rapaz mostrou-me o registro. A garota tinha partido algumas voltas depois de se despedir do Vek. Havia retirado algumas coisas dos alojamentos e pedido que não encaminhassem informações sobre sua viagem sem autorização.
 
 Devolvi o painel.
 
