@@ -518,15 +518,11 @@ Havia uma abertura na proteção junto à passagem de serviço. O androide exami
 
 O sujeito ajudou-me a colocar o traje. Guardei o tricórnio no compartimento externo do traje. Seel conferiu a vedação e colocou a própria proteção. Fechamos a porta interna. O painel da câmara indicava que a pressão exterior havia caído.
 
-Tentei chamar O’reilly mais uma vez.
-
-Não consegui nem estabelecer a conexão.
-
-Seel abriu a comunicação do traje.
+Tentei chamar O’reilly mais uma vez, mas o comunicador nem conseguiu estabelecer a conexão. Seel abriu o canal do traje.
 
 — Há uma embarcação aproximando-se.
 
-Olhei pela abertura da câmara. Uma das naves dos Dales tava perto da Fera. O sujeito que a pilotava conseguiu manter a posição enquanto uma estrutura de acoplamento se estendia na direção de um dos acessos que ainda permaneciam inteiros.
+Olhei pelo visor da câmara. Uma das naves dos Dales tava perto da Fera. O sujeito que a pilotava conseguiu manter a posição enquanto uma estrutura de acoplamento se estendia na direção de um dos acessos que ainda permaneciam inteiros.
 
 — Vai tentar entrar — disse o androide.
 
@@ -564,7 +560,7 @@ Houve uma pausa.
 
 — Permaneça aí.
 
-— Tem gente saindo da Fera. Deixa eles irem, cara. Não tem nada a ver com essa merda.
+— Tem gente saindo da Fera. Deixa eles irem, cara. Fui eu que mandei continuar lutando.
 
 Vek pediu que repetisse a posição. Fiz o que mandou. A comunicação foi interrompida por alguns ectons.
 
@@ -604,7 +600,7 @@ Ele não respondeu.
 
 A Fera desapareceu por baixo de uma camada de nuvens. Ainda consegui distinguir uma parte do mastro de proa durante alguns instantes. Depois não consegui ver porra nenhuma.
 
-O Dale que estava comigo pediu que retirasse o traje quando o piloto confirmou a pressão interna. Encontrou a chave quando examinou o bolso interno da minha jaqueta. Tentei afastar a mão dele por reflexo. Vek segurou meu pulso.
+O Dale que estava comigo pediu que retirasse o traje quando o piloto confirmou a pressão interna. Tirou o tricórnio do compartimento e jogou-o junto às armas que haviam recolhido. Encontrou a chave quando examinou o bolso interno da minha jaqueta. Tentei afastar a mão dele por reflexo. Vek segurou meu pulso.
 
 — Chega, Jasmey.
 

@@ -1,4 +1,4 @@
-Hardman segurou os óculos quando a Costurada mudou de direção. Uma das hastes havia escapado de sua orelha, e a armação escorregava por seu rosto.
+Hardman procurou os óculos enquanto a Costurada se afastava da Fera. Uma das hastes havia se soltado de sua orelha, e as lentes quase caíram quando a nave mudou de direção.
 
 — Lessa, precisamos voltar! — gritou Kord.
 
@@ -6,7 +6,7 @@ O rapaz tentava se levantar. Barek ainda o segurava junto à escotilha.
 
 — Espera, porra! — respondeu a piloto.
 
-Barek ajudou Kord a se afastar da porta e pediu a Zekko que verificasse o indicador de vedação. Havia gente acomodada em quase toda a extensão do compartimento de carga. Dalia se arrastou entre os trabalhadores para alcançar um dos armários de emergência.
+Barek levou Kord para longe da porta e pediu a Zekko que verificasse o indicador de vedação. Havia gente acomodada em quase toda a extensão do compartimento de carga. Dalia se arrastou entre os trabalhadores para alcançar um dos armários de emergência.
 
 Hardman tentou mover a perna. Precisou interromper o movimento antes de conseguir dobrar o joelho. A dor se estendia até a região atingida pela placa, e a calça havia rasgado junto à coxa.
 
@@ -36,7 +36,7 @@ Lessa afastou a Costurada de um fragmento que passara perto do visor. Hardman ag
 
 Uma grande seção do convés se abriu. Por um instante, Hardman acreditou ter visto uma subnave tentando sair daquela região.
 
-Uma criatura de asas escuras caiu entre as placas de metal. Já estava abaixo das nuvens mais altas quando conseguiu abrir as asas.
+Duas asas escuras se estenderam entre as placas de metal.
 
 — Obscuro! — exclamou Nera.
 
@@ -56,9 +56,9 @@ Kord tentou chamar Jasmey. Não houve resposta. Procurou O’reilly e Seel pelos
 
 A Costurada atravessou as nuvens. Havia uma extensão de terreno escuro diante deles, interrompida pelas luzes de algumas instalações. Mais longe, um dos fragmentos da Fera atingiu uma elevação e lançou material sobre os depósitos próximos.
 
-Hardman procurou a estrutura principal da nave entre os fragmentos. Viu o mastro desaparecer atrás de uma montanha de metal e, pouco depois, uma enorme quantidade de poeira se ergueu acima do lugar. Lessa reduziu a velocidade da Costurada e pediu que Barek informasse aos trabalhadores de Noxara onde havia visto os destroços.
+Hardman esperou pela parte restante da nave. Viu o mastro desaparecer atrás de uma montanha de metal e, pouco depois, uma enorme quantidade de poeira se ergueu acima do lugar. Lessa reduziu a velocidade da Costurada e pediu que Barek informasse aos trabalhadores de Noxara onde havia visto os destroços.
 
-O engenheiro fechou os olhos. Lembrou-se da pequena oficina que havia preparado depois da morte de Tzough. Ainda pretendia substituir a fechadura do armário inferior, onde guardava o Astrolábio.
+O engenheiro fechou os olhos. Lembrou-se da pequena oficina que havia preparado depois da morte de Tzough. Ainda pretendia trocar o armário inferior porque Jasmey vivia batendo a cabeça nele quando ia buscar o Astrolábio.
 
 — Hardman?
 
@@ -100,9 +100,9 @@ Tala aguardava no veículo. Havia espaço para transportar Hardman e outros dois
 
 — O resto vai com o Uriah, querido. Entra logo — respondeu ela.
 
-Kord acompanhou o engenheiro até o veículo. Antes de partir, entregou a Lessa as identificações que havia conseguido separar durante a descida. A piloto ficou com Barek junto à Costurada, tentando estabelecer contato com os transportes que O’reilly havia chamado. Nera, Dalia e Zekko acompanharam os trabalhadores no segundo veículo.
+Kord acompanhou o engenheiro até o veículo. Antes de partir, entregou a Lessa as identificações que havia conseguido separar durante a descida. A piloto ficou com Barek junto à Costurada, tentando estabelecer contato com os transportes que O’reilly havia chamado.
 
-Ao chegarem à comunidade, encontraram Senaia distribuindo água perto dos depósitos. A mulher havia organizado um espaço para os recém-chegados, utilizando recipientes que Buni ajudara a recuperar. Rell e outro trabalhador carregavam um banco desmontado para liberar lugar junto à instalação médica. O morador encarregado de vigiar Rell pediu que levassem também os suportes que haviam separado na oficina.
+Ao chegarem à comunidade, encontraram Senaia distribuindo água perto dos depósitos. A mulher havia organizado um espaço para os recém-chegados, utilizando recipientes que Buni ajudara a recuperar. Rell e outro trabalhador carregavam um banco desmontado para liberar lugar junto à instalação médica. Um dos moradores que os vigiava pediu que levassem também os suportes que haviam separado na oficina.
 
 Hardman viu Madame perto da passagem. Ela trazia Lumo no colo e conversava com uma das mulheres responsáveis pelas provisões. Buni veio atrás dela, segurando Tavi.
 
@@ -144,17 +144,17 @@ Vivian limpou o ferimento de Hardman enquanto Silver segurava os materiais fecha
 
 Ela assentiu.
 
-Vivian examinou a imagem da perna com a pessoa que a ajudava. Depois de cuidar do ferimento, colocou novas faixas e ajustou a imobilização. Kord traduziu o aviso da ruiva: Hardman deveria evitar apoiar o peso até que ela pudesse examiná-lo novamente.
+O exame indicou uma lesão que precisaria de repouso e imobilização. Vivian cuidou dos tecidos danificados, mas a dor não desapareceu. Hardman teria de esperar por uma nova avaliação antes de tentar caminhar sem apoio.
 
 Já estavam acomodando outros trabalhadores quando Kord recebeu um aviso de Barek. O piloto havia conseguido estabelecer contato com um dos transportes que O’reilly mandara chamar. O homem não havia conseguido chegar à Fera, mas recebera uma comunicação dos Dales depois da queda. Tinha sido instruído a permanecer afastado enquanto eles recolhiam os próprios homens.
 
-Kord foi procurar Nox e voltou com um comunicador preparado para utilizar o mesmo canal de abordagem que o transporte havia informado. Nox se encarregaria de encaminhar a chamada pelo relé. Pediu a Hardman que ouvisse a transmissão.
+Kord foi procurar Nox e voltou com um comunicador que o sujeito havia configurado para utilizar o canal de abordagem da Lebargan. Pediu a Hardman que ouvisse a transmissão.
 
 — Aqui é a equipe da Costurada — disse Kord. — Estamos procurando dois homens que ficaram na Fera. Jasmey Badrock e Seel.
 
 Repetiu a solicitação. Durante algum tempo, só receberam a identificação do posto que atendia às embarcações.
 
-— Badrock e o androide estão sob custódia da Lebargan — respondeu uma voz. — Não se aproxime.
+— A equipe de abordagem recolheu Badrock e o androide — respondeu uma voz. — Ambos estão sob custódia da Lebargan. Não se aproxime.
 
 Kord tentou perguntar a respeito de O’reilly. O canal foi encerrado.
 
@@ -208,7 +208,7 @@ O engenheiro apoiou a mão sobre a roda da cadeira.
 
 — Kurt.
 
-O rapaz aproximou-se depressa e parou ao perceber as faixas na perna.
+O rapaz aproximou-se depressa. Detivera-se a poucos passos dele quando percebeu as faixas na perna.
 
 — Que merda aconteceu contigo?
 
@@ -216,7 +216,7 @@ O rapaz aproximou-se depressa e parou ao perceber as faixas na perna.
 
 Kurt agachou-se ao lado da cadeira. Estendeu a mão, mas a recolheu antes de tocar no ferimento.
 
-— Tô procurando vocês faz um tempão. Um cara de um transporte me falou que tinha visto a Fera perto de Vésper. Quando cheguei no posto, a Tala me contou que a nave tinha caído.
+— Tô procurando vocês faz um tempão. Um cara de um transporte me falou que tinha visto a Fera perto de Vésper. Quando cheguei aqui, disseram que uma parte da nave tinha caído.
 
 Hardman observou o rapaz. Não carregava uma arma à vista.
 
@@ -290,7 +290,7 @@ Kurt baixou a cabeça.
 
 — E por que não me procurou antes?
 
-Kurt olhou para a relação de sobreviventes que permanecia aberta.
+O rapaz esfregou uma das mãos sobre a outra.
 
 — Porque achei que tu não ia querer me ver.
 
@@ -310,9 +310,9 @@ Kurt levantou-se.
 
 — Então deixa eu ajudar.
 
-O engenheiro indicou a identificação do último contato da Costurada no painel.
+O engenheiro entregou-lhe o comunicador.
 
-— Tente descobrir se há alguma informação sobre a posição atual da Lebargan. Não se aproxime dela.
+— Tente descobrir se há alguma informação sobre o destino da Lebargan. Não se aproxime dela.
 
 — Tá bom.
 
@@ -330,4 +330,4 @@ Hardman ajeitou os óculos.
 
 O rapaz sorriu e saiu.
 
-Hardman voltou à relação de sobreviventes. Registrou Jasmey e Seel entre os recolhidos pelos Dales. Quando chegou ao nome de O’reilly, deixou-o na lista de pessoas que ainda procuravam.
+Hardman voltou à relação de sobreviventes. Havia um lugar em que ainda precisava acrescentar os nomes de Jasmey e Seel, sob a indicação de que haviam sido recolhidos pelos Dales. Registrou os dois e conservou a identificação de O’reilly entre as pessoas que ainda procuravam.
