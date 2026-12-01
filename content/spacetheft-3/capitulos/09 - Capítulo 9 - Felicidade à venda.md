@@ -162,8 +162,6 @@ Seel olhava pra cadeira onde o homem tava sendo atendido. Perguntou se o procedi
 
 O androide se afastou do balcão. Hardman permaneceu fazendo perguntas durante mais algum tempo. Eu tinha perdido a vontade de saber quanto valia a morte do Tzough.
 
-O’reilly percebeu quando me aproximei da porta.
-
 O’reilly veio até mim quando parei diante da vitrine. A imagem da mulher abraçada ao sujeito tinha voltado a aparecer.
 
 — Irmão, tu desistiu de vender a lembrança?
