@@ -26,7 +26,7 @@ Antes de pedir qualquer bebida, O’reilly consultou os preços.
 
 Genrir tentou aumentar a quantidade no painel. O’reilly cobriu o botão com o dedo.
 
-— Uma pra mesa, Genrir. Tu viu a conta do hotel.
+— Uma pra mesa, Genrir. Você viu a conta do hotel.
 
 O caolho afastou o painel.
 
@@ -60,7 +60,7 @@ O homem riu e chamou o companheiro. Disse que havia enfrentado um bicho daqueles
 
 O sujeito apontou pra projeção. Genrir se inclinou sobre a mesa.
 
-— Peraí, cara. Tu tá dizendo que nem tava lá?
+— Peraí, cara. Tá dizendo que nem tava lá?
 
 — Na caçada? Não. Mas lembro de quando o animal chegou perto de mim. Posso mostrar a descrição pra vocês.
 
@@ -164,7 +164,7 @@ O androide se afastou do balcão. Hardman permaneceu fazendo perguntas durante m
 
 O’reilly veio até mim quando parei diante da vitrine. A imagem da mulher abraçada ao sujeito tinha voltado a aparecer.
 
-— Irmão, tu desistiu de vender a lembrança?
+— Irmão, desistiu de vender a lembrança?
 
 Eu tinha olhado tanto praquela merda que quase consegui imaginar a Amanda ali, abraçada ao Eric.
 
@@ -200,7 +200,7 @@ A parte de baixo do corpo do sujeito desaparecia atrás de uma estrutura instala
 
 Aproximei-me.
 
-— Tá vendo esse sujeito, Badrock? O Midas aqui já fez tanta merda quanto tu.
+— Tá vendo esse sujeito, Badrock? O Midas aqui já fez tanta merda quanto você.
 
 O sujeito voltou o rosto pra mim. Tinha uma proteção metálica em torno da boca e dois olhos de cores diferentes.
 
@@ -238,7 +238,7 @@ Ele indicou os cabos atrás dos ombros.
 
 — Tenho um acordo com o proprietário do salão. Conto histórias, ele fornece energia e manutenção. Os sujeitos que viajam vêm me visitar.
 
-— Porra, cara. Se quiser viajar outra vez, a gente pode arranjar um lugar pra ti na Fera.
+— Porra, cara. Se quiser viajar outra vez, a gente pode arranjar um lugar pra você na Fera.
 
 Hardman olhou pra estrutura que sustentava o androide.
 
@@ -358,7 +358,7 @@ A mulher ficou olhando pra ele. Sorriu, ainda com os olhos molhados.
 
 Galáxia olhou pro rosto dele, depois pra proteção da perna.
 
-— Trocou a proteção da perna, querido? Deixa eu ver o que aconteceu contigo.
+— Trocou a proteção da perna, querido? Deixa eu ver o que aconteceu com você.
 
 Ela tentou se abaixar. Seel recuou outro passo.
 
@@ -430,7 +430,7 @@ O androide assentiu. Quando o veículo chegou, deixou que todos entrassem antes 
 
 Buni abriu a porta do quarto quando ouviu o Kord. Tava de roupa limpa e carregava o Lumo. Madame tinha conseguido fazer o outro dormir.
 
-— Tu veio cantar, Kord?
+— Veio cantar, Kord?
 
 — Vim, grandão.
 
