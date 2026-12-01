@@ -244,7 +244,7 @@ O homem afastou um pouco a arma, mas permaneceu de pé. Tinha os cabelos comprid
 
 — Arranjou um namorado?
 
-Grall soltou uma gargalhada tão alta que o leiloeiro parou de falar.
+Grall soltou uma gargalhada tão alta que o leiloeiro parou de falar. Dois dentes de ouro apareceram no meio daquela barbona.
 
 Umas pessoas da frente viraram a cabeça. Luna fechou os olhos.
 
