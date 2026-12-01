@@ -262,6 +262,8 @@ Nox fez o que pedi. Conhecia a porra daquele aparelho. Tinha usado um igual dura
 
 — É um bracelete Dale — falei.
 
+Nunca soube se os modelos que a gente usava na ala também tinham a toxina dos que recebíamos depois. Não ia mandar ninguém arrancar um daqueles do pulso de um pirralho sem o Hardman examinar antes.
+
 Kord aproximou-se do painel.
 
 — Tem código aí embaixo.
