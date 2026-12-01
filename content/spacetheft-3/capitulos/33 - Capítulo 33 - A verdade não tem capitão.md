@@ -238,7 +238,7 @@ A fotografia mostrava uma criança que devia ter uns poucos momentos de vida. At
 
 Olhei pras crianças. Um dos pequenos que estavam com Stellar tinha o mesmo corte de cabelo.
 
-Apontei pro garoto. Nox comparou a identificação do bracelete com a ficha e assentiu.
+Apontei pro garoto. Nox aproximou o painel para conferir a identificação.
 
 Aproximei-me do menino. O garoto recuou quando tentei me abaixar diante dele.
 
@@ -382,7 +382,7 @@ A garota leu o número.
 
 — Eu tava nessa missão.
 
-Assenti. Tinha visto a mulher ajudar a carregar aquela merda de caixa.
+Assenti. Lembrava daquela porra de missão como se tivesse acontecido na volta anterior.
 
 Ela ficou olhando pra identificação da equipe. Nastácia pediu que se afastasse do aparelho.
 
@@ -466,11 +466,11 @@ O sujeito abriu o registro associado. Tinha um relatório sobre a morte dos dois
 
 A Amanda olhou pra fotografia.
 
-— Nunca vi essas pessoas.
+— Não conheço essas pessoas.
 
 Nox mostrou a relação que acompanhava o documento.
 
-— Constam como seus pais, Amanda.
+— Constam como os pais da criança.
 
 Ela pegou o painel.
 
@@ -810,7 +810,7 @@ O rapaz veio até nós.
 
 Buni olhou pra ele.
 
-— Sabe onde eles tão, moço?
+— Sabe onde eles tão?
 
 — Vi o Vek voltar com os pequenos. A Sifra levou eles pra um alojamento de lá. Não sei se a mãe chegou depois.
 
