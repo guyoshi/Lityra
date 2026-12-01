@@ -26,13 +26,9 @@ O’reilly fez isso. Dessa vez ouvi um ruído no comunicador e, logo depois, uma
 
 O homem pediu que nos aproximássemos do acesso de manutenção pelo lado da proa. Tinha conseguido restabelecer o funcionamento de um dos emissores e podia liberar a passagem. Precisava que esperássemos até que retirasse uma peça que obstruía parte do acoplamento.
 
-— Cadê o Hardman?
+— Zekko, o Hardman tá contigo? O Buni ficou com ele.
 
-— Não sei, capitão. Tô procurando ele.
-
-— E o Buni?
-
-— Também.
+— Não encontro os dois, capitão. Tô tentando abrir as passagens pra procurar.
 
 Olhei pro O’reilly. O barbudo já tinha se levantado do assento.
 
@@ -70,7 +66,7 @@ Zekko pediu que fosse até o posto de comunicação e tentasse chamar o pessoal 
 
 — A Vega tá lá tentando liberar a doca — respondeu Dalia. — Se você me arranjar um Hack-talon, consigo abrir essa porcaria aqui. Tem uma mulher presa do outro lado.
 
-Zekko abriu o bolso do macacão. Dalia pegou a ferramenta e ajoelhou-se junto ao painel. A mulher presa do outro lado respondeu quando Dalia chamou por ela. Zekko esperou até que o indicador da trava acendesse, pediu que as duas procurassem Vivian e nos levou à oficina.
+Zekko tirou o Hack-talon do bolso do macacão e entregou-o a Dalia, que se ajoelhou junto ao painel. A mulher presa do outro lado respondeu quando Dalia chamou por ela. Zekko esperou até que o indicador da trava acendesse, pediu que as duas procurassem Vivian e nos levou à oficina.
 
 A porta permanecia aberta.
 
@@ -126,9 +122,9 @@ Genrir encostou-se na parede, rindo tanto que mal conseguia respirar. Tirei o pa
 
 O androide libertou-o. Hardman tirou os óculos, examinou as lentes e tornou a colocá-los.
 
-— Tu tá bem, cara?
+— Pensei que tivessem te levado, cara. Tu tá inteiro?
 
-— Estou. O Buni passou boa parte do tempo tentando rolar até a porta. Gostaria muito que ele tivesse me avisado antes de fazer isso.
+— Acho que sim. Embora o Buni tenha tentado me arrastar até a porta durante boa parte do tempo. Poderia ao menos ter me avisado.
 
 — Eu avisei, Hardman.
 
@@ -144,17 +140,17 @@ Seel desatou as mãos e os pés do Buni. O sujeito se levantou e precisou se apo
 
 Ajudou-o a sair do compartimento e sentou-o numa cadeira que Kord havia encontrado. Hardman apoiou as mãos na bancada enquanto tentava voltar a sentir os dedos. Pedi ao Zekko que arranjasse água e chamasse alguém da instalação médica.
 
-— Quem foi? — perguntei.
+— O Zekko falou dos caras das docas. Foram eles que fizeram isso contigo?
 
-— Um grupo de trabalhadores das docas e alguns dos homens que serviam diretamente ao Tzough. Trouxeram armas pra oficina. Queriam acesso às reservas de energia e às embarcações que ainda estavam no setor inferior.
+— Alguns deles. Havia homens do Tzough junto. Queriam as reservas de energia e as embarcações do setor inferior. Um dos encarregados lhes deu acesso aos depósitos.
 
-— E conseguiram abrir os depósitos?
+— Porra, Hardman, a gente tinha acabado de fechar aquela doca!
 
-Hardman ergueu a cabeça.
+O engenheiro ergueu a cabeça.
 
-— Eles conseguiram entrar com a autorização de um dos encarregados. Eram sete pessoas apontando armas para nós, Jasmey.
+— E havia sete pessoas armadas dentro da minha oficina, Jasmey. O Buni estava comigo.
 
-— Tá bom, tá bom.
+Mordi a língua.
 
 Buni começou a falar de uma porrada de coisas que o pessoal havia levado. Tentara impedir que entrassem na estufa porque estavam usando os recipientes da cozinha pra transportar peças. Um dos homens puxou o balde que o grandalhão utilizava pra molhar as plantas e jogou parte da água no corredor.
 
@@ -200,7 +196,7 @@ O sujeito fechou a tampa e o apertou contra o peito.
 
 — Tá aqui, Jasmey.
 
-Ajudei-o a levantar a bandeja que havia caído. Genrir procurou um balde na passagem, mas voltou com uma tigela grande da cozinha. Buni agradeceu e pediu que a deixasse junto à torneira.
+Ajudei-o a recolher o restante da terra. Genrir procurou um balde na passagem, mas voltou com uma tigela grande da cozinha. Buni agradeceu e pediu que a deixasse junto à torneira.
 
 — A Dotty ainda tá lá em cima? — perguntei ao Zekko.
 
@@ -212,7 +208,7 @@ Kord ergueu a cabeça.
 
 — Deviam ter tentado.
 
-O desgraçado começou a rir. Deixamos Buni e Genrir na estufa enquanto eu e Hardman subíamos pro comando. Zekko ficou de verificar o circuito da iluminação e tentar encontrar os trabalhadores que ainda estavam nos setores inferiores.
+O desgraçado começou a rir. Deixamos Buni e Genrir na estufa. Kord veio conosco até a escada e depois foi procurar Vivian, enquanto eu e Hardman subíamos pro comando. Zekko ficou de verificar o circuito da iluminação e tentar encontrar os trabalhadores que ainda estavam nos setores inferiores.
 
 Rigel e Vega tinham conseguido manter a propulsão e os emissores principais em funcionamento. O problema era que não havia gente suficiente pra verificar todos os postos. Os sujeitos que haviam fugido levaram três subnaves em condições de viagem e tentaram levar a quarta. Desmontaram duas unidades auxiliares de energia, esvaziaram boa parte dos recipientes de combustível do setor inferior e roubaram ferramentas, armas e alimentos. Algumas das mercadorias ainda estavam sendo identificadas pelo O’reilly.
 
@@ -248,15 +244,17 @@ Olhei pro barbudo. Tava tão puto que tinha vontade de mandar todos aqueles desg
 
 O engenheiro examinou as leituras durante um bom tempo.
 
-— Podemos iniciar uma viagem, desde que não utilizemos simultaneamente todas as unidades de propulsão e armamento. Precisamos desativar os setores que não conseguiremos manter e distribuir melhor a energia que resta.
+— Ainda podemos viajar, mas não dá para usar toda a propulsão e o armamento ao mesmo tempo. Temos que fechar os setores que não conseguimos manter e redistribuir a energia.
 
 Rigel perguntou se podíamos desligar os emissores de proteção durante a dobra.
 
 — Não. O campo de dobra é outra coisa. Ainda precisamos da barreira quântica nos setores abertos, a menos que os esvaziemos e isolemos antes.
 
-— Quanto tempo?
+Rigel olhou para a relação dos setores.
 
-— Depende do que encontrarmos nos depósitos. Não sei se levaram todos os componentes de reposição.
+— Então ainda temos serviço antes de partir.
+
+— Primeiro vamos ver o que sobrou nos depósitos. Talvez tenhamos perdido as peças de reposição também.
 
 O’reilly mostrou a relação da carga que havíamos recuperado.
 
@@ -292,9 +290,9 @@ Reconheci a subnave de casco comprido. Hardman ampliou a identificação que Rub
 
 — Essa sequência era atribuída às unidades que realizavam comunicações intermediárias — explicou o androide. — Eu utilizava registros semelhantes para receber instruções durante algumas missões.
 
-— É uma nave de comunicação?
+— Parece aquelas naves que mandavam as ordens pra gente durante as missões.
 
-— Também pode desempenhar outras funções. Entretanto, esse tipo de identificação indica que estava autorizada a transmitir informações entre a Lebargan e suas embarcações.
+— Exatamente, Jasmey. Podem cumprir outras funções, mas essa identificação indica que tinham autorização para intermediar as comunicações da Lebargan.
 
 Hardman abriu a trajetória parcial obtida na Arca.
 
@@ -310,11 +308,9 @@ Seel examinou dois registros antigos. Um deles continha uma referência que come
 
 Aproximei a cadeira.
 
-— E onde tava a Lebargan?
+— Se aquela merda aparecesse na mesma rota de novo, a gente conseguia seguir o sinal?
 
-— A posição que recebi naquela ocasião já não é válida.
-
-— Tá bom, Seel. Tu me mostrou isso antes. O que dá pra fazer com essa porra agora?
+— A posição que recebi naquela ocasião já não é válida. Entretanto, há outras transmissões que talvez sejam úteis.
 
 O androide indicou duas regiões da rota em que haviam sido efetuadas transmissões semelhantes. Hardman projetou a trajetória da Arca sobre os registros.
 
@@ -340,13 +336,13 @@ Hardman apoiou as mãos na bancada.
 
 — Tô pensando nisso desde que saí daquela porra de nave.
 
-— E como pretende enfrentá-la?
+— Você viu o estado da Fera, Jasmey. Não podemos enfrentar a Lebargan assim.
 
-— Não quero destruir a Lebargan. Quero tirar a Nastácia de lá.
+— Não quero destruir a Lebargan, cara. Quero tirar a Nastácia de lá.
 
 Kord se encostou na bancada.
 
-— E tu acha que os caras vão deixar?
+— Se tu chegar lá dizendo isso, vão arrancar até o teu chapéu.
 
 — Tem um monte de gente lá que conheço, Kord. Gente que cresceu comigo, que lutou do meu lado. Nem todo Dale gosta daquela filha da puta.
 
@@ -354,13 +350,7 @@ Kord se encostou na bancada.
 
 Olhei pro careca. A última vez que estivera na Lebargan, os desgraçados tinham visto a merda que acontecera em Zia. Não sabia o que Nastácia havia contado depois daquilo. Vek tava com ela, Eric morto, Amanda tinha sido levada de volta pelo Seel. Tinha passado tanto tempo imaginando o momento em que pisaria naquela nave outra vez que não gostava muito de pensar no que encontraria quando chegasse.
 
-— Vou ter que conversar com eles.
-
-— E se não quiserem conversar? — perguntou Hardman.
-
-— A gente volta.
-
-O engenheiro permaneceu olhando pra mim.
+— Vou falar com eles. Se ninguém quiser vir comigo, a gente volta.
 
 — Volta mesmo, irmão? — perguntou O’reilly da porta.
 
@@ -388,17 +378,17 @@ Hardman explicou quais unidades ainda funcionavam. Genrir confirmou que tínhamo
 
 Zekko soltou uma risada. O homem tava com uma proteção sobre o corte na testa.
 
-— Capitão, eu quero ficar nas máquinas. Não vou pra dentro da Lebargan.
+— Capitão, se for pra viajar, eu vou. Mas meu lugar é nas máquinas. Não vou entrar na Lebargan com uma espada na mão.
 
 — Pois fica, Zekko. Se o Hardman vier comigo, vou precisar de ti aqui.
 
 O sujeito concordou. Rigel e Vega também preferiram permanecer na Fera. Três dos homens que tinham trabalhado nas torres disseram que estariam dispostos a acompanhar uma abordagem. Um deles perguntou se os Dales possuíam armas melhores que as nossas.
 
-— Possuem — respondeu Seel.
+— Possuem — respondeu Seel. — Posso mostrar algumas das armas que encontrei quando servia à Lebargan.
 
-O homem ficou olhando pro androide.
+O homem soltou o ar pelo nariz.
 
-— Valeu, cara.
+— Mostra, então. Melhor descobrir aqui do que lá dentro.
 
 O’reilly anotou os nomes. Hardman insistiu que precisaríamos verificar as condições da embarcação antes de decidir quem iria. Ninguém naquela sala tinha uma porrada de coisa pra ganhar se acabássemos espalhados pelos destroços da Lebargan. Pedi que o barbudo deixasse a relação disponível pra quem quisesse mudar de ideia.
 
@@ -416,7 +406,65 @@ Levamos duas voltas pra deixar a Fera em condições de viajar. Durante esse tem
 
 Partimos.
 
-A viagem até a região indicada durou mais algumas voltas. Tivemos que fazer um pequeno desvio pra alcançar o relé onde O’reilly encaminhou a confirmação da entrega futura da carga. Kord passava parte do turno no comando examinando o Cronógrafo. Genrir implicava com o sujeito toda vez que passava por lá, até que Hardman mandou que o caolho assumisse a vigilância da popa.
+Fizemos um desvio pra alcançar o relé onde O’reilly encaminhou a confirmação da entrega futura da carga. Vega identificou uma das subnaves que haviam desaparecido durante o motim. Tava parada junto a um cargueiro que acabara de sair da região de tráfego.
+
+— São os nossos desgraçados? — perguntei.
+
+O piloto ampliou a identificação. Zekko confirmou o número do casco. O cargueiro começou a se afastar assim que a Fera apareceu no radar, e a subnave entrou na doca dele.
+
+— Irmão, será que tão vendendo nossas coisas? — perguntei.
+
+O’reilly pediu que esperasse. Chamou o cargueiro e informou que uma das embarcações que transportavam tinha sido roubada. O capitão respondeu que havia comprado a subnave e não pretendia devolver nada.
+
+— Ah, comprou? Genrir, chama o pessoal das torres.
+
+Hardman olhou pra mim.
+
+— Jasmey, não temos nem metade das torres em funcionamento.
+
+— O filho da puta não sabe disso.
+
+Vega virou a Fera o suficiente pra mostrar o lado que ainda tinha armas operacionais. Genrir fez girar duas das torres. O cargueiro começou a transmitir um pedido de autorização pra partir.
+
+— Aqui é Jasmey Badrock, capitão da Fera Sideral. Vai desligar a porra dos propulsores ou quer que eu mande alguém fazer isso por ti?
+
+O sujeito perguntou o que queríamos.
+
+— A nave e as coisas que roubaram de mim.
+
+O’reilly acertou a abordagem. Fomos de Costurada, eu, Genrir, Seel e dois dos homens que haviam se apresentado pra luta. Hardman ficou no comando da Fera. O capitão do cargueiro nos esperava na doca, acompanhado de três sujeitos armados. Genrir reconheceu um deles.
+
+— Ô, desgraçado! Tu esqueceu de devolver as ferramentas!
+
+O homem levou a mão à arma. Seel deu um passo na direção dele. O capitão mandou que todos baixassem as armas.
+
+Encontramos a subnave com dois recipientes de combustível ainda presos no compartimento. O restante das coisas já tinha sido vendido em outro porto. O capitão quis saber quanto pagávamos pelos recipientes.
+
+— Tu comprou combustível roubado, meu caro. Não vou pagar duas vezes pela mesma merda.
+
+— Não sabia que era roubado!
+
+— Então acerta a conta com o cara que te vendeu. Quer que eu chame o O’reilly pra conversar ou prefere falar com o pessoal dos canhões?
+
+O sujeito olhou pro Genrir.
+
+— Por mim, posso buscar um deles agora mesmo — disse o caolho, apontando pro comunicador.
+
+Recuperamos os dois recipientes e uma caixa de ferramentas. A subnave tava com uma unidade de propulsão desmontada e não podia sair dali sem ajuda. O capitão ofereceu mais um recipiente do próprio estoque pra ficar com ela. O’reilly negociou pelo comunicador, e aceitei. Deixamos os homens partirem sem armas apontadas pras costas. Não queria nenhum deles de volta à Fera.
+
+Quando retornamos, Zekko quase abraçou a caixa de ferramentas. O’reilly registrou o combustível recuperado e o que havíamos recebido na negociação.
+
+— Vou descontar esses três do que ainda precisamos comprar, irmão.
+
+— Viu só? Daqui a pouco a Fera começa a dar lucro.
+
+Genrir pegou uma das cartas que trouxera da Arca.
+
+— E a nossa parte, capitão?
+
+— Tu quer levar combustível pro teu quarto?
+
+O caolho guardou a carta, rindo. Seguimos viagem com Kord examinando o Cronógrafo e Genrir na vigilância da popa.
 
 Eu aproveitei o tempo em que não precisava pilotar pra procurar a chave dentro da jaqueta. A porra da peça continuava lá, tão pequena que ainda me custava acreditar que podia ter alguma coisa a ver com o comando da Lebargan. Não conseguia imaginar o Sr. Peron me entregando aquele negócio se pretendesse que eu destruísse a nave. O velho nunca tinha falado comigo a respeito do que faria se Nastácia acordasse.
 
@@ -444,9 +492,9 @@ Pedi que mantivesse a Fera afastada da rota. Seguimos a embarcação durante alg
 
 Levantei-me do assento.
 
-— Aproximação da Lebargan?
+Seel ampliou o registro anterior ao lado da transmissão.
 
-— É compatível com o procedimento que utilizei para retornar.
+— Utilizei esse mesmo procedimento para retornar à Lebargan.
 
 Hardman pediu que o piloto ampliasse a projeção da região à frente. Havia uma região adiante de onde o radar não conseguia obter leituras consistentes. A embarcação que seguíamos avançava naquela direção.
 
