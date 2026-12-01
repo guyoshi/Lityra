@@ -30,7 +30,7 @@ Sentei perto do androide. Galáxia segurava a peça junto ao ombro dele, tentand
 
 — Não senti nenhuma alteração até agora.
 
-Seel obedeceu. Galáxia conseguiu posicionar a placa e pediu que movesse o braço antes de fixá-la. O androide levantou-o devagar.
+Seel manteve o braço imóvel até Galáxia posicionar a placa. Ela pediu que o movesse antes de fixá-la. O androide levantou-o devagar.
 
 — Preciso ajustar uma das fixações.
 
@@ -38,9 +38,7 @@ Ela passou-lhe a ferramenta. Fiquei olhando os dois trabalharem, até que Nox ch
 
 — Jasmey, gostaria que visse isto quando terminarmos de verificar os dados — disse o engenheiro.
 
-Aproximei-me da bancada, mas Nox ainda tava comparando os registros.
-
-Não deu tempo de perguntar o quê. Stellar apareceu e chamou-me pra acompanhar a discussão a respeito do Clutcher.
+Aproximei-me da bancada, mas Nox ainda tava comparando os registros. Stellar apareceu e chamou-me pra acompanhar a discussão a respeito do Clutcher.
 
 Ulysses havia conseguido reunir alguns dos moradores na área de cultivo. June trouxe duas cadeiras de um dos alojamentos, e Buni ajudou-a a acomodar uma mulher que tinha dificuldade pra se manter de pé. Reconheci a mãe do rapaz ferido.
 
@@ -84,9 +82,7 @@ Ulysses perguntou o que eu achava. Tive uma vontade do caralho de mandar que tir
 
 — E depois que mandar ele embora, meu caro? Vai deixar o desgraçado voltar pro mesmo posto onde arranjou aquela merda de acordo? A gente nem sabe se o filho da puta conhece mais gente aqui.
 
-O homem junto à parede fez menção de responder, mas Stellar se adiantou.
-
-A mulher queria conferir com Clutcher as encomendas e os contatos que ele utilizava antes de permitir que saísse sozinho.
+O homem junto à parede fez menção de responder, mas Stellar se adiantou. Queria conferir com Clutcher as encomendas e os contatos que ele utilizava antes de permitir que saísse sozinho.
 
 Ulysses olhou pros moradores que ainda tinham condições de trabalhar.
 
@@ -191,8 +187,6 @@ O sujeito abriu outro arquivo e destacou uma sequência na parte de cima. Era a 
 Nox fez a leitura da descrição que havia recuperado.
 
 — Alteração de memória.
-
-Olhei pro Hardman.
 
 Olhei pro Seel.
 
@@ -348,7 +342,7 @@ Hardman esperou que eu tornasse a olhar pra ele.
 
 — Jasmey, não há nada aqui que indique que você sabia.
 
-— Pois eu nem perguntei, Hardman. Queria terminar logo aquela porra de missão.
+— Pois eu nem perguntei o que a gente tava levando, Hardman.
 
 O sujeito ficou quieto.
 
