@@ -58,7 +58,9 @@ A Costurada atravessou as nuvens. Havia uma extensão de terreno escuro diante d
 
 Hardman procurou a estrutura principal da nave entre os fragmentos. Viu o mastro desaparecer atrás de uma montanha de metal e, pouco depois, uma enorme quantidade de poeira se ergueu acima do lugar. Vega reduziu a velocidade da Costurada e pediu que Rigel informasse aos trabalhadores de Noxara onde havia visto os destroços.
 
-O engenheiro fechou os olhos. Lembrou-se da pequena oficina que havia preparado depois da morte de Tzough. Ainda pretendia substituir a fechadura do armário inferior, onde guardava o Astrolábio.
+O engenheiro fechou os olhos. Lembrou-se de Jasmey junto à escotilha, estendendo o braço que ele próprio ajudara a consertar tantas vezes. Quando abriu os olhos, a poeira já cobria a região em que a Fera havia caído. Tentou chamar o amigo pelo próprio comunicador. Não conseguiu dizer seu nome inteiro.
+
+Kord se aproximou. Hardman retirou os óculos e tentou limpar o rosto, mas as lágrimas continuavam caindo. O rapaz sentou-se ao lado dele. Hardman segurou-lhe a mão e chorou até não conseguir mais respirar direito. Kord permaneceu ali, com a bolsa apoiada contra a parede.
 
 — Hardman?
 
@@ -160,7 +162,7 @@ Repetiu a solicitação. Durante algum tempo, só receberam a identificação do
 
 Kord tentou perguntar a respeito de O’reilly. O canal foi encerrado.
 
-Hardman olhou para a projeção da comunicação. Pediu que o rapaz guardasse o registro. Galáxia, que havia aguardado junto à entrada, aproximou-se dos dois.
+Hardman olhou para a projeção da comunicação. Pediu que o rapaz guardasse o registro e tentou repetir a informação para si mesmo. Jasmey estava vivo. A última conversa que tinham tido em Noxara lhe voltava à cabeça desde a queda, e durante todo aquele tempo acreditara que talvez nunca pudesse falar com ele outra vez. Afastou os óculos para enxugar os olhos. Galáxia, que havia aguardado junto à entrada, aproximou-se dos dois.
 
 — Então o Seel tá vivo?
 
@@ -284,6 +286,16 @@ Hardman assentiu.
 
 Quando Nox saiu para verificar uma das bancadas, Kurt puxou um banco e sentou-se ao lado do engenheiro. Perguntou se podia ajudá-lo com alguma coisa. Hardman mostrou o painel que estava apoiado sobre as pernas.
 
+Kurt quis entender como os registros estavam organizados. Hardman explicou a diferença entre as mensagens recebidas diretamente e as encaminhadas por outros postos. O rapaz esperou que terminasse, fez uma pergunta e só depois começou a trabalhar.
+
+Lembrou-se de Kurt segurando a lanterna enquanto consertavam a unidade de teste em Nacar. Sentira falta de conversar sobre seu trabalho com alguém que se interessava pelo que estava fazendo, mesmo quando não precisava de um conserto.
+
+— O que foi, Lias?
+
+— Nada. Continue.
+
+Kurt aproximou o painel para que os dois pudessem enxergá-lo.
+
 — Preciso conferir estes registros de chegada.
 
 Kurt aproximou o banco. Leu os nomes junto com ele, procurando aqueles que conhecia. Kurt parou ao encontrar a identificação de O’reilly entre os trabalhadores dados como mortos. O rapaz conhecia o barbudo. Ficou algum tempo olhando para o nome antes de voltar a ler.
@@ -340,7 +352,7 @@ Kurt foi até a saída da oficina. Parou antes de atravessá-la.
 
 Hardman ajeitou os óculos.
 
-— Eu também, Kurt.
+— Eu também, Kurt. Senti falta de conversar com você.
 
 O rapaz sorriu e saiu.
 
