@@ -328,6 +328,14 @@ O’reilly ficou observando a porta.
 
 — Ela ficou pra trás da última vez, Kord. Não dá pra pedir que confie na gente agora.
 
+Kord voltou às válvulas. O’reilly aproveitou a próxima troca de trabalhadores para falar com Alekta novamente. Kord viu os dois junto ao elevador enquanto carregava um recipiente. O barbudo não pediu que ela arranjasse uma nave. Perguntou se sabia em qual setor haviam colocado os trabalhadores punidos pela última tentativa de fuga. Alekta indicou duas passagens e pediu que ele não procurasse uma das mulheres enquanto estivesse acompanhada pelos guardas. O’reilly agradeceu.
+
+— Não quero saber meu nome na boca daqueles caras — disse ela.
+
+— Não vão ouvir de mim, irmã.
+
+Kord ficou esperando que o barbudo voltasse.
+
 O’reilly começou a conversar com os trabalhadores durante as refeições. Não falava em tomar a Fera nem em matar o capitão. Perguntava o que acontecera com os antigos companheiros, quais homens tinham mudado de setor e onde estavam os que haviam sido levados depois da fuga.
 
 Kord percebeu que o barbudo passava bastante tempo ouvindo as pessoas que não queriam falar com eles. Um dos sujeitos disse que preferia trabalhar nas fornalhas a ser jogado num planeta onde não conhecia ninguém. O’reilly perguntou se gostaria de ter a possibilidade de escolher. O homem ficou olhando para ele durante algum tempo e pediu que passasse a água.
