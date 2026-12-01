@@ -4,9 +4,7 @@ Amanda encontrou Vek na doca quando desceu para receber as instruções da capit
 
 O rapaz fechou a relação.
 
-— Mudaram a missão. Vou pra Noxara.
-
-— Atrás do pessoal dele. A capitã acha que esconderam alguma coisa naquela lua. Se a gente não encontrar o que ela quer, tenho ordem de procurar a família dos piratas.
+— Mudaram a missão. Vou pra Noxara, atrás do pessoal do Badrock. A capitã acha que esconderam alguma coisa naquela lua. Se a gente não encontrar o que ela quer, tenho ordem de procurar a família dos piratas.
 
 Amanda olhou para a embarcação. Os dois últimos homens subiram a rampa.
 
@@ -32,7 +30,7 @@ Ela desejou-lhe boa viagem. Acompanhou o rapaz com os olhos até que entrasse na
 
 A capitã pediu que se acomodasse perto dela. Durante a saída, Amanda recebeu os registros da missão. Entre as informações havia uma autorização de pouso em Luméria e a confirmação de uma audiência com o Lorde Prateado. O bracelete, já no modo missão, registrava a rota e a identificação da embarcação. O campo de recompensas, que costumava consultar antes de aceitar um serviço, estava vazio. Tratava-se de uma ordem direta da capitã.
 
-— Pensei que não tivéssemos mais serviços com o Império, capitã.
+— Voltamos a negociar com o Império, capitã?
 
 — Veremos o que o Lorde tem a oferecer.
 
@@ -150,7 +148,7 @@ Nastácia passou os dedos sobre a mesa.
 
 — Visitou esta cidade e demonstrou interesse por mercadorias que não comercializamos. Desde então, tivemos problemas em algumas de nossas instalações.
 
-— Não foi por esse motivo que seus homens atacaram uma nave fora de Luméria, suponho.
+— Imagino que haja mais alguma coisa que não me contou.
 
 Amanda percebeu que o Lorde não mencionara os motivos pelos quais procurava Jasmey. Nastácia fechou o catálogo.
 
@@ -222,7 +220,7 @@ O Lorde virou a máscara em sua direção.
 
 — É a aparência que possui.
 
-— Uma garota de verdade? Ela tá viva?
+— Ela tá viva?
 
 O homem demorou a responder.
 
@@ -242,7 +240,7 @@ O homem inclinou-se sobre a mesa.
 
 — Trata-se de um registro bastante antigo. Precisarei solicitar uma avaliação ao setor responsável.
 
-— Tenho tempo para aguardar a resposta.
+— Solicite.
 
 O Lorde abriu outro painel.
 
