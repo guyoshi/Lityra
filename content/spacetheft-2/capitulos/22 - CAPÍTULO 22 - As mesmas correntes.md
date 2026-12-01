@@ -250,6 +250,8 @@ Genrir olhou para O’reilly. Parecia disposto a perguntar alguma coisa, mas o b
 
 Zekko foi atrás dos outros.
 
+Dois trabalhadores passaram empurrando uma peça pesada demais para o carro de transporte. Zekko foi buscar um dos gravitadores que os piratas haviam recolhido num saque. Com a ajuda do arquimestre, conseguiu aliviar o peso da peça até acomodá-la no carro. O guarda recolheu a ferramenta assim que terminaram. Kord conhecia o tipo de equipamento do arsenal Dale. Guardou a informação.
+
 Vivian conseguiu se aproximar de Kord quando veio recolher os recipientes vazios. Trazia um pequeno corte num dos dedos. Kord pegou a mão dela.
 
 — Deixa eu ver isso aí, querida.
@@ -317,6 +319,10 @@ Ela ajeitou uma das lâminas no cinturão.
 — Depois daquela fuga, botou dois caras pra me vigiar. Passei voltas sem poder levar uma caixa pra doca sozinha.
 
 — Porra, Alekta.
+
+— E pode esquecer aquela pulseira que o Hardman fez pra gente. Trocaram as autorizações das docas. As naves que a gente conseguia abrir naquela época agora respondem a outro registro.
+
+Kord olhou para o elevador. Tinha pensado em perguntar pela pulseira desde que a vira.
 
 — Quero ir embora, Kord. Mas não vou ficar seguindo outro idiota que promete derrotar o Tzough e não sabe nem onde vai arranjar uma nave.
 
