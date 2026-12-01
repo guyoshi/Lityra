@@ -16,15 +16,15 @@ Apontei pro Dale que tinha me emprestado a espada. Havia outros homens perto del
 
 Dock colocou o tricórnio na cabeça e chamou dois dos homens que tinham vindo com ele. O Kord foi falar com Stellar, que ainda recebia informações do pessoal das plataformas de carga. Buni veio atrás de mim.
 
-— Jasmey, tu vai ficar aqui?
+— Jasmey, ainda precisa de mim aqui?
 
-— Vou, grandalhão. Vai ficar com a Madame.
+— Preciso que volte lá pro cargueiro, grandalhão. A Madame deve tá preocupada.
 
-— Mas posso ajudar.
+— Mas posso ajudar a carregar as pessoas.
 
 O sujeito mal conseguia enxergar de um dos olhos. Tinha uma porrada de sangue seco na roupa, e a Vivian precisou mostrar-lhe o lugar onde devia apoiar a mão enquanto examinava as costelas.
 
-— Tu já ajudou bastante, cara.
+— Já ajudou bastante, cara. Vai cuidar dessas costelas antes de pegar os meninos no colo de novo.
 
 Buni olhou na direção da plataforma.
 
@@ -34,11 +34,11 @@ O’reilly pediu a um dos trabalhadores que o acompanhasse até o cargueiro. Bun
 
 A Samara chamou-me do posto. Tinha conseguido falar com um dos pilotos que ainda estavam na região da doca da popa. O sujeito avisara que havia uma embarcação presa numa das plataformas.
 
-— É a Boêmia?
+O Kord aproximou-se com o Cronógrafo.
 
-— Estão tentando confirmar.
+— Samara, vê se é uma dessas aqui.
 
-O Kord aproximou-se e mostrou a identificação. A mulher pediu ao piloto que procurasse o registro da segunda plataforma.
+O careca mostrou a identificação da Boêmia. A mulher pediu ao piloto que procurasse o registro da segunda plataforma.
 
 — Rigel! — chamou o careca.
 
@@ -50,7 +50,7 @@ Comecei a rir. O desgraçado do Rigel tava vivo. O sujeito contou que tinham con
 
 Samara voltou a falar com o responsável. O sujeito confirmou que a Boêmia permanecia em condições de sair.
 
-— Não vai embora ainda, Rigel — pedi. — Tem gente precisando sair dessa porra de nave.
+— Rigel, confirma com o piloto se ainda tem espaço aí. Tem gente precisando sair dessa porra de nave — pedi.
 
 — A gente espera, capitão.
 
@@ -68,7 +68,7 @@ Olhei pra região por onde tínhamos vindo. Lembrei da mulher me mostrando o com
 
 Kord chamou-a. O aparelho não recebeu resposta.
 
-— Tenta o cara que tava com ela — falei.
+— Tenta descobrir quem tava com ela, careca — falei.
 
 O careca abriu a frequência que Stellar utilizava com os moradores. Ela tentou descobrir quem havia acompanhado Galáxia. Um dos trabalhadores que aguardavam a retirada reconheceu a descrição do sujeito e passou a identificação dele.
 
@@ -84,7 +84,7 @@ O sujeito demorou a responder.
 
 Olhei pro Hardman.
 
-— Tu consegue ir até lá?
+— Consegue ir até lá, Hardman?
 
 — Com alguma ajuda, sim.
 
@@ -96,11 +96,7 @@ Pedi ao Dale que o ajudasse a atravessar a passagem. A Vivian pegou a bolsa e fe
 
 Tinha uns Dales recolhendo as armas que haviam ficado junto à escada. Um deles me perguntou o que devia fazer com os prisioneiros que tinham tentado defender Nastácia.
 
-— Tem alguém machucado?
-
-— Tem.
-
-— Então manda pra enfermaria também, porra.
+— Leva os que tão machucados pra enfermaria também. Não quero ninguém apodrecendo numa cela por causa de uma merda de ferimento.
 
 O sujeito foi falar com os outros. Continuei empurrando a cadeira do engenheiro.
 
@@ -112,7 +108,7 @@ Reconheci a Galáxia quando a Vivian se abaixou perto dela. Tinha uma parte da r
 
 O Seel tentou se abaixar. O braço que o Hardman havia recuperado durante o reparo não se moveu quando o sujeito tentou apoiar a mão no piso.
 
-— Espera, cara.
+— Deixa eu segurar essa parte, Seel. Seu braço tá fodido.
 
 O androide olhou pra mim.
 
@@ -136,13 +132,11 @@ A Vivian olhou pra Silver.
 
 A menina havia ficado junto ao Kord. Quando viu a ruiva se afastar um pouco pra deixar espaço pro engenheiro, aproximou-se da Galáxia.
 
-— Ela tá dormindo?
+— Por que ela não abre os olhos?
 
-Ninguém respondeu logo.
+O Hardman levantou a cabeça por um instante.
 
-O Hardman levantou a cabeça.
-
-— Está muito ferida, querida.
+— Está muito ferida, querida. Estamos tentando ajudá-la.
 
 Silver sentou-se no chão. Tocou de leve a mão da Galáxia, que permanecia aberta junto ao corpo. A Vivian estendeu a própria mão na direção da menina. Silver olhou pra ela e segurou-lhe dois dos dedos.
 
@@ -158,9 +152,7 @@ Hardman parou de mexer nas conexões.
 
 Vi a menina fechar os olhos. Ficou ali durante algum tempo, apertando a mão da Galáxia. A luminosidade que aparecia junto ao pulso dela diminuía e voltava, cada vez mais fraca.
 
-— Vivian?
-
-A ruiva fez sinal pra que eu aguardasse. Silver abriu os olhos.
+Olhei pra Vivian. A ruiva fez sinal pra que eu aguardasse. Silver abriu os olhos.
 
 — Ela conhece ele.
 
@@ -256,13 +248,11 @@ O Hardman tirou os óculos e ficou com eles na mão. A Vivian pegou Silver no co
 
 O Kord se abaixou perto do androide.
 
-— Seel?
-
-Ele levantou a cabeça. Tinha os olhos molhados.
+O androide levantou a cabeça quando sentiu a mão do careca se aproximar. Tinha os olhos molhados.
 
 — Ela me procurava no salão enquanto cantava.
 
-O careca colocou a mão sobre seu ombro. Não disse nada.
+Kord pousou a mão sobre o ombro que ainda estava inteiro. Não disse nada.
 
 Ficamos ali até que o morador voltasse com dois funcionários da enfermaria. Trouxeram uma maca e perguntaram ao Seel se podiam levar Galáxia. O androide examinou o rosto da mulher durante mais algum tempo antes de deixar que a acomodassem.
 
@@ -292,9 +282,9 @@ Tinha gente deitada até do lado de fora da enfermaria. A Sifra pediu que esper�
 
 — É só um cortezinho, querida.
 
-A mulher abriu a faixa.
+A mulher abriu a faixa e examinou minha mão. Depois puxou um pouco o tecido da camisa.
 
-— E essa roupa suja de sangue?
+— Preciso saber de onde veio esse sangue também.
 
 — Uma parte é dos outros.
 
@@ -312,7 +302,7 @@ Quando consegui sair da enfermaria, já tinham trazido o corpo do Vek e o da Nas
 
 Perguntei à Sifra se tinha visto a Amanda. A mulher disse que a garota havia ido até o lugar onde deixaram o Vek. Tinha pedido que a deixassem sozinha durante o tempo em que pudesse permanecer ali.
 
-— Deixa ela, querida.
+— Deixa ela ficar lá, querida. Se perguntar por mim, diz que tô na enfermaria.
 
 Na volta seguinte, Hardman conseguiu ir comigo até o núcleo de comando. Zekko e Samara nos acompanharam. Tive de andar devagar, pois a Sifra havia mandado que não fizesse força. O engenheiro havia comparado os registros antigos do Astrolábio com a estrutura que ainda existia no interior da Lebargan. Encontramos a entrada que a chave permitia liberar.
 
@@ -328,7 +318,9 @@ DESACORRENTAR.
 
 Hardman pediu que aguardasse. A Samara chamou os responsáveis pela manutenção e conferiu com eles as funções que permaneceriam disponíveis caso suspendêssemos a autoridade anterior.
 
-— A gente vai conseguir tirar os braceletes? — perguntei.
+Olhei pro pulso do Dale mais próximo.
+
+— E os braceletes, Hardman? Dá pra tirar essa merda de todo mundo?
 
 — Precisaremos verificar cada modelo. A suspensão do comando não remove os dispositivos que as pessoas carregam.
 
@@ -438,15 +430,15 @@ O’reilly começou a rir.
 
 Dotty precisou pedir aos dois que parassem de fazer barulho. Fui ajudar a mulher a trazer o resto da comida. O barbudo continuou rindo enquanto eu carregava o recipiente.
 
-— Tu vai ter que arranjar outro cara pra fazer esse serviço quando eu for embora, hein?
+— Quando eu for embora, vai ter que ajudar a Dotty a carregar essas coisas, irmão.
 
-— Que serviço?
+Olhei pro tamanho do recipiente.
 
-— Carregar comida pro desgraçado.
+— Puta merda.
 
 Olhei pro bicho.
 
-— Vou mandar a conta da comida pro teu próximo endereço.
+— Vou mandar a conta da comida pro seu próximo endereço.
 
 O’reilly deu uma risada. Ajudou Dotty a guardar a ferramenta e foi comigo até a região da enfermaria.
 
@@ -456,15 +448,15 @@ Encontramos o Hardman conversando com Kurt junto à entrada. O rapaz tinha conse
 
 Abracei o sujeito. Ele deu uma pancadinha de leve na minha mão de metal.
 
-— Tá inteiro ainda?
+— Pensei que a Sifra não fosse deixar você sair da enfermaria tão cedo, Badrock.
 
-— Mais ou menos. Valeu pela ajuda, cara.
+— Nem eu. Valeu pela ajuda, cara.
 
 Kurt sorriu.
 
-— O Lias tava me contando que tu conseguiu arranjar outra nave.
+— O Lias tava me contando que você conseguiu arranjar outra nave.
 
-— Pois é. Tu acha que essa tá grande demais?
+— Pois é. Acha que essa tá grande demais?
 
 Ele olhou pros corredores.
 
@@ -474,19 +466,21 @@ Hardman começou a rir. O’reilly cumprimentou Kurt e foi procurar o Grall, que
 
 O rapaz me mostrou o painel.
 
-— Tem umas coisas da Luna que precisamos resolver contigo.
+— A Hex tá esperando a gente. Tem umas coisas da Luna que precisamos resolver.
 
 Fomos pra um dos compartimentos que o pessoal havia deixado disponível perto da doca. Hex e Tessel nos esperavam lá. A mulher tinha organizado os registros de carga e as participações que a Luna havia separado antes de morrer.
 
 Kurt colocou o painel diante de mim.
 
-— Ela deixou uma parte pra ti.
+— Ela deixou uma parte pra você, Badrock.
 
 Olhei pro registro. Tinha a identificação do gerbe que haviam conseguido recuperar quando interceptaram aquele transporte da Sombra. Uma parte já havia sido utilizada pra manter as embarcações que Luna reunira. Outra pertencia aos sujeitos que viajaram com ela. A Hex me mostrou a parcela que ainda tava reservada com a minha identificação.
 
-— Tem certeza, querida?
+Olhei pra Hex.
 
-— Foi o que ela pediu.
+— A Luna deixou isso separado quando ainda tava na Andrômeda?
+
+— Foi o que ela pediu, querido.
 
 O Kurt ficou olhando pro painel.
 
@@ -534,7 +528,7 @@ O engenheiro abriu os registros dos alojamentos e dos transportes de socorro de 
 
 Hex ficou olhando pra mim.
 
-— Todo o restante da tua parte?
+— Todo o restante da sua parte?
 
 — É.
 
@@ -548,7 +542,7 @@ O Hardman me olhou por cima dos óculos.
 
 — Não vai reservar nada para si?
 
-— Se tu continuar me enchendo o saco pra comprar comida nessa nave, vou mandar tu falar com a June.
+— Se continuar me enchendo o saco pra comprar comida nessa nave, vou mandar a June arranjar um serviço pra você.
 
 O sujeito começou a rir. O’reilly pediu que a Hex preparasse os registros da transferência e chamou Ulysses pelo relé. A mulher conservou a parte destinada ao pagamento separada até que o representante confirmasse o recebimento.
 
@@ -558,7 +552,7 @@ A resposta do representante do Mestre Estelar chegou algumas voltas depois. O ba
 
 — Está quitado.
 
-— Tu quer ler outra vez?
+— Quer ler outra vez, engenheiro?
 
 — Já li três vezes.
 
@@ -582,7 +576,7 @@ O sujeito deixou o recipiente junto aos outros.
 
 — A Hex e o Grall tão indo embora.
 
-— Eu sei. A nave tem um monte de lugar, rapaz. Tu pode arranjar um quarto longe do meu.
+— Eu sei. A nave tem um monte de lugar, rapaz. Pode arranjar um quarto longe do meu.
 
 Ele começou a rir.
 
@@ -610,7 +604,7 @@ Hardman ajeitou a peça junto à bolsa.
 
 Fiquei olhando pro sujeito.
 
-— Tu queria que ele ficasse, né?
+— Queria que ele ficasse, né, Hardman?
 
 Ele tirou os óculos, limpou uma das lentes com um pedaço de tecido e colocou-os de volta.
 
@@ -634,7 +628,7 @@ O sujeito sorriu.
 
 Hex me abraçou.
 
-— Vê se dessa vez tu consegue conservar a nave, Badrock.
+— Vê se dessa vez consegue conservar a nave, Badrock.
 
 — Pode deixar, querida.
 
