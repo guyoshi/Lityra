@@ -18,6 +18,8 @@ Não tinha chegado nenhuma notícia de Doldon. O’reilly disse que mandaria uma
 
 — Avise quando sairmos da dobra, Jasmey.
 
+Kurt tinha encaminhado uma rota que passava pela região menos densa de uma nebulosa. O visor da Prosépina passou parte da viagem mostrando somente a luz da dobra. De vez em quando os instrumentos avisavam que a densidade do material à frente aumentava, e o sujeito mandava uma correção de percurso. O Hardman verificou também a distância de uma estrela de nêutrons indicada na Carta. Depois daquela merda que passamos perto do magnetar, eu não tava querendo descobrir se outra daquelas coisas conseguia parar nossa nave.
+
 Reduzi a dobra à medida que nos aproximávamos do sistema. Kurt vinha seguindo a Prosépina e havia passado a última parte da viagem mandando informações sobre os corpos que encontraríamos perto do planeta. Valon possuía um satélite pequeno, Tritex, bastante próximo, com uma superfície escura cheia de crateras. Do outro lado, um ponto de luz se movia devagar em relação às estrelas. Era uma das poucas instalações que ainda prestavam serviço na região.
 
 Quando saímos da dobra, a luz azulada que ocupava o visor desapareceu, e vi o planeta.
