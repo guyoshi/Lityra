@@ -24,17 +24,11 @@ Antes de pedir qualquer bebida, O’reilly consultou os preços.
 
 — Essa aqui dá pra pagar, irmão.
 
-Genrir olhou a imagem da garrafa.
+Genrir tentou aumentar a quantidade no painel. O’reilly cobriu o botão com o dedo.
 
-— E quantas dessas a gente pode pagar?
+— Uma pra mesa, Genrir. Tu viu a conta do hotel.
 
-— Uma.
-
-— Pra cada um?
-
-— Genrir.
-
-O caolho largou o painel.
+O caolho afastou o painel.
 
 Uma mulher trouxe seis copos e um recipiente para Seel. O androide devolveu o que ela havia colocado diante dele e pediu que não o incluísse no pedido. A mulher perguntou se gostaria de alguma outra coisa. O androide disse que não precisava consumir nada.
 
@@ -48,7 +42,7 @@ A música mudou. Kord acompanhava com os dedos sobre a madeira, e Vivian começo
 
 O engenheiro virou a cabeça.
 
-— É uma reprodução de algum animal?
+— Parece uma reprodução de um animal — comentou Hardman.
 
 — Já vi um bicho parecido com esse no caminho pra Lylac. Só que tinha umas coisas saindo do lombo.
 
@@ -62,23 +56,15 @@ Um dos homens ouviu o que eu disse.
 
 O homem riu e chamou o companheiro. Disse que havia enfrentado um bicho daqueles numa região distante das rotas comerciais. Contou como havia atravessado uma tempestade junto com outros caçadores, até encontrarem a criatura perto de um conjunto de rochas. A descrição era boa pra caralho. Quis saber quanto tinham recebido pela captura.
 
-— Não sei — respondeu ele. — Acaba antes disso.
+— Não sei — respondeu ele. — A lembrança acaba quando os outros chegam perto da criatura. Comprei essa parte aqui.
 
-— Como assim, acaba?
+O sujeito apontou pra projeção. Genrir se inclinou sobre a mesa.
 
-O homem apontou pra projeção.
+— Peraí, cara. Tu tá dizendo que nem tava lá?
 
-— Comprei a caçada. Não vinha com o pagamento.
+— Na caçada? Não. Mas lembro de quando o animal chegou perto de mim. Posso mostrar a descrição pra vocês.
 
-Genrir ficou olhando pra cara dele.
-
-— Tu comprou o bicho?
-
-— Comprei a lembrança da caçada.
-
-Hardman se inclinou sobre a mesa.
-
-— Poderia explicar o que quer dizer com isso?
+Hardman aproximou a cadeira.
 
 O sujeito puxou a imagem pro lado. Surgiram outras projeções, cada uma com uma pequena descrição e um preço. Reconheci uma cena de combate entre duas embarcações e outra de um homem que corria por uma floresta.
 
@@ -90,9 +76,11 @@ O companheiro mostrou uma pequena marca perto da orelha.
 
 O’reilly colocou o copo na mesa.
 
-— Vocês tão dizendo que conseguem lembrar de uma coisa que aconteceu com outra pessoa?
+— E quando vocês fecham os olhos, é como se tivessem estado lá? — O’reilly pousou o copo na mesa.
 
-— Claro, senhor. Tem uma casa de experiências ali do outro lado da rua. Nunca compraram?
+O homem apontou pro companheiro.
+
+— Pergunta pra ele se vai comprar outra de mergulho. Tem uma casa de experiências ali do outro lado da rua. Nunca foram?
 
 O sujeito pareceu bastante surpreso quando dissemos que não. Apontou pra saída e recomendou que procurássemos as lembranças de viagem, que eram as mais baratas.
 
@@ -112,27 +100,27 @@ Entramos.
 
 Uma moça de roupas prateadas veio nos receber. Perguntou se queríamos adquirir uma experiência ou disponibilizar uma lembrança para avaliação.
 
-— Quanto vale uma boa batalha? — perguntei.
+— Digamos que eu tenha matado um pirata conhecido pra caralho. Quanto vale uma lembrança dessas?
 
-— Depende da qualidade da experiência e de sua exclusividade, senhor.
+A moça abriu uma lista.
 
-— Matei o Tzough.
+— Se for uma experiência exclusiva, podemos avaliá-la, senhor. Quem foi o pirata?
 
-Ela abriu uma lista.
+— Tzough.
 
-— Poderíamos avaliar. O senhor teria de passar pelo procedimento de leitura.
+Ela levantou a cabeça antes de voltar ao painel.
+
+— Precisaria passar pelo procedimento de leitura.
 
 Hardman pediu que mostrasse o equipamento. A moça nos levou até um balcão onde havia uma espécie de capacete aberto, sustentado por uma estrutura articulada. Mais atrás, um homem tava sentado numa cadeira com um aparelho semelhante junto à cabeça. Uma funcionária observava as informações que apareciam num painel.
 
 — Os clientes que não possuem uma interface compatível podem utilizar o equipamento de adaptação — explicou a moça.
 
-— E vocês retiram a lembrança? — perguntou Hardman.
+Hardman examinou a estrutura junto à cadeira.
 
-— Podemos realizar uma cópia autorizada. A remoção é um procedimento diferente, oferecido apenas por profissionais habilitados.
+— Ao vender a lembrança, o cliente deixa de tê-la?
 
-— Então dá pra vender uma coisa e continuar lembrando dela?
-
-— Sim, senhor. Temos também um serviço de ajuste de experiências, caso deseje reduzir determinados desconfortos.
+— Numa venda comum, fazemos uma cópia autorizada. O senhor continuará a lembrar do que viveu. A remoção é um procedimento diferente, oferecido por profissionais habilitados. Se alguma experiência lhe causa desconforto, também dispomos de um serviço de ajuste.
 
 A moça mostrou uma lista de categorias. Algumas eram bastante estranhas. Havia serviços para reduzir a lembrança de dores, para remover a sensação associada a uma determinada experiência e até para adquirir a satisfação de ter alcançado alguma coisa que nunca se havia tentado.
 
@@ -148,21 +136,23 @@ Tinha a roupa toda suja de uma substância branca. Disse que trabalhava no reves
 
 O’reilly perguntou se tinha certeza de que a experiência havia acontecido com outra pessoa.
 
-— É o que tá no registro. Não me importa muito.
+O homem passou o dedo pela imagem de um lugar onde chovia.
 
-O homem voltou a examinar a lista. A funcionária sugeriu uma promoção de três experiências de curta duração. Ele escolheu duas e pediu que retirasse a terceira, porque precisava conservar dinheiro pro transporte de volta.
+— É o que tá no registro. Na última vez, fechei os olhos no caminho pra casa e consegui lembrar até do calor nas minhas mãos. Pra mim, já serve.
 
-Hardman voltou a falar com a moça. Queria saber se era possível modificar uma lembrança sem deixar que o indivíduo distinguisse a alteração. Ela disse que o procedimento de adaptação incluía formas de orientação, mas que não ofereciam serviços destinados a confundir os clientes.
+Voltou a examinar a lista. A funcionária sugeriu uma promoção de três experiências de curta duração. Ele escolheu duas e pediu que retirasse a terceira, porque precisava conservar dinheiro pro transporte de volta.
 
-— A experiência passa a ser lembrada como própria? — perguntou ele.
+Hardman tornou a olhar para o homem na cadeira.
 
-— A percepção varia conforme a pessoa e o produto. Oferecemos informações de origem para cada aquisição.
+— Quando esse senhor se levantar, vai distinguir as lembranças que adquiriu das que viveu?
 
-— E se não oferecerem?
+— A percepção varia conforme a pessoa e o produto. A adaptação inclui orientações e fornecemos informações de origem para cada aquisição.
+
+— Estou perguntando se ele seria capaz de perceber uma alteração sem consultar essas informações.
 
 A moça manteve o sorriso.
 
-— Trabalhamos somente com produtos registrados, senhor.
+— Não oferecemos serviços destinados a confundir nossos clientes. Trabalhamos somente com produtos registrados, senhor.
 
 Seel olhava pra cadeira onde o homem tava sendo atendido. Perguntou se o procedimento era compatível com androides.
 
@@ -174,27 +164,27 @@ O androide se afastou do balcão. Hardman permaneceu fazendo perguntas durante m
 
 O’reilly percebeu quando me aproximei da porta.
 
-— Que foi, irmão?
+O’reilly veio até mim quando parei diante da vitrine. A imagem da mulher abraçada ao sujeito tinha voltado a aparecer.
 
-— A Amanda.
+— Irmão, tu desistiu de vender a lembrança?
 
-O barbudo esperou.
+Eu tinha olhado tanto praquela merda que quase consegui imaginar a Amanda ali, abraçada ao Eric.
 
-— E se aquela filha da puta tiver feito alguma coisa na cabeça dela?
+— E se a Nastácia tiver feito alguma coisa na cabeça dela, O’reilly?
 
-Olhou pro estabelecimento.
+O barbudo acompanhou meu olhar.
 
-— Tu acha que foi isso?
+— Da Amanda?
 
-— Não sei, porra. Mas a gente acabou de ver um cara que paga pra lembrar de matar um bicho que nunca viu. E se alguém conseguir fazer uma pessoa lembrar de uma merda que não aconteceu?
+— A gente acabou de conversar com um cara que lembra de ter caçado um bicho que nunca viu. E se alguém conseguir fazer uma pessoa lembrar de uma merda que não aconteceu?
 
 Hardman veio atrás de nós. Ouviu a última parte do que eu disse.
 
-— O homem comprou uma lembrança, Jasmey. Não sabemos se conseguiram alterar as da Amanda.
+— O homem comprou uma lembrança, Jasmey. A funcionária não respondeu se seria possível ocultar uma alteração. E ainda não temos nada que relacione a Amanda a esse lugar.
 
-— Mas dá pra fazer alguma coisa.
+— Não tô dizendo que foi aqui, Hardman. Só queria saber se é possível.
 
-— Evidentemente.
+— Precisaríamos descobrir mais sobre o procedimento.
 
 Fiquei olhando a chuva do outro lado da vitrine. Tava tentando imaginar o que Amanda lembrava de mim quando ergueu aquela porra de espada. Lembrava do Eric? Lembrava de ter segurado minha mão depois que Nastácia o matou? E de quando me disse pra tomar a Lebargan?
 
@@ -212,17 +202,15 @@ A parte de baixo do corpo do sujeito desaparecia atrás de uma estrutura instala
 
 Aproximei-me.
 
-— Quem é teu amigo?
-
-— Midas.
+— Tá vendo esse sujeito, Badrock? O Midas aqui já fez tanta merda quanto tu.
 
 O sujeito voltou o rosto pra mim. Tinha uma proteção metálica em torno da boca e dois olhos de cores diferentes.
 
-— Então é você o capitão?
+— Seu amigo me contou que agora você é capitão.
 
-— Depende de quem pergunta.
+— Se ele contou alguma coisa a respeito de pagamento, é mentira.
 
-— Um velho companheiro de pirataria.
+Midas deu uma risada.
 
 Genrir começou a rir.
 
@@ -240,13 +228,17 @@ Genrir deu uma gargalhada.
 
 Midas soltou um som grave que demorei um pouco pra perceber que era uma risada. Pedi que me contasse outra aventura.
 
-O sujeito havia enfrentado uma criatura que vivia nas galerias de uma lua. Tinha perdido um companheiro durante uma disputa por uma carga de ferramentas. Conhecera um capitão que só permitia que os homens falassem com ele quando estivessem usando chapéu. A cada história ficava mais interessado em saber de onde vinha aquele desgraçado.
+O sujeito havia enfrentado uma criatura que vivia num mundo onde os comunicadores paravam de funcionar antes que o bicho aparecesse. Disse que só conseguira enxergá-lo quando uma tempestade iluminara a cabeça dele. Genrir quis saber se o havia matado.
 
-— E como veio parar aqui, Midas?
+— Não cheguei a descobrir onde ficava a porra do olho — respondeu Midas.
+
+O caolho começou a rir. O sujeito também tinha perdido um companheiro durante uma disputa por uma carga de ferramentas. Conhecera um capitão que só permitia que os homens falassem com ele quando estivessem usando chapéu. A cada história ficava mais interessado em saber de onde vinha aquele desgraçado.
+
+— Com tanta história de viagem, não fica com vontade de sair daqui, Midas?
 
 Ele indicou os cabos atrás dos ombros.
 
-— Tenho um acordo com o proprietário do salão. Conto histórias, e ele fornece energia e manutenção.
+— Tenho um acordo com o proprietário do salão. Conto histórias, ele fornece energia e manutenção. Os sujeitos que viajam vêm me visitar.
 
 — Porra, cara. Se quiser viajar outra vez, a gente pode arranjar um lugar pra ti na Fera.
 
@@ -262,13 +254,11 @@ Midas riu.
 
 Pedi a Genrir que nos arranjasse mais bebida. O’reilly proibiu o sujeito de pedir outra garrafa. Midas começou a contar uma história a respeito de um pirata que havia confundido um porto de carga com uma instalação militar. Hardman interrompeu quando o androide mencionou o nome da embarcação.
 
-— Já ouvi falar dessa nave. Ela transportava minério numa rota de mineração, não?
+— Já ouvi falar dessa nave. Transportava minério, não? Acho que me lembro de uma notícia sobre o capitão. O homem tinha uma cicatriz no rosto.
 
-— Sim.
+Midas indicou a lateral do próprio rosto.
 
-— E o capitão tinha uma cicatriz no rosto?
-
-— Tinha.
+— Uma aqui. O sujeito dizia que tinha sido numa luta, mas o pessoal dele contava outra história.
 
 O engenheiro ficou pensativo. Não quis interromper outra vez. Midas terminou a história, e Kord voltou trazendo a mulher com quem havia tocado. Ela se chamava Vinyl e trabalhava em vários salões daquela região.
 
@@ -278,11 +268,9 @@ O engenheiro ficou pensativo. Não quis interromper outra vez. Midas terminou a 
 
 Vinyl olhou pro homem que havia nos recebido.
 
-— Não. É uma cantora?
+— Tem muita gente que vem tocar aqui com nome diferente. É alguém que canta?
 
-— Não acho que seja.
-
-— Tem muita gente que vem tocar aqui e usa nome diferente. Posso perguntar ao pessoal.
+— Se fosse, a gente teria tido menos trabalho pra encontrar — respondi.
 
 O’reilly explicou que estávamos procurando um equipamento ou alguma informação a respeito de um projeto. Vinyl disse que tinha um amigo que trabalhava numa casa de experiências e poderia lhe perguntar. O homem dos dentes luminosos pediu que não incomodássemos os clientes com perguntas sobre produtos que não estavam no catálogo.
 
@@ -304,11 +292,11 @@ Um dos músicos continuou tocando. A mulher olhava pro Seel.
 
 O androide virou a cabeça.
 
-Ela deixou o instrumento que segurava cair sobre o palco. O músico tentou alcançá-lo, mas a mulher já tava descendo pela escada lateral. Veio na nossa direção, parou perto da mesa e olhou pro rosto do Seel.
+Ela deixou o instrumento que segurava cair sobre o palco. O músico tentou alcançá-lo, mas a mulher já tava descendo pela escada lateral. Veio na nossa direção e parou perto da mesa.
 
-— É você?
+— Seel, querido... É você mesmo?
 
-— Sim.
+— Sim. Em que posso ajudá-la?
 
 A mulher levou a mão à boca. Tinha começado a chorar.
 
@@ -320,15 +308,15 @@ Os músicos pararam. Houve algumas reclamações no salão. Vinyl subiu ao palco
 
 Seel sentou-se novamente.
 
-— Tu conhece aquela mulher? — perguntei.
+— Porra, Seel. Aquela mulher parecia bastante feliz de te ver.
 
-— Não.
+— Não a conheço, Jasmey.
 
-Vivian tocou no braço do androide e fez alguns sinais.
+Vivian tocou no braço do androide e apontou pra saída. Kord acompanhou o sinal.
 
-— A Vivian tá perguntando se tu reconheceu o rosto dela — traduziu Kord.
+— Quer que a gente vá falar com ela, Seel?
 
-— Não reconheci.
+— Não sei o que poderia dizer.
 
 A ruiva olhou pra passagem por onde Galáxia havia desaparecido. O careca levantou-se e foi até o homem que nos havia recebido. Conversaram perto da plataforma. Quando voltou, disse que a cantora havia pedido pra não continuar o espetáculo.
 
@@ -338,9 +326,11 @@ A ruiva olhou pra passagem por onde Galáxia havia desaparecido. O careca levant
 
 Genrir olhou pro Seel.
 
-— Tem certeza que não conhece ela, desgraçado?
+Genrir afastou a garrafa pra deixar espaço pro Seel apoiar os braços.
 
-— Tenho certeza de que não possuo registros associados à sua aparência ou ao nome que utilizaram.
+— Porra, cara. Ela parecia te conhecer há um tempão.
+
+— Não possuo registros associados à aparência dela ou ao nome que utilizaram.
 
 Hardman quis fazer uma pergunta, mas Vivian tocou no braço dele. O engenheiro fechou a boca.
 
@@ -370,21 +360,13 @@ A mulher ficou olhando pra ele. Sorriu, ainda com os olhos molhados.
 
 Galáxia olhou pro rosto dele, depois pra proteção da perna.
 
-— Que aconteceu contigo?
-
-— Sofri danos durante uma operação.
-
-— Deixa eu ver.
+— Trocou a proteção da perna, querido? Deixa eu ver o que aconteceu contigo.
 
 Ela tentou se abaixar. Seel recuou outro passo.
 
-— Não é necessário.
+— Sofri danos durante uma operação. Já fui reparado. Por favor, mantenha alguma distância.
 
-Galáxia ergueu a cabeça.
-
-— Seel, sou eu.
-
-— Não sei quem é.
+Galáxia ergueu a cabeça. Deixou as mãos caírem junto ao corpo.
 
 A mulher olhou pra nós. Hardman colocou as mãos nos bolsos. Eu tinha vontade de sair debaixo daquela porra de cobertura e deixar os dois conversarem, mas não sabia se devia deixar Seel ali com alguém que ele não conhecia.
 
@@ -410,9 +392,13 @@ Ele não respondeu.
 
 A mulher baixou o painel. O sorriso foi desaparecendo aos poucos.
 
-— Não lembra de mim?
+Galáxia olhou para a fotografia e depois pro Seel.
 
-— Não.
+— Nem de mim, querido?
+
+Seel tornou a examinar a imagem.
+
+— Lamento. Não me recordo.
 
 Galáxia apertou o aparelho contra o peito. Vivian deu um passo na direção dela. A mulher tentou sorrir pra ruiva, mas acabou cobrindo a boca com a mão.
 
@@ -454,15 +440,15 @@ O careca olhou pra Vivian. A ruiva ficou no quarto com ele. Seel pediu que Hardm
 
 O engenheiro colocou o estojo do Astrolábio sobre a mesa, mas não o abriu.
 
-— O que gostaria de verificar?
+Seel abriu a relação dos próprios registros.
 
-— Não possuo registros anteriores a determinado conjunto de operações — respondeu Seel. — Sempre considerei que os arquivos que recebi eram suficientes para executar minhas funções.
+— Não possuo arquivos anteriores a determinado conjunto de operações. Sempre considerei que os que recebi eram suficientes para executar minhas funções.
 
-— E agora?
+Hardman puxou uma cadeira para perto dele.
 
-O androide olhou pras próprias mãos.
+— Quer que tentemos descobrir se houve outros?
 
-— Gostaria de saber se havia outros.
+— Sim. Se houver uma maneira de verificar isso, gostaria de conhecê-la.
 
 Hardman disse que poderia examinar a estrutura disponível, mas não sabia se teria condições de distinguir arquivos apagados de informações que nunca haviam sido registradas. Pediu que o sujeito aguardasse até encontrarmos um lugar apropriado e que não permitisse que ninguém mexesse nele sem sua autorização.
 
@@ -472,9 +458,11 @@ O’reilly apareceu com o comunicador. Vinyl havia enviado uma resposta ao Kord,
 
 — E sugeriu que a gente solicite uma audiência no palácio — explicou O’reilly. — Tem um setor que recebe representantes de embarcações comerciais.
 
-— E o Lorde recebe piratas?
+— Duvido que o Lorde esteja esperando a gente com os braços abertos, irmão.
 
-— Podemos tentar falar com alguém que tenha acesso aos registros, irmão. Não vamos entrar lá dizendo que queremos comprar uma arma.
+O’reilly abriu o formulário.
+
+— Se nos receberem como transportadores, já tá bom. Não vamos entrar lá dizendo que queremos comprar uma arma.
 
 Hardman perguntou se havia alguma condição pra solicitar a audiência. O barbudo mostrou o formulário. Exigia a identificação da embarcação, a finalidade da visita e a declaração de que não levaríamos armamentos.
 
