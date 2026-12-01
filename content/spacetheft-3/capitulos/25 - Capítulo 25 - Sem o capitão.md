@@ -1,1 +1,333 @@
+Hardman segurou os óculos quando a Costurada mudou de direção. Uma das hastes havia escapado de sua orelha, e a armação escorregava por seu rosto.
 
+— Lessa, precisamos voltar! — gritou Kord.
+
+O rapaz tentava se levantar. Barek ainda o segurava junto à escotilha.
+
+— Espera, porra! — respondeu a piloto.
+
+Barek ajudou Kord a se afastar da porta e pediu a Zekko que verificasse o indicador de vedação. Havia gente acomodada em quase toda a extensão do compartimento de carga. Dalia se arrastou entre os trabalhadores para alcançar um dos armários de emergência.
+
+Hardman tentou mover a perna. Precisou interromper o movimento antes de conseguir dobrar o joelho. A dor se estendia até a região atingida pela placa, e a calça havia rasgado junto à coxa.
+
+— Kord, pode me ajudar?
+
+O rapaz veio até ele. Ainda trazia a bolsa do engenheiro presa ao corpo pela alça improvisada.
+
+— Lias, eles ficaram lá.
+
+— Eu vi.
+
+Kord olhou na direção da cabine.
+
+— Não dá pra gente voltar?
+
+Hardman pediu que o ajudasse a se acomodar junto à parede. Dalia trouxe duas placas de imobilização e uma faixa. O engenheiro indicou onde deveriam colocá-las, e Kord sustentou sua perna até que a mulher terminasse de ajustar as fixações.
+
+Lessa chamou Barek. O piloto precisou passar por cima de um dos trabalhadores para chegar à cabine. Os instrumentos ainda registravam a posição da Fera, embora a nave estivesse perdendo altitude depressa.
+
+— Tem alguma coisa saindo lá da popa — disse Barek.
+
+Kord deixou Hardman apoiado na parede e foi até a cabine. Voltou pouco depois para abrir a imagem externa no painel dos passageiros. Hardman conseguiu distinguir a Fera por trás de uma extensa camada de destroços.
+
+Reconheceu uma das torres que Zekko vinha tentando recuperar. Havia uma parte do mastro presa à estrutura da proa, com a vela estendida e rasgada em vários pontos. À medida que a nave penetrava na atmosfera de Noxara, o tecido começou a se desprender.
+
+Lessa afastou a Costurada de um fragmento que passara perto do visor. Hardman agarrou a alça mais próxima. Kord ajudou um trabalhador a recolocar a correia que havia se soltado de seu assento.
+
+Uma grande seção do convés se abriu. Por um instante, Hardman acreditou ter visto uma subnave tentando sair daquela região.
+
+Uma criatura de asas escuras caiu entre as placas de metal. Já estava abaixo das nuvens mais altas quando conseguiu abrir as asas.
+
+— Obscuro! — exclamou Nera.
+
+A mulher aproximou-se do painel com o braço ferido junto ao corpo. A criatura se afastou dos destroços, recolheu as asas e perdeu altura até desaparecer por trás de uma parte do casco. Surgiu novamente mais abaixo. Dessa vez conseguiu mantê-las abertas e virou em direção às montanhas de sucata.
+
+Nera acompanhou a figura até que a imagem da Costurada deixasse de mostrá-la.
+
+— Saiu, Zekko! Viu?
+
+O homem assentiu. Ajudou-a a se acomodar antes de voltar à cabine.
+
+Hardman procurou a projeção da superfície. A Fera havia descido entre as nuvens, e Lessa não conseguia obter uma imagem completa do terreno onde ela cairia. Barek indicou uma região de depósitos afastados das áreas habitadas.
+
+— Não dá pra saber se vai chegar até lá — disse ele.
+
+Kord tentou chamar Jasmey. Não houve resposta. Procurou O’reilly e Seel pelos canais que ainda conseguia utilizar. Hardman pediu que tentasse também a frequência dos Dales, mas o rapaz não recebeu nenhuma transmissão que pudesse associar a seus companheiros.
+
+A Costurada atravessou as nuvens. Havia uma extensão de terreno escuro diante deles, interrompida pelas luzes de algumas instalações. Mais longe, um dos fragmentos da Fera atingiu uma elevação e lançou material sobre os depósitos próximos.
+
+Hardman procurou a estrutura principal da nave entre os fragmentos. Viu o mastro desaparecer atrás de uma montanha de metal e, pouco depois, uma enorme quantidade de poeira se ergueu acima do lugar. Lessa reduziu a velocidade da Costurada e pediu que Barek informasse aos trabalhadores de Noxara onde havia visto os destroços.
+
+O engenheiro fechou os olhos. Lembrou-se da pequena oficina que havia preparado depois da morte de Tzough. Ainda pretendia substituir a fechadura do armário inferior, onde guardava o Astrolábio.
+
+— Hardman?
+
+Kord estava sentado ao seu lado.
+
+— A bolsa — disse o engenheiro.
+
+O rapaz tirou-a do corpo e abriu o fecho. Hardman verificou o estojo do Astrolábio, o painel e a unidade de armazenamento. Kord manteve a bolsa sobre os joelhos.
+
+— Tá tudo aqui.
+
+Hardman colocou a mão sobre a dele.
+
+— Obrigado, Kord.
+
+O rapaz voltou a olhar para a imagem externa.
+
+— Vamos achar aquele filho da puta, Lias.
+
+Hardman assentiu. Ainda não sabia de que maneira.
+
+A Costurada pousou numa das plataformas das oficinas externas. Tala havia encaminhado a posição de dois veículos que os moradores enviaram para receber os sobreviventes. Um deles aguardava perto da entrada da plataforma, e Uriah vinha no outro, acompanhado de trabalhadores.
+
+Kord retirou a bolsa do alcance dos pés das pessoas que se levantavam. Pediu a Zekko que o ajudasse a colocar Hardman sobre um dos suportes de carga que Dalia adaptara para transportar feridos. O engenheiro quis descer por conta própria, mas não conseguiu apoiar o peso na perna.
+
+— Para de inventar moda — disse Kord. — Já te tirei debaixo de uma porra de nave. Não vou ter que te catar no chão de novo.
+
+Hardman aceitou a ajuda.
+
+Uriah aproximou-se assim que os viu.
+
+— Cadê o Badrock?
+
+Kord explicou que Jasmey e Seel haviam ficado para trás. Barek acrescentou que O’reilly tentava alcançar outra plataforma antes de perderem contato. O homem pediu que indicassem as regiões em que a Fera havia se partido.
+
+— Tem pessoal lá fora procurando — disse Uriah. — Vou mandar os caras verificarem se alguém conseguiu pousar mais longe.
+
+Tala aguardava no veículo. Havia espaço para transportar Hardman e outros dois feridos deitados, mas seria necessário fazer mais viagens. O engenheiro pediu que levassem primeiro quem estivesse em piores condições.
+
+— O resto vai com o Uriah, querido. Entra logo — respondeu ela.
+
+Kord acompanhou o engenheiro até o veículo. Antes de partir, entregou a Lessa as identificações que havia conseguido separar durante a descida. A piloto ficou com Barek junto à Costurada, tentando estabelecer contato com os transportes que O’reilly havia chamado. Nera, Dalia e Zekko acompanharam os trabalhadores no segundo veículo.
+
+Ao chegarem à comunidade, encontraram Senaia distribuindo água perto dos depósitos. A mulher havia organizado um espaço para os recém-chegados, utilizando recipientes que Buni ajudara a recuperar. Rell e outro trabalhador carregavam um banco desmontado para liberar lugar junto à instalação médica. O morador encarregado de vigiar Rell pediu que levassem também os suportes que haviam separado na oficina.
+
+Hardman viu Madame perto da passagem. Ela trazia Lumo no colo e conversava com uma das mulheres responsáveis pelas provisões. Buni veio atrás dela, segurando Tavi.
+
+— Cadê o Jasmey? — perguntou o grandalhão.
+
+Kord parou junto ao suporte em que Hardman estava acomodado.
+
+— Não conseguiu entrar na Costurada.
+
+Buni olhou na direção da passagem.
+
+— Mas o O’reilly tá com ele?
+
+— A gente não sabe onde o barbudo tá, Buni.
+
+Madame aproximou-se do companheiro e tomou Tavi de seus braços. O grandalhão permaneceu olhando para Kord até Vivian aparecer acompanhada de Silver.
+
+A ruiva foi diretamente até Hardman. Examinou o ferimento, pediu a Kord que a ajudasse a remover a faixa e chamou uma das pessoas que vinham trabalhando com ela. Silver trouxe uma embalagem de material médico quando Vivian apontou para a bancada.
+
+— Onde tá o Seel? — perguntou Galáxia, que acabara de chegar.
+
+Hardman ergueu a cabeça.
+
+— Ele ficou com Jasmey.
+
+Galáxia olhou para a passagem.
+
+— Os dois ficaram na Fera?
+
+— Na última vez em que os vimos, sim.
+
+Ela se aproximou de Kord e perguntou onde havia ocorrido a separação. O rapaz mostrou-lhe a região da doca na projeção que ainda conservava. A mulher pediu que lhe encaminhasse uma cópia.
+
+— Vou levar pro Nox. Se tiver alguém procurando nave por lá, ele pode ajudar a falar com o pessoal.
+
+Vivian limpou o ferimento de Hardman enquanto Silver segurava os materiais fechados. A ruiva fez sinal de que precisava examinar a perna com um dos aparelhos da instalação. O engenheiro concordou. Quando Kord tentou levar a bolsa junto para o outro lado da bancada, Vivian apontou para um armário próximo.
+
+— Eu guardo comigo — disse Kord.
+
+Ela assentiu.
+
+Vivian examinou a imagem da perna com a pessoa que a ajudava. Depois de cuidar do ferimento, colocou novas faixas e ajustou a imobilização. Kord traduziu o aviso da ruiva: Hardman deveria evitar apoiar o peso até que ela pudesse examiná-lo novamente.
+
+Já estavam acomodando outros trabalhadores quando Kord recebeu um aviso de Barek. O piloto havia conseguido estabelecer contato com um dos transportes que O’reilly mandara chamar. O homem não havia conseguido chegar à Fera, mas recebera uma comunicação dos Dales depois da queda. Tinha sido instruído a permanecer afastado enquanto eles recolhiam os próprios homens.
+
+Kord foi procurar Nox e voltou com um comunicador preparado para utilizar o mesmo canal de abordagem que o transporte havia informado. Nox se encarregaria de encaminhar a chamada pelo relé. Pediu a Hardman que ouvisse a transmissão.
+
+— Aqui é a equipe da Costurada — disse Kord. — Estamos procurando dois homens que ficaram na Fera. Jasmey Badrock e Seel.
+
+Repetiu a solicitação. Durante algum tempo, só receberam a identificação do posto que atendia às embarcações.
+
+— Badrock e o androide estão sob custódia da Lebargan — respondeu uma voz. — Não se aproxime.
+
+Kord tentou perguntar a respeito de O’reilly. O canal foi encerrado.
+
+Hardman olhou para a projeção da comunicação. Pediu que o rapaz guardasse o registro. Galáxia, que havia aguardado junto à entrada, aproximou-se dos dois.
+
+— Então o Seel tá vivo?
+
+— Pelo menos estava quando o recolheram — respondeu o engenheiro.
+
+Ela passou a mão sobre a própria boca e sentou-se perto da bancada.
+
+Buni quis saber se poderiam ir buscar os dois. Madame pediu que deixasse Hardman descansar, mas o grandalhão continuou perto do engenheiro.
+
+— O Jasmey vai sair de lá, né?
+
+— Precisamos descobrir o que pretendem fazer com ele, Buni.
+
+O grandalhão assentiu sem se afastar.
+
+Passaram o restante da volta acompanhando as informações das equipes que procuravam sobreviventes. Uriah enviou trabalhadores aos lugares em que haviam encontrado destroços, e Senaia ajudou a receber os que chegavam. Rell participou da preparação dos suportes de transporte sob a supervisão dos moradores. Nox tentou organizar as identificações das embarcações que haviam deixado a região antes da queda.
+
+Não encontraram o nome de O’reilly entre os sobreviventes que conseguiram localizar.
+
+Na volta seguinte, Hardman pediu que Kord o levasse à oficina de Nox. O rapaz havia conseguido uma cadeira com rodas pequenas, recuperada de um dos alojamentos. O engenheiro utilizou-a para se deslocar sem apoiar a perna.
+
+Nox mostrou-lhe as informações que haviam chegado durante o período de descanso. Algumas partes da Fera estavam espalhadas por uma região extensa de Noxara. Havia trabalhadores mortos entre os destroços, e as equipes ainda não conseguiam alcançar certas seções.
+
+— O pessoal do transporte da doca de baixo não respondeu? — perguntou Hardman.
+
+— Até agora, nada.
+
+Nox abriu outra relação de mensagens. Tinha recebido uma solicitação de entrada de um piloto que procurava os sobreviventes da Fera.
+
+— A Tala tá falando com ele. Disse que conhece vocês.
+
+Hardman inclinou-se para examinar a identificação.
+
+Não reconheceu o código da embarcação.
+
+— Quem é?
+
+— Ele disse que se chama Kurt.
+
+O engenheiro ergueu os olhos.
+
+Tala entrou na oficina algum tempo depois, acompanhada de um homem que havia deixado a jaqueta aberta. Kurt olhou primeiro para Kord, que estava perto da bancada, e depois encontrou Hardman sentado junto ao painel.
+
+— Lias?
+
+O engenheiro apoiou a mão sobre a roda da cadeira.
+
+— Kurt.
+
+O rapaz aproximou-se depressa e parou ao perceber as faixas na perna.
+
+— Que merda aconteceu contigo?
+
+— Uma estrutura caiu sobre mim.
+
+Kurt agachou-se ao lado da cadeira. Estendeu a mão, mas a recolheu antes de tocar no ferimento.
+
+— Tô procurando vocês faz um tempão. Um cara de um transporte me falou que tinha visto a Fera perto de Vésper. Quando cheguei no posto, a Tala me contou que a nave tinha caído.
+
+Hardman observou o rapaz. Não carregava uma arma à vista.
+
+— Veio sozinho?
+
+— Vim. Peguei uma nave emprestada pra fazer a viagem.
+
+Kurt olhou para Kord.
+
+— Cadê o Badrock?
+
+O careca contou-lhe o que sabiam. Mostrou a confirmação de custódia e explicou que ainda procuravam O’reilly. Kurt ficou diante do painel, ouvindo o registro outra vez.
+
+— Posso mandar isso pra uma pessoa?
+
+— Pra quem? — perguntou Kord.
+
+Kurt olhou para Hardman.
+
+— Alguém que talvez consiga ajudar.
+
+Hardman compreendeu a quem ele se referia.
+
+— Você ainda viaja com ela?
+
+— Lias, eu sei o que tu tá pensando.
+
+— Eu perguntei se ainda viaja com ela.
+
+Kurt hesitou.
+
+— Sim.
+
+O engenheiro baixou os olhos para o painel.
+
+— Ela sabe que você veio?
+
+— Sabe que eu saí pra procurar vocês.
+
+Kord deixou os dois perto da bancada e foi conversar com Tala a respeito das equipes de busca. Hardman pediu a Nox que encaminhasse a Kurt apenas o registro da custódia, sem as informações sobre Silver ou os arquivos de Silens.
+
+— Pode mandar — disse ele.
+
+Kurt guardou o comunicador.
+
+— Vou falar com ela.
+
+Hardman assentiu.
+
+Quando Nox saiu para verificar uma das bancadas, Kurt puxou um banco e sentou-se ao lado do engenheiro. Perguntou se podia ajudá-lo com alguma coisa. Hardman mostrou o painel que estava apoiado sobre as pernas.
+
+— Preciso conferir estes registros de chegada.
+
+Kurt aproximou o banco. Leu os nomes junto com ele, procurando aqueles que conhecia. Não encontraram O’reilly.
+
+O rapaz demorou a falar outra vez.
+
+— Quando eu entrei naquela oficina da Fera, achei que tu ia me mandar embora.
+
+Hardman manteve os olhos no painel.
+
+— Você estava armado, Kurt.
+
+— Eu sei. Fiz uma merda.
+
+— Fez.
+
+Kurt baixou a cabeça.
+
+— Eu queria falar contigo. A Luna disse que precisava entrar na nave. Achei que, se fosse junto, conseguia pelo menos impedir que ela fizesse a mesma coisa de novo.
+
+— E por que não me procurou antes?
+
+Kurt olhou para a relação de sobreviventes que permanecia aberta.
+
+— Porque achei que tu não ia querer me ver.
+
+Hardman fechou a relação de mensagens.
+
+— Eu não sabia se podia confiar em você.
+
+Kurt assentiu. Ficou sentado, sem tentar responder imediatamente. Quando tornou a olhar para o engenheiro, perguntou:
+
+— E agora?
+
+Hardman reparou que o rapaz tinha uma pequena marca junto à sobrancelha. Reconheceu o lugar do corte que vira na Fera.
+
+— Agora preciso encontrar meus amigos.
+
+Kurt levantou-se.
+
+— Então deixa eu ajudar.
+
+O engenheiro indicou a identificação do último contato da Costurada no painel.
+
+— Tente descobrir se há alguma informação sobre a posição atual da Lebargan. Não se aproxime dela.
+
+— Tá bom.
+
+Kurt foi até a saída da oficina. Parou antes de atravessá-la.
+
+— Lias.
+
+— Sim?
+
+— Fiquei contente de te encontrar.
+
+Hardman ajeitou os óculos.
+
+— Eu também, Kurt.
+
+O rapaz sorriu e saiu.
+
+Hardman voltou à relação de sobreviventes. Registrou Jasmey e Seel entre os recolhidos pelos Dales. Quando chegou ao nome de O’reilly, deixou-o na lista de pessoas que ainda procuravam.
