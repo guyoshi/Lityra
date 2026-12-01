@@ -252,7 +252,7 @@ A porta da minha cela se fechou. Sentei no banco. Tinha um espaço pra dormir, u
 
 Durante a primeira volta, trouxeram comida duas vezes. Dormi um pouco e acordei com o barulho de gente passando pelo corredor. Pedi água pra um rapaz que veio recolher o recipiente vazio.
 
-Era Teren.
+Era Finch.
 
 O garoto olhou pra mim e deixou outro recipiente junto à abertura.
 
@@ -264,7 +264,7 @@ Ele olhou pros guardas antes de se afastar.
 
 — Valeu pela mensagem que tu me mandou — falei.
 
-Teren parou por um instante. Depois continuou andando.
+Finch parou por um instante. Depois continuou andando.
 
 Vek veio na volta seguinte. Trazia um painel com algumas perguntas que a capitã queria que respondesse. Deixou o aparelho sobre o banco e ficou junto à porta.
 
@@ -342,7 +342,7 @@ Fiquei quieto.
 
 — Tu disse que a gente tinha um código. Lembra dessa merda?
 
-Lembrava. Tinha dito aquilo ao sujeito pouco depois de Saezi morrer. Tinha acreditado que salvar o Jelles era o que precisava fazer.
+Lembrava. Tinha dito aquilo ao sujeito pouco depois de Zia morrer. Tinha acreditado que salvar o Jelles era o que precisava fazer.
 
 — Fiz merda, Vek.
 
