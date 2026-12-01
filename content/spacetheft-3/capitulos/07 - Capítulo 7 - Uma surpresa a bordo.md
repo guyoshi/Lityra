@@ -46,9 +46,9 @@ Pedi que me entregasse a jaqueta. Encontrei a chave no bolso interno e fechei o 
 
 Hardman puxou a cadeira pra perto.
 
-— O Skip está bem?
+— E o Skip? — perguntei.
 
-— Fisicamente, sim. Seel está com ele.
+— Fisicamente, está bem. Seel está com ele.
 
 Tinha pensado no Flint durante a fuga. O sujeito tinha me agarrado pelo braço pouco antes de receber a pancada do Major. Lembrei da arma que Crux conseguira tomar. Se tivéssemos ido embora quando O’reilly pediu...
 
@@ -442,9 +442,7 @@ A mulher começou a rir. O piloto do transporte encostou-se ao casco da própria
 
 — Não vai, meu amor. Vem cá.
 
-A mulher colocou um dos bebês nos braços do grandalhão. Buni ficou tão quieto que precisei me aproximar pra saber se o sujeito ainda tava respirando. O pequeno começou a puxar a gola da camisa de Buni. O grandalhão olhou pra Madame.
-
-O pequeno puxou a gola da camisa de Buni com tanta força que o grandalhão ergueu a mão, sem saber se devia afastar aqueles dedinhos.
+A mulher colocou um dos bebês nos braços do grandalhão. Buni ficou tão quieto que precisei me aproximar pra saber se o sujeito ainda tava respirando. O pequeno começou a puxar a gola da camisa de Buni. O grandalhão ergueu a mão, sem saber se devia afastar aqueles dedinhos, e olhou pra Madame.
 
 — Segura o Ziggy por baixo das perninhas, amor. Isso. O outro é o Lumo.
 
@@ -522,7 +520,7 @@ Lembrei dos três sujeitos que haviam saído correndo quando anunciei meu nome. 
 
 — A dona da Alvorada de Cobre me arranjou uma entrega nessa rota. Deixei meu contato no posto. Quando o homem me avisou que a Fera tinha chegado, pedi que perguntasse pelo Buni.
 
-Madame ergueu o copo na direção do barbudo.
+Madame sorriu pro barbudo.
 
 — Foi a tua resposta que me fez vir até aqui, querido.
 
