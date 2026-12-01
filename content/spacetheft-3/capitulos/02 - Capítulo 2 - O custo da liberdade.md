@@ -92,17 +92,29 @@ O cargueiro permaneceu no porto por mais uma volta. Genrir encontrou a ruiva na 
 
 — Excelente, careca. Excelente.
 
-Alekta veio buscar a assinatura do O’reilly. Genrir fez questão de puxar uma cadeira pra ela. A mulher sentou-se, olhou pro meu chapéu e perguntou se eu tinha conseguido dormir depois que ela saiu do meu quarto.
+Alekta veio buscar a assinatura do O’reilly. Genrir fez questão de puxar uma cadeira pra ela, mas a mulher preferiu ficar de pé. Conferiu os valores no painel, pediu ao barbudo que lhe mandasse a confirmação do pagamento e deu um beijo na bochecha do caolho antes de voltar pro cargueiro.
 
-O sorriso do Genrir desapareceu.
+Genrir esperou que ela saísse.
 
-— Você também, Badrock?
+— Cês viram isso? — disse ele, sorrindo com aquela porra de buraco no meio dos dentes. — A mulher tinha que voltar pro cargueiro ontem. Acabou ficando comigo até de manhã.
 
-— Porra, Genrir. Não vai querer competir até nisso, né?
+— É mesmo? — perguntou Kord.
 
-— Se for pra começar com essa merda, eu como no cargueiro — disse Alekta.
+— Porra, careca. Nem toda mulher consegue resistir a um sujeito como eu.
 
-O’reilly empurrou o painel na direção dela. O caolho passou o resto da refeição emburrado.
+— Pensei que ela gostasse do Badrock. Vi a desgraçada saindo do quarto dele ontem de manhã.
+
+Genrir parou de sorrir e virou a cabeça na minha direção.
+
+— Tá de sacanagem comigo, Badrock.
+
+Tomei um gole da minha bebida.
+
+— Ela também tinha que voltar pro cargueiro.
+
+— VAI TOMAR NO CU!
+
+Kord começou a gargalhar. O caolho levantou-se, pegou a comida e foi terminar a refeição do outro lado do refeitório.
 
 O barbudo fechou os registros. Aproveitei que ele tava ali pra perguntar se havia recebido alguma notícia de Doldon. A última mensagem que o O’reilly enviara a respeito da Madame ainda aguardava uma resposta útil. Tínhamos recebido a confirmação de que o pedido fora encaminhado, mas ninguém sabia onde a mulher estava.
 
