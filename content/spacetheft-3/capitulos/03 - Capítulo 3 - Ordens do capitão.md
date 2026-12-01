@@ -550,7 +550,7 @@ Ficamos com Vivian até que a mulher da instalação médica confirmou que ela p
 
 Olhei pela janela da passagem. A Andrômeda já tava longe pra caralho. Podia passar o resto das nossas reservas procurando a Luna e ainda acabar voltando com as mãos vazias.
 
-— Vamos pegar a carga.
+— Vamos pegar a carga. Preciso dessa porra de nave funcionando quando o Seel encontrar a Lebargan.
 
 O barbudo assentiu. Antes que ele saísse, acrescentei:
 
