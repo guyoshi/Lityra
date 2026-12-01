@@ -42,7 +42,7 @@ Uma mulher trouxe seis copos e um recipiente para Seel. O androide devolveu o qu
 
 Ela colocou a garrafa na mesa. Genrir foi o primeiro a encher os copos. O rum era necroriano, embora tivesse um cheiro mais doce do que o que costumávamos comprar em Geores.
 
-A música mudou. Kord acompanhava com os dedos sobre a madeira, e Vivian começou a repetir o ritmo dele. Mais adiante, dois sujeitos discutiam diante de uma pequena mesa que tinha uma projeção própria. Um deles apontava pra imagem de uma criatura enorme, com uma fileira de dentes que saía da parte inferior da boca.
+A música mudou. Kord acompanhava com os dedos sobre a madeira, e Vivian começou a repetir o ritmo dele. Na mesa atrás da nossa, um sujeito pediu que a mulher da bebida esperasse enquanto o tradutor preso à gola terminava de repetir o pedido. O aparelho falou tão alto que o careca perdeu a entrada da música. Mais adiante, dois sujeitos discutiam diante de uma pequena mesa que tinha uma projeção própria. Um deles apontava pra imagem de uma criatura enorme, com uma fileira de dentes que saía da parte inferior da boca.
 
 — Porra, Hardman! Olha aquilo.
 
@@ -100,7 +100,7 @@ Ficamos conversando com os dois até que o homem que havia nos recebido apareceu
 
 Deixamos o restante da bebida na mesa com Vivian e Genrir. Seel veio conosco.
 
-A casa ficava entre dois salões. Tinha uma vitrine enorme, cheia de pequenas imagens que mudavam conforme nos aproximávamos. Uma mostrava um sujeito pilotando uma nave por uma região de destroços. Outra exibia uma mulher abraçada a alguém perto de uma praia. Havia ainda a imagem de um garoto que recebia um presente.
+A casa ficava entre dois salões. Um teleprojetor junto à entrada anunciava experiências de viagem, e tinha uma vitrine enorme, cheia de pequenas imagens que mudavam conforme nos aproximávamos. Uma mostrava um sujeito pilotando uma nave por uma região de destroços. Outra exibia uma mulher abraçada a alguém perto de uma praia. Havia ainda a imagem de um garoto que recebia um presente.
 
 O’reilly ficou diante da vitrine.
 
