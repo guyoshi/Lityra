@@ -50,7 +50,19 @@ Vek apareceu junto à entrada quando os dois devolviam as armas. Trazia uma peç
 
 — Já vou.
 
-O rapaz pegou o próprio uniforme. Vek acompanhou-o com os olhos até que desaparecesse na rampa.
+Um dos aprendizes chamou Dock e mostrou-lhe uma publicação da Unidale. Alguém havia colocado a gravação do rapaz desarmando o adversário ao lado de uma antiga demonstração de Jasmey. Dock olhou para o próprio pulso, depois para Vek.
+
+— Dá pra pedir que tirem isso daí?
+
+— Fala com quem publicou.
+
+— É o Briggs. Ele vai dizer que é pra gente estudar o movimento.
+
+Amanda pegou o uniforme de Dock no banco e entregou-o ao rapaz.
+
+— Então mostra pra ele a parte em que eu te acerto no peito.
+
+Dock riu e vestiu a peça. Vek acompanhou-o com os olhos até que desaparecesse na rampa.
 
 — Tá ficando bom, hein? — comentou Amanda.
 
@@ -210,7 +222,13 @@ Vlad vinha atrás dos trabalhadores. Vek pediu que acompanhasse a mulher até o 
 
 — Depois que guardar as ferramentas. Se perguntarem, fui eu que mandei.
 
-Vlad fez sinal para que Elara continuasse andando. Sifra acompanhou os dois com os olhos.
+Vlad fez sinal para que Elara continuasse andando.
+
+— Você não vai me levar até o alojamento com essa coisa toda, né? — perguntou ela, mostrando a plataforma.
+
+— Não quero essa merda no meio do corredor.
+
+O homem segurou uma das caixas que ameaçava escorregar da plataforma. Elara indicou o compartimento onde poderia encaixá-la, e Vlad ajudou a acomodar a caixa antes de seguirem. Sifra acompanhou os dois com os olhos.
 
 — O pessoal do alojamento tá perguntando por você — disse Sifra. — Faz tempo que não passa lá.
 
