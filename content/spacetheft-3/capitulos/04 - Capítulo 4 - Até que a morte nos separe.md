@@ -328,7 +328,11 @@ Ruby abriu um sorriso.
 
 — Gosto de você, Badrock.
 
-O’reilly pediu que não começássemos a comparar as embarcações. Quando Kord e Genrir retornaram, trouxeram os trajes, as ferramentas e dois suportes de carga. O careca pediu que Vivian ficasse com a manta e começou a vestir o traje. A ruiva permaneceu na região pressurizada com O’reilly. Seel verificou os fechos de todos antes de entrar conosco na pequena câmara de transferência. O capitão ficou junto aos controles do lado de fora.
+O’reilly pediu que não começássemos a comparar as embarcações. Quando Kord e Genrir retornaram, trouxeram os trajes, as ferramentas e dois suportes de carga. O careca me entregou o Temparalizador que Hardman havia mandado incluir no material de emergência.
+
+— O baixinho disse que é pra guardar essa merda caso aconteça alguma coisa. Não é pra ficar brincando com o tempo.
+
+Prendi o aparelho na alça do traje. O careca pediu que Vivian ficasse com a manta e começou a vestir o traje. A ruiva permaneceu na região pressurizada com O’reilly. Seel verificou os fechos de todos antes de entrar conosco na pequena câmara de transferência. O capitão ficou junto aos controles do lado de fora.
 
 Do outro lado, havia uma porrada de coisas flutuando. A gravidade artificial daquela seção tava inoperante. Prendemos os cabos de segurança aos pontos de fixação junto à entrada e começamos a retirar os volumes que obstruíam o trilho. Kord localizou a primeira identificação correspondente ao manifesto. Genrir encontrou outras duas perto da parede oposta.
 
@@ -344,7 +348,13 @@ Tive de recolher a perna antes que uma das caixas passasse por ela. O cabo de se
 
 — KORD!
 
-Seel abandonou o motor e alcançou o volume. Conseguiu afastá-lo do careca antes que outra caixa atingisse a estrutura.
+Seel abandonou o motor e alcançou o volume. Outra caixa vinha na direção dos dois. Consegui chegar perto o suficiente pra puxar o Temparalizador e ativá-lo. A caixa do outro lado do campo pareceu quase parar.
+
+— SEEL, TIRA ELE DAÍ!
+
+O androide afastou o recipiente que prendia Kord. Tive de me aproximar dos dois pra incluí-los inteiros no campo, tomando cuidado pra não alcançar a outra caixa. Kord agarrou a alça do traje do Seel. O aparelho começou a piscar. Arrastamo-nos até a estrutura junto à parede, e o campo se apagou. A caixa passou pelo lugar onde o careca estava.
+
+O Temparalizador não voltou a acender quando apertei o controle. Guardei a porcaria e segurei o cabo.
 
 A voz de O’reilly saiu do comunicador.
 
