@@ -138,6 +138,8 @@ Devolvi a mercadoria ao vendedor.
 
 O endereço ficava numa galeria onde havia dezenas de bancas de peças usadas. A maior parte dos vendedores era humana. Tinha também um feniciniano negociando discos de isolamento com um homem de braços tão compridos que alcançava a prateleira de cima sem sair da cadeira.
 
+O feniciniano ficou puto com a oferta do sujeito e começou a falar num idioma que eu não conhecia. O comprador pegou um tradutor de bolso e esperou que ele repetisse. Deu saudade do meu bracelete. Pelo menos não precisava segurar um aparelho na mão toda vez que um desgraçado decidia me xingar numa língua diferente.
+
 Hardman parou diante de uma mulher de cabelos amarelos, bem curtos. Usava um avental com bolsos na altura dos joelhos e tinha um dos dedos da mão direita coberto por uma proteção metálica. Estava tentando convencer um cliente de que a peça que ele trazia não era um emissor de campo.
 
 — É a porra do suporte do emissor — disse ela. — O emissor foi arrancado daqui. Tá vendo os buracos?
