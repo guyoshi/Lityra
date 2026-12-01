@@ -338,7 +338,7 @@ Hardman apoiou as mãos na bancada.
 
 — Você viu o estado da Fera, Jasmey. Não podemos enfrentar a Lebargan assim.
 
-— Não quero destruir a Lebargan, cara. Quero tirar a Nastácia de lá.
+— Não quero destruir a Lebargan, cara. Quero tirar a Amanda de lá. E vou aproveitar pra tirar a Nastácia do comando daquela porra.
 
 Kord se encostou na bancada.
 
@@ -362,7 +362,55 @@ Não tinha percebido que o barbudo havia chegado. Ele trazia a relação provis�
 
 Pensei nos homens que haviam deixado a Fera enquanto procurávamos a Arca. Se tivesse ficado na nave, talvez conseguisse impedir que levassem as coisas. Talvez tivesse acabado amarrado junto ao Hardman e ao Buni. Não queria passar o resto da vida contando quantos sujeitos ainda estavam a bordo toda vez que precisava sair.
 
-— Chama o pessoal, irmão.
+— Chama o pessoal, irmão. Mas antes quero conversar com vocês.
+
+Pedi que o barbudo chamasse Buni, Vivian e Genrir pra oficina. Quando o caolho chegou, fechou a porta atrás de si, e Buni colocou a comida que trazia sobre um canto da bancada. Tirei a peça que carregava no bolso interno da jaqueta.
+
+— Ô, Genrir. Lembra dessa merda?
+
+O caolho se inclinou sobre a bancada. O sorriso desapareceu da cara dele.
+
+— Puta que pariu, Badrock. Onde arranjou isso?
+
+— Foi o Sr. Peron. Tava escondida naquele orbe que ele me deu antes de morrer. A Amanda tava comigo quando descobri como abrir o negócio.
+
+Kord pegou a peça. Virou-a duas vezes antes de passá-la ao O’reilly.
+
+— E o que isso abre, porra?
+
+— É outra chave da Lebargan. A que a Nastácia usa não é a única.
+
+O barbudo examinou as marcas. Em vez de devolver a peça, estendeu-a na direção do Hardman. O engenheiro apontou as duas letras gravadas no metal.
+
+— Jasmey me mostrou a chave antes de chegarmos à Fera. Ainda não sabemos exatamente o que ela permite fazer. Precisaríamos examinar o mecanismo correspondente na Lebargan.
+
+Vivian apontou pro Seel e depois pra peça. O Kord percebeu o que a ruiva queria saber.
+
+— Foi atrás do Badrock por causa disso, Seel?
+
+— Sim. A capitã me instruiu a recuperá-la. A captura de Amanda era a segunda instrução.
+
+Buni largou o pão que tinha na mão.
+
+— Por causa dessa coisinha levaram a Amanda, Jasmey?
+
+— Não sei se foi só por isso, grandalhão. Mas a Nastácia queria essa porra antes de mandar buscar a mulher.
+
+Genrir passou a mão pela cabeça.
+
+— Se entrar lá mostrando isso, vão arrancar até a sua jaqueta, cara. Acha que vão deixar você chegar perto do comando?
+
+— Não quero depender só disso, caolho. Quero que os Dales saibam por que voltei.
+
+O’reilly devolveu-me a chave.
+
+— Irmão, acho melhor que o resto do pessoal saiba o que vamos fazer, mas não onde você guarda essa peça. Já teve gente levando coisa demais da Fera.
+
+Concordei. Vivian segurou minha mão antes que guardasse a chave. Apontou pra peça, depois fez o sinal que costumava utilizar quando queria falar da Amanda.
+
+— É, ruiva. A primeira coisa que quero fazer quando encontrar aquela porra de nave é tirar a mulher de lá.
+
+O Hardman assentiu. Guardei a peça na jaqueta, e o O’reilly saiu pra chamar o restante do pessoal.
 
 Reunimo-nos na mesma sala onde O’reilly havia apresentado os artigos da tripulação depois da morte do Tzough. Dessa vez sobraram bancos. Buni sentou-se perto da entrada com um pedaço de pão na mão. Genrir tava do lado dele, tentando ensinar ao grandalhão um jogo com as cartas que ganhara na Arca. Kord tirou o baralho da mão do caolho quando comecei a falar.
 
@@ -466,7 +514,7 @@ Genrir pegou uma das cartas que trouxera da Arca.
 
 O caolho guardou a carta, rindo. Seguimos viagem com Kord examinando o Cronógrafo e Genrir na vigilância da popa.
 
-Eu aproveitei o tempo em que não precisava pilotar pra procurar a chave dentro da jaqueta. A porra da peça continuava lá, tão pequena que ainda me custava acreditar que podia ter alguma coisa a ver com o comando da Lebargan. Não conseguia imaginar o Sr. Peron me entregando aquele negócio se pretendesse que eu destruísse a nave. O velho nunca tinha falado comigo a respeito do que faria se Nastácia acordasse.
+Eu aproveitei o tempo em que não precisava pilotar pra conferir se a chave continuava dentro da jaqueta. A porra da peça continuava lá, tão pequena que ainda me custava acreditar que podia ter alguma coisa a ver com o comando da Lebargan. Não conseguia imaginar o Sr. Peron me entregando aquele negócio se pretendesse que eu destruísse a nave. O velho nunca tinha falado comigo a respeito do que faria se Nastácia acordasse.
 
 Guardei a chave antes que alguém chegasse.
 
