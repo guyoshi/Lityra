@@ -12,11 +12,11 @@ O caolho começou a rir. Nox puxou uma cadeira e indicou o assento ao androide.
 
 Seel sentou-se e estendeu o braço esquerdo. Nox abriu uma das proteções, aproximou uma lâmpada e ficou examinando as conexões. Galáxia permaneceu junto à porta.
 
-— Trocou isto aqui?
+Nox passou o dedo por uma das junções.
 
-— Não possuo o registro da substituição.
+— Quem trocou esta peça, Seel? Fui eu que coloquei a original. Fiz até uma marca do outro lado.
 
-— Fui eu que coloquei a peça original. Tinha uma marca do outro lado.
+— Não possuo o registro dessa substituição.
 
 Nox virou a proteção e mostrou a região interna. Havia um número gravado junto a uma das conexões. O homem passou a unha sobre ele.
 
@@ -32,17 +32,17 @@ Nox fechou a proteção do braço.
 
 Galáxia aproximou-se.
 
-— Ele foi buscar uma encomenda pra mim. Numa das oficinas do outro lado da cidade.
+— Ele foi buscar uma encomenda pra mim. Numa das oficinas do outro lado da cidade. Eu até deixei umas coisas dele separadas no apartamento, porque achei que ia passar a volta inteira lá fora.
 
-Nox olhou pra mulher. Ela voltou a apertar a alça da bolsa.
+Nox olhou pra mulher. Ela apertou a alça da bolsa.
 
-— Não voltou.
+— Foi a última vez que o vi, Nox.
 
 Seel ergueu a cabeça.
 
-— Não possuo registro dessa operação.
+— Galáxia, lamento. Não possuo registros dessa atividade.
 
-— Eu sei, querido.
+Ela assentiu e procurou uma cadeira.
 
 Ela puxou outra cadeira e sentou-se a uma pequena distância dele. Nox pegou um equipamento que tava junto à bancada.
 
@@ -66,17 +66,15 @@ Stellar riu. Tirou uma chave do bolso e pediu que a acompanhasse até a saída. 
 
 Kord tava olhando as projeções que Nox havia aberto. O sujeito tinha dois equipamentos diferentes trabalhando juntos sobre a bancada. Hardman mostrou ao careca a identificação do aparelho que se comunicava com o Seel. Kord tirou o Cronógrafo da jaqueta e tentou localizar aquele sinal entre os outros que apareciam na projeção.
 
-— É esse aqui?
+Kord aproximou a imagem das duas identificações.
 
-Nox aproximou-se do instrumento.
+— Essa aqui é a tua bancada, né? A outra apareceu quando ligaram o aparelho do Seel.
 
-— Não. Esse é o da minha bancada.
+Nox veio olhar o instrumento.
 
-O careca selecionou outro.
+— Acertou, cara.
 
-— Agora é?
-
-Nox assentiu. Kord guardou a referência e desligou a projeção.
+Kord guardou a referência e desligou a projeção.
 
 — Tô ficando bom nessa merda, Badrock.
 
@@ -86,9 +84,11 @@ Deixamos Seel com os dois sujeitos. O androide havia pedido que Galáxia permane
 
 Voltei aos alojamentos com O’reilly. Encontramos Buni tentando convencer Madame a deixá-lo levar uns recipientes que tinha encontrado perto das escadas. A mulher segurava Lumo, que tava com a cabeça apoiada em seu ombro.
 
-— Pra quê, meu amor?
+— Buni, aqueles recipientes tão lá porque alguém usa, meu amor.
 
-— Dá pra plantar neles!
+— Mas dá pra plantar neles! Tem uns furinhos no fundo e tudo.
+
+Madame ajeitou Lumo junto ao ombro.
 
 — Então pergunta de quem são antes de levar.
 
@@ -98,25 +98,25 @@ O’reilly saiu pra conversar com o pessoal que trabalhava junto aos transportes
 
 Madame me perguntou se podia deixar os pequenos comigo durante um tempinho. Queria ajudar a Vivian a lavar umas roupas, e Buni já tinha desaparecido outra vez.
 
-— Comigo?
+— Porra, Madame, não sei nem o que fazer com um deles.
 
-— São dois meninos, querido. Não são duas bombas.
-
-— Eu sei, porra!
+— São dois meninos, querido. Não são duas bombas. Fica perto deles que eu não demoro.
 
 Ela colocou Lumo sentado no colchão. Ziggy veio logo atrás. O pequeno conseguiu se levantar segurando a lateral da cama e começou a bater com a mão no tecido.
 
 — Se quiserem alguma coisa, tem comida naquela bolsa — disse Madame.
 
-— Que coisa?
+Apontei para a bolsa que ela havia deixado junto à cama.
 
-A mulher me mostrou os recipientes, pediu que não oferecesse nada que não estivesse ali e saiu com Vivian.
+— Qualquer merda daqui?
+
+Madame abriu a bolsa e separou os recipientes que eu poderia utilizar. Pediu que não oferecesse nada além daquilo e saiu com Vivian.
 
 Lumo ficou sentado, tentando tirar uma das meias. Ziggy foi até a borda do colchão e olhou pro chão. Peguei-o antes que tentasse descer de cabeça.
 
 — Vai pra onde, cara?
 
-O moleque começou a rir. Coloquei-o no piso, e ele saiu andando até a minha bolsa. Conseguiu abrir uma das abas antes que eu a afastasse.
+O moleque começou a rir. Coloquei-o no piso, e ele foi engatinhando até a minha bolsa. Conseguiu abrir uma das abas antes que eu a afastasse.
 
 — Não, porra. Aí tem as minhas coisas.
 
@@ -132,7 +132,7 @@ Kord apareceu na porta com o instrumento preso às costas.
 
 — Não fiz porra nenhuma!
 
-O careca sentou-se perto do Lumo e começou a tocar. O pequeno parou de chorar aos poucos. Ziggy continuou berrando até que Kord mudou a música. Aí o moleque se levantou e foi tentar pegar as cordas.
+O careca sentou-se perto do Lumo e começou a tocar. O pequeno parou de chorar aos poucos. Ziggy continuou berrando até que Kord mudou a música. Aí o moleque se apoiou no joelho do careca e tentou pegar as cordas.
 
 — Devagar, desgraçadinho.
 
@@ -154,9 +154,13 @@ Madame repetiu. Vivian sorriu.
 
 Buni apareceu pouco depois, carregando dois recipientes enormes. Tinha conseguido autorização da mulher que cuidava das plantas perto da escada. Ela pedira que o ajudasse a mudar alguns dos canos, e o sujeito queria saber se eu podia ir com ele.
 
-— Tá vendo esses dois aqui, Buni? Passei a porra de um turno tomando conta deles. Vai tu sozinho.
+— Buni, se tu arranjar mais dois recipientes, põe um moleque em cada um e leva contigo. Passei a porra de um turno tentando fazer esses dois pararem de berrar.
 
 O grandalhão deixou os recipientes perto da entrada e foi abraçar os filhos.
+
+— Eles gostam quando a gente canta, Jasmey.
+
+Kord começou a rir. O filho da puta sabia muito bem que eu tinha tentado.
 
 Nas voltas seguintes, passei boa parte do tempo entre a oficina de Nox e as coisas que o pessoal de Noxara tava tentando consertar. Hardman ganhou a amizade de um sujeito que fabricava conexões com pedaços de equipamentos velhos. Quando tentei perguntar se podiam arranjar um canhão pra Fera, os dois começaram a discutir a capacidade das unidades de armazenamento que tinham disponíveis. Saí antes que me pedissem pra ajudar.
 
@@ -182,15 +186,13 @@ O sujeito olhou pra mim. Começou a rir.
 
 Encontrei Clutcher perto da saída da oficina. Tava tentando convencer um comerciante a aceitar uma peça que havia recuperado de uma embarcação. A mulher que eu vira com ele segurava a mão esquerda junto ao corpo.
 
-— Preciso da conexão menor — disse Clutcher.
+Clutcher colocou a peça que havia trazido sobre a bancada.
 
-O comerciante abriu uma caixa e mostrou-lhe uma peça.
+— Se tu me arranjar a conexão menor, fica com essa aqui. Ela ainda funciona.
 
-— Essa?
+O comerciante abriu uma caixa. Clutcher examinou uma das peças e virou-a de lado.
 
-Clutcher pegou-a, virou de lado e devolveu.
-
-— Não é essa, porra. Tem que ser a que encaixa aqui.
+— Porra, cara, essa não encaixa. Olha o tamanho do pulso dela.
 
 A mulher afastou o tecido que cobria a mão. Havia uma parte da conexão exposta perto do pulso.
 
@@ -212,9 +214,9 @@ Uma mulher que passava perto de nós levou um susto.
 
 — Fala baixo, desgraçado — disse O’reilly.
 
-— Onde arranjou isso?
+— Porra, irmão, o pessoal que vende bebida lá em Luméria ia cobrar até pelo rótulo dessa garrafa.
 
-— Um dos pilotos tinha duas garrafas. Troquei por umas ferramentas que não vamos usar aqui. A outra ficou com ele.
+— Um dos pilotos tinha duas. Troquei por umas ferramentas que não vamos usar aqui. Tentei trazer a outra, mas ele quis ficar com ela.
 
 — Irmão, tu é um homem maravilhoso.
 
@@ -230,11 +232,11 @@ Hardman aproximou uma segunda imagem. Havia duas sequências de registros que te
 
 — Estes arquivos foram gravados sobre outros.
 
-— Consegue descobrir o que tinha antes?
+Aproximei o rosto da projeção.
 
-Nox negou.
+— E tu consegue recuperar as coisas que o Seel lembrava antes disso, Nox?
 
-— Tem coisa aí que nem sei quanto tempo existiu. Essa parte foi substituída. Não tenho uma cópia.
+— Gostaria, Badrock. Nem sei quanto tempo de registro existia aqui. Essa parte foi substituída, e não tenho uma cópia.
 
 Seel examinou a projeção.
 
@@ -262,15 +264,9 @@ Hardman separou o arquivo. Galáxia abriu o recipiente de comida e estendeu-o pr
 
 Ela se sentou perto dele.
 
-— Tu ainda gosta de andar?
+— Quando a gente saía da oficina, costumava dar uma volta até a hora do meu ensaio — disse Galáxia. — Se quiser sair um pouco daqui, posso te mostrar uns lugares.
 
-Seel virou-se pra mulher.
-
-— Não tenho preferência registrada.
-
-— Então, se quiser, posso te mostrar uns lugares.
-
-O androide pensou um pouco.
+Seel olhou para Nox, depois para a porta.
 
 — Gostaria de conhecer a oficina em que trabalhei.
 
@@ -298,13 +294,15 @@ ESTRELA SILVER.
 
 Abaixo havia uma referência de arquivamento. Quando Nox tentou abri-la, surgiu um aviso de acesso restrito.
 
-— Que porra é isso?
+Nox tentou abrir o arquivo outra vez. O mesmo aviso apareceu.
 
-— O que consegui encontrar. A referência aparece em registros internos do Império. Não tá à venda.
+— Até que enfim, porra! — falei. — Abre essa merda, Nox.
 
-— É uma arma?
+— Tô tentando desde antes de tu chegar, Badrock. Só consegui descobrir que a referência aparece nos registros internos do Império. Não tá à venda.
 
-— Se eu soubesse o que é, não tava tentando abrir esse arquivo.
+— Nem diz se é uma arma?
+
+O sujeito apontou pro aviso.
 
 Hardman apontou pro código que acompanhava a referência.
 
@@ -318,11 +316,11 @@ Silens.
 
 — E tem gente trabalhando lá — respondeu Nox.
 
-— Então é só ir até lá, porra.
+— Se tem gente trabalhando lá, tem nave indo praquela merda.
 
-O sujeito olhou pro Hardman.
+Nox olhou pro Hardman.
 
-— O pessoal da instalação não costuma receber visitante.
+— E tu acha que eles vão abrir a porta porque chegou um pirata? O pessoal da instalação não costuma receber visitante.
 
 Hardman pediu que lhe mostrasse tudo que havia conseguido recuperar sobre os transportes destinados a Silens. Nox abriu mais dois arquivos. Um deles trazia o registro de uma embarcação que havia partido de Luméria com equipamentos de manutenção.
 
@@ -336,15 +334,13 @@ Pedi que guardassem os registros. Queria conversar com O’reilly e descobrir se
 
 Saí com o careca.
 
-— O Nox disse alguma coisa da Amanda? — perguntou ele.
+Kord olhou pra oficina enquanto caminhávamos.
 
-— Não. Mas mexeram nos registros do Seel.
+— Pela tua cara, o Nox deve ter encontrado alguma merda nos registros do Seel.
 
-Kord guardou o instrumento que carregava.
+— Substituíram os arquivos dele, Kord. O desgraçado nem tem como saber o que tinha antes. E não tenho uma porra de coisa da Amanda pra mostrar pro Nox.
 
-— Porra.
-
-— É.
+O careca guardou o instrumento que carregava.
 
 Não tinha nada daquela mulher que pudesse entregar ao Nox. Nem um registro que mostrasse o que haviam feito com ela depois que o Seel a levara. Tinha vontade de voltar à Lebargan e perguntar pra Nastácia até que a filha da puta me respondesse.
 
@@ -410,47 +406,41 @@ Tentei pegar o recipiente escuro. O barbudo afastou-o.
 
 — A gente vai lá, irmão! Vamos pegar a Estrela Silver e voltar pra Lebargan.
 
-Genrir largou o copo.
+Genrir ficou com o copo perto da boca. Quando o pousou na mesa, o Kord já tinha começado a tocar outra música.
 
-— Vai voltar pra lá com quem, Badrock?
+— E quem vai contigo dessa vez, Badrock?
 
-— Com vocês, porra.
+— Todo mundo que quiser ir, porra. Tu sabe disso.
 
-— O Flint e o Crux não vão.
+— O Flint queria ir. O Crux também.
 
-Olhei pro sujeito. Kord diminuiu o volume da música.
+O careca deixou de cantar. Olhei pro Genrir.
 
-— Sei disso, Genrir.
+— Não começa com essa merda, cara.
 
-— Pois parece que esqueceu.
+— O Skip me contou o que aconteceu lá dentro. Até chegar àquele salão, dava pra sair. O barbudo pediu que tu fosse embora, não pediu?
 
-— Não esqueci, porra.
+O’reilly colocou o copo sobre a mesa.
 
-— O Skip contou o que aconteceu lá dentro. O barbudo mandou vocês saírem, não mandou?
+— Genrir, a gente conversa sobre isso quando ele estiver sóbrio.
 
-O’reilly colocou a mão sobre a mesa.
+— Ele já tá falando de voltar pra lá, irmão.
 
-— Genrir, deixa pra outra hora.
+O caolho virou o rosto pro meu lado. Tinha passado tantas voltas ouvindo aquele desgraçado reclamar de tudo que eu fazia. Nunca tinha me incomodado tanto com a cara dele.
 
-— Tô perguntando pro capitão.
+— A Amanda tava lá, Genrir. Tinha acabado de encontrar a porra da nave!
 
-O filho da puta tava olhando pra mim com aquela cara que fazia quando queria me provocar. Dessa vez não conseguiu sorrir.
+— E o Flint tava do teu lado. Passei uma porrada de turnos ensinando aquele cara a trabalhar na torre. Quando apareceu a chance de ir contigo, o sujeito não queria nem trocar de roupa pra não perder a saída. Tu devia ter ouvido o barbudo.
 
-— A Amanda tava lá, cara.
-
-— O Flint trabalhou comigo na torre, Badrock. O sujeito foi lá porque acreditava em ti. E tu não quis sair quando ainda dava.
-
-— TU NÃO SABE O QUE ACONTECEU!
+— TU NÃO TAVA LÁ, PORRA!
 
 Genrir bateu o copo na mesa.
 
-— NÃO SEI PORQUE TU ME MANDOU FICAR NA NAVE!
+— PORQUE TU ME MANDOU FICAR NA NAVE! Fiquei esperando naquela merda enquanto o Kord berrava que vocês tavam fugindo. Quando perguntei quantos tavam voltando, ele disse seis, Badrock. Seis!
 
-— Pois devia agradecer, porra!
+— Pois devia agradecer por não ter ido!
 
-O sujeito levantou-se.
-
-— Agradecer?
+O sujeito levantou-se. O’reilly puxou a cadeira para trás.
 
 — Se tivesse ido, ia fazer merda lá dentro também.
 
@@ -480,23 +470,25 @@ O sujeito saiu.
 
 Tentei ir atrás dele. O’reilly me segurou com as duas mãos.
 
-— Não vai, irmão.
+— Olha pra tua camisa, irmão! Tu abriu o ferimento!
 
-— ME SOLTA!
+— ME SOLTA, PORRA!
 
-— NÃO!
+— NÃO, JASMEY!
 
 O barbudo nunca tinha berrado comigo daquele jeito. Fiquei olhando pra cara dele. Kord pegou o instrumento e saiu atrás do Genrir.
 
 O’reilly apanhou meu tricórnio e conseguiu me levar de volta aos alojamentos. Hardman tava lá, conversando com Madame. O engenheiro levantou-se quando viu minha boca.
 
-— O que aconteceu?
+Hardman largou o painel que mostrava a Madame.
+
+— Jasmey, o que aconteceu com a sua boca?
 
 — Cai.
 
-O’reilly olhou pra mim.
+O’reilly colocou o tricórnio sobre a mesa.
 
-— Brigou com Genrir.
+— Brigou com Genrir. Dá uma olhada no ferimento dele, Hardman.
 
 Hardman pediu que me sentasse. Examinou o ferimento antigo e foi buscar uma proteção limpa. A pele tinha começado a sangrar um pouquinho perto da borda. A boca doía pra caralho.
 
@@ -520,13 +512,11 @@ Peguei a jaqueta. Tentei colocar o braço de metal dentro da manga e senti a dor
 
 O engenheiro não saiu.
 
-— O que pretende fazer?
+— Jasmey, se pretende procurar o Genrir, talvez seja melhor esperar um pouco.
 
-— Conversar com o Nox, porra.
+— Tô indo conversar com o Nox, Hardman.
 
-Hardman ficou olhando pra mim. Pegou a bolsa e abriu a porta.
-
-— Então venha.
+O engenheiro esperou que eu terminasse de vestir a jaqueta e abriu a porta.
 
 Encontramos Kord na oficina. Genrir tava do outro lado da sala, ajudando Nox a retirar um equipamento de cima da bancada. Tinha uma marca roxa perto do nariz.
 
