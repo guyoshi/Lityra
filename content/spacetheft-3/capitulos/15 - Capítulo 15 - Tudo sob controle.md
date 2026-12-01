@@ -370,7 +370,7 @@ O caolho apontou pra uma rocha.
 
 — Fica atrás daquela merda, Badrock. Daqui eu consigo ver os dois.
 
-Dessa vez fui. Tinha ouvido o filho da puta avisar antes, na escada. Não ia repetir aquela merda.
+Dessa vez fui. O desgraçado tinha visto os homens antes de mim, assim como na escada.
 
 A Costurada surgiu acima da elevação. Reconheci a proteção amassada assim que virou o casco na nossa direção. Vega baixou a embarcação até que os apoios tocassem o chão. A poeira se ergueu em torno da subnave e caiu devagar.
 
@@ -424,9 +424,7 @@ O piloto informou que a nave aguardava na região combinada. Já havíamos nos a
 
 Genrir sentou-se no outro lado do compartimento. O sujeito tinha poeira até na gola do traje. Olhou pra mim quando passei perto dele, mas não disse nada.
 
-Fui até o Buni.
-
-Buni tava desatando uma das correias. Bati no ombro dele.
+Fui até o Buni, que tava desatando uma das correias. Bati no ombro dele.
 
 — Vai lá no banheiro, grandalhão, antes que a gente invente outra merda pra fazer.
 
