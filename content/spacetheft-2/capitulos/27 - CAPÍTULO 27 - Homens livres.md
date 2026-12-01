@@ -386,6 +386,26 @@ Ela me olhou por um instante, deu um tapa de leve no meu ombro bom e voltou a tr
 
 — Cuida dessa porcaria de braço, Badrock.
 
+O’reilly chegou à doca com uma relação dos volumes que ainda precisavam ser encaminhados à Sombra. Alekta tomou-lhe o painel e indicou dois deles.
+
+— Esses aqui foram recolhidos de uma nave de transporte. Conheço o cara que fazia a rota. Se ainda estiver no porto, consigo descobrir de quem são.
+
+— Quanto vai querer pelo serviço? — perguntou o barbudo.
+
+— Depende. Quanto paga o teu capitão?
+
+— O que a gente combinar. Se encontrar alguém disposto a transportar peças também, me avisa. Vamos precisar de bastante coisa.
+
+Ela pediu a identificação do comunicador dele. O’reilly passou os dados e voltou a conversar com o trabalhador que recolhia as correias. Alekta me pegou pela gola antes que eu fosse embora.
+
+— Se um dia precisar de mim, negocia comigo. Não manda o barbudo me buscar.
+
+— Vai cobrar mais caro se eu for pessoalmente?
+
+— Vou ver o que consigo arrancar de você.
+
+Soltou minha gola e foi atrás do piloto.
+
 Quando a última equipe de inspeção deixou os alojamentos, fui procurar Eldon.
 
 O sujeito permanecia sentado na mesma cela em que o conhecera. A porta tava aberta, e havia uma embalagem de comida no chão, junto aos pés dele. Aproximei-me das grades.
@@ -424,9 +444,9 @@ O’reilly apareceu trazendo um recipiente que um dos homens deixara junto à es
 
 O barbudo esperou que ela terminasse de falar antes de aproximar o recipiente. Obscuro ergueu a cabeça e soltou um grunhido. O’reilly parou, deixou a carne onde a mulher indicara e voltou pra perto de mim.
 
-— Tem que dar um nome pra esse nosso novo tripulante? — perguntei.
+— Acha que esse bicho vai obedecer a outro capitão? — perguntei.
 
-— Já tem nome, irmão. Só perdeu o dono.
+— Deixa ele comer primeiro, irmão. Acabou de perder o dono.
 
 Olhei pro bicho. O barbudo foi ajudar Dotty a buscar o restante da comida.
 
