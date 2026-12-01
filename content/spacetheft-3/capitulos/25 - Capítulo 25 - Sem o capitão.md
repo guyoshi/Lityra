@@ -10,11 +10,11 @@ Rigel ajudou Kord a se afastar da porta e pediu a Zekko que verificasse o indica
 
 Hardman tentou mover a perna. Precisou interromper o movimento antes de conseguir dobrar o joelho. A dor se estendia até a região atingida pela placa, e a calça havia rasgado junto à coxa.
 
-— Kord, preciso que me ajude a tirar a perna deste lugar.
+— Kord, preciso de ajuda para me sentar.
 
 O rapaz veio até ele. Ainda trazia a bolsa do engenheiro presa ao corpo pela alça improvisada.
 
-— Lias, o Badrock tava bem aqui. Eu tava segurando o braço dele.
+— Lias, o Badrock tava bem aqui. Por pouco não consegui pegar o braço dele.
 
 Hardman olhou para a escotilha. Kord voltou a cabeça na direção da cabine.
 
@@ -156,7 +156,7 @@ Kord tentou perguntar a respeito de O’reilly. O canal foi encerrado.
 
 Hardman olhou para a projeção da comunicação. Pediu que o rapaz guardasse o registro e tentou repetir a informação para si mesmo. Jasmey estava vivo. A última conversa que tinham tido em Noxara lhe voltava à cabeça desde a queda, e durante todo aquele tempo acreditara que talvez nunca pudesse falar com ele outra vez. Afastou os óculos para enxugar os olhos. Galáxia, que havia aguardado junto à entrada, aproximou-se dos dois.
 
-— Escutou o que ele disse, Lias? Recolheram o Seel.
+— Escutou o que ele disse, Hardman? Recolheram o Seel.
 
 — Sim, Galáxia. Precisamos descobrir em que condições os dois estão.
 
@@ -244,9 +244,7 @@ O careca contou-lhe o que sabiam. Mostrou a confirmação de custódia. Quando K
 
 — Posso mandar isso pra uma pessoa?
 
-Kord manteve o painel junto ao corpo.
-
-Kurt olhou para Hardman.
+Kord manteve o painel junto ao corpo. Kurt olhou para Hardman.
 
 — Conheço alguém que talvez consiga ajudar. Não preciso dos outros registros.
 
@@ -254,7 +252,7 @@ Hardman compreendeu a quem ele se referia.
 
 — Você ainda viaja com ela?
 
-— Lias, ela não sabe que vocês tão aqui.
+— Lias, eu sei o que você tá pensando.
 
 — Não foi o que perguntei, Kurt.
 
@@ -314,7 +312,7 @@ Hardman fechou a relação de mensagens.
 
 — Eu não sabia se podia confiar em você.
 
-Kurt assentiu. Ficou sentado, sem tentar responder imediatamente. Quando tornou a olhar para o engenheiro, perguntou:
+Kurt assentiu. Ficou sentado, sem tentar responder imediatamente. Quando tornou a olhar para o engenheiro, falou em voz baixa:
 
 — Não vou pedir que confie em mim só porque vim até aqui, Lias.
 
