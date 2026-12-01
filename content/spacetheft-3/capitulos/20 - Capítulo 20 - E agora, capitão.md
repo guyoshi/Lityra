@@ -10,15 +10,11 @@ O barbudo pediu a Seel que o ajudasse a preparar um lugar no compartimento de ca
 
 Fui até o comando. O piloto me perguntou se pretendia manter a trajetória que havia preparado.
 
-— Que trajetória?
+Demorei um pouco pra entender que o sujeito tava falando comigo. Ele mostrou o posto comercial no painel. Disse que precisaríamos chegar lá antes de tentar outra viagem longa e que talvez encontrássemos alguém capaz de reparar a Costurada.
 
-O sujeito mostrou o posto comercial no painel. Disse que precisaríamos chegar lá antes de tentar outra viagem longa e que talvez encontrássemos alguém capaz de reparar a Costurada.
+— Pode ir, cara.
 
-— Pode ir.
-
-— Quer assumir os controles, capitão?
-
-Balancei a cabeça e sentei no assento ao lado dele. Ainda tava usando o chapéu. Tirei-o e deixei sobre as pernas.
+O piloto fez menção de se levantar pra me dar o assento. Sentei ao lado dele. Ainda tava usando o chapéu. Tirei-o e deixei sobre as pernas.
 
 O piloto retomou a trajetória. No painel que ficava diante de mim, havia os registros das mudanças de direção que tínhamos feito entre os destroços. Um dos pontos mostrava a posição em que a Costurada perdera a unidade de correção lateral.
 
@@ -30,17 +26,13 @@ Fechei a imagem.
 
 O’reilly apareceu no comando algum tempo depois. O barbudo havia lavado as mãos e trocado a faixa que protegia o punho. Pediu ao piloto que nos avisasse quando estivéssemos perto de algum relé.
 
-— Temos que mandar notícia pro Zekko, irmão.
+— Temos que mandar notícia pro Zekko, irmão. Posso gravar aqui, se quiser falar com ele.
 
-— Pode mandar.
+— Diz que a gente saiu de lá.
 
-— Você quer gravar alguma coisa?
+O’reilly ainda segurava o comunicador.
 
-— Diz pra ele que a gente saiu de lá.
-
-O barbudo esperou.
-
-— E o Genrir?
+— Precisamos avisar do Genrir também, irmão.
 
 Tinha me esquecido de que o sujeito precisava avisar a tripulação. Genrir passava boa parte das voltas ensinando os homens a mexer nos canhões. Devia ter deixado uma porrada de coisas por fazer lá na Fera.
 
@@ -72,19 +64,19 @@ Sentei do lado dele. Havia duas embarcações descarregando do outro lado da pla
 
 — O O’reilly falou que vai perguntar se o Genrir tem alguém — disse Kord.
 
-— Perguntar pra quem?
+— Alguém da Lebargan, talvez?
 
-— Pro pessoal da Fera. Se alguém souber de algum parente dele, deve tá lá.
+— Vai perguntar primeiro pro pessoal da Fera. Acho que ninguém lá sabe, Badrock.
 
 Assenti. Tinha conhecido o Genrir ainda na Lebargan e não sabia dizer porra nenhuma sobre a família do sujeito. Conhecia os lugares em que ele gostava de beber, sabia com que mão começava um ataque e até conhecia o jeito que o desgraçado fazia quando tava prestes a me passar a perna numa aposta. Nunca tinha perguntado se queria voltar pra algum lugar.
 
-— Tu sabe de alguma coisa, Kord?
+— Nunca ouviu ele falar de alguém, Kord?
 
 — Não. Já ouvi ele falar do pessoal que conheceu na Ala 66. De família, não.
 
 O careca encostou a cabeça na parede.
 
-— Tinha um monte de coisa que eu ia perguntar pra ele quando voltasse pra Fera.
+— Aquele desgraçado tava me ensinando umas coisas. Tem um monte que ainda não entendi. Pensei que ia poder perguntar quando voltasse pra Fera.
 
 Vivian chegou pouco depois. Kord se levantou e abriu espaço pra ela. A ruiva olhou pra garrafa que eu segurava e depois pra entrada da nave. Fiz sinal de que tava esperando os dois.
 
@@ -94,21 +86,17 @@ O engenheiro havia conseguido arranjar uma unidade compatível com a que fora da
 
 O barbudo havia utilizado o serviço de mensagens do posto pra encaminhar um registro à Fera através de dois relés. Não receberíamos a resposta naquela hora, mas deixara a identificação de um ponto comercial onde poderíamos consultar o retorno. Também comprara comida e reservas de ar, usando boa parte do que tínhamos disponível na Costurada.
 
-— Tem como voltar pra Fera agora? — perguntei.
+— Se a gente voltar pra região de Vésper, consegue pegar algum sinal da Fera?
 
-— Preciso saber onde ela está. A última posição que temos é de antes da fuga.
+O’reilly mostrou a identificação do ponto onde consultaríamos a resposta.
 
-— E o resto?
-
-— Com o que abastecemos, podemos alcançar outros pontos comerciais. Se for preciso, mando outra mensagem.
+— A última posição que temos é de antes da fuga, irmão. Com esse combustível, podemos procurar outros postos comerciais. Não quero sair procurando a Fera sem saber pra onde o Zekko foi.
 
 Olhei pras coisas que o sujeito havia trazido. Junto aos recipientes de comida havia um pedaço de tecido espesso, com umas tiras presas às extremidades.
 
-— Pra que isso, irmão?
+Tirei o tecido de cima de um dos recipientes. O’reilly segurou a outra extremidade.
 
-O’reilly pousou a mão sobre o tecido.
-
-— Pensei que não fosse uma boa ideia deixar ele naquele pano.
+— Comprei pro Genrir, irmão. Aquele pano que arranjamos na nave não presta pra isso.
 
 Hardman parou de guardar as ferramentas.
 
@@ -130,21 +118,21 @@ O grandalhão esfregou uma mão na outra.
 
 Kord olhou pra mim.
 
-— O que os Dales fazem, Badrock?
+— Badrock, quando alguém morre na Lebargan, o que fazem com a pessoa?
 
 Passei a mão pela borda do chapéu. Tinha uma porrada de gente que eu vira sair da Lebargan pela abertura da Poderosa Desenir. Na época, esperava que, quando chegasse a minha vez, pelo menos alguns dos desgraçados que conhecia estivessem lá.
 
 — Mandam pro espaço.
 
-— E é só isso?
+— Mandam pro espaço e não voltam pra buscar?
 
-— Tem um rito. Mas não acho que ele ia querer aquela merda.
+— Tem um rito, Kord. Mas não acho que ele ia querer aquela merda.
 
 Buni ficou olhando pra mim.
 
-— A gente pode ir junto?
+— A gente vai ter que sair da nave pra deixar ele lá?
 
-— Não, grandalhão. A gente fica na nave.
+— Não precisa, grandalhão. Dá pra fazer daqui.
 
 O sujeito baixou a cabeça. Vivian sentou-se mais perto dele e colocou a mão sobre seu braço.
 
@@ -174,7 +162,7 @@ Kord soltou uma risada curta. Buni passou a manga pelo rosto.
 
 Tinha pensado em falar da primeira vez que briguei com o Genrir, mas não lembrava por qual das porras das brigas tínhamos começado. Devia ter sido por alguma coisa que já não valia nem um copo de rum. Tentei pensar no que o sujeito mais gostava na Fera.
 
-— Tu era um filho da puta, cara. E um pirata do caralho.
+— Você era um filho da puta, cara. E um pirata do caralho.
 
 Ergui o copo. O’reilly fez o mesmo.
 
@@ -186,7 +174,7 @@ Seel e Buni levaram Genrir até a câmara. O grandalhão demorou a soltar a extr
 
 Antes de sair da câmara, fechei a garrafa com o restante do necroriano e prendi-a entre as tiras do tecido.
 
-— Essa é tua, caolho.
+— O resto é seu, caolho.
 
 Voltamos pro compartimento. Hardman fechou a escotilha interna, e o piloto iniciou a despressurização da câmara. Kord abriu no painel dos passageiros a imagem da câmera externa.
 
@@ -218,15 +206,13 @@ Quando fui comer, encontrei um recipiente que Buni havia colocado sobre a bancad
 
 Sentei do outro lado. Silver apareceu com a Vivian. A menina ficou observando a porção de comida que ninguém tinha tocado.
 
-— É do Genrir?
+— O Genrir vai comer quando voltar?
 
-Buni assentiu.
+Buni olhou pra porção e depois pra mim. Deixei o recipiente sobre a bancada.
 
-— Ele vai voltar?
+— Ele não vai voltar, menina. Morreu.
 
-O grandalhão olhou pra mim. Deixei o recipiente sobre a bancada.
-
-— Não, menina. Ele morreu.
+Silver olhou para Vivian.
 
 — Mas vocês colocaram coisas nele pra consertar.
 
@@ -236,9 +222,9 @@ Vivian ficou quieta.
 
 Ela olhou pra própria mão.
 
-— Ele não pode funcionar de novo?
+— Mesmo se a gente encontrar as peças que estão faltando?
 
-— Não.
+— Não é igual a uma máquina, Silver. A gente não consegue fazer ele funcionar de novo.
 
 Silver se aproximou da ruiva e fez o sinal que Vivian havia lhe ensinado no abrigo. Vivian sorriu um pouquinho e puxou a menina pra perto de si.
 
@@ -246,21 +232,21 @@ Saí da mesa antes de terminar a comida.
 
 Encontrei Hardman junto à cabine, examinando as leituras que havia feito em Abissar. O engenheiro fechou a projeção quando me viu.
 
-— Precisa de alguma coisa, Jasmey?
+Hardman esperou que eu me sentasse ao lado dele.
 
-— Tu acha que a Engenheira conseguiria ter salvado ele?
+— Estava pensando na Engenheira, Hardman. Se ela estivesse com a gente, será que conseguia salvar o Genrir?
 
-Hardman tirou os óculos.
+O engenheiro tirou os óculos.
 
-— Não sei.
+— Não sei, Jasmey.
 
-Sentei perto do painel.
+Apoiei o braço de metal sobre a bancada.
 
 — Quando o Jelles me matou em Dekraaz, ela conseguiu fazer meu corpo voltar a funcionar. Me tirou de dentro de um rio, botou essa porra de braço aqui e ainda arranjou um bicho pra eu ajudar a operar.
 
-— Você me contou.
+— Lembro do que você me contou.
 
-— Ela fez o bicho levantar depois que já tava morto. Mas tinha perdido umas lembranças.
+— Pois ela fez o bicho levantar depois que já tava morto. Mas tinha perdido umas lembranças.
 
 Hardman ficou esperando. Olhei pros dedos de metal.
 
@@ -278,7 +264,7 @@ Permaneci ali. Hardman abriu outra vez os registros de Silver. Havia uma parte d
 
 O engenheiro ampliou a representação.
 
-— A Engenheira?
+— Se estiver em Dekraaz, talvez possa examinar a menina — disse Hardman.
 
 — Ela conhece uma porrada de criaturas. Se não souber, pelo menos vai conseguir dizer o que precisa examinar. E a Vivian também pode aprender alguma coisa com ela.
 
@@ -288,13 +274,13 @@ Não ficava no caminho de volta pra Vésper. Teríamos de passar por outros pont
 
 — A Madame tá esperando a gente — disse ele.
 
-— Eu sei, grandalhão. Tu pode ir pra lá assim que encontrar um transporte seguro, se quiser.
+— Eu sei, grandalhão. Pode ir pra lá assim que encontrar um transporte seguro, se quiser.
 
-Buni pensou um pouco.
+Buni olhou pra carta que o piloto havia aberto.
 
-— A gente vai voltar pra lá depois?
+— A gente ainda vai voltar pra lá depois de procurar a mulher?
 
-— Vai.
+— É pra lá que pretendo ir quando encontrar a Fera, cara.
 
 — Então eu vou com vocês.
 
@@ -302,15 +288,17 @@ O’reilly pediu que deixássemos pelo menos um aviso a respeito do desvio quand
 
 Vivian quis saber se a menina concordava em fazer a viagem. Kord explicou a Silver que pretendíamos encontrar uma pessoa que entendia de corpos diferentes dos nossos. A garota perguntou se essa pessoa também conhecia os aparelhos que havia deixado em Abissar.
 
-— Vai que conhece — respondeu o careca.
+— Talvez conheça — respondeu o careca.
 
-— Ela vai fazer alguma coisa comigo?
+Silver estendeu o braço na direção de Vivian.
 
-Vivian apontou pra Silver e fez o sinal que havia utilizado antes de examinar o braço dela. Kord explicou que a Engenheira teria de pedir autorização.
+— Ela vai querer ver o que tem aqui dentro também?
 
-— Posso perguntar coisas pra ela?
+A ruiva fez o sinal que havia utilizado antes de examinar o braço da menina. Kord explicou que a Engenheira teria de pedir autorização.
 
-— Pode.
+— Eu também posso fazer perguntas pra ela?
+
+— Pode fazer quantas conseguir lembrar, querida.
 
 A menina ficou contente com aquela parte.
 
@@ -320,9 +308,9 @@ Kord começou a trabalhar com Seel nos registros das naves que nos haviam perseg
 
 Encontrei o careca examinando uma projeção enquanto Seel estava junto ao painel.
 
-— Tá fazendo o quê?
+Kord abriu uma das imagens quando me aproximei.
 
-— Tentando lembrar de uma coisa que o Genrir me explicou. Quando a gente passou atrás daquela chapa grande, ele sabia que o cara não tava mais na nossa direção, mesmo quando eu perdi o sinal.
+— Olha aqui, Badrock. Tô tentando entender uma coisa que o Genrir me explicou. Quando a gente passou atrás daquela chapa grande, ele sabia que o cara não tava mais na nossa direção, mesmo quando eu perdi o sinal.
 
 Seel apontou duas das posições registradas.
 
@@ -334,7 +322,7 @@ Buni encontrou um jeito de ocupar Silver. Tinha guardado alguns grãos que levav
 
 Silver queria fazer perguntas sobre tudo. Buni não se importava quando não sabia responder. Dizia que podiam tentar descobrir juntos, e a menina aceitava aquela resposta com uma facilidade que o Hardman parecia invejar um pouco.
 
-Numa das voltas, acordei com o barulho de uma cantoria baixinha. Kord estava sentado com Vivian e Silver, utilizando uma das caixas da Costurada pra marcar o ritmo. A menina tentava acompanhar a ruiva com os dedos. O careca se atrapalhou porque Silver mudou a batida, e começou a rir.
+Numa das voltas, acordei com o barulho de uma cantoria baixinha. Kord estava sentado com Vivian e Silver, utilizando uma das caixas da Costurada pra marcar o ritmo. A menina tentava acompanhar a ruiva com os dedos. Quando Kord parou de tocar, Silver fez um sinal pra Vivian. A ruiva repetiu o movimento, e o careca começou de novo. A garota mudou a batida e fez o desgraçado se atrapalhar. Ele começou a rir.
 
 Foi bom ouvir aquela porra de risada.
 
@@ -342,15 +330,11 @@ Voltei a dormir.
 
 Quando o piloto anunciou que nos aproximávamos de Dekraaz, fui até o comando. Reconheci a cor das nuvens antes de conseguir enxergar qualquer parte da superfície. Tinha passado um puta tempo olhando praquele céu, imaginando o que havia do outro lado, e agora podia atravessá-lo sem depender da boa vontade de ninguém.
 
-— A atmosfera continua ruim pra gente, né? — perguntei.
+— Hardman, separa uns filtros extras antes da gente descer. Já fiquei sem aquela merda uma vez.
 
-Hardman examinou a leitura.
+O engenheiro examinou a leitura da atmosfera e pediu que Kord conferisse também os filtros de reposição.
 
-— Precisaremos dos filtros.
-
-— Pois separa uma porrada deles. Não quero ficar sem de novo.
-
-O sujeito pediu que Kord ajudasse a conferir os equipamentos. Eu tentei localizar a região por onde havia andado na primeira vez. Não tinha as coordenadas do laboratório. A carta mostrava parte das elevações e dos rios, mas as nuvens impediam que conseguíssemos uma imagem detalhada.
+Tentei localizar a região por onde havia andado na primeira vez. Não tinha as coordenadas do laboratório. A carta mostrava parte das elevações e dos rios, mas as nuvens impediam que conseguíssemos uma imagem detalhada.
 
 Seel abriu a projeção do terreno. Perguntou o que eu lembrava da construção.
 
@@ -380,9 +364,11 @@ Andamos pela região de vegetação azul. A cada passo, as plantas soltavam pequ
 
 Ele recolheu a mão que havia estendido na direção de uma das plantas.
 
-— Planta morde?
+Buni aproximou a mão do próprio peito.
 
-— Nesse planeta até a porra do chão parece que quer te comer.
+— As que eu plantei não fazem isso, Jasmey.
+
+— Ainda bem, grandalhão. Nesse planeta até a porra do chão parece que quer te comer.
 
 O’reilly riu baixinho. Seel examinou a inclinação do terreno e apontou uma passagem que conduzia ao vale.
 
@@ -398,9 +384,9 @@ O engenheiro aproximou-se da fenda. Bati na parede com a mão boa e chamei a mul
 
 Esperei.
 
-— Ela é surda? — perguntou Kord.
+— Badrock, a mulher sabe que a gente tá vindo?
 
-— Ouve até pensamento, porra.
+— Se estiver aqui, deve saber. Ouve até pensamento, porra.
 
 Tentei chamar a mulher do jeito que imaginei que funcionasse. Pensei no nome dela umas dez vezes. Depois falei em voz alta de novo.
 
@@ -446,17 +432,17 @@ O engenheiro veio até a bancada.
 
 — Não temos como encontrá-la a partir daqui.
 
-— Eu queria que ela visse a menina.
+— Eu queria ter mostrado a Silver pra ela, Hardman. Tinha um monte de coisa que eu queria perguntar também.
 
-— Eu também.
+O engenheiro deixou o Astrolábio sobre a bancada e ficou ali comigo.
 
 Silver aproximou-se e tocou na parte de metal do meu braço.
 
-— Ela fez isso?
+— Foi aqui que ela colocou os componentes do seu braço?
 
-— Fez.
+— Foi, menina.
 
-A garota olhou pras bancadas.
+Silver olhou pras bancadas.
 
 — Eu queria perguntar como.
 
