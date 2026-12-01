@@ -72,11 +72,11 @@ Kord instalou-se atrás de mim, com o Cronógrafo sobre uma pequena superfície 
 
 Genrir olhou pro recipiente que Buni acabara de abrir.
 
-— Se a gente ficar preso lá embaixo, vou ter que te comer, grandalhão. Tu tá acabando com a comida antes de sair da nave.
+— Se a gente ficar preso lá embaixo, vou ter que te comer, grandalhão. Você tá acabando com a comida antes de sair da nave.
 
 Buni puxou outro recipiente da bolsa e colocou-o no colo do caolho.
 
-— Esse aqui é teu.
+— Esse aqui é seu.
 
 Genrir pegou a comida e não reclamou mais.
 
@@ -204,7 +204,7 @@ Puxei a alça pra mostrar que tava presa.
 
 — Pronto, meu pai.
 
-— Se o teu pai tivesse juízo, tinha te amarrado num lugar bem longe daqui.
+— Se o seu pai tivesse juízo, tinha te amarrado num lugar bem longe daqui.
 
 Kord riu e colocou o Cronógrafo no suporte protegido que Hardman havia adaptado pra ele. Conseguia consultar a projeção sem precisar tirar o aparelho da cobertura.
 
@@ -222,7 +222,7 @@ Seel desceu atrás do engenheiro. O androide percorreu alguns passos perto da na
 
 — A superfície suporta nosso peso. Há uma depressão à direita.
 
-— Porra, Seel, daqui eu mal consigo ver tua perna.
+— Porra, Seel, daqui eu mal consigo ver sua perna.
 
 — Meus sensores conseguem identificar parte do relevo. Há interferência, mas a leitura é suficiente a esta distância.
 
@@ -252,7 +252,7 @@ Contornamos a abertura. Buni precisou apoiar a mão boa de O’reilly sobre o pr
 
 O Cronógrafo apitou. Kord bateu na lateral do aparelho.
 
-— Porra, Hardman, é aquele intervalo que a gente guardou no cinturão.
+— Porra, Hardman, parece aquele intervalo que a gente guardou no cinturão.
 
 Hardman pediu que o sujeito mostrasse o registro bruto. Havia uma faixa de interferência que ocupava quase toda a projeção. Desapareceu por uns ectons e voltou ainda mais forte. Até a voz do piloto ficou irreconhecível.
 
@@ -344,9 +344,9 @@ A faixa de interferência havia desaparecido. O comunicador voltou a receber a v
 
 Genrir bateu no meu ombro.
 
-— Quero ver tu achar uma coisa melhor que essa pra colocar no relatório, Badrock.
+— Quero ver se acha uma coisa melhor que essa pra colocar no relatório, Badrock.
 
-— Vou mandar o Kord escrever que tu espantou uma minhoca, caolho.
+— Vou mandar o Kord escrever que você espantou uma minhoca, caolho.
 
 — Vai tomar no cu.
 
@@ -356,7 +356,7 @@ Seel confirmou que a parede era uma estrutura artificial. Hardman aproximou o As
 
 Genrir encontrou uma parte que conseguia agarrar e subiu. Seel foi atrás dele. Os dois descobriram que a abertura era formada por duas placas de metal que haviam se separado numa das extremidades. O caolho iluminou o espaço entre elas.
 
-— Buni, deixa a bolsa comigo antes de subir. Se não couber aí de frente, tenta de lado.
+— Buni, passa a bolsa pro O’reilly antes de subir. Se não couber aí de frente, tenta de lado.
 
 O grandalhão virou o corpo pra conferir a largura dos próprios ombros.
 
