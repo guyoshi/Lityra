@@ -22,11 +22,11 @@ Hardman apareceu à porta do quarto, perguntando se eu pretendia ir ao palácio 
 
 O engenheiro apontou para a minha camisa.
 
-— Pelo menos troque essa.
+— Pelo menos veja o estado dessa camisa.
 
 Olhei pro Buni. Havia uma marca de saliva na região em que o pequeno tinha agarrado minha roupa. Madame me ofereceu um pano. Enquanto limpava a camisa, O’reilly informou que tínhamos autorização pra comparecer ao setor de atendimento, mas que precisaríamos apresentar a identificação da Fera e o motivo da visita.
 
-O barbudo tomou o painel da minha mão antes que eu tentasse preencher o motivo da visita.
+O barbudo abriu o registro da solicitação antes que eu sugerisse um motivo.
 
 — Vamos dizer que estamos interessados nas condições de comércio do Império, irmão. Deixa que eu fale da Estrela Silver quando chegar a hora.
 
@@ -210,7 +210,7 @@ A conversa foi ficando interessante. Havia equipamentos que o Hardman queria des
 
 Hardman deixou o painel sobre a mesa.
 
-— Não imaginava que houvesse trabalhado lá, senhor.
+— O senhor esteve em Kaséia?
 
 O sujeito prateado ficou olhando pro engenheiro. Virou-se pra janela.
 
@@ -506,9 +506,7 @@ A mulher olhou pras câmeras junto à cobertura da plataforma. Dois sujeitos com
 
 — Vendem lembranças em Luméria. Querem descobrir quem fornece algumas das minhas.
 
-Acompanhamos a mulher até uma estação de aluguel. Havia uma fileira de motos voadoras. Stellar passou o comunicador no leitor de uma delas.
-
-Stellar montou na primeira moto e olhou para o restante de nós.
+Acompanhamos a mulher até uma estação de aluguel. Havia uma fileira de motos voadoras. Stellar passou o comunicador no leitor de uma delas e montou na moto e olhou para o restante de nós.
 
 — Vou levar o Seel. Preciso de mais dois pilotos.
 
@@ -580,9 +578,9 @@ Ela ficou olhando pra nossa cara. Quando viu que não pretendíamos explicar mai
 
 Hardman se aproximou.
 
-— Se esse seu amigo estiver em Noxara, gostaríamos de conversar com ele pessoalmente — disse Hardman.
+— Podemos conversar com esse seu amigo pessoalmente? — perguntou Hardman.
 
-— Tá lá, sim. E não vou trazer ele pra cá.
+— Em Noxara, querido. Não vou trazer ele pra cá.
 
 — Então a gente vai até lá, porra.
 
