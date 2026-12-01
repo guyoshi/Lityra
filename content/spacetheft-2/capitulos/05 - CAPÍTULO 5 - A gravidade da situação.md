@@ -424,7 +424,7 @@ Hardman chegou ao painel do suporte e pediu que eu ligasse os sistemas internos.
 
 — Aguarde!
 
-Genrir ficou na escotilha até Hardman voltar. O’reilly ajudou o engenheiro a subir. Amanda fechou a entrada. A estrutura de contenção se soltou. Puxei a Prosépina pra cima e passei pela abertura antes que a barreira terminasse de fechar.
+Genrir ficou na escotilha até Hardman voltar. O’reilly ajudou o engenheiro a subir. Hardman ainda trazia o Hack-talon na mão. Enfiou-o no bolso antes de ir pros controles. Amanda fechou a entrada. A estrutura de contenção se soltou. Puxei a Prosépina pra cima e passei pela abertura antes que a barreira terminasse de fechar.
 
 Saímos do entreposto com três embarcações da Sombra atrás de nós.
 
