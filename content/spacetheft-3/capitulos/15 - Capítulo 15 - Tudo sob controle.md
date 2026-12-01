@@ -1,12 +1,12 @@
 Não tínhamos dado nem vinte passos quando Buni perguntou onde tava o banheiro.
 
-— Na Fera, grandalhão. Aguenta aí.
+— Porra, Buni, por que não foi antes de a gente sair da nave?
 
-— Mas o homem lá fora tinha dito que tinha um aqui.
+— O homem lá fora falou que tinha um aqui, Jasmey. Eu achei que a gente ia passar por ele.
 
 Hardman olhou pra parede. Havia duas portas à nossa direita, uma delas com o símbolo de um recipiente de água.
 
-— Buni, veja se consegue esperar um pouco.
+— Buni, veja se consegue esperar um pouco. Não quero que se afaste dos outros.
 
 O grandalhão assentiu. Genrir apontou para uma projeção que se acendera no fim do corredor. Um aviso solicitava a presença de um funcionário na região dos hangares. O caolho fez sinal pra que nos aproximássemos da parede. O’reilly foi até a abertura mais próxima e espiou o que havia do outro lado.
 
@@ -30,9 +30,7 @@ O’reilly examinou as roupas que pendiam de uns ganchos junto à porta.
 
 Os dois saíram. Hardman levou o Astrolábio consigo. Genrir ficou perto da porta, e Kord puxou o Cronógrafo da jaqueta. Apontou pra uma das indicações na projeção.
 
-— A Viga Verde ainda tá lá.
-
-— Ainda bem, porra.
+— Enquanto a gente tiver o sinal da Viga Verde, dá pra saber pra que lado voltar, Badrock.
 
 Vivian tocou no braço do careca e mostrou-lhe outra indicação que aparecia junto à primeira. Kord ampliou os dois registros.
 
@@ -54,11 +52,9 @@ Encontramos os dois perto da escada. O engenheiro apontou para uma abertura junt
 
 Hardman aproximou-se de um terminal. Havia uma relação de solicitações de trabalho, acompanhadas da identificação dos setores que as haviam enviado. O sujeito abriu o registro de uma unidade de refrigeração e mostrou ao O’reilly.
 
-— É a que trouxemos?
+O barbudo aproximou o painel e conferiu a identificação antes que Hardman terminasse de ampliar o registro.
 
-O barbudo conferiu a identificação.
-
-— É essa.
+— É a unidade que a gente trouxe, irmão. Olha o número da sala aqui.
 
 A ordem de serviço indicava uma sala no nível inferior. Havia outras solicitações destinadas a um setor de processamento de dados, e Hardman encontrou ali a mesma identificação que Nox havia registrado em Noxara.
 
@@ -66,27 +62,23 @@ A ordem de serviço indicava uma sala no nível inferior. Havia outras solicita�
 
 Saímos da sala. O’reilly mandou uma mensagem ao Floyd avisando que ainda estávamos trabalhando na instalação. O piloto respondeu que tinha de recolher duas unidades antes de partir e queria saber se precisaríamos voltar com ele.
 
-— Diz que sim — falei.
+— Pede que espere a gente terminar, irmão.
 
-O barbudo olhou pra mim.
+O’reilly olhou pro horário das duas retiradas.
 
-— Se não der tempo?
-
-— A gente procura a Costurada.
+— Vou avisar que ainda pretendemos voltar com ele. Se o sujeito precisar sair antes, a gente procura a Costurada.
 
 O’reilly respondeu ao sujeito e guardou o comunicador. Hardman pediu que o acompanhássemos por outra escada.
 
 O nível inferior era mais frio. As lâmpadas acendiam à medida que nos aproximávamos, e havia um cheiro de roupa molhada vindo de uma abertura. Buni parou junto à janela de uma sala. Lá dentro, um homem retirava pequenos recipientes de uma máquina e colocava-os sobre uma bancada.
 
-— Jasmey, olha isso aqui.
+— Jasmey, olha os bichinhos que o homem tá criando!
 
 Aproximei-me. Eram uns bichinhos compridos, com várias patas, que se mexiam dentro dos recipientes. Um deles tava tentando subir pela lateral do vidro.
 
-— Que porra é essa?
+— Será que comem folha, Jasmey? Se botar um desses lá na estufa, vai comer tudo?
 
-— Será que comem folha, Jasmey?
-
-— Sei lá, grandalhão. Olha o tamanho dos dentes dessa merda.
+— Não bota essa merda na estufa, Buni. Olha o tamanho dos dentes.
 
 Olhei novamente pro recipiente. O homem que trabalhava lá dentro levantou a cabeça. Afastei o grandalhão da janela.
 
@@ -106,23 +98,19 @@ O sujeito bateu na porta. Demorou um pouco, mas um homem apareceu do outro lado 
 
 O homem aproximou o rosto do vidro. Abriu a porta o suficiente pra examinar o painel do O’reilly. Hardman mostrou-lhe uma das imagens que havia encontrado no terminal.
 
-— A sala indicada aqui fica deste lado?
+— Estamos procurando a sala indicada neste registro — disse Hardman.
 
-— Fica no fim do corredor.
+O homem apontou para o fim do corredor. O’reilly virou a imagem.
 
-— Pode nos mostrar?
+— Meu caro, pode mostrar qual das portas é? Não quero que o pessoal tenha que tirar a unidade do veículo duas vezes.
 
 O sujeito soltou um resmungo e saiu. O’reilly acompanhou-o até a esquina. Hardman segurou a porta enquanto entrávamos.
 
 A sala tinha várias mesas dispostas diante de uma parede cheia de pequenos painéis. Um deles exibia o registro de uma embarcação. Seel aproximou-se e examinou a identificação.
 
-— Jasmey.
+Seel chamou-me para junto de um dos painéis.
 
-— Que foi?
-
-O androide apontou para uma sequência de caracteres junto ao nome do responsável por uma consulta.
-
-— Reconheço essa identificação. Era utilizada por uma das equipes de reconhecimento da Lebargan.
+— Veja esta sequência, Jasmey. Reconheço a identificação. Era utilizada por uma das equipes de reconhecimento da Lebargan.
 
 Hardman abriu o arquivo de Nox. A identificação do setor de arquivamento coincidia com a que aparecia junto à consulta Dale.
 
@@ -136,9 +124,11 @@ Hardman encontrou um terminal que permanecia aberto. A tela mostrava uma série 
 
 A primeira pesquisa trouxe uma porrada de documentos. Havia relatórios sobre motores, equipamentos de transmissão e unidades de armazenamento. Em vários deles apareciam referências a outras instalações.
 
-— Cadê a porra da estrela, Hardman?
+Apontei para os relatórios que se acumulavam na tela.
 
-— Estou procurando.
+— Porra, Hardman, se tiver que abrir cada um desses, a gente vai ficar aqui até o Floyd voltar de Noxara.
+
+O engenheiro restringiu a pesquisa à identificação que Nox havia fornecido.
 
 O engenheiro abriu uma das solicitações e encontrou um registro de arquivamento. O nome Estrela Silver aparecia numa das linhas, acompanhado de uma identificação que não reconheci.
 
@@ -146,9 +136,9 @@ Hardman puxou o painel que trouxera na bolsa e começou a copiar o que conseguia
 
 — Esta identificação também consta nos registros de minhas operações anteriores. Nastácia pediu que verificássemos as consultas referentes a ela.
 
-— Tu sabe onde fica?
+— Se a Nastácia te mandou atrás desses registros, talvez tu saiba pra onde queria ir depois.
 
-— Não. Recebi instruções para verificar a disponibilidade de registros, não a posição do objeto.
+— Não recebi a posição do objeto, Jasmey. Minha instrução era verificar a disponibilidade dos registros.
 
 O engenheiro abriu uma das imagens disponíveis. Era um mapa de uma região distante de Vésper. Havia uma concentração enorme de corpos rochosos, e alguns pontos estavam identificados por números. Reconheci o símbolo que utilizávamos nas cartas estelares pra indicar destroços.
 
@@ -156,9 +146,9 @@ O engenheiro abriu uma das imagens disponíveis. Era um mapa de uma região dist
 
 O sujeito aproximou a imagem. Uma área próxima a uma das extremidades do cinturão aparecia marcada, mas o registro não trazia a posição exata de nada naquela região.
 
-— Consegue copiar isso?
+Hardman abriu a indicação de transferência antes que eu terminasse de apontar para o mapa.
 
-— Já estou copiando.
+— Já estou copiando a região inteira, Jasmey.
 
 Buni apontou pra outra tela. Uma lista de equipamentos havia aparecido junto ao mapa.
 
@@ -198,21 +188,15 @@ Hardman pegou o próprio painel. A tela da mesa ainda mostrava a relação dos r
 
 O’reilly fechou a porta. Hardman guardou o painel e recuperou a bolsa. Aproximei-me de Kord, que tava conferindo os dados no Cronógrafo.
 
-— Pegou a merda?
+Kord virou o Cronógrafo na minha direção. A sequência continuava registrada.
 
-— Peguei.
+— Tá aqui, Badrock. Vamos embora.
 
-— Então vambora.
+Genrir saiu primeiro. O sujeito que O’reilly havia levado até o fim do corredor vinha acompanhado de outro funcionário. Hardman ainda examinava a abertura mais próxima quando dei um passo na direção da escada por onde tínhamos descido. O caolho virou-se pra outra passagem. A luz na manga do Kord começou a piscar. O careca agarrou minha jaqueta.
 
-Genrir saiu primeiro. O sujeito que O’reilly havia levado até o fim do corredor vinha acompanhado de outro funcionário. Hardman fez sinal na direção da escada por onde tínhamos descido.
+— Badrock, volta! É a luz que o Genrir me mostrou!
 
-— Por aqui.
-
-O caolho virou-se pra outra passagem. A luz na manga do Kord começou a piscar. O careca agarrou minha jaqueta.
-
-— Badrock, volta!
-
-— Que volta, porra? É por aqui!
+— Que volta, porra? A escada tá aqui!
 
 Genrir já havia atravessado a abertura. Hardman me segurou pelo ombro quando o funcionário apareceu junto à escada.
 
@@ -240,15 +224,15 @@ Kord chamou Genrir. Tive de atravessar de volta a passagem pra alcançar o caolh
 
 O sujeito abriu a porta. Hardman passou com a bolsa junto ao peito. Seel fechou a abertura atrás de nós.
 
-— Tinha dois homens naquela escada — disse Genrir.
+— Tinha dois homens naquela escada, Badrock! Te avisei pelo comunicador e mandei o sinal pro Kord.
 
-— Então fala, caralho!
+— Tinha que ter falado pra mim, caralho!
 
-— EU AVISEI!
+— EU FALEI!
 
-Kord apontou pro corredor.
+Kord passou entre nós e apontou pro corredor.
 
-— BORA, CARALHO!
+— Briguem depois, porra!
 
 A passagem terminava numa sala onde havia equipamentos ligados a uma estrutura que atravessava o teto. Hardman abriu o Astrolábio. A porta mais próxima dava pra um corredor que se estendia até a região externa dos hangares.
 
@@ -264,9 +248,7 @@ Hardman apontou pra uma das aberturas.
 
 — Tem uma câmara de manutenção aqui. Dá pra sair pela superfície.
 
-— E a Costurada?
-
-Kord abriu o Cronógrafo. O sinal da Viga Verde continuava aparecendo do outro lado da instalação. Não havia nenhum registro da nossa subnave.
+Kord abriu o Cronógrafo antes que eu perguntasse pela Costurada. O sinal da Viga Verde continuava aparecendo do outro lado da instalação. Não havia nenhum registro da nossa subnave.
 
 O’reilly consultou o horário combinado.
 
@@ -290,7 +272,7 @@ Um sujeito alto entrou acompanhado de dois guardas. Tinha uma faixa prateada no 
 
 Um dos guardas falou pelo comunicador.
 
-— Zarn, encontramos os intrusos.
+— Intrusos localizados. Zarn está conosco.
 
 O outro ergueu a arma. Genrir puxou um dos suportes móveis dos trajes pra frente de Hardman. Um disparo arrancou pedaços de metal do suporte. O engenheiro se abaixou.
 
@@ -326,9 +308,9 @@ Pisei com força demais e quase fui parar em cima do Buni. O grandalhão agarrou
 
 Kord foi até uma elevação próxima e fez sinal pra que o acompanhássemos. Hardman projetou a posição do ponto de encontro nos nossos visores. Tava mais afastado do que eu gostaria.
 
-— Temos ar suficiente? — perguntei.
+— Porra, Hardman, essa merda tá longe. Dá pra chegar lá com o ar que temos?
 
-— Se não ficarmos correndo por aí, sim.
+— Controle a respiração e não tente correr. Os indicadores estão dentro do previsto.
 
 Genrir apontou pra construção. Uma luz havia se acendido acima da saída. Vimos dois sujeitos com trajes escuros aparecerem junto à abertura. Zarn saiu atrás deles.
 
@@ -358,11 +340,11 @@ O androide veio atrás dele. O indicador do braço voltou a ficar vermelho. Hard
 
 Kord parou perto de uma pedra e tirou o Cronógrafo do traje.
 
-— Badrock! Apareceu!
+— BADROCK! A Costurada!
 
-Aproximei-me do careca. A identificação da Costurada tava no Cronógrafo, ainda longe do ponto marcado. Kord comparou a direção do sinal com a posição que Hardman havia indicado.
+Aproximei-me do careca. A identificação tava no Cronógrafo, ainda longe do ponto marcado. Kord comparou a direção do sinal com a posição que Hardman havia indicado.
 
-— Tá vindo por aqui, ó.
+— Ainda tá longe, mas o sinal é dela. Tá vindo por aqui, ó.
 
 O’reilly chamou a subnave pelo comunicador. Recebeu uma resposta tão ruim que só consegui entender a palavra Fera. Kord mostrou-lhe a indicação de um canal secundário que aparecia associado à transmissão. O barbudo tentou novamente.
 
@@ -386,9 +368,9 @@ Olhei pra trás. Os guardas haviam contornado a depressão. Mais longe, Zarn se 
 
 O caolho apontou pra uma rocha.
 
-— Fica atrás daquela merda, Badrock.
+— Fica atrás daquela merda, Badrock. Daqui eu consigo ver os dois.
 
-Dessa vez fui.
+Dessa vez fui. Tinha ouvido o filho da puta avisar antes, na escada. Não ia repetir aquela merda.
 
 A Costurada surgiu acima da elevação. Reconheci a proteção amassada assim que virou o casco na nossa direção. Vega baixou a embarcação até que os apoios tocassem o chão. A poeira se ergueu em torno da subnave e caiu devagar.
 
@@ -404,11 +386,11 @@ O caolho empurrou Seel pra dentro da câmara e fez sinal pra mim. Saí de trás 
 
 Vega acionou os propulsores antes que a câmara terminasse de pressurizar. Buni apoiou as costas contra a parede. Kord soltou um grito e agarrou uma das alças junto à porta. A nave começou a subir.
 
-— Todo mundo aí? — perguntou o piloto.
+— Preciso saber se entrou todo mundo! — gritou Vega pelo comunicador.
 
-O’reilly contou os presentes.
+O’reilly contou os presentes. Vi Genrir olhar também.
 
-— Oito. Pode ir, irmão.
+— Oito. Pode ir, irmã.
 
 O indicador de pressão ficou verde. Hardman abriu a porta interna, e passamos pro compartimento dos passageiros. Tirei o capacete quando o engenheiro confirmou a pressão e deixei-o sobre um assento. O caolho soltou o próprio capacete e ficou examinando a proteção do Seel.
 
@@ -426,9 +408,13 @@ Kord recuperou o Cronógrafo do traje e veio até mim.
 
 Hardman pegou o painel que guardara na bolsa. Abriu os arquivos que tínhamos conseguido copiar e começou a conferir o conteúdo. Havia registros que não conseguiam ser abertos, outros incompletos e aquela porra de mapa.
 
-— É pra lá que vamos? — perguntou Buni.
+Buni se inclinou para enxergar o mapa.
 
-— Primeiro precisamos chegar à Fera — disse Hardman.
+— Hardman, isso aí fica perto de Noxara?
+
+O engenheiro ampliou a representação da rota.
+
+— Fica bem longe, Buni. Vamos precisar examinar os registros quando chegarmos à Fera.
 
 O piloto informou que a nave aguardava na região combinada. Já havíamos nos afastado de Silens, mas ainda não podíamos iniciar a dobra. Havia duas embarcações deixando a instalação e uma delas tava tentando falar conosco.
 
@@ -440,11 +426,9 @@ Genrir sentou-se no outro lado do compartimento. O sujeito tinha poeira até na 
 
 Fui até o Buni.
 
-— E aí, grandalhão?
+Buni tava desatando uma das correias. Bati no ombro dele.
 
-— Oi, Jasmey.
-
-— Ainda tá querendo ir ao banheiro?
+— Vai lá no banheiro, grandalhão, antes que a gente invente outra merda pra fazer.
 
 O desgraçado levantou-se tão depressa que o Kord começou a rir. O piloto indicou a porta do pequeno sanitário junto à cabine.
 
@@ -464,16 +448,18 @@ Olhei pra indicação do cinturão. Havia destroços pra caralho naquela região
 
 Buni voltou do banheiro quando o piloto começou a corrigir a trajetória. Sentou-se perto da Vivian.
 
-— Jasmey, a gente vai voltar pra Noxara antes?
+— Jasmey, tu disse que a gente ia tentar voltar pra Noxara.
 
 O sujeito olhava pra minha cara. Tirei o chapéu.
 
-— Acho que não vai dar pra voltar agora, Buni. Mas se tu quiser ficar com o pessoal da Fera até conseguir uma passagem, a gente dá um jeito.
+— Acho que não vai dar pra voltar agora, Buni. Tem nave saindo de Silens atrás da gente. Mas se tu quiser ficar com o pessoal da Fera até conseguir uma passagem, a gente dá um jeito.
 
 Buni olhou pro O’reilly. O barbudo guardou o comunicador e sentou-se junto dele.
 
-— Vamos mandar uma mensagem, irmão. Dá pra pedir que o próximo cargueiro leve pra ela.
+— Vamos mandar uma mensagem pra Madame, irmão. Dá pra pedir que o próximo cargueiro leve pra ela.
 
-— Eu quero ir com vocês — disse Buni. — Mas fala pra ela que vou voltar, tá?
+Buni ficou olhando o mapa durante um tempo.
+
+— Eu quero ir com vocês. Mas fala pra ela que vou voltar, tá?
 
 O barbudo apertou-lhe o ombro. Hardman voltou a examinar o mapa.
