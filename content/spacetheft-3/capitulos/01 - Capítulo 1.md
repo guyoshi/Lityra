@@ -26,19 +26,19 @@ A simulação assinalou a perda do transporte.
 
 — Outra vez — ordenou a mãe.
 
-— Mas ele estava quase chegando.
+— Mas faltava tão pouquinho, mãe! Eu ia conseguir proteger os outros dois também.
 
-— E foi destruído.
+A mãe indicou o ponto onde o transporte havia desaparecido.
+
+— Volte ao início.
 
 A menina voltou a colocar as naves nas posições iniciais. Sua mãe observou a segunda tentativa sem interferir. Dessa vez, o transporte conseguiu atravessar. Restavam duas embarcações de proteção, e uma delas estava bastante danificada.
 
-— Quanto tempo levou?
+A menina abriu um sorriso quando viu os três transportes chegarem ao destino. A mãe indicou o contador que ela ainda não havia consultado.
 
-A menina procurou o indicador.
+— Cento e quarenta ectons — leu a menina. — Mas dessa vez chegaram todos.
 
-— Cento e quarenta ectons.
-
-— Na volta anterior, cento e vinte. Você pode fazer melhor.
+— Na volta anterior você conseguiu em cento e vinte. Faça de novo.
 
 Quando se inclinou para reiniciar a simulação, o cordão escapou de dentro da gola e uma das pedras bateu de leve contra a mesa. A mãe baixou os olhos.
 
@@ -62,11 +62,11 @@ Ela passou o cordão pela cabeça e o entregou. A mãe examinou as pedrinhas, de
 
 — Quem lhe deu isto?
 
-— Uma mulher que trabalhava lá embaixo. Ela fazia um monte dessas coisas. Me ensinou a enrolar o fio.
+— Uma mulher lá de baixo. Ela faz um monte dessas coisas, mãe. Até me ensinou a enrolar o fio. Eu posso fazer um pra você também.
 
-— E você foi autorizada a descer?
+— Dei-lhe autorização para descer?
 
-A menina sabia que o homem que a acompanhara naquela ocasião podia perder o posto. Baixou a cabeça.
+A menina olhou para as mãos do homem que a havia trazido até a sala. Sabia que aquele que a acompanhara naquela ocasião podia perder o posto.
 
 — Eu não fui sozinha.
 
@@ -104,9 +104,11 @@ Amanda subiu pela rampa carregando o próprio cinturão de armas. Vek vinha atr�
 
 — Tem outro lugar bem ali, Jasmey.
 
-— E cadê os controles daquele lado?
+— Daquele lado eu vou ficar olhando a cara desse filho da puta pilotar.
 
-— Quer que eu vá buscar uns pra ti?
+Amanda deixou o cinturão sobre o assento vazio.
+
+— Então olha a cara dele enquanto me ajuda a prender isto aqui.
 
 Eric começou a rir. Jasmey esperou que o sujeito se levantasse, mas o desgraçado continuou examinando os indicadores. Já ia puxá-lo da cadeira quando viu o Sr. Peron passar pela escotilha.
 
@@ -130,9 +132,9 @@ O Sr. Peron entregou o equipamento a Amanda.
 
 Eric virou a cabeça.
 
-— A capitã vai com a gente?
+— A capitã? — Eric voltou a conferir o registro. — Ela vai embarcar com a gente, senhor?
 
-— A missão será conduzida pela Lebargan. Vocês receberão as instruções dela.
+— A Desforra vai receber as instruções diretamente dela. A Lebargan conduzirá a missão.
 
 Jasmey esqueceu por um instante o assento. Tinha participado de operações autorizadas por Nastácia, mas nunca com a capitã acompanhando tão de perto o trabalho de sua equipe. A mulher costumava delegar a Jelles a distribuição das missões menores. Quando aparecia pessoalmente na doca, os Dales interrompiam até as brigas.
 
@@ -240,7 +242,7 @@ O Major bateu com os nós dos dedos na primeira caixa.
 
 Amanda verificou a base da plataforma.
 
-— O bastante pra tu poder ajudar, se quiser.
+— O bastante pra valer a pena ter vindo esse braço enorme contigo — respondeu Amanda, passando-lhe uma das alças da plataforma.
 
 Jasmey riu. O Major olhou para ela, mas Peron já estava pedindo que verificassem os pontos de fixação. A jovem prendeu os cabos aos suportes inferiores. Vek ligou os pequenos compensadores gravitacionais da plataforma, um deles de cada lado. Quando o Sr. Peron acionou o módulo de tração, as caixas começaram a deslizar pelo piso.
 
@@ -348,17 +350,19 @@ O impulso dos propulsores fez a Desforra recuar. A carga se deslocou dentro das 
 
 Jasmey foi até a cabine assim que a embarcação estabilizou. Pelo visor, viu a Limiar Estelar se afastar, girando devagar. Parte do corredor telescópico continuava presa ao transporte. Eric havia conseguido corrigir a trajetória usando o propulsor esquerdo e as unidades auxiliares.
 
-— Dá pra voltar? — perguntou Jasmey.
+— Perdeu o direito, Eric?
 
-— Se ninguém tiver a brilhante ideia de pedir mais uma manobra, dá.
+— Perdi. Se tu ficar quieto, eu consigo levar essa merda de volta com o esquerdo.
 
 Jasmey se acomodou no assento auxiliar e começou a conferir os indicadores. Eric tinha conseguido afastá-los da região de maior risco, mas a Desforra demoraria um pouco mais a retornar à Lebargan.
 
-— Tu pilotou bem.
+— Tu pilotou bem, cara.
 
-Eric virou o rosto, surpreso.
+Eric abriu um sorriso e levou a mão ao comunicador.
 
-— Repete aí. Vou gravar.
+— Sr. Peron, o Badrock acabou de dizer uma coisa que eu gostaria de registrar...
+
+Jasmey afastou-lhe a mão do botão.
 
 — Vai se foder.
 
@@ -470,9 +474,7 @@ Jasmey riu, mas Peron fechou o painel.
 
 — Ia arranjar outro jeito.
 
-— Qual?
-
-Jasmey lembrou-se do peso da moldura quando tentara levantá-la. Lembrou-se também da abertura no corredor, da voz de Eric e do alerta que aparecera no traje de Vek. Tentou imaginar como teria conseguido retirar o amigo sozinho.
+Peron esperou. Jasmey lembrou-se do peso da moldura quando tentara levantá-la. Lembrou-se também da abertura no corredor, da voz de Eric e do alerta que aparecera no traje de Vek. Tentou imaginar como teria conseguido retirar o amigo sozinho.
 
 — Não sei, senhor.
 
@@ -510,7 +512,13 @@ Jasmey puxou um banco para perto da cama.
 
 — Na próxima eu deixo.
 
-Jasmey percebeu o Sr. Peron junto à entrada da enfermaria quando Amanda ergueu o pacote de comida para oferecer-lhe um pouco. O velho aceitou e pediu que guardassem o restante antes que o médico voltasse.
+Vek tentou devolver-lhe o painel, mas Jasmey o colocou sobre a mesa ao lado da cama. Eric empurrou o pacote de comida para mais perto do amigo.
+
+— Vai, come antes que o médico apareça. Se te pegarem, a ideia foi do Badrock.
+
+— Filho da puta — resmungou Jasmey.
+
+Amanda ergueu o pacote para oferecer um pouco ao Sr. Peron, que estava junto à entrada da enfermaria. O velho aceitou e pediu que guardassem o restante antes que o médico voltasse.
 
 A Desforra retornou ao serviço algumas voltas depois. Vek ainda caminhava com dificuldade quando apareceu na doca para assistir ao primeiro teste dos propulsores reparados. Eric estava no assento de comando. Dessa vez, Jasmey ocupou o lugar ao lado dele.
 
@@ -542,7 +550,7 @@ O Major aproximou-se da mesa.
 
 — A mulher tava com a Zella naquela reunião.
 
-— Eu sei. Ela conhece a instalação. O encarregado não consegue fazer o serviço sem ajuda.
+— Eu sei onde ela tava, Major. O encarregado já tentou fazer o serviço com os homens que sobraram. Foi ele que veio me pedir a Elara.
 
 Vek mostrou a solicitação. A capitã leu os nomes e as funções que exerceriam.
 
@@ -564,7 +572,9 @@ Ela ampliou o mapa. A estrela e os corpos que a circundavam apareceram na proje�
 
 Vek consultou a relação.
 
-— Aqui só consta uma, capitã. A outra mais próxima fica além da órbita do planeta.
+Vek conferiu a escala do mapa e ampliou a área indicada.
+
+— Só conseguimos recuperar o registro desta aqui, capitã. A outra mais próxima fica além da órbita do planeta.
 
 — Exiba o registro de origem.
 
