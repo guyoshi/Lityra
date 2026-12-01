@@ -42,7 +42,7 @@ Lembrava. Tinha ficado um tempão segurando aquela porra de bicho enquanto a mul
 
 Ela permaneceu segurando minha mão.
 
-— Não é uma questão de equipamento, querido. Eu a examinei. Sinto muito.
+— Eu a examinei, querido. Sinto muito.
 
 Afastei a mão da mulher. Tava com uma puta vontade de subir até o quarto da Luna, pegar o corpo dela e trazer praquela sala. Talvez a Engenheira tivesse deixado de examinar alguma coisa. Talvez precisasse dos aparelhos que tinha no laboratório.
 
@@ -168,7 +168,7 @@ Fiquei mexendo na junta do indicador de metal.
 
 — Tentou explicar a ela por que suspeita disso?
 
-— A desgraçada nem quis me ouvir. Disse que precisava mostrar alguma prova.
+— Tentei. Ela disse que precisava mostrar alguma prova.
 
 A Engenheira assentiu.
 
@@ -228,7 +228,7 @@ A mulher ampliou uma das leituras.
 
 Lembrei da Vivian tentando levantar da cadeira na primeira vez em que me salvou. O Hardman tinha precisado segurar a desgraçada.
 
-— Ela tentou salvar um amigo nosso. O Genrir. Tava com as mãos em cima do ferimento, mas não adiantou porra nenhuma.
+— Ela tentou salvar um amigo nosso. O Genrir. Mas a gente perdeu ele mesmo assim.
 
 A mulher fechou o aparelho e colocou-o sobre o colo.
 
@@ -326,7 +326,7 @@ A mulher aproximou a cadeira da minha.
 
 Olhei para o reflexo do meu braço no vidro.
 
-— Se voltar pra lá, posso perder mais gente.
+— Se voltar pra lá, vou perder mais gente.
 
 — É possível.
 
@@ -336,9 +336,9 @@ Olhei pra ela. Esperava que me dissesse alguma coisa diferente.
 
 — Porque você havia escolhido salvar alguém, mesmo quando sabia o que poderia lhe acontecer.
 
-— Não consegui salvar todo mundo naquela merda de planeta.
+— E se eu não tivesse conseguido?
 
-— Eu sei. Mas você não precisou ter certeza de que conseguiria para tentar.
+— A escolha teria sido a mesma, querido.
 
 Lembrei de quando o Jelles mandou que atirássemos em todos aqueles dekraazianos. Lembrei também dos dekraazianos que estavam vivos quando me recusei a obedecer. Não fazia a menor ideia de onde estariam agora.
 
