@@ -242,7 +242,8 @@
       "signupAvailable": false,
       "series": "Spacetheft",
       "order": 3,
-      "artBase": "https://guyoshi.github.io/dimensoesinfinitassite/assets/books/spacetheft/o-imperio-prateado/"
+      "artBase": "https://guyoshi.github.io/dimensoesinfinitassite/assets/books/spacetheft/o-imperio-prateado/",
+      "cover": "assets/covers/spacetheft-3.webp?v=68904561d9fba228"
     },
     {
       "id": "spacetheft-4",
