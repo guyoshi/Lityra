@@ -26,7 +26,7 @@ Hardman apontou pra uma cadeira vazia.
 
 Sentei perto do androide. Galáxia segurava a peça junto ao ombro dele, tentando acertar a posição dos encaixes.
 
-— Se sentir alguma coisa diferente quando eu encaixar isso, me avisa, querido.
+— Se sentir alguma coisa diferente quando eu encaixar isso, me avisa.
 
 — Não senti nenhuma alteração até agora.
 
@@ -78,9 +78,9 @@ June olhou pra Ulysses.
 
 A mãe do rapaz ferido ficou olhando pra Clutcher. Disse que não queria mais o sujeito trabalhando perto dos alojamentos.
 
-Ulysses perguntou o que eu achava. Tive uma vontade do caralho de mandar que tirasse o desgraçado dali. Mas lembrei da quantidade de vezes em que saíra da Lebargan e entrara na casa de alguém porque um capitão me dissera que precisava de alguma coisa.
+Ulysses perguntou o que eu achava. Tive vontade de mandar que tirasse o Clutcher dali. Mas lembrei da quantidade de vezes em que saíra da Lebargan e entrara na casa de alguém porque um capitão me dissera que precisava de alguma coisa.
 
-— E depois que mandar ele embora, meu caro? Vai deixar o desgraçado voltar pro mesmo posto onde arranjou aquela merda de acordo? A gente nem sabe se o filho da puta conhece mais gente aqui.
+— E depois que mandar ele embora, meu caro? Vai deixar o desgraçado voltar pro mesmo posto onde arranjou aquele acordo? A gente nem sabe se o filho da puta conhece mais gente aqui.
 
 O homem junto à parede fez menção de responder, mas Stellar se adiantou. Queria conferir com Clutcher as encomendas e os contatos que ele utilizava antes de permitir que saísse sozinho.
 
@@ -174,7 +174,7 @@ Hardman havia colocado o painel portátil sobre uma bancada menor. Seel estava d
 
 — Olha aqui, Badrock — disse Nox.
 
-O sujeito abriu uma relação de solicitações comerciais. Tinha uma porrada de números e palavras que, na minha opinião, podiam ter sido organizados de um jeito que não exigisse a ajuda de três desgraçados pra entender.
+O sujeito abriu uma relação de solicitações comerciais. Tinha uma porrada de números e palavras que, na minha opinião, podiam ter sido organizados de um jeito que não exigisse a ajuda de três sujeitos pra entender.
 
 Nox apontou pra uma das linhas.
 
@@ -193,6 +193,26 @@ Olhei pro Seel.
 — É a mesma merda que fizeram com ele, Hardman?
 
 — Estes registros descrevem procedimentos para organismos vivos, Jasmey. No caso de Seel, foram substituídas informações armazenadas em componentes artificiais.
+
+O androide aproximou-se da bancada.
+
+— Os responsáveis solicitavam autorização dos indivíduos submetidos ao procedimento?
+
+Nox examinou os campos do arquivo.
+
+— Não encontrei nada sobre isso aqui.
+
+— E tem gente que paga pra mudar a própria cabeça? — perguntei.
+
+— Não sei quem paga a conta nesses casos — respondeu Nox. — Mas imagina um sujeito que tentou abrir um negócio, perdeu tudo e nunca mais quis tentar. O que acha que acontece se ele se lembrar de ter construído a maior companhia do sistema?
+
+— Vai sair gastando dinheiro pra caralho.
+
+Kord riu. Hardman aproximou o painel.
+
+— Talvez volte a tentar. A lembrança pode mudar a confiança que tem em si mesmo, Jasmey. Não lhe daria dinheiro nem garantiria que soubesse administrar uma companhia.
+
+— E ainda vai ter que trabalhar, né? Que merda.
 
 Nox mostrou a relação de entregas associadas ao serviço. Várias entradas tinham o mesmo destino. Pedi que ampliasse uma delas.
 
@@ -242,7 +262,7 @@ O menino usava um bracelete.
 
 — Amplia isso aqui.
 
-Nox fez o que pedi. Conhecia a porra daquele aparelho. Tinha usado um igual durante boa parte da minha vida. A proteção era menor que a que me deram quando saí da Ala 66.
+Nox fez o que pedi. Conhecia aquele aparelho. Tinha usado um igual durante boa parte da minha vida. A proteção era menor que a que me deram quando saí da Ala 66.
 
 — É um bracelete Dale — falei.
 
@@ -294,15 +314,13 @@ O sujeito abriu a identificação de uma embarcação. Tinha a proa destruída e
 
 Nox ampliou o manifesto. Reconheci o nome do transporte e me inclinei sobre a bancada.
 
-— Volta pra imagem da nave, Nox. Puta merda, deixa eu ver aquela abertura outra vez.
+— Volta pra imagem da nave, Nox. Deixa eu ver aquela abertura outra vez.
 
 O sujeito abriu a imagem anterior. Reconheci a extensão do casco que faltava junto à seção de carga.
 
 — Limiar Estelar.
 
-Kord olhou pra mim.
-
-Kord aproximou-se da bancada.
+Kord olhou pra mim e aproximou-se da bancada.
 
 — Badrock?
 
@@ -312,7 +330,7 @@ Nox abriu o registro do serviço. A identificação da missão aparecia junto a 
 
 731.
 
-Tinha visto aquele número quando Jelles nos mostrou a nave que precisávamos encontrar. Lembrava do Major reclamando porque um dos lacres havia sido danificado. Lembrava até do Vek tentando comer enquanto a Amanda mandava que terminasse de vestir o traje.
+Tinha visto aquele número quando Jelles nos mostrou a nave que precisávamos encontrar. Lembrava do Major mostrando o lacre danificado no painel. Lembrava até do Vek tentando comer enquanto a Amanda mandava que terminasse de vestir o traje.
 
 — A gente levou três caixas de lá.
 
@@ -320,7 +338,11 @@ Hardman perguntou se eu conhecia o conteúdo.
 
 — A Nastácia mandou que não abríssemos nenhuma. Tinha um lacre quebrado quando voltamos.
 
-Nox destacou uma parte do registro. A confirmação de recebimento mencionava a avaria de um dos lacres. A linha seguinte registrava a aceitação do volume após uma verificação.
+Nox destacou uma parte do registro. A confirmação de recebimento mencionava a avaria de um dos lacres. Havia uma conferência realizada a bordo da Lebargan antes da entrega definitiva. O nome do responsável aparecia junto à identificação da equipe.
+
+— Peron — li.
+
+Lembrei do velho pedindo autorização pra acompanhar aquela conferência. Nem tinha prestado muita atenção na época. A linha seguinte registrava a aceitação do volume.
 
 Olhei pro engenheiro.
 
@@ -336,7 +358,7 @@ Apontei pro registro de recebimento.
 
 Nox abriu o documento ao qual o registro estava associado. O serviço de recuperação constava entre as operações da Lebargan aceitas para compensar o valor de algumas entregas. A mesma identificação aparecia na relação que incluía as crianças.
 
-Afastei a cadeira. Tinha passado tantas voltas tentando aprender a pilotar aquela porra de Desforra de um jeito que impressionasse a Nastácia. Quando consegui, a mulher me botou pra transportar umas caixas e eu quase perdi o Vek pra trazer o carregamento de volta.
+Afastei a cadeira. Tinha passado tantas voltas tentando aprender a pilotar a Desforra de um jeito que impressionasse a Nastácia. Quando consegui, a mulher me botou pra transportar umas caixas e eu quase perdi o Vek pra trazer o carregamento de volta.
 
 Hardman esperou que eu tornasse a olhar pra ele.
 
@@ -348,13 +370,17 @@ O sujeito ficou quieto.
 
 Lembrei do Sr. Peron perguntando o que teria feito pra salvar Vek se ele não estivesse lá. Tinha achado aquela missão uma merda porque não ganhei outra viagem com a capitã. O velho ficou me ensinando a planejar a retirada enquanto descarregavam as caixas em algum depósito da nave.
 
-— O Sr. Peron tava com a gente — falei. — Também não abriram as caixas na frente dele.
+— O Sr. Peron tava com a gente — falei. — Pelo visto deixaram ele examinar uma das caixas depois que voltamos.
 
-Hardman apontou pro documento.
+— Peron era o Dale que lhe deu o orbe?
 
-— Não temos como saber o que ele conhecia.
+— Era, Hardman.
 
-Assenti. Queria que o velho estivesse ali pra me responder.
+— Ele lhe contou alguma coisa sobre essa conferência?
+
+— Não, cara.
+
+Queria que o velho estivesse ali pra me responder.
 
 Seel perguntou ao Nox se os registros das operações também incluíam as equipes de reconhecimento da Lebargan. O sujeito procurou algumas identificações que o androide lhe mostrou e encontrou correspondências, embora não conseguisse determinar a que todas se referiam.
 
@@ -480,7 +506,7 @@ Hardman desligou o próprio painel e fechou o estojo.
 
 — Posso.
 
-O engenheiro saiu. Fui atrás do desgraçado, que já tava perto das bancadas de cultivo.
+O engenheiro saiu. Fui atrás do engenheiro, que já tava perto das bancadas de cultivo.
 
 — Que foi agora?
 
@@ -532,7 +558,7 @@ Tive vontade de arrancar o painel da mão do careca.
 
 — Onde é que você tá, porra?
 
-— A Lebargan apareceu perto de uma das rotas que a gente tava usando. Um dos transportes que faz serviço pra nós avisou. Consegui me aproximar o suficiente pra confirmar.
+— A gente tava esperando uma entrega quando apareceram duas naves dos Dales. Pediram nossa identificação antes de liberar o transporte que vinha pra cá. Quando o cara mandou a relação das cargas, os Dales encontraram a identificação da Fera nos registros. Começaram a vir atrás da gente. A Lebargan saiu do campo de ocultação pouco depois.
 
 Hardman voltou à oficina assim que ouviu o nome da Lebargan no comunicador. Passou por mim e se aproximou de Kord.
 
@@ -540,11 +566,11 @@ Hardman voltou à oficina assim que ouviu o nome da Lebargan no comunicador. Pas
 
 O barbudo encaminhou outra informação. Kord abriu a carta e tentou localizar a região indicada.
 
-— Tô seguindo a nave, irmão. Queria saber pra onde eles tão indo antes de voltar.
+— Tô tentando sair daqui, irmão. Não conseguimos gente suficiente pra preparar todas as máquinas. A Vega tá tentando arranjar uma saída, mas tem nave vindo pelos dois lados.
 
-— TÁ SEGUINDO A LEBARGAN, PORRA?
+— PORRA, IRMÃO! Manda todo mundo se preparar pra sair da Fera se precisar!
 
-— De longe, Jasmey. Ainda não...
+— Já tô fazendo isso. A gente vai tentar alcançar...
 
 A voz desapareceu. Kord tentou recuperar a comunicação e pediu que o barbudo repetisse a informação.
 
@@ -552,15 +578,15 @@ A voz desapareceu. Kord tentou recuperar a comunicação e pediu que o barbudo r
 
 Ouvi um ruído e depois a voz dele novamente.
 
-— ... aproximação. Vou tentar mudar...
+— ... não conseguimos fazer a dobra...
 
-— PARA DE SEGUIR ESSA PORRA! — gritei. — Sai daí, irmão. Manda o piloto se afastar!
+— SAI DAÍ, IRMÃO!
 
 O careca tentou encaminhar a instrução pelo mesmo canal. Nenhuma confirmação apareceu.
 
 Hardman aproximou-se do painel e examinou a última posição recebida.
 
-— Temos de considerar que a comunicação pode ter sido interrompida pelo afastamento da Fera ou pelo relé. Não sabemos se foram detectados.
+— Temos de considerar que a comunicação pode ter sido interrompida pelo afastamento da Fera ou pelo relé. Não sabemos se conseguiram sair da região.
 
 — E se foram?
 
@@ -614,7 +640,7 @@ Madame pediu que deixássemos com ela os contatos necessários caso precisassem 
 
 — Qual é o nome dessa música?
 
-— É uma das minhas, querido. Ainda não dei nome pra ela.
+— É uma das minhas. Ainda não dei nome pra ela.
 
 Ele assentiu e veio conosco.
 

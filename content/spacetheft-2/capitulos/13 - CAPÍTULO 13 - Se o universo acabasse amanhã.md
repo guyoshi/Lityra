@@ -1,4 +1,4 @@
-O mar de Lylac era violeta. Eu achava que fosse alguma merda que tinham colocado na água até Hardman explicar que a cor vinha de organismos que viviam perto da superfície. Quanto mais perto das pedras, mais escura ficava a água. A areia era fina e quase branca. Quando o vento levantava os grãos, eles brilhavam um pouco sob a luz da estrela.
+O mar de Lylac era violeta. Eu achava que fosse alguma coisa que tinham colocado na água até Hardman explicar que a cor vinha de organismos que viviam perto da superfície. Quanto mais perto das pedras, mais escura ficava a água. A areia era fina e quase branca. Quando o vento levantava os grãos, eles brilhavam um pouco sob a luz da estrela.
 
 — Não engula essa água, Jasmey. Nem sei o que vive nela.
 
@@ -38,7 +38,7 @@ Kurt estendeu a mão pro engenheiro.
 
 — Vem dar uma volta.
 
-Hardman guardou a ferramenta na bolsa e olhou pra mim antes de pegar a mão do sujeito. Não falei nada. Até porque queria ver até onde ia aquela porra.
+Hardman guardou a ferramenta na bolsa e olhou pra mim antes de pegar a mão do sujeito. Não falei nada. Até porque queria ver o que o sujeito ia fazer.
 
 Fiquei vendo os dois se afastarem. Eu já tinha visto o Hardman se afastar de gente que só queria lhe dar um abraço. Dessa vez, foi ele que apertou a mão do Kurt antes de atravessarem as pedras.
 
@@ -98,7 +98,7 @@ Vivian bateu as mãos no ritmo da música. O careca começou de novo, bem mais a
 
 Amanda tava andando junto à água com Genrir. O sujeito tinha deixado o tapa-olho sobre a toalha. Andava do lado dela com o rosto virado pro mar.
 
-— O Eric ia ficar doido com aquela porra de nave — disse Genrir, apontando pra uma embarcação que voava longe, rente à água. — Ia querer fazer aquilo com a primeira subnave que arranjasse.
+— O Eric ia ficar doido com aquela nave — disse Genrir, apontando pra uma embarcação que voava longe, rente à água. — Ia querer fazer aquilo com a primeira subnave que arranjasse.
 
 Amanda acompanhou a embarcação com os olhos.
 
@@ -116,7 +116,7 @@ Amanda sorriu um pouquinho.
 
 Genrir começou a rir.
 
-— Tinha que ter visto o Eric quando o cara da inspeção achou as peças. Até o desgraçado do Badrock ia ficar sem saber o que dizer.
+— Tinha que ter visto o Eric quando o cara da inspeção achou as peças. Até o Badrock ia ficar sem saber o que dizer.
 
 — Passou o resto do turno tentando convencer a gente de que o problema era o controle — continuou Amanda.
 
@@ -240,7 +240,7 @@ Ergui um dos pés e chutei a água. Um monte de pontos azuis voou na direção d
 
 — JASMEY!
 
-Comecei a rir. Luna chutou água na minha cara. Corri atrás dela. A desgraçada tentou sair do meu alcance, mas consegui agarrá-la pela cintura. Ela virou-se rindo, colocou os braços em torno do meu pescoço e tentou me jogar pra trás.
+Comecei a rir. Luna chutou água na minha cara. Corri atrás dela. Ela tentou sair do meu alcance, mas consegui agarrá-la pela cintura. Ela virou-se rindo, colocou os braços em torno do meu pescoço e tentou me jogar pra trás.
 
 — Tu tá tentando derrubar um dos melhores pilotos dessa porra de galáxia, Luna.
 
@@ -304,7 +304,7 @@ Ela riu, mas logo voltou a olhar pro mar.
 
 — Tô falando sério, Badrock. Nem uma nave enorme ia resolver isso.
 
-Olhei pro céu. Pensei num lugar onde ninguém precisasse trabalhar e onde desse pra deixar uma nave estacionada sem correr o risco de roubarem aquela merda.
+Olhei pro céu. Pensei num lugar onde ninguém precisasse trabalhar e onde desse pra deixar uma nave estacionada sem correr o risco de roubarem a nave.
 
 — Ia atrás de uma nave, acho. Botava todo mundo dentro, procurava um lugar bonito e ficava bebendo até acabar a bebida.
 
@@ -344,7 +344,7 @@ Luna apoiou o copo na areia.
 
 — E se arranjasse a chave? Ia entrar lá mesmo com a Nastácia dentro?
 
-— Ia. Pelo menos teria uma chance de tomar aquela porra.
+— Ia. Pelo menos teria uma chance de tomar a Lebargan.
 
 Luna ficou olhando pra mim.
 
@@ -388,11 +388,11 @@ Voltamos quando o pessoal já tava recolhendo as coisas. Hex nos recebeu com um 
 
 Kurt vinha carregando a bolsa de Hardman. O engenheiro caminhava ao lado dele, com um sorriso que desapareceu assim que me viu.
 
-— E aí, Hardman? Conseguiu passar um turno inteiro sem consertar uma porra de máquina?
+— E aí, Hardman? Conseguiu passar um turno inteiro sem consertar uma máquina?
 
 — Consegui, Jasmey. E gostei bastante.
 
-Kurt sorriu pro engenheiro. Amanda apareceu carregando as bandejas de Buni. Genrir vinha atrás, segurando as pedras brancas que o grandalhão tinha recolhido.
+Kurt sorriu pro engenheiro. Luna chamou-o pra perguntar alguma coisa a respeito dos registros de partida. O sorriso sumiu antes que o sujeito fosse até ela. Amanda apareceu carregando as bandejas de Buni. Genrir vinha atrás, segurando as pedras brancas que o grandalhão tinha recolhido.
 
 — Não acredito que tô levando pedra pra nave — disse ele.
 

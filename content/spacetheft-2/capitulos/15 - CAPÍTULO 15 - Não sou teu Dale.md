@@ -40,7 +40,7 @@ Hardman colocou outra peça na articulação.
 
 — Tente dobrar o cotovelo agora. Devagar.
 
-A porra do cotovelo se mexeu, com um pequeno ruído no final do movimento. Hardman impediu que tentasse esticá-lo com força.
+O cotovelo se mexeu, com um pequeno ruído no final do movimento. Hardman impediu que tentasse esticá-lo com força.
 
 — Para pilotar, basta. Mas não use o braço para golpear ninguém. Se travar de novo, talvez não consiga consertá-lo.
 
@@ -62,7 +62,7 @@ Buni tava colocando as bandejas de sementes perto da iluminação do alojamento 
 
 — Olha aqui, Jasmey! Tá vendo essas duas? A Vivian disse que, quando crescerem um pouquinho mais, a gente vai ter que deixar um espacinho entre elas.
 
-Aproximei-me. Não fazia a menor ideia de como o sujeito tinha conseguido fazer alguma coisa nascer naquela porra de nave. Sorriu quando me viu olhando pras sementes.
+Aproximei-me. Não fazia a menor ideia de como o sujeito tinha conseguido fazer alguma coisa nascer naquela nave. Sorriu quando me viu olhando pras sementes.
 
 Havia uma bandeja vazia junto à parede. Amanda tinha separado aquela pra ele, em Lylac.
 
@@ -346,6 +346,10 @@ O’reilly disse isso assim que voltou à Prosépina. Levantei a cabeça.
 
 — Vou com o Kord e a Vivian. Não queria que o grandão fosse sozinho, irmão, mas não deu tempo de pegar aquela embarcação. Vamos na próxima.
 
+— Porra, O’reilly, você sabe que aquela mensagem pode ser uma mentira.
+
+— Sei. E é por isso mesmo que não quero deixar o Buni sozinho. Se chegasse uma mensagem dessas sobre minha mãe, não ia conseguir ficar aqui esperando, irmão.
+
 Kord entrou carregando a bolsa.
 
 — O’reilly, tem um transporte de carga que aceita passageiro. Sai daqui a pouco.
@@ -518,21 +522,31 @@ Ela assentiu. Não me abraçou.
 
 Quando o pessoal saiu, a nave ficou silenciosa pra caralho.
 
-O instrumento de Kord não tava mais junto à mesa. O’reilly tinha levado o enfeite de vidro que comprara em Lylac. Genrir deixou uma das embalagens de comida aberta sobre o assento. As bandejas de Buni continuavam no alojamento. Fui até lá e olhei pros brotos. Não sabia nem quanto de água precisava colocar naquela merda.
+O instrumento de Kord não tava mais junto à mesa. O’reilly tinha levado o enfeite de vidro que comprara em Lylac. Genrir deixou uma das embalagens de comida aberta sobre o assento. As bandejas de Buni continuavam no alojamento. Fui até lá e olhei pros brotos. Não sabia nem quanto de água precisava colocar nas bandejas.
 
 Voltei à cabine. Hardman examinava o mapa.
 
-— E tu, Hardman? Vai pegar o próximo transporte também?
+— E você, Hardman? Vai pegar o próximo transporte também?
 
-— Vou a Valon. Ainda acredito que o Astrolábio possa nos ajudar a enfrentar a Lebargan.
+— Pensei em ir com eles. Mas O’reilly conhece os riscos e não vai deixar Buni sozinho. Amanda não tem como pedir a nossa ajuda.
+
+O engenheiro apontou pro mapa.
+
+— Vou a Valon. Ainda acredito que o Astrolábio possa nos ajudar a entrar na Lebargan.
 
 — Tá vendo? Pelo menos alguém...
 
 Ele virou o assento.
 
-— Deixe-me terminar, Jasmey. Quero encontrar Amanda. E não quero que outro povo passe pelo que o meu passou. É por isso que fico. Não porque você mandou.
+— Deixe-me terminar, Jasmey. Você não tinha o direito de esconder aquela mensagem do Buni. Se eles voltarem antes de sairmos deste sistema, quero saber o que aconteceu. E, se precisarem de nós, teremos de rever esta viagem.
 
-Não sabia o que dizer ao engenheiro. Queria que o desgraçado voltasse a olhar pro mapa. Quando voltou, fiquei olhando pro visor. Luna entrou com Kurt.
+Olhei pro mapa.
+
+— Tá bom, Hardman.
+
+— Quero encontrar Amanda. Quero examinar o Astrolábio e descobrir como impedir o que fizeram em Kaséia. É por isso que fico. Não porque você mandou.
+
+Não sabia o que dizer ao engenheiro. Queria que o engenheiro voltasse a olhar pro mapa. Quando voltou, fiquei olhando pro visor. Luna entrou com Kurt.
 
 — A gente pode partir quando quiser — disse ela.
 

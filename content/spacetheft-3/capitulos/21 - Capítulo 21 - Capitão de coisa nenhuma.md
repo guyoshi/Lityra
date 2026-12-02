@@ -1,6 +1,6 @@
-A tempestade já ocupava uma porrada de espaço na imagem do piloto quando deixamos a superfície de Dekraaz. Conduzi a Costurada pra longe da região indicada e mantive a trajetória até que pudéssemos utilizar os instrumentos sem a interferência das descargas.
+A tempestade havia se afastado do vale e ainda ocupava uma porrada de espaço na imagem do piloto quando deixamos a superfície de Dekraaz. Conduzi a Costurada pra longe da região indicada e mantive a trajetória até que pudéssemos utilizar os instrumentos sem a interferência das descargas.
 
-Tivemos de fazer outra parada durante o caminho de volta. O’reilly foi direto ao serviço de mensagens e demorou tanto a retornar que comecei a achar que o sujeito tinha encontrado algum trabalho melhor naquele lugar.
+Alcançamos o posto que havíamos marcado no caminho de volta, ainda com a reserva de emergência intacta. O’reilly foi direto ao serviço de mensagens. Queria saber se alguém tinha respondido aos pedidos que deixara nos postos anteriores sobre a mãe, além de procurar notícias da Fera. Demorou tanto a retornar que comecei a achar que o sujeito tinha encontrado algum trabalho melhor naquele lugar.
 
 Hardman aproveitou pra comprar umas peças. Fiquei junto à plataforma com Vivian e Silver, que tinha descoberto uma máquina capaz de fazer desenhos sobre as embalagens de comida. A garota colocou uma embalagem vazia no lugar indicado e observou as linhas coloridas aparecerem sobre o material.
 
@@ -18,19 +18,9 @@ O’reilly apareceu com o comunicador na mão.
 
 — Consegui uma resposta, irmão.
 
-Silver largou a embalagem sobre a bancada e veio olhar também. O barbudo mostrou o registro que recebera. Zekko havia encaminhado a posição de um posto onde a Fera aguardaria nosso contato. Não tava tão longe da região de Vésper quanto havíamos imaginado.
+Silver largou a embalagem sobre a bancada e veio olhar também. O barbudo mostrou o registro que recebera. A Fera havia mudado de posição desde o abastecimento da Costurada, e Zekko encaminhara as novas coordenadas. Não tava tão longe da região de Vésper quanto havíamos imaginado.
 
-— E a outra mensagem, irmão? A do Genrir?
-
-O’reilly abriu o registro que viera junto ao primeiro. O homem que trabalhava com Zekko havia colocado o nome de Genrir numa relação que ainda precisava ser encaminhada a alguns tripulantes. Não conseguiram localizar nenhum contato familiar entre os registros que tinham a bordo.
-
-— Mandei um aviso pra Alekta também — disse o barbudo. — Ela tava tentando encontrar um transporte que aceitasse trazer as peças da Dalia.
-
-O’reilly mostrou a resposta. Alekta queria saber se o caolho tinha deixado alguém na Lebargan que precisasse receber a notícia. O barbudo ainda não sabia o que dizer a ela.
-
-— Diz que a gente tentou, irmão.
-
-Ele guardou o comunicador.
+O’reilly conferiu também a resposta que Zekko havia enviado em particular sobre a família de Genrir. Não encontrara nenhum contato nos registros. O barbudo guardou o comunicador.
 
 — Tem mais uma coisa aqui — disse O’reilly. — Estão precisando que a gente leve umas unidades de filtragem.
 
@@ -44,7 +34,7 @@ Seguimos a trajetória que havia sido encaminhada na mensagem. Depois de algumas
 
 O careca abriu a projeção pros passageiros. Silver se aproximou do painel, e Buni começou a explicar a ela onde ficava a estufa. A garota ainda nem conseguia distinguir a proa quando o grandalhão mostrou o lugar onde o Obscuro comia.
 
-A Fera surgiu diante de nós com os mastros negros e as velas parcialmente recolhidas. Porra, sempre dava um certo prazer ver aquela coisa de longe. Quando nos aproximamos, porém, demorei a encontrar a doca que costumávamos utilizar. Quase todas as luzes de um dos lados da nave estavam apagadas.
+A Fera surgiu diante de nós com os mastros negros e as velas parcialmente recolhidas. Porra, sempre dava um certo prazer ver aquela coisa de longe. Quando nos aproximamos, porém, demorei a encontrar a doca que costumávamos utilizar. Na última vez, já tinha encontrado pouca gente na plataforma. Dessa vez, quase todas as luzes de um dos lados da nave estavam apagadas.
 
 O piloto chamou o comando da Fera. Recebemos a autorização de aproximação, mas o homem pediu que não atravessássemos a barreira antes que alguém conseguisse liberar o acesso à plataforma.
 
@@ -56,7 +46,7 @@ O homem que nos atendia disse que o responsável pelo serviço ainda estava acom
 
 Dois sinais luminosos acenderam-se perto da plataforma. Conduzi a Costurada até lá e consegui pousar sem que o Hardman precisasse falar porra nenhuma a respeito da unidade de correção.
 
-Zekko veio nos receber carregando uma das caixas vazias que utilizavam pra transportar ferramentas. O homem que operava a plataforma já tava preparando o acesso pra outra embarcação. O sujeito parou perto da escotilha, olhou pro lugar onde Genrir costumava esperar pra descer e pousou a caixa no chão.
+Zekko veio nos receber carregando uma das caixas vazias que utilizavam pra transportar ferramentas. O homem que operava a plataforma já tava preparando o acesso pra outra embarcação.
 
 — Capitão.
 
@@ -92,9 +82,9 @@ No comando, um dos pilotos tava comendo diante da projeção da nave. O sujeito 
 
 O’reilly abriu a relação dos trabalhadores. Havia vários avisos que o Zekko havia deixado pra ele. Alguns correspondiam a pedidos de pagamento, outros a coisas que precisávamos entregar em postos pelos quais já havíamos passado.
 
-— O pessoal saiu quando vocês mandaram a gente se afastar de Abissar? — perguntei.
+— Saiu mais gente desde que a gente abasteceu aqui? — perguntei.
 
-— Uma parte — respondeu o piloto. — Outros pediram pra desembarcar quando chegamos ao último posto. Tinha gente com família em outros sistemas. Disseram que não podiam esperar mais.
+— Saiu, capitão. Alguns já tinham pedido pra desembarcar depois de Abissar. Outros esperaram a chegada do último transporte. Tinha gente com família em outros sistemas. Disseram que não podiam esperar mais.
 
 O’reilly perguntou se haviam recebido o que lhes era devido.
 
@@ -114,7 +104,17 @@ Procurei os nomes que lembrava.
 
 O piloto mostrou a identificação de dois deles. Os outros constavam na relação dos trabalhadores que haviam desembarcado.
 
-O’reilly pediu que o deixasse terminar de conferir os registros antes de discutir a distribuição dos turnos. Fiquei olhando pra imagem da Fera.
+— Chama um desses dois pra organizar os turnos dos canhões por enquanto.
+
+O sujeito abriu a boca pra chamar o trabalhador pelo comunicador, mas virou-se pra mim.
+
+— E o Genrir, capitão? Pensei que ia voltar com vocês.
+
+Fiquei olhando pro nome dele na relação. Tentei responder.
+
+O’reilly balançou a cabeça. O piloto baixou o comunicador devagar. O homem que tava junto ao outro painel parou de mexer nos controles.
+
+O barbudo puxou a relação dos turnos pra perto de si e esperou um pouquinho antes de continuar. Fiquei olhando pra imagem da Fera.
 
 Aproximei a região de proa. Queria saber se ainda podíamos utilizar as outras docas. O piloto disse que uma delas continuava funcionando, embora tivessem deixado de receber embarcações por lá. O acesso à parte inferior havia sido bloqueado porque não havia pessoal suficiente pra manter a circulação de ar e acompanhar a movimentação das plataformas.
 
@@ -126,7 +126,7 @@ Olhei de novo pra extensão daquela porra de nave.
 
 O sujeito voltou a comer. Não sabia o que mais podia lhe perguntar. A porra da Fera continuava inteira no painel, e eu não conseguia utilizar nem metade dela.
 
-Deixei O’reilly trabalhando e fui procurar os outros.
+Pedi ao O’reilly que avisasse o restante do pessoal. O barbudo assentiu, e fui procurar os outros.
 
 Buni havia levado Silver até a estufa. Encontrei os dois junto à bancada onde o grandalhão guardava as sementes. Vivian tinha vindo junto. A garota tava olhando pra uma planta que se estendia pra fora do recipiente. Tinha posto uma das mãos debaixo de uma folha e esperava alguma coisa acontecer.
 
@@ -173,6 +173,16 @@ O careca examinou as duas peças.
 Kord deu uma risadinha. Dobrou a camisa e colocou-a na bolsa.
 
 Havia uma porrada de coisas que eu teria jogado fora se fossem minhas. O careca guardou quase tudo. Quando encontrei um registro de turnos entre as roupas, mostrei a ele. Kord folheou as anotações, reconheceu alguns dos nomes e disse que levaria uma cópia ao O’reilly antes de guardar o registro junto dos demais pertences.
+
+O careca esperou junto à porta. Tirei uma das botas que tinha ficado debaixo da cama e a pus na bolsa. Não lembrava de ter visto o Genrir limpar aquelas porras de botas uma vez sequer.
+
+— Ô, Kord. Não vai sozinho pras torres, tá?
+
+— Que porra eu vou fazer nas torres, Badrock?
+
+— Sei lá, cara. Se precisar ir, chama alguém.
+
+O careca olhou pra bolsa. Não discutiu comigo.
 
 Fechamos o quarto.
 
@@ -228,6 +238,10 @@ O’reilly pegou a ferramenta que Dotty lhe ofereceu e deixou a carne junto à a
 
 — Nem fodendo.
 
+Dotty trouxe uma das armações que o Tzough utilizava no dorso do bicho. Uma correia havia ressecado junto à fivela. O’reilly ajudou a mulher a substituí-la e ficou segurando a armação enquanto ela ajustava os encaixes.
+
+— Quando der pra descer em algum lugar, quero deixar ele esticar as asas — disse Dotty. — O coitado passa muito tempo fechado aqui.
+
 Ajudei os dois a guardar o recipiente vazio antes de voltar aos alojamentos.
 
 Na segunda volta, O’reilly começou a organizar os serviços junto ao Zekko. O barbudo havia encontrado trabalhadores que aceitavam fazer mais de uma função, desde que pudessem descansar entre os turnos. Rigel se ofereceu pra acompanhar as embarcações menores durante as horas em que Vega estivesse no comando.
@@ -264,9 +278,7 @@ Pedi que me mostrassem quais torres poderiam defender aquele lado da nave. O pil
 
 Na terceira volta, depois de completarmos duas inteiras a bordo, chamei nossos companheiros pro alojamento onde Buni tinha preparado comida. O grandalhão trouxe Silver. Vivian sentou-se com a garota, e Kord puxou uma cadeira pro O’reilly.
 
-Hardman deixou o painel sobre a mesa. Buni esperou que todos se servissem antes de estender a mão ao O’reilly. O barbudo pegou a mão do grandalhão e fez a oração que costumava fazer antes das refeições. Buni conhecia parte dela. Quando O’reilly terminou, o sujeito continuou de olhos fechados, mexendo os lábios.
-
-O’reilly abriu os olhos e viu que Buni ainda tava mexendo os lábios.
+Hardman deixou o painel sobre a mesa. Buni esperou que todos se servissem antes de estender a mão ao O’reilly. O barbudo pegou a mão do grandalhão e fez a oração que costumava fazer antes das refeições. Buni conhecia parte dela. Quando O’reilly abriu os olhos, o grandalhão ainda tava mexendo os lábios.
 
 — Terminou, irmão?
 
@@ -328,11 +340,21 @@ O piloto auxiliar havia voltado às funções na Fera. Concordamos em deixá-lo 
 
 — Vou deixar dois horários com a Stellar, se ela conseguir arranjar alguém que faça o serviço de mensagens. Se não chegar nada num deles, tenta no outro. Vou manter a Fera onde os transportes consigam nos encontrar.
 
-— Não vai arranjar uma porra de trabalho que precise sair daqui.
+— Não vai arranjar uma porra de trabalho que precise sair daqui. E vê o que esses caras vão querer que a gente transporte. Não quero a Cyrus atrás de nós outra vez.
 
-O’reilly sorriu.
+O’reilly começou a rir. Lembrei da pergunta que o Genrir tinha feito naquela prisão.
 
-— Pode deixar, capitão.
+— O caolho te perguntou se tinha matado alguém quando a Cyrus te chamou pra conversar. Nunca respondeu ao desgraçado.
+
+— Não foi por isso, irmão. Lembra das cargas que eu levava pra pagar o tratamento da minha mãe? A Sombra tinha me pegado por causa daquilo.
+
+— Achei que você tivesse dito que não foi por dinheiro.
+
+— Não era pra mim, Jasmey. Eu sabia que era proibido quando aceitei o serviço. Não me arrependo. Se minha mãe precisasse de mim daquele jeito outra vez, ia dar um jeito de ajudá-la.
+
+O barbudo puxou o painel pra perto.
+
+— Mas pode deixar, capitão. Vou procurar trabalho que a gente possa fazer por aqui.
 
 A Fera prosseguiu até uma região próxima de Vésper onde conseguíamos utilizar os serviços de transporte. O’reilly enviou à Stellar uma mensagem através do contato que utilizáramos quando estávamos em Noxara. Pediu que ela não mencionasse nossa carga a ninguém do terminal e que procurasse Madame antes de responder.
 
@@ -352,7 +374,7 @@ O sujeito ficou assustado e apertou a bolsa das sementes contra o corpo.
 
 — Mas eu mandei a mensagem!
 
-— Tô brincando, querido. Tava com saudade de vocês.
+— Tô brincando, grandão. Tava com saudade de vocês.
 
 Ela olhou pro Hardman, depois pra mim.
 
@@ -410,7 +432,11 @@ Madame examinou o rosto e os braços do grandalhão enquanto ele segurava os doi
 
 — A gente teve que ir até outro lugar. O O’reilly mandou a mensagem, mas não sei se chegou...
 
-Ela beijou o sujeito. Buni começou a contar o que pretendia trazer pros meninos. Madame pediu que deixasse as coisas pra depois. Quando viu Silver ao lado de Vivian, veio até nós.
+Ela beijou o sujeito. Buni começou a contar o que pretendia trazer pros meninos. Madame pediu que deixasse as coisas pra depois. Silver apertou a mão de Vivian.
+
+— Ele ficava feliz assim quando me via acordar. Será que vai me abraçar desse jeito quando me encontrar?
+
+A ruiva abaixou-se e abraçou a menina. Silver apoiou o rosto no ombro dela até Madame vir nos cumprimentar.
 
 — Oi, querida.
 
@@ -434,13 +460,35 @@ Madame começou a rir. Lumo ficou olhando pra Silver, e a garota ergueu a mão, 
 
 Galáxia cumprimentou Seel. O androide perguntou se Nox ainda utilizava a mesma oficina.
 
-— Continua lá, querido. Quer que eu te acompanhe depois?
+— Continua lá. Quer que eu te acompanhe depois?
 
 — Gostaria, sim.
 
 Ela sorriu e indicou o caminho dos alojamentos.
 
 Madame percebeu a ausência de Genrir antes de perguntar por O’reilly. Buni explicou o que havia acontecido. A mulher colocou a mão sobre o braço de Kord, que tava junto à Vivian, e ficou ali um pouco. Depois pegou Ziggy e pediu que fôssemos pra dentro.
+
+Galáxia voltou a olhar pro Seel.
+
+— Como você tá, Seel?
+
+— Meus componentes estão funcionando normalmente.
+
+— Não perguntei dos componentes, Seel.
+
+O sujeito olhou pro Kord.
+
+— Quando trabalho com Kord, às vezes penso em chamar Genrir. Mesmo quando não preciso da ajuda dele, gostaria que estivesse ali. Ainda não compreendo muito bem por quê.
+
+Galáxia pegou a mão dele. O androide não afastou a dela, mas continuava olhando pro Kord. A mulher apertou-lhe os dedos.
+
+— Sinto muito.
+
+— Quando tiver um momento disponível, gostaria de ouvi-la cantar — disse Seel.
+
+Ela ergueu a cabeça depressa.
+
+— Quando você quiser.
 
 Ulysses veio falar conosco quando Stellar encaminhou o aviso de chegada. O sujeito queria saber se o transporte havia sido acompanhado. Hardman explicou que nenhuma das embarcações que havíamos registrado durante a perseguição apareceu nos instrumentos durante a volta, e que a Fera permanecia afastada dos terminais do Império.
 
@@ -496,9 +544,7 @@ Encontramos June perto das bancadas de cultivo. Buni havia colocado as sementes 
 
 Silver tava sentada perto de Vivian. A garota segurava um dos pedaços de tecido que Madame utilizava pra limpar as mãos dos meninos. Ziggy estendeu a mão pra pegá-lo. Silver devolveu o tecido e observou Lumo brincar com uma das embalagens vazias.
 
-Ulysses olhou pra menina durante um tempo.
-
-Ulysses olhou pra mim, indicando a garota com a cabeça. Assenti.
+Ulysses observou a menina durante um tempo, depois se virou pra mim e indicou-a com a cabeça. Assenti.
 
 Silver ergueu a mão, repetindo o gesto que Vivian lhe mostrara quando chegou.
 
@@ -595,5 +641,53 @@ Olhei pra Silver. A menina tentava ensinar o sinal ao Lumo. O pequeno fechou os 
 — Acho que gostou de você, garota.
 
 Ela ficou olhando a mão do pequeno. Buni trouxe outro recipiente, e Madame chamou Ziggy pra perto deles.
+
+O grandalhão sentou-se no chão e cobriu o rosto com as mãos. Ziggy tentou afastar-lhe os dedos.
+
+— Cadê o papai?
+
+Buni abriu as mãos de uma vez.
+
+— ACHOU!
+
+Ziggy deu uma gargalhada, e o Lumo começou a rir também. O grandalhão repetiu a brincadeira umas três vezes antes de virar-se pra Silver.
+
+— Cadê o Buni?
+
+A menina inclinou a cabeça.
+
+— Atrás das suas mãos.
+
+Madame começou a rir. O grandalhão abriu os dedos.
+
+— Achou!
+
+Silver olhou pra Vivian, depois pra mim. A ruiva sorriu, e a menina tentou fazer o mesmo, mostrando todos os dentes. Buni ficou rindo da cara dela.
+
+— Não precisa procurar, Silver. Eu tô brincando.
+
+A menina aproximou-se e tocou na mão que ele havia abaixado. Vi umas linhas claras aparecerem junto ao pulso dela. O grandalhão parou de rir. Ficou olhando pra menina durante uns ectons e, quando ela soltou a mão dele, tinha lágrimas nos olhos.
+
+— Fiz errado? — perguntou Silver.
+
+Buni balançou a cabeça e limpou o rosto com a manga.
+
+— Não, menina. Obrigado.
+
+Madame sentou-se mais perto dele.
+
+— O que foi, meu amor?
+
+— Lembrei do meu irmão. Ele se escondia atrás dos cestos lá na fazenda. Eu sabia onde ele tava, mas ria mesmo assim.
+
+O grandalhão puxou Ziggy pro colo. Lumo agarrou um dos dedos dele.
+
+— Tinha tanto lugar pros meninos correrem, Madame. Eu sinto falta de casa. Queria levar vocês lá um dia.
+
+A mulher passou a mão pelo rosto dele.
+
+— Então vamos tentar, meu amor.
+
+Silver voltou a olhar pras mãos do Buni. Ele cobriu o rosto outra vez, e a menina esperou que abrisse os dedos. Dessa vez levantou as mãos pra esconder o próprio rosto. Ziggy começou a rir antes mesmo que ela as tirasse.
 
 Fiquei ali até terminarmos de comer.

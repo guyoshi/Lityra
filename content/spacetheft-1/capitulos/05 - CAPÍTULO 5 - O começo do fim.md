@@ -100,7 +100,7 @@ Larguei o garfo e me levantei.
 
 Eles se afastaram, sem entender por que o grande Badrock não queria ouvir mais elogios.
 
-Mais tarde, encontrei Eric encostado numa parede do corredor. Era difícil achar aquele desgraçado ocupado com alguma coisa.
+Mais tarde, encontrei Eric encostado numa parede do corredor. Era difícil achar o Eric ocupado com alguma coisa.
 
 — Ei. Onde tá sua irmã?
 
@@ -116,7 +116,7 @@ Ele riu de leve.
 
 — Dane-se.
 
-Já ia embora quando vi o símbolo do conselho no uniforme dele. A missão do asteroide ainda não saía da minha cabeça. Se alguém sabia quem tinha preparado aquela porra de missão, era o Eric.
+Já ia embora quando vi o símbolo do conselho no uniforme dele. A missão do asteroide ainda não saía da minha cabeça. Se alguém sabia quem tinha preparado aquela missão, era o Eric.
 
 — Escuta, sabe quem fez a análise do asteroide de ontem?
 
@@ -144,7 +144,7 @@ Saiu correndo. Pronto, tinha acabado de me poupar a pergunta.
 
 Lowell tentou me despistar pelos corredores. Eu não tava nem um pouco a fim de correr, mas, se aquele idiota achava que ia fugir de mim, tinha escolhido a profissão errada.
 
-Quando tentou se esconder atrás de uma pilastra, alcancei o desgraçado e o empurrei contra a parede. Os óculos caíram no chão. Pelo visto, o sujeito que tinha confundido água com benzeno ia precisar de óculos novos.
+Quando tentou se esconder atrás de uma pilastra, alcancei o sujeito e o empurrei contra a parede. Os óculos caíram no chão. Pelo visto, o sujeito que tinha confundido água com benzeno ia precisar de óculos novos.
 
 — Me solta! Eu tenho autorização pra sair, juro!
 
@@ -174,7 +174,7 @@ Dei um soco na cara dele. O nariz começou a sangrar e Lowell caiu de joelhos.
 
 — Foi o capitão! Mandou falsificar as medições. Disse que era uma simulação estratégica! Eu não sabia que iam mandar gente pra lá. Juro!
 
-Fiquei olhando pra ele. Então o desgraçado sabia que não havia água.
+Fiquei olhando pra ele. Então ele sabia que não havia água.
 
 Soltei a camisa dele. Lowell caiu sentado, tentando recuperar o fôlego.
 
@@ -352,11 +352,11 @@ Na doca, vi que íamos usar a Prosépina. O Klest quase babou.
 
 — É sério? Vamos na Prosépina?
 
-Klest adorava subnaves e nunca tinham deixado o desgraçado pilotar uma. Ele e o irmão gêmeo eram atiradores de elite, e os dois tinham sido recrutados por Jelles pros Nove. A gente nunca sabia qual deles tava na missão. Quando um sumiu no sistema Arcopeus 22, ficou a dúvida: será que tinha sido mesmo o irmão do Klest? Eu já tinha desistido de tentar descobrir.
+Klest adorava subnaves e nunca tinham deixado o sujeito pilotar uma. Ele e o irmão gêmeo eram atiradores de elite, e os dois tinham sido recrutados por Jelles pros Nove. A gente nunca sabia qual deles tava na missão. Quando um sumiu no sistema Arcopeus 22, ficou a dúvida: será que tinha sido mesmo o irmão do Klest? Eu já tinha desistido de tentar descobrir.
 
 — O capitão tá apostando alto nessa Aurora — comentou Samara.
 
-O corredor da Prosépina era todo de mármore, com uma trilha de LEDs até a cabine de comando. O Klest entrou cheirando o ar e murmurou que a nave ainda tinha cheiro de nova. Se deixassem, aquele desgraçado beijava o painel. Eric já tava examinando os comandos e perguntando se tinham alterado o sistema de impulso desde a última missão. Quando Jelles assumiu os controles pelo bracelete, os dois saíram da frente do painel. Sentei perto do Vek. Se não fosse eu a pilotar, pelo menos ia aproveitar a viagem pra descansar.
+O corredor da Prosépina era todo de mármore, com uma trilha de LEDs até a cabine de comando. O Klest entrou cheirando o ar e murmurou que a nave ainda tinha cheiro de nova. Se deixassem, o Klest beijava o painel. Eric já tava examinando os comandos e perguntando se tinham alterado o sistema de impulso desde a última missão. Quando Jelles assumiu os controles pelo bracelete, os dois saíram da frente do painel. Sentei perto do Vek. Se não fosse eu a pilotar, pelo menos ia aproveitar a viagem pra descansar.
 
 Vi o capitão guardar alguma coisa no bolso. Reconheci a ponta em forma de arpão da chave. Pelo jeito, preferia levá-la consigo a deixá-la nas mãos de outro Dale durante a missão. Se alguém tomasse a ponte enquanto estivéssemos fora, ainda não teria acesso aos controles centrais.
 

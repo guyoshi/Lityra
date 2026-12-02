@@ -410,7 +410,11 @@ Em poucos ectons, tinha gente dos dois lados da porta atirando e um bicho corren
 
 — Calma, bichinho. Eu não vou te fazer nada.
 
-O bicho abriu as abas da cabeça. Buni abriu mais os braços, tentando falar baixo no meio daquela porra de barulho.
+O bicho abriu as abas da cabeça. Buni baixou as mãos e virou um pouco o corpo. Deu um passo de lado. As abas começaram a baixar.
+
+— Não corre, Grall. Acho que ele tá com medo.
+
+O grandalhão continuou falando baixo no meio daquela porra de barulho.
 
 Genrir tava escondido atrás de uma pilha de recipientes.
 

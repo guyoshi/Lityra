@@ -226,17 +226,15 @@ O rapaz desligou a comunicação.
 
 Um disparo atingiu a proteção junto à abertura. Dock puxou o último prisioneiro para trás de uma das colunas. Os Dales que vinham com ele apontaram as armas na direção da passagem.
 
-Buni ouviu um homem gritar.
+Buni ouviu um dos guardas gritar.
 
-O Major apareceu do outro lado da cobertura, com alguns dos Dales que tinham saído da torre. Trazia uma espada e a proteção do ombro danificada. Parou quando viu Dock.
-
-— O que está fazendo aqui?
+A luz vermelha surgiu do outro lado da cobertura antes do Major, acompanhado por alguns dos Dales que tinham saído da torre. A proteção do ombro estava danificada. O sujeito parou quando viu Dock e apontou para os prisioneiros.
 
 Dock ergueu a arma.
 
-— Levando os prisioneiros.
+— Tô levando os prisioneiros.
 
-— Volte ao seu posto.
+O Major apontou para a torre, indicando que o rapaz deveria voltar ao posto.
 
 O rapaz não se moveu.
 
@@ -244,17 +242,19 @@ Madame chamou Buni. O homem virou-se e viu que ela havia entregado Lumo a uma da
 
 — Fica perto dos meninos, Buni. Vou ajudar o pessoal a passar.
 
-Um dos Dales avançou contra Dock. O rapaz desviou o golpe e acertou-lhe a arma. Os outros homens começaram a disparar, obrigando os trabalhadores a procurar proteção atrás dos recipientes de carga.
+Um dos Dales avançou contra Dock. O rapaz aparou o golpe e se moveu para o lado do homem. As duas lâminas se chocaram novamente, e a espada do Dale caiu perto dos pés de Buni. Dock tinha a ponta da própria espada diante do peito do homem.
+
+— Vai embora, cara.
+
+O Dale olhou para a arma caída. Dock abaixou a lâmina e deixou que o homem recuasse. Os outros começaram a disparar, obrigando os trabalhadores a procurar proteção atrás dos recipientes de carga.
 
 Madame pediu que as mulheres continuassem na direção da plataforma quando tivessem passagem. Buni segurou a mão dela.
 
 — Vem, meu amor.
 
-O Major viu os pequenos.
+O Major viu os pequenos e apontou para eles. Um dos guardas recebeu a ordem no bracelete.
 
-— Tragam essas crianças de volta!
-
-Buni parou.
+Buni parou. Por um instante, as pernas não lhe obedeceram. Lembrou-se do irmão, lutando contra os homens de Tzough, e de como havia ficado parado naquele dia.
 
 O homem apontou para Madame. Um dos guardas tentou atravessar a cobertura, e Dock se colocou no caminho dele. Outro conseguiu passar pelo lado oposto.
 
@@ -282,9 +282,9 @@ Buni se levantou e agarrou o Major pelas costas. Conseguiu afastá-lo da mulher.
 
 — NÃO PEGA ELES!
 
-O Major acertou-lhe o lado do corpo com o cotovelo. Buni perdeu o ar. O homem conseguiu libertar um braço e segurou-o pelo pescoço. Jogou Buni contra o suporte de carga e ergueu a espada.
+O Major acertou-lhe o lado do corpo com o cotovelo. Buni perdeu o ar. O homem conseguiu libertar um braço e segurou-o pelo pescoço. Jogou Buni contra o suporte de carga e abriu a arma embutida no antebraço.
 
-Madame disparou contra a placa do ombro que já estava danificada. O Major recuou um pouco, afastando a espada de Buni. Ela correu até o marido e tentou levantá-lo.
+Madame disparou contra a placa do ombro que já estava danificada. O Major recuou um pouco, desviando o cano de Buni. Ela correu até o marido e tentou levantá-lo.
 
 — Meu amor, levanta!
 
@@ -298,11 +298,7 @@ As mulheres que levavam os gêmeos se esconderam junto à rampa de uma embarcaç
 
 O’reilly apareceu no dorso de Obscuro. A criatura pousou do lado de fora da cobertura, fazendo os homens que estavam perto dela correrem na direção das plataformas. Dock gritou para que os prisioneiros atravessassem a passagem.
 
-O Major virou-se para Obscuro. Ergueu a espada quando a criatura aproximou a cabeça da cobertura.
-
-— Atirem!
-
-Um dos Dales obedeceu. O bicho soltou um grito e abriu as asas. O’reilly tentou fazê-lo recuar para longe dos homens que ainda estavam junto às crianças.
+O Major virou-se para Obscuro. As placas das costas se abriram e revelaram um lançador. Um projétil explodiu junto à cobertura, fazendo a criatura recuar. Um dos Dales disparou também. O bicho soltou um grito e abriu as asas. O’reilly tentou fazê-lo recuar para longe dos homens que ainda estavam junto às crianças.
 
 Buni puxou Madame para trás da coluna.
 
@@ -310,13 +306,11 @@ Buni puxou Madame para trás da coluna.
 
 A mulher passou o braço dele pelos ombros e tentou ajudá-lo a atravessar a abertura. O Major viu os dois e avançou novamente.
 
-Obscuro abaixou a cabeça. O’reilly puxou a correia ao ver o Major erguer a arma, mas o homem atingiu o focinho da criatura com a espada. A criatura recuou e soltou um grito que fez Madame tapar um dos ouvidos. O Major tentou alcançá-la antes que o bicho se aproximasse outra vez.
+Obscuro abaixou a cabeça. O’reilly puxou a correia ao ver o Major erguer o antebraço. A arma disparou de raspão no focinho da criatura. Ela recuou e soltou um grito que fez Madame tapar um dos ouvidos. O Major tentou alcançá-la antes que o bicho se aproximasse outra vez.
 
 Buni agarrou o tornozelo do sujeito e puxou-o. O Major caiu sobre um dos joelhos. Madame arrastou Buni para o outro lado da coluna.
 
-A cabeça de Obscuro avançou por baixo da cobertura. O Major ergueu a espada, mas a criatura agarrou-o pela parte superior do corpo. Levantou-o do chão. A arma caiu perto dos pés de Dock.
-
-O homem gritou. Obscuro ergueu a cabeça e afastou-se da cobertura com ele.
+A cabeça de Obscuro avançou por baixo da cobertura. O Major tentou erguer a arma do antebraço, mas a criatura agarrou-o pela parte superior do corpo. Levantou-o do chão. A luz vermelha oscilou entre os dentes da criatura. O Major se debateu sem emitir um som. Obscuro ergueu a cabeça e afastou-se da cobertura com ele.
 
 Buni fechou os olhos quando ouviu o som que veio em seguida. Madame segurou-lhe o rosto e pediu que olhasse para ela. Quando conseguiu abrir os olhos, a criatura engolia o Major.
 
@@ -332,7 +326,15 @@ O grandalhão começou a chorar de novo.
 
 Madame ajudou-o a chegar perto deles. Buni pegou o pequeno e sentou-se no piso junto à rampa. Lumo estendeu a mão para tocar o rosto do pai. Madame abraçou os três, mantendo os pequenos longe da região onde Obscuro ainda se movia.
 
-O’reilly desceu da criatura depois de conduzi-la para uma área mais afastada. Pediu que um dos trabalhadores avisasse Alekta de que haviam encontrado os meninos.
+O’reilly desceu da criatura depois de conduzi-la para uma área mais afastada. Alekta apareceu na rampa do cargueiro, ajudando um trabalhador a retirar um suporte de carga da passagem. Viu Buni sentado no piso e veio até ele.
+
+— Consegue levantar, grandão?
+
+Madame explicou que o Major o havia atingido várias vezes. Alekta chamou os homens da doca e pediu que trouxessem um assento para transportá-lo.
+
+— Tem lugar pros quatro lá dentro. Vamos levar vocês antes que fechem a plataforma.
+
+A mulher voltou pra rampa e pediu ao piloto que deixasse espaço para os outros feridos.
 
 O’reilly contou os pequenos com o olhar.
 
@@ -416,9 +418,9 @@ Galáxia abriu uma das portas da instalação. Tinha uns funcionários retirando
 
 O homem apontou pra abertura de serviço. Hardman pediu que mostrasse onde ficava o controle local. O sujeito aproximou-se da cadeira, examinou as imagens do Astrolábio e explicou que tinham bloqueado uma das portas durante a movimentação dos prisioneiros.
 
-Galáxia agarrou o braço dele.
+Galáxia aproximou-se do homem.
 
-— Quais prisioneiros?
+— Sabe me dizer quem eram?
 
 — Tinha um androide. Levaram ele pra lá faz um tempo.
 
@@ -432,9 +434,7 @@ O homem olhou pras armas. Retirou uma ferramenta do suporte e foi até a abertur
 
 Galáxia ficou junto à entrada enquanto o trabalhador mexia no painel. Ouvi gente correndo no corredor de onde havíamos vindo.
 
-— Tem mais Dales vindo lá de baixo — disse ela.
-
-Kord foi até a mulher. O careca ainda não conseguia correr, mas tinha uma arma e conseguia se proteger perto da entrada. Galáxia pediu que ele ficasse onde estava enquanto ia verificar a passagem.
+Ela fez sinal pro Kord e apontou pra escada. O careca foi até a mulher. O careca ainda não conseguia correr, mas tinha uma arma e conseguia se proteger perto da entrada. Galáxia pediu que ele ficasse onde estava enquanto ia verificar a passagem.
 
 — Não vai longe, querida — falei.
 
@@ -584,7 +584,7 @@ Nastácia entrou acompanhada do Magistrate.
 
 O sujeito viu a menina junto à Vivian e ergueu a lança.
 
-— Afaste-se da criança.
+— Largue a criança — disse, com a voz grave e mecânica.
 
 Silver agarrou o braço da ruiva.
 
@@ -594,11 +594,11 @@ Nastácia olhou pra mim.
 
 — Você trouxe uma frota para atacar sua própria nave.
 
-— A senhora levou meus amigos, capitã.
+— Você levou meus amigos, capitã.
 
 — A criança não lhe pertence.
 
-— Pois é. Não pertence à senhora também.
+— Pois é. Também não pertence a você.
 
 Ela olhou pra Silver.
 
@@ -616,7 +616,7 @@ A mulher veio pra cima de mim. Consegui afastar a lâmina com o braço de metal 
 
 O sujeito pegou a pistola do chão. Seel tentou se levantar. O Magistrate veio com a lança erguida na direção da Vivian.
 
-O androide se colocou diante dos dois. Segurou a haste com a mão que ainda conseguia utilizar inteiramente, mas o homem acertou-lhe o peito e o derrubou contra o leito.
+O androide se colocou diante dos dois. Segurou a haste com a mão que ainda conseguia utilizar inteiramente, mas o Magistrate abriu uma lâmina no antebraço e acertou-lhe o peito com a lateral da arma, derrubando-o contra o leito.
 
 Silver gritou.
 
@@ -658,7 +658,7 @@ Olhei pra mulher. Tinha ouvido aquela merda tantas vezes na Lebargan que quase r
 
 Ela ergueu a espada. Consegui me abaixar e peguei uma das proteções que havíamos retirado do braço do Seel. Usei-a pra afastar o golpe.
 
-Do outro lado da sala, o androide tinha conseguido levantar-se. O Magistrate atingiu-lhe a perna que o Hardman ainda não tivera tempo de examinar. Seel caiu de joelhos, mas agarrou a lança antes que o homem conseguisse golpeá-lo novamente.
+Do outro lado da sala, o androide tinha conseguido levantar-se. A serra do antebraço do Magistrate atingiu-lhe a perna que o Hardman ainda não tivera tempo de examinar. Seel caiu de joelhos, mas agarrou a lança antes que o homem conseguisse golpeá-lo novamente.
 
 Hardman apontou a pistola pro sujeito. Disparou outra vez. O Magistrate soltou a lança com uma das mãos e atingiu o androide no rosto. Depois virou a ponta da lança na direção do engenheiro.
 
@@ -666,13 +666,15 @@ Seel conseguiu segurar a haste.
 
 — Hardman, recue.
 
-O engenheiro tentou mover a cadeira. O Magistrate acertou o ombro danificado do androide. O braço do Seel caiu ao lado do corpo.
+O engenheiro tentou mover a cadeira. O Magistrate passou a lâmina pelo ombro danificado do androide. O braço do Seel caiu ao lado do corpo.
 
 — SEEL! — gritei.
 
 Nastácia tentou me acertar de novo. Afastei a espada com a proteção e joguei-a no chão quando consegui agarrar o braço dela. A mulher me empurrou contra o batente da porta.
 
-O Magistrate derrubou Seel sobre o piso. A lança se ergueu acima do peito do androide.
+O Magistrate derrubou Seel sobre o piso. A lança se ergueu acima do peito do androide, com os dentes girando.
+
+— Eliminar.
 
 Ouvi um grito.
 

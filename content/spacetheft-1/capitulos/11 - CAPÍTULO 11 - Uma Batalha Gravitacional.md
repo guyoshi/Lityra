@@ -218,7 +218,7 @@ Me arrastaram até a sala das máquinas e me jogaram aos pés do arquimestre.
 
 Prendeu meus pulsos com algemas unidas por uma corrente curta.
 
-Me botou pra cuidar do motor de gravidade. Passei horas lubrificando engrenagens, limpando resíduos e soltando rotores emperrados, com aquela merda de corrente atrapalhando cada movimento. Depois me juntei aos homens que empurravam manualmente o motor das velas solares, que tinha parado. No fim, fui quebrar os diamantes roubados em pedaços menores. Achei que o braço de metal ia facilitar o serviço. Facilitava, mas também significava que o arquimestre me mandava quebrar os maiores.
+Me botou pra cuidar do motor de gravidade. Passei horas lubrificando engrenagens, limpando resíduos e soltando rotores emperrados, com a corrente atrapalhando cada movimento. Depois me juntei aos homens que empurravam manualmente o motor das velas solares, que tinha parado. No fim, fui quebrar os diamantes roubados em pedaços menores. Achei que o braço de metal ia facilitar o serviço. Facilitava, mas também significava que o arquimestre me mandava quebrar os maiores.
 
 Depois do almoço encontrei Hardman junto a um dos painéis. Ele olhou pra mim e ergueu as sobrancelhas.
 
@@ -412,7 +412,7 @@ As balas dificilmente atravessariam as várias camadas do casco. Queriam tomar a
 
 Vi alguns trabalhadores mudarem de lado e serem atacados pelos próprios invasores. Numa abordagem, a maioria luta pelo lado que acredita que vai vencer. O problema é que os dois capitães sabem disso.
 
-Alekta enfrentava um sujeito armado com duas espadas. O desgraçado mal conseguia acompanhar os golpes dela. Mais adiante, Tzough tinha a lente vermelha acesa e brandia o cutelo.
+Alekta enfrentava um sujeito armado com duas espadas. O sujeito mal conseguia acompanhar os golpes dela. Mais adiante, Tzough tinha a lente vermelha acesa e brandia o cutelo.
 
 — LUTEM, MEUS PIRATAS! NÃO ECONOMIZEM FORÇAS! AMANHÃ TALVEZ NÃO TENHAMOS MAIS CABEÇAS PRA CORTAR!
 

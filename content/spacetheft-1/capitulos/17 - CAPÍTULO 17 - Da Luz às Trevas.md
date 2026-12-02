@@ -4,9 +4,19 @@ O quarto dos homens tinha duas camas e pouco espaço entre elas. Já tinha dormi
 
 Buni ficou com uma das camas. Ocupava metade do caminho entre a porta e o banheiro quando dormia no chão, e ninguém queria continuar pulando por cima dele. Hardman ficou com a outra, perto da mesa onde trabalhava até tarde. Quando fui reclamar da divisão, Kord apontou pro tamanho da cama do Hardman. Pensei em fazer uma observação, mas o engenheiro já tinha fechado os olhos. Eu, Eric, Kord e O’reilly estendíamos os cobertores no chão.
 
-As paredes tinham painéis de luz azul e um monitor embutido. De vez em quando, alguém deixava a imagem do céu ligada enquanto os outros tentavam dormir. O’reilly era o principal suspeito.
+O problema era quando alguém precisava usar o banheiro de madrugada. O Kord deixava as botas bem no meio do caminho e já tinha levado dois chutes de quem tentava passar no escuro. As paredes tinham painéis de luz azul e um monitor embutido. De vez em quando, alguém deixava a imagem do céu ligada enquanto os outros tentavam dormir. O’reilly era o principal suspeito.
 
-Hardman guardava as ferramentas numa caixa junto à mesa dobrável. Kord tinha o hábito de pegar alguma coisa e não devolver ao lugar. Na última vez que o engenheiro reclamou, encontrei a chave inglesa que procurava debaixo do travesseiro do Eric. Preferi deixar os dois discutindo até o café.
+Hardman guardava as ferramentas numa caixa junto à mesa dobrável. Kord tinha o hábito de pegar alguma coisa e não devolver ao lugar. Na última vez que o engenheiro reclamou, encontrei a chave inglesa que procurava debaixo do travesseiro do Eric. Preferi deixar os dois discutindo até o café. Na Princesa, a gente se revezava pra fazer comida. O Kord tinha deixado uma panela no aquecedor enquanto ensaiava uma música e conseguiu queimar até o fundo. O Buni comeu o que deu pra raspar das bordas. Eric abriu uma embalagem de pão pra dividir com os outros.
+
+— Não deixa o careca fazer o jantar também, Jasmey.
+
+— Ou a gente vai ter que comer a porra da panela.
+
+Kord apareceu à porta com a panela na mão.
+
+— Cês querem comida ou querem música?
+
+— Comida — respondeu Buni.
 
 Na estante tinha uma lanterna que piscava mais do que iluminava, um pacote de ração de emergência que ninguém queria experimentar e o baralho que O’reilly usava pra ganhar as apostas mais idiotas que se podia fazer sem dinheiro. Buni já devia a ele três turnos de lavagem de pratos. O sujeito chegou a ganhar uma partida, mas ficou tão contente que ofereceu uma revanche. Agora devia quatro.
 
@@ -104,7 +114,7 @@ Kord soltou uma risada.
 
 — Ainda vai acabar te jogando pela escotilha, Buni.
 
-Buni trouxe o pano, mas não parava de rir. Vivian tomou o pano da mão dele e entregou outro, indicando a poça no chão. Dessa vez, o grandalhão entendeu.
+Buni trouxe o pano. Vivian tomou-o da mão dele e entregou outro, indicando a poça no chão. Dessa vez, o grandalhão entendeu.
 
 Quando terminou, Buni ergueu com uma mão a caixa de ferramentas que três de nós tínhamos arrastado pra cabine. Pôs no lugar sem nem interromper a conversa com Vivian. Fiquei olhando pra caixa. O sujeito nunca parecia perceber a força que tinha. Vivian pediu que afastasse a caixa um pouco mais. Buni obedeceu. O’reilly chegou a se levantar pra ajudar, mas voltou a sentar quando viu que não precisava. Buni tinha arranhado os dedos numa das bordas da caixa. Vivian pegou a mão dele e a cobriu com as duas dela. Quando o grandalhão voltou pra mesa, nem procurou o pano que tinha deixado junto à pia. Vivian se sentou, com uma expressão cansada. Achei que o Buni tinha exagerado na hora de pedir desculpa.
 
@@ -286,17 +296,19 @@ Olhei pro braço de metal. O sujeito tinha me contado a história dele. Não me 
 
 Hardman ficou quieto, esperando que eu continuasse.
 
-Contei sobre as missões, a traição de Jelles e o que aconteceu em Dekraaz. Falei das crianças que encontrei e do braço que perdi. Quando mencionei a Engenheira, ele se inclinou pra frente.
+Contei sobre as missões, a traição de Jelles e o que aconteceu em Dekraaz. Falei das crianças que encontrei e do braço que perdi. Quando falei da mulher que havia reconstruído meu braço, ele se inclinou pra frente.
 
-— Conheceu a Engenheira?
+— Quem era essa mulher?
 
-Assenti para ele.
+— Se apresentava como Engenheira. Bonita pra caralho. Me fez segurar um animal morto enquanto ela mexia nas células dele. O bicho voltou a respirar.
 
-— Como ela era? Há relatos sobre ela em tantos sistemas...
+— Ela conseguiu reanimá-lo?
 
-— Bonita pra caralho. E sabia fazer coisas que eu nem sabia que eram possíveis. Me fez segurar um animal morto enquanto ela mexia nas células dele. O bicho voltou a respirar.
+— Pois é.
 
-— Se sobrevivermos a esta viagem, gostaria de encontrá-la.
+Hardman examinou minha mão de metal.
+
+— Gostaria de conversar com ela algum dia.
 
 Olhei pra mão de metal.
 
@@ -308,7 +320,7 @@ Hardman verificou os indicadores mais uma vez.
 
 Olhei pro vidro.
 
-— Que outra maneira? O Jelles diz que eu sou uma doença. Os Dales recebem comida, cama e missão. Acham que podem fazer o que quiserem enquanto obedecerem. Se o capitão mandar matar alguém, matam. Eu era igualzinho. O Vek... — Parei por um instante. — O Vek sabia quem eu era. Mesmo assim, não acreditou em mim quando tentei contar o que aquele desgraçado tinha feito. É isso que eu tô enfrentando, Hardman.
+— Não sei, Hardman. O Jelles diz que eu sou uma doença. Os Dales recebem comida, cama e missão. Acham que podem fazer o que quiserem enquanto obedecerem. Se o capitão mandar matar alguém, matam. Eu era igualzinho. O Vek... — Parei por um instante. — O Vek sabia quem eu era. Mesmo assim, não acreditou em mim quando tentei contar o que aquele desgraçado tinha feito. É isso que eu tô enfrentando, Hardman.
 
 O engenheiro apoiou a mão sobre o painel.
 

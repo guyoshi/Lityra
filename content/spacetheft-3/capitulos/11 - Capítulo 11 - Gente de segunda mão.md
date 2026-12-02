@@ -38,9 +38,7 @@ O’reilly pediu que o sujeito aguardasse até termos recuperado a embarcação.
 
 — Sei quantos ficaram, porra. Eu que tava distribuindo o pessoal pelas torres.
 
-O’reilly parou de mexer no painel. Voltou a escrever quando Stellar abriu outro registro.
-
-Stellar abriu outro registro. Havia duas embarcações que faziam a ligação entre o terminal de Luméria e um dos postos de Noxara. A mulher indicou a segunda.
+O’reilly parou de mexer no painel. Voltou a escrever quando Stellar abriu outro registro. Havia duas embarcações que faziam a ligação entre o terminal de Luméria e um dos postos de Noxara. A mulher indicou a segunda.
 
 — Essa leva o pessoal das oficinas e traz os que terminaram o turno. Conheço uma mulher que trabalha no embarque.
 
@@ -66,7 +64,7 @@ Stellar chegou perto da hora marcada. Trouxe duas bolsas com roupas de trabalho.
 
 Ela apontou para a gola.
 
-— Esse aqui é pra enfiar a cabeça, querido.
+— Esse aqui é pra enfiar a cabeça, Genrir.
 
 Kord soltou uma gargalhada. Genrir esticou o tecido pra mostrar o rasgo perto da cintura e jogou a camisa no rosto do careca.
 
@@ -166,7 +164,7 @@ Hardman abriu a projeção da nave novamente. Kord se aproximou e perguntou se p
 
 Kord tirou o Cronógrafo da jaqueta. Havia um monte de sinais aparecendo junto à indicação da nossa posição.
 
-Kord aproximou o Cronógrafo do painel do engenheiro.
+O careca aproximou o Cronógrafo do painel do engenheiro.
 
 — Se eu guardar essa identificação aqui, consigo achar a mesma nave quando a gente estiver longe dela?
 
@@ -192,7 +190,7 @@ A Carvoeira começou a desacelerar algumas horas depois. Stellar pediu que aguar
 
 Quando a porta abriu, o homem fez sinal pra que saíssemos.
 
-A plataforma de Noxara ficava numa região cercada por estruturas de metal. Havia uma luz amarelada sobre a entrada do terminal. A Carvoeira tinha pousado perto de uma fileira de recipientes que ocupava boa parte da área de carga.
+A plataforma de Noxara ficava numa região cercada por estruturas de metal. Por cima das pilhas de sucata, dava pra ver parte do disco azulado de Vésper. Os anéis apareciam inclinados sobre os depósitos, bem mais nítidos do que no meio das luzes de Neonópolis. Havia uma luz amarelada sobre a entrada do terminal. A Carvoeira tinha pousado perto de uma fileira de recipientes que ocupava boa parte da área de carga.
 
 Stellar mandou que seguíssemos os trabalhadores. Hardman precisou esperar que Genrir passasse por uma das caixas antes de conseguir sair da embarcação.
 
@@ -374,7 +372,7 @@ Ele abriu a embalagem e examinou os pequenos componentes.
 
 — Precisava de mais.
 
-— Eu também precisava de um monte de coisa lá em Luméria, querido. Se quiser mais, vai buscar.
+— Eu também precisava de um monte de coisa lá em Luméria. Se quiser mais, vai buscar.
 
 O homem soltou um resmungo e entregou-lhe um recipiente pequeno. Stellar conferiu o conteúdo.
 
@@ -388,7 +386,7 @@ O homem fechou o painel.
 
 Stellar guardou o recipiente no bolso.
 
-— Não enche o saco dele, querido. Ainda precisa me pagar a outra parte.
+— Não enche o saco dele, Badrock. Ainda precisa me pagar a outra parte.
 
 Uma mulher que aguardava junto à bancada aproximou-se. Entregou ao sujeito um pequeno aparelho e pediu que verificasse uma lembrança. O homem abriu o registro. Ela apontou pra imagem de duas pessoas sentadas perto de uma janela.
 
@@ -420,11 +418,45 @@ O homem ergueu as mãos. Uma mulher sentada perto dele riu. Tinha uma cobertura 
 
 — Vou ver se encontro quando voltar.
 
-A mulher agradeceu. Stellar seguiu adiante.
+A mulher agradeceu. Enquanto esperava a Stellar terminar de conversar com ela, fiquei olhando umas fotografias presas à parede da oficina. Numa delas havia três sujeitos diante de um equipamento enorme. O do meio era um androide de corpo alto e estreito, com uma ferramenta em cada mão. Tinha um olho de cada cor e a mesma proteção em torno da boca que eu já tinha visto em algum lugar.
+
+— Quem é esse aí, cara? — perguntei ao Clutcher.
+
+— O Midas. Trabalhava aqui perto.
+
+— Midas? A cabeça que conta histórias lá em Neonópolis?
+
+Clutcher largou a ferramenta na bancada.
+
+— Você conheceu ele?
+
+— Conheci. O Genrir ficou um tempão ouvindo as histórias do sujeito. O que aconteceu com o resto dele, porra?
+
+— Vendeu. Começou com um braço, depois arranjou comprador pras pernas. O dono do bar arranjou aquela estrutura pra manter ele funcionando quando ficou sem o resto do corpo.
+
+Hardman se aproximou da fotografia.
+
+— E o que ele fez com o dinheiro?
+
+— Comprou lembranças. Da última vez que veio aqui, tava procurando comprador pro tronco. Disse que precisava de uma história melhor pra contar lá no bar.
+
+— Então aquelas histórias que ele conta... — começou Genrir.
+
+— Ele compra. O pessoal paga pra ouvir, aí ele compra outras. Pelo que sei, antes de ir morar em Luméria, ele nunca tinha saído de Noxara.
+
+O caolho ficou olhando pra fotografia.
+
+— Porra. E eu achando que aquele desgraçado já tinha viajado mais que o Badrock.
+
+— Contava bem pra caralho, pelo menos.
+
+Clutcher voltou a mexer na peça. Stellar chamou por nós do outro lado da passagem, e deixamos a oficina.
 
 Encontramos Galáxia perto de uma das oficinas. Tava com os cabelos presos e carregava uma bolsa. Quando viu Seel, parou junto à entrada.
 
 — Oi, Seel. Conseguiu vir, então.
+
+Ela deu um passo na direção dele e parou. O androide cumprimentou-a da mesma maneira que havia cumprimentado o pessoal da entrada.
 
 — Sim. Agradeço por ter nos indicado Stellar.
 
@@ -440,7 +472,7 @@ Galáxia abriu a bolsa. Tirou o pequeno painel que nos mostrara em Neonópolis e
 
 — Pode ficar com uma cópia.
 
-Ele examinou o arquivo. Galáxia esperou que terminasse, sem tentar encostar nele.
+Ele examinou o arquivo. Galáxia ficou olhando pro rosto dele enquanto esperava. Quando o sujeito devolveu o painel, agradeceu pela autorização de copiar a imagem. Ela assentiu e guardou-o na bolsa sem tentar encostar nele.
 
 — O Nox tá lá dentro — disse ela.
 
@@ -448,7 +480,7 @@ A porta da oficina abriu antes que entrássemos. Um homem de cabelos grisalhos a
 
 — Stellar, se veio buscar aquela merda de painel, não terminei.
 
-— Guarda o painel pra depois, querido. Tem alguém querendo falar com você.
+— Guarda o painel pra depois, Nox. Tem alguém querendo falar com você.
 
 O sujeito olhou pro Hardman, depois pro Seel.
 

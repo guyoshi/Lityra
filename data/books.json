@@ -67,7 +67,7 @@
       "title": "A Lenda da Aurora",
       "subtitle": "Spacetheft — Livro 1",
       "manifest": "data/spacetheft-1.json",
-      "cover": "assets/covers/spacetheft-1.webp?v=c09e1c7701df1573",
+      "cover": "assets/covers/spacetheft-1.webp?v=180dcf2c29dab2e3",
       "series": "Spacetheft",
       "order": 1,
       "artBase": "https://guyoshi.github.io/dimensoesinfinitassite/assets/books/spacetheft/a-lenda-da-aurora/"
@@ -243,7 +243,7 @@
       "series": "Spacetheft",
       "order": 3,
       "artBase": "https://guyoshi.github.io/dimensoesinfinitassite/assets/books/spacetheft/o-imperio-prateado/",
-      "cover": "assets/covers/spacetheft-3.webp?v=68904561d9fba228"
+      "cover": "assets/covers/spacetheft-3.webp?v=ebf5831dd34328a2"
     },
     {
       "id": "spacetheft-4",
@@ -257,13 +257,13 @@
     },
     {
       "id": "spacetheft-5",
-      "title": "Livro 5",
+      "title": "A Origem do Universo",
       "subtitle": "Spacetheft — Livro 5",
       "manifest": "data/spacetheft-5.json",
       "signupAvailable": false,
       "series": "Spacetheft",
       "order": 5,
-      "artBase": "https://guyoshi.github.io/dimensoesinfinitassite/assets/books/spacetheft/livro-5/"
+      "artBase": "https://guyoshi.github.io/dimensoesinfinitassite/assets/books/spacetheft/a-origem-do-universo/"
     },
     {
       "id": "spacetheft-6",

@@ -276,21 +276,13 @@ Hardman olhou pra direção que eu havia escolhido. Depois olhou pras naves da S
 
 — Jasmey, você está levando a Sombra direto para a Fera.
 
-Parei de mexer nos controles.
+Deixei a mão sobre o manete e olhei novamente pro radar. A patrulha que vinha pelo outro corredor já aparecia no mapa. Ampliei a região do cruzamento e fiquei olhando pras assinaturas que se aproximavam. Aos poucos, um sorriso foi tomando conta da minha cara.
 
-Na última vez que encontrei aquele velho, tinha uma nave cheia de gente que não queria nem chegar perto dele. Agora tinha uma nave que mal conseguia proteger a própria lateral, um engenheiro e uma porrada de policiais atrás de mim. Olhei novamente pro radar.
+— Eu sei.
 
-A almirante tinha os registros do ataque ao transporte que encontramos com Sargas. Tinha a gravação do O’reilly. E tava vindo atrás de nós com embarcações armadas.
+Voltei a aumentar o impulso.
 
-Sorri.
-
-— Porra, Hardman, e se a gente levar essa gente toda pra lá?
-
-Ele me olhou de um jeito que não gostei muito.
-
-— Você acabou de pensar nisso, não foi?
-
-— Acabei. Manda pra ela o que encontrou.
+— Manda pra almirante os dados que encontrou, Hardman.
 
 O engenheiro passou a mão pela testa.
 

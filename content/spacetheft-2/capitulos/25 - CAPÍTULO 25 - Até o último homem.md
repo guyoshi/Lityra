@@ -98,7 +98,13 @@ Ele olhou pra mim.
 
 — Desculpa, Buni.
 
-O grandalhão apertou de leve meu ombro. Não disse nada. Zekko chamou o Buni pra ajudar a retirar a proteção da passagem. Fui junto. Enfiei os dedos de metal sob uma das pontas e tentei erguê-la. A dor subiu até o ombro.
+O grandalhão apertou de leve meu ombro.
+
+— Ainda quero encontrar ela, Jasmey. Quando chegar outra mensagem, me chama, tá?
+
+— Chamo, cara.
+
+Zekko chamou o Buni pra ajudar a retirar a proteção da passagem. Fui junto. Enfiei os dedos de metal sob uma das pontas e tentei erguê-la. A dor subiu até o ombro.
 
 — Kord, aquele gravitador que o guarda levou, ainda tá nas ferramentas? — perguntou Zekko.
 

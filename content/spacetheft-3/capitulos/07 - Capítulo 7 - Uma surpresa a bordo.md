@@ -62,6 +62,16 @@ Fiquei olhando pra parede. Tinha convidado aqueles três sujeitos pra uma aventu
 
 — A gente devia ter trazido os corpos.
 
+Olhei pras minhas mãos. Tinha ouvido os dois me chamarem de capitão uma porrada de vezes naquela volta. Lembrei do velho de joelhos, junto ao mastro da Fera. Virei a cabeça pro Hardman.
+
+— E se tivesse sido você?
+
+O sujeito me olhou.
+
+— Jasmey...
+
+— Deixa pra lá, cara.
+
 Hardman não respondeu imediatamente.
 
 — Gostaria que tivéssemos conseguido.
@@ -114,6 +124,10 @@ Era uma pequena embalagem com uns pedaços de fruta. Peguei um deles.
 
 — Tá ajudando o Buni. O cara tava tentando fazer comida pra você e quase botou fogo numa porra de panela. A Vivian mandou ele sair da cozinha.
 
+— Porra, careca, você andou ensinando o grandalhão?
+
+— Dessa vez nem cheguei perto do fogão, Badrock. O Miro disse que vai ajudar o cara quando terminar de servir o pessoal.
+
 Comecei a rir e me arrependi imediatamente. O careca percebeu a cara que fiz e ficou rindo sozinho. Antes de sair, recolheu o Cronógrafo da cadeira e guardou-o na jaqueta.
 
 Passei duas voltas na instalação médica. Na segunda, já conseguia caminhar até a entrada da sala, desde que não tentasse carregar nada nem fizesse movimentos bruscos. O’reilly veio buscar minha autorização pra entregar a carga que ainda tínhamos da Arca do Poente. Havia um posto de transporte nas proximidades da rota que tínhamos utilizado pra nos afastar da Lebargan.
@@ -145,8 +159,6 @@ Skip baixou os olhos.
 Olhei pro Genrir. O caolho parou de mexer na ponta da espada que trazia no cinturão.
 
 — O Crux tinha me dito pra ficar do lado dele, capitão. Eu vi o cara cair e fui embora.
-
-Genrir parou de mexer na ponta da espada.
 
 — Foi o Kord que te tirou de lá, não foi, rapaz? Se ele não tivesse feito isso, talvez precisasse carregar seu corpo também.
 
@@ -244,7 +256,7 @@ O’reilly abriu outra mensagem. Vinha de um intermediário que trabalhava com t
 
 O barbudo assentiu. Tínhamos aprendido alguma coisa em Doldon, pelo menos.
 
-O barbudo recuperou os outros registros. Um deles havia entrado na fila do posto por meio de uma embarcação comercial, e estava identificado com o meu nome. O remetente usara uma frequência de contato que havíamos informado aos vigias da Lebargan quando solicitamos entrada.
+Recuperou os outros registros. Um deles havia entrado na fila do posto por meio de uma embarcação comercial, e estava identificado com o meu nome. O remetente usara uma frequência de contato que havíamos informado aos vigias da Lebargan quando solicitamos entrada.
 
 — Abre isso aí.
 
@@ -276,7 +288,7 @@ Seel consultou os próprios registros. Encontrou duas missões em que havia rece
 
 — Eu não participei de uma operação com essa identificação — disse ele. — Entretanto, algumas das embarcações que transmitiam instruções para mim realizavam deslocamentos frequentes nessa região.
 
-Hardman mostrou o sistema na projeção. Havia um gigante gasoso e uma série de corpos menores em torno dele. A rota comercial mais utilizada levava a Luméria.
+Hardman mostrou o sistema na projeção. Havia um gigante gasoso cercado de anéis e uma série de corpos menores em torno dele. Hardman destacou as três luas ocupadas pelo Império. A rota comercial mais utilizada levava a Luméria.
 
 — É onde se concentra boa parte do comércio do Império Prateado — disse O’reilly. — Já ouvi falar de gente que vai pra lá só pra gastar dinheiro.
 
@@ -587,3 +599,5 @@ Ergueu a mão enorme ao lado da mãozinha que saía do tecido. O pequeno fechou 
 Buni ficou ali, olhando pro filho.
 
 — Vou ensinar ele a plantar.
+
+O pequeno começou a reclamar. O grandalhão olhou na direção do corredor, depois ajeitou o menino no braço do jeito que Madame tinha mostrado. Começou a balançá-lo devagar. Quando o moleque se acalmou, Buni abriu um sorriso e voltou pro alojamento.

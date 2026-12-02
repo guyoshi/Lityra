@@ -42,9 +42,7 @@ O corredor que levava ao núcleo estava diferente. As paredes haviam recebido um
 
 Amanda odiou perceber o quanto aquilo lhe trouxe alívio.
 
-O Magistrate recebeu Amanda no Salão de Conselho. Tinha uma armadura escura que lhe cobria o corpo até o pescoço. Amanda se lembrava vagamente dele de antes do ataque à Lebargan. O outro, que trazia as insígnias do Major nos ombros, tinha um sorriso desagradável e andava em torno da mesa central, batendo a ponta dos dedos sobre o metal.
-
-— Olha só quem voltou — disse ele. — Tava começando a achar que os amigos do Badrock não gostavam mais da nossa companhia.
+O Magistrate recebeu Amanda no Salão de Conselho. Tinha uma armadura escura que lhe cobria o corpo até o pescoço e lâminas recolhidas nos antebraços. Amanda já havia acompanhado os dois em missões quando Nastácia ainda comandava a nave. A luz vermelha no centro do peito do Major refletia na mesa enquanto ele batia os dedos sobre o metal. Amanda nunca o ouvira falar.
 
 Amanda olhou para a mulher sentada ao fundo. Nastácia vestia branco. Os cabelos compridos, atravessados por mechas da mesma cor, estavam presos atrás da cabeça. A queimadura que cobria o lado direito de seu rosto deixava à mostra parte dos dentes. Amanda se lembrava das transmissões da capitã antes do ataque. Quando era pequena, tinha medo de vê-la durante os exercícios. Depois passou a admirar aquela mulher.
 
@@ -62,21 +60,15 @@ Seel aguardava perto da porta. Nastácia fez um gesto para que se aproximasse.
 
 — Não consegui determinar, capitã. Cumpri a segunda instrução.
 
-Nastácia olhou para Amanda. O Major abriu um painel e começou a examinar os dados que haviam sido recolhidos durante a captura.
-
-— Podíamos ter trazido os dois, capitã. O Badrock anda acompanhado de uma meia dúzia de idiotas. Não deve ser tão complicado pegar o resto.
+Nastácia olhou para Amanda. O Major abriu um painel com os dados da captura e destacou a imagem de Badrock, seguida da posição dos demais. Empurrou o registro na direção da capitã.
 
 — Seel cumpriu a instrução que recebeu.
 
-O Major largou o painel sobre a mesa.
-
-— Pelo menos essa aqui pode dizer onde encontrar o resto do pessoal.
-
-Amanda sorriu para o sujeito.
+O Major largou o painel sobre a mesa e virou-o para Amanda. Ela sorriu para o sujeito.
 
 — Tava em Lylac quando seu amigo me pegou. Se correr, ainda consegue pegar meu quarto.
 
-— Posso fazer você pensar um pouquinho melhor na resposta.
+Uma placa se abriu no antebraço do Major, revelando a boca escura de uma arma.
 
 Nastácia não olhou para ele.
 
@@ -120,17 +112,13 @@ Amanda apertou a borda da mesa. Havia imaginado Eric numa das câmaras da enferm
 
 — Então não tenho mais nada pra conversar com a senhora.
 
-O Major colocou a mão sobre seu ombro.
-
-— Acho que tem bastante coisa ainda.
+O Major colocou a mão sobre seu ombro e apertou.
 
 Amanda tentou afastá-lo. O sujeito segurou-a pelo pescoço, e o Magistrate deu um passo na direção da cadeira.
 
 — Solte-a — ordenou Nastácia.
 
-O Major obedeceu, embora não parecesse compreender a ordem.
-
-— Capitã, ela colaborou com o Badrock na fuga. Se não quiser conversar, podemos resolver isso antes do próximo turno.
+O Major obedeceu. Apontou para o registro da fuga e depois para a arma em seu antebraço.
 
 — Não será necessário.
 

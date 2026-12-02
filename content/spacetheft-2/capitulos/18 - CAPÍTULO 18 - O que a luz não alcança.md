@@ -8,7 +8,7 @@ A cápsula girava devagar, empurrada pela água. Bolhas passavam pelo visor e de
 
 — Está corrigindo antes de ela responder. A água oferece resistência. Solte um pouco o controle e espere.
 
-Fiz o que mandou. Tinha aprendido a pilotar uma porrada de embarcações que respondiam de maneiras diferentes, mas nunca tinha precisado esperar tanto pra descobrir se a porra da curva que começara a fazer ia dar certo. A cápsula começou a endireitar-se, e Hardman pediu que eu não mexesse mais.
+Fiz o que mandou. Tinha aprendido a pilotar uma porrada de embarcações que respondiam de maneiras diferentes, mas nunca tinha precisado esperar tanto pra descobrir se a curva que começara a fazer ia dar certo. A cápsula começou a endireitar-se, e Hardman pediu que eu não mexesse mais.
 
 Luna tava tentando falar com Kurt pelo rádio. Não conseguiu ouvir nada além de interferência. Tessel apontou pro equipamento acústico, que havia começado a receber o sinal da sonda que ainda nos acompanhava.
 
@@ -122,7 +122,7 @@ Ele afastou o recipiente de comida pra abrir espaço no painel e mostrou um diag
 
 — Não precisa ser fria, Jasmey. Se apertar as moléculas de água com pressão suficiente, elas podem formar um sólido mesmo numa temperatura em que o gelo comum derrete.
 
-Tentei entender a imagem. As linhas coloridas passavam umas por cima das outras e o engenheiro continuava aumentando a porra do diagrama. Luna ergueu a cabeça.
+Tentei entender a imagem. As linhas coloridas passavam umas por cima das outras e o engenheiro continuava ampliando o diagrama. Luna ergueu a cabeça.
 
 — E isso significa que, se a gente descer o suficiente, vai bater numa porra de montanha de gelo quente?
 
@@ -134,7 +134,7 @@ Hardman voltou ao painel. Tessel, que devia ter achado a conversa sobre gelo bem
 
 Deixei os dois discutirem. Ainda tava tentando imaginar um pedaço de gelo quente.
 
-A profundidade era uma merda de número que não parava de aumentar.
+O número que indicava a profundidade não parava de aumentar.
 
 No espaço, eu sabia o que fazer quando uma nave começava a apresentar algum problema. Se tinha outra embarcação perto, dava pra tentar chegar até ela. Se o casco se rompesse, a gente podia pôr um traje. Eu já tinha sido jogado no vazio e sabia que não era uma experiência particularmente agradável, mas, porra, pelo menos conseguia imaginar um jeito de sobreviver. Não tinha a menor ideia do que faria se a água entrasse naquela cápsula.
 
@@ -146,7 +146,7 @@ Luna soltou o cinto e veio se sentar perto de mim. Indicou a faixa verde, que ti
 
 — Olha aquilo, querido.
 
-Apoiei o braço nas costas do assento pra que pudesse encostar a cabeça no meu ombro. Aquelas luzes me fizeram lembrar do mar de Lylac. Por um instante tive vontade de pedir que colocasse a Última Luz, mas Tessel tinha aumentado o volume do receptor e o Hardman já tava bastante interessado na porra de um ruído que não conseguia ouvir. Se eu ligasse a música, mandariam desligar antes de chegar na parte que eu gostava.
+Apoiei o braço nas costas do assento pra que pudesse encostar a cabeça no meu ombro. Aquelas luzes me fizeram lembrar do mar de Lylac. Por um instante tive vontade de pedir que colocasse a Última Luz, mas Tessel tinha aumentado o volume do receptor e o Hardman já tava bastante interessado num ruído que eu não conseguia ouvir. Se eu ligasse a música, mandariam desligar antes de chegar na parte que eu gostava.
 
 Tessel virou-se de repente.
 
@@ -166,7 +166,7 @@ Hardman ajustou a visualização dos sinais.
 
 — E o código bate. Ainda não sabemos a distância. Vamos comparar a direção do sinal de outro ponto.
 
-Olhei pra Luna. A desgraçada tava sorrindo.
+Olhei pra Luna. Tava sorrindo.
 
 — Parece que a gente achou o equipamento do velho, querido.
 
@@ -220,7 +220,7 @@ O engenheiro olhou pra mim por cima dos óculos.
 
 — Pena que não pensou assim quando encontrou a Sombra.
 
-Puta merda. Tinha acabado de prometer que não discutiria com o sujeito, e foi preciso um esforço do caralho pra cumprir a promessa.
+Tinha acabado de prometer que não discutiria com o sujeito, e foi preciso um esforço do caralho pra cumprir a promessa.
 
 Luna dormiu durante parte da descida. Tessel tava ocupado com a sonda, e o Hardman havia assumido os controles pra que eu pudesse descansar um pouco. Não consegui dormir. Fiquei sentado no assento ao lado do engenheiro, olhando pro visor.
 
@@ -232,7 +232,7 @@ O engenheiro levou algum tempo pra perceber que eu tava falando com ele.
 
 — Devem ter guardado alguma coisa.
 
-Ele não respondeu. Tinha passado boa parte da vida procurando uma explicação, e eu tava falando daquela merda de nave como se bastasse abrir uma porta pra conseguir uma.
+Ele não respondeu. Tinha passado boa parte da vida procurando uma explicação, e eu tava falando daquela nave como se bastasse abrir uma porta pra conseguir uma.
 
 Lembrei da conversa que tivemos na Princesa do Inverno. Quando o sujeito me contou da irmã, eu sabia que os Dales tinham destruído aquele planeta. Não disse nada. Passei um tempão inventando umas merdas na minha cabeça pra justificar por que não tinha contado. Naquela época, precisava que o Hardman continuasse me ajudando. Que não começasse a fazer perguntas sobre a Engenheira. O sujeito tinha perdido a família e eu tava preocupado com o que ele ia deixar de fazer por mim. Agora precisava dele de novo, dessa vez pra recuperar a Amanda.
 
@@ -258,7 +258,7 @@ Virei a cabeça pro engenheiro.
 
 — Se o Buni tivesse recebido a mensagem em Nacar, podíamos ter investigado juntos. Amanda ainda estava conosco.
 
-Olhei pro sujeito. Tava com vontade de falar que o Buni provavelmente já tinha encontrado a mulher e que, quando voltasse, a gente podia discutir aquilo. Mas eu não tinha recebido nenhuma mensagem do O’reilly, e já tinha começado a me perguntar se aqueles desgraçados estavam bem.
+Olhei pro sujeito. Tava com vontade de falar que o Buni provavelmente já tinha encontrado a mulher e que, quando voltasse, a gente podia discutir aquilo. Mas eu não tinha recebido nenhuma mensagem do O’reilly, e já tinha começado a me perguntar se os outros estavam bem.
 
 — Se eu tivesse parado em Doldon, talvez a gente ainda estivesse procurando a mulher junto com eles, Hardman. E a Amanda?
 
@@ -336,4 +336,4 @@ O engenheiro diminuiu a iluminação externa. Por alguns ectons, só enxerguei a
 
 Tessel tentou iluminar a região com a câmera lateral. A luz revelou uma superfície de pele muito parecida com a do animal morto, mas não consegui ver onde começava nem onde terminava. O sinal do projetista soou outra vez.
 
-A superfície de pele se moveu, e vi uma fileira de estruturas claras se afastar. Uma porrada de água começou a passar pelo visor na direção da abertura. Tessel gritou que eu recuasse. Puxei os controles e os propulsores começaram a funcionar, mas aquela porra de água já tava nos levando na direção contrária.
+A superfície de pele se moveu, e vi uma fileira de estruturas claras se afastar. Uma porrada de água começou a passar pelo visor na direção da abertura. Tessel gritou que eu recuasse. Puxei os controles e os propulsores começaram a funcionar, mas a água já tava nos levando na direção contrária.

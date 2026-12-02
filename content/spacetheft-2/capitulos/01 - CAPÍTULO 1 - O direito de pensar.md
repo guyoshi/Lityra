@@ -324,15 +324,9 @@ O mecânico ergueu a cabeça. Tinha um corte acima da sobrancelha.
 
 — Desculpa.
 
-Zella tentou virar-se e reconheceu as insígnias do Major na proteção metálica que cobria os ombros do homem.
+Zella tentou virar-se. A luz vermelha no centro do peito, entre as placas metálicas, denunciou o Major antes que ela reconhecesse as insígnias nos ombros.
 
-— Ainda vai querer fazer reunião? — perguntou ele.
-
-Ela acertou-lhe uma cabeçada no queixo. O Major recuou um passo, surpreso. Depois começou a rir.
-
-— Gostei dessa.
-
-Segurou-a pela nuca e a empurrou para fora.
+Ela acertou-lhe uma cabeçada no queixo. O Major recuou um passo. Sem emitir um som, segurou-a pela nuca e a empurrou para fora.
 
 O caminho até o Salão de Conselho foi curto. Zella imaginou que fossem levá-la a uma cela, mas os guardas entraram pela mesma passagem por onde os membros dos Nove costumavam circular.
 
@@ -360,9 +354,7 @@ Elenko passou por Zella sem tocá-la.
 
 Ela tentou responder, mas o guarda apertou-lhe o braço. A porta fechou-se atrás de Elenko. Só então Zella percebeu a mulher sentada à mesa central. Nastácia não usava a capa que aparecia nas transmissões. Tinha as mangas brancas dobradas junto aos pulsos e observava um conjunto de registros de manutenção. Uma mecha escura, atravessada por fios brancos, caía perto do olho que ainda enxergava.
 
-Ao lado dela estava o Magistrate. A armadura escura cobria quase todo seu corpo. A lança que trazia na mão tinha uma extremidade elétrica apagada. Não se moveu quando o Major empurrou Zella para o centro.
-
-— Capitã, essa aqui bate bem pra uma ingrata.
+Ao lado dela estava o Magistrate. A armadura escura cobria quase todo seu corpo. Trazia uma lança de lâmina serrilhada, e duas aberturas estreitas nos antebraços escondiam outras lâminas. Não se moveu quando o Major empurrou Zella para o centro.
 
 — Deixe-a em pé.
 
@@ -428,7 +420,7 @@ Zella olhou para Kole. Ninguém respondeu.
 
 Zella assentiu.
 
-O Major soltou uma gargalhada. Nastácia não olhou para ele.
+O Major inclinou a cabeça. Nastácia não olhou para ele.
 
 — E pretende fazer o quê lá fora? Badrock lhe ofereceu alguma coisa?
 
@@ -554,7 +546,7 @@ Zella levantou-se com dificuldade.
 
 — Eu compreendi.
 
-A capitã fez um gesto ao Magistrate, que havia retornado. O homem ativou a lança.
+A capitã fez um gesto ao Magistrate, que havia retornado. O homem ativou a lança; os dentes da lâmina começaram a girar.
 
 Zella pensou em correr. A porta estava fechada. Vek permanecia junto à mesa, segurando sua espada. Ela olhou para ele.
 
@@ -588,6 +580,6 @@ Nastácia encarou-a por alguns instantes.
 
 A capitã fez um sinal.
 
-Zella ouviu a lança antes de sentir o golpe. Caiu de joelhos, perdeu a força nas mãos e viu a ponta das botas brancas de Nastácia diante de si. A última coisa que ouviu foi a voz da capitã, falando com o Magistrate.
+Zella ouviu o zumbido da lança antes de sentir o golpe da haste eletrificada. Caiu de joelhos, perdeu a força nas mãos e viu a ponta das botas brancas de Nastácia diante de si. A última coisa que ouviu foi a voz da capitã, falando com o Magistrate.
 
 — Informe os responsáveis pelo turno. O treinamento da origem oeste não será interrompido.

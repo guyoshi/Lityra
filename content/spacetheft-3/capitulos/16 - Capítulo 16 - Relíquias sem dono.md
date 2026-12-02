@@ -4,17 +4,17 @@ Zekko tava esperando na plataforma da Fera quando a Costurada pousou. O sujeito 
 
 — O buraco é na proteção, Zekko. A nave tá inteira.
 
-O piloto desceu atrás de mim.
+Vega desceu atrás de mim.
 
 — Tem outro na parte de baixo.
 
 — Vai tomar no cu.
 
-Zekko pediu ao piloto que lhe mostrasse o outro dano. Hardman chamou o sujeito de volta e entregou-lhe a relação de equipamentos de que precisaria pra examinar o braço do Seel. O androide desceu da plataforma com os demais, protegendo a parte deformada do antebraço.
+Zekko pediu à Vega que lhe mostrasse o outro dano. Hardman chamou o Zekko de volta e entregou-lhe a relação de equipamentos de que precisaria pra examinar o braço do Seel. O androide desceu da plataforma com os demais, protegendo a parte deformada do antebraço.
 
-O’reilly foi até o comando. Acompanhei-o depois de guardar o traje e a bolsa no alojamento. Tava com uma puta vontade de tomar um banho, mas o barbudo já havia começado a procurar os registros de abastecimento.
+O’reilly foi até o comando. Antes de acompanhá-lo, fui guardar o traje e a bolsa no alojamento. Zekko havia separado nossas armas num recipiente no depósito depois de recuperar a Costurada em Luméria. Passei lá pra buscar minha pistola e a adaga. Encontrei Genrir recolhendo as coisas dele e avisei o Kord de que o restante ainda tava guardado. Tava com uma puta vontade de tomar um banho, mas o barbudo já havia começado a procurar os registros de abastecimento.
 
-Tínhamos combustível suficiente pra chegar à região que Hardman encontrara em Silens. O problema era o caminho de volta. O piloto que tava no comando mostrou a última relação de postos comerciais naquela direção. O mais próximo ficava consideravelmente afastado do cinturão.
+Tínhamos combustível suficiente pra chegar à região que Hardman encontrara em Silens. O problema era o caminho de volta. Um dos pilotos da Fera mostrou a última relação de postos comerciais naquela direção. O mais próximo ficava consideravelmente afastado do cinturão.
 
 O’reilly passou o dedo pela rota que nos levaria ao posto.
 
@@ -138,6 +138,12 @@ Genrir chegou com Kord. O careca trazia o Cronógrafo aberto sobre a palma da m�
 
 Hardman pediu que o piloto mantivesse a Fera fora da concentração de destroços. Tivemos de corrigir a posição quando uma série de fragmentos passou entre nós e uma das rochas.
 
+— Quando entrarmos com a Costurada, façam as manobras devagar. Boa parte desses destroços se desloca junto há centenas de momentos. Se alterarmos a trajetória de um deles, os outros podem estar no caminho.
+
+Genrir olhou pro piloto.
+
+— Então vamos ter que ficar de olho por todos os lados.
+
 O engenheiro conectou o Astrolábio aos instrumentos da nave e examinou as estruturas mais próximas. Algumas embarcações tinham campos parcialmente ativos. Em outras, as unidades de energia haviam se apagado. Encontrou três tipos diferentes de construção só nos primeiros cascos que examinou.
 
 — Jasmey, olha isso. Essa nave aqui tem placas de proteção que reconheço. A outra utiliza uma estrutura interna completamente diferente.
@@ -182,6 +188,8 @@ Olhei pras duas naves. A que o caolho havia escolhido parecia ter um compartimen
 
 — Eu sei, Hardman. A gente vai ver quem traz a melhor.
 
+— Começaremos pela nave maior. Quero recuperar a unidade da torre antes de examinarmos a menor.
+
 O engenheiro ajustou os óculos e voltou a examinar os dados. O’reilly pediu que o Zekko preparasse a Costurada e uma equipe pra receber a carga. Combinamos que os salvados seriam registrados antes de qualquer divisão, conforme as regras que havíamos estabelecido na Fera. Não tinha por que arranjar uma discussão com os trabalhadores por causa de uma merda que ainda nem tínhamos encontrado.
 
 Buni apareceu junto à doca trazendo recipientes de comida. Vivian havia levado a bolsa médica e o traje. Kord ajudou-a a acomodar as coisas na Costurada. Hardman trouxe ferramentas, cabos de segurança e o Astrolábio. Zekko entregou-lhe o gravitador que havíamos recuperado na Fera. Conseguira restaurar parte da carga, mas pediu que deixássemos o aparelho na Costurada pra movimentar os volumes depois que chegassem. Hardman concordou. No interior dos destroços, onde havia estruturas soltas por todo lado, não queria utilizar os impulsos do gravitador. Genrir pegou um equipamento de corte e conferiu a carga antes de guardá-lo.
@@ -192,17 +200,17 @@ Buni mostrou os braços quando fui conferir a relação do pessoal que viria con
 
 — Então guarda a comida ali e bora, grandalhão.
 
-O mesmo piloto que nos buscara em Silens veio conosco. Zekko ficou na Fera com os outros pilotos, aguardando nossa posição. Deixamos a nave maior numa região onde a trajetória dos destroços permitia uma aproximação segura da Costurada.
+Vega, que nos buscara em Silens, veio conosco. Zekko ficou na Fera com os outros pilotos, aguardando nossa posição. Deixamos a nave maior numa região onde a trajetória dos destroços permitia uma aproximação segura da Costurada.
 
-Pilotei até a primeira embarcação. Tive de corrigir a velocidade várias vezes pra acompanhar o movimento do casco. A nave girava devagar, e parte dela entrava e saía da sombra de uma das rochas próximas. Hardman indicou uma abertura pela qual poderíamos passar sem cortar a proteção exterior.
+Pilotei até a nave maior, a que o Genrir tinha escolhido. Tive de corrigir a velocidade várias vezes pra acompanhar o movimento do casco. A nave girava devagar, e parte dela entrava e saía da sombra de uma das rochas próximas. Hardman indicou uma abertura pela qual poderíamos passar sem cortar a proteção exterior.
 
-Parei a Costurada perto da abertura, acompanhando o giro da estrutura. O’reilly e Kord prepararam os cabos. Com os trajes vestidos e vedados, Seel saiu primeiro, levando uma das extremidades até uma estrutura que Hardman havia identificado como resistente. O androide fixou o cabo e verificou a ancoragem. A outra extremidade permaneceu presa à Costurada.
+Parei a Costurada perto da abertura, acompanhando o giro da estrutura. O’reilly e Kord prepararam os cabos. Enquanto terminávamos de vedar nossos trajes, Seel prendeu o cinto de segurança ao corpo e saiu primeiro, levando uma das extremidades até uma estrutura que Hardman havia identificado como resistente. O androide fixou o cabo e verificou a ancoragem. A outra extremidade permaneceu presa à Costurada.
 
 — Quem fica aqui? — perguntei.
 
-— Fico aqui com o piloto — disse Kord. — Dá pra acompanhar vocês pelo comunicador.
+— Fico aqui com a Vega — disse Kord. — Dá pra acompanhar vocês pelo comunicador.
 
-Vivian fez sinal de que ficaria com os dois. O piloto assumiu os controles, e Kord registrou no Cronógrafo a posição da Costurada. Hardman prendeu o Astrolábio ao traje. Ele, Genrir, O’reilly, Buni, Seel e eu atravessamos a abertura, levando os cabos individuais e as ferramentas.
+Vivian fez sinal de que ficaria com os dois. Vega assumiu os controles, e Kord registrou no Cronógrafo a posição da Costurada. Hardman prendeu o Astrolábio ao traje. Ele, Genrir, O’reilly, Buni, Seel e eu atravessamos a abertura, levando os cabos individuais e as ferramentas.
 
 O interior tava uma merda. Tinha cadeiras presas ao chão, uma fileira de compartimentos abertos e pedaços de metal flutuando por todo lado. A iluminação dos capacetes revelava partes de uma parede cobertas por uma camada de material escuro.
 
@@ -234,7 +242,7 @@ Hardman aproximou o visor da abertura. A gravidade era suficiente pra manter alg
 
 Genrir fixou o cabo numa alça e se levantou. Buni passou as ferramentas a O’reilly, segurou a lateral da abertura e entrou. O grandalhão teve de dobrar as pernas pra evitar que a própria força o jogasse contra o chão. O’reilly veio em seguida.
 
-Hardman indicou a passagem que nos levaria ao compartimento da torre. Genrir conseguiu abrir a proteção que havia tombado diante da escada. Encontramos dois corpos presos junto a uma das estruturas. As roupas estavam rígidas, e uma das viseiras havia se partido. O’reilly iluminou as duas figuras e fez uma breve oração. Deixamos os sujeitos onde estavam.
+Hardman indicou a passagem que nos levaria ao compartimento da torre. Genrir conseguiu abrir a proteção que havia tombado diante da escada. Encontramos dois corpos presos junto a uma das estruturas. As roupas estavam rígidas e tinham perdido quase toda a cor. Uma das viseiras havia se partido, deixando à mostra parte de um rosto ressecado, com a pele retraída sobre os ossos. O’reilly iluminou as duas figuras e fez uma breve oração. Deixamos os sujeitos onde estavam.
 
 No compartimento seguinte, Genrir encontrou o acesso à unidade externa. A torre tinha perdido parte da proteção, mas as peças que a movimentavam permaneciam presas à estrutura. Hardman examinou-as.
 
@@ -258,13 +266,13 @@ Ajudei a deslocar o conjunto pra perto da abertura. Na passagem pra região sem 
 
 Levamos a unidade até a Costurada. Kord abriu o compartimento de carga quando nos aproximamos. Vivian ajudou a conduzir o conjunto até os suportes, e Buni entrou pra prendê-lo com o barbudo. Genrir recolheu os cabos individuais. O piloto da Fera confirmou pelo comunicador que havia espaço pra receber mais carga quando voltássemos.
 
-Hardman queria examinar outra estrutura que o Astrolábio havia identificado na nave menor. Genrir perguntou se também iríamos trazer a porra inteira.
+Com a peça do Genrir a bordo, Hardman queria examinar outra estrutura que o Astrolábio havia identificado na nave menor, a que eu tinha escolhido. Genrir perguntou se também iríamos trazer a porra inteira.
 
 — Só se valer mais que o seu troço.
 
-Depois de fecharmos o compartimento de carga, Seel voltou à abertura do casco, recuperou o cabo de ancoragem e regressou à Costurada. Pilotei até a segunda embarcação. Havia uma abertura longa junto à parte inferior do casco. Dessa vez encontramos uma estrutura praticamente intacta por onde poderíamos acessar o interior, e Seel repetiu a fixação do cabo.
+Depois de fecharmos o compartimento de carga, Seel voltou à abertura do casco, recuperou o cabo de ancoragem e regressou à Costurada. Conduzi a Costurada até lá. Havia uma abertura longa junto à parte inferior do casco. Dessa vez encontramos uma estrutura praticamente intacta por onde poderíamos acessar o interior, e Seel repetiu a fixação do cabo.
 
-O piloto assumiu novamente os controles. Vivian e Kord permaneceram a bordo. O careca avisou que havia vários fragmentos passando perto de nós e que o piloto precisaria mudar a posição da subnave caso se aproximassem demais.
+Vega assumiu novamente os controles, com Vivian e Kord a bordo. O careca avisou que havia vários fragmentos passando perto de nós e que a piloto precisaria mudar a posição da subnave caso se aproximassem demais.
 
 Atravessamos uma região em que o piso havia sido arrancado. Hardman apontou pra uma sala mais adiante. Dentro dela, havia recipientes presos a uma série de suportes. Um deles brilhava sob a luz do meu capacete.
 
@@ -290,13 +298,25 @@ Hardman encontrou mais adiante uma unidade de navegação que conservava boa par
 
 Kord chamou pelo comunicador antes que terminássemos.
 
-— Tem uma merda vindo na nossa direção. A gente vai mudar de posição.
+— Tem uns pedaços de metal passando perto da Costurada. Vamos mudar de posição.
 
-— É grande, Kord?
+Kord liberou comprimento no cabo principal enquanto Vivian ajudava a Vega a observar os destroços pelo visor lateral. Hardman pediu que nos mantivéssemos presos à estrutura e começou a guardar as ferramentas. Genrir entregou o equipamento de corte a Seel, que o prendeu ao cinto. O’reilly chamou Buni, que vinha com o recipiente.
 
-— Comprida pra caralho. Já passou pela outra nave. Segura as coisas aí que o piloto vai precisar sair da frente.
+— Merda! — ouvimos Vega dizer.
 
-Kord liberou comprimento no cabo principal antes que o piloto deslocasse a Costurada. Hardman pediu que nos mantivéssemos presos à estrutura e começou a guardar as ferramentas. Genrir entregou o equipamento de corte a Seel, que o prendeu ao traje. O’reilly chamou Buni, que vinha com o recipiente. Atravessamos a abertura da sala e chegamos ao lugar onde faltava parte do piso.
+— Que foi, Kord?
+
+— Esbarramos numa pedra pequena. Tava escondida atrás de uma placa do casco.
+
+Atravessamos a abertura da sala e chegamos ao lugar onde faltava parte do piso.
+
+— Espera aí, Badrock. A pedra bateu em outra. Puta que pariu, olha isso!
+
+— O QUE FOI?
+
+— Acertaram uns destroços da outra nave. Tem uma peça comprida vindo pra cima de vocês!
+
+Hardman mandou que procurássemos apoio. Agarrei a estrutura mais próxima.
 
 O impacto veio do outro lado do casco.
 
@@ -322,11 +342,11 @@ O grandalhão prendeu a carga junto à parede, usando a sobra do cabo que O’re
 
 O androide levou O’reilly até a travessa. O barbudo conseguiu transferir a fixação pouco antes que a outra estrutura se soltasse.
 
-— Ouvi o impacto, Badrock! Tão todos presos?
+— Vi o impacto, Badrock! Tão todos presos?
 
 — Tamo tentando sair daqui, porra!
 
-O piloto da Costurada informou que a abertura por onde havíamos entrado tava se afastando da posição anterior. A rotação da nave havia aumentado. Hardman examinou a projeção do Astrolábio. Havia outra saída acessível, mas uma das passagens que levavam até ela tava parcialmente obstruída.
+Vega informou que a abertura por onde havíamos entrado tava se afastando da posição anterior. A rotação da nave havia aumentado. Hardman examinou a projeção do Astrolábio. Havia outra saída acessível, mas uma das passagens que levavam até ela tava parcialmente obstruída.
 
 Genrir iluminou a direção em que tínhamos vindo.
 
@@ -346,13 +366,17 @@ Tínhamos perdido a bolsa de ferramentas do Hardman. O gravitador continuava na 
 
 — Segura pelo canto de baixo — disse Hardman. — A outra extremidade está apoiada numa peça solta.
 
-Buni voltou pra junto do recipiente, que continuava preso à parede. Pedi que o deixasse ali.
+Buni voltou pra junto do recipiente, que continuava preso à parede. Quando vi o grandalhão mexer no cabo da caixa, lembrei do Hardman sendo puxado na direção da abertura e do O’reilly quase indo junto. O filho da puta do Tzough ainda conseguia me encher o saco depois de morto.
+
+Quero ver seus amigos obedecerem quando lhes mandar não morrer.
+
+— Deixa essa porra aí, Buni.
 
 — Mas você queria levar, Jasmey. Eu consegui prender ela direitinho.
 
-Olhei pro objeto. Queria ter mostrado ao desgraçado do Genrir alguma coisa melhor que a peça dele.
+A caixa continuava brilhando sob a luz do capacete. Tinha vindo até ali querendo levar alguma coisa melhor que a do Genrir. Olhei pro caolho, que já esperava junto à placa, e pro Hardman, que ainda se segurava na travessa.
 
-— Deixa pra quem vier depois, grandalhão. Vem cá me ajudar.
+— Eu quero vocês lá na Costurada. A caixa fica. Vem cá me ajudar.
 
 Buni deixou o recipiente preso à parede e veio conosco. Seel agarrou a placa. O androide fez força até conseguir deslocá-la o suficiente pra passarmos. Genrir atravessou primeiro e prendeu um cabo individual numa estrutura do outro lado. Recebeu O’reilly e Hardman, enquanto eu ajudava Buni a passar. Seel colocou a placa de volta devagar e veio por último.
 
@@ -366,11 +390,11 @@ Genrir encontrou uma abertura que dava pro espaço. A nave continuava girando, e
 
 O caolho acionou o controle luminoso do traje, repetindo a sequência que havia ensinado ao careca em Silens. Kord confirmou a posição. A Costurada apareceu por um instante e sumiu por trás da estrutura.
 
-— O piloto vai tentar acompanhar a volta de vocês. Não saiam ainda.
+— A Vega vai tentar acompanhar a volta de vocês. Não saiam ainda.
 
 Genrir pediu que Hardman mostrasse a rotação do casco nos visores. Tava começando a entender o que o desgraçado pretendia. O caolho escolheu uma estrutura perto da abertura e prendeu o cabo que trazia consigo. Pediu ao Kord que se aproximasse pelo lado que se afastava dos destroços maiores.
 
-A Costurada reapareceu acompanhando nosso movimento. O piloto corrigiu a posição conforme as indicações de Kord até que a escotilha ficasse diante da abertura. Vivian apareceu junto à câmara, presa por um cabo, e estendeu a extremidade de outro. Seel alcançou o cabo e fixou-o à estrutura que Genrir havia escolhido.
+A Costurada reapareceu acompanhando nosso movimento. Vega corrigiu a posição conforme as indicações de Kord até que a escotilha ficasse diante da abertura. Vivian apareceu junto à câmara, presa por um cabo, e estendeu a extremidade de outro. Seel alcançou o cabo e fixou-o à estrutura que Genrir havia escolhido.
 
 — Vai, grandalhão — disse o caolho.
 
@@ -380,7 +404,7 @@ Buni atravessou primeiro, ajudando O’reilly a levar Hardman. Vivian recebeu os
 
 Atravessei a abertura. O careca chamou pelo comunicador, avisando que precisaria afastar a nave. Cheguei à câmara e agarrei uma das alças. Seel estendeu a mão pro Genrir, que se aproximava. O caolho prendeu o cabo individual ao que vinha da Costurada, desfez a ancoragem deste último no casco e impulsionou-se na nossa direção. Seel recolheu o cabo até alcançar o Genrir e puxou-o pra dentro.
 
-Vivian recolheu o cabo. Fechamos a escotilha e esperamos a pressurização enquanto o piloto afastava a nave dos destroços.
+Vivian recolheu o cabo. Fechamos a escotilha e esperamos a pressurização enquanto Vega afastava a nave dos destroços.
 
 Quando tiramos os capacetes, O’reilly examinou a proteção do Hardman. Havia uma marca no ombro do traje, mas a vedação permanecia íntegra. Vivian verificou o pulso do barbudo, que tinha batido contra a parede quando tentou segurar o engenheiro. O’reilly conseguiu mexer a mão, embora reclamasse de dor. Ela apontou pra bolsa médica, tirou uma faixa e imobilizou o punho antes de fazê-lo sentar.
 
@@ -398,7 +422,7 @@ O caolho abriu um sorriso com aquele espaço no meio dos dentes. Kord ouviu a co
 
 — Perdeu, Badrock!
 
-— A gente nem viu o que tinha na caixa, porra.
+— Pode ficar com a vitória, caolho. Nem quero saber o que tinha naquela merda.
 
 Buni sentou-se perto de mim.
 
@@ -408,7 +432,7 @@ Buni sentou-se perto de mim.
 
 O grandalhão levantou as mãos.
 
-Voltei à cabine. Kord havia registrado a trajetória da Costurada e conseguiu indicar ao piloto o caminho até a Fera. Quando alcançamos uma região com menos destroços, assumi a pilotagem, e o careca foi ajudar Vivian a guardar o material médico.
+Voltei à cabine. Kord havia registrado a trajetória da Costurada e conseguiu indicar à Vega o caminho até a Fera. Quando alcançamos uma região com menos destroços, assumi a pilotagem, e o careca foi ajudar Vivian a guardar o material médico.
 
 Genrir veio até a cabine e ficou olhando pela projeção externa. Tinha um arranhão no capacete que trazia debaixo do braço.
 
@@ -433,6 +457,18 @@ O caolho demorou um pouquinho pra responder.
 — Não devia ter falado aquela merda do seu olho. Nem ter te acertado.
 
 O sujeito apoiou o capacete na perna.
+
+— Foi mal pelo que fiz com teu olho, Genrir — continuei. — Nunca te pedi desculpa por aquilo.
+
+O caolho ficou olhando pra mim.
+
+— Demorou pra caralho, Badrock.
+
+Assenti.
+
+— Eu sei, cara.
+
+Ele tornou a olhar pro capacete.
 
 — Também não precisava ter te dado aquele soco.
 
@@ -460,7 +496,7 @@ Genrir sorriu.
 
 — Depende do que você falar.
 
-O sujeito saiu quando o piloto da Fera nos chamou. Conduzi a Costurada até a doca, esperei que os apoios tocassem a plataforma e desliguei os propulsores.
+O sujeito saiu quando o piloto da Fera nos chamou. Conduzi a Costurada até a doca, esperei que os apoios tocassem a plataforma e desliguei os propulsores. Vega saiu comigo pra voltar ao comando da Fera.
 
 Zekko quase ficou mais contente com a unidade que havíamos trazido do que o Genrir. Hardman acompanhou a retirada do conjunto e explicou que precisava examiná-lo antes de permitir que fosse instalado. O’reilly registrou a carga e deixou que outro trabalhador o ajudasse com o painel, já que o punho ainda doía.
 

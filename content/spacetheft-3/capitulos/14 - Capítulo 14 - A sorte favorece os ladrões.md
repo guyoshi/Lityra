@@ -62,8 +62,6 @@ Ulysses apontou pro registro da embarcação.
 
 — Se conseguir botar a gente lá dentro, o resto é comigo, meu caro.
 
-Ulysses apontou para o registro.
-
 — É justamente o resto que me preocupa. O Floyd vai precisar continuar trabalhando depois que vocês forem embora.
 
 Stellar riu. O’reilly ampliou a identificação do transporte. Chamava-se Viga Verde. Seu piloto, um sujeito chamado Floyd, tinha autorização pra entregar peças e recolher equipamentos que precisavam de reparo. Precisávamos conhecer o carregamento antes de decidir o que levar.
@@ -168,7 +166,7 @@ Ele apontou pra um pequeno estabelecimento perto da escada.
 
 — A mulher de lá faz uma coisa boa com umas folhas que planta aqui. Mas não come a parte de baixo, Jasmey. É amarga.
 
-— Eu comi essa parte e tive que cuspir. A mulher até me mostrou como corta.
+— Eu comi essa parte e tive que cuspir — acrescentou Buni. — A mulher até me mostrou como corta.
 
 Fomos até o estabelecimento. Buni comprou dois recipientes e colocou um diante de mim. Tirei uma das folhas e mastiguei. Tinha um sabor um pouco estranho, mas era melhor que boa parte das merdas que havíamos comido na Fera.
 
@@ -232,7 +230,7 @@ Olhei pra mulher sentada junto à Vivian.
 
 Galáxia tinha acabado de mostrar o aparelho à Vivian. As duas ficaram examinando uma imagem. Reconheci Seel quando a mulher virou a tela.
 
-— Ele mesmo escolhe se quer voltar — continuou Madame.
+— Ele mesmo escolhe se quer voltar — continuou Madame. — Ela me falou que às vezes tem vontade de pedir pra ele nem ir embora. Mas não quer que o sujeito fique por pena. Tá tentando, querido.
 
 Ela chamou Buni. O sujeito veio com os dois meninos nos braços. Madame pegou Lumo e apontou pro chão.
 
@@ -400,13 +398,23 @@ Seel abriu a cópia da fotografia no próprio painel e mostrou-lhe a imagem.
 
 Galáxia ergueu os olhos.
 
-— Posso te mostrar o lugar com calma quando voltar, querido.
+— Posso te mostrar o lugar com calma quando voltar.
 
-O androide guardou o painel. Galáxia ergueu os braços um pouco, mas esperou. Seel aproximou-se e permitiu que ela o abraçasse. Colocou uma das mãos sobre as costas dela.
+O androide guardou o painel. Galáxia ergueu os braços um pouco, mas esperou.
 
-Deixei os dois conversando.
+— Posso?
 
-Na volta seguinte, O’reilly recebeu a confirmação da Fera. Zekko já tinha combinado a rota com Vega. Ficaria responsável por mandar a Costurada ao ponto combinado no horário marcado. Se conseguíssemos falar com a subnave antes disso, poderíamos antecipar a retirada. O barbudo acrescentou a identificação da Viga Verde à resposta que o mensageiro levaria de volta.
+— Sim.
+
+Ela o abraçou. Seel colocou uma das mãos sobre as costas dela e, quando a mulher se afastou um pouquinho pra olhar pro rosto dele, soltou-a. Galáxia ficou com as mãos junto ao peito do sujeito durante mais algum tempo.
+
+— Volta bem, Seel.
+
+— Obrigado, Galáxia.
+
+Saí da oficina pra deixar os dois se despedirem.
+
+Na volta seguinte, O’reilly recebeu a confirmação da Fera. Zekko já tinha combinado a rota com Vega. Ficaria responsável por mandar a Costurada ao ponto combinado no horário marcado. Se conseguíssemos falar com a subnave antes disso, poderíamos antecipar a retirada. O barbudo acrescentou a identificação da Viga Verde à resposta que o mensageiro levaria de volta. O Zekko também havia confirmado que nossas armas continuavam guardadas na Fera. Genrir reclamou, mas O’reilly preferiu que ficassem lá. Já era difícil entrar em Silens sem autorização.
 
 Stellar apareceu antes de partirmos. Trouxe dois uniformes de trabalhadores e um recipiente com ferramentas. Hardman conferiu os documentos que Floyd havia conseguido. O nome dele e o de O’reilly constavam na relação dos trabalhadores adicionais.
 

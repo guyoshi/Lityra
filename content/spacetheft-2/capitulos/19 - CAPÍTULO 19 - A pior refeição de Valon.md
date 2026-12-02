@@ -324,7 +324,7 @@ Kurt nem se deu ao trabalho de perguntar de onde vinha o cheiro. Foi direto ao H
 
 — Nunca mais me faz uma merda dessas, Lias.
 
-Hardman tentou responder, mas o sujeito o abraçou antes que conseguisse. Deixei os dois ali. Hex mandou que ninguém passasse do compartimento de carga antes de tirar pelo menos a parte mais suja da roupa. Lavei as mãos e o rosto na pia de serviço. Passei um pano no chapéu, mas o fedor continuou. O banho teria de esperar até que terminassem de recolher o equipamento. Queria uma bebida, uma cadeira que não tivesse cinto e uma volta inteira sem ouvir falar de pressão.
+Hardman tentou responder, mas o sujeito o abraçou antes que conseguisse. Quando se afastou, o Kurt olhou pra Luna. A mulher ficou parada junto à passagem. Deixei os dois ali. Hex mandou que ninguém passasse do compartimento de carga antes de tirar pelo menos a parte mais suja da roupa. Lavei as mãos e o rosto na pia de serviço. Passei um pano no chapéu, mas o fedor continuou. O banho teria de esperar até que terminassem de recolher o equipamento. Queria uma bebida, uma cadeira que não tivesse cinto e uma volta inteira sem ouvir falar de pressão.
 
 Luna veio comigo até a cabine. A Prosépina continuava acoplada à Andrômeda. Apontei pro painel.
 

@@ -228,7 +228,7 @@ No conselho, pendurei a jaqueta perto da entrada. A regata, que um dia tinha sid
 
 O salão tinha duas portas grossas o bastante pra impedir que alguém escutasse do lado de fora. As paredes eram de diamante, herança de Sacenis e da época em que as frotas Dale se uniram sob a bandeira da Lebargan. Uma maravilha, a não ser quando você precisava se apresentar diante do capitão coberto de sangue. Era possível ver a minha cara de imbecil em praticamente qualquer direção.
 
-No fundo havia uma mesa redonda com cadeiras. Acima dela, num pedestal, ficavam a cadeira de pedra do capitão e uma mesinha. Nós nove fomos tomando nossos lugares.
+No fundo havia uma mesa redonda com cadeiras. Acima dela, num pedestal, ficavam a cadeira de pedra do capitão e uma mesinha. Quando a Nastácia tava no comando, aqueles dois grandões costumavam ficar de pé perto da cadeira. Nós nove fomos tomando nossos lugares.
 
 Quando o último se sentou, Jelles começou.
 

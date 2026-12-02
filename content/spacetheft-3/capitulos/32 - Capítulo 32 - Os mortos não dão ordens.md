@@ -2,7 +2,7 @@ A Galáxia desceu antes de mim. Dois Dales vinham na direção da Boêmia, e a m
 
 — Larga isso aí — disse o sujeito.
 
-— Larga a sua primeiro.
+Galáxia manteve a arma erguida, sem responder.
 
 O outro Dale tentou chegar ao lado da rampa. Saí da embarcação e apontei a pistola pra ele.
 
@@ -26,7 +26,7 @@ O piloto da Boêmia pediu que nos afastássemos do apoio de pouso. Rigel tinha c
 
 Galáxia foi até uma das divisões da plataforma e examinou a passagem que levava aos depósitos.
 
-— Badrock, tem mais gente vindo lá de dentro.
+— Tem mais gente vindo lá de dentro.
 
 Fui até ela. Ouvi a voz de Klest no painel do posto, mandando que fechassem os acessos aos compartimentos de serviço. Os Dales que tinham saído de perto da Boêmia receberam a ordem e começaram a chamar os outros. Cisco veio por trás de uma das caixas que ainda aguardavam o transporte. Disparei contra o metal perto dele, e o sujeito abaixou-se.
 
@@ -86,7 +86,11 @@ Zekko olhou pro Hardman.
 
 — A cadeira tá boa. Só não passa com ela em cima dos pés dos caras que vierem atrás de vocês.
 
-Hardman agradeceu. Zekko pegou a caixa de ferramentas e foi com os outros pela saída do depósito.
+Hardman agradeceu. Dalia pegou uma das alças da caixa.
+
+— Anda, Zekko. Se tiver painel funcionando lá dentro, quero olhar antes que você resolva arrancar a porra dos fios.
+
+Os dois foram com Nox e Stellar pela saída do depósito.
 
 Fiquei com Kord, Vivian, Buni, Galáxia e o engenheiro. Alguns moradores tinham se oferecido pra acompanhar a gente. Um deles reconheceu o símbolo que havia sobre a porta de um compartimento e perguntou se era uma instalação médica.
 
@@ -132,7 +136,7 @@ Pedi que conservasse contato com a gente e informasse se conseguisse falar com a
 
 Seguimos pela passagem que o Hardman tinha indicado. Galáxia foi na frente comigo. Buni empurrava a cadeira do engenheiro, e Kord vinha ao lado dele. Vivian ajudou os moradores a carregar o material.
 
-Tinha passado uma porrada de vezes por aquele corredor. Lembrei de esperar o Eric junto à entrada do depósito enquanto o sujeito procurava as peças que tinham pedido pra levar à instalação de treinamento. Não reconheci o homem que trabalhava ali naquela volta. O desgraçado nos viu e correu pra dentro de uma sala.
+Tinha passado uma porrada de vezes por aquele corredor. Lembrei de esperar o Eric junto à entrada do depósito enquanto o sujeito procurava as peças que tinham pedido pra levar à instalação de treinamento. Não reconheci o homem que trabalhava ali naquela volta. O homem nos viu e correu pra dentro de uma sala.
 
 — Para aí, cara! — gritei.
 
@@ -170,11 +174,7 @@ O careca ajudou Buni a levar a cadeira do Hardman até a abertura do elevador de
 
 Chutei a arma pra longe. O Dale me acertou no rosto antes que eu conseguisse afastá-lo.
 
-Galáxia veio pra perto de mim.
-
-— Tá esperando o quê?
-
-— Tô indo, porra!
+Galáxia veio pra perto de mim e estendeu a mão. Fui atrás dela.
 
 A mulher apontou a arma pra Vlad. O sujeito ficou encostado à parede enquanto nos afastávamos. Não consegui ver pra onde foi depois.
 
@@ -184,7 +184,7 @@ Chegamos à abertura do elevador de carga. Hardman tinha conseguido chamar a pla
 
 Um dos moradores disparou quando viu um Dale apontar a arma pra gente. A Galáxia mandou o homem se afastar da abertura. O sujeito obedeceu, mas havia outro Dale vindo do corredor de trás.
 
-Buni pegou uma das caixas vazias que tavam junto à parede e empurrou-a pra passagem. O desgraçado que tentava nos alcançar precisou se afastar quando o grandalhão jogou outra em cima dela.
+Buni pegou uma das caixas vazias que tavam junto à parede e empurrou-a pra passagem. O Dale que tentava nos alcançar precisou se afastar quando o grandalhão jogou outra em cima dela.
 
 — BUNI! — chamou Kord.
 
@@ -202,7 +202,7 @@ Kord encostou-se à parede e abriu a comunicação com Stellar. O careca ouviu a
 
 — Beleza.
 
-O sujeito guardou o aparelho quando a plataforma parou. A porta abriu um pouco, e a porra do elevador estremeceu.
+O sujeito guardou o aparelho quando a plataforma parou. A porta abriu um pouco, e o elevador estremeceu.
 
 Hardman tentou acionar o controle de novo. O indicador se apagou.
 
@@ -242,7 +242,7 @@ Fomos até o fim do corredor. Através da abertura que levava ao convés, vi dua
 
 Havia Dales correndo entre as torres. Alguns carregavam material pras embarcações que aguardavam a saída. Outros vinham na direção da passagem.
 
-— Precisamos atravessar — disse Galáxia.
+Galáxia apontou pro outro lado do convés.
 
 O Hardman mostrou-me a região onde nos encontrávamos. Tinha uma passagem do outro lado do convés, próxima a uma estrutura que sustentava as velas.
 
@@ -256,7 +256,7 @@ O sujeito esperou uma resposta. Não recebeu nenhuma.
 
 Saímos.
 
-Do outro lado da barreira, uma das naves passou tão perto que consegui distinguir as luzes de sua cabine. A Lebargan lançou outra embarcação. Acompanhei-a por alguns instantes, pensando no que o Kurt e a Hex tavam fazendo lá fora pra manter aquela porra de frota perto da gente.
+Do outro lado da barreira, uma das naves passou tão perto que consegui distinguir as luzes de sua cabine. A Lebargan lançou outra embarcação. Acompanhei-a por alguns instantes, pensando no que o Kurt e a Hex tavam fazendo lá fora pra manter aquela frota perto da gente.
 
 Um disparo atingiu a proteção acima da entrada.
 
@@ -284,11 +284,7 @@ O sujeito olhou pra mim e pros homens que estavam comigo. Tinha a espada na mão
 
 Klest apareceu atrás dele, ordenando que descessem. Dock olhou pro homem, depois pra mim. Precisou se afastar pra deixar os outros passarem.
 
-A Galáxia agarrou minha roupa.
-
-— Anda, Jasmey!
-
-Corri atrás dela. Kord tinha encontrado outra proteção mais adiante, de onde conseguia enxergar parte do convés e a passagem que pretendíamos alcançar. O careca fez sinal pro pessoal esperar.
+A Galáxia tocou meu braço e indicou o caminho. Corri atrás dela. Kord tinha encontrado outra proteção mais adiante, de onde conseguia enxergar parte do convés e a passagem que pretendíamos alcançar. O careca fez sinal pro pessoal esperar.
 
 Um dos moradores que vinha comigo caiu. Vivian correu até ele antes que eu conseguisse chegar perto. Buni ajudou a arrastar o sujeito pra trás da estrutura. Tinha sangue saindo debaixo da roupa, e a ruiva precisou abrir a bolsa ali mesmo.
 
@@ -442,7 +438,13 @@ Dei outra risada. Tinha vontade de xingar o desgraçado por ter passado tanto te
 
 Ele apertou minhas costas.
 
-— Eu também achei.
+— Eu também achei. Rezei um bocado lá embaixo, irmão. Tava com medo de morrer sem ver minha mãe.
+
+— Mandei você entrar naquela porra de nave, irmão.
+
+— Tinha dois homens comigo. Você ia deixar eles lá?
+
+Fiquei olhando pro sujeito. Sabia a resposta. Nem precisava abrir a boca.
 
 O barbudo afastou-se quando ouviu o Buni chamá-lo. O grandalhão veio correndo. Agarrou o sujeito, levantou-o do chão e começou a chorar.
 
@@ -460,9 +462,15 @@ Hardman aproximou-se na cadeira. O barbudo se abaixou pra abraçá-lo.
 
 — O que fizeram com sua perna, meu amigo?
 
+O engenheiro não respondeu. Agarrou o casaco do barbudo com as duas mãos e puxou-o pra perto. O’reilly passou o braço pelas costas dele.
+
+— Tô aqui, Hardman.
+
+O sujeito ficou um tempinho abraçado ao barbudo. Quando se afastou, precisou tirar os óculos pra enxugar o rosto. Olhou pra orelha do O’reilly e tentou sorrir.
+
 — Posso perguntar o mesmo sobre sua orelha.
 
-O sujeito começou a rir.
+O barbudo deu uma risadinha e apertou-lhe o ombro.
 
 Kord ergueu uma mão.
 
@@ -500,15 +508,19 @@ Olhei pro bicho. Tinha umas correias de carga presas à armação que o barbudo 
 
 O’reilly olhou pra criatura.
 
-— Eu tava tentando tirar os feridos da plataforma de baixo. Quando consegui voltar, a passagem já tava cheia de merda. Não consegui chegar à Teimosa.
+— Mandei o piloto da Teimosa levar os feridos pela passagem de serviço. Quando fui atrás deles, caiu uma parte do teto. Não tinha como voltar pra plataforma nem seguir os caras. Consegui me enfiar por uma porta de manutenção antes de aquela porra pegar fogo.
 
 O sujeito apontou pra Obscuro.
 
-— Ouvi esse desgraçado berrando lá perto. A abertura do recinto tinha emperrado. Consegui ajudar a soltar a porra da passagem. Depois caiu tudo.
+— Ouvi esse desgraçado berrando do outro lado. A passagem pro recinto ainda tava inteira. Arranjei um traje no armário de serviço e fui lá. A abertura que a Dotty tinha tentado liberar tava presa numa das guias. Consegui tirar o pedaço de metal que prendia a porta, mas nem dava pra pensar em sair por ali. Ainda não tinha ar lá fora.
 
 O barbudo fez uma pausa.
 
-— Lembro de agarrar o bicho quando começou a cair. Já távamos dentro da atmosfera. Ele conseguiu me tirar de cima dos destroços antes de bater no chão. Quando acordei, tava cheio de sangue, e o filho da puta não deixava ninguém chegar perto.
+— Consegui prender a armação no dorso dele, igual a Dotty tinha me mostrado. Quando a gente já tava descendo dentro da atmosfera, aquela parte do convés se abriu. Passei os braços pelas correias que a gente tinha trocado e me agarrei ao bicho. Nem sei como consegui ficar ali. Bati a cabeça num pedaço da cobertura quando o bicho abriu as asas.
+
+Ele levou a mão à orelha.
+
+— O desgraçado conseguiu planar pra longe dos destroços. A última coisa que lembro é de ver o chão vindo pra cima de nós. Quando acordei, tava cheio de sangue, e o filho da puta não deixava ninguém chegar perto.
 
 — Ninguém te encontrou?
 
@@ -516,7 +528,7 @@ O barbudo fez uma pausa.
 
 Olhou pro Kord.
 
-— Soube que vocês tavam vivos quando ela me mostrou as mensagens do pessoal da Vega. A gente tava indo pra um posto quando chegou o aviso da Lebargan. Tentei falar com vocês, mas ninguém respondeu.
+— Soube que vocês tavam vivos quando ela me mostrou as mensagens do pessoal da Vega. A gente tava indo pra um posto quando chegou o aviso da Lebargan. A Alekta chamou o piloto e mostrou o pedido de socorro que a Vega tinha encaminhado. Ainda tavam discutindo se dava pra desviar o cargueiro quando a Hex respondeu. A ruiva disse que conhecia gente que precisava sair daquela nave e perguntou se a Hex conseguia fazer a gente chegar até uma doca. Tentei falar com vocês, mas ninguém respondeu.
 
 O careca mostrou o comunicador.
 
@@ -556,13 +568,13 @@ O barbudo virou-se. O sujeito apontou pro outro lado do convés. Havia uma desca
 
 Galáxia veio até mim.
 
-— Jasmey, a gente precisa passar por ali enquanto os caras tão olhando pro bicho.
+— Por ali, Jasmey. Enquanto estão olhando pra ele.
 
 Hardman mostrou o painel. A passagem que o Kord havia encontrado ainda tava acessível, embora os Dales tivessem voltado a ocupar parte da torre. A mulher chamou um dos moradores e pediu que a acompanhasse.
 
-O’reilly foi até Obscuro. A criatura abaixou a cabeça quando ele se aproximou. O desgraçado colocou a mão sobre o pescoço do bicho e falou alguma coisa que não consegui ouvir. Depois agarrou a correia e subiu de novo.
+O’reilly foi até Obscuro. A criatura abaixou a cabeça quando ele se aproximou. O barbudo colocou a mão sobre o pescoço do bicho e falou alguma coisa que não consegui ouvir. Depois agarrou a correia e subiu de novo.
 
-Fiquei olhando praquela porra.
+Fiquei olhando pro bicho.
 
 — Ô, barbudo!
 
@@ -574,11 +586,7 @@ Ele olhou pra mim.
 
 O sujeito começou a rir. Obscuro ergueu a cabeça, e o barbudo teve de se agarrar à armação pra não cair.
 
-Galáxia puxou-me.
-
-— Vai ficar olhando ou vai ajudar?
-
-— Tô indo, porra!
+Galáxia tocou meu ombro e fez sinal na direção da passagem. Fui atrás dela.
 
 Um dos homens que vieram com O’reilly conseguiu recolher as duas armas que havíamos deixado perto da torre. Devolveu a do Kord e me entregou a minha. Mostrei que não tinha mais carga, e o sujeito me ofereceu uma das armas que trazia junto à cintura. Guardei a que tinha pegado emprestada em Noxara. Kord conseguia apoiar a perna, embora precisasse andar devagar. Vivian examinou a região machucada e fez sinal de que não devia correr.
 
@@ -588,9 +596,7 @@ Buni voltou a empurrar a cadeira do Hardman. O engenheiro pediu ao Kord que tent
 
 Uma voz respondeu, e Kord se afastou um pouquinho pra escutar. O’reilly conduziu Obscuro até a base da torre. A criatura se ergueu, fazendo os Dales que tentavam nos alcançar correrem pra longe da passagem.
 
-— Agora! — gritou Galáxia.
-
-A mulher atravessou o convés com os moradores. Fui atrás dela. Hardman indicou a entrada pro Buni, que ajudou a levar a cadeira até o corredor. Vivian acompanhou os dois. Kord veio depois de encaminhar nossa posição aos outros.
+Galáxia fez sinal pros moradores e atravessou o convés com eles. Fui atrás dela. Hardman indicou a entrada pro Buni, que ajudou a levar a cadeira até o corredor. Vivian acompanhou os dois. Kord veio depois de encaminhar nossa posição aos outros.
 
 O’reilly manteve Obscuro diante da passagem enquanto os trabalhadores retiravam o ferido na direção da plataforma de carga. Consegui vê-lo pela abertura antes que a criatura se voltasse pros Dales.
 

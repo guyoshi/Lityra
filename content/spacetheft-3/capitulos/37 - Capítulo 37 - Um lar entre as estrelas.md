@@ -18,11 +18,11 @@ O piloto apareceu junto à entrada da embarcação.
 
 Rigel começou a rir. Ajudou o sujeito a colocar a bolsa no compartimento de carga e veio me abraçar antes de subir. Fiquei esperando até que fechassem a rampa.
 
-Tinha passado alguns heptons desde que a Andrômeda partira. O Hardman já conseguia andar com um apoio, embora o Kurt ainda insistisse em levar a cadeira pra oficina quando sabia que o sujeito ia passar muitas horas trabalhando. A Sifra havia tirado a última proteção da minha mão esquerda naquela volta. Disse que podia voltar a fazer as coisas que costumava fazer, desde que não tivesse a intenção de perfurar mais ninguém com uma espada.
+Tinha passado alguns heptons desde que começamos a organizar a retirada dos transportes de socorro. A Hex ainda mantinha a Andrômeda por perto, coordenando os últimos transportes naquela região. O Hardman já conseguia andar com um apoio, embora o Kurt ainda insistisse em levar a cadeira pra oficina quando sabia que o sujeito ia passar muitas horas trabalhando. A Sifra havia tirado a última proteção da minha mão esquerda naquela volta. Disse que podia voltar a fazer as coisas que costumava fazer, desde que não tivesse a intenção de perfurar mais ninguém com uma espada.
 
 Achei melhor não prometer nada.
 
-A Boêmia se afastou da plataforma. O encarregado da doca chamou um dos homens que aguardavam junto ao posto, e a estrutura começou a se mover. Ainda havia um buraco enorme na proteção que cobria uma das plataformas. A Dalia tinha vindo de Noxara pra ajudar a recuperar aquele acesso, mas a peça que precisava substituir não cabia nas embarcações que utilizávamos pra trazer material.
+A Boêmia se afastou da plataforma. O encarregado da doca chamou um dos homens que aguardavam junto ao posto, e a estrutura começou a se mover. Ainda havia um buraco enorme na proteção que cobria uma das plataformas. A Dalia tinha ficado conosco depois da batalha pra ajudar a recuperar aquele acesso, mas a peça que precisava substituir não cabia nas embarcações que utilizávamos pra trazer material.
 
 — Capitão!
 
@@ -38,7 +38,7 @@ Dei um passo pro lado.
 
 — Dá pra sair da frente aí, querido?
 
-Comecei a rir. Os dois levaram a placa até a abertura que haviam deixado disponível junto à parede. A Dalia apareceu do outro lado e mostrou onde pretendia colocá-la. Fiquei um tempinho ajudando o pessoal a segurar a porra da peça, até que o Dock veio me buscar. O Briggs tinha mandado o rapaz levar ao núcleo a relação das crianças que ainda aguardavam transporte.
+Comecei a rir. Os dois levaram a placa até a abertura que haviam deixado disponível junto à parede. A Dalia apareceu do outro lado e mostrou onde pretendia colocá-la. Fiquei um tempinho ajudando o pessoal a segurar a peça, até que o Dock veio me buscar. O Briggs tinha mandado o rapaz levar ao núcleo a relação das crianças que ainda aguardavam transporte.
 
 — O Hardman tá procurando você. Quer mostrar uma coisa lá no núcleo.
 
@@ -80,21 +80,15 @@ O homem agradeceu. Uma das crianças saiu do alojamento e chamou-o pelo nome. Br
 
 Olhei pro braço do Dock. O rapaz havia ficado com uma marca mais clara junto ao pulso.
 
-— Tiraram o seu também?
+— Ainda estranha ficar sem essa porra?
 
-— O Zekko me mandou esperar até o fim do turno. Ficou me perguntando se eu tava sentindo alguma coisa quando mexia nos controles.
-
-— Tava sentindo vontade de arrancar logo a porra do bracelete.
+— Toda vez que quero falar com alguém, olho pro braço primeiro.
 
 Dei uma risada. O sujeito abriu e fechou a mão, examinando a marca no pulso.
 
-— Ainda tem uns aparelhos que não conseguiram tirar.
+O pessoal da Sifra tinha liberado os últimos aparelhos que não responderam no núcleo. Os Dales podiam usar comunicadores comuns ou pedir que recuperassem as funções úteis dos antigos braceletes, sem a trava e sem as permissões de punição. O Zekko tinha colocado uma caixa junto ao posto pra receber os aparelhos que ninguém mais queria.
 
-— Eu sei.
-
-Hardman e os médicos haviam separado os modelos que conheciam dos que precisavam examinar com mais cuidado. Alguns Dales ainda tinham medo de retirar o bracelete, mesmo depois de as primeiras pessoas voltarem da enfermaria sem ele. A Sifra havia deixado um dos aparelhos desativados sobre a bancada do posto, pra que os sujeitos pudessem examinar a peça antes de decidir.
-
-Na entrada do núcleo, encontramos um velho que eu conhecia de vista dos alojamentos de treinamento. Tinha uma bolsa junto aos pés e esperava que Samara terminasse de conferir o registro da viagem.
+Na entrada do núcleo, encontramos um dos antigos instrutores que eu conhecia de vista dos alojamentos de treinamento. Tinha uma bolsa junto aos pés e esperava que Samara terminasse de conferir o registro da viagem.
 
 — Não vai ficar com a gente, meu caro? — perguntei.
 
@@ -106,11 +100,17 @@ O homem sorriu.
 
 Samara entregou-lhe o registro do transporte. O sujeito começou a agradecer, mas teve de interromper a conversa quando a mulher mostrou a plataforma de onde partiria a nave.
 
-Acompanhei-o até a porta. Tinha uns fios brancos junto às orelhas, e o sujeito caminhava devagar, com a bolsa apoiada contra a perna. Lembrei do Sr. Peron. Queria ter podido levá-lo até uma daquelas plataformas. Duvido que o velho tivesse me deixado carregar a bolsa dele.
+Acompanhei-o até a porta. O sujeito pôs a bolsa no ombro e seguiu na direção das docas. Lembrei do Sr. Peron. Queria que o velho tivesse tido o mesmo direito de escolher pra onde ir.
 
 O Hardman chamou-me.
 
 Tava sentado junto ao painel do núcleo, com Kurt em pé do outro lado. O engenheiro me mostrou as autorizações que haviam conseguido reorganizar.
+
+Desde a morte da Nastácia, a Samara tinha reunido o pessoal dos postos mais de uma vez. Na primeira reunião, um dos Dales quis saber se eu pretendia voltar a cobrar deles as mesmas missões. Outro disse que não aceitaria receber ordem do sujeito que tinha destruído Belzetar. Naquela volta, saiu do salão antes de terminarmos. A Samara encaminhou o pedido de transporte dele junto aos dos outros.
+
+Na reunião seguinte, os representantes dos postos trouxeram as condições do pessoal que pretendia ficar. Queriam consultar os registros das missões antes de aceitá-las, escolher quem trabalharia no conselho e poder substituir o capitão. Alguns preferiam que a Samara assumisse. Ela disse que queria continuar cuidando das comunicações e dos registros. O Zekko perguntou quem ia pilotar aquela nave enquanto discutíamos.
+
+Acabaram escolhendo que eu continuasse no comando, com as condições registradas. Ainda teve gente que não concordou. Pedi à Samara que deixasse isso registrado também.
 
 — A Samara já testou o procedimento com os responsáveis pelos postos.
 
@@ -128,7 +128,7 @@ O engenheiro ergueu a cabeça.
 
 — Jasmey?
 
-— Quero que seja meu segundo em comando, Hardman.
+— Quero que seja meu imediato, Hardman.
 
 O Kurt parou de mexer no painel. Samara aproximou-se da bancada, e o engenheiro olhou pra chave que segurava.
 
@@ -152,7 +152,7 @@ Kurt começou a rir. O Hardman também sorriu. Estendeu a mão e pegou a chave.
 
 — Nesse caso, aceito.
 
-Guardei a outra peça na jaqueta. Tinha passado uma porrada de tempo escondendo aquele negócio de todo mundo. Agora tinha um sujeito do meu lado em quem confiava o suficiente pra dividir o comando daquela nave.
+Guardei a outra peça na jaqueta. Tinha passado uma porrada de tempo escondendo aquele negócio de todo mundo. Lembrei das primeiras voltas em que pilotava com o Eric. O desgraçado fazia questão de conferir os registros toda vez que eu conseguia alguma manobra que ele não conseguia. Nem sabia se todas as lembranças que tinha da infância eram minhas. Mas o Rigel e a Vega tinham me ensinado a pilotar a Fera. Tinha gente que ainda podia me ensinar uma porrada de coisas. Agora tinha um sujeito do meu lado em quem confiava o suficiente pra dividir o comando.
 
 O engenheiro guardou os registros. Kurt me perguntou se ainda pretendia sair naquela volta.
 
@@ -176,7 +176,7 @@ O sujeito virou a cabeça.
 
 — BADROCK!
 
-Abracei-o. Tava com a barba um pouquinho menor e a lateral da cabeça descoberta. A orelha ainda tinha aquela porra de pedaço faltando.
+Abracei-o. Tava com a barba um pouquinho menor e a lateral da cabeça descoberta. A orelha ainda tinha aquele pedaço faltando.
 
 — E aí, barbudo?
 
@@ -184,7 +184,7 @@ Ele começou a sorrir. Procurou alguma coisa na bolsa e tirou uma pequena embala
 
 — Trouxe isso pra você.
 
-Abri a porra do negócio. Tinha uns pães lá dentro.
+Abri a embalagem. Tinha uns pães lá dentro.
 
 — Que é isso, cara?
 
@@ -210,7 +210,11 @@ Ele começou a rir. Disse que conseguira chegar a Tangreia num dos transportes q
 
 O sujeito soltou uma gargalhada.
 
-— A inteira, porra! Depois começou a chorar. Tava puta comigo porque nunca mandei notícia, irmão.
+— A inteira, porra! Depois começou a chorar. Tava puta comigo porque nunca recebeu notícia minha, irmão.
+
+— E aquele enfeite que comprou na praia de Lylac?
+
+— Ficou na Fera. Contei pra ela que tinha comprado um presente. Disse que da próxima vez eu podia chegar de mãos vazias, desde que chegasse.
 
 Olhou pros pães.
 
@@ -234,6 +238,14 @@ Obscuro ergueu a cabeça quando ouviu a voz do barbudo. A criatura tinha uma mar
 
 A mulher riu. O barbudo aproximou-se da criatura e passou a mão perto de um dos chifres. Obscuro continuou deitado enquanto ele conversava com Dotty sobre a quantidade de carne que tinham recebido.
 
+— Vai ficar aqui com ele, Dotty? — perguntei.
+
+— Vou. Mas preciso de dois ajudantes quando chegar a comida. Não vou ficar arrastando esses carrinhos sozinha de novo.
+
+— Conversa com o pessoal dos transportes, querida. A gente arranja os dois.
+
+— E quando quiser vir ver o Obscuro, traz alguma coisa pra ele comer. Não fica só me dando trabalho.
+
 Deixei um pão pra mulher e fui com O’reilly procurar o Buni.
 
 O grandalhão tava ajudando o pessoal da estufa. A Vivian havia arranjado umas mudas com June, e ele tentava separar as que conseguia levar sem estragar as raízes.
@@ -246,7 +258,7 @@ Buni se levantou. Tinha um recipiente cheio de terra nas mãos e uma porrada de 
 
 O barbudo deixou a bolsa no chão antes que o sujeito viesse abraçá-lo. Buni quase derrubou a terra, e precisei segurar o recipiente até que conseguissem se afastar.
 
-— Vai levar essa porra toda pra onde, grandalhão? — perguntei.
+— Vai levar tudo isso pra onde, grandalhão? — perguntei.
 
 Ele pegou o recipiente de volta.
 
@@ -255,6 +267,14 @@ Ele pegou o recipiente de volta.
 — Pra onde?
 
 — A Madame arranjou um lugar com o pessoal da June. Ela quer voltar a trabalhar com os transportes quando os pequenos tiverem maiores. Eu vou ficar cuidando deles.
+
+— E vai ficar bem lá, grandalhão?
+
+— Vou, Jasmey. Quero plantar minhas coisas. A Madame disse que pode me ajudar a vender quando tiver bastante. Já falei com ela. Quero ficar perto dos meninos.
+
+— E aquela fazenda que você queria mostrar pra eles, grandalhão?
+
+— Ainda quero. Não sei se tem alguma coisa lá do jeito que era antes. A Madame disse que a gente pode procurar quando os meninos estiverem maiores.
 
 O sujeito colocou o recipiente sobre a bancada. Mostrou uma embalagem em que havia separado algumas sementes. Disse que pretendia plantar as que June lhe ensinara a cultivar e experimentar as outras quando tivesse espaço.
 
@@ -300,7 +320,7 @@ O engenheiro examinou o lugar.
 
 — Não o deixe junto às saídas de ventilação.
 
-Mudei a porra do recipiente de posição.
+Mudei o recipiente de posição.
 
 — Aqui?
 
@@ -314,7 +334,7 @@ Kurt entrou com duas embalagens de comida. Colocou uma diante do engenheiro, olh
 
 O sujeito sorriu. O Hardman abriu a comida e perguntou se eu já tinha falado com a Vivian.
 
-Encontrei a ruiva junto ao depósito dos instrumentos. Tava guardando alguns materiais médicos numa bolsa menor, enquanto Silver tentava prender as duas extremidades de uma correia. O Kord veio atrás de mim carregando um estojo comprido. Tinha conseguido arranjar um instrumento com um dos trabalhadores da Lebargan, e o desgraçado andava pra cima e pra baixo com aquela porra.
+Encontrei a ruiva junto ao depósito dos instrumentos. Tava guardando alguns materiais médicos numa bolsa menor, enquanto Silver tentava prender as duas extremidades de uma correia. O Kord veio atrás de mim carregando um estojo comprido. Tinha conseguido arranjar um instrumento com um dos trabalhadores da Lebargan, e o careca andava pra cima e pra baixo com ele.
 
 — Que cês tão fazendo?
 
@@ -336,11 +356,33 @@ Olhei pras bolsas.
 
 — E já arranjaram alguma ideia de onde vão parar?
 
-Kord olhou pra Vivian. A mulher balançou a cabeça e deu uma risadinha. Silver conseguiu prender a correia da bolsa e veio mostrar pra ela. Vivian colocou a mão sobre a cabeça da menina.
+Kord olhou pra Vivian. A mulher balançou a cabeça e deu uma risadinha.
+
+— E Sajir, careca? Não queria voltar pra lá?
+
+— Quero mostrar aquele mar pras duas. Mas a gente vai quando der, Badrock. Tem uma porrada de lugar que ainda não vi.
+
+Silver conseguiu prender a correia da bolsa e veio mostrar pra ela. Vivian colocou a mão sobre a cabeça da menina.
 
 — Eu posso ir com eles, né? — perguntou Silver.
 
 — Claro, querida.
+
+Silver abriu a bolsa e mostrou ao Kord o brinquedo de tiras entrelaçadas.
+
+— Você lembra da mensagem que eu deixei pra ele?
+
+O careca assentiu.
+
+— A gente pode voltar lá quando tiver uma nave maior?
+
+— Em Abissar?
+
+— Ele pode ter voltado. Talvez esteja esperando por mim agora.
+
+— Se a gente arranjar um jeito seguro de chegar lá, menina.
+
+Vivian segurou a mão dela e repetiu o sinal de voltar. Silver assentiu.
 
 A garota pegou minha mão esquerda e fez os sinais de partir e de voltar, que a Vivian tinha usado com ela em Abissar. Depois apontou pra mim.
 
@@ -386,7 +428,7 @@ O androide levantou a cabeça quando entrei.
 
 Apontei pro ombro que o Nox tinha recuperado.
 
-— Já dá pra mexer essa porra, Seel?
+— Já dá pra mexer isso, Seel?
 
 Ele ergueu um pouco o braço.
 
@@ -404,13 +446,27 @@ Seel olhou pro Nox.
 
 O androide permaneceu olhando pra peça que havia colocado junto à bancada.
 
-— Preciso saber se ainda existe a oficina em Neonópolis.
+— Gostaria de saber se ainda existe o salão em que Galáxia cantava, em Neonópolis.
 
 Sentei perto dele.
 
 — Não sei, Seel. O Hardman ainda tá recebendo umas informações de lá. Posso pedir que veja o que encontrou.
 
 — Agradeço.
+
+O sujeito abriu uma imagem no painel. Era aquela fotografia que a mulher havia mostrado pra gente na chuva.
+
+— Ela me disse que ainda conservava alguns dos meus pertences no apartamento. Gostaria de ir até lá quando terminar os reparos.
+
+— O Nox deve saber onde fica, cara.
+
+Seel guardou o painel.
+
+— A gente vai se juntar pra comer e beber mais tarde, cara. Se quiser aparecer...
+
+— Gostaria de me despedir dos outros.
+
+— Então aparece, porra.
 
 Fiquei mais um tempinho com o sujeito. Nox encontrou a peça que procurava e pediu que eu sustentasse a proteção enquanto tentava encaixá-la. O Seel mostrou-me de que lado devia segurar. Fiz o que pediu.
 
@@ -420,7 +476,7 @@ Quando saí da oficina, encontrei Samara com uma relação dos transportes que a
 
 A mulher mostrou-me o registro. A garota tinha partido algumas voltas depois de se despedir do Vek. Havia retirado algumas coisas dos alojamentos e pedido que não encaminhassem informações sobre sua viagem sem autorização.
 
-Fiquei olhando pro registro. Tinha passado tantas voltas tentando encontrar a porra daquela mulher que a primeira coisa que me veio à cabeça foi perguntar onde a embarcação tinha parado. Mas dessa vez a Amanda tinha escolhido partir. Devolvi o painel.
+Fiquei olhando pro registro. Tinha passado tantas voltas tentando encontrar a Amanda que a primeira coisa que me veio à cabeça foi perguntar onde a embarcação tinha parado. Mas dessa vez a Amanda tinha escolhido partir. Devolvi o painel.
 
 — Tá bom, Samara.
 
@@ -439,6 +495,8 @@ Hardman entrou pouco depois com o apoio de caminhada. O careca puxou uma cadeira
 — Senta aí, baixinho.
 
 — Obrigado, Kord.
+
+O Seel chegou com a ajuda do Nox. O careca arranjou um lugar pro sujeito perto da entrada, onde podia deixar a perna estendida. Nox voltou à oficina.
 
 Vivian trouxe mais dois copos. O O’reilly pegou a garrafa que eu havia deixado junto ao recipiente de comida e examinou a identificação.
 
@@ -504,13 +562,9 @@ Buni começou a rir. Vivian fez sinal de que queria jogar. O barbudo colocou a m
 
 — Não vou apostar lavagem de prato com vocês, não.
 
-— Tá com medo, meu caro?
-
-— Tô com vontade de beber.
-
 O O’reilly entregou as cartas à Vivian. A ruiva começou a distribuí-las, e o Hardman ficou olhando enquanto o Buni tentava esconder as suas. O grandalhão segurou-as tão perto do peito que não conseguiu enxergar a primeira.
 
-— Buni, precisa olhar pra essa porra — falei.
+— Buni, precisa olhar pras cartas — falei.
 
 Ele afastou as cartas. Começamos a rir.
 
@@ -534,7 +588,7 @@ O engenheiro começou a rir.
 
 — Pelo menos sabia onde encontrá-las.
 
-Fiquei olhando pra peça. O Eric tinha uma mania do caralho de pegar as coisas que achava interessantes e levar pro lugar onde dormia. Uma vez, na Princesa do Inverno, o Hardman passou um tempão procurando uma ferramenta e o sujeito ficou ouvindo ele reclamar enquanto tentava arranjar uma desculpa pra abrir o próprio alojamento.
+Fiquei olhando pra peça. O Eric tinha mania de pegar as coisas que achava interessantes e levar pro lugar onde dormia. Uma vez, na Princesa do Inverno, o Hardman passou um tempão procurando uma ferramenta e o sujeito ficou ouvindo ele reclamar enquanto tentava arranjar uma desculpa pra abrir o próprio alojamento.
 
 Devolvi-a ao engenheiro.
 
@@ -558,9 +612,15 @@ O grandalhão sorriu.
 
 — Eu sei, cara.
 
+— E me ajudou a reparar a Costurada — disse Seel.
+
+Kord apontou pro androide.
+
+— Ainda bem que tinha você lá com ele, porra.
+
 Buni levou o copo à boca. O O’reilly serviu um pouquinho mais de bebida pro sujeito.
 
-Ficamos conversando sobre o lugar onde Buni ia morar. O Hardman perguntou se Madame pretendia viajar nos transportes que a comunidade utilizava, e o grandalhão explicou que os dois ainda precisavam acertar isso. O careca queria saber se o Buni ia ter espaço pra colocar todas as porras das plantas que havia arranjado.
+Ficamos conversando sobre o lugar onde Buni ia morar. O Hardman perguntou se Madame pretendia viajar nos transportes que a comunidade utilizava, e o grandalhão explicou que os dois ainda precisavam acertar isso. O careca queria saber se o Buni ia ter espaço pra colocar todas as plantas que havia arranjado.
 
 — Tem um lugar atrás da casa, Kord.
 
@@ -598,7 +658,7 @@ Hardman olhou pro sujeito.
 
 Kurt sorriu e sentou perto dele.
 
-O O’reilly ficou olhando pros dois. Tava com aquele sorriso de filho da puta que costumava fazer quando sabia de alguma coisa que a gente ainda não sabia.
+O O’reilly ficou olhando pros dois. Tava com aquele sorriso que costumava fazer quando sabia de alguma coisa que a gente ainda não sabia.
 
 — E aí, Lias? Que horas tem que sair?
 
@@ -606,7 +666,7 @@ Hardman ergueu os olhos e tornou a olhar pro copo.
 
 — Mais tarde.
 
-— Vai pra onde, porra? — perguntei.
+— Vai pra onde? — perguntei.
 
 Kurt começou a rir. O Kord apontou pro Hardman.
 
@@ -640,17 +700,13 @@ Kurt apertou minha mão.
 
 — Eu sei, querido.
 
-O engenheiro virou-se pro rapaz, indignado. Kurt se abaixou um pouquinho e beijou-lhe o rosto. O O’reilly começou a aplaudir de novo.
-
-— Puta merda — falei. — Vai dar trabalho esses dois.
-
-O Hardman fez uma cara que me deu vontade de rir ainda mais. Pedi ao barbudo que servisse outra bebida pro sujeito.
+O engenheiro virou-se pro rapaz, indignado. Kurt se abaixou um pouquinho e beijou-lhe o rosto. Pedi ao barbudo que servisse outra bebida pro engenheiro.
 
 — Não, obrigado. Ainda pretendo jantar.
 
 O Kord foi buscar o estojo que havia deixado perto da porta. Colocou o instrumento sobre os joelhos e começou a mexer nas cordas.
 
-— Que porra vai tocar, careca?
+— Vai tocar o quê, careca?
 
 Ele olhou pra mim.
 
@@ -662,9 +718,7 @@ O careca experimentou alguns acordes. A Vivian afastou o copo e apoiou a cabeça
 
 — Canta com a gente, Badrock.
 
-— Melhor eu voltar a falar, cara.
-
-O Kord riu e começou a tocar.
+Aproximei minha cadeira do careca, e ele começou a tocar.
 
 — Nosso capitão tem uma bela nau,
 Mas falta comida e o banheiro tá mal.
@@ -675,22 +729,7 @@ O O’reilly bateu a mão na mesa. O Buni acompanhou o careca no último verso. 
 
 — Nem tenho mais essa porra, querida!
 
-A ruiva começou a rir. O barbudo aproveitou que o Kord repetia o ritmo e começou a cantar junto.
-
-— Se o monstro tem fome, pode deixar,
-O nosso Badrock vai se aproximar.
-Mas quando a criatura abre o bocão,
-O grande pirata já tá no portão.
-
-— FILHO DA PUTA!
-
-O careca quase deixou o instrumento cair de tanto rir. O O’reilly levantou o copo e fez uma reverência na minha direção.
-
-— A Dotty aceitou ficar com ele, irmão. Só vai ter que ajudar a pagar a comida.
-
-— Vai cantar essa porra lá pro bicho.
-
-Kord retomou a música. A Vivian acompanhou a batida tocando os dedos na mesa. Buni tentou cantar uma das partes, mas errou a entrada. O O’reilly começou a acompanhá-lo, e o careca teve de diminuir o ritmo até que os dois conseguissem continuar.
+A ruiva começou a rir. O barbudo aproveitou que o Kord repetia o ritmo e começou a cantar junto. A Vivian acompanhou a batida tocando os dedos na mesa. Buni tentou cantar uma das partes, mas errou a entrada. O O’reilly começou a acompanhá-lo, e o careca teve de diminuir o ritmo até que os dois conseguissem continuar.
 
 — Da Fera saímos, com ferro nas mãos,
 Comendo fiado, buscando outros chãos.
@@ -705,7 +744,7 @@ O Kurt levantou a mão.
 
 O engenheiro quase engasgou com a bebida. Kord repetiu os primeiros versos, e o Buni continuou cantando mesmo quando os outros começaram a rir.
 
-Ouvi a voz do Genrir na minha cabeça. O filho da puta não conseguia acompanhar aquela porra de música nem quando o Kord repetia a mesma frase quatro vezes. Tive vontade de dizer que ainda faltava uma voz ali, mas o careca já tinha diminuído a intensidade com que tocava. O O’reilly baixou o copo. A Vivian voltou a encostar a cabeça no ombro de Kord.
+Ouvi a voz do Genrir na minha cabeça. O filho da puta não conseguia acompanhar a música nem quando o Kord repetia a mesma frase quatro vezes. Tive vontade de dizer que ainda faltava uma voz ali, mas o careca já tinha diminuído a intensidade com que tocava. O O’reilly baixou o copo. A Vivian voltou a encostar a cabeça no ombro de Kord.
 
 O sujeito mudou a melodia.
 
@@ -759,7 +798,7 @@ Buni levantou a cabeça.
 
 — Pode deixar que vou com fome.
 
-O sujeito levantou-se, com os meninos no colo. Madame pegou Lumo, e o grandalhão me abraçou com o braço que ficou livre. Tive de me segurar nele pra não cair quando o desgraçado me levantou um pouquinho do chão.
+O sujeito levantou-se, com os meninos no colo. Madame pegou Lumo, e o grandalhão me abraçou com o braço que ficou livre. Tive de me segurar nele pra não cair quando me levantou um pouquinho do chão.
 
 — DEVAGAR, PORRA!
 
@@ -777,7 +816,7 @@ Hardman se levantou com a ajuda do Kurt. O grandalhão foi até ele e entregou-l
 
 O engenheiro começou a rir.
 
-Acompanhei a família até a plataforma. Tinha umas pessoas esperando a embarcação que os levaria a Noxara. Stellar nos chamou de longe. Madame foi falar com a mulher enquanto o Buni me mostrava as caixas que havia conseguido levar.
+Acompanhei a família até a plataforma. Tinha umas pessoas esperando a embarcação que os levaria a Noxara. O Grall veio se despedir do careca, e o Tessel entregou à Vivian uma embalagem com alguns dos materiais médicos que ainda tinham na Andrômeda. Stellar nos chamou de longe. Madame foi falar com a mulher enquanto o Buni me mostrava as caixas que havia conseguido levar.
 
 Kord e Vivian viajaram com Silver naquela mesma embarcação. O careca trouxe o instrumento e guardou-o junto às bolsas. A ruiva voltou da rampa quando me viu sentado perto do apoio da plataforma.
 
@@ -827,13 +866,85 @@ O Kurt se despediu do sujeito e perguntou ao Hardman se ainda queria jantar. O e
 
 Ele riu. Kurt acompanhou-o até o elevador, e o barbudo foi comigo até a região onde Obscuro costumava ficar. Ajudei Dotty a descarregar a comida. O’reilly ficou lá com a criatura enquanto eu levava a embalagem de terra pra cabine.
 
-Nas voltas seguintes, terminamos os serviços que impediam a Lebargan de partir. A Costurada continuou ajudando o pessoal de Noxara. Vega preferiu permanecer naquela região, e Dalia foi com ela quando terminou o trabalho na doca. Zekko, que ainda não tinha conseguido consertar metade das coisas que queria, decidiu ficar. Dock também. O Finch apareceu pra conferir um dos registros de carga e pediu que lhe arranjassem trabalho com os transportes em vez de mandá-lo de volta ao antigo posto. A Sifra ficou na enfermaria, onde ainda recebia pessoas que não podiam viajar.
+Na volta seguinte, a Hex veio nos procurar. A Andrômeda tava pronta pra seguir viagem.
+
+Fui com o Hardman até a doca. Hex me abraçou, e o Grall apertou meu braço de metal antes de subir a rampa com o Tessel.
+
+Kurt ficou do lado de fora, com a bolsa junto aos pés. Olhou pros companheiros e depois pro Hardman.
+
+— Acho que vou ficar, Lias.
+
+O engenheiro parou junto ao rapaz.
+
+— É o que deseja, Kurt?
+
+O sujeito olhou pra Andrômeda.
+
+— A gente ainda tinha uns lugares que queria conhecer. A Hex tá acertando umas viagens pra bem longe daqui. Mas posso ir depois.
+
+Hardman ficou olhando pra ele. Reconheci o esforço que fazia pra permanecer de pé com aquele apoio.
+
+— Quero que vá com eles.
+
+— Lias...
+
+— Gostaria muito que ficasse. Mas há tantas coisas que ainda deseja fazer, Kurt. Não precisa desistir delas por mim.
+
+O rapaz baixou a cabeça. Hardman estendeu a mão e segurou a dele.
+
+— Viaje. Conheça os lugares que sempre quis conhecer. Quando encontrar alguma coisa interessante, gostaria que me contasse.
+
+— E quando vou te ver de novo?
+
+O engenheiro tentou sorrir.
+
+— Encontraremos uma maneira.
+
+Kurt abraçou-o. Segurei o apoio do Hardman quando o sujeito o largou pra passar os dois braços pelas costas do rapaz. Ficaram assim durante um tempão. Quando se afastaram, Kurt ajeitou-lhe os óculos e beijou-o.
+
+— Te mando notícia, Lias.
+
+— Estarei esperando.
+
+O rapaz pegou a bolsa. A Hex aguardava junto à entrada da nave. Kurt voltou a olhar pro engenheiro antes de subir a rampa. O Hardman ergueu a mão.
+
+Ficamos junto ao vidro quando a Andrômeda se ergueu da plataforma. A bandeira da Luna apareceu junto ao casco, e acompanhei aquela estrela explodindo até que a nave desaparecesse além da barreira.
+
+— Boa viagem, princesa.
+
+O engenheiro ainda tava olhando pro lugar por onde a nave havia saído. Tirou os óculos e passou a mão pelos olhos. Ofereci-lhe o apoio. O sujeito o pegou e permaneceu ali mais um pouquinho. Esperei com ele.
+
+Nas voltas seguintes, terminamos os serviços que impediam a Lebargan de partir. A Costurada continuou ajudando o pessoal de Noxara. Vega preferiu permanecer naquela região. Dalia foi com ela quando terminou o trabalho na doca. A mulher tinha ajudado a recuperar material da Fera e queria aproveitar as oficinas de Noxara pra manter a Costurada e os transportes que faziam aquele serviço. O Zekko tentou arranjar mais uma coisa pra ela consertar antes de partir.
+
+— Manda a peça pra Noxara que eu te cobro pelo serviço — disse ela.
+
+O sujeito riu. Decidiu ficar nas máquinas da Lebargan. Perguntei se não ia se incomodar de trabalhar com os Dales.
+
+— Tem uns que tão aprendendo a mexer nas mesmas máquinas que eu, capitão. Se alguém quiser ligar aquela porra de arma de novo, aí vai ter problema comigo.
+
+Dock também decidiu ficar. O Finch apareceu pra conferir um dos registros de carga e pediu que lhe arranjassem trabalho com os transportes em vez de mandá-lo de volta ao antigo posto.
+
+— Quero ter como sair daqui de vez em quando, Badrock. Já passei tempo demais vendo os outros viajarem.
+
+A Sifra ficou na enfermaria, onde ainda recebia pessoas que não podiam viajar. Miro tinha vindo de Noxara com uma das últimas cargas de alimentos. Pediu pra conhecer os refeitórios da Lebargan e acabou aceitando trabalhar num deles.
+
+— Aqui pelo menos tem mais de um fogão, capitão.
+
+— E dá pra alimentar um bicho grande pra caralho?
+
+— O grandalhão não foi embora?
+
+— O outro, Miro. O outro.
 
 O’reilly despediu-se da gente antes de seguir com uma das embarcações que passariam pelo posto de Alekta. Fui com ele até a entrada da nave.
 
 — Vai mandar notícia, né, irmão?
 
 — Pode deixar, meu amigo.
+
+Tive vontade de perguntar por quais postos pretendia passar, quantas pessoas iam com ele e que nave utilizariam depois de encontrar a Alekta. O barbudo já tava com a bolsa sobre o ombro.
+
+— Boa viagem, cara.
 
 Abraçamo-nos. O sujeito apertou meu braço de metal e perguntou se eu tinha certeza de que conseguia alimentar o Obscuro.
 
@@ -847,7 +958,7 @@ Ele soltou uma gargalhada.
 
 O barbudo entrou na embarcação. Fiquei olhando pra rampa até que se fechasse.
 
-Quando voltei à cabine, o Hardman tinha arranjado lugar pra planta do Buni junto ao visor, longe da ventilação. Havia uma folha nova na porra do negócio.
+Quando voltei à cabine, o Hardman tinha arranjado lugar pra planta do Buni junto ao visor, longe da ventilação. Havia uma folha nova.
 
 O engenheiro tava sentado diante da Carta Estelar, com o apoio de caminhada encostado na parede. Mostrou-me as informações que havia recebido da Vega. Os transportes de busca continuavam operando na região de Luméria, e os responsáveis tinham recebido a última carga que havíamos destinado à comunidade de Noxara.
 
@@ -855,7 +966,7 @@ O engenheiro tava sentado diante da Carta Estelar, com o apoio de caminhada enco
 
 — Claro, cara.
 
-Sentei no posto ao lado do sujeito. A Samara confirmou que os responsáveis pelas torres e pela manutenção estavam preparados pra viagem. Kurt tinha ido ajudar Zekko a verificar uma das conexões perto das máquinas. Hardman abriu a comunicação com ele, recebeu a confirmação e pediu que o pessoal desocupasse as plataformas.
+Sentei no posto ao lado do sujeito. A Samara confirmou que os responsáveis pelas torres e pela manutenção estavam preparados pra viagem. Zekko confirmou pelo comunicador que as conexões junto às máquinas estavam prontas. Hardman pediu que o pessoal desocupasse as plataformas.
 
 As velas começaram a se abrir.
 
@@ -873,9 +984,13 @@ O sujeito levantou a cabeça. Olhou pras estrelas durante algum tempo e voltou a
 
 — Há uma rota que ainda não percorremos. Não parece haver grande movimento de embarcações por lá.
 
-— Tem algum lugar bonito nesse caminho?
+— E o que tem lá, Hardman?
 
-Ele ampliou a imagem.
+Ele ampliou a imagem. Havia uns sistemas que nem apareciam direito na Carta.
+
+— Não sei. Faz tempo que não escolho uma rota só para ver o que há do outro lado.
+
+— Tem algum lugar bonito nesse caminho?
 
 — Teremos de descobrir.
 

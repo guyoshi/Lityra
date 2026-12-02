@@ -146,7 +146,7 @@ Jasmey chegou a considerar a ideia. Amanda voltou da seção de carga e, ao ver 
 
 — Nem pense nisso.
 
-Pouco depois, os cinco estavam do lado de fora da Desforra, junto à faixa que delimitava a plataforma de pouso. Jelles veio na frente, com os cabelos brancos presos atrás da cabeça e um painel de serviço nas mãos. Nastácia caminhava alguns passos atrás dele, acompanhada por dois homens. Jasmey reconheceu o Magistrate pela armadura escura e a lança comprida que levava junto ao corpo. O Major ocupava quase toda a largura da passagem quando caminhava ao lado dele. Tinha placas metálicas sobre os ombros e um antebraço largo o bastante para encobrir boa parte do visor que carregava.
+Pouco depois, os cinco estavam do lado de fora da Desforra, junto à faixa que delimitava a plataforma de pouso. Jelles veio na frente, com os cabelos brancos presos atrás da cabeça e um painel de serviço nas mãos. Nastácia caminhava alguns passos atrás dele, acompanhada por dois homens. Jasmey reconheceu o Magistrate pela armadura escura e a lança serrilhada que levava junto ao corpo. Ao lado dele vinha o Major, largo o suficiente para ocupar quase toda a passagem. Uma luz vermelha brilhava no centro do peito, entre as placas metálicas. Os antebraços volumosos escondiam armas sob o revestimento.
 
 A capitã usava branco. Seus cabelos, negros e atravessados por fios brancos, estavam presos de maneira a não atrapalhar os movimentos. Passou pelo grupo examinando a Desforra e se deteve junto ao suporte esquerdo do propulsor.
 
@@ -170,13 +170,11 @@ A identificação 731 aparecia no canto da imagem. Os braceletes receberam as in
 
 — O transporte não respondeu às solicitações da Lebargan — disse Jelles. — Não aguardaremos uma resposta.
 
-O Major se aproximou da projeção e indicou o setor de carga.
+O Major se aproximou da projeção e indicou o setor de carga. Tocou a própria insígnia e apontou para a abertura no casco.
 
-— Eu entro por aqui. Se tiver alguém querendo ficar com o que é nosso, poupem meu trabalho e saiam da frente.
+O Magistrate examinou os destroços.
 
-O Magistrate examinou o casco.
-
-— Há destroços na passagem. Posso retirá-los.
+— Obstrução. Cortar — disse, numa voz grave e metálica.
 
 Jelles distribuiu as instruções. Peron coordenaria a retirada da carga, Amanda e Vek preparariam o transporte dos volumes, enquanto o Major e o Magistrate garantiriam o acesso. Jasmey e Eric ficariam encarregados da subnave.
 
@@ -226,23 +224,19 @@ Eric assumiu os controles auxiliares. Jasmey conservou a velocidade angular enqu
 
 Jasmey soltou os comandos de manobra quando o piloto automático confirmou que conseguia manter o alinhamento. Eric ficou responsável por supervisionar o acoplamento e assumir a pilotagem se fosse preciso. Jasmey vestiu a proteção junto aos outros. O Sr. Peron observou os jovens verificarem as vedações dos trajes.
 
-Do outro lado da escotilha, o Major já estava impaciente. O Magistrate aguardou a equalização da pressão antes de abrir o acesso ao transporte.
+Do outro lado da escotilha, o Major já estava junto à porta. O Magistrate aguardou a equalização da pressão antes de abrir o acesso ao transporte.
 
 Os primeiros compartimentos da Limiar Estelar conservavam iluminação de emergência e alguma atmosfera. Havia recipientes vazios flutuando perto do teto, embora a gravidade artificial ainda funcionasse junto ao piso. Um deles desceu quando Amanda atravessou a passagem. Ela o afastou com a mão e consultou a planta que recebiam pelos braceletes.
 
 — A seção de carga fica depois daquela porta.
 
-A porta estava torta. Parte da estrutura que sustentava o teto havia cedido sobre ela. O Major aproximou-se e puxou uma das placas soltas, que acabou se desprendendo inteira. O Magistrate utilizou a extremidade de sua lança para afastar os fragmentos menores. Juntos abriram espaço suficiente para que os Dales passassem com o equipamento de carga.
+A porta estava torta. Parte da estrutura que sustentava o teto havia cedido sobre ela. O Major aproximou-se e puxou uma das placas soltas, que acabou se desprendendo inteira. O Magistrate fez surgir uma lâmina circular do antebraço e cortou os fragmentos que impediam a passagem. Juntos abriram espaço suficiente para que os Dales passassem com o equipamento de carga.
 
 O Sr. Peron instalou o módulo de tração numa superfície intacta do corredor, junto à passagem. Amanda e Vek levaram os cabos até os recipientes, enquanto Jasmey ajudava a guiá-los. Eram caixas escuras, de tamanhos semelhantes, dispostas em fila sobre uma plataforma de transporte. Cada uma possuía um lacre metálico com o mesmo número que Jelles lhes mostrara na doca.
 
-O Major bateu com os nós dos dedos na primeira caixa.
+O Major bateu com os nós dos dedos na primeira caixa. Amanda verificou a base da plataforma.
 
-— Que peso tem essa porcaria?
-
-Amanda verificou a base da plataforma.
-
-— O bastante pra valer a pena ter vindo esse braço enorme com você — respondeu Amanda, passando-lhe uma das alças da plataforma.
+— Ainda bem que veio esse braço enorme com você — comentou Amanda, passando-lhe uma das alças da plataforma.
 
 Jasmey riu. O Major olhou para ela, mas Peron já estava pedindo que verificassem os pontos de fixação. A jovem prendeu os cabos aos suportes inferiores. Vek ligou os pequenos compensadores gravitacionais da plataforma, um deles de cada lado. Quando o Sr. Peron acionou o módulo de tração, as caixas começaram a deslizar pelo piso.
 
@@ -264,7 +258,7 @@ Peron interrompeu a tração.
 
 — Menos de oitenta ectons. A estrutura do transporte tá ruim demais pra fazer uma mudança brusca com a Desforra acoplada.
 
-O Major abriu o canal com a Lebargan. Jelles recebeu as informações e autorizou a interrupção da operação assim que a carga fosse recolhida. Eric iniciou uma correção gradual de trajetória. O movimento foi sentido por todo o grupo. Uma série de fragmentos que flutuava junto ao teto deslizou de encontro à parede.
+O Major transmitiu os alertas pelo canal de dados da Lebargan. Jelles recebeu as informações e autorizou a interrupção da operação assim que a carga fosse recolhida. Eric iniciou uma correção gradual de trajetória. O movimento foi sentido por todo o grupo. Uma série de fragmentos que flutuava junto ao teto deslizou de encontro à parede.
 
 Amanda retomou a condução da plataforma. O segundo recipiente atravessou a porta, mas a estrutura de sustentação gemeu acima deles. Jasmey viu a chapa que o Magistrate mantinha afastada se deslocar contra a lança. O homem mudou a posição dos pés para suportar o peso.
 
@@ -278,7 +272,7 @@ Jasmey largou o cabo que ajudava a guiar. Amanda foi a primeira a chegar ao amig
 
 O Magistrate sustentava a parte superior da passagem. O Major soltou as fixações dos três volumes. Os dois primeiros já estavam do outro lado da passagem. Ele arrastou o último recipiente para o corredor, deixando a plataforma presa sob a moldura.
 
-— Carga livre — informou o Major.
+O Major enviou a confirmação de carga livre pelo bracelete.
 
 Um novo alerta apareceu nos braceletes. A pressão começou a cair. O visor de Jasmey escureceu nas bordas quando o traje começou a compensar a perda de pressão. Do compartimento ao lado, objetos soltos foram arrastados na direção de uma abertura que se formara entre duas placas do casco. Eric chamou pelo comunicador.
 
@@ -372,13 +366,9 @@ O Sr. Peron examinou Vek no compartimento de carga com Amanda. A proteção da p
 
 — Consigo sentir tudo, desgraçado. Esse que é o problema.
 
-Amanda tinha retirado o capacete e mantinha a proteção da perna do amigo apoiada sobre um dos assentos de carga. Jasmey tentou afastar um recipiente para abrir espaço, mas o Major segurou-lhe o braço.
+Amanda tinha retirado o capacete e mantinha a proteção da perna do amigo apoiada sobre um dos assentos de carga. Jasmey tentou afastar um recipiente para abrir espaço, mas o Major segurou-lhe o braço e apontou para o lacre partido.
 
-— Não mexa. O lacre dessa aqui tá quebrado.
-
-A cinta que Jasmey conseguira prender havia impedido o recipiente de atingir Vek durante a retirada. A lateral da caixa, porém, tinha batido contra a outra quando a Desforra recuara. Um dos lacres metálicos estava partido. O Major examinou a identificação e deu um sorriso desagradável.
-
-— Quero ver vocês explicarem essa merda pra capitã.
+A cinta que Jasmey conseguira prender havia impedido o recipiente de atingir Vek durante a retirada. A lateral da caixa, porém, tinha batido contra a outra quando a Desforra recuara. O Major registrou a identificação do lacre e voltou o painel para Jasmey.
 
 Quando a Desforra chegou à Lebargan, os médicos esperavam junto à plataforma de pouso. Amanda acompanhou Vek até a saída, onde foi recebida pela equipe da enfermaria. Eric entregou a nave ao encarregado da manutenção e começou a explicar a avaria do acoplamento. Jasmey permaneceu perto da carga com Peron.
 
@@ -386,7 +376,7 @@ Jelles chegou antes de terminarem a retirada dos recipientes.
 
 — Relatório.
 
-O Major indicou o lacre danificado e explicou o atraso. O Magistrate informou que a passagem havia cedido e que o acoplamento da Desforra fora parcialmente destruído. Jelles pediu a confirmação dos registros de comando e verificou a ordem de retirada.
+O Major apresentou o registro do lacre danificado e do atraso. O Magistrate enviou os dados da passagem e do acoplamento avariado. Jelles pediu a confirmação dos registros de comando e verificou a ordem de retirada.
 
 — Badrock, recebeu minha instrução?
 
@@ -438,7 +428,7 @@ Jasmey demorou um pouco a responder. Tinha visto a imagem da Limiar Estelar se a
 
 — Espero que saiba disso quando precisar dele novamente.
 
-A mulher ordenou que Jasmey e Peron apresentassem relatórios individuais e que o rapaz permanecesse na Lebargan até a conclusão dos reparos da Desforra. Depois acompanhou os funcionários que levavam a carga.
+A mulher ordenou que Jasmey e Peron apresentassem relatórios individuais e que o rapaz permanecesse na Lebargan até a conclusão dos reparos da Desforra. Peron perguntou se poderia acompanhar a conferência do recipiente avariado, caso precisassem de seu testemunho para aceitar a carga. Nastácia autorizou que lhe encaminhassem o acesso ao depósito. Depois acompanhou os funcionários que levavam a carga.
 
 Jasmey observou o último recipiente desaparecer por uma das passagens. Havia esperado que aquela missão lhe rendesse outras viagens com a capitã. Em vez disso, teria de passar boa parte das próximas voltas ajudando os mecânicos a reparar uma nave que nem sequer pilotara na volta.
 
@@ -534,11 +524,9 @@ Nastácia examinou a relação de embarcações. Tinha os cabelos presos atrás 
 
 — Seis, capitã. Mais três assim que recebermos os componentes da origem oeste.
 
-O Major estava junto à projeção de Belzetar, acompanhando o andamento da reconstrução. Aproximou-se ao ouvir a resposta.
+O Major estava junto à projeção de Belzetar, acompanhando o andamento da reconstrução. Aproximou-se e destacou no painel as reuniões dos mecânicos e o atraso de três unidades.
 
-— Se o pessoal das máquinas passasse menos tempo inventando reunião, já teríamos as nove.
-
-Vek sabia de quais reuniões ele estava falando. Desde a prisão de Zella e dos outros Dales, os responsáveis pelos setores tinham de informar qualquer saída de equipamento que não constasse no serviço previsto. Ainda havia mecânicos trabalhando com escolta. Naquela volta, um encarregado havia publicado na Unidale a fotografia de uma das instalações reparadas. Entre os comentários, alguém perguntara por que os homens que conheciam as máquinas continuavam presos. Vek voltara à publicação pouco antes de ir ao salão. O comentário não estava mais lá.
+Vek sabia de quais reuniões se tratava. Desde a prisão de Zella e dos outros Dales, os responsáveis pelos setores tinham de informar qualquer saída de equipamento que não constasse no serviço previsto. Ainda havia mecânicos trabalhando com escolta. Naquela volta, um encarregado havia publicado na Unidale a fotografia de uma das instalações reparadas. Entre os comentários, alguém perguntara por que os homens que conheciam as máquinas continuavam presos. Vek voltara à publicação pouco antes de ir ao salão. O comentário não estava mais lá.
 
 — Alguns dos detidos conhecem as unidades antigas melhor que o resto do pessoal — disse Vek. — O encarregado pediu autorização pra levar dois deles de volta às máquinas.
 
@@ -546,9 +534,7 @@ Vek sabia de quais reuniões ele estava falando. Desde a prisão de Zella e dos 
 
 — Elara e outro mecânico da origem oeste.
 
-O Major aproximou-se da mesa.
-
-— A mulher tava com a Zella naquela reunião.
+O Major aproximou-se da mesa e abriu o registro da reunião de Zella. Destacou o nome de Elara.
 
 — Eu sei onde ela tava, Major. O encarregado já tentou fazer o serviço com os homens que sobraram. Foi ele que veio me pedir a Elara.
 
@@ -556,13 +542,11 @@ Vek mostrou a solicitação. A capitã leu os nomes e as funções que exerceria
 
 — Autorize o trabalho sob supervisão. Os registros de manutenção permanecerão restritos.
 
-O Major esperou que Vek fechasse o arquivo.
-
-— Se aquela mulher sumir, vou procurar você primeiro.
+O Major esperou que Vek fechasse o arquivo. Indicou o campo de responsabilidade e registrou ali a identificação do rapaz.
 
 Vek confirmou a autorização no painel. Nastácia já havia passado à relação de peças necessárias à doca. Pediu que fossem retiradas duas unidades que ainda estavam em boas condições de uma embarcação que não seria recuperada naquela etapa. O oficial responsável pelos reparos anotou a instrução e deixou o salão.
 
-Vek abriu o segundo arquivo. Entre os registros de acesso recuperados havia uma relação antiga de funcionários retirados do serviço. Reconheceu o nome de Lowell. A autorização da retirada era de Jelles. A ficha terminava ali. Marcou o arquivo para conferência posterior e passou aos resultados da busca solicitada pela capitã. Eram dezenas de registros, muitos deles incompletos. As rotas mais recentes eram fáceis de conferir. O problema estava nos arquivos anteriores, que tinham sido copiados de equipamentos antigos durante a reconstrução de Belzetar.
+Abriu o segundo arquivo. Entre os registros de acesso recuperados havia uma relação antiga de funcionários retirados do serviço. Reconheceu o nome de Lowell. A autorização da retirada era de Jelles. Lembrava-se da função daquele Dale na geoquímica e da volta em que fora retirado do serviço. Abriu a ficha da missão do asteroide. O relatório mencionava cinco mortos e uma análise incorreta, mas o anexo com as medições não estava disponível. Vek marcou os dois registros e encaminhou uma solicitação de recuperação dos anexos antes de passar aos resultados da busca da capitã. Eram dezenas de registros, muitos deles incompletos. As rotas mais recentes eram fáceis de conferir. O problema estava nos arquivos anteriores, que tinham sido copiados de equipamentos antigos durante a reconstrução de Belzetar.
 
 — Encontrei outras referências ao sistema de Vésper, capitã. Ainda estamos conferindo os itinerários.
 
@@ -570,9 +554,7 @@ Ela ampliou o mapa. A estrela e os corpos que a circundavam apareceram na proje�
 
 — Havia outra instalação nesta região.
 
-Vek consultou a relação.
-
-Vek conferiu a escala do mapa e ampliou a área indicada.
+Vek consultou a relação, conferiu a escala do mapa e ampliou a área indicada.
 
 — Só conseguimos recuperar o registro desta aqui, capitã. A outra mais próxima fica além da órbita do planeta.
 
@@ -598,7 +580,7 @@ O Magistrate entrou no salão com a confirmação de que uma equipe de reconheci
 
 — Envie duas subnaves. Quero uma varredura das instalações abandonadas e dos corredores de transporte próximos ao sistema.
 
-— Há alguma identificação específica para a busca, capitã?
+— Alvo? — perguntou o Magistrate.
 
 Ela fechou a projeção que Vek mantinha diante da mesa.
 

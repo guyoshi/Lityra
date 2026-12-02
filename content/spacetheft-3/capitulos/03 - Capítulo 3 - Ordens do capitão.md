@@ -2,11 +2,19 @@ Acordei com o meu tricórnio debaixo da barriga. Tava com uma das pontas enfiada
 
 Merda.
 
-Ajeitei as três pontas e coloquei o chapéu na cabeça. A luz do dormitório acendeu quando me levantei. Pelo menos o Zekko tinha conseguido consertar aquela merda. Até a volta anterior, precisava enfiar a mão no meio das minhas coisas no escuro toda vez que queria vestir uma calça. Tinha descoberto que o capitão anterior gostava de guardar umas facas junto das próprias roupas.
+Ajeitei as três pontas e coloquei o chapéu na cabeça. A luz do dormitório acendeu quando me levantei. Pelo menos o Zekko tinha conseguido consertar a iluminação. Até a volta anterior, precisava enfiar a mão no meio das minhas coisas no escuro toda vez que queria vestir uma calça. Tinha descoberto umas facas esquecidas no armário pelo antigo ocupante da cabine.
 
 Consegui encontrar uma garrafa de água, bebi metade e fui atrás de mais alguma coisa pra botar no estômago.
 
-Encontrei O’reilly no refeitório. Tinha uma tigela de comida à sua frente e um painel apoiado no recipiente de água.
+Encontrei O’reilly no refeitório. Tinha uma tigela de comida à sua frente e um painel apoiado no recipiente de água. Miro tava atrás do balcão, discutindo com um trabalhador que queria repetir antes de o pessoal do próximo turno comer.
+
+— Ô, quartel-mestre, se continuar comprando só feijão vou acabar tendo que servir feijão até no café.
+
+— Trouxe farinha também, irmão — respondeu O’reilly.
+
+— Pois eu aceito pão — falei.
+
+Miro apontou pra fila.
 
 — Recebemos a resposta do pessoal da Arca do Poente, irmão.
 
@@ -42,7 +50,7 @@ Entregou-me a que tinha menos feijões.
 
 — Nessa tem um pouquinho.
 
-Comecei a comer. Buni sentou-se ao lado de O’reilly e perguntou se havia alguma coisa nova sobre a Madame. O barbudo largou o painel pra conversar com ele. Eu já sabia qual seria a resposta e fiquei olhando pra minha comida. Tinha encontrado uns pedaços de carne no meio daquela merda, mas não era o que mais me preocupava naquele momento.
+Comecei a comer. Buni sentou-se ao lado de O’reilly e perguntou se havia alguma coisa nova sobre a Madame. O barbudo largou o painel pra conversar com ele. Eu já sabia qual seria a resposta e fiquei olhando pra minha comida. Tinha encontrado uns pedaços de carne no meio da comida, mas não era o que mais me preocupava naquele momento.
 
 — Buni, você lembra de alguma coisa que a Madame falou sobre as naves dela? Algum nome, um sujeito que trabalhava com ela, alguma porra que ajude o O’reilly a procurar?
 
@@ -72,19 +80,27 @@ Rigel indicou a projeção do casco.
 
 — Pois avisa que eu tô com vontade de viajar.
 
-Ele assentiu. Hardman pediu que eu não ordenasse nenhuma mudança de trajetória enquanto uma das plataformas estivesse em serviço. Deixei que o sujeito terminasse de falar e fui procurar Genrir. Se ainda não podíamos sair, pelo menos ia fazer aquele desgraçado me ensinar a utilizar os controles das torres que ainda funcionavam.
+Ele assentiu. Hardman pediu que eu não ordenasse nenhuma mudança de trajetória enquanto uma das plataformas estivesse em serviço. Deixei que o sujeito terminasse de falar e fui procurar Genrir. Se ainda não podíamos sair, pelo menos ia fazer o caolho me ensinar a utilizar os controles das torres que ainda funcionavam.
 
 Encontrei o caolho descendo do convés, com uma espada pendurada no cinturão e a cara de quem não tinha dormido.
 
 — Aproveita que tá aqui e me ensina a mexer nos canhões.
 
+— Pra que tu quer aprender isso agora?
+
+— Pra quando você não tiver lá, porra.
+
+— Já tá pensando em me demitir, desgraçado?
+
+Não achei tanta graça quanto o sujeito.
+
 Genrir passou por mim e olhou na direção da torre da popa.
 
-— Se me arranjar um idiota pra ficar lá em cima, eu te ensino. O Hardman mandou esperar voltar a energia daquela merda.
+— Se me arranjar um idiota pra ficar lá em cima, eu te ensino. O Hardman mandou esperar voltar a energia da torre.
 
 Subimos juntos. O posto de comando da torre ficava numa pequena cabine junto à base de um dos mastros. Genrir abriu o acesso, empurrou um banco na minha direção e mostrou os controles que havia utilizado durante a batalha contra Tzough. O sujeito sabia muito mais do que eu sobre aquelas armas, embora tivesse uma maneira bastante particular de explicar o funcionamento das coisas.
 
-— Não mexe nessa porra aqui enquanto tiver aquela merda acesa ali.
+— Não mexe nessa porra aqui enquanto tiver aquela luz acesa ali.
 
 — E que merda é aquela?
 
@@ -92,7 +108,7 @@ Genrir inclinou-se e examinou o indicador.
 
 — O Hardman me explicou. Se acender enquanto você tá girando a torre, para de girar. Já teve dois desgraçados tentando forçar o mecanismo.
 
-Fiquei imaginando a cara do engenheiro se ouvisse aquilo. Genrir abriu o simulador de treinamento, apontou um dos indicadores e me mostrou como deslocar a torre sem acionar o canhão. Passei alguns ectons tentando acompanhar um alvo que se movia devagar na projeção. O desgraçado conseguiu acertá-lo na primeira tentativa.
+Fiquei imaginando a cara do engenheiro se ouvisse aquilo. Genrir abriu o simulador de treinamento, apontou um dos indicadores e me mostrou como deslocar a torre sem acionar o canhão. Passei alguns ectons tentando acompanhar um alvo que se movia devagar na projeção. O caolho conseguiu acertá-lo na primeira tentativa.
 
 — Olha aí, Badrock. Só com um olho.
 
@@ -102,7 +118,7 @@ Fiquei imaginando a cara do engenheiro se ouvisse aquilo. Genrir abriu o simulad
 
 O comunicador do posto interrompeu a conversa. Um dos trabalhadores das máquinas pedia que verificássemos se a alimentação da torre havia voltado. Genrir consultou o indicador e informou que continuava inoperante. O homem disse que entraria em contato assim que pudesse.
 
-Deixei o caolho no posto e desci. Tinha prometido ao Hardman que ia passar a mão na porra de um painel de manutenção antes de voltar a fazer qualquer esforço com a prótese. Queria descobrir se o serviço no ombro tinha sido suficiente pra que conseguisse usar uma espada sem sentir dor.
+Deixei o caolho no posto e desci. Tinha prometido ao Hardman que ia conferir um painel de manutenção antes de voltar a fazer qualquer esforço com a prótese. Queria descobrir se o serviço no ombro tinha sido suficiente pra que conseguisse usar uma espada sem sentir dor.
 
 A porta da oficina tava aberta. A luz sobre a bancada piscava, e o engenheiro tinha acabado de retirar os suportes que prendiam a perna de Seel. O androide levantou-se, caminhou até a parede e retornou sem arrastar o pé.
 
@@ -172,9 +188,11 @@ Kurt tava de pé junto à entrada, com uma arma baixa na mão. Olhou direto pro 
 
 Hardman afastou a mão da gaveta, sem tirar os olhos do sujeito.
 
-— Kurt? Você veio com ela?
+— Você veio com ela?
 
-— Soube pra onde a gente vinha antes de sair da nave. Não sabia o que ela ia fazer aqui dentro. Lias, depois de Valon eu fui atrás daqueles caçadores. Quando cheguei, já tinham partido.
+— Soube pra onde a gente vinha antes de sair da nave. Lias, depois de Valon eu fui atrás daqueles caçadores. Quando cheguei, já tinham partido.
+
+— E eu deveria acreditar que desta vez você não sabia o que ela pretendia?
 
 Hardman olhou para a pistola na mão dele.
 
@@ -248,7 +266,7 @@ Entrei.
 
 Luna tava de pé junto a uma das camas. Tinha uma pistola na mão e segurava um pequeno painel com a outra. A roupa parecia um pouco mais larga nela do que da última vez que a vi. Vivian estava encostada à bancada, com as mãos erguidas. Tessel permanecia perto da outra porta, junto ao equipamento de comunicação, com uma pistola no cinturão.
 
-Sobre a bancada, junto à bolsa de Vivian, tava o Olho de Domongo. Reconheci o pedaço de tecido em que a ruiva costumava guardá-lo na Prosépina. Luna tinha trazido aquela porra pra cá.
+Sobre a bancada, junto à bolsa de Vivian, tava o Olho de Domongo. Reconheci o pedaço de tecido em que a ruiva costumava guardá-lo na Prosépina. Luna tinha trazido o Olho pra cá.
 
 — LUNA!
 
@@ -262,7 +280,7 @@ Ergui a pistola.
 
 — Tira essa porra da mão.
 
-Ela manteve a arma na direção de Vivian. Estavam tão próximas que não tive coragem de puxar o gatilho. O Temparalizador tava na oficina, mas, mesmo se conseguisse buscá-lo, de nada adiantaria incluir Luna na mesma bolha que Vivian. A desgraçada ainda conseguiria atirar.
+Ela manteve a arma na direção de Vivian. Estavam tão próximas que não tive coragem de puxar o gatilho. O Temparalizador tava na oficina, mas, mesmo se conseguisse buscá-lo, de nada adiantaria incluir Luna na mesma bolha que Vivian. Ela ainda conseguiria atirar.
 
 — Não vim atrás de você, querido. Tô precisando da ajuda da sua amiga.
 
@@ -284,7 +302,7 @@ Vivian fez um sinal que Luna não compreendeu. A mulher apontou pro Olho.
 
 — Quero saber onde tá aquele metal. O Jasmey me contou o que aconteceu na Aurora. Passei tempo suficiente na Prosépina pra descobrir quem conseguia usar o Olho.
 
-Olhei pro pequeno objeto. Tinha sido por causa daquela porra de luz que havíamos encontrado a Aurora. Luna sabia o que procurávamos desde que nos conhecera em Velas. Aquela filha da puta tinha achado o Olho na Prosépina.
+Olhei pro pequeno objeto. Tinha sido por causa daquela luz que havíamos encontrado a Aurora. Luna sabia o que procurávamos desde que nos conhecera em Velas. Aquela filha da puta tinha achado o Olho na Prosépina.
 
 — Porra, Luna, se quer o gerbe vai conversar com a Sombra. A almirante vai adorar te receber.
 
@@ -408,7 +426,7 @@ O painel voltou a funcionar. A mulher conferiu o indicador da plataforma e abriu
 
 — Tem uma nave saindo!
 
-Aproximei o rosto do visor. Reconheci a Andrômeda. A embarcação que Kurt pilotava tava se afastando da estrutura inferior da Fera. Tinha uma proteção de casco diferente junto à popa, mas conhecia aquela porra de nave melhor do que queria admitir.
+Aproximei o rosto do visor. Reconheci a Andrômeda. A embarcação que Kurt pilotava tava se afastando da estrutura inferior da Fera. Tinha uma proteção de casco diferente junto à popa, mas conhecia aquela nave melhor do que queria admitir.
 
 — Comando, prepara os canhões da popa!
 
@@ -458,7 +476,7 @@ Olhei pra cara do grandalhão. Abri a boca pra responder, mas o sujeito já tinh
 
 Entreguei o Cronógrafo ao grandalhão e pedi que o devolvesse ao Kord. O engenheiro consultou a comunicação com as máquinas. A plataforma já podia ser recolhida, mas um dos emissores daquele setor ainda não tinha voltado a operar.
 
-— Quero saber que merda aconteceu aqui — falei. — Como uma porra de nave chegou até a minha sem que alguém percebesse?
+— Quero saber que merda aconteceu aqui — falei. — Como uma nave chegou até a minha sem que alguém percebesse?
 
 O piloto mostrou a relação dos postos que haviam ficado inativos. A doca inferior tinha recebido autorização pra iniciar o teste. Durante a interrupção, o setor perdeu a cobertura de um dos emissores e parte da vigilância externa. A plataforma de serviço permaneceu disponível pra equipe das máquinas. O trabalhador que deveria acompanhar a passagem tava ajudando a restabelecer a alimentação do setor vizinho.
 
@@ -548,7 +566,7 @@ Ficamos com Vivian até que a mulher da instalação médica confirmou que ela p
 
 — Ainda podemos ir atrás daquela carga, irmão. É um trabalho que talvez ajude a resolver parte do que aconteceu aqui.
 
-Olhei pela janela da passagem. A Andrômeda já tava longe pra caralho. Podia passar o resto das nossas reservas procurando a Luna e ainda acabar voltando com as mãos vazias.
+Olhei pela janela da passagem. A Andrômeda já tava longe. Podia passar o resto das nossas reservas procurando a Luna e ainda acabar voltando com as mãos vazias.
 
 — Vamos pegar a carga. Preciso dessa porra de nave funcionando quando o Seel encontrar a Lebargan.
 
@@ -560,4 +578,4 @@ O barbudo assentiu. Antes que ele saísse, acrescentei:
 
 — PRINCIPALMENTE quando eu tiver bebendo, porra.
 
-O’reilly riu e foi comigo até o comando. Dessa vez, quando o piloto perguntou se podia preparar a partida, li a porra do painel inteiro.
+O’reilly riu e foi comigo até o comando. Dessa vez, quando o piloto perguntou se podia preparar a partida, li o painel inteiro.

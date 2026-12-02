@@ -12,7 +12,7 @@ Kord reconheceu o instrumento. Falou o nome do sujeito que havíamos conhecido n
 
 — Ele me falou de você. Entra por aqui.
 
-Levou-nos por uma passagem que contornava o salão. Havia gente sentada sobre umas almofadas enormes, com recipientes de bebida que se encaixavam nos braços dos assentos. Uma projeção de luz acompanhava os movimentos da mulher que dançava no centro. Quando ela se aproximava de um dos músicos, as cores se espalhavam pelo chão.
+Levou-nos por uma passagem que contornava o salão. Numa das paredes havia uns cartazes com a programação das próximas voltas. Um deles trazia a fotografia de uma mulher com um instrumento de cordas junto ao peito. A Galáxia, dizia o cartaz. O rosto dela aparecia também num anúncio menor, junto aos nomes de outros músicos. Havia gente sentada sobre umas almofadas enormes, com recipientes de bebida que se encaixavam nos braços dos assentos. Uma projeção de luz acompanhava os movimentos da mulher que dançava no centro. Quando ela se aproximava de um dos músicos, as cores se espalhavam pelo chão.
 
 Genrir apontou pra uma mesa vazia perto do palco.
 
@@ -76,7 +76,7 @@ O companheiro mostrou uma pequena marca perto da orelha.
 
 O’reilly colocou o copo na mesa.
 
-— E quando vocês fecham os olhos, é como se tivessem estado lá? — O’reilly pousou o copo na mesa.
+— E quando vocês fecham os olhos, é como se tivessem estado lá?
 
 O homem apontou pro companheiro.
 
@@ -192,9 +192,9 @@ O’reilly pousou a mão no meu ombro.
 
 — Vamos voltar pro pessoal, irmão.
 
-Quando chegamos ao salão, Kord tava junto ao palco. O homem de dentes luminosos havia emprestado a ele um instrumento pequeno, cheio de cordas que vibravam sobre uma estrutura de metal. O careca tentava acompanhar uma mulher que cantava numa língua que eu não entendia. Vivian tinha se aproximado da plataforma. Genrir tava sentado à mesa com um sujeito enorme.
+Quando chegamos ao salão, Kord tava junto ao palco. O homem de dentes luminosos havia emprestado a ele um instrumento pequeno, cheio de cordas que vibravam sobre uma estrutura de metal. O careca tentava acompanhar uma mulher que cantava numa língua que eu não entendia. Vivian tinha se aproximado da plataforma. Genrir tava sentado à mesa, conversando com uma cabeça.
 
-A parte de baixo do corpo do sujeito desaparecia atrás de uma estrutura instalada junto à parede. Tinha o tronco largo, com placas arredondadas e um conjunto de cabos que saía por trás dos ombros. Um dos braços repousava sobre a mesa, e o outro tinha uma espécie de apoio onde o Genrir colocara a garrafa.
+A princípio achei que o resto do sujeito tava escondido atrás da mesa. Quando cheguei mais perto, vi os cabos que saíam da base do pescoço e entravam numa estrutura presa à parede. A garrafa do Genrir tava sobre uma das placas de metal que sustentavam o desgraçado.
 
 — Badrock! Vem ouvir isso aqui!
 
@@ -208,9 +208,7 @@ O sujeito voltou o rosto pra mim. Tinha uma proteção metálica em torno da boc
 
 — Se ele contou alguma coisa a respeito de pagamento, é mentira.
 
-Midas deu uma risada.
-
-Genrir começou a rir.
+Midas deu uma risada. Genrir apontou pro sujeito.
 
 — Conta pra ele aquela merda da nave.
 
@@ -234,9 +232,9 @@ O caolho começou a rir. O sujeito também tinha perdido um companheiro durante 
 
 — Com tanta história de viagem, não fica com vontade de sair daqui, Midas?
 
-Ele indicou os cabos atrás dos ombros.
+Ele baixou os olhos na direção dos cabos.
 
-— Tenho um acordo com o proprietário do salão. Conto histórias, ele fornece energia e manutenção. Os sujeitos que viajam vêm me visitar.
+— Tenho um acordo com o proprietário do salão. Conto histórias, ele fornece energia e manutenção. Quando os clientes gostam, deixam alguns créditos. Os sujeitos que viajam vêm me visitar.
 
 — Porra, cara. Se quiser viajar outra vez, a gente pode arranjar um lugar pra você na Fera.
 
@@ -244,7 +242,7 @@ Hardman olhou pra estrutura que sustentava o androide.
 
 — Não sei se temos como removê-lo, Jasmey.
 
-— A gente arranja uma porra de cadeira.
+— A gente arranja um corpo pra você, porra.
 
 Midas riu.
 
@@ -278,7 +276,15 @@ O’reilly explicou que estávamos procurando um equipamento ou alguma informaç
 
 Kord fez um gesto pra que eu não insistisse. Pediu a Vinyl que nos avisasse caso descobrisse alguma coisa. Ela aceitou e voltou pro palco.
 
-A mulher que veio cantar depois dela tinha um vestido escuro, atravessado por umas linhas luminosas que se acendiam devagar. Carregava um pequeno instrumento de cordas junto ao peito. Os músicos começaram a tocar antes que ela chegasse ao centro. Havia uma parte da melodia que se repetia, com pequenas mudanças toda vez que ela voltava a cantar. Kord parou de conversar com Genrir e ficou ouvindo.
+Reconheci a mulher que veio cantar depois dela. Era a do cartaz na entrada. Tinha um vestido escuro, atravessado por umas linhas luminosas que se acendiam devagar, e carregava o mesmo instrumento de cordas da fotografia. Uns sujeitos perto do palco aplaudiram antes que ela começasse a cantar. Dois deles acompanharam a letra desde o início.
+
+— É bonitinha, hein, Genrir? Por que não vai falar com ela?
+
+O caolho abriu aquele sorriso sem o dente da frente e começou a se levantar. Kord segurou o sujeito pelo braço.
+
+— Fica aí, cara. Do jeito que as coisas funcionam aqui, ainda vão te cobrar pra flertar com a mulher.
+
+Genrir sentou-se de novo, rindo. Havia uma parte da melodia que se repetia, com pequenas mudanças toda vez que ela voltava a cantar. Kord ficou ouvindo.
 
 A mulher caminhou até a borda da plataforma. Olhou pras mesas enquanto cantava. Quando chegou perto de nós, parou de andar.
 
@@ -292,7 +298,7 @@ O androide virou a cabeça.
 
 Ela deixou o instrumento que segurava cair sobre o palco. O músico tentou alcançá-lo, mas a mulher já tava descendo pela escada lateral. Veio na nossa direção e parou perto da mesa.
 
-— Seel, querido... É você mesmo?
+— Seel... É você mesmo?
 
 — Sim. Em que posso ajudá-la?
 
@@ -302,7 +308,7 @@ A mulher levou a mão à boca. Tinha começado a chorar.
 
 Ela não respondeu. Seel levantou-se, aparentemente sem entender por que a mulher se aproximava tanto. Galáxia estendeu uma das mãos. Antes que tocasse nele, virou a cabeça e correu pela passagem que levava aos bastidores.
 
-Os músicos pararam. Houve algumas reclamações no salão. Vinyl subiu ao palco e pediu desculpas aos clientes.
+Os músicos pararam. Houve algumas reclamações no salão. Vinyl pediu desculpas aos clientes.
 
 Seel sentou-se novamente.
 
@@ -320,9 +326,7 @@ A ruiva olhou pra passagem por onde Galáxia havia desaparecido. O careca levant
 
 — Ela trabalha aqui?
 
-— Vem de Noxara pra cantar. O cara disse que ela nunca tinha feito isso antes.
-
-Genrir olhou pro Seel.
+— Vem de Noxara pra cantar direto. O cara disse que tem gente que vem aqui só pra ouvir a mulher. Nunca tinha abandonado uma apresentação desse jeito.
 
 Genrir afastou a garrafa pra deixar espaço pro Seel apoiar os braços.
 
@@ -350,15 +354,15 @@ Seel segurou os braços dela e afastou-os do próprio corpo.
 
 — Por favor, não faça isso.
 
-A mulher ficou olhando pra ele. Sorriu, ainda com os olhos molhados.
+A mulher ficou olhando pras mãos que ele acabara de afastar. Tentou sorrir.
 
-— Desculpa. Eu achei que nunca mais fosse te ver.
+— Desculpa. Eu achei que nunca mais fosse te ver. Tinha tanta coisa que queria te contar.
 
 — Acredito que esteja me confundindo com outra pessoa.
 
 Galáxia olhou pro rosto dele, depois pra proteção da perna.
 
-— Trocou a proteção da perna, querido? Deixa eu ver o que aconteceu com você.
+— Trocou a proteção da perna? Deixa eu ver o que aconteceu com você.
 
 Ela tentou se abaixar. Seel recuou outro passo.
 
@@ -368,7 +372,7 @@ Galáxia ergueu a cabeça. Deixou as mãos caírem junto ao corpo.
 
 A mulher olhou pra nós. Hardman colocou as mãos nos bolsos. Eu tinha vontade de sair debaixo daquela porra de cobertura e deixar os dois conversarem, mas não sabia se devia deixar Seel ali com alguém que ele não conhecia.
 
-— É a Galáxia — disse ela. — Lembra do apartamento perto das oficinas? Você me ajudou a arrumar o aquecedor. Tinha aquele vizinho que reclamava quando eu ensaiava. Você ia conversar com ele porque eu não conseguia parar de rir da cara do sujeito.
+— É a Galáxia — disse ela. — Lembra do apartamento perto das oficinas? Você me ajudou a arrumar o aquecedor. Tinha aquele vizinho que reclamava quando eu ensaiava. Você ia conversar com ele. Eu ficava sem saber o que dizer quando ele batia na nossa porta.
 
 Seel permaneceu diante dela.
 
@@ -384,17 +388,15 @@ Seel examinou a imagem.
 
 — A estrutura da pessoa ao seu lado é compatível com a minha.
 
-— É você, querido.
+— É você, Seel. Olha pra minha mão. Você que pediu pra Stellar tirar essa foto.
 
-Ele não respondeu.
+Na imagem, o sujeito de metal segurava os dedos dela. Galáxia ampliou aquela parte da fotografia e mostrou-lhe de novo.
 
-A mulher baixou o painel. O sorriso foi desaparecendo aos poucos.
+— A identificação da imagem poderia ajudar a verificar quando foi produzida — disse Seel.
 
-Galáxia olhou para a fotografia e depois pro Seel.
+A mulher baixou o painel.
 
-— Nem de mim, querido?
-
-Seel tornou a examinar a imagem.
+— Você não lembra de nada? Nem de mim?
 
 — Lamento. Não me recordo.
 
@@ -406,9 +408,11 @@ Galáxia apertou o aparelho contra o peito. Vivian deu um passo na direção del
 
 Ela olhou pro Seel outra vez.
 
-— Eu procurei você.
+— Eu procurei você. Toda vez que aparecia alguém lá na oficina, achava que era você voltando pra casa. Ainda tem um monte de coisa sua no apartamento, Seel.
 
-O androide pareceu procurar uma resposta. Antes que dissesse alguma coisa, Galáxia saiu debaixo da cobertura. Kord chamou por ela, mas a mulher continuou andando pela chuva.
+— Não tinha conhecimento de que havia deixado pertences em Noxara.
+
+Ela apertou os lábios. Abriu a boca pra dizer alguma coisa e desistiu. Galáxia saiu debaixo da cobertura. Kord chamou por ela, mas a mulher continuou andando pela chuva.
 
 Vivian foi atrás dela até a beirada da calçada. Galáxia entrou numa das passagens entre os prédios e desapareceu.
 
@@ -426,7 +430,13 @@ Hardman aproximou-se.
 
 — Podemos examiná-la se conseguir outra cópia. Mas não precisa decidir nada agora, Seel.
 
-O androide assentiu. Quando o veículo chegou, deixou que todos entrassem antes dele. Vivian sentou-se ao lado dele. Não fez nenhum sinal. Ficou olhando a rua durante o trajeto.
+O androide olhou mais uma vez pra passagem.
+
+— Não pretendia fazê-la chorar, Hardman.
+
+— Eu sei, Seel.
+
+Quando o veículo chegou, o androide deixou que todos entrassem antes dele. Vivian sentou-se ao lado dele. Não fez nenhum sinal. Ficou olhando a rua durante o trajeto.
 
 Buni abriu a porta do quarto quando ouviu o Kord. Tava de roupa limpa e carregava o Lumo. Madame tinha conseguido fazer o outro dormir.
 

@@ -104,7 +104,7 @@ Passei meu gravitador à Amanda. Eric e Kord ficaram com os outros dois.
 
 Eric entregou o gravitador que carregava ao O’reilly, pra ficar com as mãos livres quando chegássemos à câmara.
 
-Eric e eu conduzimos o grupo pelos corredores inferiores da Lebargan. As paredes mudavam de material conforme atravessávamos as naves incorporadas à frota. O cheiro de óleo e metal velho me era tão familiar quanto o do necroriano.
+Conduzimos o grupo pelos corredores inferiores da Lebargan. As paredes mudavam de material conforme atravessávamos as naves incorporadas à frota. O cheiro de óleo e metal velho me era tão familiar quanto o do necroriano.
 
 Cruzamos a ponte entre a Coreste e a Poderosa Desenir. Buni olhou pro vão abaixo do piso e apertou o passo.
 

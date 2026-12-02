@@ -16,7 +16,11 @@ Vek passou a mão pelos cabelos escuros e curtos e empurrou um dos pães rechead
 
 — Obrigado, irmão.
 
-Fiquei olhando pro pão. Sabia que Vek gostava daqueles pães.
+Fiquei olhando pro pão. Sabia que Vek gostava daqueles pães. Desde os primeiros turnos na origem oeste o desgraçado guardava metade do pão pra mim quando eu chegava atrasado. Uma vez comi a porção dele achando que era a minha e passei o treino inteiro ouvindo o sujeito reclamar. Empurrei a outra metade de volta.
+
+— Come aí, irmão. Não tô com tanta fome.
+
+— Agora aguenta, Badrock. Já botei a mão no outro.
 
 — Fui ao retiro do Sr. Peron ontem.
 
@@ -356,7 +360,7 @@ Antes que eu disparasse, ouvi Jelles gritar. Outra rocha vinha pra cima dele.
 
 — JASMEY, ME AJUDE! — gritou o capitão.
 
-Olhei pro capitão, depois pros três. Eu só tinha uma teleguiada. Zia e Hella ainda tentavam carregar Nemes, e a rocha tava quase em cima deles. Zia gritou meu nome. Por um instante fiquei ali, com a arma na mão, sem saber pra que lado virar. Se disparasse na direção dos três, Jelles ia morrer. Eu conhecia a segunda regra do Código dos Dales desde moleque. Corri na direção do capitão, apontei pra rocha e disparei. Ela explodiu e Jelles se jogou no chão pra escapar do impacto.
+Olhei pro capitão, depois pros três. Eu só tinha uma teleguiada. Zia e Hella ainda tentavam carregar Nemes, e a rocha tava quase em cima deles. Zia gritou meu nome. Por um instante fiquei ali, com a arma na mão, sem saber pra que lado virar. Da posição onde tava, tinha certeza de que, se disparasse na direção dos três, Jelles ia morrer. Eu conhecia a segunda regra do Código dos Dales desde moleque. Corri na direção do capitão, apontei pra rocha e disparei. Ela explodiu e Jelles se jogou no chão pra escapar do impacto.
 
 Quando virei, a outra rocha já tinha atingido o lugar onde estavam Zia, Hella e Nemes. Tentei enxergar alguma coisa por entre os detritos. Vinham na nossa direção, cada vez mais perto. Corri até Jelles e estendi a mão. Ele se afastou e levantou sozinho.
 

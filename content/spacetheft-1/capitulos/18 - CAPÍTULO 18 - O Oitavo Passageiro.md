@@ -392,7 +392,11 @@ Olhei pro teto. A batida que ouvimos antes de desligar os sistemas não era do m
 
 — Buni, como a gente mata isso? — perguntou Kord.
 
-— Eles não aguentam muito frio. Vivem em meteoritos que têm núcleos quentes. Quando a temperatura cai bastante, o corpo fica duro. Não conseguem mexer os tentáculos.
+— Eles não aguentam muito frio. Vivem em meteoritos com o meio quente. Se esfriar muito, ficam duros.
+
+Buni fechou a mão.
+
+— Aí não conseguem mexer os tentáculos.
 
 — Tem equipamento criogênico no armário de emergência. Vi quando conferi as máquinas — disse Kord, abrindo a porta. — Uns canhões de nitrogênio. Começou a distribuí-los.
 

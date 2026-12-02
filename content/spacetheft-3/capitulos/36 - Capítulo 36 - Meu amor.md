@@ -1,20 +1,14 @@
-O Dock ainda tava ajoelhado quando me aproximei dele.
+Guardei as chaves na jaqueta. O Dock pegou a espada do chão e veio até mim.
 
-— Levanta daí, rapaz.
-
-O sujeito pegou a espada e ficou de pé. Olhou pras chaves que eu segurava.
-
-— E agora, capitão?
+— Tem um monte de gente machucada aqui, Badrock.
 
 Apontei pro Dale que tinha me emprestado a espada. Havia outros homens perto dele, e nenhum parecia saber o que fazer.
 
-— Tem como arranjar gente pra levar o pessoal machucado pra enfermaria?
+— Vê se consegue levar aqueles caras pra enfermaria também.
 
-— Tem.
+O rapaz assentiu.
 
-— Pois começa por aí.
-
-Dock colocou o tricórnio na cabeça e chamou dois dos homens que tinham vindo com ele. O Kord foi falar com Stellar, que ainda recebia informações do pessoal das plataformas de carga. Buni veio atrás de mim.
+Dock ajeitou o tricórnio na cabeça e chamou dois dos homens que tinham vindo com ele. O Kord foi falar com Stellar, que ainda recebia informações do pessoal das plataformas de carga. Buni veio atrás de mim.
 
 — Jasmey, ainda precisa de mim aqui?
 
@@ -32,11 +26,31 @@ Buni olhou na direção da plataforma.
 
 O’reilly pediu a um dos trabalhadores que o acompanhasse até o cargueiro. Buni despediu-se do Hardman e voltou com o homem. A Vivian ficou olhando pros dois até que entrassem pela passagem.
 
+Kord recebeu uma chamada do cargueiro. Reconheci a voz da Alekta e pedi que me passasse o comunicador.
+
+— Ô, querida.
+
+— Badrock? Tá vivo?
+
+— Tô. O Buni tá voltando pra aí. A Madame e os pequenos tão bem?
+
+— Tão. Arranjei um lugar pros três ficarem enquanto o pessoal da Stellar traz os outros. Vou esperar o grandão.
+
+Olhei pro careca.
+
+— Valeu por ter vindo, Alekta.
+
+— Tinha gente minha na Fera também, Badrock. A gente não ia deixar vocês naquela merda de nave.
+
+Ela pediu que avisássemos o pessoal que ainda havia espaço no cargueiro e encerrou a comunicação. Devolvi o aparelho ao Kord.
+
 A Samara chamou-me do posto. Tinha conseguido falar com um dos pilotos que ainda estavam na região da doca da popa. O sujeito avisara que havia uma embarcação presa numa das plataformas.
 
 O Kord aproximou-se com o Cronógrafo e mostrou a identificação da Boêmia.
 
-— Samara, vê se é essa aqui. A mulher pediu ao piloto que procurasse o registro da segunda plataforma.
+— Samara, vê se é essa aqui.
+
+A mulher pediu ao piloto que procurasse o registro da segunda plataforma.
 
 — Rigel! — chamou o careca.
 
@@ -158,7 +172,7 @@ Olhei pro Seel.
 
 O androide se aproximou um pouco.
 
-— Sim. Galáxia me informou que trabalhávamos juntos em Neonópolis.
+— Sim. Galáxia me informou que vivíamos em Noxara.
 
 Silver ficou olhando pra cara dele.
 
@@ -220,6 +234,8 @@ Seel viu a própria mão aproximar-se dos dedos dela. Ouviu-a rir quando tentou 
 
 Havia outra lembrança, muito mais recente. Uma oficina em Noxara. Galáxia afastava a cadeira para lhe dar espaço. Ele ouviu a própria voz perguntar pelo lugar onde trabalhara e viu a expressão da mulher refletida na superfície de um painel. Reconheceu aquela conversa. Lembrava-se de ter feito a pergunta, mas nunca vira aquele sorriso daquela posição.
 
+A imagem mudou. Galáxia estava em uma rua de Neonópolis. Ele viu as próprias mãos segurarem os braços dela e afastá-los. Ouviu-se pedir que mantivesse distância. Quando ela voltou a olhar para ele, os contornos do rosto do androide estavam borrados. Depois havia apenas a água que caía sobre a calçada e a fotografia que ela apertava contra o peito.
+
 Silver soltou-lhe a mão.
 
 O androide abriu os olhos. Galáxia permanecia diante dele. Estendeu a mão e tocou os dedos dela.
@@ -233,6 +249,8 @@ Procurou a atividade residual que havia detectado antes. Já não a encontrou.
 Seel conservou a mão dela entre os dedos. Olhou para Vivian, que examinava os indicadores junto de Hardman. A mulher ergueu a cabeça e balançou-a lentamente.
 
 O androide baixou os olhos.
+
+Queria ouvi-la cantar novamente. Não a música do salão que acabara de ver pelos olhos dela. Queria ouvir aquela que Galáxia cantarolava quando se despediram em Noxara. Ainda não tinha nome.
 
 Uma gota caiu sobre o dorso da mão de Galáxia. Outra escorreu pela lateral de seu rosto.
 
@@ -266,7 +284,7 @@ Fiquei com o engenheiro.
 
 — Zekko está com os responsáveis pela instalação. Pedi que aguardasse até que pudéssemos examiná-la.
 
-Olhei pras chaves na minha mão.
+Passei a mão pela jaqueta pra conferir se as chaves continuavam no bolso.
 
 — Tá bom, cara.
 
@@ -302,23 +320,25 @@ Perguntei à Sifra se tinha visto a Amanda. A mulher disse que a garota havia id
 
 Na volta seguinte, Hardman conseguiu ir comigo até o núcleo de comando. Zekko e Samara nos acompanharam. Tive de andar devagar, pois a Sifra havia mandado que não fizesse força. O engenheiro havia comparado os registros antigos do Astrolábio com a estrutura que ainda existia no interior da Lebargan. Encontramos a entrada que a chave permitia liberar.
 
-A porra da peça encaixou.
+A porra da peça encaixou. Quando a entrada se abriu e o painel reconheceu a autorização, retirei a chave. O Hardman colocou o bracelete da Nastácia no suporte de leitura que a Samara havia identificado junto ao painel. Virou o aparelho de modo que eu pudesse alcançar a pequena abertura.
+
+Introduzi a chave no bracelete. Encaixou até a base. Uma projeção apareceu sobre o aparelho, e o painel do núcleo exibiu as permissões de comando.
 
 Fiquei olhando pro metal. Tinha passado tantas voltas tentando descobrir o que o Sr. Peron queria que fizesse com aquilo que precisei do Hardman me chamar pra prestar atenção no painel.
 
 — Aqui, Jasmey.
 
-O engenheiro mostrou a segunda identificação de autoridade. As duas peças eram reconhecidas. A mensagem que o Peron me mandara aparecia entre as opções que o sistema permitia verificar naquele lugar.
+Mostrei a outra chave ao engenheiro. O registro do núcleo reconhecia a mesma identificação nas duas peças. Entre as opções projetadas pelo bracelete, reconheci a palavra que o Sr. Peron me mandara.
 
-DESACORRENTAR.
+Estendi a mão pro aparelho.
 
-Hardman pediu que aguardasse. A Samara chamou os responsáveis pela manutenção e conferiu com eles as funções que permaneceriam disponíveis caso suspendêssemos a autoridade anterior.
+— Aguarde, Jasmey — pediu Hardman. A Samara chamou os responsáveis pela manutenção e conferiu com eles as funções que permaneceriam disponíveis caso suspendêssemos a autoridade anterior.
 
 Olhei pro pulso do Dale mais próximo.
 
 — E os braceletes, Hardman? Dá pra tirar essa merda de todo mundo?
 
-— Precisaremos verificar cada modelo. A suspensão do comando não remove os dispositivos que as pessoas carregam.
+— Há uma função de liberação associada ao comando. Mas precisamos confirmar que ela desativa os mecanismos de punição antes de abrir as travas. Não quero que ninguém tente retirá-los até verificarmos isso.
 
 Olhei pros dois Dales que aguardavam junto à entrada. Dock tinha vindo com eles trazer a relação dos pequenos que continuavam a bordo.
 
@@ -330,43 +350,57 @@ Hardman procurou a função correspondente no registro. A Samara mostrou-lhe as 
 
 Pedi que conferisse com o pessoal da enfermaria antes de fazer qualquer coisa.
 
-O sujeito passou uma porrada de tempo discutindo com os técnicos. Quando terminou, mostrou-me novamente o painel.
+O sujeito passou uma porrada de tempo discutindo com os técnicos. Pediu à Sifra que examinasse um dos aparelhos desativados e confirmasse a sequência de liberação. A Samara avisou os postos de que ninguém devia tentar arrancar o próprio bracelete. Zekko conferiu as respostas dos diferentes modelos registrados no sistema.
 
-— Podemos prosseguir.
+— Podemos interromper as funções de punição, suspender o retiro e liberar as travas dos aparelhos que receberem a instrução — disse Hardman. — Os que não responderem precisarão ser examinados separadamente. A rede de emergência continuará funcionando.
 
-Utilizei a chave.
-
-O Hardman acompanhou as informações que surgiram no sistema. Pediu a Samara que conferisse os postos e ao Zekko que verificasse se as instalações continuavam funcionando.
-
-Dock olhou pro próprio bracelete.
-
-— Sumiu a autorização da capitã.
-
-— Não tira isso aí ainda — disse Hardman. — Vamos examinar os aparelhos na enfermaria.
-
-O rapaz olhou pra mim.
+Dock olhou pro bracelete da Nastácia no suporte.
 
 — Vai colocar a sua autorização no lugar da dela?
 
-— Tem como deixar essa porra de ordem de retiro desativada, Hardman?
+— Não quero essa porra de autorização pra machucar ninguém, Hardman. Tem como tirar isso do comando de vez?
 
-— Tem.
+— Podemos revogar essas permissões, Jasmey.
 
-— Pois deixa. E avisa o pessoal que não precisa esperar ordem minha pra ir embora.
+— Então tira.
+
+O engenheiro mostrou-me a confirmação. Girei a chave no bracelete e selecionei a palavra na projeção.
+
+DESACORRENTAR.
+
+O bracelete da Nastácia perdeu a identificação de comando. Hardman acompanhou as respostas dos postos e esperou a confirmação de que os mecanismos de punição haviam sido desativados. A Samara pediu aos Dales que mantivessem os braços livres.
+
+Ouvi um estalo.
+
+O bracelete do Dock se abriu. A peça caiu junto à bota dele. Um dos homens que aguardavam perto da porta ergueu o pulso e viu o seu se abrir também. Ouvi o metal bater no piso outra vez.
+
+O rapaz passou os dedos pela marca clara no braço. Abaixou-se, pegou o aparelho e ficou olhando pra ele. Do corredor vieram vozes. A Samara abriu uma comunicação com a Ala 66. Um dos funcionários disse que os pequenos estavam recolhendo os braceletes do chão. Em outro posto, alguém começou a chorar enquanto tentava informar que as travas tinham sido liberadas.
+
+Lembrei do Eric sentado na cabine da Princesa, morrendo de medo de mexer a porra do braço enquanto o Hardman trabalhava. Lembrei do meu próprio pulso e do Sr. Peron me entregando aquele saco.
+
+O Dock deixou o bracelete sobre a bancada.
+
+— E agora, Badrock?
+
+— Agora você pode ir pra onde quiser, cara.
+
+O rapaz olhou pro corredor. A Samara pediu que o pessoal encaminhasse os aparelhos que ainda não haviam aberto à enfermaria, sem tentar forçá-los.
 
 Samara olhou pro painel.
 
-— Precisaremos de gente para manter os postos ocupados.
+— Precisaremos de gente para manter os postos ocupados. Alguns aceitaram continuar até terminarmos os resgates. Outros querem saber quem vai responder pelas decisões daqui pra frente.
 
-— Conversa com os sujeitos. Tem uns que tão querendo ficar.
+— Manda cada posto escolher alguém pra conversar com a gente. Até lá, deixa os pilotos e o pessoal das máquinas cuidarem do que já sabem fazer.
 
-O Dock abriu um sorriso.
+— E o comando?
 
-— Eu quero.
+— A gente acerta com eles, querida. Agora precisamos tirar o pessoal que quer sair daqui.
 
-— Pois vê se o Briggs ainda tá precisando de ajuda com os pequenos.
+O Dock olhou pra marca no pulso e pegou o painel que tinha trazido com a relação das crianças.
 
-O rapaz saiu. Fiquei olhando pro lugar onde tinha colocado a chave. O Hardman pediu que eu a retirasse e guardasse junto com a outra.
+— Vou lá ajudar o Briggs.
+
+O rapaz saiu. Fiquei olhando pro bracelete da Nastácia. O Hardman pediu que retirasse a chave do aparelho e a guardasse junto com a outra.
 
 — Precisaremos organizar as autorizações de operação, Jasmey. Não podemos deixar qualquer pessoa controlar as instalações.
 
@@ -378,7 +412,15 @@ O engenheiro levantou a cabeça.
 
 — Então a gente faz isso.
 
-O Hardman guardou os registros do procedimento. Ainda precisava organizar com os técnicos a maneira de desativar os mecanismos dos braceletes sem ferir os Dales. Pedi que começasse pelo pessoal que havia saído da Ala 66 e pelos que queriam deixar a Lebargan.
+O Hardman guardou os registros do procedimento. Aproveitou que a Samara ainda tava junto ao painel e perguntou onde eram conservados os arquivos das missões antigas. A mulher mostrou-lhe a identificação do setor.
+
+— Gostaria de consultar os registros de Kaséia quando terminarmos aqui.
+
+Olhei pro engenheiro. Lembrava da pergunta que me fizera na Prosépina.
+
+— Pois eu te ajudo a procurar, cara.
+
+Ele assentiu e guardou a identificação. Ainda precisava conferir com os técnicos os aparelhos que não haviam respondido à liberação e os registros dos Dales que estavam longe da nave. Pedi que o pessoal da enfermaria continuasse disponível pra ajudar quem precisasse.
 
 O Zekko olhou pro sujeito e começou a fazer perguntas sobre a manutenção. Deixei os dois conversando enquanto a Samara me mostrava as mensagens que haviam chegado dos postos.
 
@@ -558,7 +600,7 @@ A transferência do restante foi feita em nome da comunidade de Noxara, com o pe
 
 Aquela porra de lua ainda tava verde.
 
-Uma volta antes da partida da Andrômeda, encontrei Kurt ajudando o Grall a levar uns recipientes pra doca. O rapaz havia deixado o painel com Hex, que conversava com o piloto de uma das embarcações de escolta.
+Enquanto a Hex acertava os últimos serviços de socorro com os pilotos, encontrei Kurt ajudando o Grall a levar uns recipientes pra doca. O rapaz havia deixado o painel com Hex, que conversava com o piloto de uma das embarcações de escolta.
 
 — Ô, Kurt.
 
@@ -576,7 +618,7 @@ O sujeito deixou o recipiente junto aos outros.
 
 Ele começou a rir.
 
-— Preciso ir com eles, Badrock. Tem umas coisas que a gente ainda tem que acertar.
+— Não sei, Badrock. Tem umas coisas que a gente ainda tem que acertar.
 
 Hardman tava junto à entrada da doca, conferindo uma das unidades que o Zekko havia trazido. Levantou a cabeça quando ouviu a resposta do rapaz.
 
@@ -590,7 +632,7 @@ Quando voltei, o engenheiro tava sozinho.
 
 Ele guardou a ferramenta.
 
-— O Kurt vai partir com os amigos.
+— O Kurt ainda não decidiu se vai partir com os amigos.
 
 — Eu ouvi.
 
@@ -614,72 +656,26 @@ Sentei ao lado dele.
 
 O sujeito olhou pra entrada da doca. Fiquei ali com ele enquanto aguardava que o Zekko voltasse.
 
-Na volta da partida, a Hex veio nos procurar. Tinha conseguido distribuir os serviços que ainda restavam entre as embarcações que escolheram continuar viajando com ela. Tessel pretendia acompanhá-la, assim como Grall. Kurt vinha atrás dos três com uma bolsa pequena.
+A Hex ainda precisava distribuir os serviços de socorro entre as embarcações que continuavam viajando com ela. Tessel e Grall pretendiam acompanhá-la quando terminassem o trabalho naquela região. Kurt veio buscar o Hardman na doca.
 
-O Kord abraçou o Grall. Os dois passaram um tempinho conversando junto à rampa da Andrômeda. Vivian despediu-se de Tessel, que lhe entregou alguns dos materiais médicos que ainda tinham disponíveis. A ruiva mostrou-lhe a mão aberta e depois tocou o próprio peito.
+— Ainda tem aquele quarto que o Badrock me ofereceu, Lias?
 
-O sujeito sorriu.
-
-— Cuide-se, Vivian.
-
-Hex me abraçou.
-
-— Vê se dessa vez consegue conservar a nave, Badrock.
-
-— Pode deixar, querida.
-
-Ela se afastou e foi falar com o Hardman. O engenheiro agradeceu a ajuda com os transportes e mostrou-lhe as informações que ainda precisavam ser encaminhadas aos postos.
-
-Kurt ficou conversando com Grall perto da rampa. Quando a Hex chamou os dois, o rapaz tirou a bolsa do ombro.
-
-— Vou ficar.
-
-Grall olhou pra ele.
-
-— Resolveu, então?
-
-Kurt assentiu.
-
-— Se precisar de mim, me chama.
-
-Grall abriu um sorriso, mostrando os dentes de ouro, e abraçou-o. Hex veio até Kurt, passou-lhe a mão pelos cabelos e disse alguma coisa baixinho. O rapaz começou a rir e abraçou-a. Tessel apertou-lhe o ombro.
-
-Os três subiram a rampa.
-
-O Kurt ficou olhando pra Andrômeda até que a Hex apareceu na entrada e ergueu a mão. Ele fez o mesmo.
-
-Hardman ainda tava sentado junto à passagem. Quando Kurt voltou, o engenheiro olhou pra bolsa que trazia.
-
-— Esqueceu alguma coisa?
-
-— Não, Lias.
-
-O rapaz deixou a bolsa no chão.
-
-— Ainda tem aquele quarto que o Badrock me ofereceu?
-
-Hardman ficou olhando pra ele.
+O engenheiro levantou a cabeça.
 
 — Tem.
 
-Kurt se abaixou junto à cadeira. O engenheiro passou uma das mãos pelo rosto do rapaz. Vi o sujeito sorrir antes que Kurt se inclinasse e o beijasse.
+— Posso usar enquanto a gente tá por aqui?
+
+— Claro, Kurt.
+
+O rapaz se abaixou junto à cadeira. O engenheiro passou uma das mãos pelo rosto dele. Vi o sujeito sorrir antes que Kurt se inclinasse e o beijasse.
 
 Virei a cabeça pro outro lado. O Kord tava perto da Vivian, com um sorriso do caralho. A ruiva bateu de leve no braço dele quando o careca abriu a boca pra falar alguma coisa.
 
-Peguei o comunicador.
+Quando os dois se afastaram, Kurt perguntou se podia ajudar o engenheiro a voltar à oficina.
 
-— Ô, Hex. A gente já pode liberar a plataforma.
+— Gostaria muito — respondeu Hardman.
 
-Ouvi a mulher começar a rir.
+Deixei os dois passarem à minha frente. Fui até o vidro da doca. A bandeira da Luna continuava junto à estrutura que o pessoal havia conservado do lado de fora da Andrômeda. Tinha aquela estrela explodindo que eu reconhecia de longe.
 
-O Hardman ainda tava com a mão junto ao rosto de Kurt quando os dois se afastaram. O rapaz pegou a bolsa e perguntou se podia ajudá-lo a voltar à oficina.
-
-— Gostaria muito — respondeu o engenheiro.
-
-Deixei os dois passarem à minha frente.
-
-Fui até o vidro da doca e fiquei olhando pra Andrômeda. A nave se ergueu da plataforma, e a bandeira da Luna apareceu junto à estrutura que o pessoal havia conservado do lado de fora. Tinha aquela estrela explodindo que eu reconhecia de longe.
-
-Acompanhei a nave até que desaparecesse além da barreira.
-
-— Boa viagem, princesa.
+Fiquei olhando pra ela durante um tempinho.

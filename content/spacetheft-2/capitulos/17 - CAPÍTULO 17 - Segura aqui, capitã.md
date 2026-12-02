@@ -46,6 +46,8 @@ Luna encaminhou o pedido e chamou o pessoal pelo canal das duas naves.
 
 — Kurt, fica na frente. Hex, confirma a aproximação com o porto. Tessel, vê com o Hardman onde a gente vai lançar as sondas.
 
+O imediato da Luna já tava encaminhando os dados da aproximação à Hex quando ela terminou de falar.
+
 — Kurt, entra pelo lado de Tritex, que eu vou na frente — falei, puxando o mapa.
 
 — A plataforma já mandou o corredor de entrada, Badrock — respondeu Kurt. — Fica atrás de mim.
@@ -168,7 +170,7 @@ Luna olhou pro Hardman.
 
 Luna segurou meu queixo e me deu um beijo.
 
-— Pode ir buscar o Hardman.
+— Aproveita e vai agora, querido. Não quero ter que parar a Náutilus por sua causa.
 
 O pior é que ninguém nem precisou perguntar outra vez o que ia fazer. Kurt já tava conferindo os suportes com Grall e Hex abriu os canais de comunicação das duas naves. Na Prosépina, metade do pessoal teria discutido comigo antes mesmo de ligar o motor. Luna pretendia ficar na Andrômeda. Disse isso enquanto o Hardman verificava os suprimentos.
 
@@ -205,6 +207,10 @@ Kurt continuou olhando pro engenheiro.
 O engenheiro demorou um instante pra responder. Colocou a mão sobre a de Kurt, que ainda tava apoiada no painel.
 
 — Prometo que não vou comprometer nosso retorno.
+
+Kurt abriu a boca, olhou na direção da cabine e tornou a apertar a mão do engenheiro.
+
+— Tá bom, Lias.
 
 Preferi ir verificar meu assento. Tinha uma cadeira perto dos controles que parecia bastante confortável, desde que ninguém exigisse que eu esticasse o braço de metal até os comandos do outro lado. Hardman havia recuperado o movimento, mas o cotovelo ainda fazia um ruído quando eu o dobrava depressa. O desgraçado do androide tinha feito um belo serviço.
 

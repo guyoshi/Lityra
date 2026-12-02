@@ -48,7 +48,7 @@ Kord mostrou-lhe a mensagem que pretendia enviar. Vivian fez sinal de que ficari
 
 — A minha tá lá na nave, Badrock.
 
-O caolho voltou a se deitar. Deixamos nossas coisas nos quartos, com exceção dos documentos, dos comunicadores e do estojo que Hardman carregava. O Cronógrafo permaneceu com Kord. Não precisava daquela merda pra conversar com o imperador.
+O caolho voltou a se deitar. Deixamos nossas coisas nos quartos, com exceção dos documentos, dos comunicadores e do estojo que Hardman carregava. O Cronógrafo permaneceu com Kord. Não precisava daquela merda pra conversar com o imperador. Hardman preferiu levar o Astrolábio, caso nos mostrassem alguma referência técnica que ele pudesse comparar com os registros do aparelho. Pediu que não comentássemos de onde o tínhamos tirado.
 
 O veículo que nos levou ao palácio passou por uma região da cidade onde havia menos lojas e mais jardins. Os caminhos luminosos se cruzavam acima das árvores, e a quantidade de veículos diminuía à medida que nos aproximávamos de uma construção que se erguia sobre as demais. Era um edifício prateado, com uma parte tão estreita junto à base que tive dificuldade pra entender como sustentava toda aquela merda.
 
@@ -76,7 +76,7 @@ O’reilly me lançou um olhar.
 
 — O capitão atual está aqui comigo, senhora.
 
-A mulher solicitou novamente os documentos da transferência de comando. Depois de consultar outro funcionário, chamou-nos pra uma sala onde havia duas mesas e um conjunto de equipamentos de identificação. Hardman abriu o estojo do Astrolábio quando lhe pediram que mostrasse o conteúdo. Registraram o equipamento e guardaram-no num compartimento lacrado, que poderíamos recuperar quando saíssemos.
+A mulher solicitou novamente os documentos da transferência de comando. Depois de consultar outro funcionário, chamou-nos pra uma sala onde havia duas mesas e um conjunto de equipamentos de identificação. Hardman abriu o estojo do Astrolábio quando lhe pediram que mostrasse o conteúdo. Apresentou o registro do terminal, onde constava entre os instrumentos pessoais de navegação. A funcionária informou que equipamentos daquele tipo não podiam subir sem autorização específica. O engenheiro perguntou se poderia mantê-lo desligado, mas ela apontou para os compartimentos de guarda. Hardman pediu que lhe mostrasse como funcionava o fechamento. A mulher abriu um dos compartimentos vazios e demonstrou o mecanismo de travamento. A abertura exigia a identificação de um funcionário e a confirmação do titular do depósito. O engenheiro desligou o Astrolábio, fechou o estojo e conferiu a identificação do lacre e o comprovante de retirada emitido em seu nome. Só então deixou que guardassem o equipamento.
 
 Um dos guardas examinou minha prótese. Quis saber se havia algum armamento instalado nela.
 
@@ -204,7 +204,7 @@ O barbudo aproveitou pra perguntar quais equipamentos eram fornecidos às embarc
 
 Hardman perguntou que tipo de recursos possuíam. O Lorde mostrou uma relação de fabricantes. O engenheiro encontrou dois nomes que já conhecia e pediu informações a respeito de um deles.
 
-A conversa foi ficando interessante. Havia equipamentos que o Hardman queria desde a época em que vivíamos na Prosépina. O Lorde demonstrou interesse quando descobriu que o engenheiro havia trabalhado em Kaséia.
+A conversa foi ficando interessante. Havia equipamentos que o Hardman queria desde a época em que vivíamos na Prosépina. O Lorde demonstrou interesse quando Hardman mencionou que vinha de Kaséia.
 
 — Kaséia! — O Lorde afastou a cadeira. — Lembro-me dos laboratórios. Belíssimos.
 
@@ -216,7 +216,17 @@ O sujeito prateado ficou olhando pro engenheiro. Virou-se pra janela.
 
 — Estive prestes a lhe contar uma lembrança. É curioso... talvez a tenha adquirido. Não recordo em que circunstância a obtive.
 
-Hardman não respondeu. O sujeito prateado voltou a tocar a mesa e fechou os registros dos fabricantes.
+— Até que ponto conseguem transferir as experiências de uma pessoa? — perguntou Hardman.
+
+— Nossos especialistas já conseguiram transferir uma consciência inteira de um organismo para outro. Mas é um procedimento muito mais difícil do que transferir lembranças. Não é um serviço que possamos oferecer a qualquer cliente.
+
+O engenheiro tirou os óculos.
+
+— E conseguiram preservar todas as lembranças do indivíduo?
+
+— Não oferecemos esse tipo de garantia, senhor Hardman.
+
+O sujeito prateado voltou a tocar a mesa e fechou os registros dos fabricantes.
 
 — O senhor gostaria de adquirir alguma experiência, capitão? Temos algumas excelentes lembranças de comando. Um oficial da nossa frota comercializou as suas após deixar o serviço. Eram bastante apreciadas.
 
@@ -282,7 +292,7 @@ O homem parou ao lado da mesa.
 
 O sujeito prateado levantou-se. Estendeu a mão pro O’reilly e agradeceu a visita. Quando chegou ao Hardman, voltou a falar de Kaséia.
 
-— Talvez possamos conversar sobre seus trabalhos numa outra ocasião.
+— Talvez possamos conversar sobre Kaséia numa outra ocasião.
 
 O engenheiro levantou-se.
 
@@ -420,7 +430,7 @@ Flexionei os dedos da mão de metal enquanto esperava que o veículo se afastass
 
 — Imagina se você tivesse que vir toda volta cobrar pela porra desse braço, Hardman.
 
-— Eu o fiz para você, Jasmey. Não para revendê-lo.
+— Nunca lhe cobrei pelos reparos, Jasmey. Não vejo por que começaria agora.
 
 — Eu sei, cara. Tava pensando no sujeito lá dentro.
 
@@ -580,7 +590,7 @@ Hardman se aproximou.
 
 — Podemos conversar com esse seu amigo pessoalmente? — perguntou Hardman.
 
-— Em Noxara, querido. Não vou trazer ele pra cá.
+— Em Noxara. Não vou trazer ele pra cá.
 
 — Então a gente vai até lá, porra.
 

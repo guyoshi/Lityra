@@ -68,7 +68,7 @@ A carcaça não tinha janelas. Tinha ferrugem, uns pedaços de metal pendurados 
 
 A multidão se abriu pra gente pousar. Tinha pirata de todo jeito, embora a maioria parecesse ter perdido uma aposta com um dentista. Uns usavam trapos, outros tavam quase pelados, e todos pareciam se divertir com a nossa chegada. Os motores foram perdendo força até parar.
 
-— Vamos — comandou o homem careca.
+— Vamos — comandou o homem careca. Um dos piratas chamou-o de contramestre antes de lhe entregar a corda.
 
 Um dos piratas desamarrou a corda da barra e começou a me puxar pela outra ponta. Fizeram o mesmo com Alekta.
 

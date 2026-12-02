@@ -82,7 +82,7 @@ Eu conhecia piratas que teriam avançado atrás da nave avariada pra terminar o 
 
 — Puta merda, Hardman. Ainda bem que o filho da puta que a gente enfrentou na Lebargan era o Jelles.
 
-Hardman continuou acompanhando a movimentação das naves. Olhei para o convés da Fera. Tinha gente nas fornalhas que nem devia saber por que aquela porra tava tremendo.
+Hardman continuou acompanhando a movimentação das naves. Olhei para o convés da Fera. Tinha gente nas fornalhas que nem devia saber por que a nave tava tremendo.
 
 Cyrus reorganizou as unidades. Uma delas se afastou levando os feridos da primeira aproximação. As outras passaram a manter distância das torres principais. A almirante solicitou auxílio às embarcações que estavam ao alcance da rota e ordenou que uma equipe se aproximasse do transporte pelo lado protegido por seu próprio casco.
 
@@ -252,7 +252,7 @@ O engenheiro olhou pra trás. O androide desceu da plataforma e veio em nossa di
 
 O sujeito avançou. Atirei duas vezes. Ele ergueu o braço na frente do rosto, e os disparos atingiram a proteção. Hardman correu pra passagem indicada pelo trabalhador.
 
-Fui atrás. O androide entrou no corredor pouco depois de nós. Ouvi o metal dos pés do desgraçado bater no piso.
+Fui atrás. O androide entrou no corredor pouco depois de nós. Ouvi o metal dos pés dele bater no piso.
 
 — COMO É QUE VOCÊ ME ACHOU AQUI?
 
@@ -262,13 +262,13 @@ Hardman abriu uma porta de serviço e entrou. Virei-me no corredor. O androide e
 
 — Entregue a chave.
 
-Tentei acertar o rosto dele. O filho da puta pegou minha mão de metal e forçou o cotovelo. Ouvi um estalo. A articulação travou. Senti a pressão do equipamento na parte superior do braço, e não consegui puxar a prótese de volta.
+Tentei acertar o rosto dele. O androide pegou minha mão de metal e forçou o cotovelo. Ouvi um estalo. A articulação travou. Senti a pressão do equipamento na parte superior do braço, e não consegui puxar a prótese de volta.
 
 — CADÊ A AMANDA?
 
 O androide me empurrou contra a parede e começou a examinar a proteção da articulação.
 
-Acertei um chute no joelho dele. Não fez muita diferença. O desgraçado me levantou pelo braço e eu tive que agarrar a estrutura que passava acima da porta pra não ser jogado no chão.
+Acertei um chute no joelho dele. Não fez muita diferença. O sujeito me levantou pelo braço e eu tive que agarrar a estrutura que passava acima da porta pra não ser jogado no chão.
 
 — Jasmey! — gritou Hardman.
 
@@ -280,7 +280,7 @@ Consegui soltar a mão boa da estrutura. Segurei a proteção que cobria o anteb
 
 O engenheiro olhou pro equipamento. Havia um aviso de manutenção junto aos controles. Ele tentou acionar o mecanismo.
 
-O androide virou a cabeça na direção do painel. Aproveitei o instante pra me jogar de lado, levando o sujeito comigo. Caímos junto à base do suporte. O desgraçado se levantou primeiro.
+O androide virou a cabeça na direção do painel. Aproveitei o instante pra me jogar de lado, levando o sujeito comigo. Caímos junto à base do suporte. Ele se levantou primeiro.
 
 Ouvi o mecanismo da plataforma começar a se mover.
 
@@ -338,7 +338,7 @@ Ele ia perguntar quem havia assumido os controles quando uma voz saiu do outro l
 
 — QUEM TÁ AÍ?
 
-Reconheci a porra daquela voz antes de ver o sujeito.
+Reconheci aquela voz antes de ver o sujeito.
 
 — CARECA!
 

@@ -270,7 +270,7 @@ Ergui a frente e passei por cima de uma fila de veículos em direção às cober
 
 Olhei pro painel. O indicador traseiro tava quase todo vermelho. Baixei o controle. O outro carro surgiu ao nosso lado. O vidro dele desceu. Vi o androide estender o braço pela abertura.
 
-O filho da puta agarrou o revestimento traseiro do nosso veículo. Luna pegou a pistola.
+O sujeito agarrou o revestimento traseiro do nosso veículo. Luna pegou a pistola.
 
 — Solta!
 
@@ -428,13 +428,13 @@ Ela sorriu.
 
 — Eu teria ficado.
 
-Olhei pra Luna. Não sabia se ela tava falando sério. Imaginei a desgraçada lá dentro, reclamando que eu tinha deixado o motor morrer enquanto ela tentava arrancar a porra da nave do chão. Comecei a rir.
+Olhei pra Luna. Não sabia se ela tava falando sério. Imaginei a desgraçada lá dentro, reclamando que eu tinha deixado o motor morrer enquanto ela tentava arrancar a nave do chão. Comecei a rir.
 
 — Que foi? — perguntou ela, já sorrindo.
 
 Balancei a cabeça. Teria que contar outra parte daquela história.
 
-Peguei-a pela cintura e puxei-a pra cima de mim. Beijei-a com vontade, e a desgraçada agarrou minha nuca e me beijou de volta com a mesma força. Quando nos afastamos, ela pegou o chapéu da minha cabeça e colocou na própria.
+Peguei-a pela cintura e puxei-a pra cima de mim. Beijei-a com vontade, e ela agarrou minha nuca e me beijou de volta com a mesma força. Quando nos afastamos, ela pegou o chapéu da minha cabeça e colocou na própria.
 
 — Ficou melhor em mim.
 

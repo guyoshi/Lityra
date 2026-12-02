@@ -228,7 +228,11 @@ Um pirata junto ao painel respondeu que tinha perdido o acesso. Tzough virou-se 
 
 — Utilize o controle auxiliar, idiota!
 
-O sujeito tentou mexer no equipamento. Nada aconteceu.
+O sujeito tentou mexer no equipamento. Nada aconteceu. Outro pirata fez sinal pra que viesse com ele. O homem olhou pro velho e voltou a apertar os controles.
+
+— Se ele matar o Badrock, vai vir buscar a gente — ouvi o sujeito dizer.
+
+O outro desapareceu atrás da torre.
 
 Aproveitei a distração pra recuperar a espada. Tzough voltou a olhar pra mim. Tinha desaparecido boa parte da graça que o desgraçado achava na nossa conversa.
 
@@ -272,7 +276,7 @@ O comunicador voltou a chamar. Hardman informou que o pessoal das máquinas havi
 
 Tzough olhou para o mastro. A vela negra tinha parado de recolher. Alguns dos homens que a operavam estavam descendo pela escada do outro lado. O capitão gritou pra que voltassem aos postos.
 
-Ninguém voltou.
+Os que já tinham alcançado a escada continuaram descendo. Dois sujeitos que ainda estavam perto dos controles correram de volta pras alavancas. Um deles tentou recolher a vela mesmo com o indicador apagado.
 
 Olhei pro velho. Tinha sangue na barba e a lente vermelha oscilava. A mão que segurava o cutelo já não parecia tão firme.
 
@@ -310,7 +314,7 @@ Tzough recuou um passo, depois outro. Levou a mão ao ferimento no peito. Ajoelh
 
 O velho olhou pro chapéu, depois pra mim.
 
-— Deixe-os ir, rapaz. Quero ver como vai mover esta maravilha quando não houver mais vermes nas máquinas.
+— Dê quantas ordens quiser, rapaz. Quero ver seus amigos obedecerem quando lhes mandar não morrer.
 
 Ainda tinha um sorriso no rosto.
 
@@ -355,6 +359,8 @@ O engenheiro respondeu que ainda havia homens operando os controles locais dos c
 Olhei pro pessoal junto à torre. Alguns tinham deixado as armas no chão. Outros continuavam olhando na direção de Obscuro.
 
 — TZOUGH TÁ MORTO! — gritou Genrir.
+
+O homem que tava junto ao painel da torre esticou o pescoço pra enxergar o velho. Abandonou os controles e deu alguns passos na nossa direção, até conseguir ver o corpo perto do mastro. Chamou o companheiro, que continuava junto às alavancas.
 
 O anúncio foi repetido por um dos trabalhadores. O sujeito correu em direção à outra torre, e logo ouvi mais gente gritando a mesma coisa.
 

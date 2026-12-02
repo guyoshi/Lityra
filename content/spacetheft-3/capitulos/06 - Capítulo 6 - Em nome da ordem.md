@@ -8,9 +8,7 @@ O caolho ainda tava olhando pro visor. Hardman havia pedido ao piloto que mantiv
 
 Pedi que O’reilly abrisse uma comunicação na frequência Dale. A Fera permanecia fora da barreira, mas eu sabia que os vigias examinavam as regiões ao redor dela. Se eles já tivessem nos localizado, preferia que ouvissem minha voz antes de começar a atirar.
 
-O barbudo encontrou a frequência entre os registros que Seel havia separado.
-
-O barbudo me ofereceu o comunicador. Aproximei-o da boca.
+O barbudo encontrou a frequência entre os registros que Seel havia separado e me ofereceu o comunicador. Aproximei-o da boca.
 
 — Aqui é Jasmey Badrock. Tô a bordo da Fera Sideral e quero conversar com os Dales. Alguém me ouvindo aí?
 
@@ -76,7 +74,17 @@ Vek sustentou meu olhar durante alguns instantes.
 
 A imagem desapareceu outra vez.
 
-Fomos preparar a Costurada. Hardman passou na oficina pra buscar a pistola, mas deixou o Astrolábio no compartimento trancado. Perguntei se conseguira arranjar mais carga pro Temparalizador. O sujeito abriu uma caixa e mostrou a célula inutilizada depois do que acontecera na Arca.
+Fomos preparar a Costurada. Hardman passou na oficina pra buscar a pistola, mas deixou o Astrolábio no compartimento trancado. Quando vi o sujeito prendendo a arma no cinturão, apontei pro comando da Fera.
+
+— Devia ficar aqui, engenheiro. Eu conheço a porra daquela nave.
+
+— E eu conheço a embarcação que vai levá-lo até lá. Se não conseguirmos voltar com ela, conhecer a Lebargan não nos servirá de muito.
+
+— O Kord pode cuidar disso.
+
+— O Kord e eu cuidaremos disso, Jasmey.
+
+O desgraçado conferiu a arma e guardou a ferramenta que tava sobre a bancada. Fiquei esperando que me desse outra oportunidade de discutir, mas já tinha começado a andar. Perguntei se conseguira arranjar mais carga pro Temparalizador. O sujeito abriu uma caixa e mostrou a célula inutilizada depois do que acontecera na Arca.
 
 — Ainda não tenho outra, Jasmey. E não haveria como atravessar uma barreira fechada com o aparelho. A primeira vez funcionou porque a passagem já estava liberada.
 
@@ -130,6 +138,12 @@ Flint deu um tapa no ombro dele.
 
 Skip tentou ajeitar a bainha outra vez. Flint segurou a fivela e mostrou onde prendê-la pra espada não bater na perna.
 
+— Quando arranjar aquele trabalho que te falei, rapaz, nem vai precisar carregar isso. Vai ganhar a vida na torre.
+
+— E se não tiver lugar pros dois, Flint?
+
+— A gente procura outro. Tem mais de uma nave nesse universo.
+
 O’reilly pediu que os três mantivessem as pistolas nos cinturões. Seel verificou as correias do compartimento de carga. Tínhamos retirado os volumes da Arca durante os reparos e havia espaço pra acomodar os homens. O androide sentou-se junto a Skip, que tentou puxar conversa com ele a respeito dos Dales.
 
 — Nunca entrei numa nave cheia de gente que sabe usar uma espada — confessou Skip, mexendo na bainha. — Se um daqueles caras vier pra cima de mim, você me avisa, né?
@@ -138,7 +152,9 @@ O’reilly pediu que os três mantivessem as pistolas nos cinturões. Seel verif
 
 Crux deu um tapinha no joelho do rapaz.
 
-— Fica do meu lado, cara. Deixa essa porra quieta um pouquinho. Pedi que fechassem a escotilha e saímos.
+— Fica do meu lado, cara. Deixa essa porra quieta um pouquinho.
+
+Pedi que fechassem a escotilha e saímos.
 
 O espaço adiante da Costurada foi escurecendo à medida que nos aproximávamos. Hardman acompanhava o radar. Quando os instrumentos começaram a apresentar leituras inconsistentes, o engenheiro se aproximou do visor.
 
@@ -404,7 +420,7 @@ Hardman parou ao meu lado. O’reilly tirou a própria pistola do cinturão e a 
 
 Dock olhou pro guarda. Vek confirmou que o androide podia entrar. Entreguei minha pistola e a espada, e o guarda liberou a passagem. Não tirei a jaqueta. Seel entrou conosco.
 
-A primeira pessoa que vi lá dentro foi o Major. O desgraçado ocupava um espaço do caralho perto da mesa. Tinha placas de metal grossas sobre os ombros e os antebraços, com algumas partes da estrutura interna aparentes junto ao pescoço. O Magistrate permaneceu ao lado da capitã, tão ereto que a lança que segurava quase parecia uma extensão do corpo. Tinha feito missões com os dois quando o Jelles ainda recebia ordens daquela cadeira. O Major podia até ter trocado umas placas desde aquela época, mas continuava com a mesma cara de quem tava esperando alguém fazer merda.
+A primeira coisa que vi lá dentro foi aquela luz vermelha no centro do peito do Major. Nem precisava olhar pra cara do desgraçado. Tinha placas de metal grossas sobre os ombros e os antebraços, com algumas partes da estrutura interna aparentes junto ao pescoço. O Magistrate permaneceu ao lado da capitã, tão ereto que a lança serrilhada quase parecia uma extensão do corpo. Tinha feito missões com os dois quando o Jelles ainda recebia ordens daquela cadeira. O Major podia até ter trocado umas placas desde aquela época, mas continuava sem dizer uma porra de palavra.
 
 Nastácia tava sentada.
 
@@ -422,11 +438,7 @@ Ela indicou a cadeira mais próxima.
 
 — Tzough sempre teve dificuldade para distinguir os homens que lhe eram úteis daqueles que poderiam tomar o seu lugar.
 
-O Major soltou uma risada.
-
-— Podíamos ter evitado esse problema, capitã.
-
-Nastácia olhou pra ele. O sujeito ficou quieto.
+O Major abriu uma das placas do antebraço. Vi a boca da arma antes que a Nastácia fizesse um gesto. O sujeito recolheu o canhão.
 
 — Onde tá a Amanda? — perguntei.
 
@@ -468,7 +480,7 @@ Ela tocou o painel junto à cadeira. A projeção mostrou a Fera do lado de fora
 
 O Magistrate deslocou a ponta da lança até o chão.
 
-— Capitã, Badrock ainda deve responder pelos acontecimentos de Belzetar.
+— Badrock. Julgamento — disse o Magistrate, naquela voz grossa que parecia sair de uma máquina.
 
 — Sim.
 
@@ -482,9 +494,7 @@ Apertei a mão contra a jaqueta. O’reilly olhou pra mim. Tínhamos conversado 
 
 — Sei que você tá bastante interessada nela.
 
-O Major abriu um sorriso.
-
-— Posso procurar, capitã.
+O Major inclinou a cabeça e apontou para a saída.
 
 O’reilly se colocou um pouco mais à minha frente.
 
@@ -500,7 +510,7 @@ Hardman falou baixo.
 
 Dock avançou pela passagem atrás de nós. Vek continuava perto da porta. Um dos homens que acompanhavam Dock ergueu uma arma de contenção na direção de Seel. O outro pegou uma imobilizadora e apontou-a pro O’reilly.
 
-— Seel — chamou o Major. — Vem cá.
+O Major fez sinal para que Seel se aproximasse.
 
 O androide não se moveu.
 
@@ -512,7 +522,7 @@ O Major inclinou a cabeça. Vi o movimento do braço dele antes que entendesse o
 
 Flint tentou alcançar o guarda mais próximo. O’reilly puxou Kord na direção da porta. Eu agarrei a cadeira com a mão de metal e joguei-a contra Dock, que conseguiu desviar. Vek afastou-se da trajetória quando Seel empurrou o Major contra uma das estruturas do salão.
 
-Crux tomou a arma que um dos guardas havia deixado cair. Disparou na direção do Magistrate. A armadura do desgraçado recebeu o disparo, e ele avançou antes que Crux pudesse atirar novamente. A lança atingiu o homem no peito. Tentei alcançá-lo, mas o Magistrate retirou a arma e se colocou entre nós.
+Crux tomou a arma que um dos guardas havia deixado cair. Disparou na direção do Magistrate. A armadura do desgraçado recebeu o disparo, e ele avançou antes que Crux pudesse atirar novamente. Os dentes da lâmina na ponta da lança começaram a girar. A arma atingiu o homem no peito. Tentei alcançá-lo, mas o Magistrate retirou a lança e abriu outra lâmina no antebraço, colocando-se entre nós.
 
 — CRUX!
 
@@ -520,7 +530,7 @@ Flint agarrou meu braço.
 
 — CAPITÃO!
 
-O Major tinha se livrado do Seel. Acertou Flint de lado com o braço protegido. O homem bateu com a cabeça contra a parede e caiu. Seel tentou puxá-lo, mas o Major voltou a avançar. Flint não reagiu. Seel conseguiu tocar-lhe o pescoço antes de precisar voltar a segurar o braço do Major com as duas mãos.
+O Major tinha se livrado do Seel. Uma arma saiu da proteção do ombro e disparou contra a parede perto de Flint. O impacto fez o homem perder o equilíbrio; o Major acertou-o de lado com o braço protegido. Flint bateu com a cabeça contra a parede e caiu. Seel tentou puxá-lo, mas o Major voltou a avançar. Flint não reagiu. Seel conseguiu tocar-lhe o pescoço antes de precisar voltar a segurar o braço armado do Major com as duas mãos.
 
 Skip conseguiu abrir espaço perto da porta. Kord puxou o rapaz pra passagem. Hardman me chamou. O Magistrate tinha se deslocado em minha direção, e precisei recuar pra não ser atingido pela lança.
 
@@ -620,7 +630,7 @@ Tentei me soltar.
 
 — Amanda!
 
-A mulher permaneceu junto à passagem. Vek apareceu perto dela, com outros guardas, e Amanda voltou a erguer a espada. Ouvi o Major berrar alguma coisa mais acima.
+A mulher permaneceu junto à passagem. Vek apareceu perto dela, com outros guardas, e Amanda voltou a erguer a espada. Vi a luz vermelha do Major mais acima, entre os Dales.
 
 Kord abriu a escotilha da Costurada. Hardman ajudou Skip a subir e voltou pra me pegar. O’reilly guardou minha pistola no próprio cinturão e colocou-me no assento junto à parede. Seel entrou por último e fechou a passagem.
 

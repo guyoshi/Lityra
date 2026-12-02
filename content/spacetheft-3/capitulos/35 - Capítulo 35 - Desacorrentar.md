@@ -22,7 +22,7 @@ O sujeito voltou a trabalhar. Tentei ir até ele, mas a mulher se colocou na min
 
 — Pensei que estivesse interessado em recuperar seus amigos.
 
-— E tô. Não vou deixar a senhora ligar aquela merda enquanto tem gente tentando sair da nave.
+— E tô. Não vou deixar você ligar aquela merda enquanto tem gente tentando sair da nave.
 
 A capitã olhou pro meu braço. Tava com a mão de metal aberta, e a outra ainda tinha um pouco do sangue do Vek entre os dedos.
 
@@ -124,7 +124,7 @@ Ela ajeitou a roupa.
 
 — Não são suas, Jasmey.
 
-— Uma delas tava comigo até a senhora mandar aquela porrada de nave atrás da gente.
+— Uma delas tava comigo até você mandar aquela porrada de nave atrás da gente.
 
 A mulher apontou a lâmina pro meu pescoço.
 
@@ -134,7 +134,7 @@ Puta merda.
 
 Tinha passado tanto tempo carregando aquela chave escondida dentro do braço e, depois, na jaqueta. Tinha imaginado entrar na Lebargan e colocar a peça em algum lugar que o Sr. Peron me ajudasse a encontrar. Quando consegui descobrir o que precisava fazer, já tinha perdido quase tudo que trouxera comigo.
 
-— O Sr. Peron conhecia a senhora fazia um tempão, né?
+— O Sr. Peron te conhecia fazia um tempão, né?
 
 Nastácia manteve a espada erguida.
 
@@ -166,7 +166,9 @@ A Samara parou.
 
 — Eu sei.
 
-A mulher olhou pro Dale que trabalhava junto ao posto. Aproximei-me da capitã antes que pudesse ir até Silver.
+Nastácia apontou pra Silver e mandou que um dos homens que acompanhavam Samara fosse buscar a menina. O Dale deu um passo na nossa direção. Olhou pros outros, que continuavam junto à Samara. Nenhum deles saiu do lugar. O sujeito parou.
+
+A capitã chamou outro homem. Ele olhou pra passagem por onde vinham mais Dales e baixou a arma. Nastácia voltou-se pro Dale que trabalhava junto ao posto. Aproximei-me da capitã antes que pudesse ir até Silver.
 
 — Não vai levar a menina, capitã.
 
@@ -200,7 +202,7 @@ Nastácia conseguiu afastar a lâmina, mas a ponta atingiu a parte de cima do br
 
 — Você aprendeu a lutar nesta nave.
 
-— Aprendi, capitã. Só não foi tudo com a senhora.
+— Aprendi, capitã. Só não foi tudo com você.
 
 Ela avançou. A espada bateu na minha duas vezes antes que conseguisse me afastar da proteção. Tentei devolver o golpe, e a mulher desviou com tanta facilidade que quase me fez cair pra frente.
 
@@ -280,15 +282,19 @@ A capitã ergueu os olhos.
 
 — Queria que tivesse um lugar onde viver.
 
-— Eu lembro daquele quarto. Da nave azul. A senhora mostrou tudo aquilo pra mim. E depois... — Amanda passou os dedos pela lateral da cabeça. — Foi a senhora que fez aquilo comigo?
+— Eu lembro daquele quarto. Da nave azul. Você me mostrou tudo aquilo. E depois... — Amanda passou os dedos pela lateral da cabeça. — Foi você que fez aquilo comigo?
 
 Nastácia baixou os olhos.
 
 — Foi.
 
-— Eu tinha o Eric! A senhora matou o Eric!
+— Eu tinha o Eric! Você matou o Eric!
 
-A garota começou a soluçar. Nastácia abriu a boca, mas não respondeu.
+A garota começou a soluçar.
+
+— Eu vi você fazer aquilo. Por que passei esse tempo todo querendo matar o Jasmey? Como é que eu voltei pra cá, porra?
+
+Nastácia abriu a boca, mas não respondeu.
 
 Fiquei com a espada na mão, olhando pras duas.
 
@@ -354,7 +360,11 @@ Nastácia abriu os olhos. Tinha a mão fechada junto ao peito.
 
 — Eu me lembro.
 
-Silver manteve os dedos sobre o rosto dela.
+Silver olhou pra mulher.
+
+— Sua mãe te fez sofrer muito. Sinto muito por isso.
+
+Nastácia apertou os lábios. A menina manteve os dedos sobre o rosto dela.
 
 Uma pedra rachada apareceu entre os dedos de uma mão pequena. A rachadura ficava branca quando aproximavam a pedra da luz. A imagem mudou tão depressa que mal consegui acompanhar.
 
@@ -408,7 +418,7 @@ Uma mão se ergueu diante dele. A pele parecia jovem. Os dedos tocaram o rosto q
 
 Era a Nastácia outra vez.
 
-— Senhora Belin?
+— A transferência da consciência foi concluída, senhora Belin. Consegue me ouvir?
 
 O reflexo abriu a boca.
 
@@ -444,7 +454,7 @@ A mulher olhou pro rosto de Amanda.
 
 Tinha ouvido o nome daquela desgraçada durante boa parte da minha vida. A mulher que tinha comandado a Lebargan antes da Nastácia. A capitã que, segundo o Sr. Peron, não permitia que ninguém fizesse uma escolha.
 
-A mulher que eu conhecia como Nastácia tinha passado uma porrada de tempo acreditando que havia matado a própria mãe.
+A mulher que eu conhecia como Nastácia tinha passado uma porrada de tempo acreditando que havia matado a própria mãe. Tinha acontecido o contrário.
 
 Amanda segurou-lhe o rosto.
 
@@ -488,7 +498,11 @@ A voz do sujeito veio do outro lado.
 
 — Não permitam que os sistemas sejam reativados. A peça que identificamos nas leituras corresponde à estrutura antiga. Preciso examiná-la antes de qualquer outra operação.
 
-— Pode deixar, engenheiro.
+— Pode deixar, engenheiro. A Dalia tá conferindo com os caras se a enfermaria e as docas continuam recebendo energia.
+
+Ouvi a voz da mulher ao fundo.
+
+— A enfermaria tá funcionando. Só não deixa esses desgraçados religarem o armamento, Zekko.
 
 Samara tinha voltado pro posto. Vi quando recebeu outra comunicação e chamou os homens que permaneciam perto da escada. A mulher veio na nossa direção.
 
@@ -556,29 +570,39 @@ Apontei pra roupa da Nastácia.
 
 — Preciso pegar uma coisa.
 
-Amanda olhou pro lugar que indiquei. Soltou devagar a mão da capitã e afastou o tecido junto ao peito dela.
+Amanda olhou pro lugar que indiquei. Pousou a mão da capitã sobre o piso e afastou o tecido junto ao peito dela.
 
-Tirei as duas chaves.
+Tirei as duas chaves. A manga do uniforme havia recuado um pouco. Vi o bracelete estreito no pulso da mulher. Na parte interna tinha uma pequena abertura que nunca havia reparado quando o Jelles usava o dele.
 
-Coloquei-as lado a lado na palma da mão de metal. Tinham a mesma forma, as mesmas marcas e até a porra da ferrugem no mesmo lugar.
+Aproximei uma das chaves. O recorte na peça correspondia ao da abertura.
 
-O Hardman aproximou-se com a cadeira. Mostrei-lhe as peças.
+— Engenheiro, olha essa porra aqui.
+
+Hardman aproximou-se com a cadeira. Mostrei-lhe o encaixe sem introduzir a chave.
+
+— Samara, consegue tirar o bracelete dela?
+
+A mulher veio até nós e examinou o aparelho. Pediu ao Hardman que conservasse o registro de autoridade enquanto ela liberava a trava pelo posto. Quando a peça se abriu, recolhi-a e entreguei o bracelete ao engenheiro. Ele guardou-o na bolsa.
+
+Coloquei as chaves lado a lado na palma da mão de metal. Tinham a mesma forma, as mesmas marcas e até a porra da ferrugem no mesmo lugar.
+
+Mostrei as duas peças ao engenheiro.
 
 — Lembra da primeira vez que mostrei essa porra pra você, Hardman?
 
 Ele examinou as chaves. Passou o dedo pelas letras que já havia lido a bordo da Prosépina e levantou os olhos.
 
-— Lembro, Jasmey. Agora poderemos verificar o procedimento no núcleo de comando.
+— Lembro, Jasmey. Podemos verificar o que a chave libera nesse bracelete quando chegarmos ao núcleo de comando.
 
 Olhei pro posto do conselho.
 
 — Vamos lá, então.
 
-— Gostaria que alguém examinasse suas lesões antes.
+— Gostaria que alguém examinasse suas lesões antes. A Samara pode manter o acesso ao núcleo sob vigilância até que cheguemos lá.
 
 — Depois, engenheiro.
 
-Ele olhou pra faixa na minha mão e fez uma cara que conhecia desde a Prosépina.
+Ele olhou pra faixa na minha mão e fez uma cara que conhecia desde a Prosépina. Samara chamou os responsáveis pelo posto e pediu que bloqueassem as autorizações de punição até que pudéssemos examiná-las no núcleo.
 
 A voz do O’reilly chegou de longe.
 
@@ -598,17 +622,25 @@ Buni sorriu.
 
 Ele olhou pra Nastácia e depois pras chaves que eu segurava.
 
-Dock tirou o tricórnio. Fiquei esperando que o sujeito dissesse alguma coisa. O rapaz olhou pros Dales que tinham descido com ele, ajoelhou-se e colocou a espada sobre o piso.
+Dock tirou o tricórnio. O rapaz olhou pros Dales que tinham descido com ele, veio até mim e estendeu o chapéu. Peguei-o com a mão esquerda. Antes que pudesse perguntar alguma coisa, o sujeito se ajoelhou e colocou a espada sobre o piso.
 
-— Jasmey.
+— Capitão.
 
-Olhei pro garoto.
+Um dos Dales que tava junto ao posto começou a se ajoelhar também. Olhei pro tricórnio branco. Joguei-o no chão, junto à espada do Dock, e estendi a mão pro rapaz.
 
-Um dos Dales que tava junto ao posto fez a mesma coisa. Outros vieram descendo as escadas. Alguns permaneceram de pé, conversando com os trabalhadores que tentavam passar.
+— Levanta daí, cara.
 
-— JASMEY! — gritou alguém.
+Dock olhou pro chapéu. Agarrou minha mão e se levantou. O outro Dale ficou de pé junto ao posto. Mais homens vieram descendo as escadas. Alguns permaneceram perto dos trabalhadores que tentavam passar.
 
-O Kord olhou pros Dales ajoelhados e abriu um sorriso. O careca se abaixou junto ao banco do Hardman, apoiando a perna machucada. O engenheiro tirou os óculos e inclinou a cabeça na minha direção. Vivian se ajoelhou perto dele. Buni tentou se abaixar, mas o trabalhador que o ajudava precisou sustentá-lo.
+O Dock olhou pros companheiros.
+
+— JASMEY!
+
+Um dos homens junto à escada repetiu meu nome.
+
+O Kord olhou pro tricórnio no chão e abriu um sorriso. O careca se abaixou junto ao banco do Hardman, apoiando a perna machucada. O engenheiro tirou os óculos. Vivian segurou o ombro dele.
+
+Um dos Dales junto à escada perguntou à Samara quem ia ocupar o conselho. Outro queria saber se o Badrock tinha mesmo autorização pra comandar a nave. A mulher pediu que deixassem a passagem livre pros feridos.
 
 O’reilly desceu de Obscuro e ergueu a mão.
 
@@ -624,6 +656,10 @@ Amanda se levantou. Tinha os olhos inchados e uma das mãos apertada em torno da
 
 A garota virou-se e entrou pela passagem que levava aos alojamentos. Tinha uma puta vontade de ir atrás dela. Mas a Amanda tinha acabado de perder o Vek e a mulher que a criara. Deixei que fosse.
 
-Obscuro ergueu a cabeça e soltou um grito que percorreu o convés. Os Dales voltaram a gritar meu nome.
+Obscuro ergueu a cabeça e soltou um grito que percorreu o convés. Os Dales voltaram a gritar meu nome. Dock apanhou o tricórnio do chão e colocou-o na própria cabeça.
+
+— CAPITÃO BADROCK! — gritou um dos sujeitos junto ao posto.
+
+Outros repetiram. Olhei pro Hardman. O engenheiro sorriu e começou a bater palmas. O Kord veio atrás de mim e colocou a mão sobre meu ombro.
 
 Apertei as duas chaves na palma da mão.

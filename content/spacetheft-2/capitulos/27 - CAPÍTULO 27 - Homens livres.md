@@ -58,7 +58,7 @@ A voz do engenheiro saiu do comunicador.
 
 — Armamento da proa inativo. Muito obrigado, Genrir.
 
-O desgraçado ficou todo feliz.
+O sujeito ficou todo feliz.
 
 Quando voltamos ao posto do convés, O’reilly já discutia com Cyrus a maneira como as equipes chegariam às docas. A almirante aceitou enviar os médicos primeiro, acompanhados por oficiais. Exigiu que mantivéssemos as armas longe da área de transferência.
 
@@ -164,7 +164,7 @@ O’reilly pediu ao oficial que registrasse o depoimento de Kord e de Vivian ant
 
 Nosterato voltou a olhar pra mim. Não disse mais nada. Os oficiais o levaram.
 
-Tinha passado tanta porra de tempo querendo ver aquele desgraçado preso numa corrente que, quando aconteceu, senti vontade de chamar Kord pra assistir. Mas o careca tava cuidando da Vivian. Era bem melhor que ficasse onde estava.
+Tinha passado tanto tempo querendo ver o Nosterato preso numa corrente que, quando aconteceu, senti vontade de chamar Kord pra assistir. Mas o careca tava cuidando da Vivian. Era bem melhor que ficasse onde estava.
 
 Demoramos algumas horas pra reunir os trabalhadores nas regiões em que a estrutura ainda oferecia segurança. Hardman passou a maior parte do tempo correndo entre as máquinas e as docas. O’reilly encontrou os responsáveis pelo registro de mercadorias e acompanhou a transferência dos arquivos para a Sombra. Havia listas de pagamentos, nomes de intermediários e registros de embarcações que levavam trabalhadores à Fera. Algumas daquelas naves ainda estavam acopladas aos conveses.
 
@@ -288,6 +288,10 @@ O androide olhou novamente para os trabalhadores. Um deles tinha acabado de solt
 
 — Nesse caso, permanecerei.
 
+— E a chave?
+
+— Não pretendo recuperá-la.
+
 Levantei-me. Pedi que fosse comigo procurar Hardman. O sujeito ergueu a cabeça.
 
 — Por quê?
@@ -304,11 +308,13 @@ Deixei os dois discutindo. Encontrei O’reilly perto das docas, esperando a res
 
 O barbudo baixou o painel que carregava.
 
-— Eu devia ter falado com você assim que descobri o que tinha acontecido, irmão.
+— Fiquei muito zangado com você, irmão. Naquela hora só queria tirar o Buni daquela confusão.
 
-— Não foi você que apagou a mensagem, O’reilly. Eu fiz aquela merda. Já pedi desculpa pro Buni. Devia ter te pedido também.
+— Eu fiz uma merda, O’reilly. Já pedi desculpa pro Buni. Devia ter te pedido também.
 
-O barbudo assentiu. Ainda tinha coisa pra conversar, mas um dos oficiais veio avisar que Cyrus tava a caminho. O’reilly apertou meu ombro bom e voltou a pegar o painel.
+— Da próxima vez, fala comigo. A gente podia ter arranjado um jeito de procurar a Madame sem abandonar a Amanda.
+
+Assenti. Ainda tinha coisa pra conversar, mas um dos oficiais veio avisar que Cyrus tava a caminho. O’reilly apertou meu ombro bom e voltou a pegar o painel.
 
 O barbudo conseguiu que Cyrus viesse pessoalmente a uma das salas próximas às docas. A almirante chegou com dois oficiais, um dos quais carregava os registros que Hardman havia fornecido. O barbudo puxou uma cadeira pra ela. Eu me sentei do outro lado.
 
@@ -344,7 +350,7 @@ Cyrus me olhou.
 
 O’reilly virou a cabeça na minha direção. Não falei mais nada.
 
-Cyrus abriu o relatório outra vez. Um dos oficiais lembrou que ainda precisavam transferir os detidos e que uma das unidades da Sombra não tinha condições de receber mais gente. O outro mostrou-lhe a relação provisória dos feridos. A mulher perguntou quanto tempo Hardman precisava pra estabilizar os sistemas essenciais. Pelo jeito, também não tinha gente suficiente pra ocupar uma porra de nave daquele tamanho.
+Cyrus abriu o relatório outra vez. Um dos oficiais lembrou que ainda precisavam transferir os detidos e que uma das unidades da Sombra não tinha condições de receber mais gente. O outro mostrou-lhe a relação provisória dos feridos. A mulher perguntou quanto tempo Hardman precisava pra estabilizar os sistemas essenciais. Pelo jeito, também não tinha gente suficiente pra ocupar uma nave daquele tamanho.
 
 — Permitirei que permaneçam aqui enquanto concluímos a retirada das pessoas e das embarcações apreendidas. Receberemos os registros de tráfico e os depoimentos disponíveis. Depois disso, terão passagem temporária até deixarem este corredor. Não tentarão abordar nenhuma de nossas unidades, não interferirão no transporte dos detidos e manterão o armamento inativo durante a retirada. A autorização não cobre outras rotas nem anula os processos em andamento.
 
@@ -354,7 +360,7 @@ O’reilly assentiu.
 
 — O gerbe permanece apreendido. E o senhor continua procurado, Badrock.
 
-Tinha esperança de conversar sobre aquela porra de gerbe. Decidi que não era uma boa ocasião.
+Tinha esperança de conversar sobre o gerbe. Decidi que não era uma boa ocasião.
 
 — Muito obrigado, almirante — disse O’reilly.
 
@@ -368,7 +374,7 @@ Acompanhei a mulher até a porta. Tive vontade de lhe pedir uma garrafa de Nix p
 
 — Recebeu alta. Foi encaminhado a um posto de passageiros depois de prestar depoimento.
 
-O barbudo sorriu. Pedi que o oficial deixasse um contato pra gente enviar uma mensagem ao sujeito. Depois deixei a desgraçada ir embora.
+O barbudo sorriu. Pedi que o oficial deixasse um contato pra gente enviar uma mensagem ao sujeito. Depois deixei a mulher ir embora.
 
 Encontrei Alekta na doca, ajudando um dos trabalhadores a recolher as últimas correias de uma subnave. A mulher me viu e apoiou as mãos na cintura.
 
@@ -472,7 +478,7 @@ Buni correu pra abraçá-la. Kord precisou segurar o grandalhão antes que apert
 
 Vivian começou a rir. Fez sinal de que tava bem. O careca olhou pra mim.
 
-— Disseram que ela não pode carregar nada nem tentar usar aquela merda de poder enquanto não recuperar as forças.
+— Disseram que ela não pode carregar nada nem tentar usar o poder enquanto não recuperar as forças.
 
 — E você, Vivian? Vai descansar dessa vez?
 
@@ -482,7 +488,7 @@ A ruiva fez um sinal que reconheci perfeitamente. Mandou que cuidasse do meu bra
 
 Kord riu e se abaixou pra falar com ela. Fez dois sinais, e a ruiva apontou pro corredor dos alojamentos. O careca beijou a testa dela.
 
-— Tá bom, querida. Depois eu arranjo um quarto pra nós dois. Se tiver uma cama inteira naquela porra de nave, já tá ótimo.
+— Tá bom, querida. Depois eu arranjo um quarto pra nós dois. Se tiver uma cama inteira naquela nave, já tá ótimo.
 
 O’reilly pediu que nos reuníssemos com os trabalhadores que pretendiam ficar. Encontramos uma sala próxima às máquinas onde havia bancos suficientes. Genrir chegou com o tricórnio de Tzough numa mão e uma garrafa na outra. Pedi que colocasse as duas coisas sobre a mesa.
 
@@ -518,7 +524,11 @@ Olhei pro careca. Lembrei da cara dele quando saíra da Prosépina em Doldon.
 
 — Mesmo assim, Kord. E se alguém precisar procurar a família, a gente vê como ajuda.
 
-O careca olhou para Buni. Depois recostou-se no banco. Vivian tocou no ombro dele. Buni perguntou se podíamos arranjar uma parte da nave pra cultivar comida. Hardman disse que procuraria um compartimento adequado depois dos reparos mais urgentes.
+O careca olhou para Buni. Depois apontou para o painel do O’reilly.
+
+— Escreve essa parte aí também, barbudo.
+
+O’reilly mostrou que já havia anotado o acordo. Kord recostou-se no banco. Vivian tocou no ombro dele. Buni perguntou se podíamos arranjar uma parte da nave pra cultivar comida. Hardman disse que procuraria um compartimento adequado depois dos reparos mais urgentes.
 
 O’reilly continuou escrevendo. Não tinha acontecido muita coisa que me deixasse particularmente orgulhoso naquela reunião. Tava endividado, com uma nave quebrada e um monte de gente querendo saber o que eu faria pra não deixar que a vida deles virasse a mesma merda de antes.
 
@@ -560,9 +570,37 @@ O’reilly anotou a proposta junto dos outros artigos de bordo. Genrir ergueu a 
 
 Genrir me entregou o tricórnio.
 
+— Pode ficar com essa merda, Badrock. Mas vou querer uma torre pra trabalhar. E se o pessoal fizer outra votação, vou me candidatar de novo.
+
+— Pois fica como mestre artilheiro, caolho. O pessoal das torres pode escolher quem vai trabalhar com você.
+
+Genrir sorriu. O’reilly anotou o nome dele depois que os operadores presentes concordaram.
+
+— E quem vai cuidar do dinheiro dessa porra? — perguntei.
+
+O Kord apontou pro barbudo. Vários trabalhadores concordaram.
+
+— Pelo amor do Divino Sacerdote, irmão.
+
+— Parabéns, quartel-mestre!
+
+— Então vamos começar pelo dinheiro que você ainda não me devolveu.
+
+O careca começou a rir. O Hardman aceitou ficar como engenheiro-chefe, desde que pudesse contar com o pessoal das máquinas. Zekko coçou a testa quando um dos trabalhadores sugeriu que fosse o arquimestre.
+
+— Pode ser. Mas não quero ninguém acorrentado nas bancadas.
+
+O’reilly registrou a escolha. Um homem chamado Miro, que trabalhava nas cozinhas da Fera, pediu que lhe arranjassem mais dois ajudantes pro refeitório. Tinha ficado ali pra preparar comida pros feridos e queria continuar.
+
+— Se quiser, o careca sabe fazer comida — falei.
+
+— NÃO! — gritou Buni.
+
+Começamos a rir. Miro não entendeu porra nenhuma. Pedi que o Kord ajudasse nas comunicações quando não estivesse nas máquinas. O careca preferiu experimentar o serviço antes de aceitar outro título. Vivian apontou pra relação da enfermaria e fez sinal de que queria ajudar o pessoal de lá.
+
 Tirei meu chapéu branco. O Buni pegou-o antes que caísse da mesa e começou a limpar a sujeira da borda com a própria roupa.
 
-Coloquei o chapéu de Tzough na cabeça. Tava um pouquinho largo e escorregou quando me inclinei pra frente. Buni estendeu a mão pra segurá-lo, mas consegui ajeitar a porra do chapéu antes que caísse.
+Coloquei o chapéu de Tzough na cabeça. Tava um pouquinho largo e escorregou quando me inclinei pra frente. Buni estendeu a mão pra segurá-lo, mas consegui ajeitar o chapéu antes que caísse.
 
 — E aí, O’reilly?
 
@@ -572,7 +610,7 @@ O barbudo sorriu.
 
 — Eu sei.
 
-Kord soltou uma gargalhada e bateu a mão na mesa. Os trabalhadores começaram a fazer barulho. Ouvi alguém gritar meu nome. Buni foi o primeiro dos desgraçados a gritar junto. Vivian bateu palmas, e o careca ergueu os braços, berrando tão alto que o Hardman pediu que parasse de assustar a ruiva.
+Kord soltou uma gargalhada e bateu a mão na mesa. Os trabalhadores começaram a fazer barulho. Ouvi alguém gritar meu nome. Buni foi o primeiro a gritar junto. Vivian bateu palmas, e o careca ergueu os braços, berrando tão alto que o Hardman pediu que parasse de assustar a ruiva.
 
 Genrir me entregou a garrafa.
 
@@ -586,10 +624,10 @@ Buni trouxe meu chapéu branco e o deixou num compartimento junto ao assento. Ko
 
 Hardman conectou o Astrolábio ao painel. Disse que podia examinar os registros da Lebargan que conhecíamos e compará-los ao que encontrasse no acervo do projetista. Não havia uma localização disponível. Seel precisaria verificar os próprios registros, e ainda teríamos de reparar a Fera antes de enfrentar uma embarcação daquele tamanho.
 
-Olhei pras estrelas. Tinha passado boa parte da vida olhando pra elas de dentro da Lebargan. Não conseguia imaginar o que teria acontecido comigo se o Sr. Peron não tivesse me dado aquela porra de orbe.
+Olhei pras estrelas. Tinha passado boa parte da vida olhando pra elas de dentro da Lebargan. Não conseguia imaginar o que teria acontecido comigo se o Sr. Peron não tivesse me dado aquele orbe.
 
 — Pra onde vamos, irmão? — perguntou O’reilly.
 
-Olhei pros meus companheiros. Hardman ainda procurava um lugar onde pudéssemos fazer os reparos. A gente mal tinha dinheiro pra abastecer aquela porra de nave, mas finalmente tinha uma chance de voltar pra buscar Amanda.
+Olhei pros meus companheiros. Hardman ainda procurava um lugar onde pudéssemos fazer os reparos. A gente mal tinha dinheiro pra abastecer a nave, mas finalmente tinha uma chance de voltar pra buscar Amanda.
 
 — Vamos conquistar a Lebargan.

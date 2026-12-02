@@ -2,7 +2,7 @@ O Hardman precisava que eu segurasse uma das extremidades do suporte enquanto Ze
 
 — Mais pra cima, Jasmey.
 
-Levantei o suporte. Zekko conseguiu encaixar a última peça e pediu que soltasse.
+Levantei o suporte. Dalia segurou a cadeira enquanto Zekko encaixava a última peça. O sujeito pediu que soltasse.
 
 Zekko passou a mão pela borda do suporte para conferir se havia ficado firme.
 
@@ -78,7 +78,7 @@ O Hardman ergueu a cabeça.
 
 Quando Rigel chamou o pessoal pra cabine, ajudei o engenheiro a chegar até lá. Ele se apoiou em mim enquanto olhava pelo vidro.
 
-Eu já tinha visto a imagem da lua quando chegamos a Noxara. Ainda assim, demorei a entender o que tava vendo. Luméria era um dos lugares mais bonitos daquele sistema. Lembrei de chegar a Neonópolis e tentar acompanhar as faixas de luz entre os prédios enquanto a chuva escorria pelo visor.
+Eu tinha visto o que a Lebargan fez com Luméria pela transmissão que o Kurt recebeu durante a viagem. Ainda assim, demorei a entender o que tava vendo pelo vidro. Luméria era um dos lugares mais bonitos daquele sistema. Lembrei de chegar a Neonópolis e tentar acompanhar as faixas de luz entre os prédios enquanto a chuva escorria pelo visor.
 
 A porra da lua tava verde.
 
@@ -112,7 +112,7 @@ Apontei pra uma das docas.
 
 Hardman colocou a imagem ao lado de uma que havia obtido quando estivemos lá com a Fera.
 
-Hardman apontou para a junção das plataformas.
+O engenheiro apontou para a junção das plataformas.
 
 — Você conseguiu observar se haviam modificado esta parte?
 
@@ -170,7 +170,7 @@ Quando voltamos ao compartimento da frente, o piloto tinha recebido uma resposta
 
 Kord abriu o Cronógrafo. O sujeito comparou a mensagem que o piloto recebera com as identificações guardadas no aparelho e chamou Rigel.
 
-Kord colocou as duas identificações lado a lado.
+O careca colocou as duas identificações lado a lado.
 
 — Olha, Rigel. A gente encontrou essa aqui quando tava procurando a Lebargan da outra vez. O posto recebeu o sinal faz pouco tempo.
 
@@ -262,7 +262,17 @@ Fiquei olhando pra parte da prótese que aparecia junto à manga.
 
 — Se chegar a hora de sair e eu começar a inventar outra merda, me lembra disso, Hardman.
 
-— Então vamos nos concentrar nisso. Precisamos encontrar uma entrada e conservar a nave em condições de nos levar de volta.
+O engenheiro assentiu.
+
+— Também pretendo fazer o possível para desativar o armamento. Mas precisaremos de uma embarcação em condições de nos levar de volta.
+
+— Você viu Luméria, cara. Se a gente tirar todo mundo de lá e deixar a Nastácia com aquela porra de arma funcionando, vai ter gente em Noxara procurando os filhos do mesmo jeito que o Buni tá procurando os dele.
+
+— Eu sei, Jasmey.
+
+O sujeito olhou na direção da cabine.
+
+— Por isso gostaria de chegar vivo até o núcleo da nave. E de sair de lá com você.
 
 Olhei pro sujeito. Tava com a mão estendida pra receber o painel que eu havia deixado do outro lado do banco.
 
@@ -486,13 +496,21 @@ Olhei pras duas armas que a Galáxia havia tirado da caixa. Uma das pessoas que 
 
 Galáxia verificou a arma que segurava.
 
-— Pois vão ter trabalho pra me prender. O Seel ainda tá lá.
+— Não quero voltar sem tentar encontrar o Seel, Jasmey.
 
 Stellar abriu o compartimento onde havia guardado o próprio equipamento.
 
-— Se a gente quisesse continuar esperando a Nastácia decidir o que fazer com nossas vidas, tinha ficado em Noxara, querido.
+— Se a gente quisesse continuar esperando a Nastácia decidir o que fazer com nossas vidas, tinha ficado em Noxara.
 
-O homem que recebera a outra arma se levantou. Pedi que ajudasse Zekko a liberar a passagem, e o restante do pessoal começou a recolher as coisas que ainda estavam espalhadas pelo compartimento. Hardman pediu ao piloto que conservasse a nave em condições de se mover. Quando conseguiu chegar ao banco, abriu a bolsa e separou o painel. Vivian veio com Buni pra perto da parede. O grandalhão olhou pras armas e começou a chorar de novo.
+O homem que recebera a outra arma olhou pra Stellar.
+
+— Meu pequeno tá lá. Se aquela nave aparecer em Noxara, não tem ninguém que consiga impedir o que fizeram em Luméria.
+
+Olhei pro sujeito. Era o cara que tinha deixado a bolsa com o companheiro antes da gente partir.
+
+— Então vamos tentar voltar pra ele, meu caro.
+
+O homem se levantou. Pedi que ajudasse Zekko a liberar a passagem, e o restante do pessoal começou a recolher as coisas que ainda estavam espalhadas pelo compartimento. Hardman pediu ao piloto que conservasse a nave em condições de se mover. Quando conseguiu chegar ao banco, abriu a bolsa e separou o painel. Vivian veio com Buni pra perto da parede. O grandalhão olhou pras armas e começou a chorar de novo.
 
 Sentei junto a ele.
 
@@ -702,6 +720,12 @@ Reconheci o nome do cara que havia discutido com os guardas quando voltei à Leb
 
 — O Klest mandou que não recebesse mais ninguém.
 
+— Não vim buscar briga com você, Finch. Tem criança lá dentro que não devia tá nessa nave.
+
+— Não sei de que criança você tá falando, Badrock. Mas tem gente tentando sair daqui desde que começou essa merda. Se abrir pra você, deixa os transportes deles passarem primeiro.
+
+— Deixo, cara.
+
 Uma voz chegou atrás dele. O rapaz pediu que aguardássemos e desligou o canal.
 
 A Boêmia estremeceu. Rigel chamou o piloto, que se virou pro vidro. Uma das embarcações dos Dales havia se afastado do Cometa de Cobre. A Cintilação mudou de posição, e a nave precisou desviar.
@@ -774,7 +798,7 @@ A Lebargan apareceu diante de nós.
 
 Porra.
 
-Vi os mastros, as torres, os convés que conhecia desde moleque. Tinha uma porrada de coisas que eu faria diferente se ainda fosse o Dale que costumava passar por ali de tricórnio branco. Naquela volta, teria ficado bastante satisfeito se conseguisse sair pela mesma abertura com todo mundo.
+Vi os mastros, as torres, os convés que conhecia desde moleque. Quando voltei ali com a Fera, tinha imaginado o dia em que pisaria naquela nave e mandaria em todos aqueles desgraçados. Agora tinha um pai atrás de mim, uma mulher que queria encontrar o Seel e um monte de gente esperando nossa volta a Noxara. Olhei pras torres. Não queria que aquela porra de nave voltasse a disparar contra uma lua.
 
 — Badrock, qual delas? — perguntou Rigel.
 

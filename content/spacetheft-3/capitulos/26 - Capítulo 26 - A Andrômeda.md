@@ -1,16 +1,16 @@
-O médico queria que eu me deitasse. Tinha acabado de examinar a parte de trás da minha cabeça, mas o desgraçado continuava fazendo perguntas sobre coisas que eu havia respondido desde que me trouxeram pra enfermaria.
+O médico queria que eu me deitasse. Tinha acabado de examinar a parte de trás da minha cabeça, mas o médico continuava fazendo perguntas sobre coisas que eu havia respondido desde que me trouxeram pra enfermaria.
 
 — Onde está sentindo dor?
 
-— Em todo lugar que o senhor apertou até agora, doutor.
+— Aqui do lado. E na cabeça.
 
 Vek estava junto à porta. O médico olhou pra ele e pediu que aguardasse do lado de fora enquanto terminava o exame. O sujeito obedeceu.
 
 — Você precisa ficar em observação.
 
-— Tô preso, doutor. Tem um monte de gente me observando.
+Assenti. Tinha perdido a conta das vezes que o sujeito me fizera aquela recomendação. Queria saber quem tinha conseguido sair da Fera.
 
-Ele voltou a mexer no aparelho. Reconheci aquela porra de cama. O Eric tinha passado um tempão numa daquelas depois de uma missão em que o sujeito resolveu descer de uma nave antes que a plataforma terminasse de abrir. Lembrei de ter roubado a comida dele enquanto tava deitado lá.
+Ele voltou a mexer no aparelho. Reconheci aquela cama. O Eric tinha passado um tempão numa daquelas depois de uma missão em que o sujeito resolveu descer de uma nave antes que a plataforma terminasse de abrir. Lembrei de ter roubado a comida dele enquanto tava deitado lá.
 
 O médico limpou o ferimento junto à cabeça, examinou a articulação da prótese e colocou uma proteção sobre a região dolorida do meu lado esquerdo. Pedi que me dissesse se tinha recebido outros feridos da Fera. Ele respondeu que só me encarregaram de examinar um prisioneiro.
 
@@ -24,11 +24,11 @@ Vek entrou quando o médico terminou. O sujeito trazia uma relação de instruç
 
 Levantei devagar. Tinha vontade de voltar a me deitar, mas não pretendia dar esse prazer à mulher. Vek esperou que eu conseguisse colocar a bota.
 
-— Mandaram mais alguém procurar na região da doca de baixo, Vek? O O’reilly tava com uma subnave lá.
+— Mandaram alguém procurar na região da doca de baixo, Vek? O O’reilly tava com uma subnave lá.
 
-— Já te falei o que sei. Não encontramos seu amigo, Jasmey.
+Vek conferiu o bracelete.
 
-— O pessoal examinou os registros. A parte de baixo da Fera caiu antes do resto. Tem uma porrada de destroços lá embaixo.
+— O pessoal examinou os registros. A parte de baixo da Fera caiu antes do resto. Não encontramos ninguém naquele setor.
 
 Puxei a bota com tanta força que a dor subiu pela perna. Vek ficou esperando.
 
@@ -50,7 +50,7 @@ Seguimos.
 
 Atravessamos uma das plataformas de Belzetar. Tinha gente instalando placas novas perto da entrada do Salão de Conselho. Um dos trabalhadores olhou pra minha mão de metal e depois pra minha cara. Reconheci o sujeito que costumava vender comida perto do setor de manutenção.
 
-Gostaria de ter voltado àquela nave com o O’reilly. O barbudo ia querer conhecer a porra do refeitório. Quando veio aqui comigo, nem deu tempo de mostrar onde a gente comia.
+Gostaria de ter voltado àquela nave com o O’reilly. O barbudo ia querer conhecer o refeitório. Quando veio aqui comigo, nem deu tempo de mostrar onde a gente comia.
 
 Vek abriu a porta.
 
@@ -72,11 +72,9 @@ Ela ergueu a peça um pouco.
 
 — Por que Peron entregou a peça a você?
 
-— Talvez gostasse mais de mim do que da senhora.
+— Talvez gostasse mais de mim do que de você.
 
-O Major se aproximou. Vek ficou junto ao meu ombro.
-
-— Responda à capitã — ordenou o desgraçado.
+O Major bateu o dedo metálico na mesa, indicando a capitã.
 
 Nastácia fez um gesto para que aguardasse. Retirou de uma abertura junto à cadeira um objeto que conhecia bem. Pousou a outra chave perto da primeira.
 
@@ -102,15 +100,35 @@ Nastácia voltou a olhar pra mim.
 
 — Ele não tinha autorização para retirá-la de onde estava.
 
-Apontei para a segunda peça.
+Apontei pra segunda peça.
 
-— Onde guardavam essa merda?
+— Sabia onde tava escondida?
 
-A mulher guardou uma das chaves.
+— Sabia que existia. Os registros antigos do núcleo de comando não indicavam sua localização.
 
-— Quero saber como Peron a entregou a você.
+Ela guardou uma das chaves.
 
-Lembrei da porra daquela criatura dentro do orbe. Tinha passado tantas voltas olhando pro negócio sem saber o que fazer com ele. O velho havia encontrado um jeito de colocar a chave na minha mão sem que nenhum dos desgraçados que prepararam sua última viagem percebesse.
+— Lembra-se da carga que recuperou na Limiar Estelar?
+
+— Lembro. Que porra tem a ver uma coisa com a outra?
+
+— Um dos recipientes transportava arquivos de memórias destinados ao processamento do Império. Havia entre eles o registro de um antigo funcionário do núcleo de comando da Lebargan. Eu esperava encontrar ali uma indicação do lugar onde Trimonius havia escondido a peça.
+
+Lembrei do lacre partido na Desforra.
+
+— O Sr. Peron examinou aquela caixa.
+
+— Com minha autorização. Quando recebi a notícia de que o registro não estava entre os arquivos entregues, atribuí a perda à avaria. A relação dos arquivos que deveriam estar no recipiente havia sido recuperada antes da missão.
+
+— E o velho achou a chave.
+
+— Depois que voltei ao comando, consegui recuperar uma gravação dele retirando a peça de um depósito de Belzetar. Foi então que compreendi o que provavelmente havia acontecido com a memória.
+
+Lembrei do pó vermelho na manga do uniforme do velho na última vez que tinha conversado com ele antes do retiro.
+
+— Quero saber como Peron a entregou a você — continuou Nastácia.
+
+Lembrei daquela criatura dentro do orbe. Tinha passado tantas voltas olhando pro negócio sem saber o que fazer com ele. O velho havia encontrado um jeito de colocar a chave na minha mão sem que nenhum dos desgraçados que prepararam sua última viagem percebesse.
 
 — Me entregou um presente antes de morrer.
 
@@ -122,15 +140,13 @@ O Major veio na minha direção. Vek colocou a mão sobre meu braço.
 
 — Major, ele está sob minha responsabilidade até a conclusão do interrogatório.
 
-O sujeito parou.
-
-— Então faça seu trabalho, Dale.
+O sujeito parou. Indicou o registro do interrogatório, sem tirar os olhos do Vek.
 
 Nastácia indicou a porta. Pediu que o Major aguardasse do lado de fora. O homem saiu com o Magistrate, e ela voltou a examinar a peça.
 
 — As duas chaves foram concebidas para operar no núcleo de comando. Nenhuma delas foi feita para conferir ao seu portador o direito de exigir obediência de todos os Dales.
 
-— O Jelles parecia discordar da senhora.
+— O Jelles parecia discordar de você.
 
 Ela levantou os olhos.
 
@@ -154,7 +170,7 @@ Nastácia apoiou a peça na mesa.
 
 Olhei pro símbolo no metal.
 
-— E a senhora ia ficar sem saber pilotar a nave?
+— E você ia ficar sem saber pilotar a nave?
 
 — As funções locais continuariam disponíveis. O procedimento diz respeito à autoridade exercida através do núcleo. Não transformaria você em capitão de uma tripulação que não deseja segui-lo.
 
@@ -166,9 +182,9 @@ Ela guardou a segunda chave no mesmo compartimento em que havia colocado a prime
 
 Não respondi.
 
-— O que procura em Vésper, Badrock?
+— Amanda o viu em Silens. O que procurava naquela instalação, Badrock?
 
-— Era isso que eu queria perguntar à senhora.
+— Era isso que eu queria te perguntar.
 
 A mulher permaneceu em silêncio.
 
@@ -186,7 +202,7 @@ A mulher me observou durante alguns instantes.
 
 — Você saiu daquela ala há muito tempo.
 
-— Eu sei. Tinha uns caras fazendo negócio com vocês antes de eu sair de lá. Tem os registros da missão da Limiar Estelar. Aquela merda das três caixas que a gente foi buscar com o Sr. Peron. Lembra?
+— Eu sei. Tinha uns caras fazendo negócio com vocês antes de eu sair de lá. Tem os registros da missão da Limiar Estelar. Aquelas três caixas que a gente foi buscar com o Sr. Peron. Lembra?
 
 Vek olhou pra capitã.
 
@@ -196,7 +212,7 @@ Vek olhou pra capitã.
 
 — Onde estão?
 
-Comecei a rir. Tinha passado tantas voltas desejando que aquela mulher me chamasse ao conselho e perguntasse o que eu sabia de alguma missão importante.
+Tinha passado tantas voltas desejando que aquela mulher me chamasse ao conselho e perguntasse o que eu sabia de alguma missão importante. Agora mal conseguia olhar pra cara dela.
 
 — A gente vai ter que conversar um bocado antes de eu te contar qualquer coisa.
 
@@ -206,17 +222,13 @@ Nastácia chamou o Major pelo comunicador.
 
 Vek acompanhou-me até a porta. Antes de sairmos, olhei pro compartimento onde a mulher havia guardado as chaves.
 
-O velho tinha conseguido me entregar uma delas sem que ninguém percebesse. Eu tinha perdido a porra da peça junto com a minha nave.
+O velho tinha conseguido me entregar uma delas sem que ninguém percebesse. Eu tinha perdido a peça junto com a minha nave.
 
 O Major aguardava com outros dois Dales. Um deles era Vlad. O sujeito colocou a mão junto à arma quando me viu sair.
 
 — Pode guardar isso aí, Vlad. Mal consigo andar.
 
-O Major mandou que me levassem aos alojamentos de detenção. Vek informou que o médico havia pedido observação. O homem das placas metálicas soltou uma risada.
-
-— Pois que fique sentado na cela.
-
-Vlad mostrou ao Vek o registro da instrução. Seguimos até a parte inferior da torre.
+Vek informou que o médico havia pedido observação. O Major selecionou a cela e encaminhou a ordem de transferência ao bracelete do Vlad. Seguimos até a parte inferior da torre.
 
 A instalação tinha sido reconstruída junto a uma das passagens que levavam às máquinas. Reconheci algumas das portas antigas. Tinham mudado os controles e colocado guardas nos dois lados do corredor.
 
@@ -270,7 +282,7 @@ O sujeito franziu a testa.
 
 — Que tem elas?
 
-— Lembra daquele lacre que o Major reclamou? Pois é. O Império Prateado recebeu aquela merda. Tinha um acordo com a Lebargan.
+— Lembra daquele lacre que o Major mostrou pro Jelles? Pois é. O Império Prateado recebeu aquela merda. Tinha um acordo com a Lebargan.
 
 — A gente fazia um monte de serviço pra contratante.
 
@@ -298,9 +310,9 @@ O sujeito ergueu a cabeça.
 
 — E o Sr. Peron? O velho tava naquela missão. Vai me dizer que ele sabia dessa merda também?
 
-— Não sei, Vek. Nenhum de nós viu o que tinha dentro das caixas.
+— A capitã disse que o velho examinou uma delas. Mas não sei se ele chegou a ver alguma coisa sobre as crianças, Vek.
 
-Vek fez menção de sair.
+O sujeito foi até a porta.
 
 — Vek.
 
@@ -312,11 +324,11 @@ Vek apertou o painel contra o corpo.
 
 — Eu lembro, porra.
 
-— A gente ficou lá pra tirar sua perna debaixo daquela merda.
+— A gente ficou lá pra tirar sua perna debaixo dos destroços.
 
 O sujeito virou-se.
 
-— Pois é. Depois você resolveu que valia mais salvar um capitão do que três pessoas.
+— Pois é. Depois você resolveu que valia mais salvar um capitão do que a Zia, a Hella e o Nemes.
 
 Fiquei quieto.
 
@@ -336,15 +348,63 @@ O sujeito me olhou.
 
 — Eu sei, irmão.
 
-Vek pegou o painel.
+Vek pegou o painel, mas não foi embora. Abriu um arquivo e ficou olhando pra ele.
 
-— E eu ainda sou um Dale.
+— Você conhecia um cara da geoquímica chamado Lowell?
+
+Lembrei dos óculos do Lowell caindo no corredor.
+
+— Foi ele que fez a análise do asteroide. Disse que o Jelles tinha mandado falsificar a medição. O capitão falou que era uma simulação estratégica.
+
+Vek ergueu a cabeça.
+
+— Ele te disse isso?
+
+Assenti.
+
+— Fui atrás dele depois da missão. Quando cheguei ao conselho, o Jelles já tinha mandado o sujeito pro retiro.
+
+Vek ficou olhando pra minha cara. Depois virou o painel. A análise original identificava benzeno sob a rocha. Havia outra versão, autorizada pelo Jelles, que indicava água. O Lowell não tinha se enganado porra nenhuma.
+
+— Tinha água suficiente na Lebargan — disse Vek. — Encontrei a relação dos reservatórios daquela volta. E olha isso aqui.
+
+Mostrou uma imagem da superfície registrada pela Afrélia. Reconheci o lugar onde havíamos instalado a tribritadeira. O sujeito abriu os dados de posição dos braceletes e fez a gravação avançar até o momento em que a perfuração deu errado. Vek apontou pra identificação do Jelles.
+
+— Foi aqui que você atirou?
+
+Apontei pra rocha que vinha na direção do capitão. Vek mudou o ângulo da projeção. A trajetória passava adiante da posição do velho. O Jelles tava junto a uma elevação que o protegia dos detritos.
+
+— Daqui parecia que ia acertar ele, Vek. Ele tava gritando pra eu ajudar.
+
+O sujeito voltou a gravação. Abriu um registro de avaliação associado à missão. Meu nome tava lá. Abaixo dele, o Jelles tinha anotado que eu priorizara a preservação do comando diante do risco de perda da equipe. O registro fora concluído antes mesmo de chegarmos à Lebargan.
+
+Vek passou a mão pela boca.
+
+— O Denio e o Chesi morreram na perfuração. Depois perdi a Zia e os outros dois. Cinco pessoas, Jasmey. Pra descobrir se você ia obedecer à porra de uma regra.
+
+Fiquei olhando pro meu nome. Tinha passado tanto tempo tentando entender por que o Jelles me mandara àquele asteroide.
+
+— Eu não sabia que ele tava protegido, cara.
+
+Vek desligou a projeção.
+
+— Por que não me contou do Lowell?
+
+— Nem conseguia falar contigo naquela volta. E depois que tiraram o sujeito, não tinha como provar aquela merda. Mas eu devia ter contado.
+
+Ele guardou o painel. Tive vontade de perguntar se agora acreditava em mim.
+
+— Preciso ir, Jasmey.
+
+— Vai mostrar isso pra Nastácia?
+
+Vek parou junto à porta.
+
+— Ela não era o Jelles. E eu ainda sou um Dale.
 
 Saiu antes que conseguisse dizer outra coisa.
 
-O Major apareceu algumas horas depois. Mandou um dos guardas abrir a porta e pediu que me levantasse. Tinha um equipamento pequeno na mão, com duas extremidades de metal.
-
-— Vamos tentar outra maneira.
+O Major apareceu algumas horas depois. Fez sinal para um dos guardas abrir a porta e apontou para mim. Tinha um equipamento pequeno na mão, com duas extremidades de metal.
 
 Vlad olhou pro painel que conservava junto à porta.
 
@@ -360,7 +420,7 @@ Vek surgiu junto à entrada.
 
 O homem não virou a cabeça.
 
-— Saia daqui.
+O Major apontou para a saída.
 
 — A capitã pediu que eu conduzisse o interrogatório.
 
@@ -370,13 +430,11 @@ Vek entrou na sala e abriu o registro do médico no bracelete.
 
 — Vou pedir autorização à capitã pra mudar as condições de detenção. Enquanto ela não responder, o prisioneiro fica sob os meus cuidados.
 
-O Major afastou o equipamento. Olhou pro rapaz durante alguns instantes.
-
-— E eu vou informar que você insiste em proteger gente que traiu a Lebargan. Quero seu nome no relatório da capitã.
+O Major afastou o equipamento e abriu o painel de serviço. Marcou a identificação do Vek junto ao registro do interrogatório e virou a tela pra ele.
 
 — Pode colocar.
 
-O sujeito soltou meu braço. Mandou Vlad fechar a porta depois que saíssem.
+O sujeito soltou meu braço. Fez sinal para Vlad fechar a porta depois que saíssem.
 
 Vek permaneceu no corredor.
 
@@ -428,7 +486,7 @@ Ela voltou a olhar pra porta.
 
 — Quero os registros, Jasmey.
 
-— Tinha um monte de documento lá em Silens. O Hardman e o Nox conseguiram entender o que aqueles caras faziam. Eles vendem lembrança. Tiram a que você tem, colocam outra no lugar.
+— Lembra de Silens? A gente conseguiu tirar uns documentos de lá antes de você aparecer naquela escada. O Hardman e o Nox conseguiram entender o que aqueles caras faziam. Eles vendem lembrança. Tiram a que você tem, colocam outra no lugar.
 
 — Já ouvi falar desses serviços.
 
@@ -442,6 +500,12 @@ Amanda ergueu os olhos.
 
 — Porra, Amanda, a gente cresceu junto. Você tava lá quando o Eric morreu. Sabia por que eu tinha feito o que fiz.
 
+— Você nem tentou falar com ele antes de tirar a Princesa de lá.
+
+— Você mandou abrir o rádio, Amanda! Chamei o Eric assim que cheguei ao comando. Você continuou chamando ele enquanto eu afastava a Princesa da câmara de retiro.
+
+Amanda ficou olhando pra mim.
+
 — Eu conheço a minha história, Jasmey.
 
 — Então me explica por que mudou de ideia, Amanda.
@@ -450,7 +514,7 @@ Ela deu um passo na minha direção.
 
 — Não use meu irmão para tentar me convencer a entregar esta nave a você.
 
-Aquilo me doeu mais do que a última porra de espada que ela enfiara no meu corpo.
+Aquilo me doeu mais do que a última espada que ela enfiara no meu corpo.
 
 — Eu não tô querendo a nave agora, Amanda.
 
@@ -482,7 +546,7 @@ A mulher abriu a porta.
 
 Saiu com o guarda.
 
-Sentei no banco. Tinha perdido a vontade de continuar tentando explicar aquela merda.
+Sentei no banco. Tinha perdido a vontade de continuar tentando explicar.
 
 Quando a luz de recolher acendeu no corredor, ouvi uma transmissão que vinha do bracelete do guarda. Pediam que alguns funcionários das máquinas se apresentassem à doca. O sujeito respondeu e voltou a ficar sentado.
 
@@ -498,17 +562,17 @@ O guarda abriu o painel de comunicação. Samara apareceu na imagem.
 
 — Quantas naves? — perguntou ele.
 
-— Ainda estão chegando.
+— Uma. Identificou-se como Andrômeda.
 
 O sujeito fechou a projeção.
 
 Tentei me levantar. A perna tava um pouco melhor, embora a dor no lado esquerdo continuasse. Fui até a porta e olhei pro corredor.
 
-Uma descarga fez a luz piscar.
+Ouvi o guarda receber outra chamada. Aproximou-se do painel e pediu que repetissem a informação.
 
-— Tá uma beleza essa nave, hein? — falei.
+— Mais três? De onde?
 
-O guarda mandou que me afastasse.
+Tentei enxergar o que aparecia na projeção. O sujeito mandou que me afastasse.
 
 A transmissão voltou a tocar. Dessa vez consegui ouvir a voz do Klest.
 
@@ -542,17 +606,27 @@ Caminhamos pelo corredor. Vek chamou alguém pelo bracelete.
 
 — Klest, o que tá acontecendo?
 
-— A nave tá cercada. Atiraram quando os nossos homens tentaram interceptar algumas embarcações.
+— A Andrômeda pediu passagem. Mandamos duas subnaves interceptá-la. Quando nossos pilotos saíram da barreira, chegaram outras embarcações. Tão recebendo disparos. Tem mais naves aparecendo no radar.
 
 — E a Andrômeda?
 
-— A capitã autorizou uma embarcação de aproximação. Quer falar com a mulher.
+— A mulher pediu pra falar com a capitã. Quer autorização pra pousar.
 
 Vek xingou baixinho.
 
 Deixamos a instalação e seguimos pela passagem próxima à doca. A voz de Nastácia chegou pelo comunicador de Vlad, mandando que nos levassem à plataforma de abordagem. Pelo visto, a mulher tinha decidido que eu faria parte da conversa.
 
-Quando chegamos, vi a imagem das embarcações projetada sobre o painel do posto. Havia naves de tamanhos diferentes em torno da Lebargan, algumas grandes o suficiente pra carregar canhões de verdade. A Andrômeda permanecia afastada da abertura da barreira. O Cometa de Cobre e a Cintilação acompanhavam a embarcação que se aproximava da plataforma.
+Quando chegamos, reconheci a Andrômeda pela estrela explodindo na bandeira. A imagem ocupava quase toda a projeção do posto. A nave permanecia do lado de fora da barreira, diante de uma das torres da Lebargan. Uma das subnaves Dale tentava alcançá-la.
+
+O homem do posto reduziu a ampliação. Vi o Cometa de Cobre e a Cintilação dos dois lados da Andrômeda. Uma descarga iluminou o campo junto à torre. Na extremidade da projeção, um conjunto de estrelas pareceu mudar de posição. Os sensores começaram a identificar novas assinaturas de dobra. Surgiu uma embarcação de casco avermelhado. Atrás dela vieram outras, de tamanhos diferentes. Algumas traziam velas, outras tinham canhões distribuídos pelo casco. A imagem precisou ser reduzida mais uma vez.
+
+O sujeito que trabalhava no posto chamou o responsável pelas torres.
+
+— Temos outro grupo chegando pela popa, senhor.
+
+Vi a identificação do Prisma. Depois a do Eclipse Rubro. O Pulsar Negro apareceu na direção oposta, seguido de outras embarcações. O painel ainda recebia novos sinais quando o homem pediu que transferissem parte da leitura para os postos da proa.
+
+Fiquei olhando pra bandeira da Andrômeda. Tinha visto aquela mulher fugir de um porto levando uma nave que nem era dela. Agora os Dales precisavam de mais de uma torre só pra acompanhar a porrada de embarcações que chegavam com ela.
 
 Nastácia estava no posto de controle com Amanda, o Major e o Magistrate. A mulher examinou o painel e pediu que as outras embarcações não fossem autorizadas a entrar.
 
@@ -562,15 +636,13 @@ Nastácia estava no posto de controle com Amanda, o Major e o Magistrate. A mulh
 
 Vlad me levou até a projeção.
 
-A cara da Luna apareceu do outro lado. A desgraçada tava sentada diante de um painel, com uma das mãos sobre o encosto do assento.
+A cara da Luna apareceu do outro lado. A mulher tava sentada diante de um painel, com uma das mãos sobre o encosto do assento.
 
 — Oi, querido.
 
 Fiquei olhando pra mulher.
 
-— Quanto tão pagando por mim dessa vez, mulher?
-
-Ela deu uma risadinha.
+— Luna... O que tá fazendo aqui?
 
 — Vim buscar você, idiota.
 
@@ -584,7 +656,7 @@ Nastácia aproximou-se da imagem.
 
 Luna olhou pra mim.
 
-— Sempre achei que essa mulher precisava transar, querido.
+— Então essa é a vadia de quem você me falou, querido?
 
 O Major deu um passo na direção da projeção. Luna começou a rir.
 
@@ -602,23 +674,29 @@ Luna se inclinou sobre o painel.
 
 — Pois experimenta atirar em todas ao mesmo tempo.
 
-A transmissão foi interrompida. Nastácia chamou o responsável pelas torres e pediu que mantivesse a nave preparada. Depois autorizou a entrada da embarcação de Luna, desde que os canhões do lado de fora permanecessem inativos durante a conversa.
+O responsável pelas torres chamou a capitã. Uma das unidades de interceptação havia recuado. As embarcações da Luna permaneciam fora do campo, mas tinham se distribuído em torno das principais docas. As torres conseguiam proteger a Lebargan. As subnaves que saíssem da barreira, porém, teriam de passar por elas.
+
+— Só preciso que abra uma passagem pra minha embarcação — continuou Luna. — Me deixa conversar com você e ninguém precisa gastar mais munição.
+
+Nastácia examinou a projeção. A Lebargan ainda tinha condições de destruir muita gente lá fora. Também teria de expor as próprias embarcações se quisesse dispersar aquela frota.
+
+— Autorizarei uma única unidade. As demais manterão distância da barreira e interromperão os disparos durante a conversa.
+
+Luna chamou Hex. As embarcações começaram a se afastar das torres, mantendo os canhões voltados pra Lebargan. Nastácia pediu ao posto que registrasse a identificação da subnave e autorizasse o corredor da doca, tanto para a aproximação quanto para a retirada. A transmissão foi interrompida.
 
 Vek colocou-se ao meu lado.
 
 — Fica quieto, porra.
 
-A escotilha da doca abriu alguns ectons depois. A embarcação pequena entrou e pousou na plataforma. Reconheci Grall junto ao visor antes de a rampa descer.
+A imagem do posto mostrou uma embarcação pequena deixando a Andrômeda. O Cometa de Cobre e a Cintilação acompanharam-na até o limite autorizado. O laser de identificação atingiu a cabine da subnave. O acesso foi liberado, e ela desapareceu da imagem externa quando atravessou a barreira. As duas escoltas permaneceram do outro lado.
 
-Luna saiu com uma arma junto à cintura. Tinha o cabelo solto e uma jaqueta que não lembrava de ter visto na Andrômeda. Achei que a mulher tava um pouquinho mais magra, mas tive dificuldade de pensar nisso quando a desgraçada me viu e abriu aquele sorriso.
+A escotilha da doca abriu alguns ectons depois. A embarcação entrou e pousou na plataforma. Reconheci Grall junto ao visor antes de a rampa descer.
+
+Luna saiu com uma arma junto à cintura. Tinha o cabelo solto e uma jaqueta que não lembrava de ter visto na Andrômeda. Achei que a mulher tava um pouquinho mais magra, mas tive dificuldade de pensar nisso quando me viu e abriu aquele sorriso.
 
 — Que porra fizeram com seu chapéu?
 
-— Pergunta pro Vek.
-
-— Puta merda. Era a única coisa que prestava em você.
-
-Amanda ficou entre nós.
+Nem consegui responder. A mulher olhou pro ferimento junto à minha cabeça antes de Amanda ficar entre nós.
 
 Luna olhou pra ela.
 
@@ -670,7 +748,7 @@ Nastácia ordenou que os pilotos Dale fossem preparados pra interceptação. Vla
 
 A mulher agarrou a arma.
 
-Amanda já tava com a espada na mão quando a mulher se afastou do posto. A lâmina atingiu a proteção junto ao braço de Luna. A desgraçada recuou e disparou contra o piso perto dos pés dela.
+Amanda já tava com a espada na mão quando a mulher se afastou do posto. A lâmina atingiu a proteção junto ao braço de Luna. Luna recuou e disparou contra o piso perto dos pés dela.
 
 — Sai da frente, querida!
 
@@ -680,13 +758,13 @@ Grall apareceu junto à rampa da embarcação.
 
 — LUNA!
 
-O Major tentou alcançar a mulher. Seel se colocou no caminho dele, com o braço que ainda conseguia movimentar inteiramente erguido diante do corpo. O desgraçado atingiu o androide no peito, e os dois bateram contra uma das estruturas que sustentavam o posto.
+O Major tentou alcançar a mulher. Uma arma emergiu do antebraço, mas Seel se colocou no caminho dele, desviando o cano com o braço que ainda conseguia movimentar inteiramente. O desgraçado atingiu o androide no peito, e os dois bateram contra uma das estruturas que sustentavam o posto.
 
 Vek agarrou meu braço.
 
 — Nem pensa nisso!
 
-Empurrei o sujeito com a mão de metal. Ele desviou e acertou meu lado esquerdo. Fiquei sem ar. Vek tentou me levar pra longe da plataforma, mas consegui puxar o braço dele e jogar o desgraçado contra a parede.
+Empurrei o sujeito com a mão de metal. Ele desviou e acertou meu lado esquerdo. Fiquei sem ar. Vek tentou me levar pra longe da plataforma, mas consegui puxar o braço dele e jogá-lo contra a parede.
 
 — JASMEY! — gritou Luna.
 
@@ -702,13 +780,17 @@ Vek tentou me afastar. Consegui acertar-lhe o peito com o ombro e empurrá-lo na
 
 A nave balançou.
 
-O Magistrate vinha na nossa direção, com a lança erguida. Seel afastou-se do Major e agarrou a parte central da arma com a mão livre antes que a ponta me atingisse.
+O Magistrate vinha na nossa direção, com a lança erguida e os dentes da lâmina em movimento.
+
+— Matar.
+
+Seel afastou-se do Major e agarrou a parte central da arma com a mão livre antes que a ponta me atingisse.
 
 — Jasmey, vá para a embarcação.
 
 — Seel, vamos juntos, porra!
 
-O androide puxou a lança. O Magistrate soltou uma das mãos e atingiu o rosto dele. Seel manteve a arma afastada de mim.
+O androide puxou a lança. O Magistrate soltou uma das mãos e abriu uma lâmina no antebraço. Seel desviou o rosto, recebeu o golpe de raspão e manteve a lança afastada de mim.
 
 Luna conseguiu se levantar e chutou a espada da Amanda pra longe. A garota foi atrás dela. Luna apanhou a pistola do chão. Grall disparou contra uma estrutura próxima à passagem e obrigou os guardas a recuarem.
 
@@ -744,7 +826,13 @@ A mulher chamou Hex.
 
 — Hex, precisamos da passagem!
 
-A projeção mostrou as embarcações de Luna se aproximando da Lebargan. Duas delas obrigaram as embarcações Dale que vinham pra cima da gente a se afastar. O piloto conseguiu sair pela abertura que os Dales ainda utilizavam pra lançar as próprias subnaves.
+O piloto chamou o posto da doca. O código de retirada ainda constava como autorizado no painel. Ouvi a voz de um Dale mandando cancelar as permissões daquela unidade.
+
+— Hex, estamos saindo agora! — gritou Luna.
+
+A projeção mostrou o Cometa de Cobre e a Cintilação aproximando-se do lado de fora da barreira. Os Dales já haviam lançado duas subnaves pra interceptar as embarcações da Luna. O posto não podia fechar aquele acesso enquanto as unidades ainda estivessem atravessando. O piloto acelerou. O aviso vermelho apareceu no vidro, e a Lebargan sumiu atrás da gente antes que o indicador de autorização se apagasse.
+
+As duas escoltas se colocaram entre nós e as subnaves Dale. Hex mandou que mantivéssemos a trajetória até a Andrômeda.
 
 A Lebargan virou-se atrás de nós. Vi duas subnaves se afastarem da doca. Luna pediu que o piloto mantivesse a trajetória até a Andrômeda, enquanto Grall encaminhava nossa posição às embarcações que nos protegiam.
 
@@ -784,39 +872,21 @@ Fechei os olhos. Tinha me lembrado tantas vezes do careca berrando quando a Cost
 
 Luna demorou a responder.
 
-— Jasmey...
+— O Kurt disse que perderam contato com ele quando a Fera caiu, querido.
 
-— Encontraram ele?
+— Mas encontraram ele? E a Teimosa?
 
-A mulher pousou a mão sobre meu braço.
+— Não sei. O Kurt ficou em Noxara. Deve ter conseguido mais informações desde que falou comigo.
 
-— Encontraram a parte da Fera onde ele tava.
+Olhei pro visor. Tinha mandado o barbudo sair do comando e ir cuidar da evacuação. Depois que o sujeito saiu, continuei atirando.
 
-Fiquei olhando pra mão dela.
-
-— O Kurt me contou que fizeram buscas, querido.
-
-— E a Teimosa?
-
-Ela balançou a cabeça.
-
-— O Hardman e o pessoal de Noxara deram ele como morto, Jasmey.
-
-Olhei pro visor. Tinha mandado o barbudo sair do comando e ir cuidar daquela porra de evacuação. Depois que o sujeito saiu, continuei atirando.
-
-Luna apertou meu braço. Tentei tirar a mão dela, mas acabei segurando-a.
+Luna apertou meu braço. Acabei segurando a mão dela.
 
 Chegamos à Andrômeda quando as embarcações que nos acompanhavam já haviam começado a se afastar da Lebargan. A nave recebeu a unidade de aproximação e abriu a passagem. Grall me ajudou a descer.
 
 Reconheci Tessel do outro lado da escotilha. O sujeito trouxe uma cadeira e pediu que me sentasse. Luna foi com a gente até o compartimento dos passageiros. Hex continuava no comando, falando com os pilotos das outras embarcações.
 
-— Que porra de frota é essa? — perguntei.
-
-Luna abriu um sorriso.
-
-— Gostou?
-
-— Quero saber de quem você roubou essa porra toda.
+— Como conseguiu juntar tanta nave, Luna?
 
 — O gerbe pagou uma parte, querido. Aquele que você não conseguiu encontrar.
 
@@ -832,15 +902,13 @@ Olhei pra mulher. Lembrei da desgraçada apontando a arma pra Vivian na minha pr
 
 Tessel colocou o recipiente de emergência sobre a bancada. Luna abriu espaço pra que o sujeito se aproximasse.
 
-— Tinha umas naves esperando por trabalho — continuou ela. — Acertei os pagamentos, arranjei combustível e pronto.
+— O Grall conhece uns capitães que fazem escolta de comboio. O Kurt tinha os contatos de outros pilotos, e a Hex sabia quem tava com nave parada nos postos. Vendi uma parte do gerbe pra adiantar os pagamentos. Acertei o combustível, os reparos e uma parte do valor pra quando a gente terminasse o serviço. Não precisei comprar nenhuma daquelas naves, querido.
 
-— Puta merda, Luna.
-
-— Se quiser, posso te ensinar.
+Olhei novamente pras naves. Tinha passado um tempão tentando manter uma única embarcação funcionando. A Luna conseguira juntar todas aquelas pra me buscar. Queria que o barbudo tivesse visto aquilo.
 
 Tessel começou a examinar a proteção que o médico da Lebargan havia colocado sobre meu ferimento. Olhou também pra mão de Luna e entregou a ela uma compressa. A mulher sentou-se perto da cadeira.
 
-— Vou falar com o Kurt assim que sairmos dessa região. Quero buscar os dois se o engenheiro tiver condição de viajar.
+— Vou falar com o Kurt assim que sairmos dessa região. Quero saber como tá o pessoal em Noxara. Você fica aqui até o Tessel dizer que pode viajar, querido.
 
 Olhei pra ela. Luna tinha conseguido juntar uma porrada de gente pra ir até a Lebargan me buscar. A mesma mulher que me vendera pro Mestre Estelar.
 

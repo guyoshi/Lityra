@@ -152,7 +152,7 @@ Vek olhou para o próprio copo.
 
 Amanda ficou esperando que continuasse. Vek não voltou a falar.
 
-O sabor do molho ficou forte demais em sua boca. Por um instante, viu os cabelos do irmão presos entre os dedos de uma mão. A imagem desapareceu quando Vek afastou o prato.
+O sabor do molho ficou forte demais em sua boca. Por um instante, viu os cabelos do irmão presos entre os dedos de Nastácia. Lembrava-se do facão e de ter gritado diante do visor. Antes daquilo, tinha pedido que Jasmey voltasse para buscar Eric. Na lembrança que conservava da cabine, ele nem chegara a procurar o sinal do irmão. Tinha aberto o mapa e falado do gerbe. A imagem desapareceu quando Vek afastou o prato.
 
 Vek empurrou o copo para mais perto dela.
 
@@ -218,13 +218,35 @@ Amanda ajeitou a jaqueta.
 
 Sifra assentiu. Antes de seguir, olhou para o bracelete de Amanda. A projeção de uma mensagem acabava de aparecer sobre o pulso. Amanda fechou-a. A capitã esperava por ela.
 
-Vek acompanhou-a até a entrada do Salão de Conselho. O Major vinha saindo, discutindo com um homem a respeito de uma embarcação que havia retornado sem parte da carga.
+Vek acompanhou-a até a entrada do Salão de Conselho. Encontraram Samara junto a um dos terminais. A mulher chamou Vek e mostrou-lhe uma solicitação que ele havia encaminhado.
 
-— Já falei que não quero saber o que aconteceu com o propulsor. Se trouxer a porra da nave vazia outra vez, vai carregar as caixas nas costas!
+— Recuperaram uma parte dos registros que você pediu. Os da geoquímica.
 
-O homem tentou explicar alguma coisa. O Major passou por Vek e Amanda sem olhar para eles.
+Vek aproximou-se do terminal.
 
-O Magistrate permanecia perto da mesa central. Nastácia examinava a imagem de uma das docas, onde os trabalhadores movimentavam uma embarcação entre duas estruturas de sustentação.
+— E a análise do asteroide?
+
+— Tem duas versões. A primeira nem chegou a ser publicada no sistema de missões. Mandei as duas pro seu painel.
+
+Ele abriu o arquivo. Amanda viu o nome de Zia na relação dos Dales que haviam participado da operação. Olhou para o amigo. Vek demorou um instante antes de fechar a projeção.
+
+— Obrigado, Samara. Consegue arranjar os registros da Afrélia também? Os originais, de antes da entrega do relatório.
+
+A mulher assentiu. Vek se afastou do terminal e abriu outro arquivo no bracelete. Amanda reconheceu Zia na primeira fotografia. Na segunda, a garota estava sentada ao lado dele no refeitório, tentando tomar alguma coisa de sua mão. Vek passou para outra imagem. Os dois sorriam diante do visor de uma das subnaves.
+
+Amanda se aproximou.
+
+— Vek...
+
+Ele tirou os olhos da projeção e passou a manga pelo rosto. Uma lágrima ainda lhe escorria pela bochecha.
+
+— Ela odiava quando eu tirava foto sem avisar.
+
+Voltou à primeira imagem. Amanda lembrava-se de encontrar os dois juntos no refeitório antes das missões. Encostou a mão no braço do amigo e ficou ali até que ele fechasse o arquivo.
+
+O Major vinha saindo do salão com um homem que tentava explicar por que uma embarcação havia retornado sem parte da carga. A luz vermelha do peito iluminava o painel que o homem segurava. O Major destacou o manifesto incompleto, apontou para o encarregado e passou por Vek e Amanda sem olhar para eles.
+
+O Magistrate permanecia perto da mesa central. Nastácia examinava a imagem de uma das docas, onde os trabalhadores movimentavam uma embarcação entre duas estruturas de sustentação. O mestre de docas aguardava a autorização do conselho para desocupar uma plataforma.
 
 — Capitã — chamou Vek.
 
@@ -232,9 +254,7 @@ Ela fechou a projeção.
 
 — Amanda.
 
-A garota aproximou-se. Nastácia olhou para a jaqueta dobrada em seu braço.
-
-Nastácia indicou a peça com a mão.
+A garota aproximou-se. Nastácia indicou com a mão a jaqueta dobrada em seu braço.
 
 — Experimente. Quero ver se acertaram o tamanho.
 
@@ -292,7 +312,7 @@ A capitã pegou um painel de cima da mesa e encaminhou uma autorização ao brac
 
 Saíram por uma das passagens laterais do salão. Amanda esperava que descessem até as docas, mas Nastácia tomou o caminho que levava aos níveis inferiores de Belzetar. A iluminação diminuía à medida que avançavam. Havia poucas pessoas naquela região, e os dois guardas junto ao elevador endireitaram o corpo assim que reconheceram a capitã.
 
-Nastácia abriu a porta com o próprio bracelete. Amanda entrou atrás dela.
+Nastácia afastou a manga do uniforme e aproximou do controle seu estreito bracelete de comando. A porta se abriu. Amanda entrou atrás dela.
 
 Quando o elevador parou, encontrou uma parede que reconheceu antes mesmo que a porta terminasse de abrir. Havia uma faixa clara perto do chão e pequenas marcas de metal distribuídas ao longo do corredor. A última vez que passara por ali tinha precisado esperar que os responsáveis pelo seu grupo autorizassem a saída.
 
@@ -323,8 +343,6 @@ Amanda observou o garoto que estava mais próximo da parede. Ele tinha conseguid
 A capitã olhou para ela.
 
 — Você também costumava olhar o trabalho dos outros — comentou Nastácia.
-
-Amanda observou o menino endireitar as costas.
 
 — Lembro de um exercício parecido.
 
@@ -374,6 +392,14 @@ Nastácia retirou a mão.
 
 Ele agradeceu. A capitã perguntou ao instrutor se havia concluído as avaliações previstas para aquela volta. O homem entregou-lhe o painel. Amanda viu duas identificações marcadas em vermelho perto do fim da lista. O instrutor indicou a primeira e começou a falar sobre o resultado do exercício anterior.
 
+— Este aqui precisa de mais tempo, capitã. Ainda está se recuperando de um ferimento na mão.
+
+— O prazo da avaliação termina nesta volta.
+
+— Vou avaliá-lo em outra atividade. Quero ver o que consegue fazer sem agravar o ferimento.
+
+A capitã examinou a relação.
+
 Um dos aprendizes virou o rosto na direção dela. Amanda sorriu para a garota. Ela baixou a cabeça.
 
 Nastácia devolveu o painel ao instrutor.
@@ -400,21 +426,21 @@ Amanda preferiu não responder.
 
 Pararam diante de uma sala menor. Havia dois terminais e uma série de compartimentos embutidos na parede. Nastácia abriu uma relação de registros. Pediu a Amanda que localizasse a avaliação de um dos aprendizes que haviam acabado de ver.
 
-A garota encontrou o nome e abriu o documento. Havia registros de várias atividades, medições e observações do instrutor. A capitã apontou para uma das datas. Amanda abriu a imagem correspondente.
+A garota encontrou a avaliação, que reunia registros de várias atividades, medições e observações do instrutor. A pedido da capitã, abriu a imagem correspondente a uma das datas.
 
 — Ele melhorou bastante.
 
 — Sim.
 
-Nastácia procurou outra identificação no próprio painel. Amanda viu uma fotografia antiga aparecer junto a uma relação de arquivos. Não conseguiu distinguir o rosto. A capitã ampliou duas linhas e permaneceu olhando para elas durante alguns instantes.
+Nastácia procurou outra identificação no próprio painel. Surgiu uma fotografia antiga junto à relação de arquivos, mas Amanda não conseguiu distinguir o rosto. A capitã ampliou duas linhas e demorou-se na leitura.
 
 — Veja esta data, Amanda. Consegue encontrar alguma alteração no registro?
 
-Amanda aproximou-se, mas a capitã já havia fechado a imagem anterior para abrir a ficha de origem.
+Quando a garota se aproximou, a fotografia já havia dado lugar à ficha de origem.
 
 — Não há registro de atualização — disse Nastácia.
 
-Amanda examinou as informações que a capitã mantinha abertas. O documento havia sido incorporado durante a recuperação dos sistemas de Belzetar. O campo destinado à fonte original estava incompleto.
+O documento havia sido incorporado durante a recuperação dos sistemas de Belzetar. O campo destinado à fonte original estava incompleto.
 
 — Posso pedir que o pessoal do arquivo procure a versão antiga.
 
@@ -474,13 +500,11 @@ Ele balançou a cabeça.
 
 — Solicita à capitã. Se liberar, aparecem no seu acesso.
 
-Amanda agradeceu. Antes de se afastar, olhou para o painel que mostrava os avisos de manutenção da origem oeste. Reconheceu o nome de Kole. O registro associado a ele havia sido encerrado, mas alguém o atualizara recentemente.
+Amanda agradeceu. Estava prestes a se afastar quando reconheceu o nome de Kole no painel de avisos de manutenção da origem oeste. O registro associado a ele havia sido encerrado, mas alguém o atualizara recentemente.
 
 A relação dos ausentes continua incompleta.
 
-A mesma expressão lhe pareceu familiar. Aproximou-se do terminal.
-
-Amanda apontou para o nome de Kole.
+A expressão lhe pareceu familiar. Amanda aproximou-se do terminal e apontou para o nome de Kole.
 
 — Conheço esse cara. Ainda trabalha nas máquinas?
 
@@ -504,7 +528,7 @@ Elenko olhou pro encarregado antes de responder.
 
 — Fala com ele quando sair de lá.
 
-Elenko assentiu. Amanda voltou os olhos ao terminal. O encarregado abriu outra solicitação. Ela viu o nome de Finch junto a uma entrega de componentes. Havia uma observação sobre um recipiente que não fora recolhido.
+Elenko assentiu. No terminal, o encarregado abriu outra solicitação. O nome de Finch apareceu junto a uma entrega de componentes, com uma observação sobre um recipiente que não fora recolhido.
 
 — Mais alguma coisa?
 

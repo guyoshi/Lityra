@@ -4,11 +4,11 @@ Levantei-me depressa. A dor no lado esquerdo me obrigou a apoiar uma das mãos n
 
 — Como é que veio parar aqui?
 
-— Pela doca, querido.
+— Desta vez não precisei retirá-lo de um rio.
 
 Fiquei olhando pra ela. A mulher aproximou-se e examinou meu rosto.
 
-— Continua se metendo em encrencas, pelo que vejo.
+— Minha Estrela, Jasmey. Deixe-me ver esse ferimento.
 
 Agarrei-lhe o braço.
 
@@ -32,11 +32,11 @@ A Engenheira segurou minha mão.
 
 — O frio ajudou a preservar parte do seu organismo. Lembra-se do que lhe expliquei sobre o úrgalo?
 
-Lembrava. Tinha ficado um tempão segurando aquela porra de bicho enquanto a mulher mexia nas entranhas dele.
+Lembrava. Tinha ficado um tempão segurando o bicho enquanto a mulher mexia nas entranhas dele.
 
 — Disse que tinha um limite de tempo.
 
-— Diferente para cada espécie e para cada causa de morte. Há coisas que não consigo reconstruir, mesmo quando chego depressa.
+— Exatamente. Um úrgalo, um Dale e sua amiga não têm necessariamente o mesmo intervalo. E chegar a tempo não significa encontrar um organismo que ainda possa ser reconstruído.
 
 — E se levar a Luna pro seu laboratório? Lá tem um monte de aparelho que não tem aqui.
 
@@ -76,17 +76,17 @@ Olhei pra prótese.
 
 A mulher olhou pra porta.
 
-— Um homem de óculos me disse que vocês tinham ido a Dekraaz à minha procura. Muito educado, por sinal.
+— Quando expliquei à Hex quem era, ela me disse que você estava a bordo. Pedi que me trouxessem até aqui na Segunda Chance. Havia espaço para mim junto à carga.
 
-— O Hardman?
+— E a senhora falou com alguém em Noxara?
 
-— Sim. Mandou-me procurá-lo aqui. Pretendia falar com você e com os seus outros amigos, mas percebi que cheguei num momento pouco oportuno.
+— Não. A Hex disse que seus amigos estavam lá, mas que não estavam utilizando aquele contato por enquanto.
 
 Sentei na outra poltrona. Queria saber como tinha conseguido sair do planeta, pra onde tinha ido e que porra de bicho encontrara desta vez. Não conseguia pensar em nada que quisesse ouvir mais do que uma maneira de trazer Luna de volta.
 
 — Se quiser conversar em outra ocasião, posso esperar — disse ela.
 
-Balancei a cabeça.
+Balancei a cabeça. A Luna tava lá em cima e eu não podia fazer mais porra nenhuma por ela. Tinha outra menina em Noxara que a gente prometera ajudar. Não sabia quando encontraria aquela mulher de novo.
 
 — A menina que apareceu lá no laboratório se chama Silver.
 
@@ -111,6 +111,14 @@ A mulher ampliou uma parte da imagem.
 — O Seel falou uma coisa parecida. Achou que ela podia ser uma androide.
 
 — Tudo indica que foi criada por alguém. Uma forma de vida artificial, organizada de um modo que ainda não vi em nenhum androide. Precisaria examiná-la para compreender melhor o que a mantém viva.
+
+— E o sujeito que fez ela? Tem como descobrir quem foi?
+
+— Não com estas leituras. Há algum registro de quem trabalhava no lugar onde a encontraram?
+
+— O Hardman tirou umas coisas de lá. A menina ainda tá esperando um cara que cuidava dela. Se conseguir descobrir alguma coisa nos arquivos, queria dar uma notícia pra garota.
+
+— Peça ao Hardman que separe os registros da instalação. Posso examiná-los quando tiver acesso a eles.
 
 Apontei pras leituras.
 
@@ -146,7 +154,7 @@ Tentei recordar o que havia feito em Abissar desde que descemos da Costurada. Le
 
 A Engenheira pareceu particularmente interessada nessa parte.
 
-— A informação que chegou à sua mente pode ter sido produzida a partir da própria lembrança que conservava. Também pode ter recebido informação dela. Sem examinar a garota e compreender o que sentiu, não posso distinguir as duas possibilidades.
+— Fascinante. Veja, você pode ter revivido uma lembrança sua ou recebido uma informação da garota. O que sentiu nas duas situações poderia ser bastante semelhante. Precisaria conversar com ela antes de lhe dizer o que aconteceu.
 
 — E se ela conseguir devolver o que tiraram de alguém?
 
@@ -160,7 +168,7 @@ Olhei pra mulher.
 
 — Não.
 
-— Então compreende parte do problema.
+— Pois aí está a dificuldade, Jasmey.
 
 Fiquei mexendo na junta do indicador de metal.
 
@@ -176,15 +184,27 @@ A Engenheira assentiu.
 
 — Porra, até você?
 
-— Se aparecesse uma pessoa dizendo que tudo que você lembra é falso, Jasmey, o que faria?
+— De onde você veio, Jasmey?
 
-— Mandava o sujeito à merda.
+— Do braço menor da galáxia.
 
-Ela me olhou.
+— Lembra-se de algum lugar de lá? Da casa em que vivia antes de chegar à Lebargan?
 
-— Pois é.
+Abri a boca pra responder. Consegui imaginar uma porrada de planetas, mas não sabia qual deles era o meu.
 
-Fiquei quieto. Tinha pedido a Amanda que acreditasse em mim depois de entrar na Lebargan armado. Depois de voltar com uma tripulação de piratas e tentar tomar a nave. E eu nem tinha conseguido mostrar a ela os registros que me levaram a desconfiar daquela merda toda.
+— Foi o que me disseram na Lebargan.
+
+— E durante todo esse tempo acreditou neles.
+
+Olhei pra mulher.
+
+— Não tinha motivo pra duvidar.
+
+— Amanda também deve ter motivos para acreditar nas pessoas que a criaram. O que faria se ela lhe dissesse que a história que você conhece de si mesmo é falsa?
+
+Não respondi. Tinha passado a vida inteira contando uma coisa que não lembrava como se tivesse acontecido diante dos meus olhos.
+
+Fiquei quieto. Tinha pedido a Amanda que acreditasse em mim depois de entrar na Lebargan armado. Depois de voltar com uma tripulação de piratas e tentar tomar a nave. E eu nem tinha conseguido mostrar a ela os registros que me levaram a desconfiar de tudo aquilo.
 
 — O pior é que eu nem sei o que fizeram com ela — falei.
 
@@ -202,7 +222,7 @@ Mostrou-me outra leitura do laboratório. Dessa vez havia uma distribuição de 
 
 — Deve ser a Vivian.
 
-Aproximei-me da projeção. Lembrei de quando a ruiva fechara o corte na minha barriga, depois que o Kord me puxou pra dentro da nave. Tinha visto aquela porra acontecer de novo e de novo desde que saímos da Lebargan.
+Aproximei-me da projeção. Lembrei de quando a ruiva fechara o corte na minha barriga, depois que o Kord me puxou pra dentro da nave. Tinha visto aquilo acontecer de novo e de novo desde que saímos da Lebargan.
 
 — Ela fecha ferida igual você, Engenheira. Já salvou a gente uma porrada de vezes. E foi ela que conseguiu fazer o Olho do Domongo funcionar.
 
@@ -226,15 +246,19 @@ A mulher ampliou uma das leituras.
 
 — Porque o organismo dela também tem necessidades. Pode orientar a regeneração de uma ferida e ainda assim deixar uma pessoa com muito pouco sangue. E ela própria precisa se recuperar depois do esforço.
 
-Lembrei da Vivian tentando levantar da cadeira na primeira vez em que me salvou. O Hardman tinha precisado segurar a desgraçada.
+Lembrei da Vivian tentando levantar da cadeira na primeira vez em que me salvou. O Hardman tinha precisado segurá-la.
 
 — Ela tentou salvar um amigo nosso. O Genrir. Mas a gente perdeu ele mesmo assim.
 
 A mulher fechou o aparelho e colocou-o sobre o colo.
 
+— E quanto à Vivian? Em que condições ficou depois de tentar salvá-lo?
+
+— Mal conseguia ficar de pé.
+
 — Talvez tenha feito tudo que estava ao seu alcance.
 
-Olhei pra estrela. Tinha visto a ruiva ajoelhada junto ao Genrir, com as mãos sobre o ferimento, e ficara esperando que aquela porra de pele se fechasse. Tinha ficado puto com o Hardman quando o sujeito me disse que não havia mais o que fazer.
+Olhei pra estrela. Tinha visto a ruiva ajoelhada junto ao Genrir, com as mãos sobre o ferimento, e ficara esperando que a pele se fechasse. Tinha ficado puto com o Hardman quando o sujeito me disse que não havia mais o que fazer.
 
 — Por que consegue fazer umas coisas e não outras?
 
@@ -244,7 +268,7 @@ A mulher apontou pro meu braço.
 
 — Também não esperaria que sua amiga consertasse isso com as mãos.
 
-— O Hardman ia ficar puto. Consertou essa porra tantas vezes que já deve considerar o braço dele.
+— O Hardman já consertou isso uma porrada de vezes.
 
 A Engenheira sorriu.
 
@@ -286,11 +310,51 @@ Ela demorou a responder.
 
 — Eu teria de aprender a conhecê-lo novamente.
 
-A mulher ajeitou os óculos.
+Olhei pra mão de metal.
 
-— Mesmo a minha memória não conserva tudo que vivi. Há pessoas que certamente me conheceram e das quais não consigo lembrar o nome. Isso não significa que a companhia delas não tenha feito diferença.
+— E eu? Como sabe que não aconteceu a mesma coisa comigo naquele rio?
 
-Fiquei olhando pro reflexo do meu rosto.
+— Seu organismo estava preservado o bastante para que eu pudesse reanimá-lo. Você acordou reconhecendo boa parte do que havia vivido.
+
+— Mas se você tivesse colocado as lembranças de outro sujeito na minha cabeça, eu ia saber?
+
+Ela demorou um pouco a responder.
+
+— Não fiz isso, Jasmey. Consegue visualizar meu laboratório quando pensa em Dekraaz, não consegue? Pois imagine ter essa mesma certeza a respeito de um lugar onde nunca esteve. Como distinguiria uma lembrança sua de outra que lhe houvessem dado?
+
+Lembrei da pergunta que ela tinha me feito antes de eu sair daquele laboratório. Naquela volta, nem tinha me dado ao trabalho de responder direito.
+
+Tentei lembrar da primeira vez que tinha visto o Sr. Peron. Da cara da Amanda quando a conheci. Tinha lembranças dos dois. Não sabia quais eram as primeiras. Tentei ir mais pra trás e acabei lembrando de uma porrada de histórias que o Jelles me contava.
+
+— Então, se tiraram as lembranças da Amanda, a mulher que eu conheci deixou de existir?
+
+A Engenheira ajeitou os óculos.
+
+— E você, que a conheceu antes, ainda é a mesma pessoa que ela conheceu?
+
+Olhei pro braço de metal. Tinha um outro sujeito com quem podia conversar a respeito daquela merda.
+
+— O Seel perdeu um monte de lembrança. Tem uma mulher em Noxara que conhecia ele antes. O cara nem lembra de ter morado com ela.
+
+— E você o considera seu amigo?
+
+— Claro, porra.
+
+— Se ele recuperasse aquelas lembranças, gostaria que esquecesse tudo que viveu com vocês desde então?
+
+Balancei a cabeça. Nunca tinha perguntado ao Seel se queria voltar a ser o sujeito que tinha sido antes de conhecer a gente.
+
+— Queria que a Amanda voltasse a ser como era.
+
+— E ela quer?
+
+Não sabia. Tinha desejado tanto que aquela mulher me reconhecesse que nem tinha pensado no que aconteceria com as lembranças que carregava agora.
+
+— Se a Silver conseguisse fazer ela lembrar de mim, não ia ser a mesma coisa que fizeram com ela?
+
+— Lembre-se de que não está tentando consertar uma articulação. Se Amanda não puder decidir o que fazer com aquilo que lhe mostrarem, o que terá mudado para ela?
+
+Olhei pro vidro. Queria que a Amanda soubesse a verdade. Mas também queria que voltasse comigo. Não eram a mesma coisa.
 
 — Queria lembrar de um monte de coisa que eu devia saber.
 
@@ -298,7 +362,7 @@ Fiquei olhando pro reflexo do meu rosto.
 
 — Sobre mim. Sobre o Vek. Sobre a Amanda. Porra, tem um monte de criança lá dentro que pode nem saber de onde veio. A gente cresceu ouvindo que era melhor que os outros. Saía daquela nave pra matar gente que nunca tinha feito porra nenhuma pra gente.
 
-A mulher não respondeu. Lembrei do pântano de Dekraaz e da porra de espada do Jelles atravessando meu corpo.
+A mulher não respondeu. Lembrei do pântano de Dekraaz e da espada do Jelles atravessando meu corpo.
 
 — Você viu o que a gente fez naquele planeta. Mesmo assim me trouxe de volta.
 
@@ -318,7 +382,9 @@ Não consegui continuar olhando pra ela.
 
 A mulher esperou que eu continuasse.
 
-— Naquela hora o Hardman tava berrando pra eu sair da nave. Eu tinha um canhão funcionando e achava que ainda dava pra vencer. Puta merda, nem conseguia acertar aquela porra de nave direito.
+— Naquela hora o Hardman tava berrando pra eu mandar o cara sair do canhão. Eu ainda achava que dava pra tirar a Fera de lá. Enquanto eu tava mandando o pessoal atirar, o O’reilly tava levando os feridos pras docas.
+
+Apertei os dedos da mão boa contra o joelho. Tinha ouvido a voz do barbudo desaparecer do comunicador. Toda vez que tentava dormir, lembrava daquela despedida.
 
 A mulher aproximou a cadeira da minha.
 
@@ -328,17 +394,19 @@ Olhei para o reflexo do meu braço no vidro.
 
 — Se voltar pra lá, vou perder mais gente.
 
-— É possível.
+A mulher não respondeu logo. Olhou pras próprias mãos.
+
+— Queria poder lhe garantir que isso não aconteceria, Jasmey.
 
 Olhei pra ela. Esperava que me dissesse alguma coisa diferente.
 
 — Por que me deu outra oportunidade, então?
 
-— Porque você havia escolhido salvar alguém, mesmo quando sabia o que poderia lhe acontecer.
+— Porque escolheu agir de acordo com a própria consciência, Jasmey. Foi o que lhe disse quando acordou em Dekraaz.
 
 — E se eu não tivesse conseguido?
 
-— A escolha teria sido a mesma, querido.
+— A escolha teria sido a mesma.
 
 Lembrei de quando o Jelles mandou que atirássemos em todos aqueles dekraazianos. Lembrei também dos dekraazianos que estavam vivos quando me recusei a obedecer. Não fazia a menor ideia de onde estariam agora.
 
@@ -348,17 +416,55 @@ Lembrei de quando o Jelles mandou que atirássemos em todos aqueles dekraazianos
 
 — Tem. Uma porrada delas.
 
-— Então ainda há tempo para fazer alguma coisa por elas.
+— E se algumas quiserem continuar na Lebargan depois de saber o que aconteceu?
+
+Pensei no Vek. Tinha passado uma porrada de tempo querendo provar que o sujeito tava errado. Nunca tinha pensado que, mesmo sabendo de tudo, ele pudesse escolher ficar.
+
+— Pelo menos elas precisam saber que podem sair.
+
+— Então, Jasmey, ainda há tempo.
 
 Olhei pra mulher.
 
-— Não consigo tomar a Lebargan.
+— Não consigo tomar a Lebargan, Engenheira. Perdi a Fera, perdi as chaves. Foi tudo à toa, porra.
 
-— Foi isso que disse que queria fazer por elas?
+— Não foi à toa que o salvei em Dekraaz, Jasmey Badrock. Nem foi à toa que vim procurá-lo. E não acredito que seus amigos tenham feito tudo o que fizeram apenas para que você se tornasse capitão daquela nave.
 
-Fiquei olhando pra estrela.
+Olhei pra mulher.
 
-Não precisava ter todas as porras de canhões da Fera funcionando pra tirar uma criança daquela nave. O Sr. Peron tinha conseguido me entregar a chave escondida dentro de um orbe quando todo mundo achava que ele não podia fazer mais nada. O Eric tinha me ajudado a sair da Lebargan quando eu já tinha perdido quase tudo. E o Seel ainda tava lá.
+— Eles morreram, Engenheira.
+
+— Eu sei. Não posso lhe dizer que precisavam morrer. Mas o que o homem que tentava tirar os feridos da sua nave queria que acontecesse com aquelas pessoas?
+
+— Queria que saíssem de lá.
+
+A mulher assentiu.
+
+— E o que você queria quando desobedeceu às ordens em Dekraaz?
+
+Lembrei dos dekraazianos que ainda estavam vivos quando me voltei contra o Jelles. Naquela época eu não queria porra de nave nenhuma.
+
+— O Sr. Peron me mandou uma mensagem antes de morrer. Tinha uma palavra nela. Desacorrentar.
+
+— E o que pretende desacorrentar, Jasmey? Uma nave ou as pessoas que vivem nela?
+
+Olhei pro vidro. A Lebargan tava cheia de gente que nunca tinha conhecido outro lugar.
+
+— Os Dales acreditam numa porrada de coisa que enfiaram na cabeça deles desde pequenos.
+
+— E que melhor maneira de desacorrentar uma mente do que permitir que a pessoa se lembre daquilo que lhe tiraram? E, quando já não for possível recuperar suas lembranças, ajudá-la a descobrir o que realmente aconteceu?
+
+— A Silver...
+
+— Talvez possa ajudar, se quiser. Mas você me falou dos registros que encontraram. Há coisas que pode mostrar aos seus antigos companheiros sem pedir nada à menina. Pense nas crianças. Elas merecem saber de onde vieram, mesmo que não consigam se lembrar.
+
+Fiquei olhando pra estrela. Tinha pensado uma porrada de vezes no que faria quando todos os Dales recebessem minhas ordens. Nem tinha pensado no que fariam se não precisassem receber ordens de ninguém.
+
+— Ainda quero tomar a Lebargan, Engenheira. Mas quero que aqueles caras possam sair de lá se quiserem. E que nenhuma criança tenha que passar pela mesma merda que a gente passou.
+
+— Então comece pelas pessoas, Jasmey. Talvez encontre dentro daquela nave gente que queira o mesmo que você.
+
+Não precisava ter todas as porras de canhões da Fera funcionando pra começar a tirar aquelas pessoas de lá. O Sr. Peron tinha conseguido me entregar a chave escondida dentro de um orbe quando todo mundo achava que ele não podia fazer mais nada. O Eric tinha me ajudado a sair da Lebargan quando eu já tinha perdido quase tudo. E o Seel ainda tava lá.
 
 — Preciso falar com o Hardman.
 
@@ -366,43 +472,19 @@ A Engenheira levantou-se.
 
 — Gostaria de conversar com ele.
 
-— Porra, vai gostar do sujeito. Vive falando um monte de coisa que ninguém entende.
+— Ele tem os registros que a gente encontrou. Quero ouvir o que vocês conseguem descobrir juntos.
 
-— Imagino que você não seja o melhor ouvinte.
+Fomos juntos até a oficina. Kurt estava examinando uma das peças que o Tessel havia deixado na bancada. Pedi que guardasse o contato da Engenheira pra eu levar ao Hardman quando voltasse a Noxara.
 
-— O desgraçado também acha isso.
+— Quero que ele mostre a ela o que a gente encontrou em Silens. Os registros da Ala 66 e as informações da menina.
 
-Ela começou a rir.
+A Engenheira abriu o aparelho que trazia e mostrou ao rapaz a identificação pela qual poderiam falar com ela.
 
-Fomos juntos até a oficina. Hardman estava sentado perto da bancada, com Kurt. O engenheiro levantou a cabeça quando nos viu.
+— Gostaria também de consultar as leituras realizadas por sua amiga em Abissar, Jasmey. Se possível, de guardar algumas informações para estudá-las.
 
-— Encontrou-o?
+— Esses exames são da menina. Se quiser levar uma cópia, pergunta pra ela quando encontrar.
 
-— Sim — respondeu a mulher.
-
-Puxei um banco.
-
-— Hardman, mostra pra ela os registros de Silens. Aqueles da menina e os da Ala 66.
-
-O sujeito olhou pra mim.
-
-— Posso mostrar as cópias que Nox nos entregou. Ainda há partes que não conseguimos interpretar.
-
-Ele abriu o painel. A Engenheira ficou ao lado dele enquanto o sujeito explicava como Nox havia relacionado as entregas à Lebargan. Kurt trouxe outro assento e ficou perto da bancada.
-
-Dessa vez esperei que o engenheiro terminasse.
-
-A mulher fez algumas perguntas sobre a forma como tinham obtido os registros. Hardman mostrou as partes em que faltavam informações. Ela examinou as imagens de Silver e pediu que o engenheiro lhe mostrasse as leituras que Vivian tinha conseguido realizar em Abissar.
-
-— Gostaria de guardar estas duas informações — disse ela. — Posso?
-
-Hardman olhou pra mim.
-
-— Esses exames são da menina — falei. — Se quiser levar uma cópia, pergunta pra ela quando encontrar.
-
-A Engenheira assentiu e pediu que o engenheiro conservasse apenas o contato pelo qual poderiam falar com ela. Hardman encaminhou a identificação do relé que utilizávamos em Noxara.
-
-Kurt perguntou se pretendia viajar até lá.
+A mulher assentiu. Kurt anotou o contato e perguntou se pretendia viajar até Noxara.
 
 — Ainda tenho coisas a fazer nesta região. Se estiverem de acordo, gostaria que avisassem Vivian e Silver de que nos encontramos.
 
@@ -412,49 +494,19 @@ Ela olhou pro meu braço mais uma vez.
 
 — Cuide dele, Jasmey.
 
-— O Hardman cuida.
+— Vou cuidar.
 
-O engenheiro levantou os olhos.
+Ela estendeu a mão. Apertei-a com a minha esquerda.
 
-— Desde que não o utilize para destruir outra articulação.
-
-— Tá vendo? — falei pra mulher.
-
-Ela riu. Depois estendeu a mão. Apertei-a com a minha esquerda.
-
-— Foi bom encontrá-lo novamente, querido.
+— Foi bom encontrá-lo novamente, Jasmey.
 
 — Valeu, Engenheira.
 
 A mulher deixou a oficina acompanhada do Kurt, que ia levá-la à doca. A Segunda Chance ainda aguardava a conclusão da transferência de carga. Ela retornaria com o transporte.
 
-Hardman voltou a olhar pro painel.
+Fiquei na oficina durante um tempinho. Queria voltar pra Noxara. Precisava conversar com o Hardman e ouvir o que o pessoal tinha a dizer. Não ia mandar outra nave contra a Lebargan. Queria tirar o Seel e aquelas crianças de lá e mostrar os registros à Amanda. O que ela fizesse depois disso seria decisão dela.
 
-— Jasmey, o que pretende fazer?
-
-Sentei ao lado dele.
-
-— Como tá a perna, Hardman? Consegue viajar?
-
-— Se conseguir manter a perna apoiada.
-
-— Queria voltar pra Noxara. Precisamos falar com o Nox e com aquele pessoal.
-
-O sujeito esperou que eu explicasse o restante.
-
-— Não vou mandar a porra de outra nave contra a Lebargan, Hardman. A gente tem que descobrir como tirar o Seel e as crianças de lá. Depois vejo o que faço com a Amanda.
-
-Hardman assentiu.
-
-— Posso começar a conferir o que será necessário.
-
-— Mas espera a gente conversar com o pessoal, tá? O Kord vai querer ajudar também.
-
-O engenheiro olhou pra mim.
-
-— Certamente.
-
-Deixei-o trabalhando e fui procurar Kurt. Encontrei o sujeito junto à entrada da doca, olhando pela abertura que dava acesso à plataforma. A Segunda Chance começava a recolher a rampa.
+Fui procurar Kurt. Encontrei o sujeito junto à entrada da doca, olhando pela abertura que dava acesso à plataforma. A Segunda Chance começava a recolher a rampa.
 
 — Kurt.
 
@@ -466,24 +518,38 @@ Olhei pro sujeito. Tava com os olhos vermelhos.
 
 — Como tá o pessoal?
 
-— A gente tá tentando acertar as coisas.
+— A gente tá tentando acertar as coisas. O Tessel ainda tá falando com a clínica. Quer ver se consegue cancelar a próxima consulta.
 
-Assenti. Não sabia o que dizer a respeito da Luna. O rapaz também não parecia particularmente interessado em conversar sobre o assunto.
+— Que clínica?
+
+Kurt olhou pra abertura da doca.
+
+— Uma que tinha aceitado tentar outro tratamento. A Luna pagou parte dele com o adiantamento daquele serviço em Valon, Badrock.
+
+Demorei um pouco pra entender de que serviço o sujeito tava falando.
+
+— O dinheiro que vocês receberam pra entregar a gente?
+
+Ele assentiu.
+
+— Ela ainda precisava pagar o restante. Não queria que a gente ficasse sem dinheiro pra viajar também.
+
+Fiquei olhando pras mãos do Kurt. Lembrei da mulher ao meu lado naquela praia, perguntando se eu queria ficar mais um pouco. Tinha passado tantas voltas tentando entender por que ela precisava tanto daquele dinheiro.
+
+— O tratamento não adiantou?
+
+— Não, cara.
+
+Kurt esfregou os olhos com a manga da camisa. Não soube o que dizer. Fiquei junto dele, olhando pra doca.
 
 — Quando a Hex conseguir liberar uma nave, quero pedir que me deixe em Noxara, cara.
 
 Kurt olhou pra abertura. A Segunda Chance começou a se afastar da plataforma.
 
-— Vou falar com a Hex. Dá pra mandar o Lias antes com o pessoal que tá levando material, se ele quiser. Depois te levo.
+— Vou falar com a Hex e com o Tessel. Tem uma carga de material que a gente precisa levar pra lá. Assim que conseguir uma nave, te levo junto.
 
-— Pergunta pra ele.
-
-O sujeito assentiu.
-
-— Pode deixar.
+— Valeu, cara.
 
 Fiquei mais um tempo junto do Kurt. Tinha vontade de voltar ao quarto da Luna, mas sabia que o pessoal ainda tava acertando o que fariam. Pedi ao rapaz que me avisasse se precisassem de ajuda.
 
-Antes de sair da doca, pedi que Hex encaminhasse uma mensagem pro Kord pelo contato que utilizavam com a Costurada.
-
-— Careca, fala pro pessoal que tô voltando.
+Antes de sair da doca, pedi ao Kurt que me avisasse assim que soubesse quando poderíamos viajar. Queria ver o pessoal de novo.

@@ -60,7 +60,7 @@ Zekko marcou o intervalo em que a Fera voltaria a passar sobre a área.
 
 O barbudo agradeceu. Ainda tava usando a faixa no pulso e precisou que o sujeito o ajudasse a levar duas reservas de ar até a doca. Vivian foi atrás deles com a bolsa médica.
 
-Hardman tinha conseguido substituir parte das ferramentas perdidas no cinturão com o que ainda havia nos depósitos. Separou as reservas de ar e os cabos. Buni levou comida e uma lanterna de mão. Encontrei Seel debaixo da Costurada, ajudando o piloto auxiliar a conferir os apoios. Estendeu a mão pra que eu lhe passasse uma ferramenta. O piloto me mostrou a peça na bancada.
+Hardman tinha conseguido substituir parte das ferramentas perdidas no cinturão com o que ainda havia nos depósitos. Separou as reservas de ar e os cabos. O’reilly mandou colocar na Costurada um recipiente com algumas das peças de reposição que havia separado pra negociar nos postos. Se precisássemos parar longe da Fera, teríamos com que pagar o abastecimento. Buni levou comida e uma lanterna de mão. Encontrei Seel debaixo da Costurada, ajudando o piloto auxiliar a conferir os apoios. Estendeu a mão pra que eu lhe passasse uma ferramenta. O piloto me mostrou a peça na bancada.
 
 — Seel, depois que terminar aí, vê se não tem mais buraco nessa merda. O Zekko vai me encher o saco se encontrar outro.
 
@@ -68,9 +68,7 @@ O androide apertou a última conexão e saiu debaixo da subnave.
 
 Entramos os oito com o piloto auxiliar. O sujeito ficou no assento ao lado do meu e me mostrou a trajetória que havia preparado com Hardman. O engenheiro ia acompanhar as leituras da parte de trás da cabine. Seel permaneceu próximo aos dois assentos, preso ao suporte de segurança, com acesso aos instrumentos.
 
-Kord instalou-se atrás de mim, com o Cronógrafo sobre uma pequena superfície que permitia fixar o aparelho. O careca conservou a projeção de Silens disponível. Genrir sentou-se ao lado do Buni, que havia começado a abrir um recipiente de comida.
-
-Genrir olhou pro recipiente que Buni acabara de abrir.
+Kord instalou-se atrás de mim, com o Cronógrafo sobre uma pequena superfície que permitia fixar o aparelho. O careca conservou a projeção de Silens disponível. Genrir sentou-se ao lado do Buni e ficou olhando pro recipiente de comida que o grandalhão acabara de abrir.
 
 — Se a gente ficar preso lá embaixo, vou ter que te comer, grandalhão. Você tá acabando com a comida antes de sair da nave.
 
@@ -94,11 +92,9 @@ O casco começou a vibrar. Reduzi o impulso conforme a indicação que ele me mo
 
 — São partículas em suspensão. Continue reduzindo a velocidade.
 
-Acionei a iluminação externa. Vi uma porrada de pontos claros atravessarem a projeção. A luz refletia nas partículas mais próximas, e mal conseguia distinguir o que havia depois delas.
+Acionei a iluminação externa. A luz refletia nas partículas mais próximas, e mal conseguia enxergar o que havia depois delas. Desliguei um dos focos, mas continuava sem conseguir distinguir a superfície.
 
 — Que merda.
-
-Experimentei desligar um dos focos. A imagem melhorou um pouco, mas continuava sem referência de superfície.
 
 Kord chamou minha atenção pra posição que aparecia no Cronógrafo.
 
@@ -108,7 +104,7 @@ O careca tornou a mexer no aparelho.
 
 — Porra. Agora até a Fera sumiu daqui.
 
-Hardman pediu ao piloto que conservasse o mapa de altitude diante de mim. O sujeito abriu outra leitura, mostrando o movimento do ar. Tivemos de compensar o deslocamento lateral quando uma corrente atingiu a Costurada. Genrir agarrou a lateral do assento.
+O piloto manteve o mapa de altitude diante de mim e me ajudou a compensar o deslocamento lateral quando uma corrente atingiu a Costurada. Genrir agarrou a lateral do assento.
 
 — Ô, Badrock, tem alguma porra pra segurar aqui que não seja o Buni?
 
@@ -126,19 +122,13 @@ Aproximei o rosto do visor. Tava tudo escuro.
 
 — Pois manda essa estrela trabalhar, Hardman.
 
-O piloto indicou uma elevação à frente. Desviei pra direita. Em seguida, a leitura mostrou que tínhamos espaço suficiente pra descer mais um pouco.
-
-Seel inclinou a cabeça.
+Desviei de uma elevação. O instrumento dianteiro indicava que podíamos continuar descendo, mas Seel chamou a atenção do Hardman.
 
 — A altura indicada pelo instrumento dianteiro difere da leitura inferior.
 
-Hardman pediu que repetisse a comparação. Uma das linhas na projeção se deslocou e voltou à posição anterior.
+O piloto colocou as duas projeções na mesma tela. Havia um retorno bem mais fraco abaixo da indicação principal.
 
-— Jasmey, mantenha a altitude.
-
-— Tô mantendo.
-
-O piloto abriu a leitura inferior na tela diante de mim. Havia um retorno bem mais fraco, aparecendo abaixo da indicação principal. Hardman tentou ampliar a imagem.
+— Jasmey, mantenha a altitude enquanto examino isso.
 
 A Costurada atravessou uma corrente descendente. Senti a pressão contra as correias e aumentei o impulso pra compensar. O aviso de proximidade começou a soar.
 
@@ -148,11 +138,9 @@ Acionei os propulsores. A nave inclinou-se, e uma porrada de material escuro pas
 
 — PORRA!
 
-Hardman mandou que continuássemos subindo. Consegui recuperar a altura, embora o instrumento principal ainda mostrasse espaço livre abaixo de nós. O engenheiro desligou aquela projeção e pediu que o piloto utilizasse apenas as leituras que Seel havia indicado.
+Quando recuperamos a altura, Hardman desligou a projeção do instrumento dianteiro.
 
-— Porra, Hardman, tinha alguma coisa ali que essa merda de instrumento não mostrava!
-
-— O primeiro retorno parece vir de uma camada de material suspenso. Estávamos seguindo a leitura errada. O segundo é o que precisamos acompanhar.
+— O primeiro retorno parece vir de uma camada de material suspenso. Estávamos seguindo a leitura errada. Vamos utilizar a que Seel indicou.
 
 Pedi ao piloto que me mostrasse a parte inferior do casco. O sujeito abriu a imagem dos apoios. Havia sujeira acumulada na proteção inferior, mas os indicadores não apontavam avaria.
 
@@ -168,9 +156,7 @@ Olhei pro piloto. O sujeito mantinha uma das mãos sobre o controle auxiliar.
 
 Ouvi Genrir resmungar atrás de mim.
 
-Desci tão devagar que o piloto reclamou do consumo de energia. Seel continuou comparando as leituras até Hardman encontrar uma região de retorno mais estável.
-
-Kord só conseguiu recuperar um fragmento da transmissão antes de perder tudo novamente. Aterrissaríamos perto da última posição estimada. A partir dali teríamos de confiar no que conseguíssemos encontrar a pé.
+Desci tão devagar que o piloto reclamou do consumo de energia. Com a ajuda de Seel, Hardman encontrou uma região de retorno mais estável perto da última posição estimada por Kord. O careca ainda conseguiu recuperar um fragmento da transmissão antes de perdê-la novamente. A partir dali teríamos de procurar a fonte a pé.
 
 Estendi os apoios. Reduzi o impulso até sentir uma pequena vibração atravessar o assento. Um dos indicadores ficou verde. Esperei os outros confirmarem o contato com o chão antes de desligar os propulsores.
 
@@ -178,7 +164,7 @@ Estendi os apoios. Reduzi o impulso até sentir uma pequena vibração atravessa
 
 Enquanto o piloto conferia a estabilidade dos apoios, Hardman examinou as leituras da atmosfera.
 
-— Mantenham os trajes fechados. Não posso garantir que seja seguro respirar lá fora. Os filtros moleculares não foram testados com a composição que encontramos. E quero que protejam os equipamentos da precipitação.
+— Quem precisa respirar deve manter o traje fechado. Os filtros moleculares não foram testados com a composição que encontramos. Seel, proteja as conexões externas da precipitação.
 
 Buni se inclinou para enxergar a imagem lateral.
 
@@ -194,7 +180,7 @@ O’reilly tentou falar com a Fera. O comunicador ainda recebia uma transmissão
 
 O piloto se ofereceu pra ficar na Costurada. Precisava verificar os apoios e conservar a nave disponível pra partida. Hardman pediu que não saísse enquanto estivesse sozinho e deixou com ele uma cópia da rota prevista.
 
-Vestimos os trajes. Vivian ajudou O’reilly a fechar a proteção junto ao punho, tomando cuidado com a faixa que permanecia debaixo da roupa. Coloquei o tricórnio no compartimento junto ao meu assento e conferi se a chave continuava presa no bolso interno da jaqueta antes de vestir o restante da proteção.
+Seel protegeu as conexões expostas do braço e ajustou o cinto de segurança enquanto vestíamos os trajes. Vivian ajudou O’reilly a fechar a proteção junto ao punho, tomando cuidado com a faixa que permanecia debaixo da roupa. Coloquei o tricórnio no compartimento junto ao meu assento e conferi se a chave continuava presa no bolso interno da jaqueta antes de vestir o restante da proteção.
 
 Conferi a pistola junto ao suporte do traje enquanto Genrir distribuía os cabos curtos que havíamos utilizado durante a exploração das naves. O caolho trazia a própria arma. O sujeito fez questão de prender um deles ao meu traje.
 
@@ -236,9 +222,7 @@ Caminhávamos com os cabos presos entre nós. Genrir ia perto do Seel, e eu vinh
 
 A chuva aumentou. Tinha água escorrendo pela proteção do meu pescoço e acumulando-se junto aos fechos dos braços. Porra, eu nunca tinha sentido falta de um limpador no capacete.
 
-Seel pediu que parássemos. Genrir repetiu o aviso pelo comunicador, e senti o cabo afrouxar.
-
-O cabo esticou quando tentei me aproximar mais. Seel apontou pra frente. Aproximei a luz do chão e vi que havia uma abertura entre as pedras. O material escuro escorria pra dentro dela. Joguei uma pedrinha na direção da abertura. Ouvi-a bater algumas vezes antes de perder o som.
+Seel pediu que parássemos, e Genrir repetiu o aviso pelo comunicador. Tentei me aproximar mais, mas o cabo preso ao meu traje esticou. O androide apontou pra frente. Aproximei a luz do chão e vi que havia uma abertura entre as pedras. O material escuro escorria pra dentro dela. Joguei uma pedrinha na direção da abertura. Ouvi-a bater algumas vezes antes de perder o som.
 
 — Dá pra passar pelo lado esquerdo — disse Seel.
 
@@ -296,6 +280,8 @@ Uma das patas desceu perto da borda. Só consegui iluminar uma das quatro unhas.
 
 Ele obedeceu. O bicho parou de procurar naquele lado.
 
+— Olha aqueles fios, Hardman — cochichou Buni. — Procuram no chão. Quando o Genrir se mexeu, vieram pra cá.
+
 Hardman aproximou a boca do comunicador.
 
 — Deve perceber as vibrações. E está emitindo pulsos que saturam os receptores. Não consigo dizer se procura presas ou se está defendendo o território.
@@ -312,7 +298,13 @@ Kord pegou uma pedra e arremessou-a contra uma placa solta. A cabeça virou na d
 
 — Dá pra fazer essa merda barulhar mais.
 
-Buni encontrou uma barra caída perto da depressão. Seel levou-a até a borda sem bater nas pedras. O’reilly passou um cabo de reserva pelo metal, e o androide posicionou a barra sobre a placa, na direção da abertura. Kord puxou a outra extremidade. O metal raspou na pedra e a criatura investiu contra o ruído.
+— A pedra para de fazer barulho logo que cai, Kord. Tem que continuar fazendo barulho lá enquanto a gente sai daqui.
+
+Buni encontrou uma barra caída perto da depressão e apontou pra placa que o careca tinha acertado.
+
+— Dá pra arrastar isso ali?
+
+Seel levou-a até a borda sem bater nas pedras. O’reilly passou um cabo de reserva pelo metal, e o androide posicionou a barra sobre a placa, na direção da abertura. Kord puxou a outra extremidade. O metal raspou na pedra e a criatura investiu contra o ruído.
 
 O chão tremeu. O bicho esmagou a placa e a barra com a ponta de uma das unhas. A rocha junto à abertura rachou, e Kord teve de largar o cabo pra não ser arrastado. Quando os filamentos se abriram, outro pulso fez as indicações desaparecerem do meu visor.
 

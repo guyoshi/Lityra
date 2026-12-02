@@ -214,17 +214,27 @@ Hardman tava parado perto da entrada. Não tinha percebido quando chegara.
 
 — Não quero que façam a outros mundos o que fizeram em Kaséia. Se pudermos impedir isso, eu vou ajudar.
 
-Ele não me chamou de amigo. Não precisava.
+Olhei pro sujeito.
 
-— Ainda quero ver minha mãe — disse O’reilly. — Mas não vou virar as costas pra vocês agora, irmão.
+— Mesmo depois daquela nossa conversa, Hardman?
+
+— O que me contou não muda o que acontece com as pessoas naquela nave, Jasmey. Só espero que não volte a esconder algo assim de mim.
+
+Assenti. Não ia pedir que o sujeito me perdoasse de novo.
+
+— Ainda quero ver minha mãe — disse O’reilly. Olhou pra Amanda. — Se meus irmãos estivessem presos naquela nave, ia querer que alguém tentasse tirar os dois de lá. Posso ajudar vocês, irmão.
 
 Kord olhou pro compartimento de carga.
 
-— Passei dez momentos obedecendo àquele filho da puta da Fera. Não saí de lá pra ganhar outro dono, Badrock. Se começar com essa merda, eu caio fora.
+— Ainda quero voltar pra Sajir, Badrock. Mas gosto desses desgraçados aqui. — O careca apontou pro Buni e pro Hardman. — Passei dez momentos obedecendo àquele filho da puta da Fera. Não saí de lá pra ganhar outro dono. Se começar com essa merda, eu caio fora.
 
 Genrir se aproximou.
 
-— Ainda acho você um merda. Mas tem muito Dale que não acha. Eu vi o que aconteceu depois que te deram por morto. Talvez aquele pessoal finalmente consiga fazer alguma coisa.
+— Ainda acho você um merda. Mas tem muito Dale que não acha. Eu vi o que aconteceu depois que te deram por morto. O Jelles mandou me torturar porque não quis aceitar uma missão. E tinha um monte de gente lá que também tava de saco cheio.
+
+Genrir ajeitou a roupa perto do curativo.
+
+— Se der pra fazer alguma coisa por eles, tô dentro.
 
 Buni olhou pro chão. Vivian tocou o braço dele.
 

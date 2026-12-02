@@ -44,6 +44,12 @@ Buni abriu a embalagem, e Vivian se aproximou pra ajudá-lo. Luna veio até mim.
 
 — Tô esperando o povo acabar lá.
 
+— Te mandei a música ontem, viu?
+
+Abri o comunicador. Lá tava a Última Luz, perdida no meio das notificações de abastecimento.
+
+— Depois eu escuto, princesa.
+
 Ela me beijou, e eu passei a mão pela cintura dela, puxando-a contra mim. Luna agarrou minha gola e correspondeu antes de se afastar.
 
 — Vai buscar tuas coisas, querido.
@@ -64,7 +70,7 @@ Ela apontou pra identificação de uma embarcação que havia pousado pouco ante
 
 — Eu sei. O piloto também não desembarcou. Só pediu autorização pra permanecer na plataforma.
 
-A identificação não me dizia porra nenhuma. Vetor Mudo, subnave comercial de um sistema cujo nome eu nunca tinha ouvido.
+A identificação não me dizia nada. Vetor Mudo, subnave comercial de um sistema cujo nome eu nunca tinha ouvido.
 
 — Vai ver tá esperando alguém.
 
@@ -154,7 +160,7 @@ O sujeito parou.
 
 — Jasmey Badrock.
 
-Foi a primeira vez que ouvi aquela voz. Era bastante calma. Não parecia vir de um sujeito que tinha tentado arrancar a porra do meu braço duas vezes.
+Foi a primeira vez que ouvi aquela voz. Era bastante calma. Não parecia vir de um sujeito que tinha tentado arrancar meu braço duas vezes.
 
 — Tu fala? Que porra tu quer comigo?
 
@@ -192,7 +198,7 @@ O androide apareceu na entrada. Amanda atirou. A proteção do peito dele soltou
 
 O desgraçado virou-se pra mim. Agarrei um recipiente vazio e o arremessei contra ele. O sujeito afastou a caixa com o braço. Atirei de novo, dessa vez quando ele não tinha a proteção diante do rosto. O disparo atingiu a lateral da cabeça. Ele cambaleou.
 
-Achei que finalmente tivesse encontrado um lugar naquela porra de armadura que desse pra danificar. Avancei com a faca antes que ele recuperasse o equilíbrio.
+Achei que finalmente tivesse encontrado um lugar naquela armadura que desse pra danificar. Avancei com a faca antes que ele recuperasse o equilíbrio.
 
 O sujeito segurou meu pulso esquerdo antes que conseguisse acertá-lo. Tentei atingir seu peito com o braço de metal, mas ele desviou, agarrou a proteção da articulação e torceu meu braço. Senti uma dor do caralho perto do ombro. A faca caiu. O androide me jogou contra a estrutura de carga. Ouvi o estalo de uma das peças que Hardman tinha substituído.
 
@@ -200,7 +206,7 @@ Tentei me levantar, mas o sujeito colocou a mão sobre meu peito e me empurrou d
 
 — Onde está a chave?
 
-Parei de tentar levantar. Até aquele momento, a recompensa do Mestre Estelar era a melhor explicação que tinha pra aquele filho da puta.
+Parei de tentar levantar. Até aquele momento, a recompensa do Mestre Estelar era a melhor explicação que tinha praquele sujeito.
 
 — Que porra de chave?
 
@@ -258,7 +264,7 @@ Amanda empurrou Hardman pra frente. Genrir começou a atirar da plataforma. Kord
 
 — Não fica aí, imbecil!
 
-O androide avançou entre as caixas. Atirei com a mão esquerda. O desgraçado se abaixou e desapareceu atrás de uma das estruturas.
+O androide avançou entre as caixas. Atirei com a mão esquerda. O androide se abaixou e desapareceu atrás de uma das estruturas.
 
 Perdi o sujeito de vista por um instante. Uma caixa veio voando na nossa direção antes que conseguisse descobrir onde ele tava.
 
@@ -282,7 +288,7 @@ Agarrei a proteção da plataforma e puxei meu corpo pra cima. O braço de metal
 
 — PUTA MERDA, GENRIR, O BRAÇO!
 
-Genrir segurou minha mão esquerda e começou a puxar. Doía tanto que mandei o filho da puta parar. Amanda veio por trás de mim e afastou a proteção que prendia a articulação.
+Genrir segurou minha mão esquerda e começou a puxar. Doía tanto que mandei o Genrir parar. Amanda veio por trás de mim e afastou a proteção que prendia a articulação.
 
 — Agora, Genrir!
 
@@ -292,7 +298,7 @@ Empurrou meu braço pra cima enquanto ele me puxava. Caí de joelhos no piso da 
 
 Ela virou-se. O sujeito avançou. Amanda disparou duas vezes. A primeira acertou o peito dele. A segunda atingiu o piso quando o androide agarrou sua mão.
 
-Ela soltou a arma e acertou-lhe o rosto com a outra mão. O desgraçado a jogou contra uma caixa. Tentei descer de novo e senti Genrir puxar minha camisa com tanta força que quase caí de costas.
+Ela soltou a arma e acertou-lhe o rosto com a outra mão. Ele a jogou contra uma caixa. Tentei descer de novo e senti Genrir puxar minha camisa com tanta força que quase caí de costas.
 
 — ME SOLTA, PORRA!
 
@@ -330,7 +336,7 @@ O engenheiro tentou olhar através da fresta junto ao chão.
 
 — O controle está do outro lado. Por aqui não dá, Jasmey.
 
-Tive vontade de mandar que arrebentasse aquela merda de porta, mas nem conseguia bater nela com o braço direito.
+Tive vontade de mandar que arrebentasse aquela porta, mas nem conseguia bater nela com o braço direito.
 
 Luna apareceu com Kord e Grall. O grandalhão tava apoiado no ombro do careca, respirando com dificuldade.
 
@@ -452,7 +458,7 @@ Hardman assentiu.
 
 Genrir deu um soco na mesa. Kord olhou pro sujeito e perguntou se tinha certeza.
 
-— Sei lá, careca. Quem mais tu conhece que ia mandar alguém atrás da porra de uma chave da Lebargan?
+— Sei lá, careca. Quem mais tu conhece que ia mandar alguém atrás de uma chave da Lebargan?
 
 Buni tava sentado perto de Vivian. Tinha os olhos vermelhos.
 
@@ -466,7 +472,7 @@ Hardman tirou os óculos e esfregou o rosto.
 
 — Jasmey, nem sabemos se ele foi para a Lebargan.
 
-Olhei pra imagem da Fera que ainda tínhamos nos registros. Se a Amanda estivesse lá, aquela porra era a única coisa que eu conseguia imaginar chegando perto da Lebargan sem ser destruída.
+Olhei pra imagem da Fera que ainda tínhamos nos registros. Se a Amanda estivesse lá, era a única nave que eu conseguia imaginar chegando perto da Lebargan sem ser destruída.
 
 — Vamos a Valon.
 

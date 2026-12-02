@@ -28,7 +28,7 @@ O’reilly examinou as roupas que pendiam de uns ganchos junto à porta.
 
 — Só não demora, irmão.
 
-Os dois saíram. Hardman levou o Astrolábio consigo. Genrir ficou perto da porta, e Kord puxou o Cronógrafo da jaqueta. Apontou pra uma das indicações na projeção.
+Os dois saíram, levando o Astrolábio. Genrir ficou perto da porta enquanto Kord tirava o Cronógrafo da jaqueta e me mostrava uma das indicações.
 
 — Enquanto a gente tiver o sinal da Viga Verde, dá pra saber pra que lado voltar, Badrock.
 
@@ -52,7 +52,7 @@ Encontramos os dois perto da escada. O engenheiro apontou para uma abertura junt
 
 Hardman aproximou-se de um terminal. Havia uma relação de solicitações de trabalho, acompanhadas da identificação dos setores que as haviam enviado. O sujeito abriu o registro de uma unidade de refrigeração e mostrou ao O’reilly.
 
-O barbudo aproximou o painel e conferiu a identificação antes que Hardman terminasse de ampliar o registro.
+O barbudo reconheceu a identificação antes que Hardman terminasse de ampliar o registro.
 
 — É a unidade que a gente trouxe, irmão. Olha o número da sala aqui.
 
@@ -68,7 +68,7 @@ O’reilly olhou pro horário das duas retiradas.
 
 — Vou avisar que ainda pretendemos voltar com ele. Se o sujeito precisar sair antes, a gente procura a Costurada.
 
-O’reilly respondeu ao sujeito e guardou o comunicador. Hardman pediu que o acompanhássemos por outra escada.
+Depois de enviar a resposta, guardou o comunicador. Hardman pediu que o acompanhássemos por outra escada.
 
 O nível inferior era mais frio. As lâmpadas acendiam à medida que nos aproximávamos, e havia um cheiro de roupa molhada vindo de uma abertura. Buni parou junto à janela de uma sala. Lá dentro, um homem retirava pequenos recipientes de uma máquina e colocava-os sobre uma bancada.
 
@@ -83,6 +83,18 @@ Aproximei-me. Eram uns bichinhos compridos, com várias patas, que se mexiam den
 Olhei novamente pro recipiente. O homem que trabalhava lá dentro levantou a cabeça. Afastei o grandalhão da janela.
 
 — Depois pergunta o que é.
+
+Ouvi uma voz conhecida do outro lado do corredor.
+
+— Preciso da confirmação de que receberam a solicitação da capitã.
+
+Amanda caminhava ao lado de um funcionário de Silens. Usava a jaqueta com as insígnias da Lebargan e tinha o bracelete aberto diante do homem. Ele lhe mostrou alguma coisa no painel que carregava. Dei um passo pra sair de trás da parede.
+
+Genrir me puxou pelo braço.
+
+— Nem pensa, Badrock.
+
+A filha da mãe passou pela abertura sem olhar na nossa direção. Fiquei esperando que voltasse a aparecer até o caolho me empurrar pro outro lado do corredor.
 
 Hardman tava examinando uma porta junto a uma fileira de equipamentos. Havia um leitor de identificação e uma pequena placa com a inscrição ARQUIVO TÉCNICO. O engenheiro tentou utilizar a autorização que Floyd lhe arranjara. O painel recusou.
 
@@ -106,9 +118,7 @@ O homem apontou para o fim do corredor. O’reilly virou a imagem.
 
 O sujeito soltou um resmungo e saiu. O’reilly acompanhou-o até a esquina. Hardman segurou a porta enquanto entrávamos.
 
-A sala tinha várias mesas dispostas diante de uma parede cheia de pequenos painéis. Um deles exibia o registro de uma embarcação. Seel aproximou-se e examinou a identificação.
-
-Seel chamou-me para junto de um dos painéis.
+A sala tinha várias mesas dispostas diante de uma parede cheia de pequenos painéis. Seel reconheceu a identificação de uma embarcação numa das telas e chamou-me pra perto.
 
 — Veja esta sequência, Jasmey. Reconheço a identificação. Era utilizada por uma das equipes de reconhecimento da Lebargan.
 
@@ -120,7 +130,7 @@ Hardman abriu o arquivo de Nox. A identificação do setor de arquivamento coinc
 
 Kord tava olhando pra porta. Genrir se aproximou dele e fez um gesto indicando o corredor. Os dois ficaram junto à entrada, enquanto Vivian e Buni aguardavam entre as bancadas.
 
-Hardman encontrou um terminal que permanecia aberto. A tela mostrava uma série de solicitações de acesso. O engenheiro abriu o registro de Nox e tentou localizar a identificação correspondente.
+Hardman ocupou o terminal que o funcionário havia deixado aberto ao sair. A tela ainda mostrava as solicitações de acesso que o homem tinha autorização pra processar. O engenheiro abriu o registro de Nox e tentou localizar a identificação correspondente.
 
 A primeira pesquisa trouxe uma porrada de documentos. Havia relatórios sobre motores, equipamentos de transmissão e unidades de armazenamento. Em vários deles apareciam referências a outras instalações.
 
@@ -128,11 +138,9 @@ Apontei para os relatórios que se acumulavam na tela.
 
 — Porra, Hardman, se tiver que abrir cada um desses, a gente vai ficar aqui até o Floyd voltar de Noxara.
 
-O engenheiro restringiu a pesquisa à identificação que Nox havia fornecido.
+O engenheiro restringiu a pesquisa à identificação fornecida por Nox. Entre as solicitações, encontrou uma referência de arquivamento. O nome Estrela Silver aparecia numa das linhas, acompanhado de uma identificação que não reconheci.
 
-O engenheiro abriu uma das solicitações e encontrou um registro de arquivamento. O nome Estrela Silver aparecia numa das linhas, acompanhado de uma identificação que não reconheci.
-
-Hardman puxou o painel que trouxera na bolsa e começou a copiar o que conseguia acessar. Seel examinou as referências dos arquivos relacionados.
+Hardman puxou o painel que trouxera na bolsa. Os relatórios completos exigiam uma autorização que nem aquele terminal possuía, mas parte dos anexos das solicitações estava disponível para consulta. O engenheiro começou a copiá-los enquanto Seel examinava as referências.
 
 — Esta identificação também consta nos registros de minhas operações anteriores. Nastácia pediu que verificássemos as consultas referentes a ela.
 
@@ -166,7 +174,7 @@ Hardman ampliou a referência.
 
 — É uma assinatura de transmissão. Tente importar.
 
-O careca encostou o próprio instrumento no painel que Hardman utilizava. Depois de alguns ectons, a sequência apareceu entre os registros que já tinha guardado. Kord comparou as duas imagens e mostrou ao engenheiro a parte que havia conseguido conservar.
+O careca encostou o Cronógrafo no painel. Depois de alguns ectons, a sequência apareceu entre os registros que já tinha guardado.
 
 — Consegui copiar a sequência.
 
@@ -182,13 +190,11 @@ O engenheiro consultou a indicação de transferência. Alguns arquivos já havi
 
 CONSULTA EM ANDAMENTO.
 
-Hardman pegou o próprio painel. A tela da mesa ainda mostrava a relação dos registros solicitados quando Genrir chamou pelo comunicador.
+A tela da mesa ainda mostrava a relação dos registros solicitados. Uma miniatura do mapa do cinturão e a referência de Silver haviam aparecido na coluna de consultas recentes quando Genrir chamou pelo comunicador.
 
 — Não voltem pela escada. Tem dois homens subindo.
 
-O’reilly fechou a porta. Hardman guardou o painel e recuperou a bolsa. Aproximei-me de Kord, que tava conferindo os dados no Cronógrafo.
-
-Kord virou o Cronógrafo na minha direção. A sequência continuava registrada.
+O’reilly ficou junto à porta enquanto Hardman guardava o painel na bolsa. Kord mostrou-me o Cronógrafo. A sequência continuava registrada.
 
 — Tá aqui, Badrock. Vamos embora.
 
@@ -216,7 +222,15 @@ O homem ergueu o comunicador.
 
 — Segurança no nível inferior.
 
-Kord chamou Genrir. Tive de atravessar de volta a passagem pra alcançar o caolho, que nos esperava perto de uma porta. Vivian veio atrás de mim, e Buni conseguiu passar antes que o funcionário se aproximasse. O’reilly foi o último a deixar o corredor.
+Ouvi passos na escada. Amanda apareceu atrás do funcionário, com a mão junto à pistola. Quando me reconheceu, sacou a arma.
+
+— Amanda!
+
+A filha da mãe disparou. Abaixei-me atrás da parede e ouvi o golpe no revestimento. Levei a mão ao cinturão por instinto. A porra da pistola ainda tava na Fera.
+
+— BADROCK! — gritou Genrir, perto de uma porta. — ELA NÃO TÁ DO NOSSO LADO, PORRA!
+
+Kord puxou Vivian pra passagem. Atravessei o corredor atrás deles. Buni passou antes que Amanda conseguisse tornar a apontar a arma. O’reilly veio logo atrás, mantendo-se fora da linha de tiro.
 
 — GENRIR! — gritei.
 
@@ -224,7 +238,7 @@ Kord chamou Genrir. Tive de atravessar de volta a passagem pra alcançar o caolh
 
 O sujeito abriu a porta. Hardman passou com a bolsa junto ao peito. Seel fechou a abertura atrás de nós.
 
-— Tinha dois homens naquela escada, Badrock! Te avisei pelo comunicador e mandei o sinal pro Kord.
+— Tinha dois homens naquela escada, Badrock! Te avisei pelo comunicador e mandei o sinal pro Kord. E você ainda ficou lá esperando a Amanda conversar contigo!
 
 — Tinha que ter falado pra mim, caralho!
 
@@ -240,7 +254,7 @@ O’reilly tentou falar com Floyd. O piloto respondeu que haviam ordenado a susp
 
 — Não espera pela gente, Floyd — disse o barbudo. — Sai daí quando deixarem.
 
-O sujeito quis saber o que havia acontecido. O’reilly pediu que guardasse o comunicador e encerrou a conversa.
+O sujeito quis saber o que havia acontecido, mas o barbudo pediu que guardasse o comunicador e encerrou a conversa.
 
 — Puta merda.
 
@@ -250,11 +264,11 @@ Hardman apontou pra uma das aberturas.
 
 Kord abriu o Cronógrafo antes que eu perguntasse pela Costurada. O sinal da Viga Verde continuava aparecendo do outro lado da instalação. Não havia nenhum registro da nossa subnave.
 
-O’reilly consultou o horário combinado.
+O barbudo consultou o horário combinado.
 
 — Ainda falta meia hora. Precisamos chegar ao ponto de encontro.
 
-Buni abriu a porta que Hardman havia indicado. Do outro lado, havia uma sala estreita com suportes destinados aos trajes utilizados pelos trabalhadores. Dois deles estavam pendurados junto a um armário aberto. Tiramos os nossos das bolsas e começamos a vestir aquela merda.
+Buni abriu a porta que Hardman havia indicado. Do outro lado, havia uma sala estreita com suportes destinados aos trajes utilizados pelos trabalhadores. Dois deles estavam pendurados junto a um armário aberto. Tiramos os nossos das bolsas e começamos a vestir aquela merda. Seel ficou junto à entrada. Era o único de nós que podia sair sem aquilo.
 
 Vivian ajudou Kord a prender a proteção das costas. Hardman conferiu os fechos do Buni e pediu que o grandalhão se abaixasse pra ajustar o capacete. O’reilly tava colocando o próprio traje quando ouvimos um golpe na porta pela qual havíamos entrado.
 
@@ -296,13 +310,13 @@ Hardman acionou o bloqueio e apontou pro indicador.
 
 — Capacetes!
 
-Buni soltou a alça. Coloquei o meu capacete e fechei as conexões junto ao pescoço. O’reilly conferiu a vedação da Vivian. Kord guardou o Cronógrafo no compartimento externo do traje e fechou-o. O engenheiro verificou os indicadores dos trajes e abriu a comunicação entre nós.
+Buni soltou a alça. Coloquei o meu capacete e fechei as conexões junto ao pescoço. O’reilly conferiu a vedação da Vivian. Kord guardou o Cronógrafo no compartimento externo do traje e fechou-o. O engenheiro verificou os indicadores dos trajes e abriu a comunicação entre nós e o receptor de Seel.
 
 Um golpe atravessou a estrutura da câmara. Zarn tava tentando abrir aquela merda do outro lado.
 
 Hardman iniciou a despressurização. A porta externa só começou a se mover quando o indicador chegou ao limite. A luz do lado de fora atingiu a região onde estávamos, e consegui enxergar o chão cinzento de Silens.
 
-Saímos.
+Saímos. Vésper ocupava boa parte do céu negro. A luz refletida pelos anéis desenhava faixas claras acima das crateras.
 
 Pisei com força demais e quase fui parar em cima do Buni. O grandalhão agarrou meu braço. Tive de aprender a andar de novo naquela porra de lugar. Cada impulso me levava mais longe do que esperava.
 
@@ -338,11 +352,11 @@ O disparo atingiu uma das unidades nas costas de Zarn. O sujeito girou no ar e c
 
 O androide veio atrás dele. O indicador do braço voltou a ficar vermelho. Hardman mandou que continuassem conosco.
 
-Kord parou perto de uma pedra e tirou o Cronógrafo do traje.
+Perto de uma pedra, Kord tirou o Cronógrafo do traje.
 
 — BADROCK! A Costurada!
 
-Aproximei-me do careca. A identificação tava no Cronógrafo, ainda longe do ponto marcado. Kord comparou a direção do sinal com a posição que Hardman havia indicado.
+Fui até ele. O careca comparava a direção do sinal com a posição que Hardman havia indicado.
 
 — Ainda tá longe, mas o sinal é dela. Tá vindo por aqui, ó.
 
@@ -354,7 +368,7 @@ O’reilly chamou a subnave pelo comunicador. Recebeu uma resposta tão ruim que
 
 — Precisa pegar a gente na superfície. Vou enviar nossa posição.
 
-O piloto confirmou que havia recebido a indicação. Kord continuou acompanhando o sinal enquanto Hardman examinava o terreno. Havia uma região mais plana adiante, protegida por uma pequena elevação.
+O piloto confirmou o recebimento. Enquanto o careca acompanhava a aproximação da nave, Hardman examinou o terreno. Havia uma região mais plana adiante, protegida por uma pequena elevação.
 
 — Peça que pouse ali.
 
@@ -406,7 +420,7 @@ Kord recuperou o Cronógrafo do traje e veio até mim.
 
 — Tá tudo aqui, Badrock.
 
-Hardman pegou o painel que guardara na bolsa. Abriu os arquivos que tínhamos conseguido copiar e começou a conferir o conteúdo. Havia registros que não conseguiam ser abertos, outros incompletos e aquela porra de mapa.
+Hardman recuperou o painel da bolsa e começou a conferir os arquivos copiados. Havia registros que não conseguiam ser abertos, outros incompletos e aquela porra de mapa.
 
 Buni se inclinou para enxergar o mapa.
 

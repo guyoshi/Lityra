@@ -1,4 +1,4 @@
-Nunca tinha visto uma estação espacial tão feia. Dava pra ver que tinham tentado deixar a porra bonita. Havia uma faixa de luzes amarelas acompanhando a estrutura externa, mas em alguns lugares a faixa desaparecia e voltava com luzes de outra cor. Uma das torres tinha sido substituída por um conjunto de módulos esféricos. A outra tava tão torta que cheguei a perguntar pro Hardman se tinha batido em alguma coisa.
+Nunca tinha visto uma estação espacial tão feia. Dava pra ver que tinham tentado deixar a estação bonita. Havia uma faixa de luzes amarelas acompanhando a estrutura externa, mas em alguns lugares a faixa desaparecia e voltava com luzes de outra cor. Uma das torres tinha sido substituída por um conjunto de módulos esféricos. A outra tava tão torta que cheguei a perguntar pro Hardman se tinha batido em alguma coisa.
 
 — Provavelmente. Ainda está funcionando. Devem ter outras prioridades.
 
@@ -68,7 +68,7 @@ A mulher mandou um beijo na direção dele. Comecei a rir.
 
 O’reilly parou numa loja de alimentos e pediu o preço de algumas frutas. O vendedor respondeu que era um sujeito de cara desagradável, mas que podia lhe arranjar um desconto.
 
-— Agradeço a consideração, meu amigo — disse O’reilly, com aquele jeito que tinha de fazer amizade até com os desgraçados que tentavam vender alguma coisa pra ele.
+— Agradeço a consideração, meu amigo — disse O’reilly, com aquele jeito que tinha de fazer amizade até com quem tentava vender alguma coisa pra ele.
 
 O vendedor fez uma careta.
 
@@ -126,11 +126,11 @@ Não consegui segurar a risada.
 
 Ele ainda tentou se desculpar, mas Hex recolheu o painel, puxou Hardman pelo braço e nos levou pra fora antes que o sujeito tivesse a chance de elogiar mais alguma coisa.
 
-Do outro lado da passagem, Amanda começou a rir.
+Do outro lado da passagem, Amanda olhou pro barbudo.
 
 — O’reilly, vou mandar tu negociar com a Nastácia. Vai que ela expulsa a gente de lá sem atirar.
 
-Amanda riu ainda mais. O’reilly olhou pra oficina.
+O’reilly olhou pra oficina.
 
 — Pelo amor do Divino Sacerdote, Amanda, só disse que gostava do lugar. Nem falei do preço.
 
@@ -208,7 +208,15 @@ O grandalhão se aproximou do vidro.
 
 Buni ficou observando uma das criaturas que mal saía do lugar. Grall disse que talvez ela estivesse dormindo.
 
-— Vou esperar a próxima rodada. Quero ver se aquela ali acorda.
+— Não tá dormindo, olha a cabecinha. Tá esperando aquilo passar perto dela.
+
+O sujeito apontou pro objeto que se movia no centro do tanque. Quando um dos outros bichos passou diante dele, a criatura que Buni observava permaneceu imóvel. O objeto veio na sua direção, e ela avançou de uma vez, agarrando-o.
+
+— Viu, Grall?
+
+— PORRA, BUNI! Ainda bem que não apostei no de pintas.
+
+— Ela é espertinha, né?
 
 Grall deu uma risada tão alta que o sujeito responsável pelo jogo olhou na nossa direção.
 
@@ -394,7 +402,7 @@ Ela olhou pra mim.
 
 — Velha? Olha bem pra minha cara, seu imbecil.
 
-Luna levou a mão à boca. Tentei lembrar o que o desgraçado do mercado tinha mandado dizer.
+Luna levou a mão à boca. Tentei lembrar o que o sujeito do mercado tinha mandado dizer.
 
 — Não, não. Desgraçada! Era pra ser...
 
@@ -592,7 +600,7 @@ Comecei a rir. Hardman entrou no alojamento e fechou a porta. Kord apareceu no c
 
 — Pergunta pra ele quando sair do alojamento. Acho que não vai ser tão cedo.
 
-Kord olhou pra minha garrafa e estendeu a mão. Vivian apareceu atrás dele, pegou-o pelo braço e puxou-o de volta pra cabine. O filho da puta nem teve tempo de pedir a bebida. Fechei a garrafa.
+Kord olhou pra minha garrafa e estendeu a mão. Vivian apareceu atrás dele, pegou-o pelo braço e puxou-o de volta pra cabine. O careca nem teve tempo de pedir a bebida. Fechei a garrafa.
 
 Luna me encontrou na passagem entre as docas. Tinha acabado de se despedir de Suri, que lhe dissera pra não voltar à oficina com outra máquina toda arrebentada.
 
@@ -610,7 +618,7 @@ Luna riu. A estação tava mais silenciosa. Algumas das lojas haviam desligado a
 
 — Tem praia, querido. Água quente, céu bonito e um lugar que vende uma bebida que você precisa experimentar.
 
-Olhei pra ela. Lembrei do lugar onde tinha acordado depois da última vez que a desgraçada me ofereceu alguma coisa pra beber.
+Olhei pra ela. Lembrei do lugar onde tinha acordado depois da última vez que a Luna me ofereceu alguma coisa pra beber.
 
 — Não tem doce azul junto, né? Já perdi uma nave por causa de uma merda dessas.
 

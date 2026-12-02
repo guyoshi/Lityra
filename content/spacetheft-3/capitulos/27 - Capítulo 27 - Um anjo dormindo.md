@@ -24,147 +24,65 @@ A mulher olhou pra mim.
 
 — Dormiu bem, querido?
 
-— Tô com fome.
-
-— Essa aí é novidade.
+— Dormi pouco. Tem notícia do pessoal?
 
 Hex mostrou a projeção de uma nave pequena que vinha se aproximando. Tinha recebido a identificação do piloto que Kurt utilizara pra chegar a Noxara. Luna pediu que preparasse a plataforma.
 
 Fui com a mulher até a doca. Tessel tinha vindo atrás de mim e reclamou quando me viu descendo a escada sem utilizar o apoio.
 
-O transporte pousou. Grall apareceu junto à plataforma e abriu a passagem. Kurt desceu primeiro, virou-se e falou alguma coisa pro piloto.
+O transporte pousou. Grall apareceu junto à plataforma e abriu a passagem. Kurt desceu com uma bolsa pequena e uma unidade de armazenamento debaixo do braço.
 
-Vi uma cadeira aparecer na rampa.
+— Ô, Badrock.
 
-O Hardman vinha sentado nela, com a bolsa sobre as pernas. Tinha uma porrada de faixas numa das pernas e os mesmos óculos de sempre, um pouquinho tortos.
+O rapaz veio me abraçar com cuidado.
 
-— Porra, Hardman. Até arranjou um veículo só pra você?
+— Cadê o Hardman?
 
-O sujeito ergueu a cabeça.
+— Em Noxara. A Vivian pediu que ele não viajasse com a perna daquele jeito. Tá trabalhando com o Nox e o Kord.
 
-Deixou a bolsa com Kurt e começou a se levantar. O rapaz tentou ajudá-lo, mas o engenheiro agarrou a lateral da cadeira.
+— E os outros?
 
-— Fica sentado, idiota!
+— Tão lá também.
 
-Fui até ele. O desgraçado conseguiu me agarrar antes que terminasse de falar. Tive de apoiar um dos joelhos no piso da doca pra não derrubar o sujeito.
+— E o O’reilly?
 
-— Jasmey...
+Kurt olhou pra unidade que trazia debaixo do braço.
 
-— Tô aqui, porra.
+— Vem sentar um pouco, Badrock.
 
-O engenheiro apertou a cara contra meu ombro. Achei que tinha machucado a perna quando tentou se levantar. Só percebi que o sujeito tava chorando quando o ouvi tentar dizer alguma coisa.
+— Não precisa. Encontraram o cara?
 
-Passei a mão pelas costas dele e fiquei quieto.
+— O pessoal examinou a parte de baixo da Fera. Encontraram os destroços da Teimosa debaixo da plataforma. O piloto conseguiu tirar dois feridos de lá antes de a passagem cair, mas o O’reilly ficou do outro lado.
 
-Kurt aproximou a cadeira. Hardman soltou-me depois de algum tempo e deixou que o ajudássemos a sentar.
+— E não saiu em outra nave?
 
-— Eu pedi que entrasse naquela maldita nave, Jasmey.
+— O Lias e o Nox procuraram nos registros. Não tinha nenhuma nave saindo daquele setor depois que perderam contato com ele.
 
-— Tava tentando, cara. A plataforma caiu.
+— Mas acharam o barbudo, Kurt?
 
-— Achei que tivesse morrido.
+O rapaz balançou a cabeça.
 
-Olhei pro sujeito. Tava tentando colocar os óculos e não conseguia parar de chorar. Peguei a armação da mão dele e ajeitei-a em seu rosto.
+— Encontraram uns corpos que ainda não conseguiram identificar. Não acharam ninguém vivo naquela parte. O Nox colocou o nome dele na lista dos mortos.
 
-— E perder a oportunidade de te encher o saco pelo resto da vida?
+Kurt estendeu a mão pra me segurar quando procurei o apoio da escada. Sentei num dos degraus.
 
-Hardman deu uma risadinha. Levou a mão à boca, e as lágrimas continuaram caindo.
+— Puta merda.
 
-— Seu imbecil.
+O rapaz ficou junto de mim. Quando consegui levantar, entregou-me a unidade. Tinha a relação dos feridos, umas imagens dos destroços e as identificações de quem conseguira sair da Fera.
 
-Kurt sorriu e entregou-lhe a bolsa.
+— O Lias viu o registro da sua prisão. Ainda não sabe que a Luna conseguiu te tirar de lá.
 
-Grall olhou pra entrada do transporte.
+— Não falou com ele depois?
 
-— Cadê o careca?
+— A Hex pediu que eu não utilizasse o contato da Costurada depois do resgate. Os Dales ainda tão procurando a gente. Não quero que descubram pra onde vamos.
 
-— Ficou com a Vivian em Noxara — respondeu Kurt. — O pessoal de lá ainda precisa de ajuda. Ele pediu pra avisar que tão todos bem.
+Olhei pra unidade. Queria ouvir a voz do engenheiro, mas também sabia o que aqueles desgraçados eram capazes de fazer com o pessoal de Noxara.
 
-Kurt entregou ao Tessel uma unidade de armazenamento que Kord havia encaminhado com uma relação dos feridos. Pediu que mandasse notícias pro careca assim que tivesse certeza de que eu conseguiria viajar.
-
-— Pois diz ao desgraçado que eu consigo, porra!
-
-Tessel apontou pro lugar onde eu havia deixado uma das mãos sobre a parede.
-
-— Mal consegue subir uma escada.
-
-— Consigo subir duas.
-
-Luna começou a rir.
-
-Kurt conduziu Hardman até o compartimento dos passageiros. Fui atrás deles. O rapaz perguntou ao engenheiro onde preferia deixar a bolsa e esperou que ele escolhesse um lugar perto da mesa.
-
-Kurt examinou as rodas da cadeira.
-
-— Posso perguntar ao Grall se tem uma melhor aqui, Lias.
-
-— Esta serve, Kurt. Gostaria apenas de manter a perna apoiada.
-
-O sujeito foi buscar um dos suportes que utilizavam junto aos assentos. Quando voltou, Hardman mostrou como deveria colocá-lo. Kurt fez o que ele pediu e perguntou se estava confortável.
-
-Sentei do outro lado da mesa.
-
-— Porra, Hardman. Tá bem servido, hein?
-
-O engenheiro levantou os olhos.
-
-— Não comece, Jasmey. Já tenho problemas suficientes com a sua presença.
-
-Ri. Kurt também.
-
-Tessel veio examinar Hardman e pediu o registro que Vivian havia deixado com ele. O engenheiro abriu o painel. Kurt ficou sentado perto dos dois enquanto discutiam o ferimento.
-
-Quando Tessel saiu, pedi ao engenheiro que me mostrasse o que haviam encontrado da Fera.
-
-Hardman abriu a relação de imagens. Reconheci uma das estruturas que sustentavam as velas, quase toda coberta pelos pedaços de metal que tinham caído sobre ela. Havia imagens das equipes retirando gente de algumas das partes da nave.
-
-— A região dos depósitos sofreu bastante com a queda — disse ele. — Os moradores estão verificando as estruturas próximas.
-
-— E o pessoal das máquinas?
-
-— Zekko e Dalia estão ajudando nos reparos. Rigel e Vega continuam trabalhando com a Costurada. Dotty também conseguiu sair.
-
-— A Dotty conseguiu abrir o lugar onde o Obscuro tava?
-
-— Tentou, Jasmey. Perdemos a imagem daquela parte da Fera durante a descida. Não sabemos o que aconteceu com ele.
-
-Olhei mais uma vez pros destroços. A mulher tinha passado um tempão cuidando daquela criatura. Imaginei o que devia ter sido deixar o bicho lá dentro.
-
-Hardman abriu a relação dos trabalhadores. O nome de O’reilly tava junto aos que consideravam mortos.
-
-Passei o dedo sobre aquela linha.
-
-— Pelo menos a gente conseguiu se despedir do Genrir, Hardman.
-
-O engenheiro abaixou o painel. Tentei olhar de novo pra linha onde tava o nome do barbudo.
-
-— Não vão parar de procurar ele lá, né?
-
-Hardman demorou a responder.
-
-— Pedi que continuassem identificando os corpos que encontrassem. Caso localizem o dele, avisarão.
-
-Kurt afastou um dos recipientes que ocupavam a mesa.
-
-— Posso pedir que mandem o registro pra gente também.
-
-Assenti. Levantei antes que o sujeito pudesse me perguntar outra coisa.
-
-Hardman me chamou quando eu já tava perto da porta.
-
-— Jasmey.
-
-Voltei a olhar pra ele.
-
-— Você precisa descansar.
-
-— Você também, cara.
-
-Saí.
+Tessel pegou uma cópia da relação de materiais médicos que Vivian havia solicitado. Kurt foi ajudá-lo a conferir o que tinham disponível na Andrômeda.
 
 Passei boa parte da volta no quarto. A Luna tinha deixado umas roupas pra mim sobre a cama. Nenhuma delas servia direito no braço de metal, e precisei deixar uma das mangas dobrada.
 
-Tessel trouxe comida. Deixei o recipiente sobre a mesa, perto do painel que tinha utilizado pra olhar a relação dos mortos.
+Tessel trouxe comida. Deixei o recipiente sobre a mesa e abri os arquivos que o Kurt trouxera. Reconheci uma das estruturas que sustentavam as velas, quase toda coberta por pedaços de metal. Abri a relação dos mortos. O nome do barbudo tava lá. Passei o dedo sobre a identificação do O’reilly. Tinha uma porrada de coisa que eu ainda queria perguntar pro Kurt, mas não consegui abrir mais nenhuma imagem.
 
 O sujeito voltou algumas horas depois e perguntou se precisava de outra coisa.
 
@@ -182,9 +100,7 @@ Tessel levantou a tampa do recipiente. Eu nem tinha mexido na comida.
 
 Ele recolheu o recipiente.
 
-Na volta seguinte, encontrei Hardman numa das salas em que Tessel costumava trabalhar com os equipamentos de Valon. O feniciniano examinava uma peça junto à bancada, e o engenheiro havia colocado o painel sobre uma mesa mais baixa. Kurt tava ajudando a organizar uns cabos.
-
-Apontei pra peça que Tessel examinava.
+Na volta seguinte, encontrei Tessel numa das salas em que costumava trabalhar com os equipamentos de Valon. O feniciniano examinava uma peça junto à bancada, e Kurt tava ajudando a organizar uns cabos.
 
 — Finalmente conseguiram mandar os registros pro velho?
 
@@ -192,149 +108,33 @@ Tessel mostrou a relação das gravações.
 
 — Uma parte já tá preparada. Quando a gente conseguir um relé seguro, mando pro Mizar.
 
-— Beleza.
-
 O sujeito pediu que segurasse uma das peças enquanto conferia a identificação. Fiz o que mandou. Quando terminou, foi com Kurt verificar o emissor na outra sala.
-
-Hardman continuou mexendo no painel.
-
-— Ô, Hardman.
-
-— Sim?
-
-Sentei perto dele.
-
-— Aquelas coisas que eu falei lá na oficina do Nox...
-
-O sujeito parou de trabalhar.
-
-— Eu tava puto com aquele filho da puta do Ulysses. E descontei em você, cara.
-
-Hardman olhou pra mim.
-
-— Você não estava irritado com Ulysses todas as vezes.
-
-Puta merda. Tinha razão.
-
-— Eu sei, cara.
-
-Ele esperou.
-
-— Não precisava ter feito aquilo na frente do pessoal. Nem nas outras vezes. Desculpa, cara.
-
-O engenheiro voltou a colocar a ferramenta sobre a mesa.
-
-— Obrigado.
-
-Ficamos quietos durante um tempinho. Olhei pro armário em que o Tessel havia guardado as coisas que estávamos utilizando.
-
-— Mas continua sendo insuportável.
-
-— E você continua sendo um idiota.
-
-Comecei a rir. O sujeito também.
-
-Kurt apareceu junto à entrada.
-
-— O que foi?
-
-— O desgraçado acabou de me chamar de idiota.
-
-— É porque ele te conhece, Badrock.
-
-Hardman voltou a trabalhar. O Kurt colocou uma caneca perto dele e puxou a cadeira pra sentar ao seu lado.
-
-Fiquei ali durante um tempinho, acompanhando o serviço. Quando o engenheiro pediu que segurasse uma peça, fiz o que mandou sem reclamar. O sujeito olhou pra mim.
-
-— Está se sentindo bem?
-
-— Vai se foder, Hardman.
-
-A risada dele foi tão alta que o Tessel veio ver o que tava acontecendo.
 
 Nas voltas seguintes, continuei tentando encontrar alguma coisa que pudesse fazer. Hex me deixou acompanhar algumas das comunicações da frota, mas não quis que mexesse nos controles. O Prisma havia respondido primeiro. Depois vieram as confirmações do Eclipse Rubro, do Pulsar Negro e da Coroa de Fogo. Tinha recebido mensagens de trabalhadores que procuravam transporte pra deixar Vésper e tentava descobrir quais das embarcações poderiam prestar o serviço.
 
-Grall passava bastante tempo na doca. O sujeito havia conseguido falar com Kord através de um dos relés utilizados pela Costurada. Quando fui procurar o pirata, ouvi os dois discutindo a respeito de uma música que o Grall queria aprender.
+Encontrei Kurt na doca, ajudando Grall a separar umas caixas. Fiquei esperando que terminassem. Quando o Grall foi buscar outro suporte, perguntei ao rapaz como tava o pessoal em Noxara.
 
-— Essa parte aí tá errada, desgraçado — dizia o careca pelo comunicador.
+— A Vivian tava cuidando dos feridos. Vi a menina na instalação médica também. O Buni e a Madame tão com os pequenos.
 
-Grall bateu os dedos sobre uma caixa.
+— O grandão já sabia do barbudo quando você saiu?
 
-— E quem disse que quero tocar igual a você?
+— Já, cara.
 
-— Então para de me perguntar, porra!
+Olhei pro vidro da doca. O Buni tinha me pedido uma única coisa antes de voltarmos pra Fera.
 
-Grall começou a rir, mostrando os dois dentes de ouro. Pedi que me deixasse falar com o careca.
+— E o Lias?
 
-— E aí, Badrock.
+— Passei um tempão com ele na oficina. O sujeito não consegue apoiar a perna ainda. Quando saí de lá, tava tentando descobrir pra onde os Dales tinham levado você e o Seel.
 
-— Como tá o pessoal?
+Kurt pegou uma das caixas menores. Ofereci ajuda, mas ele disse que já tava terminando. Fiquei junto ao vidro da doca.
 
-Kord disse que a Vivian continuava ajudando os feridos e que Silver ficava boa parte do tempo com os pequenos. O Buni tinha voltado a trabalhar nos cultivos com June. Estavam tentando recuperar o que os desgraçados do Império haviam destruído.
-
-— O Ulysses ainda tá enchendo o saco? — perguntei.
-
-— O pessoal tá mais preocupado em arranjar onde botar tanta gente. A Madame não quer sair sem saber pra onde vai.
-
-— Fica perto deles, careca.
-
-— Pode deixar.
-
-Ele perguntou do Hardman. Disse que o desgraçado já tava trabalhando com o Tessel.
-
-— Então tá bem.
-
-Antes de desligar, Kord pediu que mandasse um abraço ao engenheiro.
-
-Fui até a oficina. Hardman tava sozinho, tentando alcançar uma caixa que havia sido colocada sobre a bancada. Entreguei a ele.
-
-— O careca mandou um abraço.
-
-— Como ele está?
-
-— Continua tocando aquela porra de música.
-
-O sujeito sorriu.
-
-— Fico contente.
-
-Sentei perto da porta. Hardman perguntou o que eu pretendia fazer.
-
-Não sabia.
-
-Quando deixei a Lebargan da outra vez, tinha saído com a Amanda e a chave do Sr. Peron. Sabia aonde queria chegar. Mesmo depois de perder a mulher, ainda tinha aquela porra de objetivo.
+Quando deixei a Lebargan da outra vez, tinha saído com a Amanda e a chave do Sr. Peron. Sabia aonde queria chegar. Mesmo depois de perder a mulher, ainda sabia o que queria fazer.
 
 Agora a Nastácia tinha as duas chaves. A Amanda não queria sair de lá. O Seel tinha ficado pra que eu conseguisse fugir. Tinha acabado com a Fera e perdido gente que havia aceitado trabalhar comigo porque acreditava que as coisas seriam diferentes.
 
-— Queria ter te escutado, Hardman.
+Lembrei da última conversa que tive com o Hardman antes do combate. Queria ter pedido desculpa antes de mandar o sujeito entrar na Costurada. Tinha tido tempo suficiente pra fazer isso.
 
-O engenheiro deixou a ferramenta sobre a mesa.
-
-— Jasmey...
-
-— Tava achando que conseguia tirar a gente de lá. Até quando aquela merda de nave já tava caindo.
-
-Ele permaneceu olhando pra mim.
-
-— Você estava preocupado com as pessoas de Noxara.
-
-— Depois que levei a Lebargan pra cima delas.
-
-Hardman não respondeu imediatamente.
-
-— Quando fomos buscar O’reilly, eu ainda estava zangado com você. Não imaginava que aquela conversa pudesse ser a última.
-
-Olhei pro sujeito.
-
-— Tô feliz que tenha saído de lá, Hardman.
-
-Ele assentiu.
-
-— Eu também estou feliz que você tenha saído, Jasmey.
-
-Não soube o que responder. Fiquei mais um tempo junto dele.
-
-Luna veio me procurar na oficina. Queria saber se eu tava utilizando a perna direito. Mostrei que conseguia andar de um lado pro outro sem precisar me segurar.
+Luna veio me procurar na doca. Queria saber se eu tava utilizando a perna direito. Mostrei que conseguia andar de um lado pro outro sem precisar me segurar.
 
 — Bonito, querido. Agora pode ir buscar uma bebida pra mim.
 
@@ -376,13 +176,13 @@ Apontou pra uma embarcação que tinha uma parte dourada junto ao casco.
 
 — Claro que não.
 
-Comecei a rir.
+Sorri um pouquinho. A mulher ficou olhando pra mim.
 
 Luna ficou olhando pra nave mais um pouco. Quando se levantou, precisou apoiar a mão sobre a mesa. Ofereci meu braço.
 
-— Tá ficando velha, princesa.
+— Tá se sentindo bem, princesa?
 
-— E você continua bonito só de longe, querido.
+— Só um pouco cansada, querido.
 
 Ela segurou meu braço e pediu que a acompanhasse até a escada. Quando chegamos, disse que ia ficar um pouco no quarto.
 
@@ -412,7 +212,7 @@ A porta do quarto tava entreaberta. Bati duas vezes.
 
 Empurrei a porta.
 
-O quarto da desgraçada ocupava uma porrada de espaço. Tinha um visor que ia de uma extremidade da parede à outra, com uma mesa baixa junto ao vidro. Uma parte do piso era coberta por um tecido azul bem grosso, e havia uns recipientes de vidro perto da cama. Do lugar em que a mulher tava deitada, dava pra enxergar a luz de uma estrela refletida no casco das naves que nos acompanhavam.
+O quarto da Luna ocupava uma porrada de espaço. Tinha um visor que ia de uma extremidade da parede à outra, com uma mesa baixa junto ao vidro. Uma parte do piso era coberta por um tecido azul bem grosso, e havia uns recipientes de vidro perto da cama. Do lugar em que a mulher tava deitada, dava pra enxergar a luz de uma estrela refletida no casco das naves que nos acompanhavam.
 
 Luna tinha deixado os cabelos espalhados sobre o travesseiro.
 
@@ -452,23 +252,11 @@ Luna passou o polegar sobre meus dedos.
 
 Olhei pra mulher.
 
-— Depois vou arranjar uma nave.
+— Não sei. Ainda não consigo pensar em outra nave.
 
-— Outra?
+— Não precisa decidir agora, querido.
 
-— Uma menor, porra. A Fera dava trabalho demais.
-
-Ela começou a sorrir.
-
-— Vai ter que aprender a fazer negócio.
-
-— Posso te contratar.
-
-— Caro, querido.
-
-— Sempre foi cara, princesa.
-
-Luna riu. Fiquei olhando pra ela. Tinha umas mechas de cabelo junto à boca, e afastei-as com a mão de metal. A mulher fechou os olhos por um instante.
+Fiquei olhando pra ela. Tinha umas mechas de cabelo junto à boca, e afastei-as com a mão de metal. A mulher fechou os olhos por um instante.
 
 — Lembra de Geores? — perguntei.
 
@@ -488,15 +276,15 @@ Ela abriu um sorriso.
 
 — Você tem um gosto ótimo pra naves, Jasmey.
 
-Comecei a rir. Tinha passado tantas voltas reclamando daquela porra de mulher que nem sabia mais quantas vezes havíamos tido aquela conversa.
+Comecei a rir. Tinha passado tantas voltas reclamando da Luna que nem sabia mais quantas vezes havíamos tido aquela conversa.
 
 — Podia pelo menos ter deixado uma garrafa de necroriano pra gente.
 
 — Eu também tive despesas, querido.
 
-— O Hardman ficou me enchendo o saco. O sujeito tava certo, mas também não precisava falar tanto.
+— O Kurt disse que o Hardman tava tentando descobrir onde os Dales tinham me levado. Depois de toda aquela merda que falei pra ele lá na oficina.
 
-— Ele fala bastante mesmo.
+— O engenheiro gosta de você, querido.
 
 Olhei pra mão dela.
 
@@ -504,13 +292,9 @@ Olhei pra mão dela.
 
 — Acho que ele gostaria.
 
-— Puta merda. Vou ter que ouvir os dois falando de máquina o turno inteiro.
+— Ia ser bom pro sujeito.
 
-Luna soltou uma risadinha.
-
-— Deixa o engenheiro em paz, querido.
-
-— Tá todo mundo me pedindo isso ultimamente.
+Luna sorriu.
 
 Ela acariciou minha mão. Ficamos quietos um pouco.
 
@@ -538,7 +322,7 @@ Olhei pro visor. Tinha vontade de falar que a mulher podia ter me pedido dinheir
 
 Luna não respondeu. Sua mão ainda tava sobre a minha.
 
-— Voltar pra Geores. O grandalhão ia gostar. A gente podia levar a Madame e os pequenos. Duvido que o Buni ainda queira entrar naquele bordel, mas vai saber. O desgraçado pode acabar querendo mostrar pra mulher onde conheceu ela.
+— Voltar pra Geores. O grandalhão ia gostar. A gente podia levar a Madame e os pequenos. Duvido que o Buni ainda queira entrar naquele bordel, mas vai saber. Vai que ele acaba querendo mostrar pra mulher onde conheceu ela.
 
 Sorri.
 
@@ -582,13 +366,13 @@ O sujeito olhou pro Kurt.
 
 — FAZ ALGUMA COISA, CARA!
 
-Kurt trouxe a unidade médica. Tessel colocou os sensores sobre Luna e tentou reanimá-la. Fiquei esperando que me pedisse pra buscar alguma coisa, ou que o aparelho mostrasse uma porra de informação que o fizesse continuar.
+Kurt trouxe a unidade médica. Tessel colocou os sensores sobre Luna e tentou reanimá-la. Fiquei esperando que me pedisse pra buscar alguma coisa, ou que o aparelho mostrasse alguma informação que o fizesse continuar.
 
 Depois de um tempão, o sujeito desligou a unidade. Olhou pro Kurt e balançou a cabeça.
 
 Olhei pra Luna.
 
-Tinha uma parte do cabelo sobre o travesseiro e outra junto ao ombro. Os olhos fechados, a boca um pouquinho aberta. Parecia um anjo dormindo naquela porra de cama.
+Tinha uma parte do cabelo sobre o travesseiro e outra junto ao ombro. Os olhos fechados, a boca um pouquinho aberta. Parecia um anjo dormindo naquela cama.
 
 Peguei a mão dela e levei-a até meu rosto. Tentei dizer o nome dela mais uma vez. Acabei chorando.
 
@@ -608,23 +392,13 @@ Fiquei olhando pros quatro. Tinham passado uma porrada de tempo viajando com a L
 
 Deixei a mão da mulher sobre a cama e saí do quarto.
 
-Hardman tava perto da escada quando desci. Tinha vindo na cadeira, com a perna apoiada no suporte que o Kurt havia arranjado.
-
-O sujeito olhou pra mim.
-
-— Jasmey?
-
-Balancei a cabeça.
-
-Hardman ergueu a mão, e eu a segurei. Ficamos ali, sem conseguir dizer porra nenhuma.
-
-Depois pedi que me deixasse sozinho um pouquinho.
+Desci a escada devagar. Tive vontade de chamar o Hardman. Nem sabia o que ia dizer pra ele. Fiquei um tempinho junto ao comunicador do corredor, mas acabei me afastando. A Hex e os outros ainda tavam lá em cima. Queria ficar sozinho.
 
 Fui até uma das salas que ficavam junto à região de observação. Não tinha ninguém naquele lugar. As luzes estavam apagadas, e dava pra enxergar uma anã branca através de um visor enorme. Tinha uma luminosidade muito mais intensa que a das estrelas ao redor. Aproximei-me até que consegui ver meu rosto refletido junto à imagem dela.
 
 Sentei no chão, perto do vidro.
 
-Tentei imaginar pra onde poderia ir quando aquela porra de nave chegasse a algum lugar. Pensei em Noxara. No Buni, na Vivian, na menina. Tinha prometido que voltaria com o O’reilly.
+Tentei imaginar pra onde poderia ir quando a nave chegasse a algum lugar. Pensei em Noxara. No Buni, na Vivian, na menina. Tinha prometido que voltaria com o O’reilly.
 
 Olhei pro braço de metal.
 

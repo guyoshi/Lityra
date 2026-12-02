@@ -154,7 +154,7 @@ Olhei de novo. Ela tava falando sério?
 
 — Duas eras? E como é que você conseguiu ficar tão... bem conservada?
 
-— Obrigada, querido. Regeneração. Uso o que aprendi para curar e restaurar tecidos, inclusive os meus. É mais um dom do que uma habilidade.
+— Obrigada. Regeneração. Uso o que aprendi para curar e restaurar tecidos, inclusive os meus. É mais um dom do que uma habilidade.
 
 — Então você consegue curar e rejuvenescer criaturas?
 
@@ -242,7 +242,7 @@ Deixei o cubo na mesa. O pai do Als-keb tinha me falado de uma tecnologia bioló
 
 — E se for você que aquele desgraçado tá procurando? Vai ficar nessa caverna?
 
-— Não tenho medo dele, querido. Posso ser uma fonte de informação, mas também posso ser uma arma. Compreendo muito bem o que move homens como ele. Mas não foi para discutir meu destino que o chamei.
+— Não tenho medo dele, Jasmey. Posso ser uma fonte de informação, mas também posso ser uma arma. Compreendo muito bem o que move homens como ele. Mas não foi para discutir meu destino que o chamei.
 
 — Ah, então é pra me ajudar a sair desse planeta!
 
@@ -314,6 +314,12 @@ Afrouxei a mão de metal devagar. O bicho se levantou sobre as duas patas, camba
 
 — Terá de reaprender a andar. As células novas ainda não estão sincronizadas com as antigas. Algumas memórias se perderam, infelizmente. Mas continua sendo o mesmo animal.
 
+— E não consegue devolver as lembranças do bicho?
+
+— Se ainda estiverem em algum lugar, talvez. Mas não sei tudo o que ele viveu, Jasmey. Não posso decidir por ele o que deve ter acontecido.
+
+O bicho tentou dar mais um passo. Pelo jeito, tava mais interessado em sair daquela mesa do que em lembrar de alguma coisa.
+
 Olhei pros arranhões na minha mão boa e depois pro lugar onde ela tinha feito o corte no animal.
 
 — Pra fechar esses aqui também precisa abrir a minha mão?
@@ -326,7 +332,7 @@ Estendi a mão.
 
 — Então faz aí.
 
-— Lave os arranhões, querido. Preciso descansar um pouco.
+— Lave os arranhões. Preciso descansar um pouco.
 
 Recolhi a mão. Pelo menos tinha dado pra tentar.
 
@@ -338,7 +344,7 @@ Ela acariciou a criatura, que se virou pra mão dela e guinchou.
 
 — Continua sendo do caralho. Imagina o que você podia fazer com as células do Jelles.
 
-— Não, querido. Não tiro vidas, a menos que seja absolutamente necessário.
+— Não, Jasmey. Não tiro vidas, a menos que seja absolutamente necessário.
 
 Olhei pro animal. Pelo menos agora tinha pago minha dívida com a mulher. Ou parte dela, vai saber quanto cobrava por ressuscitar piratas.
 
@@ -351,6 +357,14 @@ Olhei pro animal. Pelo menos agora tinha pago minha dívida com a mulher. Ou par
 Me afastei da mesa e vi um objeto dourado entre os instrumentos dela. Parecia caro. Passei mais perto.
 
 — Quanto à Aurora, Jasmey, lembre-se de que as histórias não contam tudo. Muitas vezes, é justamente o que deixam de contar que deveria preocupá-lo.
+
+— O Jelles sempre foi bom nessa porra.
+
+— E nas histórias que lhe contou a seu respeito? Conhece sua origem tão bem quanto imagina conhecer a dele?
+
+— Cresci na Lebargan. Conheço aquela nave desde moleque.
+
+— Não foi o que perguntei, querido.
 
 — Vou guardar isso. Bom, muito obrigado pela hospitalidade. Tenho que ir andando.
 

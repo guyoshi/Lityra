@@ -16,27 +16,27 @@ Virei a cabeça. Ela tava com a mão apoiada no encosto da cadeira do piloto e o
 
 — Fui eu que avisei onde estaríamos, querido.
 
-Achei que a desgraçada estivesse tentando fazer uma piada. Esperei que Kurt começasse a rir. O sujeito largou o controle que segurava.
+Achei que a Luna estivesse tentando fazer uma piada. Olhei pro Kurt. O sujeito largou o controle que segurava e ficou olhando pro painel.
 
-— Luna, eu pedi pra não mandar a rota pra ninguém. Que merda você fez?
+— Luna, a gente tinha combinado de falar com eles depois de subir.
 
 Ela olhou pra ele.
 
 — Mandei a posição antes de descermos. Eles iam esperar a gente voltar.
 
-Kurt abriu o registro de comunicações da Andrômeda. Luna tentou tocar no braço dele, mas o sujeito afastou a mão dela. Procurou a transmissão entre as últimas mensagens e ficou olhando pro horário que aparecia junto ao registro.
+Kurt abriu o registro de comunicações da Andrômeda. Luna tentou tocar no braço dele, mas o sujeito afastou a mão dela. Encontrou a transmissão e ficou olhando pro horário.
 
 Olhei novamente pras duas naves. Tinham se posicionado de maneira que, se tentássemos subir, ficaríamos expostos aos canhões de ambas. Porra, conheciam até as condições em que encontrariam a Andrômeda. A cápsula ainda ocupava o suporte inferior, a Prosépina tava acoplada e metade do pessoal mal conseguia ficar de pé.
 
 Hardman entrou na cabine acompanhado de Grall e Tessel. Trazia a bolsa de ferramentas que havia usado no mergulho e tinha uma mancha escura na calça, onde o meu traje havia encostado. Kurt ergueu a cabeça assim que o viu.
 
-— Lias, vem cá. Fica do meu lado, por favor.
+— Lias...
 
 Luna respirou fundo.
 
 — Kurt, os dois precisam desembarcar.
 
-O sujeito ficou olhando pra ela. Hardman parou junto à passagem.
+Hardman parou junto à passagem.
 
 — O que está acontecendo?
 
@@ -54,27 +54,37 @@ Ela desviou o olhar.
 
 Hardman aproximou-se da tela de comunicação. Havia duas imagens dos cartazes que tínhamos encontrado em Velas. A minha tava à esquerda. A do engenheiro, à direita. Ainda achava uma puta sacanagem o sujeito valer mais que eu.
 
-Kurt virou o painel na direção de Luna.
+Olhei pro Grall. O sujeito não parecia surpreso. Tessel tinha abaixado o painel que carregava. A Hex continuava perto dos controles, olhando pras naves lá fora.
 
-— Foi enquanto a gente tava conferindo os trajes? O Lias tava do meu lado, Luna!
+— Peraí. Vocês sabiam dessa porra?
 
-— Kurt, ninguém precisa se meter. Eles vão deixar a Andrômeda partir.
+Ninguém respondeu de imediato.
 
-— Não vou deixar levarem ele, Luna.
+— A gente aceitou o serviço antes de sair de Velas — disse Hex. — Ninguém ia entregar vocês antes de acabar a expedição.
 
-Hex se afastou dos controles. Grall olhou pro Kurt, depois pra Luna.
+Hardman virou-se pro Kurt.
 
-— Se esses caras subirem armados, querida, não vou garantir o que vai acontecer aqui dentro.
+— Você também?
 
-— Não quero que ninguém lute, Grall. Não temos condições de enfrentar duas naves.
+O sujeito abriu a boca. Não saiu nada.
 
-Tessel colocou o painel que carregava sobre uma bancada. O feniciniano parecia tão desconfortável quanto o Hardman.
+— Responda à pergunta, Kurt.
 
-— E o acordo que a gente assinou em Velas, Luna?
+— Sabia, Lias. Eu... tinha concordado. Depois pedi pra Luna não fazer mais isso.
 
-Luna olhou para o feniciniano.
+Hardman ficou olhando pra ele. Quando Kurt estendeu a mão, o engenheiro deu um passo pra trás.
 
-— Eu lembro, Tessel. Não precisa ler pra mim.
+— Não me toque.
+
+Grall passou a mão pela nuca.
+
+— A gente concordou porque não tinha dinheiro pra fazer o serviço sozinho, Badrock. Não era pra machucar ninguém.
+
+— E o acordo que a gente assinou em Velas, Luna? — perguntei.
+
+Tessel baixou a cabeça. Luna olhou pra mim.
+
+— Eu lembro, querido.
 
 O comunicador voltou a chamar. O homem que apareceu na tela tinha uma proteção metálica cobrindo parte do queixo e um conjunto de pequenos círculos tatuados junto à orelha.
 
@@ -86,7 +96,9 @@ Kurt tentou encerrar a transmissão, mas Luna chamou o homem pelo canal auxiliar
 
 O sujeito tirou as mãos dos controles e se levantou.
 
-— Se quiser entregar os dois, vai ter que fazer isso sem mim.
+— Luna, não precisa ser assim. Ainda dá pra devolver o adiantamento.
+
+Ela não respondeu.
 
 Fui atrás das armas que Grall guardava no compartimento de carga. O sujeito me alcançou junto ao armário e colocou a mão sobre a porta antes que conseguisse abri-la.
 
@@ -130,7 +142,7 @@ Não sabia se tava mais puto com a mulher ou comigo. Tinha passado a viagem inte
 
 Ela demorou a responder.
 
-— Vi os cartazes antes de te encontrar. O resto... fui acertando durante a viagem.
+— Vi os cartazes antes de te encontrar. Falei com o pessoal antes de propor a viagem. O resto... fui acertando durante o caminho.
 
 — Porra, Luna. Precisava mesmo ter me levado pra aquela praia?
 
@@ -158,31 +170,27 @@ A unidade de embarque dos caçadores era pequena, mas o compartimento de transfe
 
 Kurt se colocou diante dos dois homens que vinham nos buscar.
 
-— Espera aí. O acordo que vocês fizeram foi com ela. Quero saber o que vai acontecer com os dois quando saírem daqui.
+— Espera aí. Quero saber o que vai acontecer com os dois quando saírem daqui.
 
-Hardman tava junto dele. O engenheiro ainda não havia falado com Luna desde que a mulher anunciara a entrega.
+Hardman tava a poucos passos dele, mas nem olhou na sua direção.
 
 O homem do queixo de metal sorriu.
 
 — O piloto? A capitã informou que não haveria resistência.
 
-— A capitã não perguntou a ninguém.
+— Eu não devia ter aceitado essa merda.
 
 Um dos guardas avançou, e Grall ergueu o braço na frente de Kurt. O caçador olhou pro comunicador e informou que os canhões continuavam preparados.
 
-Hardman segurou o pulso de Kurt.
+— Lias, deixa eu tentar...
 
-— Não faça isso.
+— Não — respondeu Hardman. — Não piore as coisas.
 
-— Lias, eu juro que não...
-
-— Kurt, por favor. Vão atirar em todo mundo se você fizer isso.
-
-Kurt olhou pro engenheiro. Queria terminar de dizer alguma coisa, mas Hardman soltou-lhe a mão e se aproximou de mim.
+Kurt baixou a cabeça. Hardman passou por ele e veio até mim.
 
 — Jasmey, não dá para chegar à Prosépina. Mesmo que conseguíssemos, eles atirariam antes de sairmos.
 
-Pensei em agarrar o sujeito do queixo e jogá-lo contra os guardas. Kurt tava a poucos passos de mim. Quando olhei pra porta, lembrei da Amanda me ajudando a subir naquela porra de plataforma, pouco antes de o androide levá-la. Não queria assistir o Kurt fazendo a mesma coisa.
+Pensei em agarrar o sujeito do queixo e jogá-lo contra os guardas. Kurt tava a poucos passos de mim. Quando olhei pra porta, lembrei da Amanda me ajudando a subir naquela plataforma, pouco antes de o androide levá-la. Não queria assistir o Kurt fazendo a mesma coisa.
 
 Tirei a pistola do cinturão e deixei que um dos homens a recolhesse. Também avisei que havia um paralisador sem carga entre as minhas coisas, no armário de armas da Andrômeda. Tinha trazido o aparelho da Prosépina na esperança de encontrar alguém que conseguisse recuperar a alimentação. Um dos caçadores foi buscá-lo.
 
@@ -200,7 +208,7 @@ O homem apertou a proteção, tentou dobrar o cotovelo e me fez sentir uma dor d
 
 Prendeu minha mão esquerda e o punho de metal com uma contenção larga. Hardman recebeu outra igual.
 
-Hex trouxe nossas jaquetas, conforme o caçador havia permitido. Tinha passado um pano na minha, mas não adiantara muita coisa. O sujeito verificou os bolsos, passou a mão pela gola e me devolveu a minha. Até o chapéu examinou. Fiquei esperando que fizesse alguma piada, mas só colocou a porra do chapéu na minha cabeça.
+Hex trouxe nossas jaquetas, conforme o caçador havia permitido. Tinha passado um pano na minha, mas não adiantara muita coisa. O sujeito verificou os bolsos, passou a mão pela gola e me devolveu a minha. Até o chapéu examinou. Fiquei esperando que fizesse alguma piada, mas só colocou o chapéu na minha cabeça.
 
 Luna tava perto do acesso à Prosépina. Trazia um pequeno embrulho de tecido que guardou na parte de dentro da jaqueta quando o homem lhe entregou um painel. Ela conferiu o registro e confirmou a operação com a mão.
 
@@ -218,9 +226,19 @@ O sujeito olhou pra ela. Depois de tudo que a mulher tinha feito, ainda parecia 
 
 Kurt virou-se pro Hardman.
 
-— Lias, eu não sabia. Vou achar um jeito de tirar vocês dessa merda.
+— Lias, desculpa. Vou encontrar um jeito de tirar vocês dessa merda.
 
-O engenheiro abriu a boca, mas não respondeu. Kurt estendeu a mão. Hardman olhou pros dedos do sujeito e acabou encostando os seus neles, até o guarda puxá-lo pelo braço.
+— Há quanto tempo você pretendia me entregar?
+
+Kurt não respondeu de imediato.
+
+— Desde antes de a gente sair de Velas. Mas eu não queria mais...
+
+— Teve a viagem inteira para me contar.
+
+O sujeito estendeu a mão. Hardman recolheu as suas junto ao corpo.
+
+— Não quero ouvir mais nada de você.
 
 O homem do queixo de metal fez sinal aos guardas.
 
@@ -246,19 +264,23 @@ A nave em que nos levaram tinha uma cabine estreita e vários compartimentos int
 
 O sujeito mandou que nos soltassem dentro da cela. A grade fechou, e Razor voltou pra cabine.
 
-Hardman ficou em pé durante bastante tempo. Tinha os olhos voltados pro chão. Tentei imaginar o que devia estar pensando. Na Andrômeda, antes de a gente descer, o Kurt tinha pedido que o sujeito não se arriscasse só pra concluir o trabalho. Tinha passado a porra da viagem toda preocupado com ele.
+Hardman ficou em pé durante bastante tempo. Tinha os olhos voltados pro chão. Tentei imaginar o que devia estar pensando. Na Andrômeda, antes de a gente descer, o Kurt tinha pedido que o sujeito não se arriscasse só pra concluir o trabalho. Tinha passado a viagem toda preocupado com ele.
 
 Sentei no banco da cela.
 
-— Hardman, o Kurt não parecia saber daquela merda.
+— Hardman, acho que aquele idiota acabou se arrependendo.
 
 O engenheiro tirou os óculos. Começou a limpá-los na parte menos suja da camisa, até perceber que tinha deixado uma mancha numa das lentes.
 
-— Queria acreditar nisso.
+— E o que ele fez com esse arrependimento, Jasmey?
 
 Peguei o pano que ainda tava no bolso e estendi pro sujeito. Hardman não pegou.
 
-— Antes de descermos, ele me pediu que voltasse mesmo sem o instrumento. Eu tinha pensado em convidá-lo para viajar na Prosépina depois de Valon... — Ele colocou os óculos. — Agora nem sei com quem estava conversando.
+— Antes de descermos, ele me pediu que voltasse mesmo sem o instrumento. Eu tinha pensado em convidá-lo para viajar na Prosépina depois de Valon. — Apertou os óculos na mão. — Eu confiei naquele desgraçado.
+
+Colocou os óculos de volta.
+
+— Agora nem sei com quem estava conversando.
 
 — Somos todos piratas, lembra? Não confiamos uns nos outros.
 
@@ -354,7 +376,7 @@ O piloto exibiu os dados que acompanhavam a mensagem. No canto do painel apareci
 
 A resposta veio alguns ectons depois. Uma patrulha da Sombra acabara de solicitar ao relé a preservação dos dados da transmissão. Razor mandou que o piloto encerrasse a comunicação.
 
-Olhei pro Hardman. Tinha passado a viagem inteira imaginando o Buni com a Madame e os outros desgraçados bebendo em algum lugar.
+Olhei pro Hardman. Tinha passado a viagem inteira imaginando o Buni com a Madame e os outros bebendo em algum lugar.
 
 — Porra, Hardman. A gente deixou eles lá.
 

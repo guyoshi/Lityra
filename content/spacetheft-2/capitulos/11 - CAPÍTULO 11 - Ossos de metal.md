@@ -324,8 +324,6 @@ Ela puxou uma das cordas, virou uma das pequenas peças e tornou a puxá-la. Gra
 
 — Agora tá melhor.
 
-Kord olhou pra Vivian.
-
 Kord olhou da corda pra Vivian. Ela apontou pra ele e imitou o movimento que fazia quando afinava os instrumentos.
 
 — Tá me copiando, hein? — O careca abriu um sorriso.
@@ -370,7 +368,7 @@ Demorei um pouco pra responder.
 
 — Depois de atravessarmos a galáxia juntos, Jasmey. Estou perguntando se ouviu algum nome.
 
-Kurt fez menção de se levantar, mas o engenheiro pediu que ficasse.
+Kurt fez menção de se levantar, mas o engenheiro pediu que ficasse. O sujeito demorou um pouquinho pra voltar a sentar. Pôs o painel de lado e ficou com as mãos sobre os joelhos.
 
 — Porra, você sabe que eu não fiz aquilo.
 
@@ -420,7 +418,11 @@ Buni ficou quieto. Kord chegou perto dele.
 
 — Ei, grandão. Pelo menos alguém ouviu falar dela.
 
-O sujeito assentiu. Vivian segurou a mão dele. Luna apareceu na entrada da cabine junto de Hex.
+O sujeito assentiu. Vivian segurou a mão dele. Buni estendeu a outra na direção do painel do O’reilly.
+
+— Pode mandar essa mensagem pra mim? Quero guardar.
+
+O barbudo encaminhou o registro. Buni conferiu se tinha chegado e guardou o comunicador. Luna apareceu na entrada da cabine junto de Hex.
 
 — Conseguimos localizar um porto onde podem fazer os testes da cápsula. Não é perto de Valon, mas fica na rota.
 

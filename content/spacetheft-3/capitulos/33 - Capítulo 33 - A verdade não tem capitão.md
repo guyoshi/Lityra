@@ -1,6 +1,6 @@
 Galáxia me fez sinal pra não avançar. Tinha um Dale caído perto da parede e outros dois junto à abertura do corredor. Um deles carregava uma caixa de munição. A mulher apontou a arma pro sujeito quando ele nos viu.
 
-— Deixa isso aí!
+— Deixe a caixa no chão, por favor.
 
 O homem largou a caixa e puxou o outro Dale pela roupa. Os dois correram na direção do convés seguinte.
 
@@ -64,39 +64,29 @@ Tinha uma parte da parede que podia ser aberta pra levar material ao corredor vi
 
 Hardman pediu que examinasse o painel que ficava mais embaixo. Kord se abaixou pra ver se conseguia encontrar a identificação da peça.
 
-Uma descarga atingiu o suporte perto da gente. Galáxia agarrou o braço de um dos moradores e puxou-o pra longe. O homem que tava do lado de fora começou a gritar uma ordem pros outros.
+Uma descarga atingiu o suporte perto da gente. Galáxia agarrou o braço de um dos moradores e puxou-o pra longe. Uma luz vermelha atravessou a fumaça junto à entrada.
 
 — É o Major — falei.
 
-Reconheci a voz antes que visse o desgraçado. Tinha ouvido aquele sujeito mandar gente voltar pros alojamentos tantas vezes que sabia até quando ele ia começar a berrar.
-
-— Não quero ninguém saindo desta seção!
+Conhecia aquela porra de luz no meio do peito. Uma das armas do desgraçado ainda tava pra fora do antebraço.
 
 O Kord ergueu a cabeça.
 
 — Ô, Hardman!
 
-O engenheiro mostrou-lhe a região da parede onde acreditava que ficava o mecanismo. Buni veio ajudá-lo. Tava tentando afastar uma das caixas quando ouviu a voz do Major de novo.
+O engenheiro mostrou-lhe a região da parede onde acreditava que ficava o mecanismo. Buni veio ajudá-lo. Tava tentando afastar uma das caixas quando o Major apontou pra mim. Um dos Dales atrás dele gritou:
 
-— Badrock!
-
-Fiquei junto à bancada.
-
-— Que foi, grandão?
-
-— A capitã está procurando você.
+— Badrock! A capitã está procurando você.
 
 — Diz pra ela vir aqui.
 
-O homem apareceu junto à entrada. Tinha uma porrada de Dales atrás dele. Galáxia disparou antes que conseguisse atravessar. O Major se protegeu do outro lado do suporte e ordenou que os demais ocupassem a passagem.
+O homem apareceu junto à entrada. Tinha uma porrada de Dales atrás dele. Galáxia disparou antes que conseguisse atravessar. O Major se protegeu do outro lado do suporte e fez sinal para que os demais ocupassem a passagem.
 
 Olhei pro Buni. O grandalhão tinha conseguido deslocar a caixa, e o Kord tentava abrir a parede. Hardman pediu que não puxassem a proteção até que soubessem se havia alguma coisa do outro lado.
 
-O Major voltou a gritar. Um dos moradores caiu sobre a bancada. Fui ajudá-lo e senti a porra do meu lado esquerdo pulsar quando tentei levantá-lo.
+O Major disparou de novo. Um dos moradores caiu sobre a bancada. Fui ajudá-lo e senti a porra do meu lado esquerdo pulsar quando tentei levantá-lo.
 
-Galáxia veio até nós.
-
-— Jasmey, não dá pra ficar aqui!
+Galáxia veio até nós e ajudou-me a sustentar o homem.
 
 Kord conseguiu afastar uma parte da proteção.
 
@@ -124,7 +114,7 @@ O sujeito tentou responder enquanto ajudava Buni. O comunicador caiu no chão. P
 
 — Saiam pro corredor de serviço! A gente tá chegando!
 
-Devolvi o aparelho ao careca. Buni conseguiu afastar a estrutura, e empurramos a cadeira do Hardman pela abertura. Galáxia saiu depois do último morador. Fui atrás dela e ouvi o Major mandar os Dales atravessarem.
+Devolvi o aparelho ao careca. Buni conseguiu afastar a estrutura, e empurramos a cadeira do Hardman pela abertura. Galáxia saiu depois do último morador. Fui atrás dela e ouvi os Dales avançarem.
 
 O corredor que encontramos tinha uma saída pro convés. Stellar apareceu do outro lado, chamando o pessoal. Havia um morador de Noxara com ela, carregando uma arma e uma caixa de ferramentas.
 
@@ -202,6 +192,8 @@ Briggs ergueu a cabeça.
 
 O Major atravessou o convés. Galáxia ergueu a arma. O sujeito parou quando viu as crianças junto à passagem.
 
+O Major apontou para as crianças e depois para a entrada da ala. Um dos Dales transmitiu a ordem:
+
 — Devolvam os aprendizes à ala.
 
 Nenhum dos moradores se moveu.
@@ -219,6 +211,10 @@ Buni levou o Hardman até o Nox.
 Zekko colocou a caixa sobre o piso.
 
 — Arrancaram a identificação da parede. Se não fosse aquela merda de mapa, eu ainda tava tentando descobrir onde começava a ala.
+
+Dalia apareceu junto à porta, levando um dos pequenos pela mão.
+
+— Deixei o controle da passagem funcionando. Se alguém fechar pelo posto, dá pra pedir pro pessoal abrir de novo por lá. Tem mais crianças vindo, Zekko.
 
 Nox abriu a bolsa e entregou o Cronógrafo ao Hardman.
 
@@ -288,15 +284,11 @@ Nox abriu outra ficha no painel. Mostrou ao Briggs os dois documentos em que apa
 
 — Klest, vem ver isso aqui.
 
-O Major avançou.
+O Major aproximou-se e indicou os aparelhos a um dos guardas, que estendeu a mão para Briggs.
 
-— Recolham esses aparelhos.
+— Major, quero verificar a identificação no arquivo da ala — disse Briggs.
 
-Briggs olhou pra ele.
-
-— Major, quero verificar a identificação no arquivo da ala.
-
-— Não tem autorização para interromper a operação.
+O Major negou com a cabeça.
 
 O sujeito conservou o painel nas mãos.
 
@@ -308,9 +300,7 @@ Olhei pro Vek. O sujeito tinha me visto, mas continuava examinando as crianças.
 
 — O que aconteceu aqui? — perguntou Nastácia.
 
-O Major indicou os moradores.
-
-— Retiraram os aprendizes da ala, capitã.
+O Major mostrou à capitã o registro da retirada dos aprendizes e apontou para os moradores.
 
 — Quem autorizou a transferência?
 
@@ -363,6 +353,14 @@ O Vek olhou pra mulher. Tinha a mão fechada junto ao bracelete.
 — Vek.
 
 Ele olhou outra vez pro pequeno. Briggs permanecia do lado dele, sem saber o que fazer.
+
+— Capitã, os dois meninos que eu trouxe pra cá não tinham nada a ver com a Silver.
+
+— Foram trazidos por uma ordem minha.
+
+Vek baixou o painel. Olhou pro próprio bracelete e tornou a encarar a mulher.
+
+— Eu sei. Fui eu que trouxe os dois.
 
 — Nox, mostra a missão da Limiar Estelar.
 
@@ -500,7 +498,7 @@ A garota ficou olhando pras duas imagens no próprio aparelho.
 
 Ela não respondeu. Afastou-se de mim e foi até a mulher.
 
-— A senhora conhece essas pessoas?
+— Você conhece essas pessoas?
 
 Nastácia olhou pra tela. Estendeu a mão, mas a garota afastou o aparelho.
 
@@ -514,7 +512,7 @@ Amanda abaixou o painel. Tinha os olhos molhados.
 
 O Magistrate recebeu uma comunicação pelo bracelete.
 
-— Capitã, os ocupantes das plataformas de carga continuam resistindo.
+— Resistência. Plataformas de carga — anunciou numa voz grave e artificial.
 
 Nastácia olhou na direção da abertura.
 
@@ -528,11 +526,9 @@ Stellar colocou-se diante das crianças. Briggs levantou a cabeça.
 
 — Afastem-se.
 
-Um dos moradores de Noxara foi até Stellar. O Magistrate atingiu-lhe o peito com a haste da lança. O homem caiu perto das crianças. Algumas começaram a gritar, e a menina que estava de mãos dadas com o outro garoto soltou-lhe a mão e tentou correr pra dentro da passagem.
+Um dos moradores de Noxara foi até Stellar. O Magistrate atingiu-lhe o peito com a haste da lança. A lâmina circular no antebraço do desgraçado começou a girar. O homem caiu perto das crianças. Algumas começaram a gritar, e a menina que estava de mãos dadas com o outro garoto soltou-lhe a mão e tentou correr pra dentro da passagem.
 
-— EI! — gritou Galáxia.
-
-A mulher ergueu a arma. Dois Dales apontaram as pistolas pra ela.
+Galáxia ergueu a arma e avançou um passo. Dois Dales apontaram as pistolas pra ela.
 
 O Magistrate agarrou o garoto pelo braço. O menino tentou se afastar, mas o desgraçado puxou-o na direção da escada.
 
@@ -540,7 +536,7 @@ Briggs foi até ele.
 
 — Ele é meu aprendiz.
 
-— Então leve-o de volta à ala.
+— Devolva. À ala.
 
 O homem olhou pro menino. Tinha visto o garoto ficar quieto durante toda aquela merda de conversa.
 
@@ -562,9 +558,7 @@ O sujeito olhou pro homem. Tinha a mão apertada junto à espada.
 
 — Eu não vou levar os moleques pra lá.
 
-Klest virou-se.
-
-Klest ficou esperando que o rapaz cumprisse a ordem. Dock desceu a escada. Parou diante do garoto que correra de volta à Stellar e olhou pro Major.
+Klest virou-se e ficou esperando que o rapaz cumprisse a ordem. Dock desceu a escada. Parou diante do garoto que correra de volta à Stellar e olhou pro Major.
 
 — Eu cresci nessa porra de ala também.
 
@@ -584,7 +578,7 @@ Não consegui entender se a mulher pretendia levá-las de volta à ala ou se só
 
 Vivian foi atrás deles.
 
-Klest tentou passar por Dock. O garoto desviou e colocou-se diante da escada.
+Klest tentou passar por Dock. O garoto mudou a posição dos pés e colocou-se diante da escada, acompanhando o movimento com a espada. Reconheci o jeito que segurava a porra daquela arma. Tinha ajeitado os dedos do moleque na empunhadura na primeira vez que treinamos juntos.
 
 — Vai apontar essa merda pra mim também, Klest?
 
@@ -594,7 +588,17 @@ Klest tentou passar por Dock. O garoto desviou e colocou-se diante da escada.
 
 O homem que vinha com Klest abaixou a arma. Klest xingou e tentou passar por ele.
 
-O convés começou a se dividir. Tinha gente que continuava seguindo as ordens do Major, gente discutindo junto aos postos e uns Dales que tinham deixado as armas contra a parede pra ajudar Briggs a tirar as crianças da passagem. Ouvi um sujeito perguntar o que ia acontecer com os braceletes se desobedecessem.
+Dois sujeitos perto do posto olhavam pra escada. Um deles fez menção de ir atrás do Dock, mas parou quando Klest chamou seu nome. Outros três Dales atravessaram o convés pra ajudar Briggs. O sujeito que tinha parado olhou pros companheiros.
+
+— Cês vão ficar aí?
+
+Um deles guardou a arma e foi com ele. O outro continuou junto ao posto.
+
+Klest mandou que detivessem Dock. Vi um dos Dales que ainda tava com a pistola erguida olhar pros homens que continuavam ao lado do Major. Eram bem menos do que os que agora ocupavam a passagem junto ao Dock. O sujeito baixou a pistola.
+
+— Não vou prender essa gente toda, Klest.
+
+Mais Dales começaram a atravessar o convés. Alguns deixaram as armas contra a parede pra ajudar Briggs a tirar as crianças dali. Outros ficaram junto ao Dock, de frente pros homens do Major. Ainda tinha gente seguindo as ordens da capitã. Ouvi um sujeito perguntar o que ia acontecer com os braceletes se desobedecessem.
 
 — Não tira essa porra do braço de ninguém! — gritei. — Hardman, fala com eles!
 
@@ -616,9 +620,7 @@ O homem virou a cabeça. Tinha deixado a arma no chão.
 
 Briggs não respondeu. Continuou ajudando as crianças a atravessar.
 
-O Major voltou a olhar pra mim. Tinha a cara vermelha, e o sujeito vinha tão depressa que os Dales que estavam perto dele precisaram se afastar.
-
-— BADROCK!
+O Major voltou a olhar pra mim. A luz no peito do desgraçado refletiu no piso quando ele avançou. Os Dales que estavam perto precisaram se afastar.
 
 Ergui a arma.
 
@@ -634,9 +636,7 @@ Galáxia veio na nossa direção. Dois Dales a obrigaram a se proteger perto da 
 
 O Major me empurrou contra o piso. Tentei alcançar a pistola, mas ele colocou o pé sobre meu braço de metal.
 
-— Você devia ter morrido em Dekraaz.
-
-Abaixou-se pra me agarrar.
+Uma placa no antebraço dele deslizou. O cano apareceu bem na minha frente.
 
 Uma pancada atingiu o lado da cabeça dele. O desgraçado cambaleou e tirou o pé de cima do meu braço.
 
@@ -644,21 +644,17 @@ Vek tava de pé junto à gente, com a espada erguida.
 
 — Afasta dele, Major.
 
-O homem passou a mão pela face.
-
-— Volte ao seu posto.
-
-Vek não saiu.
-
-— Mandei voltar ao seu posto!
+O homem virou a cabeça na direção do Vek e apontou para o posto. Vek não saiu. O Major ergueu a arma do antebraço.
 
 O sujeito olhou pra Nastácia. Amanda permanecia junto à capitã, segurando o painel contra o corpo.
 
-Vek ergueu novamente a espada.
+— Vek, afaste-se — ordenou a mulher.
+
+O rapaz olhou pra arma do Major, depois pra mim. Vek ergueu novamente a espada.
 
 — Não vou deixar que mate o Jasmey.
 
-O Major veio pra cima dele. Vek desviou e acertou a proteção que o sujeito usava junto ao braço. Consegui me levantar e corri pra pegar a pistola.
+O Major veio pra cima dele. Vek desviou do disparo e acertou a proteção que o sujeito usava junto ao braço. Consegui me levantar e corri pra pegar a pistola.
 
 — VEK!
 
@@ -670,7 +666,7 @@ Fui até o Vek.
 
 Ele me puxou pelo braço antes que conseguisse avançar, soltou-me e roubou a adaga do meu cinturão. Olhei pra ele. O desgraçado ergueu a sobrancelha quando viu que eu tava sorrindo.
 
-O Major tentou se levantar. Vek avançou com a espada, obrigando o homem a erguer o braço protegido. Acertei um disparo na placa do peito dele, e Vek aproveitou pra meter a adaga entre duas das placas da proteção do ombro. O Major bateu na espada do Vek e o obrigou a recuar. Vek arrancou a adaga antes de se afastar, e o desgraçado caiu de novo junto à escada.
+O Major tentou se levantar. Vek avançou com a espada, obrigando o homem a erguer o braço protegido. Acertei um disparo na placa ao lado da luz vermelha, e Vek aproveitou pra meter a adaga entre duas das placas da proteção do ombro. O canhão embutido recolheu aos trancos. O Major bateu na espada do Vek e o obrigou a recuar. Vek arrancou a adaga antes de se afastar, e o desgraçado caiu de novo junto à escada.
 
 Kord veio pelo outro lado com a arma na mão.
 
@@ -790,7 +786,7 @@ Olhei pro Hardman.
 
 Galáxia veio até mim. Tinha um corte junto à face e conservava a arma na mão.
 
-— Jasmey, temos que ir.
+— Desculpa, Jasmey. Precisamos ir.
 
 Olhei pra Amanda. A garota continuava segurando a mão do Vek.
 

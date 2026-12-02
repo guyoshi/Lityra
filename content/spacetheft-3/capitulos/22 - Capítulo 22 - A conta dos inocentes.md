@@ -66,7 +66,7 @@ O engenheiro guardou a unidade junto ao Astrolábio. Pedi ao Seel que viesse com
 
 Galáxia pegou o braço do androide antes que ele passasse pela porta.
 
-— Toma cuidado, querido. Se precisar de ajuda, chama a gente.
+— Toma cuidado, Seel. Se precisar de ajuda, chama a gente.
 
 Seel olhou pra mão dela.
 
@@ -100,7 +100,7 @@ O guarda respondeu que havia dois feridos perto do controle da porta. O sujeito 
 
 Stellar me segurou pelo casaco.
 
-— Espera o pessoal passar, querido. Ainda tem morador vindo daquele lado.
+— Espera o pessoal passar, Badrock. Ainda tem morador vindo daquele lado.
 
 Baixei a pistola. Ela me soltou. Fomos os quatro até a passagem, com os dois moradores. O ar começou a ficar cheio de poeira. Havia uma parte da parede desprendida do teto e as luzes de um dos lados tinham parado de funcionar.
 
@@ -162,7 +162,7 @@ O comunicador do Ulysses começou a emitir um aviso. Era um dos trabalhadores qu
 
 Ulysses pediu que ninguém utilizasse as pontes próximas à entrada. Stellar olhou pro androide.
 
-— A gente precisa sair daqui, querido.
+— A gente precisa sair daqui, Seel.
 
 Seel assentiu. Esperou que o indicador ficasse verde e disparou contra a proteção do primeiro homem que conseguiu atravessar. Tivemos tempo de alcançar a porta indicada por Stellar antes que os outros conseguissem vir atrás da gente.
 
@@ -314,7 +314,7 @@ Galáxia apareceu antes de partirmos. A mulher tinha ajudado Nox a trazer outros
 
 Galáxia aproximou a mão da marca escura, sem tocar na placa.
 
-— Levanta o braço um pouquinho pra mim, querido.
+— Levanta o braço um pouquinho pra mim.
 
 Seel levantou-o.
 
@@ -328,13 +328,17 @@ Seel assentiu. Antes que pudesse pedir que viesse conosco, ouvi um grito do corr
 
 Galáxia empurrou o morador pro lado da bancada. O homem tentou agarrá-la pelo braço. Ela desviou da mão dele, segurou-lhe o pulso e bateu com o cotovelo no rosto do desgraçado. A arma caiu. Galáxia chutou-a pra debaixo de um recipiente e derrubou o sujeito com a ajuda de Ulysses.
 
-— Amarra esse cara, querido — disse ela ao morador, que continuava junto à bancada.
+— Pode amarrá-lo, por favor? — pediu ela ao morador, que continuava junto à bancada.
 
 O sujeito apanhou uma corda dos depósitos. Olhei pra Galáxia.
 
 — Porra, Galáxia, não sabia que você brigava assim.
 
-— Experimenta cantar em uns bares daqui, Badrock. Aprende rapidinho.
+Galáxia ajeitou a manga do casaco.
+
+— Nem todo mundo que vai aos bares quer ouvir música.
+
+Ela tentou sorrir, mas baixou os olhos antes de olhar pro morador.
 
 Pedi que Seel viesse conosco. Galáxia tomou a arma que o morador recuperara, conferiu-a e foi ajudar Vivian a proteger os feridos.
 
@@ -374,7 +378,7 @@ Kord avisou que as indicações de alguns dos transmissores haviam se deslocado 
 
 — Então manda o pessoal esperar mais um pouco, Stellar. Não quero ninguém saindo pra encontrar esses desgraçados.
 
-— Nem sabemos se todas as naves tão indo embora, querido.
+— Nem sabemos se todas as naves tão indo embora.
 
 Ulysses pediu que ninguém saísse dos depósitos. Os guardas haviam conseguido manter fechados os acessos mais próximos dos alojamentos e os homens do Império estavam deixando de avançar. Ainda precisávamos ter certeza de que não havia mais nenhum deles dentro da cidade.
 
@@ -558,7 +562,7 @@ Silver baixou a cabeça.
 
 A menina ficou quieta.
 
-— Não vou entregar você pra eles, Silver.
+— Não vou entregar você pra eles, garota.
 
 Ela olhou pra mim.
 

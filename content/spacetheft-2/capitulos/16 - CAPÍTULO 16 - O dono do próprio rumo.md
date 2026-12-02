@@ -72,9 +72,7 @@ Kord olhou para Vivian.
 
 — Não vamos nos separar aqui, tá?
 
-Vivian estendeu a mão para ele. Kord segurou-a.
-
-Vivian sorriu. Seguiram pela rua mais larga. Os comerciantes expunham peças sobre mesas improvisadas com placas metálicas. Alguns vendiam roupas de proteção usadas, outros recipientes de comida que ainda traziam o símbolo das companhias que os haviam distribuído.
+Vivian estendeu a mão para ele e sorriu quando Kord a segurou. Seguiram pela rua mais larga. Os comerciantes expunham peças sobre mesas improvisadas com placas metálicas. Alguns vendiam roupas de proteção usadas, outros recipientes de comida que ainda traziam o símbolo das companhias que os haviam distribuído.
 
 Um menino ofereceu a Kord um par de botas.
 
@@ -220,7 +218,11 @@ Genrir ergueu o par de botas.
 
 — Quer comprar?
 
-Buni riu e abraçou o caolho também. O homem de colete se aproximou.
+Buni riu e abraçou o caolho também. Genrir deu dois tapinhas nas costas do amigo.
+
+— Não some de novo, porra. A gente veio te ajudar a achar a mulher.
+
+O homem de colete se aproximou.
 
 — São seus amigos?
 
@@ -568,7 +570,11 @@ Genrir fechou o olho.
 
 — Chega, grandão. Descansa um pouco.
 
-Buni baixou a cabeça. Kord olhou para Vivian. A ruiva se aproximou e encostou a cabeça no ombro dele.
+Buni baixou a cabeça. Genrir se arrastou um pouco para o lado, deixando livre a parte da parede em que o grandalhão conseguiria se apoiar.
+
+— Senta aqui, porra. Descansa também.
+
+Buni encostou as costas na parede. Kord olhou para Vivian. A ruiva se aproximou e encostou a cabeça no ombro dele.
 
 Do outro lado do compartimento, uma mulher começou a perguntar para onde seriam levados. Ninguém sabia.
 

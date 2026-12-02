@@ -36,7 +36,7 @@ Um dos seres segurava algo parecido com uma pequena escultura de um tentáculo e
 
 — Beleza, vamos baixar esses tentáculos aí. Ninguém precisa virar churrasquinho.
 
-Continuaram berrando. Olhei o bracelete. Merda. Tinha ligado o tradutor externo e esquecido o interno. Eu entendia os desgraçados, mas eles não entendiam nada do que eu falava. Corrigi isso.
+Continuaram berrando. Olhei o bracelete. Merda. Tinha ligado o tradutor externo e esquecido o interno. Eu entendia os dois, mas eles não entendiam nada do que eu falava. Corrigi isso.
 
 — Vamos lá, rapazes, vamos colaborar.
 
@@ -104,13 +104,13 @@ Voltei pra dentro. Os dois já tinham entendido o suficiente pra saber que eu po
 
 Que saco. Eu ia ter que matar dois polvoides que nem sabiam o que era um desenho? Ainda estavam encolhidos naquele canto. Olhei pro bracelete, escolhi o imobilizador e fiz a cara mais ameaçadora que consegui. Os dois desabaram no chão. Fiquei ali o suficiente pra saber que estavam vivos, só paralisados. Pelo menos, enquanto eu estivesse fora, não iam sair correndo por aí. A outra parte da missão eu resolvia na volta.
 
-Ativei a gravação da missão, ajeitei o cabelo e procurei um ângulo que mostrasse o arco atrás de mim. Na Lebargan, ninguém ia precisar perguntar quem tinha subido aquela merda:
+Ativei a gravação da missão, ajeitei o cabelo e procurei um ângulo que mostrasse o arco atrás de mim. Na Lebargan, ninguém ia precisar perguntar quem tinha subido aquele arco:
 
 — Consegui a localização da criatura. Chamam ela de Domongo. Tô indo buscar o olho.
 
 Desativei a gravação.
 
-Olhei pro alto, procurando onde poderia apoiar as mãos e as botas. Ia subir aquela merda na unha. Por sorte, a vegetação e as irregularidades da rocha davam alguma coisa pra agarrar, mas a gravidade era próxima da que eu conhecia. Ia ter que fazer força de verdade.
+Olhei pro alto, procurando onde poderia apoiar as mãos e as botas. Ia subir na unha. Por sorte, a vegetação e as irregularidades da rocha davam alguma coisa pra agarrar, mas a gravidade era próxima da que eu conhecia. Ia ter que fazer força de verdade.
 
 Levei quase sessenta ectons até alcançar uma parte do arco cuja inclinação permitia que eu continuasse a pé. Foi um alívio poder soltar as mãos da rocha. Andei por mais uns 24 ectons de olho nos dois lados, procurando alguma coisa que denunciasse a presença da criatura. A superfície já mal aparecia por baixo das nuvens e eu devia estar a mais de sessenta metros do chão. Por mais que gostasse de lugares altos, preferia estar ali com uma nave.
 
@@ -140,7 +140,7 @@ Tirei o cabelo da cara e me levantei meio torto. A boca do Domongo tava praticam
 
 — Eu sei, eu sei. Não adianta me olhar assim, eu preciso do seu olho, cara.
 
-Sem a adaga, tive que tirar o olho na mão. Segurei com as duas, puxei e senti as conexões nervosas arrebentarem. Aquela gosma preta espirrou na minha cara. Limpei os olhos e admirei o troféu. A porra era tão grande que nem cabia numa mão só. Valeu cada costela.
+Sem a adaga, tive que tirar o olho na mão. Segurei com as duas, puxei e senti as conexões nervosas arrebentarem. Aquela gosma preta espirrou na minha cara. Limpei os olhos e admirei o troféu. O olho era tão grande que nem cabia numa mão só. Valeu cada costela.
 
 — Missão cumprida! Quase morri duas vezes e acho que tenho dois novos inimigos lá embaixo. Nada mal pra um início de hepton.
 
@@ -150,7 +150,7 @@ Já ia embora quando lembrei dos dois polvoides. Puta merda. A Primeira Regra do
 
 “Lendas só são lendas, porque não deixam testemunhas”
 
-Na Ala 66, fizeram a gente repetir essa merda até decorar. Voltei à casa dos tentaculóides. Continuavam paralisados, respirando, ou fazendo o que quer que usassem pra respirar.
+Na Ala 66, fizeram a gente repetir o código até decorar. Voltei à casa dos tentaculóides. Continuavam paralisados, respirando, ou fazendo o que quer que usassem pra respirar.
 
 Era só apertar um botão no bracelete. Um Dale não costuma demorar tanto pra apertar um botão, especialmente com a ordem que eu tinha recebido.
 

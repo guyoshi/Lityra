@@ -22,11 +22,11 @@ A menina examinou a correia dele.
 
 Kord começou a rir. Vivian limpava os cabelos da menina com um pano, e o careca tava tentando convencê-la a deixar o restante da limpeza pra quando chegássemos à Fera.
 
-A chuva diminuiu à medida que subíamos. Ainda havia partículas batendo na parte dianteira da nave, mas as indicações de altitude permaneciam estáveis. Kord não tinha registrado outro pulso desde que afastáramos o bicho. Genrir perguntou se o careca ia colocar o nome dele no relatório.
+A chuva diminuiu à medida que subíamos. Ainda havia partículas batendo na parte dianteira da nave, mas as indicações de altitude permaneciam estáveis. Kord não tinha registrado outro pulso desde que afastáramos o bicho. Genrir perguntou se o careca tinha conseguido registrar o tamanho da criatura.
 
-— Vou escrever que você espantou uma minhoca, caolho.
+— Nem coube na porra da projeção, caolho.
 
-— Vai tomar no cu.
+— Então ninguém vai acreditar em mim.
 
 Hardman mandou que o piloto verificasse a possibilidade de comunicação com a Fera.
 
@@ -154,7 +154,7 @@ Indiquei a unidade de Síntese no painel.
 
 Genrir veio até o comando, segurando-se nos apoios. O sujeito havia deixado o capacete junto ao assento, como eu, e tava olhando com interesse pra imagem das naves.
 
-Genrir contou as indicações com o dedo.
+O caolho contou as indicações com o dedo.
 
 — Quatro? Porra, Badrock, achei que tivessem mandado mais gente atrás de você.
 
@@ -210,15 +210,15 @@ A outra nave desceu. Um disparo passou perto da nossa proteção superior e desa
 
 — Estão disparando de novo!
 
-O golpe atingiu a Costurada de lado. A cabine inteira vibrou, e meu chapéu caiu de cima da cabeça. Ouvi um estrondo atrás de nós, acompanhado pelo barulho de alguma coisa se soltando. O piloto abriu os indicadores de pressão enquanto eu tentava manter a nave na direção que havíamos escolhido.
+O golpe atingiu a Costurada de lado. A cabine inteira vibrou, e meu chapéu caiu de cima da cabeça. Ouvi um estrondo atrás de nós, acompanhado pelo barulho de alguma coisa se soltando. O piloto abriu os indicadores de pressão. A vedação do casco permanecia íntegra, e consegui manter a nave na direção que havíamos escolhido.
 
 — Buni! — gritou O’reilly.
 
-Olhei por cima do ombro. Uma das proteções que cobria a parte superior do compartimento de passageiros havia se partido. Buni tava tentando alcançar a bolsa de Silver, cujo suporte se soltou de um lado. Kord havia se abaixado junto ao assento, e a menina tava agarrada ao braço de Vivian.
+Olhei por cima do ombro. Uma das proteções que cobria a parte superior do compartimento de passageiros havia se partido. Vi uns pedaços de metal escuro espalhados entre os assentos. Buni tava tentando alcançar a bolsa de Silver, cujo suporte se soltou de um lado. Kord havia se abaixado junto ao assento, e a menina tava agarrada ao braço de Vivian.
 
 — TÃO TODOS AÍ?
 
-O’reilly olhou pros assentos. Genrir ajudou Kord a recuperar a posição.
+O’reilly olhou pros assentos. Genrir ajudou Kord a recuperar a posição e puxou a correia que havia apertado a lateral do corpo dele.
 
 — Tamo aqui, Badrock! Continua pilotando essa merda!
 
@@ -454,7 +454,7 @@ Genrir apontou a garrafa pra mim.
 
 — A hora que eu mandei virar. Foi o que eu disse, porra.
 
-— Não fode.
+— Não fode. Tá bom, caolho. Essa foi tua.
 
 Kord riu e pegou a outra garrafa. Dei um tapa no ombro do caolho e fui buscar a minha parte da comida. O sujeito deu uma risadinha e tentou se levantar do assento.
 
@@ -474,7 +474,7 @@ O’reilly largou o recipiente que segurava.
 
 Genrir tentou se sentar de novo e escorregou. Agarrei-o pelo braço antes que caísse, e Buni veio me ajudar. Deitamos o sujeito no chão. Vivian chegou com a bolsa médica, empurrou a proteção aberta do traje e começou a cortar o tecido que cobria a lateral do corpo dele.
 
-Havia uma abertura pequena junto à costela. A proteção interna do traje tinha sido perfurada. Quando Vivian afastou a roupa, vi o sangue acumulado entre o tecido e a parte rígida que o cobria, junto de um fragmento escuro de metal.
+Havia uma abertura pequena junto à costela, escondida sob a proteção lateral do traje. Quando Vivian afastou a roupa, vi o sangue acumulado por dentro do revestimento, junto de um fragmento escuro de metal que atravessara a proteção.
 
 — Hardman! — gritou Kord.
 
@@ -484,7 +484,7 @@ O engenheiro veio correndo. Seel afastou o banco móvel que obstruía parte do e
 
 O sujeito respirava depressa. Vivian fez sinal pro Hardman, que tirou o aparelho médico da bolsa e aproximou-o do peito dele.
 
-— A pressão está caindo. Precisamos estabilizá-lo.
+— Está perdendo sangue internamente. A pressão está caindo. Precisamos estabilizá-lo.
 
 Buni se afastou pra dar espaço ao engenheiro. Silver havia se levantado e Kord pediu que permanecesse junto ao assento. Voltei a olhar pro Genrir. O caolho tentou puxar o ar e abriu a boca sem conseguir dizer nada.
 
@@ -516,9 +516,17 @@ Hardman afastou as mãos do peito de Genrir.
 
 — Não para, porra.
 
-O sujeito ficou olhando pra mim. A ruiva baixou a cabeça.
+O sujeito ficou olhando pra mim. A ruiva baixou a cabeça. Peguei o pulso do Hardman e tentei levar a mão dele de volta pro peito do caolho.
 
-Apertei a mão do caolho.
+— Faz de novo, cara. Ele tava falando comigo agora mesmo.
+
+— Jasmey.
+
+Soltei o engenheiro. Apertei a mão do caolho.
+
+— Genrir, olha pra mim. Porra, abre esse olho.
+
+Lembrei da voz de Tzough. Queria mandar o velho tomar no cu, queria que o Genrir me mandasse tomar no cu também.
 
 — Genrir?
 

@@ -230,7 +230,7 @@ Hardman continuou de braços cruzados. Genrir apontou a garrafa pra mim antes qu
 
 — Da próxima vez, tu vai comigo até a linha de chegada.
 
-Kord se aproximou com dois pratos enormes, um em cada mão.
+Kord se aproximou com dois pratos enormes, um em cada mão. Tinha saudade de comida feita por alguém que não fosse o careca. Já falei que aquele desgraçado conseguia queimar até o que vinha pronto?
 
 — Ô, Badrock, o restaurante desse lugar serve o bicho inteiro se pedir. Olha o tamanho dessa perna!
 
@@ -312,7 +312,7 @@ Hardman abriu o compartimento do tapa-olho.
 
 Genrir sentou-se ao lado dele. Hardman mostrou como abrir o compartimento e deixou que o próprio sujeito ajustasse o contato.
 
-Genrir apertou o botão pra testar o contato e apontou a luz pra cara do engenheiro.
+O caolho apertou o botão pra testar o contato e apontou a luz pra cara do engenheiro.
 
 — Obrigado, baixinho.
 
@@ -389,6 +389,8 @@ Genrir se levantou.
 — Vou tomar banho.
 
 — Sente-se.
+
+— Deixa o cara ir, Hardman — disse Kord. — Faz umas voltas que tô esperando ele dizer isso.
 
 O sujeito olhou pra mim.
 
@@ -486,7 +488,7 @@ Ele fingiu não ouvir.
 
 Vivian veio buscar uma toalha. Tinha molhado os pés e deixou marcas na areia até a cadeira de Amanda, um pouco mais afastada das nossas. Amanda estava sentada com os joelhos dobrados, olhando pro mar.
 
-Vivian sentou-se ao lado dela. Fui pegar outra bebida. Quando voltei, Amanda tentava imitar um dos sinais que Vivian fazia.
+Sentou-se ao lado dela. Fui pegar outra bebida. Quando voltei, Amanda tentava imitar um dos sinais que Vivian fazia.
 
 — Assim?
 

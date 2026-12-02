@@ -28,7 +28,7 @@ A menina olhou pro careca.
 
 A voz era baixinha. Ela repetiu a última sílaba até conseguir dizer o nome inteiro sem parar. Vivian assentiu e apontou pra ela.
 
-— Silver.
+— Silver — respondeu a menina.
 
 A menina tentou repetir o movimento que Vivian havia feito pra se apresentar. A ruiva corrigiu a posição de dois dedos dela e sorriu quando a garota conseguiu.
 
@@ -40,7 +40,7 @@ Silver olhou na minha direção.
 
 O engenheiro pediu que Kord guardasse a última leitura. A garota colocou uma das mãos sobre a abertura e conseguiu sair um pouquinho de trás da peça de metal. Usava uma roupa clara, embora boa parte do tecido estivesse suja na região dos joelhos. Os cabelos chegavam pouco abaixo do queixo.
 
-Não tinha capacete, porra nenhuma. Tava respirando aquele negócio desde antes de chegarmos.
+Não tinha capacete, porra nenhuma. Tava vivendo no meio daquele negócio desde antes de chegarmos.
 
 Apontei para a proteção do meu próprio capacete.
 
@@ -52,7 +52,7 @@ O engenheiro já havia aberto o aparelho de leitura portátil. Estendeu o equipa
 
 Seel acompanhou o movimento do peito dela durante alguns instantes.
 
-— Não tenho certeza de que ela precise respirar, Jasmey.
+— É possível que não precise respirar, Jasmey. Como eu.
 
 A menina olhou na direção do androide. Foi a primeira vez que pareceu se interessar por outra pessoa além da Vivian. Inclinou a cabeça, tentando enxergar a parte do rosto de Seel que a proteção deixava visível.
 
@@ -161,8 +161,6 @@ O sujeito guardou o recipiente e foi até a porta lateral. Genrir pediu que espe
 Hardman recuperou o Astrolábio e começou a examinar o equipamento do centro da sala. O’reilly veio nos ajudar. Encontramos uma abertura na lateral da bancada, onde havia alguns conectores. Hardman utilizou o painel portátil pra verificar se havia energia disponível.
 
 — Tem alguma coisa funcionando aqui — disse ele.
-
-O barbudo apontou pra parte inferior da estrutura.
 
 O barbudo passou a luz pela parte inferior da estrutura. Hardman indicou a borda de uma placa.
 
@@ -332,6 +330,14 @@ Ela continuou olhando pro aparelho.
 
 — Ele me ensinava coisas. Quando tinha um aparelho aqui, dava pra enxergar as partes bem pequenas. Eu gostava mais quando ele me ensinava do lado da cama.
 
+Silver foi buscar aquele negócio feito de tiras entrelaçadas que tínhamos visto sobre o apoio. Apertou uma das extremidades, e as tiras se abriram, formando uma porrada de pequenas pontas. Quando soltou os dedos, voltaram a se juntar.
+
+— Ele fez pra mim. Eu gostava de abrir e fechar, mas uma das tiras soltava toda vez. Ele ficou do meu lado até conseguir fazer ela não soltar mais.
+
+Buni estendeu a mão, e a garota mostrou como funcionava o brinquedo.
+
+— Quando eu não conseguia dormir, ele sentava do meu lado. Às vezes eu acordava e ele ainda estava ali.
+
 — E onde está esse sujeito agora? — perguntei.
 
 A menina apontou pra uma parte da parede. Havia uma placa que eu ainda não tinha examinado. Hardman aproximou a luz e encontrou uma abertura estreita que dava pra outro compartimento.
@@ -466,13 +472,11 @@ Vivian apontou pro aparelho de Hardman. Fez alguns sinais pro engenheiro, que se
 
 A menina ficou olhando pros três. Depois levou o Hardman até a parede que tinha mostrado antes. Pediu que ele não retirasse os registros de lá. O engenheiro encontrou um painel que ainda funcionava de maneira intermitente e conseguiu abrir um espaço onde seria possível guardar uma mensagem.
 
-Silver se aproximou do equipamento.
-
-Silver passou os dedos pelo painel.
+Silver se aproximou do equipamento e passou os dedos pelo painel.
 
 — Posso escrever sozinha?
 
-Hardman mostrou-lhe onde apareceria o texto e afastou-se. A garota demorou um bocado. De onde eu tava, consegui vê-la apagar algumas coisas e voltar a escrever. Vivian esperou perto da cama, com a embalagem aberta sobre o colo.
+Hardman mostrou-lhe onde apareceria o texto e afastou-se. A garota demorou um bocado. De onde eu tava, consegui vê-la apagar algumas coisas e voltar a escrever. Antes de terminar, acrescentou que tinha levado o brinquedo que ele fizera. Vivian esperou perto da cama, com a embalagem aberta sobre o colo.
 
 Quando Silver terminou, perguntou ao engenheiro se a mensagem ficaria ali mesmo se desligasse a unidade.
 
@@ -492,7 +496,7 @@ A ruiva assentiu.
 
 — Então eu vou.
 
-Ainda havia um problema. Não tínhamos trazido um traje do tamanho daquela garota. Hardman explicou que não tínhamos certeza de como a atmosfera externa afetaria seu corpo. Silver pareceu achar estranha a preocupação do sujeito.
+Hardman quis saber se a menina conseguia sair do abrigo. Ainda não conhecíamos a resistência do corpo dela à chuva. Silver pareceu achar estranha a preocupação do sujeito.
 
 — Eu vou lá fora.
 
@@ -514,15 +518,13 @@ Hardman pediu a Kord que guardasse também os registros da interferência. A gar
 
 Hardman pediu que ela mostrasse o que utilizava pra se proteger da chuva. A menina recuperou um pedaço de tecido impermeável que cobria parte da cama. Tinha feito uma abertura de um lado e conseguido prendê-lo junto ao pescoço com duas tiras.
 
-O engenheiro examinou o material.
+O engenheiro passou os dedos pelas bordas do tecido.
 
-Hardman passou os dedos pelas bordas do tecido.
+— Alguma vez precisou utilizar um aparelho para respirar lá fora, Silver?
 
-— Silver, isto protege da chuva, mas não do ar de fora. Alguma vez sentiu dificuldade para respirar quando saiu?
+— Não preciso respirar. Ele me ensinou a proteger minhas coisas da água.
 
-— Não. Só preciso tirar a água das coisas quando volto.
-
-Vivian fez sinal de que ficaria perto dela durante o caminho. Hardman concordou em deixá-la utilizar a cobertura, mantendo o aparelho médico disponível e pedindo que avisasse se percebesse qualquer alteração. Buni se ofereceu pra carregar a embalagem. A menina entregou-a depois de Vivian indicar o grandalhão e fazer o sinal de guardar. Ele saiu com O’reilly pra verificar o acesso enquanto terminávamos de preparar a garota.
+Vivian fez sinal de que ficaria perto dela durante o caminho. Hardman recomendou apenas que utilizasse a cobertura contra a chuva e avisasse se percebesse qualquer alteração no corpo. Buni se ofereceu pra carregar a embalagem. A menina entregou-a depois de Vivian indicar o grandalhão e fazer o sinal de guardar. Ele saiu com O’reilly pra verificar o acesso enquanto terminávamos de preparar a garota.
 
 Saímos juntos. Buni e O’reilly nos esperavam perto da passagem. Genrir entregou a lanterna ao grandalhão e ajudou Seel a sustentar a placa de metal enquanto atravessávamos a abertura.
 

@@ -6,7 +6,7 @@ Hardman recolheu o aparelho que havia utilizado. Vivian continuava ajoelhada per
 
 Fiquei olhando pro Genrir. Tinha um espaço entre os lábios dele por onde conseguia ver o dente que faltava. Fechei a boca do sujeito com a mão boa. Depois soltei a mão dele e deixei que O’reilly estendesse o pano sobre seu rosto.
 
-O barbudo pediu a Seel que o ajudasse a preparar um lugar no compartimento de carga. Tinha alguns recipientes que podiam ser retirados de um dos suportes, e Buni saiu com os dois pra arrumar o espaço.
+O barbudo foi com Seel e Buni preparar um lugar pro caolho no compartimento de carga.
 
 Fui até o comando. O piloto me perguntou se pretendia manter a trajetória que havia preparado.
 
@@ -38,17 +38,21 @@ Tinha me esquecido de que o sujeito precisava avisar a tripulação. Genrir pass
 
 — Fala que ele morreu.
 
-O’reilly assentiu. Pedi que avisasse o Rigel também. O caolho passava um tempão discutindo com aquele sujeito sobre a posição dos canhões quando a gente virava a nave. Antes de sair, olhou pro painel que eu havia fechado.
+O barbudo levantou o comunicador. Antes que começasse a gravar, pedi que esperasse. Tentei dizer o nome do caolho. A porra da voz saiu diferente, e tive de virar a cabeça.
+
+— Fala você, irmão.
+
+O’reilly assentiu. Pensei no Rigel. O caolho passava um tempão discutindo com aquele sujeito sobre a posição dos canhões quando a gente virava a nave.
+
+— Manda só pro Zekko, irmão. O resto do pessoal eu aviso quando a gente voltar.
+
+Antes de sair, o barbudo olhou pro painel que eu havia fechado.
 
 — Se quiser conversar, tô ali atrás.
 
-Não fui.
+O’reilly saiu do comando. Fiquei com o chapéu sobre as pernas até o piloto chamar meu nome outra vez. Não fui atrás do barbudo.
 
-Passamos algumas horas viajando até alcançar o posto. O piloto havia encontrado uma estrutura pequena, utilizada principalmente pelas embarcações que levavam carga de um sistema pro outro. Hardman examinou a unidade de correção antes da aproximação. Autorizou o piloto a reativá-la por breves intervalos, com impulso reduzido durante o acoplamento.
-
-O sujeito que recebeu a gente no posto queria saber se havia avaria no casco. O’reilly explicou que precisávamos abastecer, adquirir material de reposição e utilizar o serviço de mensagens. Não mencionou Abissar. O atendente pediu que registrássemos a quantidade de combustível antes de liberar os dutos.
-
-O barbudo foi negociar o valor com ele. Hardman e o piloto ficaram junto aos controles da doca, conferindo as condições do acoplamento. Seel acompanhou a retirada da placa interna danificada, e eu fui buscar alguma coisa pra beber.
+Alcançamos um pequeno posto comercial algumas horas depois. Hardman orientou o piloto durante o acoplamento e ficou com Seel pra cuidar dos reparos. O’reilly foi negociar o abastecimento e o envio das mensagens, sem mencionar Abissar. Fui buscar alguma coisa pra beber.
 
 Havia uma máquina no fim da passagem do posto. Reconheci a imagem de uma garrafa que costumava encontrar em Geores e tentei comprar duas. O preço que apareceu no painel era uma porra de um absurdo. Fiquei olhando pra imagem antes de escolher uma só.
 
@@ -78,23 +82,21 @@ O careca encostou a cabeça na parede.
 
 — Aquele desgraçado tava me ensinando umas coisas. Tem um monte que ainda não entendi. Pensei que ia poder perguntar quando voltasse pra Fera.
 
+O careca esfregou a palma da mão no joelho.
+
+— E eu ainda ia ensinar o filho da puta a cantar direito.
+
+Tive vontade de rir. O Kord também parecia ter vontade, mas ficou olhando pro trabalhador do outro lado da plataforma.
+
 Vivian chegou pouco depois. Kord se levantou e abriu espaço pra ela. A ruiva olhou pra garrafa que eu segurava e depois pra entrada da nave. Fiz sinal de que tava esperando os dois.
 
 Não bebemos naquela hora. Deixei a garrafa num dos depósitos e fui ajudar o Hardman.
 
-O engenheiro havia conseguido arranjar uma unidade compatível com a que fora danificada. Precisou utilizar parte da estrutura antiga pra fixá-la, e Seel ajudou a ajustar as peças. Fiquei com os dois até terminarem o teste. Quando a indicação finalmente mudou de cor, Hardman pediu que eu chamasse O’reilly.
+Hardman havia conseguido uma unidade de correção compatível. Ajudei-o com Seel até terminarmos o teste. O’reilly encaminhou a mensagem à Fera através de dois relés, com o aviso sobre Genrir destinado ao Zekko, e anotou onde poderíamos consultar a resposta. Quase todo o dinheiro que tínhamos na Costurada foi gasto com os reparos e as provisões. O barbudo trocou parte das peças que havia trazido da Fera pelo combustível e guardou as restantes.
 
-O barbudo havia utilizado o serviço de mensagens do posto pra encaminhar um registro à Fera através de dois relés. Não receberíamos a resposta naquela hora, mas deixara a identificação de um ponto comercial onde poderíamos consultar o retorno. Também comprara comida e reservas de ar, usando boa parte do que tínhamos disponível na Costurada.
+— Dá pra voltar pra Vésper, irmão — disse o barbudo. — Mas não quero sair procurando a Fera sem saber pra onde o Zekko foi.
 
-— Se a gente voltar pra região de Vésper, consegue pegar algum sinal da Fera?
-
-O’reilly mostrou a identificação do ponto onde consultaríamos a resposta.
-
-— A última posição que temos é de antes da fuga, irmão. Com esse combustível, podemos procurar outros postos comerciais. Não quero sair procurando a Fera sem saber pra onde o Zekko foi.
-
-Olhei pras coisas que o sujeito havia trazido. Junto aos recipientes de comida havia um pedaço de tecido espesso, com umas tiras presas às extremidades.
-
-Tirei o tecido de cima de um dos recipientes. O’reilly segurou a outra extremidade.
+Entre as provisões que o sujeito havia trazido, encontrei um tecido espesso com tiras presas às extremidades. O’reilly segurou uma das pontas.
 
 — Comprei pro Genrir, irmão. Aquele pano que arranjamos na nave não presta pra isso.
 
@@ -106,7 +108,7 @@ Hardman parou de guardar as ferramentas.
 
 O barbudo chamou os outros. Buni veio do compartimento de passageiros acompanhado de Silver, que trazia o objeto de tiras entrelaçadas que havia levado de Abissar. A menina sentou-se perto da Vivian.
 
-O’reilly falou da possibilidade de deixar o corpo sob os cuidados do pessoal do posto, até que pudéssemos encontrar algum conhecido do Genrir. Não sabia por quanto tempo levaria pra receber uma resposta da Fera, e não havia uma instalação adequada pra conservar o corpo na Costurada.
+Não tínhamos onde conservar o corpo na Costurada. O’reilly sugeriu deixá-lo sob os cuidados do pessoal do posto até encontrarmos algum conhecido do Genrir.
 
 — Eu não quero deixar ele aqui — disse Buni.
 
@@ -136,17 +138,13 @@ Buni ficou olhando pra mim.
 
 O sujeito baixou a cabeça. Vivian sentou-se mais perto dele e colocou a mão sobre seu braço.
 
-Hardman perguntou se havia alguma coisa que Genrir costumava pedir em relação aos seus pertences. Ninguém sabia. Tínhamos algumas coisas do caolho na Costurada, a maior parte ficara na Fera. O’reilly sugeriu que as guardássemos até obter uma resposta a respeito da família. Concordei.
-
-Deixamos o posto depois de completar o abastecimento. O piloto conduziu a Costurada a uma região afastada das trajetórias utilizadas pelas embarcações comerciais e Hardman verificou se o procedimento de abertura da câmara de carga podia ser realizado em segurança. Não queria que o corpo atingisse nenhuma nave ou fosse levado pra perto de um planeta.
+Combinamos de guardar os pertences do Genrir até recebermos notícia da família. Depois de abastecer, deixamos o posto e fomos até uma região segura, longe das rotas comerciais e dos planetas.
 
 Buni e Seel ajudaram O’reilly a preparar Genrir. O barbudo limpou o rosto e as mãos dele. Vivian escolheu um pano limpo pra cobrir a região do ferimento, e juntos envolveram o corpo no tecido que O’reilly comprara.
 
 Fui buscar a garrafa. Tinha prometido necroriano a um monte de gente desde que me tornei capitão. Era uma das poucas promessas que costumava cumprir sem reclamar.
 
-Kord abriu espaço sobre a bancada junto à câmara. Coloquei a garrafa ali e procurei alguma coisa que pudéssemos usar como copos. O careca encontrou uns recipientes pequenos e ajudou a distribuí-los.
-
-O’reilly serviu um pouquinho pra cada um dos que quiseram beber. Buni segurou o copo com as duas mãos. Seel permaneceu junto à entrada, sem bebida.
+Kord arranjou uns recipientes pequenos, e O’reilly serviu um pouquinho pra cada um dos que quiseram beber. Buni segurou o copo com as duas mãos. Seel permaneceu junto à entrada, sem bebida.
 
 — Quer falar alguma coisa, irmão? — perguntou o barbudo.
 
@@ -186,7 +184,7 @@ O Genrir não tava sentindo nada. Mesmo assim, tive vontade de entrar naquela c�
 
 — Pode abrir, irmão.
 
-O corpo se afastou lentamente da plataforma depois que o piloto abriu a escotilha externa e acionou o mecanismo de movimentação do suporte de carga. O tecido permaneceu fechado. A imagem da câmera acompanhou Genrir enquanto a Costurada mantinha sua posição.
+O piloto abriu a escotilha externa e liberou o suporte de carga. Pela câmera, vimos o corpo se afastar lentamente da plataforma.
 
 Vivian estendeu a mão pro Kord. Silver, que estava sentada ao lado dela, observou os dois e segurou a outra mão da ruiva.
 
@@ -196,7 +194,17 @@ Buni continuou olhando mesmo depois que o corpo se tornou um pontinho difícil d
 
 Hardman desligou a imagem quando todos se afastaram.
 
-Durante o restante daquela volta, fiquei ajudando o piloto. Conferimos a reserva de energia, os registros do posto e a indicação de uma rota comercial que nos permitia prosseguir sem retornar à região do cinturão.
+Seel continuou junto ao painel. Quando passei por ele, o sujeito virou a cabeça na minha direção.
+
+— Genrir estava comigo quando reparamos a unidade da Costurada. Desde que saímos de lá, algumas vezes esperei ouvi-lo pelo comunicador.
+
+Olhei pro aparelho junto à cabine.
+
+— Também tô esperando, cara.
+
+Seel assentiu. Fiquei mais um pouquinho ali com ele.
+
+Passei o restante daquela volta ajudando o piloto.
 
 Quando fui comer, encontrei um recipiente que Buni havia colocado sobre a bancada. O grandalhão separara as porções e tinha deixado uma junto ao lugar em que Genrir costumava sentar. Pediu desculpa quando percebeu que tava olhando praquilo.
 
@@ -204,11 +212,13 @@ Quando fui comer, encontrei um recipiente que Buni havia colocado sobre a bancad
 
 — Deixa aí, grandalhão. Depois alguém come.
 
-Sentei do outro lado. Silver apareceu com a Vivian. A menina ficou observando a porção de comida que ninguém tinha tocado.
+Buni foi buscar os outros recipientes. Fiquei sentado até o pessoal terminar. A porção do caolho continuava no mesmo lugar. Quando o grandalhão voltou pra recolher as coisas, fui eu que peguei o prato. Levei-o pra bancada e tive de ficar um tempo ali, de costas pro pessoal.
+
+Silver apareceu com a Vivian. A menina ficou observando a porção de comida que ninguém tinha tocado.
 
 — O Genrir vai comer quando voltar?
 
-Buni olhou pra porção e depois pra mim. Deixei o recipiente sobre a bancada.
+Buni olhou pra porção e depois pra mim.
 
 — Ele não vai voltar, menina. Morreu.
 
@@ -222,9 +232,19 @@ Vivian ficou quieta.
 
 Ela olhou pra própria mão.
 
-— Mesmo se encontrarmos outra maneira de consertar?
+— Quando alguém morre, nunca mais volta?
 
-— Não sei, Silver. O que a gente tinha aqui não deu pra salvar ele.
+Buni baixou a cabeça.
+
+— Não, menina.
+
+Silver ficou quieta durante uns ectons.
+
+— Mas quando alguém promete voltar, é diferente, não é?
+
+O grandalhão olhou pra Vivian. A ruiva estendeu a mão pra menina. Buni demorou um pouquinho pra responder.
+
+— Às vezes a pessoa quer voltar e não consegue, Silver.
 
 Silver se aproximou da ruiva e fez o sinal que Vivian havia lhe ensinado no abrigo. Vivian sorriu um pouquinho e puxou a menina pra perto de si.
 
@@ -264,11 +284,25 @@ O engenheiro ampliou a representação.
 
 — Se estiver em Dekraaz, talvez possa examinar a menina — disse Hardman.
 
-— Ela conhece uma porrada de criaturas. Se não souber, pelo menos vai conseguir dizer o que precisa examinar. E a Vivian também pode aprender alguma coisa com ela.
+— Ela conhece uma porrada de criaturas. Se não souber, pelo menos vai conseguir dizer o que precisa examinar. E a Vivian pode aprender alguma coisa com ela.
+
+Olhei na direção do compartimento dos passageiros.
+
+— Quando acontecer outra merda, Hardman, quero que a gente tenha mais do que aqueles aparelhos que usou no caolho.
+
+O engenheiro baixou os olhos pro painel.
+
+— Não posso garantir que seja suficiente, Jasmey.
+
+— Mas quero tentar, porra.
 
 Hardman olhou pra projeção durante um tempo. Depois pediu ao piloto que abrisse a carta da região e procurasse Dekraaz.
 
-Não ficava no caminho de volta pra Vésper. Teríamos de passar por outros pontos de abastecimento, e o engenheiro precisava examinar a trajetória antes de nos comprometermos com a viagem. O’reilly não gostou muito da ideia de levar Silver tão longe sem conseguir falar com a Fera. Buni perguntou se ainda conseguiríamos voltar pra Noxara.
+Dekraaz exigia um desvio. O’reilly abriu a relação das peças que ainda tínhamos e pediu que o piloto calculasse quanto combustível precisaríamos pra ir até lá e alcançar um posto no retorno a Vésper.
+
+— Dá pra negociar estas aqui no caminho, irmão. Mas primeiro temos que encontrar a Fera. Se o Zekko puder abastecer a Costurada, a gente faz esse desvio sem gastar o que não tem.
+
+Hardman conferiu a rota com o piloto. Não tínhamos dinheiro pra ficar procurando abastecimento por aí. O’reilly ainda não gostava da ideia de levar Silver tão longe sem notícia da Fera. Buni perguntou se conseguiríamos voltar pra Noxara.
 
 — A Madame tá esperando a gente — disse ele.
 
@@ -278,17 +312,13 @@ Buni olhou pra carta que o piloto havia aberto.
 
 — A gente ainda vai voltar pra lá depois de procurar a mulher?
 
-— É pra lá que pretendo ir quando encontrar a Fera, cara.
+— É pra lá que pretendo ir depois de encontrar a mulher e voltar pra Fera, cara.
 
 — Então eu vou com vocês.
 
-O’reilly pediu que deixássemos pelo menos um aviso a respeito do desvio quando chegássemos ao próximo ponto comercial. Acertamos com o piloto a rota e o barbudo começou a separar o que ainda tínhamos de dinheiro.
+O’reilly concordou em preparar a viagem, desde que conseguíssemos encontrar a Fera e abastecer antes de seguir pra Dekraaz.
 
-Vivian quis saber se a menina concordava em fazer a viagem. Kord explicou a Silver que pretendíamos encontrar uma pessoa que entendia de corpos diferentes dos nossos. A garota perguntou se essa pessoa também conhecia os aparelhos que havia deixado em Abissar.
-
-— Talvez conheça — respondeu o careca.
-
-Silver estendeu o braço na direção de Vivian.
+Vivian pediu ao Kord que explicasse a viagem a Silver. Quando soube que iríamos procurar alguém que entendia de corpos diferentes dos nossos, a garota estendeu o braço na direção da ruiva.
 
 — Ela vai querer ver o que tem aqui dentro também?
 
@@ -300,13 +330,35 @@ A ruiva fez o sinal que havia utilizado antes de examinar o braço da menina. Ko
 
 A menina ficou contente com aquela parte.
 
-Levamos várias voltas pra chegar a Dekraaz. Tivemos que abastecer novamente, e O’reilly encaminhou outra mensagem através de um posto que utilizava a mesma rede de relés. Ainda não havia resposta útil da Fera. Hardman e o piloto revezavam-se no comando durante as partes mais tranquilas da viagem.
+No próximo posto, O’reilly negociou parte das peças restantes pelo combustível e conseguiu uma resposta do Zekko. A Fera havia alcançado uma região fora da rota que tínhamos combinado em Abissar. O barbudo transmitiu nossa posição e pediu que aguardassem a Costurada.
 
-Kord começou a trabalhar com Seel nos registros das naves que nos haviam perseguido. Tinha algumas sequências que não conseguia identificar, e o androide ajudou-o a separar as leituras do Cronógrafo das posições obtidas pelos instrumentos da Costurada.
+Levamos algumas voltas pra encontrá-la. Quando nos aproximamos, só uma das docas respondeu à solicitação do piloto. Tinha um sujeito sozinho orientando a nossa entrada, e o Zekko veio ajudar a conectar os dutos de abastecimento.
 
-Encontrei o careca examinando uma projeção enquanto Seel estava junto ao painel.
+— Cadê o resto do pessoal da plataforma? — perguntei.
 
-Kord abriu uma das imagens quando me aproximei.
+— Dois desembarcaram no último posto, capitão. Tô esperando um cara sair das máquinas pra me ajudar aqui.
+
+O’reilly entregou as peças que ainda tínhamos ao Zekko e foi com ele conferir as reservas da Fera. Hardman e o piloto calcularam o combustível pra ida e a volta de Dekraaz, incluindo a próxima parada comercial e a reserva de emergência. O Zekko conseguiu liberar a quantidade necessária sem comprometer a viagem da Fera até o próximo ponto de abastecimento.
+
+Fiquei junto à Costurada. Zekko voltou com o barbudo, olhou pros assentos lá dentro e apertou meu ombro. Falei baixo pra que o sujeito que cuidava dos dutos não ouvisse.
+
+— Mais alguém recebeu aquela mensagem do Genrir?
+
+— Só eu, capitão. Quer que avise o pessoal?
+
+— Deixa que eu falo com eles quando voltar.
+
+Zekko assentiu.
+
+— Quando voltar, precisamos conversar sobre os turnos, capitão.
+
+— Deixa o O’reilly ver isso quando a gente voltar. Não vamos demorar aqui.
+
+O barbudo acertou o ponto de reencontro com Zekko e pediu que qualquer mudança fosse encaminhada pela rede de relés. A Vivian e a Silver permaneceram na Costurada com os outros. Saímos assim que desligaram os dutos.
+
+Levamos várias voltas pra alcançar Dekraaz.
+
+Encontrei Kord e Seel comparando os registros da perseguição no Cronógrafo com os da Costurada. O careca me chamou.
 
 — Olha aqui, Badrock. Tô tentando entender uma coisa que o Genrir me explicou. Quando a gente passou atrás daquela chapa grande, ele sabia que o cara não tava mais na nossa direção, mesmo quando eu perdi o sinal.
 
@@ -332,9 +384,7 @@ Quando o piloto anunciou que nos aproximávamos de Dekraaz, fui até o comando. 
 
 O engenheiro examinou a leitura da atmosfera e pediu que Kord conferisse também os filtros de reposição.
 
-Tentei localizar a região por onde havia andado na primeira vez. Não tinha as coordenadas do laboratório. A carta mostrava parte das elevações e dos rios, mas as nuvens impediam que conseguíssemos uma imagem detalhada.
-
-Seel abriu a projeção do terreno. Perguntou o que eu lembrava da construção.
+Não tinha as coordenadas do laboratório. Seel abriu a projeção do terreno e perguntou o que eu lembrava da construção.
 
 — Tinha uns cristais roxos. Ficava entre umas pedras, perto de um pântano.
 
@@ -352,9 +402,9 @@ Havia umas áreas de vegetação azul perto da entrada de um vale. Pedi que o pi
 
 A Costurada atravessou as nuvens. Uns relâmpagos iluminavam uma região bastante afastada, e Hardman pediu que não nos aproximássemos dela. O piloto encontrou uma área firme onde poderíamos pousar perto do terreno que eu havia indicado.
 
-Dessa vez conseguimos ver a porra do chão.
+Dessa vez conseguimos ver a porra do chão. Hardman conferiu a reserva depois do pouso. Ainda tínhamos o necessário pra sair de Dekraaz e chegar ao posto marcado.
 
-Quando saímos, o filtro molecular começou a funcionar antes que atravessássemos a escotilha. O piloto ficou a bordo, com a posição do grupo registrada. Hardman havia conseguido adaptar um filtro reserva pra Silver, e a menina aceitou utilizá-lo depois de Vivian mostrar o dela.
+Acionei o filtro molecular antes que atravessássemos a escotilha. O piloto ficou a bordo, com a posição do grupo registrada. Seel e Silver saíram sem filtros, enquanto Vivian conferia o seu.
 
 Andamos pela região de vegetação azul. A cada passo, as plantas soltavam pequenas partículas luminosas que ficavam flutuando perto das nossas pernas. Buni tava tão interessado naquilo que precisou da ajuda de O’reilly pra não se afastar do grupo.
 
@@ -376,51 +426,29 @@ O androide indicou movimento longe da nossa trajetória. Contornamos a água pel
 
 — É ali, Hardman!
 
-O engenheiro aproximou-se da fenda. Bati na parede com a mão boa e chamei a mulher.
+Bati na parede com a mão boa.
 
 — Engenheira! Ô, Engenheira!
 
-Esperei.
-
-— Badrock, a mulher sabe que a gente tá vindo?
-
-— Se estiver aqui, deve saber. Ouve até pensamento, porra.
-
-Tentei chamar a mulher do jeito que imaginei que funcionasse. Pensei no nome dela umas dez vezes. Depois falei em voz alta de novo.
+Esperei. Tentei até chamá-la em pensamento, do jeito que imaginei que funcionasse.
 
 Nada.
 
 Desci pelo corredor. A iluminação roxa continuava funcionando, e o piso ainda mudava de cor quando passávamos. Silver parou pra experimentar. Colocou um pé sobre uma das partes do chão, retirou-o e pôs o outro. Vivian esperou que terminasse antes de acompanhá-la.
 
-Subimos os degraus em espiral. Tava com uma puta vontade de ver a cara da mulher quando aparecesse. Esperava que ainda lembrasse de mim, nem que fosse pra conferir se eu havia roubado alguma coisa do laboratório.
+Subimos os degraus em espiral. Tava com uma puta vontade de ver a cara da mulher quando aparecesse.
 
 O salão tava vazio.
 
 Havia cápsulas junto às paredes, mas não consegui enxergar nenhuma criatura dentro delas. As bancadas estavam desocupadas. Alguns recipientes permaneciam nos suportes, fechados, e os instrumentos que eu lembrava de ver flutuando não apareciam em lugar nenhum.
 
-— Engenheira?
-
 Atravessei o salão. A poltrona em que a mulher costumava se sentar não estava lá. Apoiei a mão numa das mesas, e uma parte do móvel se moveu, formando um assento.
 
 — É aqui mesmo — falei.
 
-Hardman foi até uma das cápsulas e examinou a superfície. Pedi que tentasse encontrar algum painel onde pudéssemos consultar as coisas da mulher.
+Enquanto os outros procuravam a mulher nos compartimentos, Hardman e Seel tentaram extrair dados dos equipamentos. Sugeri que utilizassem um procedimento semelhante ao do decodificador dos Dales. Conseguiram acessar alguns registros de funcionamento, mas nem eles nem a análise estrutural do Astrolábio nos deram uma indicação de onde ela estava.
 
-O sujeito percorreu as bancadas. Seel encontrou uma abertura que conduzia a outro compartimento. Fui com ele, esperando encontrar uma porrada de bichos ou a própria Engenheira mexendo em algum daqueles aparelhos.
-
-Só encontramos outras superfícies vazias.
-
-Silver ficou junto de Vivian, observando uma das cápsulas. A menina perguntou se havia alguma coisa lá dentro. A ruiva aproximou-se do recipiente e balançou a cabeça.
-
-Kord chamou a mulher mais algumas vezes. O’reilly foi examinar a passagem que havíamos utilizado pra entrar, procurando alguma indicação de alojamentos ou de outra saída. Buni ficou perto das escadas, com a bolsa de comida junto ao corpo.
-
-Hardman tentou interpretar os controles de uma das bancadas. Lembrei-me do decodificador de dados que a gente usava nos registros das missões Dale. Tinha conseguido decifrar uma mensagem anônima com ele. Sugeri que o Seel tentasse alguma coisa parecida com o material que encontrássemos ali.
-
-— Posso examinar os dados que conseguirmos extrair — respondeu o androide.
-
-Hardman pediu que o ajudasse a consultar os registros disponíveis. Encontraram leituras de funcionamento das bancadas, mas nenhuma mensagem ou informação que pudesse indicar onde estava a Engenheira. O Astrolábio mostrou parte da estrutura dos equipamentos que examinou. Não havia nada que nos dissesse pra onde deveríamos ir.
-
-Percorremos todas as partes do laboratório a que tínhamos acesso. Chamei a mulher tantas vezes que comecei a me irritar com a minha própria voz.
+Silver ficou junto de Vivian, observando uma das cápsulas vazias.
 
 Acabei sentado naquele negócio que a mesa havia feito pra mim.
 
@@ -430,7 +458,11 @@ O engenheiro veio até a bancada.
 
 — Não temos como encontrá-la a partir daqui.
 
-— Eu queria ter mostrado a Silver pra ela, Hardman. Tinha um monte de coisa que eu queria perguntar também.
+— Eu queria ter mostrado a Silver pra ela, Hardman.
+
+Olhei pras cápsulas.
+
+— E queria saber o que a gente podia ter feito de diferente com o Genrir.
 
 O engenheiro deixou o Astrolábio sobre a bancada e ficou ali comigo.
 
@@ -446,21 +478,25 @@ Silver olhou pras bancadas.
 
 — Pois vai ficar querendo, igual a mim.
 
-Vivian tocou meu ombro. Levantei-me e perguntei se alguém havia encontrado alguma coisa. O’reilly respondeu que não.
+Vivian tocou meu ombro. Levantei-me.
 
-Saímos do laboratório pelo mesmo corredor. Não levei nenhum dos aparelhos. Pra falar a verdade, até tive vontade de mexer num recipiente que Hardman havia examinado, mas não fazia ideia do que poderia acontecer se abrisse aquela porra.
+Saímos sem levar nenhum dos aparelhos.
 
 Na volta à Costurada, Buni pediu que andássemos um pouquinho mais depressa. O céu havia escurecido numa região próxima ao vale. Seel indicou o lado por onde a tempestade se aproximava, e conseguimos alcançar a nave antes que as primeiras descargas atingissem aquela região.
 
-O piloto fechou a escotilha externa. Esperamos a renovação do ar na câmara antes de entrar no compartimento de passageiros e retirar os filtros. Silver fez o mesmo e devolveu o equipamento à ruiva.
+O piloto fechou a escotilha externa. Esperamos a renovação do ar na câmara antes de entrar no compartimento de passageiros e retirar os filtros. Silver esperou que Vivian guardasse o dela.
 
-O’reilly abriu a carta estelar sobre a bancada do compartimento dos passageiros. Precisávamos decidir em qual dos postos tentaríamos consultar novamente as mensagens da Fera. Hardman apontou os pontos pelos quais poderíamos passar no retorno a Vésper.
+A tempestade se aproximava, e Hardman preferiu que ficássemos no chão até que houvesse uma região segura pra subir. O piloto desligou os sistemas de voo que não precisávamos manter ativos. Buni dividiu o que ainda tínhamos de comida, e O’reilly combinou com o piloto os turnos de vigia pra que todos pudessem descansar.
+
+Dormi no assento durante umas horas. Quando acordei, a chuva já havia diminuído. Silver tava sentada perto de Vivian, tentando fazer o brinquedo de Abissar abrir sem acordar o Kord. Hardman conferiu a posição da tempestade e liberou a partida.
+
+O’reilly abriu a carta estelar. Hardman indicou os postos onde poderíamos consultar as mensagens da Fera no retorno a Vésper.
 
 — E agora, capitão? — perguntou O’reilly.
 
 Olhei pro assento vazio ao lado do Buni.
 
-— Vamos achar a nossa nave, irmão.
+— Vamos voltar pra nossa nave, irmão.
 
 O barbudo marcou a primeira parada na carta. Buni acomodou a bolsa junto à parede, e Kord ajudou Silver a colocar a correia do assento.
 

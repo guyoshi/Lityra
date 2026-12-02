@@ -92,7 +92,7 @@ Vivian ajudou a preparar as coisas dos pequenos. Buni carregou as duas bolsas, u
 
 — Então veste as três calças de uma vez. Sobra espaço.
 
-O caolho colocou a bolsa debaixo do assento. Hardman levou o Astrolábio no estojo junto às suas ferramentas, e Kord guardou o Cronógrafo no bolso da jaqueta. O’reilly confirmou a autorização dos passageiros. No registro do Seel, o campo destinado ao proprietário permanecia vazio.
+O caolho colocou a bolsa debaixo do assento. Hardman levou o Astrolábio no estojo junto às suas ferramentas. Disse que poderia precisar consultá-lo se encontrássemos algum equipamento ou referência à Estrela Silver. Kord guardou o Cronógrafo no bolso da jaqueta. O’reilly confirmou a autorização dos passageiros. No registro do Seel, o campo destinado ao proprietário permanecia vazio.
 
 Toquei no campo vazio.
 
@@ -150,7 +150,7 @@ O homem sorriu.
 
 — Seja bem-vindo a Luméria!
 
-Tirei a pistola do cinturão antes que a mulher pedisse. Ela informou que as armas deveriam permanecer lacradas na embarcação ou num depósito do terminal. Hardman quis saber se podíamos conservar ferramentas e equipamentos de navegação. A mulher examinou o estojo do Astrolábio, pediu que abrisse o compartimento e registrou o aparelho entre os instrumentos pessoais.
+Tirei a pistola do cinturão antes que a mulher pedisse. Ela informou que as armas deveriam permanecer lacradas na embarcação ou num depósito do terminal. Hardman quis saber se podíamos conservar ferramentas e equipamentos de navegação. A mulher examinou o estojo do Astrolábio e pediu que o engenheiro o abrisse. Hardman apresentou o aparelho como um instrumento auxiliar de navegação. Não falou do acervo do projetista nem da capacidade de analisar estruturas. A mulher registrou o equipamento entre os instrumentos pessoais de navegação.
 
 Kord mostrou o Cronógrafo. O sujeito que examinava a Costurada aproximou-se e perguntou se era um equipamento de comunicação.
 
@@ -224,7 +224,7 @@ Kord se sentou. Vivian começou a rir.
 
 Neonópolis tava cheia de gente. Havia música em quase todas as ruas que atravessamos. Algumas construções tinham fachadas cobertas de metal polido, com fileiras de lâmpadas nas bordas das janelas. Outras eram sustentadas por colunas enormes e tinham jardins nos níveis superiores. Vi um sujeito sair de uma loja levando um chapéu que se iluminava em volta da cabeça. Pensei em comprar um pro Genrir.
 
-A chuva começou quando o veículo passou por uma região onde as construções eram mais altas. As gotas se separavam em pequenas cores quando atravessavam os feixes de luz que vinham das fachadas. Era bonito pra caralho. Até Seel virou a cabeça pra acompanhar o fenômeno.
+Antes de as nuvens fecharem o céu, consegui enxergar Vésper acima das torres. As faixas azuladas ocupavam uma porção enorme do céu, e os anéis cortavam a abertura entre dois edifícios. A chuva começou quando o veículo passou por uma região onde as construções eram mais altas. As gotas se separavam em pequenas cores quando atravessavam os feixes de luz que vinham das fachadas. Era bonito pra caralho. Até Seel virou a cabeça pra acompanhar o fenômeno.
 
 O veículo parou diante de um hotel. O’reilly havia encontrado uma oferta que incluía quartos, alimentação e acesso a uma das piscinas do edifício. A mulher que nos recebeu tinha uma roupa azul tão brilhante quanto a proteção das naves do posto.
 
@@ -238,35 +238,17 @@ A mulher mostrou a O’reilly a relação dos quartos reservados. Madame pediu u
 
 O’reilly aproximou o painel pra conferir se o valor havia mudado. Madame apontou pros berços.
 
-— Os dois são nossos durante a estadia, né? O equipamento pode tirar. Se tiver água quente no quarto, eu resolvo. Hardman perguntou se havia água quente no quarto.
+— Os dois são nossos durante a estadia, né? O equipamento pode tirar. Se tiver água quente no quarto, eu resolvo.
+
+Hardman perguntou se havia água quente no quarto.
 
 — Certamente, senhor. A temperatura superior à padrão é uma comodidade adicional.
 
-Olhei pro Buni. O sujeito tinha entendido menos da metade daquela conversa.
+O’reilly pediu que a mulher deixasse disponíveis apenas os berços. A tarifa que encontrara no posto não incluía a contribuição de permanência exigida pela administração de Neonópolis.
 
-— Que porra de água quente é essa?
+— Antes de confirmar, mostra o valor de todos os quartos com o que já tá incluído. A gente mesmo leva as bolsas.
 
-— Jasmey — chamou O’reilly.
-
-O barbudo tava tentando descobrir quanto custaria a estadia de todos nós. A tarifa que encontrara no posto não incluía a contribuição de permanência exigida pela administração de Neonópolis. Também não incluía o serviço de transporte das bolsas até os quartos.
-
-— A gente leva — disse Buni, pegando uma das bolsas.
-
-A mulher sorriu.
-
-— Posso solicitar a dispensa do serviço de transporte mediante o pagamento da taxa de alteração da reserva.
-
-Buni olhou pra bolsa que acabara de pegar.
-
-O’reilly ficou olhando pra cara dela. Hardman tirou os óculos e começou a limpar as lentes.
-
-— Irmão — falei. — Quanto custa dormir nessa porra?
-
-Pagamos a primeira volta. O’reilly combinou que poderíamos permanecer por mais duas se mantivéssemos a tarifa dos quartos. Antes que terminasse, a atendente perguntou se queríamos receber uma projeção personalizada de boas-vindas na porta de cada alojamento.
-
-— NÃO! — respondemos nós dois.
-
-Ela nos desejou uma estadia maravilhosa.
+Pagamos a primeira volta. O’reilly combinou que poderíamos permanecer por mais duas se mantivéssemos a tarifa dos quartos. Recusamos as outras comodidades. Ela nos desejou uma estadia maravilhosa.
 
 O quarto que dividi com Hardman era maior que a cabine da Prosépina. Havia duas camas, um balcão com recipientes de bebida e uma janela que ocupava quase toda a parede. O engenheiro foi direto até o banheiro. Eu tirei as botas e deitei.
 
@@ -286,23 +268,23 @@ Hardman saiu do banheiro.
 
 — Peguei a porra da garrafa!
 
-Ele aproximou-se do balcão e tentou cancelar o registro. O equipamento informou que a cobrança seria revista por um funcionário. Tinha certeza de que iriam cobrar alguma coisa pela revisão também.
+Ele aproximou-se do balcão e tentou cancelar o registro. O equipamento informou que a cobrança seria revista por um funcionário. Deixei a garrafa onde tava. Passei o resto da estadia sem encostar naquele balcão.
 
-Acabamos descendo pra comer. O’reilly já tava discutindo com um sujeito que pretendia cobrar pelo uso de uma mesa próxima à janela. Kord encontrou uma mesa do outro lado do salão e chamou os demais. Madame sentou-se com Vivian e Buni, que havia conseguido arranjar os dois berços no quarto sem pedir nenhuma das comodidades que a mulher oferecera.
+Acabamos descendo pra comer. O’reilly já tinha encontrado uma mesa do outro lado do salão, longe das que tinham uma tarifa indicada no painel. Kord chamou os demais. Madame sentou-se com Vivian e Buni, que havia conseguido arranjar os dois berços no quarto sem pedir nenhuma das comodidades que a mulher oferecera.
 
 A comida era maravilhosa. Peguei um pedaço de carne que quase se desfazia quando cortava. Genrir olhou pra minha tigela.
 
-— Isso aí tá incluído?
+— Deixa eu experimentar.
 
-— Espero que sim.
+— Tomou banho pelo menos, caolho?
 
-Hardman foi buscar a relação de pratos antes que o caolho começasse a comer. Encontrou três categorias de refeição. A nossa reserva incluía apenas a primeira. Por sorte, a carne fazia parte dela. O rum necroriano que Genrir havia pegado, não.
+— Tomei, porra. A água desse hotel é uma maravilha.
 
-O caolho colocou o recipiente na mesa.
+Kord aproximou o nariz do ombro dele.
 
-— Ninguém encosta nessa merda.
+— E finalmente trocou a camisa. Até que enfim.
 
-Kord pediu que o deixasse experimentar. Genrir empurrou a mão dele.
+Hardman tinha conferido a relação de pratos antes de fazermos o pedido. O Genrir comprou um recipiente de rum necroriano e ficou protegendo a bebida da mão do careca.
 
 Havia uma cantora no salão. As luzes se moviam sobre a pequena plataforma onde ela se apresentava, e um sujeito tocava um instrumento parecido com o que havíamos visto durante a viagem. Kord ficou acompanhando o movimento das mãos dele. Depois pediu licença, atravessou o salão e começou a conversar com o homem durante o intervalo.
 
@@ -346,13 +328,15 @@ A mulher fechou a lista.
 
 O’reilly agradeceu e me puxou pra longe do balcão.
 
-— Não precisa falar de arma pra todo mundo, irmão.
+— Não precisa falar de arma pra todo mundo, irmão. A mulher tem o registro da nossa nave. Você viu o que aconteceu quando o Finch resolveu falar na frente dos guardas. Não sabemos quem recebe as informações aqui.
 
-Tinha razão. Saímos do hotel depois que a chuva diminuiu. Madame preferiu ficar com Buni e os pequenos. Vivian ficou com eles durante parte da volta, enquanto o resto de nós saiu pra conhecer as ruas. Seel nos acompanhou.
+Olhei pro balcão. A atendente tava escrevendo alguma coisa no painel. O barbudo pediu que deixasse as perguntas com ele e com Hardman. Se encontrassem alguma coisa, a gente conversaria longe das lojas.
+
+Saímos do hotel depois que a chuva diminuiu. Madame preferiu ficar com Buni e os pequenos. Vivian ficou com eles durante parte da volta, enquanto o resto de nós saiu pra conhecer as ruas. Seel nos acompanhou.
 
 Andamos por uma região onde os estabelecimentos vendiam roupas, instrumentos e peças de embarcações. Havia um sujeito fazendo demonstrações de um equipamento de navegação diante de uma loja. Hardman parou pra examinar o aparelho e conseguiu conversar com o vendedor a respeito das unidades de energia utilizadas na cidade.
 
-O’reilly perguntou por fabricantes de tecnologia militar. O homem indicou um distrito industrial ao qual não poderíamos chegar sem autorização. Não reconheceu o nome Estrela Silver. Quando o barbudo insistiu, recomendou que consultássemos os registros de marcas do Império.
+O’reilly perguntou onde costumavam ser fabricadas as unidades de energia. O homem indicou um distrito industrial ao qual não poderíamos chegar sem autorização. Hardman pediu a relação dos fabricantes registrados no Império. Copiou os nomes pro próprio painel, pra que pudéssemos procurar referências à Estrela Silver depois.
 
 Mais adiante, vi um homem ajoelhado junto a uma vitrine. Uma das mãos tava apoiada sobre a perna de metal. Tinha deixado cair uma caixa de ferramentas, e algumas peças haviam se espalhado na calçada. Seel se abaixou e começou a recolhê-las.
 
@@ -392,7 +376,7 @@ O careca guardou o comunicador no bolso. Tinha a indicação do músico e queria
 
 — Melhor do que perguntar pra mulher do hotel — falei.
 
-Passamos o restante da volta examinando lojas e conversando com comerciantes. Nenhum deles nos deu uma informação útil sobre a Estrela Silver. Um sujeito tentou nos vender uma peça de metal que supostamente havia pertencido à primeira frota do Império. Hardman descobriu uma identificação recente na parte inferior do objeto e devolveu-o ao vendedor.
+Passamos o restante da volta examinando lojas e conversando com comerciantes sobre equipamentos e fornecedores. Hardman conferiu os catálogos no próprio painel. Não encontrou referência à Estrela Silver. Um sujeito tentou nos vender uma peça de metal que supostamente havia pertencido à primeira frota do Império. Hardman descobriu uma identificação recente na parte inferior do objeto e devolveu-o ao vendedor.
 
 Quando voltamos ao hotel, Buni tava sentado no chão do quarto. Madame dormia numa das camas. Os pequenos estavam nos berços, e Vivian havia acabado de pendurar algumas roupas que lavara.
 
@@ -410,7 +394,7 @@ Buni apontou pro Lumo.
 
 Vivian apertou os lábios pra não rir. Kord entrou atrás de mim e começou a cantar baixinho. Buni se sentou perto dos berços. Fiquei ali durante um tempo, ouvindo o careca.
 
-Na volta seguinte, fomos à piscina. O’reilly havia perguntado duas vezes se o acesso fazia parte da reserva. Estava tão satisfeito por não ter de pagar mais nada que pegou uma cadeira perto da água e ficou ali enquanto o resto de nós entrava. Hardman me proibiu de mergulhar por causa do ferimento. Acabei sentado num dos degraus, com a água abaixo da proteção que ainda utilizava.
+Na volta seguinte, fomos à piscina. O’reilly pegou uma cadeira perto da água e ficou ali enquanto o resto de nós entrava. Hardman me proibiu de mergulhar por causa do ferimento. Acabei sentado num dos degraus, com a água abaixo da proteção que ainda utilizava.
 
 Genrir tentou me puxar pelo pé.
 
@@ -424,25 +408,17 @@ Depois do descanso, O’reilly recebeu uma mensagem da Fera. Zekko informava que
 
 Na terceira volta, apareceu a conta do hotel.
 
-O’reilly abriu o registro na mesa do refeitório. Havia uma porrada de itens que nenhum de nós lembrava de ter solicitado. O barbudo encontrou a cobrança da garrafa que eu havia tirado do balcão, embora ainda estivesse fechada. Encontrou também uma contribuição de iluminação urbana, uma taxa de utilização dos elevadores e uma cobrança referente à substituição de um pano no quarto do Buni.
+O’reilly abriu o registro na mesa do refeitório. Havia uma porrada de itens que nenhum de nós lembrava de ter solicitado. O barbudo encontrou a cobrança da garrafa que eu havia tirado do balcão, embora ainda estivesse fechada. Encontrou também uma contribuição de iluminação urbana e uma cobrança referente à substituição de um pano no quarto do Buni.
 
 Madame levantou a cabeça.
 
-— Que pano? O do banheiro? — Madame aproximou a cadeira. — Lavei a roupa dos meninos com ele. Deixei limpo, porra.
+— Que pano? O do banheiro? — Ela aproximou a cadeira. — Lavei a roupa dos meninos com ele. Deixei limpo, porra.
 
 O’reilly continuou examinando a relação.
 
-— Pelo menos os berços não cobraram.
+Madame puxou o painel pra conferir a cobrança do pano.
 
-Genrir apontou pra uma das linhas.
-
-— E isso aqui?
-
-— Contribuição para manutenção das instalações infantis.
-
-Madame arrancou o painel da mão do barbudo.
-
-Hardman começou a rir. Tinha visto o engenheiro rir de uma porrada de coisas durante nossas viagens, mas fazia tempo que não o via daquele jeito. O sujeito tentou falar enquanto O’reilly recuperava o painel.
+Hardman olhou a conta por cima do ombro de Madame enquanto O’reilly recuperava o painel.
 
 — Acredito que deveríamos retornar à Fera antes que descubram uma forma de cobrar pelo ar que respiramos.
 
@@ -450,7 +426,7 @@ Hardman começou a rir. Tinha visto o engenheiro rir de uma porrada de coisas du
 
 O barbudo foi à recepção com Madame. Quando desci atrás deles, ela tava mostrando ao atendente o registro da reserva e o O’reilly tentava explicar que a garrafa continuava lacrada. Madame pediu que alguém subisse com ela pra examinar o pano. Acabaram retirando algumas cobranças, inclusive a da garrafa, depois que um funcionário confirmou que continuava fechada. Madame voltou dizendo que não pretendia pagar mais uma porra de crédito por um pano que deixara melhor do que encontrara.
 
-Decidimos que não ficaríamos além da última volta acertada. Ainda precisávamos descobrir onde procurar a Estrela Silver. Hardman achava que gastar mais dinheiro fazendo perguntas nas lojas não nos levaria muito longe.
+Decidimos que não ficaríamos além da última volta acertada. Ainda precisávamos descobrir onde procurar a Estrela Silver. Hardman achava que os catálogos comerciais não nos levariam muito longe.
 
 Kord mostrou-nos a indicação que o músico havia enviado.
 
@@ -466,6 +442,4 @@ Kord reconheceu o símbolo que o músico havia indicado e apontou pra uma porta 
 
 Aproximei-me da entrada. Ouvi o som de vários instrumentos lá dentro, acompanhado de uma voz que conseguia atravessar toda aquela porra de barulho.
 
-— Espero que a bebida esteja incluída — falei.
-
-O’reilly me empurrou pra dentro.
+O’reilly passou por mim e entrou com o careca.

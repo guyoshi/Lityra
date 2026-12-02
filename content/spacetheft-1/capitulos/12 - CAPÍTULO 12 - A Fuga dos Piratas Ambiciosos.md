@@ -104,7 +104,7 @@ Tzough passeou o olhar pelos piratas ao redor.
 
 — E quanto mais coragem lhes sobra, menos respeito demonstram pelo capitão. Que situação desagradável.
 
-Vivian encarava Tzough. As mãos dela tavam apertadas uma contra a outra, no colo. Lennox mantinha a cabeça baixa. Um dos piratas puxou outro pelo braço quando o sujeito tentou sair da roda. Ninguém queria chamar a atenção do capitão. Tzough viu o movimento e fez sinal para os dois se aproximarem. Os desgraçados obedeceram sem dizer uma palavra.
+Vivian encarava Tzough. As mãos dela tavam apertadas uma contra a outra, no colo. Lennox mantinha a cabeça baixa. Um dos piratas puxou outro pelo braço quando o sujeito tentou sair da roda. Ninguém queria chamar a atenção do capitão. Tzough viu o movimento e fez sinal para os dois se aproximarem. Os dois obedeceram sem dizer uma palavra.
 
 — Bastante. Se fosse eu, botava os homens pra decidir as coisas junto comigo. Mas o problema é teu, capitão. Não meu.
 
@@ -482,9 +482,19 @@ Ele balançou a cabeça.
 
 — TRINTA E OITO? Como conseguiu passar tanto tempo sem uma fodinha?
 
-— Eu trabalhava numa fazenda com meu irmão mais velho. Era novo quando me levaram pra Fera. A plantação era do nosso pai, sabe? Ele deixou tudo pra gente quando morreu. Um dia atacaram a fazenda e a gente teve que fugir. Meu irmão era bonito, forte, corajoso. Ele sempre me defendia. Quando os homens de Tzough pegaram a gente, ele lutou. Eu não.
+— Eu trabalhava numa fazenda com meu irmão mais velho. Era do nosso pai. Ele deixou pra gente quando morreu.
+
+Buni ajeitou a manga da roupa.
+
+— Eu era novo. Atacaram a fazenda. A gente fugiu.
+
+O sujeito ficou quieto um pouquinho.
+
+— Meu irmão sempre me defendia. Era forte, bonito... Quando os homens do Tzough pegaram a gente, ele lutou.
 
 Buni ficou olhando pras mãos.
+
+— Eu não.
 
 — Mataram meu irmão. Eu nem tentei ajudar. Fiquei parado. Fui um covarde.
 
@@ -624,7 +634,7 @@ Hardman se levantou, veio até a mesa, pegou o copo e voltou pro painel com ele.
 
 Estendi a mão, esperando que me devolvesse o copo. Hardman tomou um gole da minha água sem tirar os olhos do painel.
 
-Olhei pro Buni. O desgraçado tava tentando não rir de novo. Dessa vez, não era de Hardman.
+Olhei pro Buni. O grandalhão tava tentando não rir de novo. Dessa vez, não era de Hardman.
 
 Terminei meu pão sem água e fui dormir.
 
@@ -638,7 +648,7 @@ Acordei com alguém puxando minhas pernas pra fora da cama. Bati no chão, me le
 
 — Vai ficar de guarda na próxima vez, Buni.
 
-O’reilly deu um risinho. Buni ainda tava rindo quando passei pelos dois. Fui pro comando.
+Passei pelos dois e fui pro comando.
 
 Vivian tava sentada num canto, girando uma pequena esfera entre os dedos. Hardman dormia no banco, com quase todas as luzes apagadas. O copo de metal tava no chão, junto ao assento dele.
 

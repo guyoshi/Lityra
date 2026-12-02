@@ -44,9 +44,7 @@ Fui pra cabine, onde Amanda tinha projetado a imagem da Fera Sideral sobre a mes
 
 — Aí, por essa merda de abertura. — O careca apontou pro ventre da nave. — Tinha outra perto dos oficiais, mas trabalhador que chegasse perto dela tava fodido.
 
-Amanda aumentou a imagem até que os pixels começassem a aparecer.
-
-Amanda pediu que Kord identificasse a seção das máquinas na imagem.
+Amanda aumentou a imagem até que os pixels começassem a aparecer e pediu que Kord identificasse a seção das máquinas na imagem.
 
 — Se tirar a energia daqui, dá pra impedir que fechem aquela entrada?
 
@@ -84,9 +82,7 @@ O’reilly puxou uma cadeira para o grandalhão.
 
 — Deixei a descrição dela e o que tu me contou lá no posto, irmão. Se chegar notícia, te chamo.
 
-Buni colocou a cesta no chão.
-
-Buni sorriu pro sujeito. Vivian pegou uma das camisas de Buni e apontou pra manga rasgada. Buni tentou vestir a camisa por cima da que já usava, mas Vivian ainda segurava a ponta do tecido. Kord foi ajudá-los e acabou levando a cesta. A ruiva fez um sinal, e o careca imitou o movimento com a mão livre.
+Buni colocou a cesta no chão e sorriu pro sujeito. Vivian pegou uma das camisas de Buni e apontou pra manga rasgada. Buni tentou vestir a camisa por cima da que já usava, mas Vivian ainda segurava a ponta do tecido. Kord foi ajudá-los e acabou levando a cesta. A ruiva fez um sinal, e o careca imitou o movimento com a mão livre.
 
 — Isso é pra dizer que tá rasgada?
 
@@ -408,7 +404,7 @@ Molt começou a rir. Ravel apontou a arma pra mim.
 
 — Créditos. Pago de uma vez, se quiser.
 
-Delta começou a rir na cabine. Hardman ficou vermelho. Até Ravel começou a rir, e a cicatriz no lábio dele se esticou.
+Delta começou a rir na cabine. Hardman ficou vermelho. Ravel sorriu, e a cicatriz no lábio dele se esticou.
 
 — Senhor Badrock — disse Hardman, muito devagar. — Continue.
 
@@ -420,7 +416,7 @@ Hardman virou o rosto pro lado. Molt parou de rir quando viu o painel de despesa
 
 — A gente devia falar com o agente. Se o cara que paga não é o mesmo que fez o anúncio, pode ter condição que não tão contando pra nós.
 
-Delta parou de rir.
+Delta olhou pro painel.
 
 — Você vai ficar discutindo preço com o comprador agora?
 

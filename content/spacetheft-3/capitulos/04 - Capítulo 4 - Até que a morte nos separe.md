@@ -16,7 +16,7 @@ Tínhamos levado mais de uma volta pra chegar à região indicada pelos contrata
 
 O’reilly havia recebido uma relação dos volumes que deveríamos procurar. O pessoal do comando localizou alguns destroços perto da última posição informada, mas nenhuma embarcação que correspondesse às dimensões do transporte. Teríamos de examinar a região com uma das subnaves.
 
-Buni tinha pedido pra ficar. Havia combinado com a mulher das máquinas que transportaria algumas peças pra ela, desde que pudesse voltar à estufa antes de desligarem a iluminação. Hardman também precisava concluir o serviço na Fera.
+Buni tinha pedido pra ficar. Havia combinado com a mulher das máquinas que transportaria algumas peças pra ela, desde que pudesse voltar à estufa antes de desligarem a iluminação. Hardman também precisava concluir o serviço na Fera. O Astrolábio ficou com ele.
 
 — A gente não vai demorar, grandalhão. Quem sabe volto com um monte de coisa pra você plantar.
 
@@ -262,7 +262,9 @@ Ruby empurrou o painel de volta pro O’reilly.
 
 — A popa tá fechada desde que o Volt fez merda com o leme. Se os donos querem essas caixas, vão ter que mandar alguém buscar.
 
-— Foi por isso que nos contrataram, capitão. Temos ferramentas na nossa nave. Se a gente conseguir entrar lá, pode aproveitar pra buscar alguma coisa que esteja fazendo falta pro senhor também. Ruby pediu que lhe mostrasse a parte da carga que pretendíamos receber. Ficou discutindo com o barbudo enquanto Genrir tentava convencer um dos piratas a lhe emprestar o baralho.
+— Foi por isso que nos contrataram, capitão. Temos ferramentas na nossa nave. Se a gente conseguir entrar lá, pode aproveitar pra buscar alguma coisa que esteja fazendo falta pro senhor também.
+
+Ruby pediu que lhe mostrasse a parte da carga que pretendíamos receber. Ficou discutindo com o barbudo enquanto Genrir tentava convencer um dos piratas a lhe emprestar o baralho.
 
 Kord aproximou-se de mim.
 
@@ -294,7 +296,7 @@ Seguimos o capitão por uma passagem que descia em direção à popa. Malvox fic
 
 Quando chegamos à escotilha, Seel pediu que todos aguardassem. Verificou a diferença de pressão e abriu a tampa de um dos controles locais. O mecanismo de vedação ainda funcionava, mas o compartimento do outro lado não conservava atmosfera.
 
-— Precisaremos utilizar trajes de proteção — disse ele.
+— Vocês precisarão utilizar trajes de proteção — disse ele.
 
 Ruby soltou um resmungo.
 
@@ -334,7 +336,7 @@ O’reilly pediu que não começássemos a comparar as embarcações. Quando Kor
 
 — O baixinho disse que é pra guardar essa merda caso aconteça alguma coisa. Não é pra ficar brincando com o tempo.
 
-Prendi o aparelho na alça do traje. O careca pediu que Vivian ficasse com a manta e começou a vestir o traje. A ruiva permaneceu na região pressurizada com O’reilly. Seel verificou os fechos de todos antes de entrar conosco na pequena câmara de transferência. O capitão ficou junto aos controles do lado de fora.
+Prendi o aparelho na alça do traje. O careca pediu que Vivian ficasse com a manta e começou a vestir o traje. A ruiva permaneceu na região pressurizada com O’reilly. Seel verificou os fechos dos nossos trajes antes de prender um cinto de segurança ao próprio corpo e entrar conosco na pequena câmara de transferência. O capitão ficou junto aos controles do lado de fora.
 
 Do outro lado, havia uma porrada de coisas flutuando. A gravidade artificial daquela seção tava inoperante. Prendemos os cabos de segurança aos pontos de fixação junto à entrada e começamos a retirar os volumes que obstruíam o trilho. Kord localizou a primeira identificação correspondente ao manifesto. Genrir encontrou outras duas perto da parede oposta.
 
@@ -354,7 +356,7 @@ Seel abandonou o motor e alcançou o volume. Outra caixa vinha na direção dos 
 
 — SEEL, TIRA ELE DAÍ!
 
-O androide afastou o recipiente que prendia Kord. Tive de me aproximar dos dois pra incluí-los inteiros no campo, tomando cuidado pra não alcançar a outra caixa. Kord agarrou a alça do traje do Seel. O aparelho começou a piscar. Arrastamo-nos até a estrutura junto à parede, e o campo se apagou. A caixa passou pelo lugar onde o careca estava.
+O androide afastou o recipiente que prendia Kord. Tive de me aproximar dos dois pra incluí-los inteiros no campo, tomando cuidado pra não alcançar a outra caixa. Kord agarrou a alça do cinto de segurança do Seel. O aparelho começou a piscar. Arrastamo-nos até a estrutura junto à parede, e o campo se apagou. A caixa passou pelo lugar onde o careca estava.
 
 O Temparalizador não voltou a acender quando apertei o controle. Guardei a porcaria e segurei o cabo.
 
@@ -392,7 +394,9 @@ Olhei pros dois volumes que tínhamos conseguido tirar do compartimento. Genrir 
 
 Ruby pegou o comunicador.
 
-— Malvox, responde aí! Esses caras tão querendo ajudar com a nave. Recebeu uma resposta tão ruim que não consegui entender metade do que o sujeito disse.
+— Malvox, responde aí! Esses caras tão querendo ajudar com a nave.
+
+Recebeu uma resposta tão ruim que não consegui entender metade do que o sujeito disse.
 
 Seel examinou a projeção da Arca. Indicou os setores que ainda recebiam energia e perguntou se havia controles de propulsão independentes. Ruby apontou uma passagem. Fui com Seel e Genrir até lá, enquanto O’reilly e os outros levavam a carga pra Costurada.
 
