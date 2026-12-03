@@ -610,7 +610,7 @@ O barbudo sorriu.
 
 — Eu sei.
 
-Kord soltou uma gargalhada e bateu a mão na mesa. Os trabalhadores começaram a fazer barulho. Ouvi alguém gritar meu nome. Buni foi o primeiro a gritar junto. Vivian bateu palmas, e o careca ergueu os braços, berrando tão alto que o Hardman pediu que parasse de assustar a ruiva.
+Kord soltou uma gargalhada e bateu a mão na mesa. Zekko pegou uma ferramenta que havia deixado junto ao banco e bateu com ela numa das travessas de metal. O pessoal das máquinas reconheceu o ritmo e começou a acompanhá-lo com as mãos e as ferramentas que trazia. Ouvi alguém gritar meu nome. Buni foi o primeiro a gritar junto. Vivian bateu palmas, e o careca ergueu os braços, berrando tão alto que o Hardman pediu que parasse de assustar a ruiva.
 
 Genrir me entregou a garrafa.
 
