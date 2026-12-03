@@ -182,9 +182,33 @@ Chegamos à abertura do elevador de carga. Hardman tinha conseguido chamar a pla
 
 — Tão vindo mais caras.
 
+— Quanto tempo, Hardman?
+
+— Assim que a plataforma alcançar este nível, Jasmey.
+
+— AH, PENSEI QUE IA DESCER PRA BUSCAR ELA, PORRA!
+
+Galáxia puxou-me pra longe da abertura. Um disparo atingiu o batente onde eu estivera apoiado.
+
+— Querido, pode reclamar olhando pra frente?
+
+Virei-me. O careca fez sinal pra que eu cobrisse o outro lado da escada.
+
+— Se achar alguém que trabalha nesses elevadores, pergunta se pode acelerar essa merda, Badrock.
+
+— Você vai ser o primeiro a entrar, Kord. Nem que eu tenha que jogar lá dentro.
+
 Um dos moradores disparou quando viu um Dale apontar a arma pra gente. A Galáxia mandou o homem se afastar da abertura. O sujeito obedeceu, mas havia outro Dale vindo do corredor de trás.
 
 Buni pegou uma das caixas vazias que tavam junto à parede e empurrou-a pra passagem. O Dale que tentava nos alcançar precisou se afastar quando o grandalhão jogou outra em cima dela.
+
+— Dá uma dessas aqui, Buni! — pedi.
+
+O grandalhão levantou a caixa seguinte. Quando vi que pretendia arremessá-la na minha direção, ergui a mão boa.
+
+— NO CHÃO, PORRA! NÃO NO MEU COLO!
+
+Buni depositou a caixa junto aos meus pés. Abaixei-me atrás dela e fiz sinal pro sujeito voltar.
 
 — BUNI! — chamou Kord.
 
