@@ -416,7 +416,7 @@ Alekta enfrentava um sujeito armado com duas espadas. O sujeito mal conseguia ac
 
 — Ô, Alekta! Tem um aqui querendo me matar!
 
-— E eu tô tentando convencer esse aqui a me dar uma das espadas, querido!
+— E eu tô tentando arrancar uma das espadas desse aqui, Badrock!
 
 O homem que lutava comigo avançou. Abaixei-me, e a lâmina dele passou tão perto da Alekta que a mulher teve de virar o rosto.
 
@@ -428,7 +428,7 @@ Tornei a me endireitar bem na hora em que a mulher recuou o braço. O cotovelo d
 
 — AI, PORRA!
 
-— Fica longe de mim, querido!
+— ENTÃO SAI DA MINHA FRENTE, BADROCK!
 
 Ela bateu com o cabo da espada na mão do outro sujeito. Uma das armas caiu. Chutei-a pra longe antes que o desgraçado conseguisse recuperar e voltei a enfrentar o meu.
 
