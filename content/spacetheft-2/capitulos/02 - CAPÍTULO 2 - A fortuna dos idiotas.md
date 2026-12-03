@@ -558,7 +558,7 @@ Ficamos ali mais um pouco. Vivian encostou a cabeça no ombro dela.
 
 Lá atrás, ouvi o Genrir berrar. Buni tinha conseguido derrubá-lo dentro da água e agora tentava sair correndo antes que o sujeito levantasse. Amanda olhou pros dois e sorriu.
 
-Quando o sol começou a baixar, Kord já tinha arranjado uma fogueira e convencido metade dos hóspedes a ouvir suas canções. Um sujeito de seis dedos acompanhava o ritmo numa caixa de madeira. O’reilly cantava junto, e Buni tentava decorar a letra.
+Quando o sol começou a baixar, Kord já tinha arranjado uma fogueira e convencido metade dos hóspedes a ouvir suas canções. Um sujeito de seis dedos acompanhava o ritmo numa caixa de madeira. O’reilly cantava junto, e Buni tentava decorar a letra. Quando o careca começou aquela de Geores, do tesouro e da sucata, o sujeito da caixa acompanhou o refrão. Disse que tinha aprendido a música num transporte de carga e nunca estivera em Geores.
 
 "Se o pirata perde o rumo,
 Deixa o vento decidir,
