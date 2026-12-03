@@ -166,11 +166,15 @@ Um sujeito agarrou o cano da minha pistola e tentou arrancá-la da minha mão. E
 
 — TÔ OCUPADO, CAOLHO!
 
-Kord disparou na direção de outro pirata, que se escondeu atrás do suporte da fornalha. Genrir desviou de uma lâmina e esbarrou no careca.
+Kord disparou na direção de outro pirata, que se escondeu atrás do suporte da fornalha. Genrir desviou de uma lâmina e pisou no pé do careca.
+
+— AI! O MEU PÉ, DESGRAÇADO!
 
 — Sai daí, Kord!
 
-— Se você parar de andar pra trás, eu saio!
+— TIRA A PORRA DO PÉ DE CIMA DO MEU PRIMEIRO!
+
+Genrir deu um passo pro lado. O careca aproveitou pra se afastar da bancada.
 
 O careca agachou-se quando a espada do adversário passou sobre a cabeça dele. Genrir conseguiu aparar o golpe seguinte. Enquanto o sujeito tentava recuperar a pistola junto ao cinturão, o caolho empurrou-o contra a caixa. Kord tomou a arma da mão dele.
 
