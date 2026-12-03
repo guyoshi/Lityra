@@ -218,7 +218,7 @@ Fomos até a nave indicada por O’reilly, desviando dos tiros. A porta tava abe
 
 — QUE PORRA VOCÊ TÁ FAZENDO AQUI?
 
-— Tô tentando embarcar, querido. Abaixa a cabeça.
+— Tô tentando embarcar. ABAIXA A CABEÇA!
 
 Abaixei-me. Alekta disparou por cima do meu ombro, e o sujeito que vinha pela lateral da rampa se escondeu atrás de uma caixa. A mulher tentou passar por mim.
 
