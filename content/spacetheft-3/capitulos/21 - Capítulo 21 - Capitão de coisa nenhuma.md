@@ -170,7 +170,7 @@ O careca examinou as duas peças.
 
 — Ah, desgraçado.
 
-Kord deu uma risadinha. Ao tirar a camisa do apoio, encontrou o baralho com as três luas desenhadas no verso. Juntou as cartas, endireitou a que tinha a ponta dobrada e guardou-as no bolso interno da própria jaqueta. Dobrou a camisa e colocou-a na bolsa.
+Kord deu uma risadinha. Ao tirar a camisa do apoio, encontrou no bolso dela o baralho com as três luas desenhadas no verso. Endireitou a ponta dobrada de uma das cartas e guardou o baralho no bolso interno da própria jaqueta. Dobrou a camisa e colocou-a na bolsa.
 
 Havia uma porrada de coisas que eu teria jogado fora se fossem minhas. O careca guardou quase tudo. Quando encontrei um registro de turnos entre as roupas, mostrei a ele. Kord folheou as anotações, reconheceu alguns dos nomes e disse que levaria uma cópia ao O’reilly antes de guardar o registro junto dos demais pertences.
 
