@@ -216,7 +216,7 @@ Uma mulher de olhos verdes me viu do outro lado do salão. Sorriu e ergueu a pr�
 
 — Olha, Hardman. Aí, sim.
 
-Pousei meu copo na mesa. Quando me virei pro engenheiro, ele tava olhando em outra direção.
+Pousei meu copo na mesa. Na mesa vizinha, um sujeito bateu a base do copo na madeira antes de beber. O companheiro dele fez o mesmo e murmurou um nome. Já tinha visto aquilo em outros bares. Era pra brindar com o pessoal que não voltava. Quando me virei pro engenheiro, ele tava olhando em outra direção.
 
 — Ali, homem. Aquela de olhos verdes. Vai dizer que nenhuma dessas mulheres te interessa?
 
