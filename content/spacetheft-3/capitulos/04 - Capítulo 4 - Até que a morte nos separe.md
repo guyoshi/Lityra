@@ -296,7 +296,7 @@ Seguimos o capitão por uma passagem que descia em direção à popa. Malvox fic
 
 — Já dá pra saber qual é essa, caolho.
 
-— Só quem tá segurando ela, Badrock.
+— Não conta pro Kord.
 
 O sujeito alisou a ponta contra a manga.
 
@@ -336,13 +336,13 @@ O capitão chutou o suporte.
 
 Ruby indicou meu tricórnio.
 
-— E o dono dessa porcaria?
+— Esse chapéu era do outro capitão?
 
-— Morreu.
+— Era. Morreu na Fera.
 
 — Tem quem diga que um chapéu desses traz o azar do antigo dono.
 
-— O desgraçado já levou o azar. Eu fico com o chapéu.
+— O azar ficou com ele. Eu fico com o chapéu.
 
 Ruby abriu um sorriso. Tinha um canino de ouro que destoava bastante dos outros dentes.
 
