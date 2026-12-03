@@ -174,6 +174,14 @@ Ela virou a cabeça, ficou me olhando por um instante e voltou a atenção pro p
 
 — Também senti tua falta.
 
+A bandeira da criatura de quatro mandíbulas mudou de posição quando o homem de verde se levantou pra falar com um dos vendedores. Luna acompanhou-o com os olhos.
+
+— Se aquele ali ganhar algum lote, deixe que levem a mercadoria primeiro, querido. O pessoal dele tem uma mania desagradável de fazer outra proposta depois que o negócio já foi fechado.
+
+— E você conhece alguém aqui que preste?
+
+— Conheço gente que paga. Já ajuda.
+
 No palco, um sujeito de exoesqueleto escuro mostrava uma peça comprida e dourada que podia ser alguma arma, um instrumento musical ou parte de uma decoração de banheiro. O insetoide tinha um aparelho metálico preso junto à boca. Quando falava, saía primeiro um ruído de cerdas raspando, seguido por uma voz grave.
 
 — Três mil fichas pela peça original de Karthen. Há documentação de procedência.
