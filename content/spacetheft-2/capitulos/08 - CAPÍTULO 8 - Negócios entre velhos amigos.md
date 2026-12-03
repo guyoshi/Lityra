@@ -176,7 +176,7 @@ Ela virou a cabeça, ficou me olhando por um instante e voltou a atenção pro p
 
 A bandeira da criatura de quatro mandíbulas mudou de posição quando o homem de verde se levantou pra falar com um dos vendedores. Luna acompanhou-o com os olhos.
 
-— Se aquele ali ganhar algum lote, deixe que levem a mercadoria primeiro, querido. O pessoal dele tem uma mania desagradável de fazer outra proposta depois que o negócio já foi fechado.
+— Se aquele ali ganhar algum lote, deixa que levem a mercadoria primeiro, querido. O pessoal dele tem uma mania desagradável de fazer outra proposta depois que o negócio já foi fechado.
 
 — E você conhece alguém aqui que preste?
 
