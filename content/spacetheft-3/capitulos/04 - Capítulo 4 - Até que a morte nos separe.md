@@ -292,7 +292,7 @@ Ruby acabou concordando em nos levar até o compartimento de carga, desde que aj
 
 — Posso gravar depois. Primeiro vamos buscar a porra das coisas.
 
-Seguimos o capitão por uma passagem que descia em direção à popa. Malvox ficou na sala com os outros. Genrir veio atrás carregando o baralho que havia conseguido ganhar num jogo que eu nem sequer vira começar. Abriu o leque de cartas pra me mostrar o verso. Tinham um desenho de três luas, e uma delas tava com a ponta dobrada.
+Seguimos o capitão por uma passagem que descia em direção à popa. Malvox ficou na sala com os outros. Genrir veio atrás carregando o baralho que havia conseguido ganhar num jogo que eu nem sequer vira começar. Abriu o leque de cartas pra me mostrar o verso. Havia três luas desenhadas no verso, e uma das cartas tava com a ponta dobrada.
 
 — Já dá pra saber qual é essa, caolho.
 
@@ -342,7 +342,7 @@ Ruby indicou meu tricórnio.
 
 — Tem quem diga que um chapéu desses traz o azar do antigo dono.
 
-— Que fique com o azar. Eu fico com o chapéu.
+— O desgraçado já levou o azar. Eu fico com o chapéu.
 
 Ruby abriu um sorriso. Tinha um canino de ouro que destoava bastante dos outros dentes.
 
