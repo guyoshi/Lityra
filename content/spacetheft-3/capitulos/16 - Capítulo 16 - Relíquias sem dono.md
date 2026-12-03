@@ -190,7 +190,7 @@ Olhei pras duas naves. A que o caolho havia escolhido parecia ter um compartimen
 
 — Começaremos pela nave maior. Quero recuperar a unidade da torre antes de examinarmos a menor.
 
-O engenheiro ajustou os óculos e voltou a examinar os dados. O’reilly pediu que o Zekko preparasse a Costurada e uma equipe pra receber a carga. Combinamos que os salvados seriam registrados antes de qualquer divisão, conforme as regras que havíamos estabelecido na Fera. Não tinha por que arranjar uma discussão com os trabalhadores por causa de uma merda que ainda nem tínhamos encontrado.
+O engenheiro ajustou os óculos e voltou a examinar os dados. O’reilly pediu que o Zekko preparasse a Costurada e uma equipe pra receber a carga. Combinamos que os salvados seriam registrados antes de qualquer divisão, conforme as regras que havíamos estabelecido na Fera. O’reilly anotaria o quinhão de cada participante depois que soubéssemos o que podíamos vender e o que precisava ficar na nave. Não tinha por que arranjar uma discussão com os trabalhadores por causa de uma merda que ainda nem tínhamos encontrado.
 
 Buni apareceu junto à doca trazendo recipientes de comida. Vivian havia levado a bolsa médica e o traje. Kord ajudou-a a acomodar as coisas na Costurada. Hardman trouxe ferramentas, cabos de segurança e o Astrolábio. Zekko entregou-lhe o gravitador que havíamos recuperado na Fera. Conseguira restaurar parte da carga, mas pediu que deixássemos o aparelho na Costurada pra movimentar os volumes depois que chegassem. Hardman concordou. No interior dos destroços, onde havia estruturas soltas por todo lado, não queria utilizar os impulsos do gravitador. Genrir pegou um equipamento de corte e conferiu a carga antes de guardá-lo.
 
@@ -283,6 +283,14 @@ Genrir iluminou o recipiente. A parte da frente era de um metal escuro, trabalha
 — Vai me dizer que pretende ganhar de mim com uma caixa, Badrock?
 
 — Olha o acabamento dessa merda, caolho. Nem preciso saber o que tem dentro.
+
+— Aposto que é uma caixa de ferramenta.
+
+— Uma caixa de ferramenta dourada?
+
+— O Hardman ia querer uma dessas.
+
+— Prefiro as que consigo abrir — disse o engenheiro, examinando a tampa.
 
 O’reilly segurou o recipiente enquanto eu examinava a fixação. A tampa havia sido presa por duas travas, mas não conseguimos abri-la. Hardman pediu que não utilizássemos a ferramenta ali antes de saber o que havia dentro.
 
