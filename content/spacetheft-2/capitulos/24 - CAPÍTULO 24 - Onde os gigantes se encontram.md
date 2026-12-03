@@ -258,7 +258,17 @@ Fui atrás. O androide entrou no corredor pouco depois de nós. Ouvi o metal dos
 
 O sujeito não respondeu. Aumentou a velocidade.
 
-Hardman abriu uma porta de serviço e entrou. Virei-me no corredor. O androide estendeu a mão e tentou agarrar minha jaqueta. Desviei e acertei o braço dele com o cano da pistola. O sujeito segurou a arma, arrancou-a da minha mão e jogou-a pro outro lado da passagem.
+— Hardman, acho que ele tá começando a gostar da gente!
+
+— Jasmey, não pretendo descobrir quais são as intenções dele!
+
+O engenheiro tentou abrir uma porta de serviço. Passei por ele, olhei pro desgraçado que vinha pelo corredor e voltei pra perto da entrada.
+
+— E ESSA PORRA NÃO ABRE?
+
+— Abra espaço, por favor!
+
+Afastei o braço de metal do painel. Hardman abriu a porta e entrou. Virei-me no corredor. O androide estendeu a mão e tentou agarrar minha jaqueta. Desviei e acertei o braço dele com o cano da pistola. O sujeito segurou a arma, arrancou-a da minha mão e jogou-a pro outro lado da passagem.
 
 — Entregue a chave.
 
