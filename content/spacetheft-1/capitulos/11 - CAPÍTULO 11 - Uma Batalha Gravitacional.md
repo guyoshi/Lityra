@@ -424,6 +424,12 @@ O homem que lutava comigo avançou. Abaixei-me, e a lâmina dele passou tão per
 
 — NÃO FUI EU!
 
+Tornei a me endireitar bem na hora em que a mulher recuou o braço. O cotovelo dela acertou minha orelha.
+
+— AI, PORRA!
+
+— Fica longe de mim, querido!
+
 Ela bateu com o cabo da espada na mão do outro sujeito. Uma das armas caiu. Chutei-a pra longe antes que o desgraçado conseguisse recuperar e voltei a enfrentar o meu.
 
 — Pronto, querida! Agora só tem uma!
