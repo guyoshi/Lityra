@@ -66,7 +66,7 @@ Quase sessenta ectons depois, vi a Fera Sideral. Uma estrutura comprida, escura,
 
 A carcaça não tinha janelas. Tinha ferrugem, uns pedaços de metal pendurados e uma vela solar negra, com linhas azuis brilhando nas bordas. Vi vigias nas duas torres e um holograma de um pirata enorme na proa. A Lebargan também tinha um holograma na proa. Pelo menos o nosso não parecia estar pessoalmente ofendido com quem se aproximasse.
 
-A multidão se abriu pra gente pousar. Tinha pirata de todo jeito, embora a maioria parecesse ter perdido uma aposta com um dentista. Uns usavam trapos, outros tavam quase pelados, e todos pareciam se divertir com a nossa chegada. Os motores foram perdendo força até parar.
+A multidão se abriu pra gente pousar. Tinha pirata de todo jeito, embora a maioria parecesse ter perdido uma aposta com um dentista. Uns usavam trapos, outros tavam quase pelados. Vi um sujeito de colete bordado com umas condecorações que certamente não tinha recebido por bom comportamento. Outro tinha a mão de metal cheia de riscos e pedrinhas incrustadas nos dedos. Todos pareciam se divertir com a nossa chegada. Os motores foram perdendo força até parar.
 
 — Vamos — comandou o homem careca. Um dos piratas chamou-o de contramestre antes de lhe entregar a corda.
 
