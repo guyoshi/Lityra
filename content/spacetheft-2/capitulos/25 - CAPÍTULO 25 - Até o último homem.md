@@ -178,7 +178,7 @@ O careca agachou-se quando a espada do adversário passou sobre a cabeça dele. 
 
 — Era pra tirar o cara daqui, não pra roubar a porra da arma!
 
-O pirata que eu tinha prensado contra a parede me deu uma joelhada. Consegui recuperar a pistola, mas tive de me abaixar quando outro homem passou brandindo uma barra de metal. O’reilly apareceu junto à bancada e disparou contra a proteção atrás do sujeito. O homem recuou. O barbudo fez sinal pros trabalhadores atravessarem a passagem que havíamos conseguido liberar.
+Kord entregou a pistola que acabara de tomar a um dos trabalhadores que defendiam a entrada. O pirata que eu tinha prensado contra a parede me deu uma joelhada. Consegui recuperar a pistola, mas tive de me abaixar quando outro homem passou brandindo uma barra de metal. O’reilly apareceu junto à bancada e disparou contra a proteção atrás do sujeito. O homem recuou. O barbudo fez sinal pros trabalhadores atravessarem a passagem que havíamos conseguido liberar.
 
 — Vamos, irmãos! Deixem os três discutirem!
 
