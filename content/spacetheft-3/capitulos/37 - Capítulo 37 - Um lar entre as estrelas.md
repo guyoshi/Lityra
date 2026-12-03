@@ -558,7 +558,7 @@ Ele olhou pro Buni.
 
 — Ganhou, meu amigo. E ofereceu revanche.
 
-Buni começou a rir. Vivian fez sinal de que queria jogar. O barbudo colocou a mão na bolsa e tirou um baralho. O careca olhou pra comida.
+Buni começou a rir. Vivian fez sinal de que queria jogar. O careca tirou um baralho da bolsa e passou-o pro barbudo. Reconheci as três luas no verso das cartas. O Kord olhou pra comida.
 
 — Não vou apostar lavagem de prato com vocês, não.
 
@@ -618,7 +618,7 @@ Kord apontou pro androide.
 
 — Ainda bem que tinha você lá com ele, porra.
 
-Buni levou o copo à boca. O O’reilly serviu um pouquinho mais de bebida pro sujeito.
+Buni levou o copo à boca. O O’reilly serviu um pouquinho mais de bebida pro sujeito e bateu a base do próprio copo na mesa. Fiz o mesmo com o meu.
 
 Ficamos conversando sobre o lugar onde Buni ia morar. O Hardman perguntou se Madame pretendia viajar nos transportes que a comunidade utilizava, e o grandalhão explicou que os dois ainda precisavam acertar isso. O careca queria saber se o Buni ia ter espaço pra colocar todas as plantas que havia arranjado.
 
