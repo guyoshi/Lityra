@@ -340,7 +340,17 @@ Seel ergueu o braço. O indicador ainda tava vermelho.
 
 O androide se abaixou junto à elevação. Genrir puxou-o pelo ombro antes que outro disparo atingisse a pedra onde tava apoiado.
 
-— Aqui, cara!
+— Aqui, cara! Dá pra perder esse filho da puta?
+
+— Afastando-nos de seu campo de visão, sim.
+
+— Então vamos fazer isso logo, grandalhão!
+
+Genrir deu um impulso forte demais e passou direto pela pedra onde pretendia se apoiar. Seel agarrou-lhe o braço e conteve o movimento.
+
+— Sugiro reduzir a força do próximo impulso.
+
+— Obrigado, professor! Agora me leva pra baixo!
 
 Os dois desceram. Zarn perdeu parte do apoio quando tentou acompanhá-los e precisou acionar os propulsores outra vez. Seel olhou pro indicador.
 
