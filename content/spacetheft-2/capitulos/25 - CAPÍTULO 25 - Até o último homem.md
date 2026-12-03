@@ -158,7 +158,31 @@ Genrir empurrou duas caixas pra junto da entrada. O’reilly começou a mandar o
 
 — Bonita reunião, vermes! O capitão mandou buscar vocês!
 
-Atirei na direção do sujeito. Ele se escondeu atrás de uma das proteções das fornalhas, enquanto os homens que o acompanhavam avançaram pela passagem lateral. Genrir correu pra interceptá-los. Vi o primeiro deles tropeçar na caixa que o sujeito havia empurrado. O segundo acertou Genrir no rosto com o cabo da espada.
+Atirei na direção do sujeito. Ele se escondeu atrás de uma das proteções das fornalhas, enquanto os homens que o acompanhavam avançaram pela passagem lateral. Genrir correu pra interceptá-los. Vi o primeiro deles tropeçar na caixa que o sujeito havia empurrado. O caolho acertou a espada do homem antes que ele conseguisse recuperar o equilíbrio. Um segundo pirata veio pelo outro lado da caixa, obrigando Genrir a recuar até a bancada.
+
+— Ô, Badrock! Pega um desses desgraçados aqui!
+
+Um sujeito agarrou o cano da minha pistola e tentou arrancá-la da minha mão. Enfiei a prótese travada entre nós e empurrei o filho da puta contra a parede.
+
+— TÔ OCUPADO, CAOLHO!
+
+Kord disparou na direção de outro pirata, que se escondeu atrás do suporte da fornalha. Genrir desviou de uma lâmina e esbarrou no careca.
+
+— Sai daí, Kord!
+
+— Se você parar de andar pra trás, eu saio!
+
+O careca agachou-se quando a espada do adversário passou sobre a cabeça dele. Genrir conseguiu aparar o golpe seguinte. Enquanto o sujeito tentava recuperar a pistola junto ao cinturão, o caolho empurrou-o contra a caixa. Kord tomou a arma da mão dele.
+
+— Valeu, caolho!
+
+— Era pra tirar o cara daqui, não pra roubar a porra da arma!
+
+O pirata que eu tinha prensado contra a parede me deu uma joelhada. Consegui recuperar a pistola, mas tive de me abaixar quando outro homem passou brandindo uma barra de metal. O’reilly apareceu junto à bancada e disparou contra a proteção atrás do sujeito. O homem recuou. O barbudo fez sinal pros trabalhadores atravessarem a passagem que havíamos conseguido liberar.
+
+— Vamos, irmãos! Deixem os três discutirem!
+
+Genrir tentou aproveitar a abertura pra voltar à entrada. O segundo pirata acertou-o no rosto com o cabo da espada.
 
 — FILHO DA PUTA!
 
