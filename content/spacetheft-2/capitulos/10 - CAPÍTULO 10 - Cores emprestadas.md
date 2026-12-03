@@ -410,7 +410,11 @@ Grall tentou agarrá-lo pela jaqueta quando passou ao seu lado.
 
 — Agora vem cá pedir licença, caolho!
 
-Genrir se desvencilhou e os dois foram parar atrás de uma pilha de recipientes. Amanda disparou contra a entrada e virou a cabeça na direção deles.
+Genrir se desvencilhou e os dois foram parar atrás de uma pilha de recipientes. Grall esbarrou num dos de cima. O caolho se abaixou pra não levar o recipiente na cabeça, e Grall tentou passar por cima dele. Tropeçou e foi parar sentado junto à parede.
+
+— Sai de cima da minha jaqueta, porra! — gritou Genrir.
+
+Grall se levantou. Amanda disparou contra a entrada e virou a cabeça na direção deles.
 
 — SE VOCÊS TERMINARAM DE BRINCAR, PRECISO DE AJUDA AQUI!
 
