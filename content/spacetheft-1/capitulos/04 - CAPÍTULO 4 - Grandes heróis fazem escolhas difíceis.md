@@ -272,7 +272,7 @@ A luz da estrela bateu na nossa cara quando a comporta abriu. Ativamos os filtro
 
 — Isso aqui me lembra a história do velho Tarsélio — disse Nemes.
 
-— Aquele que ficou sozinho num asteroide por quase dois meados de momento? — Hella riu.
+— Aquele que ficou sozinho num asteroide por quase dois quintos, duzentas voltas? — Hella riu.
 
 — Esse mesmo! O desgraçado tirava comida e água do asteroide, montou uma nave com o que encontrou e, na hora de embarcar, descobriu que a escotilha era pequena demais. Passou cento e tantas voltas de dieta pra caber na própria nave. — Nemes olhou em volta. — Eu não aguentaria nem umas horas num lugar desses.
 

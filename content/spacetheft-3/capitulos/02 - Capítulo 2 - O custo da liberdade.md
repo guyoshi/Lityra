@@ -1,6 +1,6 @@
 — Capitão!
 
-Gostava bastante quando me chamavam assim. Depois de quase três heptons no comando da Fera Sideral, ainda fazia questão de ajeitar o chapéu antes de responder, principalmente se houvesse mais alguém por perto.
+Gostava bastante quando me chamavam assim. Depois de quase três heptons, trinta voltas, no comando da Fera Sideral, ainda fazia questão de ajeitar o chapéu antes de responder, principalmente se houvesse mais alguém por perto.
 
 — Pois não, meu caro.
 

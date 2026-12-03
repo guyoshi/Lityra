@@ -226,7 +226,7 @@ Assenti. Não ia pedir que o sujeito me perdoasse de novo.
 
 Kord olhou pro compartimento de carga.
 
-— Ainda quero voltar pra Sajir, Badrock. Mas gosto desses desgraçados aqui. — O careca apontou pro Buni e pro Hardman. — Passei dez momentos obedecendo àquele filho da puta da Fera. Não saí de lá pra ganhar outro dono. Se começar com essa merda, eu caio fora.
+— Ainda quero voltar pra Sajir, Badrock. Mas gosto desses desgraçados aqui. — O careca apontou pro Buni e pro Hardman. — Passei dez órbitas obedecendo àquele filho da puta da Fera. Não saí de lá pra ganhar outro dono. Se começar com essa merda, eu caio fora.
 
 Genrir se aproximou.
 

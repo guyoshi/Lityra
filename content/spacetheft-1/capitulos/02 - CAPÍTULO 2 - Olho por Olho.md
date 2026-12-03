@@ -108,7 +108,7 @@ Genrir. Reconheceria aquela voz de merda mesmo que estivesse do outro lado da na
 
 — Seu desgraçado. E não treino, não me divirto, não fodo. Vou apodrecer lá embaixo por sua culpa.
 
-— Você tem teto e comida, Genrir. Se tiver muito ruim, eu levo umas garrafas lá embaixo. Uma ou duas vezes por meado de momento. Não vai dizer que não cuido de você.
+— Você tem teto e comida, Genrir. Se tiver muito ruim, eu levo umas garrafas lá embaixo. Uma ou duas vezes por quinto de órbita. Não vai dizer que não cuido de você.
 
 — Tá sendo até generoso demais, Jasmey.
 
@@ -152,7 +152,7 @@ Fiz a cara mais solene que consegui. Ela que se entendesse com as putas do Eric.
 
 Amanda foi atrás do irmão. Passei pela cabine do mensageiro e pedi que convocassem os Nove pro conselho.
 
-No caminho, ouvi uma voz que conhecia desde moleque. O Sr. Peron era um dos Dales mais antigos ainda vivos, com dois tempos e cinco momentos de Lebargan.
+No caminho, ouvi uma voz que conhecia desde moleque. O Sr. Peron era um dos Dales mais antigos ainda vivos, com dois ciclares — quarenta órbitas — e mais cinco de Lebargan.
 
 — Ah, o notório Badrock!
 
@@ -190,7 +190,7 @@ Olhei pra minha roupa, coberta de gosma e sangue. Tinha acabado de voltar de uma
 
 Peron me encarou.
 
-— Mais? — Peron riu pelo nariz. — Dois tempos e cinco momentos aqui, rapaz, e amanhã me despedem com meia dúzia de gente olhando. A Lebargan já foi um lar. Quem não tinha pra onde ir vinha pra cá. A gente saía atrás de glória e aventura. Hoje sai porque mandam.
+— Mais? — Peron riu pelo nariz. — Dois ciclares e cinco órbitas aqui, rapaz, e amanhã me despedem com meia dúzia de gente olhando. A Lebargan já foi um lar. Quem não tinha pra onde ir vinha pra cá. A gente saía atrás de glória e aventura. Hoje sai porque mandam.
 
 Não sabia bem o que dizer. Eu tinha ouvido aquelas histórias desde pequeno.
 

@@ -444,7 +444,7 @@ Grall parou de rir. Kurt deixou uma das fichas cair sobre as outras. Hex ergueu 
 
 Grall se endireitou.
 
-— Já fiz escolta de comboio por aquelas bandas. Quase dois momentos. Quando aparecia a bandeira do Tzough, o mercador mandava largar o carregamento, mesmo com trabalhador lá dentro. — Grall apoiou os braços nos joelhos. — Quero ver o que tu vai fazer com uma nave daquelas.
+— Já fiz escolta de comboio por aquelas bandas. Quase duas órbitas. Quando aparecia a bandeira do Tzough, o mercador mandava largar o carregamento, mesmo com trabalhador lá dentro. — Grall apoiou os braços nos joelhos. — Quero ver o que tu vai fazer com uma nave daquelas.
 
 — Já estive naquela nave — falei.
 

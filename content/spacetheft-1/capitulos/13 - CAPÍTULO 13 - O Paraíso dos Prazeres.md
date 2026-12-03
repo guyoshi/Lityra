@@ -144,7 +144,7 @@ Buni assentiu, ajeitou a roupa e entrou no bordel com um sorriso que mal cabia n
 
 — Ei. O Buni é adulto.
 
-— Eu sei. Mas você não conhece Buni como eu. Passou quatro momentos cercado por homens que faziam questão de humilhá-lo. Quero que as coisas deem certo para ele.
+— Eu sei. Mas você não conhece Buni como eu. Passou quatro órbitas cercado por homens que faziam questão de humilhá-lo. Quero que as coisas deem certo para ele.
 
 — Vai se sair bem. Enquanto isso, vamos dar uma volta.
 

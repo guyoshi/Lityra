@@ -438,7 +438,7 @@ O disparo que atingiu a Fera em seguida fez desaparecer a imagem do visor.
 
 Bati contra o painel antes que conseguisse me segurar. Senti uma dor do caralho no lado esquerdo do corpo e caí junto ao assento. Alguma coisa atingiu a parte de trás da minha cabeça. Ouvi o Rigel gritar, e a luz do comando apagou.
 
-Demorei um pouco pra conseguir abrir os olhos. Havia uma luz vermelha perto do chão. A porra da cadeira tava caída do meu lado, e o painel que ficava diante dela havia se partido.
+Demorei um pouco pra conseguir abrir os olhos. O pescoço tava quente e molhado. Havia uma luz vermelha perto do chão. A porra da cadeira tava caída do meu lado, e o painel que ficava diante dela havia se partido.
 
 Kord tava chamando Hardman. Por alguns ectons não ouvi a voz do engenheiro. Tentei me levantar e senti a perna ceder. Seel apareceu na entrada do comando. O androide levantou uma das placas que havia caído junto à passagem e veio na minha direção.
 

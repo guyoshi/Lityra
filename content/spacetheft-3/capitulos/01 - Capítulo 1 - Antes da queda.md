@@ -90,7 +90,7 @@ A menina deu a volta na mesa. A pedra rachada estava no chão, junto à base do 
 
 Durante o caminho até seus aposentos, manteve a pedra apertada entre o dedo e a palma. Só abriu a mão quando a porta se fechou.
 
-Muitos momentos depois, na Lebargan, Jasmey Badrock estava tendo uma discussão particularmente desagradável a respeito de um assento.
+Muitas órbitas depois, na Lebargan, Jasmey Badrock estava tendo uma discussão particularmente desagradável a respeito de um assento.
 
 — Eu cheguei primeiro, porra!
 

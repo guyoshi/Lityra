@@ -242,7 +242,7 @@ Subimos por uma passagem que eu tinha atravessado uma porrada de vezes carregand
 
 O’reilly teve de se afastar pra deixar passar um grupo de crianças. Uma delas olhou pro tricórnio, depois pro meu braço. Tava com uma faixa da Ala 66 presa à roupa.
 
-— Quantos momentos tem esse aí, Vek? — perguntei.
+— Quantas órbitas tem esse aí, Vek? — perguntei.
 
 — Não faço ideia.
 

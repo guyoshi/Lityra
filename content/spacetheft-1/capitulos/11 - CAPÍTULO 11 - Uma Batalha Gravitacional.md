@@ -184,7 +184,7 @@ Tzough desceu da criatura e veio andando até mim. Inclinou a cabeça de um lado
 
 — E o nosso acordo?
 
-Ele começou a andar em volta de mim, batendo a ponta da perna de metal no chão.
+Ele começou a andar em volta de mim, batendo a ponta da perna de metal no chão. Duas batidas, uma pausa, duas batidas. Eu ainda não sabia que aquilo era um aviso.
 
 — Pensei bastante na sua oferta. Diga-me uma coisa: por que arriscaria minha bela Fera contra uma nave supostamente mais poderosa, quando já tenho aqui um homem tão talentoso?
 
@@ -244,11 +244,11 @@ Hardman fez uma careta quando ouviu a última palavra.
 
 — Beleza. Tem como subir pro convés?
 
-— Talvez, se trabalhar bem. Poucos conseguem. Vi homens morrerem aqui depois de momentos inteiros sem ver as estrelas. O capitão Tzough é cruel, Jasmey.
+— Talvez, se trabalhar bem. Poucos conseguem. Vi homens morrerem aqui depois de órbitas inteiras sem ver as estrelas. O capitão Tzough é cruel, Jasmey.
 
 — Filho da puta.
 
-— É preferível estar do lado do diabo a ser seu inimigo. Desde sua tentativa de fuga, os guardas nos vigiam o tempo todo. Nem conseguimos fazer as pausas direito. Normalmente a vigilância volta ao habitual depois de um meado de momento.
+— É preferível estar do lado do diabo a ser seu inimigo. Desde sua tentativa de fuga, os guardas nos vigiam o tempo todo. Nem conseguimos fazer as pausas direito. Normalmente a vigilância volta ao habitual depois de um quinto.
 
 — Pera aí. Já ajudou outros a fugir?
 
@@ -272,7 +272,7 @@ Olhei pro porrete, depois pra cara do sujeito.
 
 Ele sorriu, mostrando um dente de ouro entre os podres, e ergueu o porrete. Desviei e passei a corrente das algemas pelo pescoço dele. Caímos. Outro pirata veio me acertar e consegui soltar o primeiro a tempo de o golpe pegar no peito do companheiro. Me levantei, soquei o sujeito, arranquei o porrete da mão dele e cravei na cara do desgraçado. Os homens das máquinas começaram a rir. Aí alguém me acertou por trás e apaguei.
 
-Foi só a primeira de muitas vezes. Passei momentos tentando sair daquele lugar. Lutei contra os guardas, procurei brechas nas ordens, tentei aproveitar as trocas de turno. Sempre acabava preso de novo. Me jogavam em água gelada, me penduravam de cabeça pra baixo, me queimavam e me açoitavam. Algumas cicatrizes ainda ardiam quando ganhava as próximas. Comecei a perder a conta de quantas vezes tinha jurado a mim mesmo que ia partir a cara do sujeito que vinha me tirar das correntes. Numa dessas ocasiões, mal consegui ficar em pé quando o arquimestre me mandou levantar. Tentei disfarçar apoiando a mão de metal na parede. Foi o Buni quem arrastou uma caixa até perto de mim, sem dizer nada, pra que pudesse me sentar quando os guardas passassem. Nem perguntei por que tinha feito aquilo. Eu não tava muito acostumado a receber ajuda de um desconhecido. Na Lebargan já teriam me retirado. Tzough queria outra coisa: queria que eu continuasse vivo e obedecesse. Chegou uma volta em que ouvi a ordem do arquimestre e simplesmente me levantei pra trabalhar. Nem tive vontade de discutir.
+Foi só a primeira de muitas vezes. Passei órbitas tentando sair daquele lugar. Lutei contra os guardas, procurei brechas nas ordens, tentei aproveitar as trocas de turno. Sempre acabava preso de novo. Me jogavam em água gelada, me penduravam de cabeça pra baixo, me queimavam e me açoitavam. Algumas cicatrizes ainda ardiam quando ganhava as próximas. Comecei a perder a conta de quantas vezes tinha jurado a mim mesmo que ia partir a cara do sujeito que vinha me tirar das correntes. Numa dessas ocasiões, mal consegui ficar em pé quando o arquimestre me mandou levantar. Tentei disfarçar apoiando a mão de metal na parede. Foi o Buni quem arrastou uma caixa até perto de mim, sem dizer nada, pra que pudesse me sentar quando os guardas passassem. Nem perguntei por que tinha feito aquilo. Eu não tava muito acostumado a receber ajuda de um desconhecido. Na Lebargan já teriam me retirado. Tzough queria outra coisa: queria que eu continuasse vivo e obedecesse. Chegou uma volta em que ouvi a ordem do arquimestre e simplesmente me levantei pra trabalhar. Nem tive vontade de discutir.
 
 O pior era que eu sabia exatamente o que tinha perdido. Na Lebargan, depois de uma missão, tinha uma cama, comida, sauna e rum. Na Fera, a cama era uma tábua presa à parede. O cheiro de suor e ferrugem não saía da roupa. Quando fechava os olhos, escutava as máquinas e os gemidos dos homens que tinham trabalhado até adoecer. Às vezes acordava com a impressão de que ainda tava debaixo daquele rio de metano. Aí abria os olhos e pensava que o rio talvez tivesse sido uma saída melhor.
 
@@ -412,31 +412,7 @@ As balas dificilmente atravessariam as várias camadas do casco. Queriam tomar a
 
 Vi alguns trabalhadores mudarem de lado e serem atacados pelos próprios invasores. Numa abordagem, a maioria luta pelo lado que acredita que vai vencer. O problema é que os dois capitães sabem disso.
 
-Alekta enfrentava um sujeito armado com duas espadas. O sujeito mal conseguia acompanhar os golpes dela. Fui na direção dos dois quando outro invasor apareceu entre nós. A lâmina do desgraçado bateu na minha, e tive de recuar até ficar de costas pra Alekta.
-
-— Ô, Alekta! Tem um aqui querendo me matar!
-
-— E eu tô tentando arrancar uma das espadas desse aqui, Badrock!
-
-O homem que lutava comigo avançou. Abaixei-me, e a lâmina dele passou tão perto da Alekta que a mulher teve de virar o rosto.
-
-— BADROCK!
-
-— NÃO FUI EU!
-
-Tornei a me endireitar bem na hora em que a mulher recuou o braço. O cotovelo dela acertou minha orelha.
-
-— AI, PORRA!
-
-— ENTÃO SAI DA MINHA FRENTE, BADROCK!
-
-Ela bateu com o cabo da espada na mão do outro sujeito. Uma das armas caiu. Chutei-a pra longe antes que o desgraçado conseguisse recuperar e voltei a enfrentar o meu.
-
-— Pronto, querida! Agora só tem uma!
-
-— Que maravilha! Então cuida do seu!
-
-Alekta voltou a golpear o homem. Mais adiante, Tzough tinha a lente vermelha acesa e brandia o cutelo.
+Alekta enfrentava um sujeito armado com duas espadas. O sujeito mal conseguia acompanhar os golpes dela. Mais adiante, Tzough tinha a lente vermelha acesa e brandia o cutelo.
 
 — LUTEM, MEUS PIRATAS! NÃO ECONOMIZEM FORÇAS! AMANHÃ TALVEZ NÃO TENHAMOS MAIS CABEÇAS PRA CORTAR!
 
@@ -482,11 +458,11 @@ Os invasores apontaram as armas pra mim. Ergui o braço de metal. Um tiro acerto
 
 A gravidade da outra nave era normal. Encostei num pilar das velas solares e olhei pra Fera. Uns homens tinham visto meu salto e estavam fazendo a mesma coisa. Ótimo. Já não era o único alvo.
 
-Vi Kiran, da prisão, lutando em cima de um mastro. Antes que pudesse chegar até ele, o inimigo o perfurou no rosto e ele despencou. Tinha dividido uma cela comigo e eu nem sabia o sobrenome do sujeito.
+Vi Kiran, da prisão, lutando em cima de um mastro. Antes que pudesse chegar até ele, o inimigo enfiou a lâmina no rosto dele, abaixo do olho. Kiran despencou do mastro já morto, e o corpo bateu no convés com um estalo que ouvi mesmo no meio do barulho. Tinha dividido uma cela comigo e eu nem sabia o sobrenome do sujeito.
 
-Cortei uma corrente de sustentação das velas solares e me pendurei nela, balançando em direção ao capitão inimigo. Ele sacou uma amplificadora magnética. Conhecia aquela arma. Se me acertasse, eu seria puxado pro chão. Soltei a corrente quando disparou, caí em cima de um homem e perfurei o sujeito com a espada. Corri pro capitão. Os piratas que tinham me seguido ajudaram a conter os outros, mas um homem caiu sobre mim e me derrubou. Bati a cabeça no chão. Quando tentei me levantar, o convés inteiro parecia girar.
+Cortei uma corrente de sustentação das velas solares e me pendurei nela, balançando em direção ao capitão inimigo. Ele sacou uma amplificadora magnética. Conhecia aquela arma. Se me acertasse, eu seria puxado pro chão. Soltei a corrente quando disparou, caí em cima de um homem e perfurei o sujeito com a espada. Ele olhou pra baixo e o sangue desceu pela lâmina até a minha luva. Corri pro capitão. Os piratas que tinham me seguido ajudaram a conter os outros, mas um homem caiu sobre mim e me derrubou. Bati a cabeça no chão. Quando tentei me levantar, o convés inteiro parecia girar.
 
-Quando consegui enxergar direito, o capitão inimigo já lutava com Tzough a poucos metros. O velho golpeava tão rápido que acertava até quem tentava passar perto. Um inimigo saltou nas costas dele e perfurou seu ombro. Tzough caiu de joelhos. Corri antes que o outro capitão o atingisse e enfiei a espada no ventre do homem. O sangue espirrou na cara do velho.
+Quando consegui enxergar direito, o capitão inimigo já lutava com Tzough a poucos metros. O velho golpeava tão rápido que acertava até quem tentava passar perto. Um inimigo saltou nas costas dele e perfurou seu ombro. Tzough caiu de joelhos. Corri antes que o outro capitão o atingisse e enfiei a espada no ventre do homem e girei. O sangue quente espirrou na cara do velho, e o capitão tentou segurar com as mãos o que escorregava pra fora.
 
 Tzough se levantou, coberto de sangue, e ficou olhando pro capitão ferido.
 
@@ -502,7 +478,7 @@ Os invasores hesitaram. Aos poucos, as espadas começaram a bater no chão.
 
 — Vejam só, capitão. Homens leais! — Tzough se abaixou perto dele. — Começou bem. Seus homens lutaram bem. Sabe qual foi seu erro? Ser o capitão desta nave. Isso lhe dá a honra de morrer primeiro.
 
-Cortou a cabeça do homem. Depois abriu os braços e soltou um grito. Os piratas da Fera ergueram as armas e gritaram de volta. Por um instante, a adrenalina ainda me fez rir. Aí olhei pros homens desarmados.
+Tzough cortou a cabeça do homem em dois golpes. O primeiro abriu o pescoço; o segundo terminou o serviço. A cabeça rolou até a borda do convés e o corpo ficou ajoelhado um instante, esguichando, antes de tombar. Tzough abriu os braços e soltou um grito. Os piratas da Fera ergueram as armas e gritaram de volta. Por um instante, a adrenalina ainda me fez rir. Aí olhei pros homens desarmados.
 
 — Quanto aos nossos convidados, levem-nos à prancha. Saqueiem a nave! Quero tudo que tiver valor antes de destruí-la.
 

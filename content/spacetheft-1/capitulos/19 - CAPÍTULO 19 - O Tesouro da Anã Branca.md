@@ -22,7 +22,7 @@ Eric ajustou a proa, mantendo a trajetória indicada pelo olho. Fiquei observand
 
 A luz da anã branca entrou pelo visor e se espalhou pelos painéis prateados. Eric conferiu a rota mais uma vez. Tinha descoberto que podia alterar a distribuição das informações nos monitores do segundo comando e passou boa parte da última volta me mostrando as vantagens daquilo. Admiti que facilitava a leitura dos indicadores de dobra. Não contei que já tinha reorganizado os meus também.
 
-— O período orbital do planeta é de onze horas — disse Hardman. — Um momento inteiro dura menos que uma noite de sono.
+— O período orbital do planeta é de onze horas — disse Hardman. — Uma órbita inteira dura menos que uma noite de sono.
 
 — E o aniversário? — perguntou Kord.
 
@@ -250,7 +250,7 @@ Hardman olhou pro céu.
 
 Kord virou pro O’reilly.
 
-— EU PASSEI DEZ MOMENTOS PRESO! Dez momentos! Não vou voltar pra uma prisão nem por um ecton. Finalmente sou livre.
+— EU PASSEI DEZ ÓRBITAS PRESO! Dez órbitas! Não vou voltar pra uma prisão nem por um ecton. Finalmente sou livre.
 
 — A gente tem uma coisa que os Dales não esperam. Lembra por que Hardman guardou o tersário?
 

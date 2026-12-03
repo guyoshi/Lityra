@@ -2,7 +2,7 @@
 
 O velho de Olimpido era médico aposentado, pelo que descobrimos durante a viagem. Passava o tempo visitando mundos e contava uma história atrás da outra. O’reilly fazia perguntas suficientes pra manter o sujeito ocupado. Nem cheguei a saber o nome dele.
 
-Adormeci com o movimento do cardiçal e acordei quando a gente atravessava uma região de poeira fina. As duas luas mal apareciam no céu cinzento. O bicho levantava uma nuvem de poeira a cada passada, e uns insetos faziam um barulho do caralho lá embaixo. Vivian tava encolhida no canto, com os cabelos ruivos espalhados pelo rosto. Tinha os olhos bem abertos. Apesar de já ter passado dos vinte momentos, as feições dela eram bem mais jovens.
+Adormeci com o movimento do cardiçal e acordei quando a gente atravessava uma região de poeira fina. As duas luas mal apareciam no céu cinzento. O bicho levantava uma nuvem de poeira a cada passada, e uns insetos faziam um barulho do caralho lá embaixo. Vivian tava encolhida no canto, com os cabelos ruivos espalhados pelo rosto. Tinha os olhos bem abertos. Apesar de já ter passado das vinte órbitas, as feições dela eram bem mais jovens.
 
 Tirei o saquinho do bolso e fiquei girando o orbe entre os dedos enquanto o cardiçal andava. Vivian acompanhou as partículas coloridas por um instante. Mostrei o vidro a ela.
 
@@ -74,7 +74,7 @@ Os vigias abriram as escadas para que descêssemos, e então seguimos para a cid
 
 Em volta da cidade, havia naves de todos os tamanhos. Algumas eram enormes, embora nenhuma chegasse perto da Fera Sideral, muito menos da Lebargan.
 
-Reconheci uma nave pequena de casco branco e liso demais. Patrulha Dale. Virei o rosto e continuei andando. Hardman acompanhou meu olhar, mas não disse nada. Aproveitei o reflexo de um painel pra olhar de novo sem virar a cabeça. Não reconheci nenhum dos homens perto da nave. Depois de tantos momentos fora da Lebargan, nem sabia se ainda tinha meu rosto nos registros dos Dales. Continuei andando.
+Reconheci uma nave pequena de casco branco e liso demais. Patrulha Dale. Virei o rosto e continuei andando. Hardman acompanhou meu olhar, mas não disse nada. Aproveitei o reflexo de um painel pra olhar de novo sem virar a cabeça. Não reconheci nenhum dos homens perto da nave. Depois de tantas órbitas fora da Lebargan, nem sabia se ainda tinha meu rosto nos registros dos Dales. Continuei andando.
 
 — Podíamos levar uma dessas — disse Kord. — Roubaram a nossa, não roubaram?
 
@@ -130,7 +130,7 @@ Kord riu pelo nariz. Hardman pigarreou.
 
 — Boa pergunta. Caly, onde o jovem pode encontrar o Mestre Estelar?
 
-— Anda meio escondido. Costumava frequentar o Ritmo da Morte às terceiras voltas. Hoje tem a terceira final das competições de máquinas deste momento. Procurem um homem de cabelos vermelhos, bem compridos.
+— Anda meio escondido. Costumava frequentar o Ritmo da Morte às terceiras voltas. Hoje tem a terceira final das competições de máquinas desta órbita. Procurem um homem de cabelos vermelhos, bem compridos.
 
 — Ritmo da morte? — perguntou Kord.
 

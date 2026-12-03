@@ -150,7 +150,7 @@ Hardman verificou as leituras.
 
 — Estão. Temos que cortar a ligação com essa unidade.
 
-Não deu tempo. Ouvi o estalo de um chicote, seguido por um grito. Um dos trabalhadores que vinha pelo corredor voltou correndo, com sangue escorrendo da mão.
+Não deu tempo. Ouvi o estalo de um chicote, seguido por um grito. Um dos trabalhadores que vinha pelo corredor voltou correndo, com a mão aberta do pulso até os nós dos dedos, o sangue pingando no piso.
 
 — Tão descendo!
 
@@ -158,35 +158,7 @@ Genrir empurrou duas caixas pra junto da entrada. O’reilly começou a mandar o
 
 — Bonita reunião, vermes! O capitão mandou buscar vocês!
 
-Atirei na direção do sujeito. Ele se escondeu atrás de uma das proteções das fornalhas, enquanto os homens que o acompanhavam avançaram pela passagem lateral. Genrir correu pra interceptá-los. Vi o primeiro deles tropeçar na caixa que o sujeito havia empurrado. O caolho acertou a espada do homem antes que ele conseguisse recuperar o equilíbrio. Um segundo pirata veio pelo outro lado da caixa, obrigando Genrir a recuar até a bancada.
-
-— Ô, Badrock! Pega um desses desgraçados aqui!
-
-Um sujeito agarrou o cano da minha pistola e tentou arrancá-la da minha mão. Enfiei a prótese travada entre nós e empurrei o filho da puta contra a parede.
-
-— TÔ OCUPADO, CAOLHO!
-
-Kord disparou na direção de outro pirata, que se escondeu atrás do suporte da fornalha. Genrir desviou de uma lâmina e pisou no pé do careca.
-
-— AI! O MEU PÉ, DESGRAÇADO!
-
-— Sai daí, Kord!
-
-— TIRA A PORRA DO PÉ DE CIMA DO MEU PRIMEIRO!
-
-Genrir deu um passo pro lado. O careca aproveitou pra se afastar da bancada.
-
-O careca agachou-se quando a espada do adversário passou sobre a cabeça dele. Genrir conseguiu aparar o golpe seguinte. Enquanto o sujeito tentava recuperar a pistola junto ao cinturão, o caolho empurrou-o contra a caixa. Kord tomou a arma da mão dele.
-
-— Valeu, caolho!
-
-— Era pra tirar o cara daqui, não pra roubar a porra da arma!
-
-Kord entregou a pistola que acabara de tomar a um dos trabalhadores que defendiam a entrada. O pirata que eu tinha prensado contra a parede me deu uma joelhada. Consegui recuperar a pistola, mas tive de me abaixar quando outro homem passou brandindo uma barra de metal. O’reilly apareceu junto à bancada e disparou contra a proteção atrás do sujeito. O homem recuou. O barbudo fez sinal pros trabalhadores atravessarem a passagem que havíamos conseguido liberar.
-
-— Vamos, irmãos! Deixem os três discutirem!
-
-Genrir tentou aproveitar a abertura pra voltar à entrada. O segundo pirata acertou-o no rosto com o cabo da espada.
+Atirei na direção do sujeito. Ele se escondeu atrás de uma das proteções das fornalhas, enquanto os homens que o acompanhavam avançaram pela passagem lateral. Genrir correu pra interceptá-los. Vi o primeiro deles tropeçar na caixa que o sujeito havia empurrado. O segundo acertou Genrir no rosto com o cabo da espada.
 
 — FILHO DA PUTA!
 
@@ -200,13 +172,13 @@ Olhei pro lado. A ruiva tinha acabado de empurrar um trabalhador ferido pra trá
 
 — Já devia ter virado comida, vadia.
 
-Vivian acertou a ferramenta no pulso do desgraçado e conseguiu se livrar da mão que a segurava. Fez sinal pro trabalhador continuar rastejando. Antes que pudesse alcançar a proteção, Nosterato bateu na ferramenta e a espada curva atingiu o lado do corpo dela. A ruiva caiu junto à parede.
+Vivian acertou a ferramenta no pulso do desgraçado e conseguiu se livrar da mão que a segurava. Fez sinal pro trabalhador continuar rastejando. Antes que pudesse alcançar a proteção, Nosterato bateu na ferramenta e a espada curva abriu o lado do corpo dela, abaixo das costelas. A ruiva caiu junto à parede.
 
 Kord passou por mim berrando. Atirei contra o pirata que tentou interceptá-lo. O careca chegou perto do Nosterato, acertou-o no rosto e recebeu uma pancada no estômago. Tentei ir atrás dele, mas outro homem apareceu entre nós.
 
 Genrir veio pela lateral, segurou o sujeito e os dois bateram contra a bancada. O’reilly gritou pra que tirássemos a Vivian dali.
 
-A ruiva tava com a mão pressionada contra o lado do corpo. O sangue continuava saindo. Hardman chegou junto dela, abriu a bolsa e pediu que Buni o ajudasse a mantê-la deitada. Vivian tentou erguer as mãos. O engenheiro segurou uma delas.
+A ruiva tava com a mão pressionada contra o lado do corpo. O sangue escorria entre os dedos dela e pingava no piso. Hardman chegou junto dela, abriu a bolsa e pediu que Buni o ajudasse a mantê-la deitada. Vivian tentou erguer as mãos. O engenheiro segurou uma delas.
 
 — Fique deitada, Vivian. Buni, me ajude aqui.
 

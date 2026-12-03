@@ -1,4 +1,4 @@
-Eu daria metade do que tinha na Lebargan por uma garrafa de necroriano e um prato de carne quente. Até o cereal do refeitório leste começou a me fazer falta. Pelas minhas contas, tava chegando ao fim do terceiro meado de momento naquele maldito planeta. Passei esse tempo atravessando os desertos de Dekraaz, comendo as plantas e os animais que conseguia matar. Tudo cru, porque não tinha como fazer fogo. As plantas tinham gosto de mijo, mas descobri que, quando você fica tempo suficiente sem comer, até o gosto de mijo melhora. Aprendi a ficar quase doze ectons sem respirar pra poupar o filtro molecular. Fiz uma mochila com as plantas da região e umas garrafas de barro pra carregar água. Perdi as duas primeiras tentando segurá-las com a mão de metal. Na terceira, aprendi a apoiar o fundo na palma em vez de apertar o gargalo. A Engenheira devia ter me dado um manual junto com o braço. Se alguém me visse naquelas condições, provavelmente me ofereceria comida em vez de pedir que contasse minhas aventuras.
+Eu daria metade do que tinha na Lebargan por uma garrafa de necroriano e um prato de carne quente. Até o cereal do refeitório leste começou a me fazer falta. Pelas minhas contas, tava chegando ao fim do terceiro quinto naquele maldito planeta. Passei esse tempo atravessando os desertos de Dekraaz, comendo as plantas e os animais que conseguia matar. Tudo cru, porque não tinha como fazer fogo. As plantas tinham gosto de mijo, mas descobri que, quando você fica tempo suficiente sem comer, até o gosto de mijo melhora. Aprendi a ficar quase doze ectons sem respirar pra poupar o filtro molecular. Fiz uma mochila com as plantas da região e umas garrafas de barro pra carregar água. Perdi as duas primeiras tentando segurá-las com a mão de metal. Na terceira, aprendi a apoiar o fundo na palma em vez de apertar o gargalo. A Engenheira devia ter me dado um manual junto com o braço. Se alguém me visse naquelas condições, provavelmente me ofereceria comida em vez de pedir que contasse minhas aventuras.
 
 O problema de andar por um planeta que você não conhece é que não sabe nem o que evitar. As tempestades elétricas de Dekraaz, por exemplo. Tava andando tranquilamente e, de repente, todos os pelos do meu corpo se arrepiavam. As pernas endureciam, o pescoço ficava tenso e eu sentia a eletricidade por toda parte. Fechava os olhos e corria na direção que achava mais segura, torcendo pra não enfiar a cabeça numa pedra enquanto fugia da nuvem carregada.
 
@@ -14,7 +14,7 @@ Num dia qualquer, enquanto comia a carne de um bicho que tinha abatido, fiquei e
 
 Era o planeta onde eu tava. O holograma mostrou uma luz saindo do núcleo em direção ao espaço. A imagem foi diminuindo até que apareceu uma nave nas proximidades. Vi o feixe atravessar o céu e se espalhar no vácuo. Depois o holograma apagou.
 
-Fiquei sentado, olhando pra pistola. Aquilo era um sinal de socorro? A maldita mulher podia ter me explicado pra que servia antes de me mandar embora! Se alguém tivesse visto o sinal, talvez viesse até ali. Só tinha um problema: esperar no deserto significava consumir o resto da comida e da água. Das minhas seis garrafas, três tavam vazias e as outras pela metade. Já fazia quase um meado de momento que tinha deixado o rio pra trás.
+Fiquei sentado, olhando pra pistola. Aquilo era um sinal de socorro? A maldita mulher podia ter me explicado pra que servia antes de me mandar embora! Se alguém tivesse visto o sinal, talvez viesse até ali. Só tinha um problema: esperar no deserto significava consumir o resto da comida e da água. Das minhas seis garrafas, três tavam vazias e as outras pela metade. Já fazia quase um quinto que tinha deixado o rio pra trás.
 
 A uns sessenta ectons dali, encontrei uma formação rochosa. Usei o braço de metal pra improvisar um abrigo e guardei minhas coisas. O frio não chegava a ser um problema. As nuvens escuras retinham o calor, e o vento impedia que a temperatura subisse demais.
 
@@ -46,7 +46,7 @@ Falavam o idioma universal dos portos. Pelo menos não ia precisar de um traduto
 
 O sujeito cuspiu nela, chutou sua perna e começou a rir, mostrando os dentes podres.
 
-— Pelo menos ainda vou foder por muitos momentos. Fodia até contigo se não fosse tão nojenta.
+— Pelo menos ainda vou foder por muitas órbitas. Fodia até contigo se não fosse tão nojenta.
 
 — Primeiro vê se consegue fazer esse pau levantar.
 
@@ -152,7 +152,7 @@ Me levantei, segurando-a pelo braço bom.
 
 Não respondi. Tava cansado, com fome e ainda tinha um corte no peito que não parava de arder. A mulher mal conseguia se apoiar no braço que eu tinha acabado de ferir. Não conseguia acreditar que alguém preferisse aquele planeta à possibilidade de sair dele.
 
-— Três momentos. Três momentos vivendo no lixo, apanhando, sendo humilhada. Não vou voltar pra lá. Quero ser livre.
+— Três órbitas. Três órbitas vivendo no lixo, apanhando, sendo humilhada. Não vou voltar pra lá. Quero ser livre.
 
 Olhei direito pra cara dela pela primeira vez desde que tinha dado o tiro.
 

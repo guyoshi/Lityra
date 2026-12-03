@@ -136,7 +136,7 @@ Levamos alguns ectons pra achar o Sem-cabeça, numa das ruas que desciam pro cai
 
 Olhamos um para o outro e vi que O’reilly segurava um sorriso.
 
-— Deixa comigo. Fui mestre estrategista de uma nave por quase dez momentos. Já ganhei mais de cinquenta jogos de todo canto da galáxia. Até de um Noxiliano.
+— Deixa comigo. Fui mestre estrategista de uma nave por quase dez órbitas. Já ganhei mais de cinquenta jogos de todo canto da galáxia. Até de um Noxiliano.
 
 — E por que diabos não falou isso antes?
 

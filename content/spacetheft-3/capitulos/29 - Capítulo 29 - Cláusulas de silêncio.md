@@ -342,11 +342,11 @@ Oberon levou a mão à arma. Amanda deu um passo na direção dele, mas o Magist
 
 — Capitã?
 
-Nastácia avançou. A espada atingiu o homem antes que Amanda conseguisse dizer outra palavra. Ele caiu junto à mesa, com uma das mãos sobre a roupa prateada. Tentou apoiar-se na borda do móvel, mas a mão escorregou.
+Nastácia avançou. A espada atravessou o homem na altura do estômago antes que Amanda conseguisse dizer outra palavra. Ele caiu junto à mesa, com uma das mãos sobre a roupa prateada. Tentou apoiar-se na borda do móvel, mas a mão escorregou.
 
-Oberon sacou a arma. O Magistrate derrubou-a com a haste da lança. Uma serra circular saiu de seu antebraço com um ruído agudo e atingiu o homem quando este tentou recuar. Amanda viu Oberon cair perto da porta. O homem tentou alcançar a arma, mas o braço cedeu antes que conseguisse tocá-la. Quando Amanda voltou a olhar para ele, já não se movia. O Magistrate recolheu a serra e permaneceu diante da porta.
+Oberon sacou a arma. O Magistrate derrubou-a com a haste da lança. Uma serra circular saiu de seu antebraço com um ruído agudo e pegou o homem no ombro quando este tentou recuar, e o ruído agudo virou algo molhado. Amanda viu Oberon cair perto da porta. O homem tentou alcançar a arma, mas o braço cedeu antes que conseguisse tocá-la. Quando Amanda voltou a olhar para ele, já não se movia. O Magistrate recolheu a serra e permaneceu diante da porta.
 
-Nastácia aproximou-se do Lorde. Ele ainda tentou erguer a cabeça. A capitã tornou a golpeá-lo.
+Nastácia aproximou-se do Lorde. Ele ainda tentou erguer a cabeça. A capitã tornou a golpeá-lo, duas vezes. O metal prateado cedeu com um som pior que o da carne.
 
 Amanda ficou imóvel. O homem permanecia caído, com o rosto voltado para o piso. Uma das mãos prateadas repousava aberta junto à cadeira.
 

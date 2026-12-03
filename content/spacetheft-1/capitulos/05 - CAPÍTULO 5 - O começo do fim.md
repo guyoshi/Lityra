@@ -156,9 +156,9 @@ Quando tentou se esconder atrás de uma pilastra, alcancei o sujeito e o empurre
 
 Prensei o antebraço contra o peito dele.
 
-— Seis ou sete momentos. Análise espacial há três...
+— Seis ou sete órbitas. Análise espacial há três...
 
-— Três momentos e ainda não sabe a diferença entre água e benzeno?
+— Três órbitas e ainda não sabe a diferença entre água e benzeno?
 
 — Foi um engano! Eu errei a análise, eu...
 
@@ -300,7 +300,7 @@ Duas cadeiras estavam vazias. Jelles entrou, foi até o centro do salão e proje
 
 — A Lebargan partiu no início da volta. Nosso destino é um planeta cuja civilização ainda está nos primeiros estágios de desenvolvimento. A ameaça que oferecem é mínima. — Jelles se sentou e o holograma mostrou um planeta alaranjado em torno de uma anã vermelha. — A missão exige os melhores. Jasmey, sei que acabou de retornar, mas preciso de você novamente.
 
-Terceira missão naquele hepton. Se os outros Dales tavam de férias, ninguém tinha me avisado.
+Terceira missão naquele hepton, e eu tinha dormido uma volta e meia desde a anterior. Se os outros Dales tavam de férias, ninguém tinha me avisado.
 
 — Tudo bem, capitão. As costas ainda tão aguentando.
 
@@ -346,7 +346,7 @@ Deixei que fosse embora. Amanda tinha razão, era melhor dar um tempo pra ele. M
 
 Passei pela sauna antes de me armar. Olhei o chapéu quando terminei e lembrei que ainda tinha que limpar a gosma seca da parte de dentro. Naquela hora, nem me deu vontade de reclamar com Vek. Fui buscar minhas armas e peguei também uma adaga sutil.
 
-Peguei o orbe do Sr. Peron e guardei no bolso. Vlad tava me encarando. Aquele sujeito me dava arrepios. Tinha perdido a língua muitos momentos atrás. Ninguém sabia como a história tinha começado. Só sabíamos quem tinha arrancado.
+Peguei o orbe do Sr. Peron e guardei no bolso. Vlad tava me encarando. Aquele sujeito me dava arrepios. Tinha perdido a língua muitas órbitas atrás. Ninguém sabia como a história tinha começado. Só sabíamos quem tinha arrancado.
 
 Na doca, vi que íamos usar a Prosépina. O Klest quase babou.
 
@@ -524,7 +524,7 @@ Jelles foi até a família. Acompanhei cada passo dele, tentando ver se algum do
 
 — Não há sobreviventes — falei.
 
-Jelles me encarou. Vi a mão dele se mexer e, antes que pudesse fazer alguma coisa, a adaga entrou nas costas de um dos dekraazianos. O grito encheu a cabana. Os outros dois se mexeram pra tentar ajudá-lo.
+Jelles me encarou. Vi a mão dele se mexer e, antes que pudesse fazer alguma coisa, a adaga entrou nas costas de um dos dekraazianos. Ele arqueou, a boca abriu e o que saiu primeiro foi um som molhado, depois o grito que encheu a cabana. Os outros dois se mexeram pra tentar ajudá-lo.
 
 — Não há sobreviventes? — Jelles desafiou.
 
@@ -542,8 +542,8 @@ A espada dele desceu. Aparei o golpe e contra-ataquei. Tinha que mantê-lo longe
 
 Desviei de um golpe que passou perto da minha cara e avancei. Usava tudo que tinha aprendido nos treinos dos Dales, mas o filho da puta conhecia aqueles mesmos movimentos. Mal conseguia afastá-lo da família.
 
-Vi Vlad se aproximar pelo lado. Ele arremessou alguma coisa na minha direção. Senti uma dor na cabeça e caí.
+Vi Vlad se aproximar pelo lado. Ele arremessou alguma coisa na minha direção. A pancada abriu meu couro cabeludo e o sangue quente desceu pela orelha. Caí.
 
-Quando consegui abrir os olhos, já dava pra ver estrelas por cima das ruínas. Tava deitado no chão, com a cabeça doendo no ponto onde Vlad tinha me acertado. As casas estavam queimadas. Me levantei e procurei a entrada da cabana. Afastei o que restava da cortina e liguei a lanterna. Havia três corpos carbonizados junto ao móvel onde eu tinha mandado que se deitassem. Os pais ainda envolviam o filho com os braços. Me ajoelhei pra olhar melhor. Na mão de Als-keb tava o colar que eu tinha dado a ele.
+Quando consegui abrir os olhos, já dava pra ver estrelas por cima das ruínas. Tava deitado no chão, com a cabeça doendo no ponto onde Vlad tinha me acertado. As casas estavam queimadas. Me levantei e procurei a entrada da cabana. Afastei o que restava da cortina e liguei a lanterna. Havia três corpos carbonizados junto ao móvel onde eu tinha mandado que se deitassem. A pele tinha rachado como casca de pão e o ar ainda cheirava a gordura queimada. Os pais ainda envolviam o filho com os braços. Me ajoelhei pra olhar melhor. Na mão de Als-keb tava o colar que eu tinha dado a ele.
 
-Tirei o colar da mão do menino. O ouro tava escurecido. Apertei aquilo na minha mão e gritei.
+Tive que abrir os dedos do menino um por um; estavam duros e quebradiços. Tirei o colar. O ouro tava escurecido. Apertei aquilo na minha mão e gritei.

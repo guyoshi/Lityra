@@ -182,33 +182,9 @@ Chegamos à abertura do elevador de carga. Hardman tinha conseguido chamar a pla
 
 — Tão vindo mais caras.
 
-— Quanto tempo, Hardman?
-
-— O indicador não informa a velocidade da plataforma, Jasmey.
-
-— POIS SE ESSA MERDA DEMORAR MUITO, A GENTE VAI TER QUE DESCER PRA BUSCAR ELA!
-
-Galáxia puxou-me pra longe da abertura. Um disparo atingiu o batente onde eu estivera apoiado.
-
-— Querido, pode reclamar olhando pra frente?
-
-Virei-me. O careca fez sinal pra que eu cobrisse o outro lado da escada.
-
-— Se achar alguém que trabalha nesses elevadores, pergunta se pode acelerar essa merda, Badrock.
-
-— Você vai ser o primeiro a entrar, Kord. Nem que eu tenha que jogar lá dentro.
-
 Um dos moradores disparou quando viu um Dale apontar a arma pra gente. A Galáxia mandou o homem se afastar da abertura. O sujeito obedeceu, mas havia outro Dale vindo do corredor de trás.
 
 Buni pegou uma das caixas vazias que tavam junto à parede e empurrou-a pra passagem. O Dale que tentava nos alcançar precisou se afastar quando o grandalhão jogou outra em cima dela.
-
-— Dá uma dessas aqui, Buni! — pedi.
-
-O grandalhão levantou a caixa seguinte. Quando vi que pretendia arremessá-la na minha direção, dei um passo pra trás.
-
-— NO CHÃO, PORRA! NÃO NO MEU COLO!
-
-Buni depositou a caixa junto aos meus pés. Abaixei-me atrás dela e fiz sinal pro sujeito voltar.
 
 — BUNI! — chamou Kord.
 
@@ -372,7 +348,7 @@ Uma sombra atravessou o convés.
 
 O Dale olhou pra cima. Ouvi um grito tão forte que o sujeito que tava comigo soltou meu braço e virou a cabeça.
 
-Uma coisa enorme desceu sobre os homens que cercavam o careca. Vi uma das asas atingir o Dale que apontava a arma. O sujeito foi jogado contra a base da torre. O outro tentou correr, mas a criatura agarrou-o pela proteção que trazia junto ao ombro e o lançou pra longe. O homem que me segurava largou minha roupa e saiu correndo.
+Uma coisa enorme desceu sobre os homens que cercavam o careca. Vi uma das asas atingir o Dale que apontava a arma. O sujeito foi jogado contra a base da torre, e o pescoço dobrou num ângulo que pescoço nenhum dobra. O outro tentou correr, mas a criatura agarrou-o pela proteção que trazia junto ao ombro, que cedeu com um estalo, e o lançou pra longe, gritando. O homem que me segurava largou minha roupa e saiu correndo.
 
 Kord ficou deitado, olhando pro bicho.
 

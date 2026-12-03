@@ -18,7 +18,7 @@ O homem não conseguiu se manter de pé.
 
 — Pode ir pegando outro — disse o guarda ao sujeito que vinha atrás dele. — Esse aqui não vai durar muito.
 
-Kord olhou para a passagem. Do outro lado, havia um piso escuro, atravessado por faixas de metal. Reconheceu as lâmpadas vermelhas acima do acesso, o elevador no fundo e o som de uma máquina que nunca tinham conseguido consertar direito. Tinha passado dez momentos ouvindo aquela porra bater toda vez que um dos elevadores subia. Estavam na Fera Sideral.
+Kord olhou para a passagem. Do outro lado, havia um piso escuro, atravessado por faixas de metal. Reconheceu as lâmpadas vermelhas acima do acesso, o elevador no fundo e o som de uma máquina que nunca tinham conseguido consertar direito. Tinha passado dez órbitas ouvindo aquela porra bater toda vez que um dos elevadores subia. Estavam na Fera Sideral.
 
 Genrir levou uma pancada nas costas antes de chegar ao convés. O guarda achou que o sujeito demorava demais para andar e o empurrou com a ponta da arma.
 
@@ -74,7 +74,7 @@ Buni levantou os olhos.
 
 — Kord...
 
-Obscuro desceu sobre a plataforma exterior. O capitão Tzough montava a criatura, segurando-se à estrutura que usava para se manter sobre o dorso. O velho trazia o chapéu de três pontas, a lente vermelha sobre o olho direito e a barba cinzenta trançada com contas turquesa. Quando entrou no salão, os homens abandonaram as apostas.
+Obscuro desceu sobre a plataforma exterior. O capitão Tzough montava a criatura, segurando-se à estrutura que usava para se manter sobre o dorso. O velho trazia o chapéu de três pontas, a lente vermelha sobre o olho direito e a barba cinzenta trançada com contas turquesa. A mão que segurava o cutelo tinha os dedos inchados e tortos, e ele os abria e fechava devagar, como quem os conhece de cor. Quando entrou no salão, os homens abandonaram as apostas.
 
 — Capitão! — chamou Nosterato. — Trouxe um presente.
 
@@ -140,7 +140,7 @@ O velho afastou-se. Nosterato mandou que os cinco voltassem para o elevador.
 
 Genrir esperou até que a porta se fechasse para perguntar:
 
-— Vocês aguentaram esse filho da puta durante dez momentos?
+— Vocês aguentaram esse filho da puta durante dez órbitas?
 
 Kord olhou para os números que apareciam junto à porta do elevador. Lembrava-se de passar por cada um daqueles pisos quando tinha de buscar material para as fornalhas.
 
@@ -386,7 +386,7 @@ Buni ficou pensando. Depois apontou para uma das passagens que levavam aos posto
 
 Buni assentiu.
 
-Kord voltou a trabalhar. Não gostava de ter voltado à Fera. Gostava menos ainda da ideia de passar outros dez momentos esperando que alguém viesse buscá-los.
+Kord voltou a trabalhar. Não gostava de ter voltado à Fera. Gostava menos ainda da ideia de passar outras dez órbitas esperando que alguém viesse buscá-los.
 
 A voz de Tzough chegou aos alto-falantes durante o turno seguinte.
 

@@ -86,7 +86,7 @@ Olhei pro braço do Dock. O rapaz havia ficado com uma marca mais clara junto ao
 
 Dei uma risada. O sujeito abriu e fechou a mão, examinando a marca no pulso.
 
-O pessoal da Sifra tinha liberado os últimos aparelhos que não responderam no núcleo. Os Dales podiam usar comunicadores comuns ou pedir que recuperassem as funções úteis dos antigos braceletes, sem a trava e sem as permissões de punição. O Zekko tinha colocado uma caixa junto ao posto pra receber os aparelhos que ninguém mais queria.
+O pessoal da Sifra tinha recolhido os braceletes caídos pela nave. Os Dales podiam usar comunicadores comuns ou pedir que recuperassem as funções úteis dos antigos braceletes, sem a trava e sem as permissões de punição. O Zekko tinha colocado uma caixa junto ao posto pra receber os aparelhos que ninguém mais queria.
 
 Na entrada do núcleo, encontramos um dos antigos instrutores que eu conhecia de vista dos alojamentos de treinamento. Tinha uma bolsa junto aos pés e esperava que Samara terminasse de conferir o registro da viagem.
 
@@ -558,7 +558,7 @@ Ele olhou pro Buni.
 
 — Ganhou, meu amigo. E ofereceu revanche.
 
-Buni começou a rir. Vivian fez sinal de que queria jogar. O careca tirou um baralho da bolsa e passou-o pro barbudo. Reconheci as três luas no verso das cartas. O Kord olhou pra comida.
+Buni começou a rir. Vivian fez sinal de que queria jogar. O barbudo colocou a mão na bolsa e tirou um baralho. O careca olhou pra comida.
 
 — Não vou apostar lavagem de prato com vocês, não.
 
@@ -568,7 +568,7 @@ O O’reilly entregou as cartas à Vivian. A ruiva começou a distribuí-las, e 
 
 Ele afastou as cartas. Começamos a rir.
 
-Jogamos até que o careca perdesse a vontade de continuar. A Vivian recolheu as cartas e entregou-as ao Kord. O careca abriu a própria bolsa pra guardar o baralho e encontrou uma ferramenta pequena entre os objetos que trazia.
+Jogamos até que o careca perdesse a vontade de continuar. A Vivian recolheu as cartas e fez sinal de que precisava guardar alguma coisa. Kord abriu a própria bolsa e encontrou uma ferramenta pequena entre os objetos que trazia.
 
 Hardman estendeu a mão.
 
@@ -618,7 +618,7 @@ Kord apontou pro androide.
 
 — Ainda bem que tinha você lá com ele, porra.
 
-Buni levou o copo à boca. O O’reilly serviu um pouquinho mais de bebida pro sujeito e bateu a base do próprio copo na mesa. Fiz o mesmo com o meu.
+Buni levou o copo à boca. O O’reilly serviu um pouquinho mais de bebida pro sujeito.
 
 Ficamos conversando sobre o lugar onde Buni ia morar. O Hardman perguntou se Madame pretendia viajar nos transportes que a comunidade utilizava, e o grandalhão explicou que os dois ainda precisavam acertar isso. O careca queria saber se o Buni ia ter espaço pra colocar todas as plantas que havia arranjado.
 

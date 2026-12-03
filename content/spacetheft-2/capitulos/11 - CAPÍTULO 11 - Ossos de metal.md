@@ -120,7 +120,7 @@ Mizar olhou pra ele.
 
 Kord soltou o ar pelo nariz.
 
-— Dez momentos, velho. Às vezes nem sabia pra que servia a máquina que mandavam consertar. Só sabia o que acontecia comigo se ela continuasse parada.
+— Dez órbitas, velho. Às vezes nem sabia pra que servia a máquina que mandavam consertar. Só sabia o que acontecia comigo se ela continuasse parada.
 
 Mizar ficou olhando pro rosto do careca. Ia perguntar alguma coisa, mas Kord apontou pra nós.
 

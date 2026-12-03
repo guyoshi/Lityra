@@ -138,7 +138,7 @@ Genrir chegou com Kord. O careca trazia o Cronógrafo aberto sobre a palma da m�
 
 Hardman pediu que o piloto mantivesse a Fera fora da concentração de destroços. Tivemos de corrigir a posição quando uma série de fragmentos passou entre nós e uma das rochas.
 
-— Quando entrarmos com a Costurada, façam as manobras devagar. Boa parte desses destroços se desloca junto há centenas de momentos. Se alterarmos a trajetória de um deles, os outros podem estar no caminho.
+— Quando entrarmos com a Costurada, façam as manobras devagar. Boa parte desses destroços se desloca junto há centenas de órbitas. Se alterarmos a trajetória de um deles, os outros podem estar no caminho.
 
 Genrir olhou pro piloto.
 

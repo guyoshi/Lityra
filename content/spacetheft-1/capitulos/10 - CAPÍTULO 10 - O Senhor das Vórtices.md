@@ -150,7 +150,7 @@ Kord deu um passo pro lado, ainda me encarando.
 
 — Encontrou.
 
-Olhei pro Kord, depois pros outros dois. Voltei a olhar pro homem na minha frente. Franzino, baixo, cara lisa, devia ter uns trinta momentos. Não consegui segurar a risada.
+Olhei pro Kord, depois pros outros dois. Voltei a olhar pro homem na minha frente. Franzino, baixo, cara lisa, devia ter umas trinta órbitas. Não consegui segurar a risada.
 
 — Qual é a graça?
 
@@ -254,9 +254,9 @@ Ele soltou minha mão e fez uma careta.
 
 Hardman olhou pros lados tão depressa que achei que alguém tivesse chamado o nome dele.
 
-— Precisa falar desse jeito? Não. Conheço a Alekta há três momentos. Aprendi a manter uma distância segura.
+— Precisa falar desse jeito? Não. Conheço a Alekta há três órbitas. Aprendi a manter uma distância segura.
 
-— Três momentos nessa merda?
+— Três órbitas nessa merda?
 
 — O tempo passa mais depressa quando se estabelece uma rotina. Agora, por que ela insiste em usar o hall de saída? A vigilância aumentou desde a última tentativa.
 
@@ -444,7 +444,7 @@ Estendeu o copo com a mão aberta por baixo, como se estivesse me oferecendo uma
 
 — Você não conhece as armas da Lebargan.
 
-— E vocês conhecem as minhas? Meus homens trabalham a cada volta, a cada hora, a cada ecton. O que faço em voltas, vocês levam momentos para fazer. É por isso que a Fera cresce. Agora, diga-me: por que serve à Lebargan?
+— E vocês conhecem as minhas? Meus homens trabalham a cada volta, a cada hora, a cada ecton. O que faço em voltas, vocês levam órbitas para fazer. É por isso que a Fera cresce. Agora, diga-me: por que serve à Lebargan?
 
 — Não sirvo mais. Sou livre.
 
@@ -496,7 +496,7 @@ Ele olhou pro mapa. O símbolo da Fera Sideral piscava perto de uma estrela cham
 
 — Jelles? Que sujeito é esse?
 
-— Há alguns meados de momentos, um homem chamado Jelles traiu e matou a capitã. — Inventei aquilo na hora, tentando não pensar demais na lente vermelha. — Ele assumiu o comando e tentou me matar também. Os Dales não confiam nele. Posso te levar até a Lebargan e acabar com o desgraçado.
+— Há alguns quintos, um homem chamado Jelles traiu e matou a capitã. — Inventei aquilo na hora, tentando não pensar demais na lente vermelha. — Ele assumiu o comando e tentou me matar também. Os Dales não confiam nele. Posso te levar até a Lebargan e acabar com o desgraçado.
 
 — E você não se sentaria na cadeira dele? Poucos homens abririam mão de tamanho poder.
 

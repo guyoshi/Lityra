@@ -230,7 +230,7 @@ Hardman assentiu. Pedi ao Nox que me mostrasse uma das fichas que havíamos enco
 
 — Esse aqui.
 
-A fotografia mostrava uma criança que devia ter uns poucos momentos de vida. Atrás dela havia uma mulher. O registro indicava o local onde o garoto havia sido recolhido. Nox abriu o documento seguinte. Era o mesmo menino com a roupa da ala.
+A fotografia mostrava uma criança que devia ter umas poucas órbitas de vida. Atrás dela havia uma mulher. O registro indicava o local onde o garoto havia sido recolhido. Nox abriu o documento seguinte. Era o mesmo menino com a roupa da ala.
 
 Olhei pras crianças. Um dos pequenos que estavam com Stellar tinha o mesmo corte de cabelo.
 

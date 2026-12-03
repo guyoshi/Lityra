@@ -256,7 +256,7 @@ Tzough veio pra cima de mim. O velho tentou me obrigar a recuar em direção à 
 
 A gravidade havia se estabilizado. O capitão já não podia contar com a redução do peso pra saltar de um lado pro outro do convés. Continuava, entretanto, muito mais forte que eu. Se tentasse receber outro golpe com a espada, provavelmente ia acabar perdendo a arma de novo.
 
-Recuamos até a base da escada. Tzough apoiou a perna de metal no primeiro degrau. Era o mesmo movimento que havia feito antes de me derrubar. O velho tinha o hábito de firmar a perna antes de golpear com toda a força. Eu tinha passado a porra da luta inteira deixando que escolhesse onde apoiar os pés.
+Recuamos até a base da escada. Tzough apoiou a perna de metal no primeiro degrau. Duas batidas da ponta no degrau, o mesmo som que ele fazia em volta de mim na Fera, antes de me mandar pras máquinas. O velho batia duas vezes antes de golpear com toda a força. Eu tinha passado a porra da luta inteira deixando que escolhesse onde apoiar os pés.
 
 Dessa vez, não recuei pelo caminho que ele queria.
 
@@ -264,7 +264,7 @@ Tzough ergueu o cutelo. Saí da direção do golpe e desci o último degrau pelo
 
 Ele soltou um grunhido. Bateu com a mão livre no meu rosto. Porra, achei que tinha perdido um dente. O golpe me jogou de lado, mas consegui manter a espada.
 
-O velho olhou pro próprio braço. O sangue escorria até o cabo do cutelo.
+O velho olhou pro próprio braço. O corte abrira o antebraço até o osso, e o sangue descia até o cabo do cutelo, deixando-o escorregadio.
 
 — Muito bem, rapaz.
 
@@ -300,17 +300,17 @@ Tzough soltou uma risada. Olhou pro meu chapéu.
 
 O velho avançou.
 
-Achei que fosse fazer o mesmo movimento de antes. O filho da puta atacou pelo outro lado. A lâmina rasgou a proteção da prótese. Senti uma dor que me fez soltar um grito. Consegui afastar o corpo antes que o corte atingisse o ombro.
+Achei que fosse fazer o mesmo movimento de antes. O filho da puta atacou pelo outro lado. A lâmina rasgou a proteção da prótese e a pele por baixo. Senti uma dor que me fez soltar um grito. Consegui afastar o corpo antes que o corte atingisse o ombro.
 
 Tzough precisou mudar a posição do pé de metal pra recuperar o equilíbrio. O velho tentou erguer novamente o cutelo. Vi os dedos machucados se abrirem um pouco no cabo. Dessa vez, consegui aproveitar o instante em que o velho precisou mudar a direção do braço.
 
-Acertei-o no peito.
+Acertei-o no peito. A espada entrou até encontrar costela e travou ali; o tranco subiu pelo meu braço inteiro.
 
 O velho deixou o cutelo cair. Agarrou meu casaco e tentou me puxar pra perto. Tive de apoiar a mão de metal contra a estrutura atrás dele pra não cairmos juntos.
 
 Soltei-me.
 
-Tzough recuou um passo, depois outro. Levou a mão ao ferimento no peito. Ajoelhou-se junto à base do mastro. O chapéu de três pontas caiu atrás dele.
+Tzough recuou um passo, depois outro. Levou a mão ao ferimento no peito, e o sangue passou por entre os dedos, escuro, em pulsos. Ajoelhou-se junto à base do mastro. O chapéu de três pontas caiu atrás dele.
 
 O velho olhou pro chapéu, depois pra mim.
 
@@ -318,7 +318,7 @@ O velho olhou pro chapéu, depois pra mim.
 
 Ainda tinha um sorriso no rosto.
 
-Tentou levantar-se. A perna de metal escorregou no piso. O velho caiu de lado.
+Tentou levantar-se. A perna de metal escorregou no piso. O velho caiu de lado. O chapéu de três pontas ficou a um braço dele. Esticou a mão machucada até a aba e os dedos não conseguiram fechar. A lente vermelha piscou duas vezes e apagou.
 
 Não se levantou mais.
 

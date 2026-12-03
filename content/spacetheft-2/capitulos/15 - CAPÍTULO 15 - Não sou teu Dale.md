@@ -382,7 +382,7 @@ A ruiva fez que não com a cabeça.
 
 Kord largou a bolsa no chão.
 
-— Passei dez momentos ouvindo nego berrar comigo naquela nave, Badrock. Tinha cara morrendo do meu lado e eu nem podia largar a máquina, porque o Tzough precisava de energia. Nem pra comer eu podia sair sem pedir licença.
+— Passei dez órbitas ouvindo nego berrar comigo naquela nave, Badrock. Tinha cara morrendo do meu lado e eu nem podia largar a máquina, porque o Tzough precisava de energia. Nem pra comer eu podia sair sem pedir licença.
 
 Olhei pro sujeito.
 

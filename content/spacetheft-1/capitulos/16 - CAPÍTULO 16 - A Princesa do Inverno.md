@@ -226,7 +226,7 @@ Hardman ergueu as sobrancelhas.
 
 Eric parou de limpar a pistola com a manga e veio até ele.
 
-— Nossa nave existe há mais de mil momentos. Já tentaram destruir a Lebargan e nenhum conseguiu.
+— Nossa nave existe há mais de mil órbitas. Já tentaram destruir a Lebargan e nenhum conseguiu.
 
 Hardman olhou pro braço de metal que eu apoiava na mesa.
 

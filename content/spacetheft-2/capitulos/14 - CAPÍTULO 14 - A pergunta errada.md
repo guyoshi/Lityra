@@ -434,7 +434,7 @@ Olhei pro painel. Tinha procurado aquela assinatura tantas vezes que continuava 
 
 Passamos um bom tempo tentando encontrar alguma coisa nos registros do porto.
 
-Hex conseguiu uma cópia da autorização utilizada pela subnave, mas a identificação pertencia a uma embarcação que havia sido desativada havia vários momentos. A segurança de Lylac tinha informações sobre os disparos, a saída sem autorização e os danos à área de carga. Não sabia pra onde a nave tinha ido.
+Hex conseguiu uma cópia da autorização utilizada pela subnave, mas a identificação pertencia a uma embarcação que havia sido desativada havia várias órbitas. A segurança de Lylac tinha informações sobre os disparos, a saída sem autorização e os danos à área de carga. Não sabia pra onde a nave tinha ido.
 
 Tessel examinou os dados da última trajetória. Encontrou três sistemas que poderiam servir de primeira parada, mas não havia como saber se o sujeito seguiria por algum deles.
 

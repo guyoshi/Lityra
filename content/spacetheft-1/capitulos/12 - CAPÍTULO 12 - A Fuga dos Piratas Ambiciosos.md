@@ -126,7 +126,7 @@ A criatura urrou. Tzough desceu dela e veio até mim.
 
 Tzough pousou a mão na cabeça do Obscuro. Lennox levantou os olhos. O capitão esperou que o homem percebesse o que ia acontecer antes de afastar a mão da criatura.
 
-Tzough ergueu o braço. Obscuro avançou e abocanhou Lennox. Ouvi o grito do homem antes de a criatura engoli-lo. Tinha dividido uma cela com aquele sujeito. Nem sabia de onde tinha tirado a história da Lebargan dourada. Olhei pro capitão e fechei a mão de metal. Foi então que senti alguém me tocar por trás.
+Tzough ergueu o braço. Obscuro avançou e fechou a mandíbula na cintura de Lennox. Ouvi as costelas cederem antes do grito, e o grito durou até a criatura jogar a cabeça pra trás e engolir. Sobrou uma bota no chão. Tinha dividido uma cela com aquele sujeito. Nem sabia de onde tinha tirado a história da Lebargan dourada. Olhei pro capitão e fechei a mão de metal. Foi então que senti alguém me tocar por trás.
 
 — Vamos, irmão. Agora — disse O’reilly.
 
@@ -218,18 +218,6 @@ Fomos até a nave indicada por O’reilly, desviando dos tiros. A porta tava abe
 
 — QUE PORRA VOCÊ TÁ FAZENDO AQUI?
 
-— Tô tentando embarcar. ABAIXA A CABEÇA!
-
-Abaixei-me. Alekta disparou por cima do meu ombro, e o sujeito que vinha pela lateral da rampa se escondeu atrás de uma caixa. A mulher tentou passar por mim.
-
-— Dá licença, Badrock.
-
-— Espera aí!
-
-— Quer conversar aqui fora? Posso pedir que os caras esperem.
-
-Outro disparo atingiu a proteção junto aos nossos pés. Puxei-a de volta pra trás da parede.
-
 — Foi por isso que eu disse que não tinha mais espaço — gritou O’reilly, lá de dentro.
 
 — O Hardman não contou? Fui eu que arranjei essa nave. Ele deve ter imaginado que você não ia querer vir se soubesse.
@@ -308,9 +296,9 @@ Esperei alguns ectons, conferi o radar mais uma vez e olhei pros meus companheir
 
 Buni soltou uma gargalhada. Me levantei e abri os braços. Hardman tava com as mãos no rosto. Olhei de um pro outro. Finalmente tinha uma plateia à altura.
 
-— Sete momentos — disse O’reilly. — Sete momentos naquela merda.
+— Sete órbitas — disse O’reilly. — Sete órbitas naquela merda.
 
-— Dez, irmão. Passei dez momentos lá dentro. Nem acredito que acabou.
+— Dez, irmão. Passei dez órbitas lá dentro. Nem acredito que acabou.
 
 — E a nave vai continuar assim até quando? — perguntou Buni.
 
@@ -488,7 +476,7 @@ Fiz um gesto com as mãos. Buni me olhou sem entender.
 
 Ele balançou a cabeça.
 
-— Quantos momentos tu tem, cara?
+— Quantas órbitas tu tem, cara?
 
 — Trinta e oito.
 
@@ -512,7 +500,7 @@ Buni ficou olhando pras mãos.
 
 As lágrimas começaram a cair pelo rosto dele. Kord sentou mais perto e passou o braço pelos seus ombros.
 
-— Escuta aqui, irmão. Você não é covarde. Lembra daquela conversa que a gente teve nas máquinas? Aquele lugar era uma merda. Tudo cinza. Você era um dos poucos caras que ainda lembrava a gente de que existia coisa boa lá fora. Quatro momentos naquele inferno e você saiu de lá ainda sendo o Buni. Isso vale pra caralho.
+— Escuta aqui, irmão. Você não é covarde. Lembra daquela conversa que a gente teve nas máquinas? Aquele lugar era uma merda. Tudo cinza. Você era um dos poucos caras que ainda lembrava a gente de que existia coisa boa lá fora. Quatro órbitas naquele inferno e você saiu de lá ainda sendo o Buni. Isso vale pra caralho.
 
 Buni limpou o rosto. Estendi um pano pra ele.
 
@@ -730,7 +718,7 @@ Procurei no sistema até aparecer o modelo tridimensional sobre o painel.
 
 — O dia aqui não acaba. Nem a noite.
 
-— Sete momentos no espaço, irmãos. Finalmente vou pisar em terra de novo — disse O’reilly.
+— Sete órbitas no espaço, irmãos. Finalmente vou pisar em terra de novo — disse O’reilly.
 
 — Quero sentir o sol nas costas, botar o pé na grama, entrar num rio. Nem lembro mais a última vez que fiz isso — disse Kord.
 
@@ -768,7 +756,7 @@ Os gases de resfriamento foram parando de fazer barulho. Hardman se espreguiçou
 
 Buni respirou fundo e deu os primeiros passos pra fora. Ajoelhou, passou as mãos pela terra e acabou deitando no chão.
 
-O’reilly começou a saltar e Kord fechou os olhos, respirando pelo nariz. Vivian ficou um instante na saída, segurando a própria esfera, antes de descer e se aproximar dos outros. Hardman saiu devagar, com o vento bagunçando o cabelo. Vi o Buni estender a mão e arrancar um punhado de grama. Ele ficou olhando pras raízes, cheirou a terra e começou a sorrir. Não tinha nada de especial naquele pedaço de chão, mas, pelo jeito, fazia quatro momentos que ele não tinha a oportunidade de fazer uma coisa tão simples.
+O’reilly começou a saltar e Kord fechou os olhos, respirando pelo nariz. Vivian ficou um instante na saída, segurando a própria esfera, antes de descer e se aproximar dos outros. Hardman saiu devagar, com o vento bagunçando o cabelo. Vi o Buni estender a mão e arrancar um punhado de grama. Ele ficou olhando pras raízes, cheirou a terra e começou a sorrir. Não tinha nada de especial naquele pedaço de chão, mas, pelo jeito, fazia quatro órbitas que ele não tinha a oportunidade de fazer uma coisa tão simples.
 
 — Já tinha esquecido como era sentir o vento no rosto — disse ele.
 

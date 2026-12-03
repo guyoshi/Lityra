@@ -320,71 +320,35 @@ Perguntei à Sifra se tinha visto a Amanda. A mulher disse que a garota havia id
 
 Na volta seguinte, Hardman conseguiu ir comigo até o núcleo de comando. Zekko e Samara nos acompanharam. Tive de andar devagar, pois a Sifra havia mandado que não fizesse força. O engenheiro havia comparado os registros antigos do Astrolábio com a estrutura que ainda existia no interior da Lebargan. Encontramos a entrada que a chave permitia liberar.
 
-A porra da peça encaixou. Quando a entrada se abriu e o painel reconheceu a autorização, retirei a chave. O Hardman colocou o bracelete da Nastácia no suporte de leitura que a Samara havia identificado junto ao painel. Virou o aparelho de modo que eu pudesse alcançar a pequena abertura.
-
-Introduzi a chave no bracelete. Encaixou até a base. Uma projeção apareceu sobre o aparelho, e o painel do núcleo exibiu as permissões de comando.
+A porra da peça encaixou. Quando a entrada se abriu e o painel reconheceu a autorização, retirei a chave. Uma projeção apareceu sobre o painel do núcleo, com as permissões de comando.
 
 Fiquei olhando pro metal. Tinha passado tantas voltas tentando descobrir o que o Sr. Peron queria que fizesse com aquilo que precisei do Hardman me chamar pra prestar atenção no painel.
 
 — Aqui, Jasmey.
 
-Mostrei a outra chave ao engenheiro. O registro do núcleo reconhecia a mesma identificação nas duas peças. Entre as opções projetadas pelo bracelete, reconheci a palavra que o Sr. Peron me mandara.
+Mostrei a outra chave ao engenheiro. O registro do núcleo reconhecia a mesma identificação nas duas peças.
 
-Estendi a mão pro aparelho.
+Hardman examinou as permissões. A Samara olhava por cima do ombro dele.
 
-— Aguarde, Jasmey — pediu Hardman. A Samara chamou os responsáveis pela manutenção e conferiu com eles as funções que permaneceriam disponíveis caso suspendêssemos a autoridade anterior.
-
-Olhei pro pulso do Dale mais próximo.
-
-— E os braceletes, Hardman? Dá pra tirar essa merda de todo mundo?
-
-— Há uma função de liberação associada ao comando. Mas precisamos confirmar que ela desativa os mecanismos de punição antes de abrir as travas. Não quero que ninguém tente retirá-los até verificarmos isso.
-
-Olhei pros dois Dales que aguardavam junto à entrada. Dock tinha vindo com eles trazer a relação dos pequenos que continuavam a bordo.
-
-— E aquela merda do retiro?
-
-Hardman procurou a função correspondente no registro. A Samara mostrou-lhe as permissões que os Dales utilizavam pra encaminhar as convocações.
-
-— Isso pode ser suspenso — disse ele. — Os responsáveis pelos atendimentos médicos continuarão tendo acesso às próprias instalações.
-
-Pedi que conferisse com o pessoal da enfermaria antes de fazer qualquer coisa.
-
-O sujeito passou uma porrada de tempo discutindo com os técnicos. Pediu à Sifra que examinasse um dos aparelhos desativados e confirmasse a sequência de liberação. A Samara avisou os postos de que ninguém devia tentar arrancar o próprio bracelete. Zekko conferiu as respostas dos diferentes modelos registrados no sistema.
-
-— Podemos interromper as funções de punição, suspender o retiro e liberar as travas dos aparelhos que receberem a instrução — disse Hardman. — Os que não responderem precisarão ser examinados separadamente. A rede de emergência continuará funcionando.
-
-Dock olhou pro bracelete da Nastácia no suporte.
+Dock olhou pro painel.
 
 — Vai colocar a sua autorização no lugar da dela?
 
 — Não quero essa porra de autorização pra machucar ninguém, Hardman. Tem como tirar isso do comando de vez?
 
-— Podemos revogar essas permissões, Jasmey.
+— Podemos revogar essas permissões, Jasmey. E suspender o retiro. Os atendimentos médicos continuam com acesso às próprias instalações.
 
-— Então tira.
+— Então tira. Mas confere com a enfermaria antes.
 
-O engenheiro mostrou-me a confirmação. Girei a chave no bracelete e selecionei a palavra na projeção.
+O engenheiro passou uma porrada de tempo discutindo com os técnicos. Pediu à Sifra que confirmasse o que a enfermaria precisava manter. Zekko conferiu as respostas dos sistemas. Quando terminaram, a arma principal continuava desligada e o retiro estava suspenso.
 
-DESACORRENTAR.
-
-O bracelete da Nastácia perdeu a identificação de comando. Hardman acompanhou as respostas dos postos e esperou a confirmação de que os mecanismos de punição haviam sido desativados. A Samara pediu aos Dales que mantivessem os braços livres.
-
-Ouvi um estalo.
-
-O bracelete do Dock se abriu. A peça caiu junto à bota dele. Um dos homens que aguardavam perto da porta ergueu o pulso e viu o seu se abrir também. Ouvi o metal bater no piso outra vez.
-
-O rapaz passou os dedos pela marca clara no braço. Abaixou-se, pegou o aparelho e ficou olhando pra ele. Do corredor vieram vozes. A Samara abriu uma comunicação com a Ala 66. Um dos funcionários disse que os pequenos estavam recolhendo os braceletes do chão. Em outro posto, alguém começou a chorar enquanto tentava informar que as travas tinham sido liberadas.
-
-Lembrei do Eric sentado na cabine da Princesa, morrendo de medo de mexer a porra do braço enquanto o Hardman trabalhava. Lembrei do meu próprio pulso e do Sr. Peron me entregando aquele saco.
-
-O Dock deixou o bracelete sobre a bancada.
+O Dock ficou olhando pro corredor.
 
 — E agora, Badrock?
 
 — Agora você pode ir pra onde quiser, cara.
 
-O rapaz olhou pro corredor. A Samara pediu que o pessoal encaminhasse os aparelhos que ainda não haviam aberto à enfermaria, sem tentar forçá-los.
+O rapaz olhou pro corredor.
 
 Samara olhou pro painel.
 
@@ -396,11 +360,11 @@ Samara olhou pro painel.
 
 — A gente acerta com eles, querida. Agora precisamos tirar o pessoal que quer sair daqui.
 
-O Dock olhou pra marca no pulso e pegou o painel que tinha trazido com a relação das crianças.
+O Dock pegou o painel que tinha trazido com a relação das crianças.
 
 — Vou lá ajudar o Briggs.
 
-O rapaz saiu. Fiquei olhando pro bracelete da Nastácia. O Hardman pediu que retirasse a chave do aparelho e a guardasse junto com a outra.
+O rapaz saiu. Fiquei olhando pro painel. O Hardman pediu que retirasse a chave e a guardasse junto com a outra.
 
 — Precisaremos organizar as autorizações de operação, Jasmey. Não podemos deixar qualquer pessoa controlar as instalações.
 
@@ -420,7 +384,7 @@ Olhei pro engenheiro. Lembrava da pergunta que me fizera na Prosépina.
 
 — Pois eu te ajudo a procurar, cara.
 
-Ele assentiu e guardou a identificação. Ainda precisava conferir com os técnicos os aparelhos que não haviam respondido à liberação e os registros dos Dales que estavam longe da nave. Pedi que o pessoal da enfermaria continuasse disponível pra ajudar quem precisasse.
+Ele assentiu e guardou a identificação. Ainda precisava conferir com os técnicos os registros dos Dales que estavam longe da nave. Pedi que o pessoal da enfermaria continuasse disponível pra ajudar quem precisasse.
 
 O Zekko olhou pro sujeito e começou a fazer perguntas sobre a manutenção. Deixei os dois conversando enquanto a Samara me mostrava as mensagens que haviam chegado dos postos.
 

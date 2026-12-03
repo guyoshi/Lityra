@@ -18,7 +18,7 @@ Buni olhou pros indicadores.
 
 Eric consultou a Carta.
 
-— A plena velocidade? Uns três milhões de momentos. A energia acaba em trinta voltas, se tivermos sorte.
+— A plena velocidade? Uns três milhões de órbitas. A energia acaba em trinta voltas, se tivermos sorte.
 
 O’reilly apoiou as mãos no encosto da cadeira.
 
@@ -308,11 +308,11 @@ Me agarrei a um dos apoios pra mudar de direção. Quando iluminei o casco atrá
 
 — Tô indo pra comporta!
 
-Senti uma pressão na perna direita. Um tentáculo viscoso tinha se enrolado acima da bota, puxando meu corpo pra longe do casco. A pressão aumentou até começar a doer dentro do traje.
+Senti uma pressão na perna direita. Um tentáculo viscoso tinha se enrolado acima da bota, puxando meu corpo pra longe do casco. A pressão aumentou até o traje se amassar contra a carne e algo na canela ranger.
 
 — PORRA!
 
-Saquei a adaga da cintura. O primeiro golpe mal marcou o tentáculo. Apoiei o braço de metal contra a perna e cortei de novo. O pedaço se separou do corpo da criatura e ficou girando no vazio. Acionei os propulsores antes que o restante voltasse pra cima de mim.
+Saquei a adaga da cintura. O primeiro golpe mal marcou o tentáculo. Apoiei o braço de metal contra a perna e cortei de novo. O pedaço se separou do corpo da criatura e ficou girando no vazio, soltando um líquido escuro que fervia e congelava ao mesmo tempo. Acionei os propulsores antes que o restante voltasse pra cima de mim.
 
 Alcancei a câmara externa, entrei e puxei a alavanca de fechamento. Não se moveu.
 
@@ -422,11 +422,11 @@ Me virei quando ouvi O’reilly gritar. Um tentáculo tinha enrolado no tornozel
 
 Corri e agarrei o braço do O’reilly. A criatura continuou puxando nós dois.
 
-Eric disparou. Outro tentáculo o atingiu no peito e o arremessou contra a parede. Ele caiu no chão, tossindo.
+Eric disparou. Outro tentáculo o atingiu no peito e o arremessou contra a parede. Ele caiu no chão, tossindo sangue.
 
 A massa negra saiu de trás das máquinas. Vi uma abertura cheia de dentes e senti um cheiro de carne estragada. O ruído que saiu dela me fez entender por que os golpes no casco soavam daquele jeito.
 
-O’reilly foi erguido, de cabeça pra baixo. Tentei segurá-lo pelo pulso, mas outro tentáculo se enrolou no meu braço e me puxou na direção da criatura.
+O’reilly foi erguido, de cabeça pra baixo. O tornozelo dele estalou como um galho. Tentei segurá-lo pelo pulso, mas outro tentáculo se enrolou no meu braço e me puxou na direção da criatura.
 
 — SEGURA AÍ, O’REILLY!
 

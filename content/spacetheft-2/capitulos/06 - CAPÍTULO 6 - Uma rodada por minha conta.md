@@ -226,7 +226,7 @@ Buni apareceu na passagem, ajudando um dos clientes a atravessar. O’reilly fic
 
 O caçador que Genrir tinha derrubado conseguiu se levantar. Agarrou o idiota pela jaqueta e o empurrou contra uma divisória de vidro.
 
-O caçador acertou um soco na boca do Genrir, que cuspiu alguma coisa no chão e devolveu o golpe com uma cabeçada. A divisória se partiu.
+O caçador acertou um soco na boca do Genrir, que cuspiu sangue e um dente no chão e devolveu o golpe com uma cabeçada. A divisória se partiu, e os cacos desceram como chuva sobre os dois.
 
 — AAAAAAAAH!
 
@@ -424,11 +424,11 @@ O careca veio até mim.
 
 — Não disse que vamos agora.
 
-— Não interessa quando, Badrock. Eu passei dez momentos naquela merda. Não vou voltar lá nem se o Cosmos tiver acabando.
+— Não interessa quando, Badrock. Eu passei dez órbitas naquela merda. Não vou voltar lá nem se o Cosmos tiver acabando.
 
 O’reilly também se aproximou.
 
-— Jasmey, a gente passou muitos momentos preso lá.
+— Jasmey, o Kord passou meio ciclar preso lá, e eu quase isso. Ninguém sai inteiro.
 
 — Vocês conhecem aquela nave melhor que ninguém.
 

@@ -40,7 +40,7 @@ Nastácia aguardou até que voltasse.
 
 — Ainda pretende me desafiar?
 
-Ergui a espada. A empunhadura era um pouquinho menor que a que costumava utilizar quando era Dale, e a ponta raspou o piso antes que conseguisse segurá-la direito.
+Ergui a espada. A empunhadura era um pouquinho menor que a que costumava utilizar quando era Dale, a lâmina um palmo mais curta, e a ponta raspou o piso antes que conseguisse segurá-la direito.
 
 — Dessa vez não vai ter o Major pra mandar atrás de mim, capitã.
 
@@ -70,15 +70,7 @@ No golpe seguinte tentou me atingir perto do ombro. Afastei a lâmina e consegui
 
 — Puta merda.
 
-Nastácia se afastou. O Dale que examinava o painel recebeu uma comunicação.
-
-— Capitã, o pessoal das máquinas não está respondendo à ordem de preparação.
-
-— Chame Samara.
-
-O homem tentou abrir o canal.
-
-Corri na direção do posto. A mulher me alcançou antes que conseguisse chegar lá. Segurou a parte de trás da minha jaqueta e puxou-me com tanta força que caí de costas.
+Nastácia se afastou. Corri na direção do posto. A mulher me alcançou antes que conseguisse chegar lá. Segurou a parte de trás da minha jaqueta e puxou-me com tanta força que caí de costas.
 
 A espada dela desceu. Coloquei a minha na frente do peito e consegui impedir que a ponta chegasse até mim. Nastácia fez força sobre a arma. Tive de apoiar a mão de metal contra a lâmina pra afastá-la.
 
@@ -90,15 +82,7 @@ A espada dela desceu. Coloquei a minha na frente do peito e consegui impedir que
 
 Empurrei a espada. A capitã soltou uma das mãos e tentou me agarrar pelo pescoço. Consegui levantar a perna entre nós e jogá-la pro lado. Rolei até a base da coluna e fiquei de joelhos, procurando recuperar o ar.
 
-O Dale junto ao painel não recebeu resposta.
-
-— A Samara não confirma a autorização, capitã.
-
-Nastácia olhou pra ele.
-
-— Então encontre alguém que possa fazê-lo.
-
-O sujeito abriu outro canal. A mulher veio na minha direção.
+A mulher veio na minha direção.
 
 Apoiei a mão no metal e me levantei.
 
@@ -174,15 +158,7 @@ A capitã chamou outro homem. Ele olhou pra passagem por onde vinham mais Dales 
 
 Nastácia virou a espada na minha direção.
 
-Samara chamou os homens pelo comunicador. Ouvi a resposta de um sujeito que dizia que havia gente tentando interromper o funcionamento do armamento. A mulher pediu que aguardassem a chegada dos técnicos.
-
-— Zekko? — chamou Kord pelo aparelho.
-
-A voz do sujeito chegou fraca.
-
-— Tô com o pessoal daqui. O engenheiro mandou uns registros. Os caras tão procurando o controle de serviço.
-
-Kord disse alguma coisa que não consegui ouvir. Nastácia veio pra cima de mim outra vez.
+Nastácia veio pra cima de mim outra vez.
 
 Fiquei entre ela e a escada.
 
@@ -210,7 +186,7 @@ Ouvi a voz do Hardman.
 
 — JASMEY!
 
-Virei a cabeça por um instante. O engenheiro vinha pelo acesso da torre, com a bolsa sobre os joelhos. Amanda empurrava a cadeira, e um dos Dales que haviam acompanhado Dock ajudava Seel a se mover.
+Não virei a cabeça. Reconheci o ruído da cadeira no piso, os passos da Amanda empurrando-a e o arrastar do Seel, apoiado num Dale.
 
 Nastácia acertou minha espada e me fez recuar.
 
@@ -224,11 +200,15 @@ Apertei a espada.
 
 — Tô olhando.
 
-A mulher tentou me atingir no peito. Consegui afastar a arma e virei o corpo. Ela segurou meu antebraço de metal, puxou-o e tentou acertar a região em que a prótese se prendia ao ombro. Deixei que me puxasse. Quando a lâmina veio, consegui baixar o braço e empurrá-la pro lado com o corpo da espada.
+A mulher tentou me atingir no peito. Afastei a lâmina e deixei o lado esquerdo exatamente onde ela sempre o encontrou. Era a mesma abertura de quando eu tinha os dois braços. Só que agora o que havia ali era metal.
 
-Nastácia perdeu o apoio junto à proteção. Ainda conseguiu me acertar no rosto com a mão livre.
+Ela viu. Segurou meu antebraço de metal, puxou-o e levou a espada pra região em que a prótese se prendia ao ombro, no ponto que já tinha descoberto que doía. Deixei que me puxasse. A dor veio inteira e eu aceitei ela, porque a espada do Dale era um palmo mais curta que a minha antiga e a capitã media a distância pela espada que conhecia.
 
-Dei um passo pra trás. Ela tentou recuperar a posição, e dessa vez avancei antes que conseguisse colocar a espada diante do corpo.
+O Eric dizia que bastava outra pessoa na sala pra capitã errar um passo.
+
+Nastácia olhou por cima do meu ombro. Amanda tinha acabado de passar pelo acesso da torre. Foi meio segundo. A mulher nunca olhava pra lado nenhum, e olhou.
+
+Baixei o braço de metal com tudo que tinha. A lâmina dela passou rente ao ombro e rasgou o ar. Nastácia perdeu o apoio junto à proteção, e eu entrei perto demais pra ela, antes que conseguisse colocar a espada diante do corpo.
 
 A ponta da minha lâmina atingiu a capitã abaixo do peito.
 
@@ -576,13 +556,21 @@ Tirei as duas chaves. A manga do uniforme havia recuado um pouco. Vi o bracelete
 
 Aproximei uma das chaves. O recorte na peça correspondia ao da abertura.
 
+Amanda levantou o pulso da capitã até a altura dos meus dedos. Não perguntei se ela tinha certeza. Ela também não disse nada.
+
 — Engenheiro, olha essa porra aqui.
 
 Hardman aproximou-se com a cadeira. Mostrei-lhe o encaixe sem introduzir a chave.
 
-— Samara, consegue tirar o bracelete dela?
+— Samara, consegue destravar isso sem derrubar ninguém?
 
-A mulher veio até nós e examinou o aparelho. Pediu ao Hardman que conservasse o registro de autoridade enquanto ela liberava a trava pelo posto. Quando a peça se abriu, recolhi-a e entreguei o bracelete ao engenheiro. Ele guardou-o na bolsa.
+A mulher veio até nós e examinou o aparelho. Pediu ao Hardman que conservasse o registro de autoridade enquanto ela liberava a trava pelo posto. O engenheiro leu a projeção que subiu do bracelete.
+
+— Há uma função de liberação ligada ao comando, Jasmey. A leitura diz que ela desativa os mecanismos de punição antes de abrir as travas. Vale pra todos os Dales da nave.
+
+— E se der merda?
+
+— Não posso garantir que não dê. Mas a punição é desativada primeiro.
 
 Coloquei as chaves lado a lado na palma da mão de metal. Tinham a mesma forma, as mesmas marcas e até a porra da ferrugem no mesmo lugar.
 
@@ -592,17 +580,27 @@ Mostrei as duas peças ao engenheiro.
 
 Ele examinou as chaves. Passou o dedo pelas letras que já havia lido a bordo da Prosépina e levantou os olhos.
 
-— Lembro, Jasmey. Podemos verificar o que a chave libera nesse bracelete quando chegarmos ao núcleo de comando.
+— Lembro, Jasmey.
 
-Olhei pro posto do conselho.
+Introduzi uma das chaves no bracelete. Encaixou até a base. Uma projeção abriu sobre o pulso da Nastácia, e entre as opções reconheci a palavra que o Sr. Peron me mandara.
 
-— Vamos lá, então.
+Tinha passado tantas voltas tentando descobrir o que o velho queria que eu fizesse com aquele pedaço de metal. Nunca imaginei que fosse ser ali, ajoelhado ao lado do corpo dela, com a mão da Amanda segurando o pulso.
 
-— Gostaria que alguém examinasse suas lesões antes. A Samara pode manter o acesso ao núcleo sob vigilância até que cheguemos lá.
+Girei a chave e selecionei a palavra.
 
-— Depois, engenheiro.
+DESACORRENTAR.
 
-Ele olhou pra faixa na minha mão e fez uma cara que conhecia desde a Prosépina. Samara chamou os responsáveis pelo posto e pediu que bloqueassem as autorizações de punição até que pudéssemos examiná-las no núcleo.
+O bracelete da Nastácia perdeu a identificação de comando. Ouvi um estalo. Depois outro. Depois muitos.
+
+Os braceletes dos Dales foram se abrindo e caíram no piso, no convés e, pelos comunicadores, em toda a nave. O som correu pela passagem como chuva em telhado de lata. A Samara olhou pro próprio pulso, onde a peça tinha aberto, e passou o polegar pela marca clara na pele. Dock ficou imóvel até que o dele batesse na bota.
+
+Vi uma mão, depois outra, passando os dedos pelo lugar onde nunca tinha havido nada além do metal. No comunicador do posto, alguém começou a chorar enquanto tentava informar que as travas estavam soltas. A Samara abriu uma comunicação com a Ala 66. Um dos funcionários disse que os pequenos estavam recolhendo os braceletes do chão.
+
+Lembrei do Eric sentado na cabine da Princesa, morrendo de medo de mexer a porra do braço enquanto o Hardman trabalhava. Lembrei do meu próprio pulso e do Sr. Peron me entregando aquele saco.
+
+Amanda olhou pro próprio pulso. O dela também tinha caído no chão, e ela nem percebeu quando.
+
+Retirei a chave do bracelete e juntei-a à outra. Depois tirei o aparelho do pulso da Nastácia, fui até a proteção da extremidade do convés e joguei-o pra fora. Ficou girando contra a superfície escura da Lebargan até o escuro engolir.
 
 A voz do O’reilly chegou de longe.
 

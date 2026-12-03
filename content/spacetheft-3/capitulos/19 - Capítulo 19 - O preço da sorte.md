@@ -474,7 +474,7 @@ O’reilly largou o recipiente que segurava.
 
 Genrir tentou se sentar de novo e escorregou. Agarrei-o pelo braço antes que caísse, e Buni veio me ajudar. Deitamos o sujeito no chão. Vivian chegou com a bolsa médica, empurrou a proteção aberta do traje e começou a cortar o tecido que cobria a lateral do corpo dele.
 
-Havia uma abertura pequena junto à costela, escondida sob a proteção lateral do traje. Quando Vivian afastou a roupa, vi o sangue acumulado por dentro do revestimento, junto de um fragmento escuro de metal que atravessara a proteção.
+Havia uma abertura pequena junto à costela, escondida sob a proteção lateral do traje. Quando Vivian afastou a roupa, vi o sangue acumulado por dentro do revestimento, junto de um fragmento escuro de metal, do tamanho de um dedo, que atravessara a proteção. A carne em volta tinha ficado roxa.
 
 — Hardman! — gritou Kord.
 
@@ -486,7 +486,7 @@ O sujeito respirava depressa. Vivian fez sinal pro Hardman, que tirou o aparelho
 
 — Está perdendo sangue internamente. A pressão está caindo. Precisamos estabilizá-lo.
 
-Buni se afastou pra dar espaço ao engenheiro. Silver havia se levantado e Kord pediu que permanecesse junto ao assento. Voltei a olhar pro Genrir. O caolho tentou puxar o ar e abriu a boca sem conseguir dizer nada.
+Buni se afastou pra dar espaço ao engenheiro. Silver havia se levantado e Kord pediu que permanecesse junto ao assento. Voltei a olhar pro Genrir. O caolho tentou puxar o ar e abriu a boca, e o que saiu foi sangue, espumado, escorrendo pelo queixo.
 
 — Ele não tá conseguindo respirar, Vivian!
 
