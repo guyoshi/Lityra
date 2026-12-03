@@ -396,7 +396,7 @@ O’reilly colocou um copo diante de mim.
 
 Bebi. Puta que pariu. Tinha um gosto tão bom que durante um tempo fiquei só olhando pro copo.
 
-Kord puxou uma cadeira pra junto da mesa. Um dos trabalhadores tinha um instrumento parecido com o dele e começou a tocar uma canção que reconheci de Geores. O careca acompanhou a primeira parte. Genrir começou a cantar antes de todo mundo e errou a entrada.
+Kord puxou uma cadeira pra junto da mesa. Um dos trabalhadores tinha um instrumento parecido com o dele e começou a tocar aquela música de Geores que falava de saquear pelo espaço. O careca acompanhou a primeira parte. Genrir começou a cantar antes de todo mundo e errou a entrada.
 
 — ESPERA, GENRIR! — berrou Kord.
 
