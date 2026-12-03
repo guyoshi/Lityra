@@ -546,7 +546,7 @@ Dotty apontou pro carrinho que eu acabara de ajudar a limpar.
 
 Buni entregou a comida ao O’reilly e ficou do lado de fora olhando o Obscuro. Deixei os dois ali com a mulher.
 
-Quando retornava ao comando, ouvi uma cantoria vindo de uma sala próxima aos alojamentos. Kord tava sentado sobre um banco, batendo a sola da bota contra o piso. Genrir tinha uma garrafa e tentava acompanhar o sujeito, embora não conhecesse a letra. Vivian tava sentada ao lado do careca, com os pés apoiados sobre outro banco.
+Quando retornava ao comando, passei por uns trabalhadores que descarregavam recipientes vazios de um carrinho. Um deles cantava o verso do saque e da sucata, e os demais respondiam com o refrão a cada vez que erguiam um recipiente. Mais adiante, ouvi outra cantoria vindo de uma sala próxima aos alojamentos. Kord tava sentado sobre um banco, batendo a sola da bota contra o piso. Genrir tinha uma garrafa e tentava acompanhar o sujeito, embora não conhecesse a letra. Vivian tava sentada ao lado do careca, com os pés apoiados sobre outro banco.
 
 — Que porra de música é essa?
 
