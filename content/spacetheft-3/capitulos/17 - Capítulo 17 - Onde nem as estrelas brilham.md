@@ -294,7 +294,7 @@ Encolhi as pernas quando um dos filamentos tornou a passar perto da depressão.
 
 — Deixa que eu vou lá abrir pra ele — murmurou Genrir.
 
-O barbudo apertou o braço do caolho antes que o sujeito se levantasse pra ajeitar a posição.
+O barbudo apertou de leve o braço do caolho.
 
 — Fica quieto, irmão.
 
