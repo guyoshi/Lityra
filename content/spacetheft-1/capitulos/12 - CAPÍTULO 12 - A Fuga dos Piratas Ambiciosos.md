@@ -218,6 +218,18 @@ Fomos até a nave indicada por O’reilly, desviando dos tiros. A porta tava abe
 
 — QUE PORRA VOCÊ TÁ FAZENDO AQUI?
 
+— Tô tentando embarcar, querido. Abaixa a cabeça.
+
+Abaixei-me. Alekta disparou por cima do meu ombro, e o sujeito que vinha pela lateral da rampa se escondeu atrás de uma caixa. A mulher tentou passar por mim.
+
+— Dá licença, Badrock.
+
+— Espera aí!
+
+— Quer conversar aqui fora? Posso pedir que os caras esperem.
+
+Outro disparo atingiu a proteção junto aos nossos pés. Puxei-a de volta pra trás da parede.
+
 — Foi por isso que eu disse que não tinha mais espaço — gritou O’reilly, lá de dentro.
 
 — O Hardman não contou? Fui eu que arranjei essa nave. Ele deve ter imaginado que você não ia querer vir se soubesse.
