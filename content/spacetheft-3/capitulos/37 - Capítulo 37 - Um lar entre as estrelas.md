@@ -568,7 +568,7 @@ O O’reilly entregou as cartas à Vivian. A ruiva começou a distribuí-las, e 
 
 Ele afastou as cartas. Começamos a rir.
 
-Jogamos até que o careca perdesse a vontade de continuar. A Vivian recolheu as cartas e fez sinal de que precisava guardar alguma coisa. Kord abriu a própria bolsa e encontrou uma ferramenta pequena entre os objetos que trazia.
+Jogamos até que o careca perdesse a vontade de continuar. A Vivian recolheu as cartas e entregou-as ao Kord. O careca abriu a própria bolsa pra guardar o baralho e encontrou uma ferramenta pequena entre os objetos que trazia.
 
 Hardman estendeu a mão.
 
