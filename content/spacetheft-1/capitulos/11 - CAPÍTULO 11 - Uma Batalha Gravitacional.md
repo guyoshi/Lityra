@@ -412,7 +412,25 @@ As balas dificilmente atravessariam as várias camadas do casco. Queriam tomar a
 
 Vi alguns trabalhadores mudarem de lado e serem atacados pelos próprios invasores. Numa abordagem, a maioria luta pelo lado que acredita que vai vencer. O problema é que os dois capitães sabem disso.
 
-Alekta enfrentava um sujeito armado com duas espadas. O sujeito mal conseguia acompanhar os golpes dela. Mais adiante, Tzough tinha a lente vermelha acesa e brandia o cutelo.
+Alekta enfrentava um sujeito armado com duas espadas. O sujeito mal conseguia acompanhar os golpes dela. Fui na direção dos dois quando outro invasor apareceu entre nós. A lâmina do desgraçado bateu na minha, e tive de recuar até ficar de costas pra Alekta.
+
+— Ô, Alekta! Tem um aqui querendo me matar!
+
+— E eu tô tentando convencer esse aqui a me dar uma das espadas, querido!
+
+O homem que lutava comigo avançou. Abaixei-me, e a lâmina dele passou tão perto da Alekta que a mulher teve de virar o rosto.
+
+— BADROCK!
+
+— NÃO FUI EU!
+
+Ela bateu com o cabo da espada na mão do outro sujeito. Uma das armas caiu. Chutei-a pra longe antes que o desgraçado conseguisse recuperar e voltei a enfrentar o meu.
+
+— Pronto, querida! Agora só tem uma!
+
+— Que maravilha! Então cuida do seu!
+
+Alekta voltou a golpear o homem. Mais adiante, Tzough tinha a lente vermelha acesa e brandia o cutelo.
 
 — LUTEM, MEUS PIRATAS! NÃO ECONOMIZEM FORÇAS! AMANHÃ TALVEZ NÃO TENHAMOS MAIS CABEÇAS PRA CORTAR!
 
