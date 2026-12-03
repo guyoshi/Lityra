@@ -346,9 +346,11 @@ O androide se abaixou junto à elevação. Genrir puxou-o pelo ombro antes que o
 
 — Então vamos fazer isso logo, grandalhão!
 
-Genrir deu um impulso forte demais e passou direto pela pedra onde pretendia se apoiar. Seel agarrou-lhe o braço e conteve o movimento.
+Genrir deu um impulso forte demais e passou direto pela pedra onde pretendia se apoiar. Seel agarrou-lhe o braço e conteve o movimento. O caolho girou e bateu com uma das botas na coxa do androide.
 
-— Sugiro reduzir a força do próximo impulso.
+— Desculpa, cara!
+
+— Não houve dano. Sugiro reduzir a força do próximo impulso.
 
 — Obrigado, professor! Agora me leva pra baixo!
 
