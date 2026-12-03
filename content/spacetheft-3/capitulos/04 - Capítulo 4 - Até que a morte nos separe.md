@@ -292,7 +292,7 @@ Ruby acabou concordando em nos levar até o compartimento de carga, desde que aj
 
 — Posso gravar depois. Primeiro vamos buscar a porra das coisas.
 
-Seguimos o capitão por uma passagem que descia em direção à popa. Malvox ficou na sala com os outros. Genrir veio atrás carregando o baralho que havia conseguido ganhar num jogo que eu nem sequer vira começar. Abriu o leque de cartas pra me mostrar o verso. Havia três luas desenhadas no verso, e uma das cartas tava com a ponta dobrada.
+Seguimos o capitão por uma passagem que descia em direção à popa. Malvox ficou na sala com os outros. Genrir veio atrás carregando o baralho que havia conseguido ganhar num jogo que eu nem sequer vira começar. Espalhou as cartas na mão. Havia três luas desenhadas no verso, e uma das cartas tava com a ponta dobrada.
 
 — Já dá pra saber qual é essa, caolho.
 
