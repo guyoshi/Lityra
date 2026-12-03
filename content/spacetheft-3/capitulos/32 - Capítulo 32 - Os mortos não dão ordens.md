@@ -184,9 +184,9 @@ Chegamos à abertura do elevador de carga. Hardman tinha conseguido chamar a pla
 
 — Quanto tempo, Hardman?
 
-— Assim que a plataforma alcançar este nível, Jasmey.
+— O indicador não informa a velocidade da plataforma, Jasmey.
 
-— AH, PENSEI QUE IA DESCER PRA BUSCAR ELA, PORRA!
+— POIS SE ESSA MERDA DEMORAR MUITO, A GENTE VAI TER QUE DESCER PRA BUSCAR ELA!
 
 Galáxia puxou-me pra longe da abertura. Um disparo atingiu o batente onde eu estivera apoiado.
 
@@ -204,7 +204,7 @@ Buni pegou uma das caixas vazias que tavam junto à parede e empurrou-a pra pass
 
 — Dá uma dessas aqui, Buni! — pedi.
 
-O grandalhão levantou a caixa seguinte. Quando vi que pretendia arremessá-la na minha direção, ergui a mão boa.
+O grandalhão levantou a caixa seguinte. Quando vi que pretendia arremessá-la na minha direção, dei um passo pra trás.
 
 — NO CHÃO, PORRA! NÃO NO MEU COLO!
 
