@@ -406,6 +406,20 @@ Genrir começou a rir.
 
 O animal soltou a manga e avançou na direção dele. Genrir parou de rir. Correu.
 
+Grall tentou agarrá-lo pela jaqueta quando passou ao seu lado.
+
+— Agora vem cá pedir licença, caolho!
+
+Genrir se desvencilhou e os dois foram parar atrás de uma pilha de recipientes. Amanda disparou contra a entrada e virou a cabeça na direção deles.
+
+— SE VOCÊS TERMINARAM DE BRINCAR, PRECISO DE AJUDA AQUI!
+
+Grall mostrou a manga rasgada.
+
+— Tô indo, querida! O caolho arranjou um amigo!
+
+— VAI TOMAR NO CU, GRALL!
+
 Em poucos ectons, tinha gente dos dois lados da porta atirando e um bicho correndo entre as caixas. Iven tentava alcançar uma das jaulas. Amanda pediu que O’reilly o ajudasse a sair da linha de tiro. A criatura parou diante de Buni. O grandalhão ergueu as mãos.
 
 — Calma, bichinho. Eu não vou te fazer nada.
@@ -475,6 +489,18 @@ Olhei pra cápsula. Ainda faltava um bom pedaço até a passagem de carga.
 — VEM EMPURRAR, BADROCK!
 
 A estrutura oscilou e Hardman agarrou um dos suportes, berrando que não acelerássemos. Fui ajudar o careca. Era difícil empurrar direito com o engenheiro tentando frear a cápsula do outro lado.
+
+— Hardman, a gente tá tentando levar essa porra pra lá!
+
+— Eu também, Jasmey! Se a inclinarem mais, vamos deixar metade dela aqui!
+
+O Kord soltou uma das mãos pra apontar na direção do engenheiro.
+
+— Troca de lugar comigo, Badrock. Quero ver discutir com ele desse lado.
+
+— NÃO SOLTE O SUPORTE, KORD!
+
+O careca tornou a segurá-lo.
 
 Do outro lado, Buni tinha conseguido levar o animal até a jaula vazia. Vivian fechou a proteção assim que ele entrou. Iven correu até ela e verificou a trava.
 
