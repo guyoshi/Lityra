@@ -288,6 +288,16 @@ Hardman aproximou a boca do comunicador.
 
 Encolhi as pernas quando um dos filamentos tornou a passar perto da depressão.
 
+— Hardman, chegou a ver os dentes dessa porra?
+
+— Não consegui observar a boca por inteiro.
+
+— Deixa que eu vou lá abrir pra ele — murmurou Genrir.
+
+O barbudo apertou o braço do caolho antes que o sujeito se levantasse pra ajeitar a posição.
+
+— Fica quieto, irmão.
+
 — Vamos sair daqui antes de descobrir, porra.
 
 O’reilly apontou a abertura que havíamos contornado pouco antes. A criatura se encontrava entre nós e a Costurada. Do outro lado, Seel havia identificado uma parede pelo pouco que ainda conseguia ler entre um pulso e outro.
@@ -322,7 +332,11 @@ O bicho baixou a cabeça pra procurar a gente entre as rochas. Os filamentos se 
 
 Atirei na mesma região quando a criatura abaixou ainda mais a cabeça. O’reilly ajudou Seel a tirar Hardman da fenda, e Vivian conduziu Buni e Kord até a parede. A boca do desgraçado se abriu acima de nós. Genrir me puxou pelo cabo. A parte inferior do maxilar raspou nas rochas, tão perto que o impacto me jogou de joelhos.
 
-Disparei outra vez contra as bolsas. Genrir acertou um dos filamentos quando ele passou junto à fenda. O bicho ergueu a cabeça, soltando um ruído tão grave que senti a vibração dentro do peito. Uma das patas se afastou. Depois outra. Vi o contorno da cabeça recuar num último relâmpago, até desaparecer atrás das elevações.
+— E AÍ, BADROCK? DEU PRA VER OS DENTES?
+
+— DEU, PORRA! UM DELES É MAIOR QUE VOCÊ!
+
+Genrir me ajudou a firmar os pés. Disparei outra vez contra as bolsas. Genrir acertou um dos filamentos quando ele passou junto à fenda. O bicho ergueu a cabeça, soltando um ruído tão grave que senti a vibração dentro do peito. Uma das patas se afastou. Depois outra. Vi o contorno da cabeça recuar num último relâmpago, até desaparecer atrás das elevações.
 
 Porra. Tava querendo distância da gente.
 
