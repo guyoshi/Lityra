@@ -138,7 +138,11 @@ Kord apertou o encosto da minha cadeira.
 
 — Aquilo que me pertence. Meus homens ainda não terminaram de recolher o saque. Aparentemente, você achou por bem auxiliá-los.
 
-— A gente tirou um sujeito daquela nave. Não pegamos nada que fosse teu.
+— Desde quando gente faz parte do saque, Tzough?
+
+— Desde que eu pague meus homens para capturá-la, meu caro.
+
+— A gente tirou um sujeito daquela nave. Não pegamos nada que fosse seu.
 
 — Então não haverá inconveniente em permitir uma inspeção.
 
