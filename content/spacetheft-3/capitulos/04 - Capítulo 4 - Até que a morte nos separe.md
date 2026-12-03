@@ -292,7 +292,13 @@ Ruby acabou concordando em nos levar até o compartimento de carga, desde que aj
 
 — Posso gravar depois. Primeiro vamos buscar a porra das coisas.
 
-Seguimos o capitão por uma passagem que descia em direção à popa. Malvox ficou na sala com os outros. Genrir veio atrás carregando o baralho que havia conseguido ganhar num jogo que eu nem sequer vira começar.
+Seguimos o capitão por uma passagem que descia em direção à popa. Malvox ficou na sala com os outros. Genrir veio atrás carregando o baralho que havia conseguido ganhar num jogo que eu nem sequer vira começar. Abriu o leque de cartas pra me mostrar o verso. Tinham um desenho de três luas, e uma delas tava com a ponta dobrada.
+
+— Já dá pra saber qual é essa, caolho.
+
+— Só quem tá segurando ela, Badrock.
+
+O sujeito alisou a ponta contra a manga.
 
 Quando chegamos à escotilha, Seel pediu que todos aguardassem. Verificou a diferença de pressão e abriu a tampa de um dos controles locais. O mecanismo de vedação ainda funcionava, mas o compartimento do outro lado não conservava atmosfera.
 
@@ -327,6 +333,16 @@ O capitão chutou o suporte.
 — O filho da puta tomou a nave antes de nós. E ainda deixou essa merda toda pra eu consertar.
 
 — Porra, cara. Tô passando pela mesma coisa.
+
+Ruby indicou meu tricórnio.
+
+— E o dono dessa porcaria?
+
+— Morreu.
+
+— Tem quem diga que um chapéu desses traz o azar do antigo dono.
+
+— Que fique com o azar. Eu fico com o chapéu.
 
 Ruby abriu um sorriso. Tinha um canino de ouro que destoava bastante dos outros dentes.
 
