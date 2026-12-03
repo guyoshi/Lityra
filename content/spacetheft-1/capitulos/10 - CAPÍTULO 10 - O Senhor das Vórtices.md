@@ -398,7 +398,15 @@ Ele jogou alguma coisa pra mim. Peguei no ar. Uma barra de ouro.
 
 Virei o ouro entre os dedos. Ele caminhou até uma cadeira enfeitada com ossos e crânios, junto ao guarda-roupa.
 
-— E ainda há idiotas que trocam tudo isso por uma garrafa de rum. Para mim, o tesouro tem outro valor. Veja de onde veio! Agora imagine ter um Dale em minha tripulação, um pirata que muitos acreditam não existir. Poderia achar que você inventou essa história. Mas seu coração me disse o contrário.
+— E ainda há idiotas que trocam tudo isso por uma garrafa de rum. Para mim, o tesouro tem outro valor. Veja de onde veio!
+
+Tzough apontou para um pedaço de tecido escuro preso à parede. Havia um símbolo bordado no centro, quase todo encoberto por uma mancha.
+
+— A bandeira de um capitão que se recusou a baixá-la quando lhe ofereci a oportunidade. Mandei arrancá-la com o suporte e tudo. Um mercador me ofereceu uma bela soma por ela. Não a vendo.
+
+O velho voltou a me examinar.
+
+— Agora imagine ter um Dale em minha tripulação, um pirata que muitos acreditam não existir. Poderia achar que você inventou essa história. Mas seu coração me disse o contrário.
 
 Olhei pra barra de ouro. Depois pro velho.
 
