@@ -200,7 +200,7 @@ Nastácia apoiou as duas mãos sobre a mesa.
 
 Amanda sentiu vontade de perguntar o que ele queria dizer com aquilo. A capitã abriu outro documento.
 
-— Encontro referências a lugares que não constam nos meus registros de viagem. Reconheço pessoas que nunca vi nas fotografias que conservamos na Lebargan. Algumas dessas lembranças são anteriores aos arquivos que me foram entregues.
+— Lembro-me de lugares que não constam nos meus registros de viagem. Há pessoas cujas vozes reconheço sem jamais ter ouvido uma gravação delas. Encontrei uma que morreu antes de eu nascer. Quero saber de quem eram essas lembranças antes de serem colocadas em mim.
 
 — Há muitos motivos para que isso aconteça. Não necessariamente relacionados aos nossos serviços.
 
