@@ -44,7 +44,7 @@ Ergui a espada. A empunhadura era um pouquinho menor que a que costumava utiliza
 
 — Dessa vez não vai ter o Major pra mandar atrás de mim, capitã.
 
-A mulher desembainhou a sua.
+A mulher desembainhou a sua. Não era espada de Dale. Era um facão de lâmina larga e fio único, de ponta cortada em diagonal, quase um palmo mais longo que o meu, com o aço prateado marcado por décadas de uso. A empunhadura vinha enrolada em tiras de pano branco, escurecidas onde a mão dela se apoiava.
 
 Tinha passado uma porrada de tempo imaginando como seria lutar contra a Nastácia. O Vek costumava dizer que a gente teria sorte se conseguisse tocar a capitã com a ponta da espada durante um exercício. O Eric discordava. Dizia que conseguiria derrubá-la se tivesse outra pessoa pra acompanhá-lo.
 
@@ -180,7 +180,7 @@ Nastácia conseguiu afastar a lâmina, mas a ponta atingiu a parte de cima do br
 
 — Aprendi, capitã. Só não foi tudo com você.
 
-Ela avançou. A espada bateu na minha duas vezes antes que conseguisse me afastar da proteção. Tentei devolver o golpe, e a mulher desviou com tanta facilidade que quase me fez cair pra frente.
+Ela avançou. A espada bateu na minha duas vezes antes que conseguisse me afastar da proteção. Tentei devolver o golpe, e a mulher desviou com tanta facilidade que quase me fez cair pra frente. No giro, a tira branca que prendia o cabelo dela se rompeu. Os cachos pretos e brancos caíram sobre o lado queimado do rosto, e ela os afastou com a mão livre sem tirar o olho de mim.
 
 Ouvi a voz do Hardman.
 
@@ -200,21 +200,19 @@ Apertei a espada.
 
 — Tô olhando.
 
-A mulher tentou me atingir no peito. Afastei a lâmina e deixei o lado esquerdo exatamente onde ela sempre o encontrou. Era a mesma abertura de quando eu tinha os dois braços. Só que agora o que havia ali era metal.
+A mulher tentou me atingir no peito. Afastei a lâmina e, sem pensar, joguei o peso na perna de trás e levei o braço direito pra golpear, do jeito que fazia quando tinha dois braços. O lado esquerdo ficou aberto. Era o mesmo vacilo que me custou o braço, o que a capitã tinha avisado uma porrada de vezes, e meu corpo o repetiu como se nada tivesse mudado.
 
-Ela viu. Segurou meu antebraço de metal, puxou-o e levou a espada pra região em que a prótese se prendia ao ombro, no ponto que já tinha descoberto que doía. Deixei que me puxasse. A dor veio inteira e eu aceitei ela, porque a espada do Dale era um palmo mais curta que a minha antiga e a capitã media a distância pela espada que conhecia.
+Ela viu. Segurou meu antebraço de metal, puxou-o e levou a espada pra região em que a prótese se prendia ao ombro, no ponto que já tinha descoberto que doía. A dor veio inteira. Foi ela que me acordou.
 
-O Eric dizia que bastava outra pessoa na sala pra capitã errar um passo.
-
-Nastácia olhou por cima do meu ombro. Amanda tinha acabado de passar pelo acesso da torre. Foi meio segundo. A mulher nunca olhava pra lado nenhum, e olhou.
-
-Baixei o braço de metal com tudo que tinha. A lâmina dela passou rente ao ombro e rasgou o ar. Nastácia perdeu o apoio junto à proteção, e eu entrei perto demais pra ela, antes que conseguisse colocar a espada diante do corpo.
+Bati o braço de metal contra a lâmina dela e girei pra dentro, fechando o lado esquerdo. Nastácia ainda empurrava pra onde eu devia estar. A espada do Dale era um palmo mais curta que a minha antiga, e a capitã media a distância pela espada que conhecia. Entrei perto demais pra ela, antes que conseguisse colocar a arma diante do corpo.
 
 A ponta da minha lâmina atingiu a capitã abaixo do peito.
 
 A mulher segurou meu braço.
 
 Fiquei olhando pros olhos dela. Tinha imaginado aquele momento uma porrada de vezes desde que saíra de Lylac. Nunca pensei que fosse ficar tão perto do rosto da Nastácia sem que ela tivesse a arma apontada pra mim.
+
+Então ela desviou o olho e olhou por cima do meu ombro. Amanda tinha acabado de passar pelo acesso da torre. O Eric dizia que bastava outra pessoa na sala pra capitã errar um passo. Foi meio segundo, e tarde demais. A mulher nunca olhava pra lado nenhum, e olhou.
 
 A capitã tentou afastar a espada. A mão dela escorregou pelo meu antebraço, e o corpo começou a ceder. Puxei a lâmina e a mulher caiu de joelhos.
 
@@ -326,33 +324,37 @@ A luz cresceu. Tinha visto aquela porra lá em Abissar, quando a menina encostou
 
 O sujeito ficou olhando.
 
-Havia uma menina do outro lado de uma mesa. Tinha os cabelos presos atrás da cabeça e um cordão entre os dedos. A imagem oscilava de um jeito que dificultava enxergar o rosto dela. Sobre a mesa, pequenas naves coloridas se moviam em torno de uns pontos de luz.
+Vi pequenas embarcações coloridas se movendo sobre uma mesa. Havia uma mão estendida do outro lado da projeção.
 
-Ouvi uma voz.
+Ouvi uma voz de mulher.
 
 — Tire-o.
 
-A menina passou o cordão pela cabeça e entregou-o a alguém do outro lado da mesa. Vi uma mão desfazer o nó da pequena armação de cobre. Três pedras de vidro caíram sobre a mesa. Uma rolou até a borda e desapareceu.
+Dois bracinhos passaram um cordão por cima da cabeça. A mão do outro lado tomou o pingente, e três pedras de vidro caíram sobre a mesa. Uma rolou até a borda e desapareceu.
 
-A imagem desapareceu.
+A imagem mudou. Uma mão pequena apanhou uma das pedras junto à base de um pedestal. Quando a aproximou da luz, a rachadura ficou branca.
 
 Nastácia abriu os olhos. Tinha a mão fechada junto ao peito.
 
-— Eu me lembro.
+— Lembro-me de ter escondido aquela pedra.
 
-Silver olhou pra mulher.
+Silver manteve os dedos sobre o rosto dela. A mesa apareceu novamente, mas dessa vez consegui enxergar a menina do outro lado. Tinha os cabelos presos atrás da cabeça e olhava pro cordão entre os dedos de uma mão adulta.
 
-— Sua mãe te fez sofrer muito. Sinto muito por isso.
+— Eu posso guardar no quarto. Não vou trazer mais pra cá.
 
-Nastácia apertou os lábios. A menina manteve os dedos sobre o rosto dela.
+Ouvi a mesma voz de mulher.
 
-Uma pedra rachada apareceu entre os dedos de uma mão pequena. A rachadura ficava branca quando aproximavam a pedra da luz. A imagem mudou tão depressa que mal consegui acompanhar.
+— Tire-o.
 
-Vi a mesma mesa de outro lugar. Havia uma mão adulta sobre ela, segurando o cordão com a armação de cobre desfeita. Do outro lado, a menina baixava a cabeça. Dessa vez consegui enxergar parte do rosto da criança.
+A mão adulta puxou o cordão. As três pedras caíram sobre a mesa.
 
-Nastácia virou a cabeça.
+Nastácia abriu os olhos outra vez.
 
-— Não.
+— Fui eu que disse isso?
+
+Silver ficou olhando pra ela. A capitã virou a cabeça.
+
+— Não. Minha mãe estava do outro lado.
 
 A luz se espalhou sobre o rosto dela.
 
@@ -398,7 +400,7 @@ Uma mão se ergueu diante dele. A pele parecia jovem. Os dedos tocaram o rosto q
 
 Era a Nastácia outra vez.
 
-— A transferência da consciência foi concluída, senhora Belin. Consegue me ouvir?
+— Senhora Belin? Consegue me ouvir?
 
 O reflexo abriu a boca.
 
@@ -412,19 +414,21 @@ Amanda procurou o rosto da capitã.
 
 Nastácia tentou olhar pra Silver.
 
-— Eu estava lá.
+— Lembro-me daquele vidro.
 
-A menina assentiu devagar.
+A capitã apertou a mão contra a testa.
 
-— Eu vi a menina.
+— Eu batia nele. Queria que minha mãe abrisse.
 
-A capitã apertou a mão contra a testa. Tentou se levantar, mas Amanda precisou sustentá-la.
+Silver ainda tava perto dela. Nastácia tentou se levantar, mas Amanda precisou sustentá-la.
 
-— Eu vi minha filha.
+— Mas eu também a vi batendo.
 
-O Hardman levantou a cabeça.
+A mulher levou os dedos ao rosto, passou-os pela face queimada e ficou olhando pras próprias mãos.
 
-Nastácia ficou olhando pras próprias mãos. Virou uma delas, depois a outra, examinando os dedos. Começou a chorar.
+— Minha filha.
+
+O Hardman levantou a cabeça. Nastácia começou a chorar.
 
 — Eu...
 
@@ -434,7 +438,7 @@ A mulher olhou pro rosto de Amanda.
 
 Tinha ouvido o nome daquela desgraçada durante boa parte da minha vida. A mulher que tinha comandado a Lebargan antes da Nastácia. A capitã que, segundo o Sr. Peron, não permitia que ninguém fizesse uma escolha.
 
-A mulher que eu conhecia como Nastácia tinha passado uma porrada de tempo acreditando que havia matado a própria mãe. Tinha acontecido o contrário.
+Na Ala 66, tinham me ensinado que Nastácia havia matado a própria mãe. Lembrei da moça batendo no vidro, chamando por ela.
 
 Amanda segurou-lhe o rosto.
 
