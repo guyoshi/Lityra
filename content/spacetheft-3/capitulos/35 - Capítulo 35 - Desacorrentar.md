@@ -206,267 +206,85 @@ Ela viu. Segurou meu antebraço de metal, puxou-o e levou a espada pra região e
 
 Bati o braço de metal contra a lâmina dela e girei pra dentro, fechando o lado esquerdo. Nastácia ainda empurrava pra onde eu devia estar. A espada do Dale era um palmo mais curta que a minha antiga, e a capitã media a distância pela espada que conhecia. Entrei perto demais pra ela, antes que conseguisse colocar a arma diante do corpo.
 
-A ponta da minha lâmina atingiu a capitã abaixo do peito.
-
-A mulher segurou meu braço.
-
-Fiquei olhando pros olhos dela. Tinha imaginado aquele momento uma porrada de vezes desde que saíra de Lylac. Nunca pensei que fosse ficar tão perto do rosto da Nastácia sem que ela tivesse a arma apontada pra mim.
-
-Então ela desviou o olho e olhou por cima do meu ombro. Amanda tinha acabado de passar pelo acesso da torre. O Eric dizia que bastava outra pessoa na sala pra capitã errar um passo. Foi meio segundo, e tarde demais. A mulher nunca olhava pra lado nenhum, e olhou.
-
-A capitã tentou afastar a espada. A mão dela escorregou pelo meu antebraço, e o corpo começou a ceder. Puxei a lâmina e a mulher caiu de joelhos.
+A ponta da minha lâmina atingiu a capitã abaixo do peito. A mulher segurou meu braço e olhou por cima do meu ombro. Amanda tinha acabado de passar pelo acesso da torre. Puxei a espada quando senti o peso da Nastácia ceder. Ela caiu de joelhos.
 
 — Capitã! — gritou um dos Dales.
 
-Nastácia tentou erguer a própria espada. A ponta bateu no piso. Ela apoiou a mão livre no chão e ficou olhando pro sangue que escorria por baixo da roupa.
+Amanda deixou a cadeira do Hardman junto à passagem e correu até ela. Ajoelhou-se e pressionou o ferimento com as duas mãos. Tinha a manga suja do sangue do Vek.
 
-Amanda deixou a cadeira do Hardman junto à passagem e correu até ela.
+— Eu vi o registro, Nastácia. Vi os meus pais.
 
-— Nastácia!
-
-A mulher ergueu a cabeça.
-
-Amanda ajoelhou-se diante dela. Tinha a espada presa ao cinturão e a manga suja do sangue do Vek. Tentou colocar a mão sobre o ferimento.
-
-— Amanda — disse a capitã.
-
-A garota afastou os cabelos do rosto. Começou a chorar quando viu o sangue entre os dedos.
-
-Nastácia tentou se endireitar. Amanda colocou a outra mão junto ao ombro dela.
-
-— Por que mentiu pra mim?
-
-A mulher olhou pra garota.
-
-— Você era muito pequena.
-
-— Eu vi o registro. Eu vi os meus pais.
-
-A capitã baixou a cabeça.
+A capitã tentou erguer a cabeça.
 
 — Já estavam mortos quando encontrei você.
 
-— Quem matou eles?
+— E aquele quarto? Foi você que mexeu na minha cabeça?
 
-Nastácia tentou respirar. A mão dela permanecia junto à espada caída.
+A mulher assentiu.
 
-— Não os conheci. Soube o que havia acontecido quando a trouxeram até mim.
-
-Amanda apertou-lhe a roupa.
-
-— E por que eu não lembro deles?
-
-A capitã ergueu os olhos.
+— Por quê?
 
 — Queria que tivesse um lugar onde viver.
 
-— Eu lembro daquele quarto. Da nave azul. Você me mostrou tudo aquilo. E depois... — Amanda passou os dedos pela lateral da cabeça. — Foi você que fez aquilo comigo?
+— Eu tinha o Eric, porra!
 
-Nastácia baixou os olhos.
+Nastácia abriu a boca, mas precisou apoiar a mão no chão pra não cair. Hardman chamou a Vivian, e Amanda abriu espaço pra ruiva examinar o ferimento. A proteção que ela retirou da bolsa começou a ficar vermelha antes que terminasse de colocá-la.
 
-— Foi.
-
-— Eu tinha o Eric! Você matou o Eric!
-
-A garota começou a soluçar.
-
-— Eu vi você fazer aquilo. Por que passei esse tempo todo querendo matar o Jasmey? Como é que eu voltei pra cá, porra?
-
-Nastácia abriu a boca, mas não respondeu.
-
-Fiquei com a espada na mão, olhando pras duas.
-
-Hardman chamou a Vivian. A ruiva se aproximou devagar, ainda apoiada pelo Kord. Amanda olhou pra ela e voltou a apertar o ferimento da capitã.
-
-— Vivian, me ajuda aqui. Por favor.
-
-Vivian se ajoelhou e examinou a região. Tinha as mãos trêmulas. A Nastácia tentou afastar o braço dela, mas Amanda o segurou.
+A capitã viu Silver junto ao Kord. Estendeu a mão na direção da menina.
 
 — Por favor.
-
-A ruiva abriu a bolsa. Colocou uma proteção sobre o ferimento e indicou ao Hardman que precisava de ajuda. O engenheiro chamou um dos Dales pra trazer o material médico do posto.
-
-Silver ficou junto ao Kord. Olhava pra mulher ajoelhada no chão.
-
-Nastácia levantou a cabeça quando percebeu que a menina tava ali.
-
-— Silver.
-
-A garota agarrou a mão do careca.
-
-— Você me conhece?
-
-A capitã fez um movimento com a mão. Amanda tentou ajudá-la a erguer o braço.
-
-— Preciso saber o que fizeram comigo.
-
-Silver olhou pra Vivian. A ruiva tinha acabado de colocar outra proteção sobre o ferimento. Fez sinal pra que a menina aguardasse.
-
-Nastácia manteve os olhos fixos nela.
-
-— Por favor.
-
-Fiquei olhando pra mulher.
 
 Não lembrava de ter ouvido a Nastácia dizer aquela porra de palavra.
 
-Silver soltou a mão do Kord e se aproximou da Vivian. A menina se abaixou um pouco, examinando o rosto da capitã. A ruiva fez sinal pra que não tocasse no ferimento.
+Silver olhou pra Vivian. A ruiva assentiu e indicou o rosto da mulher, longe do ferimento. A menina se abaixou perto dela e estendeu a mão. Nastácia encostou a própria face nos dedos de Silver.
 
-— Posso? — perguntou Silver.
+O brilho foi tão forte que precisei fechar um dos olhos. Entre os dedos da menina vi umas pequenas naves coloridas se movendo sobre uma mesa.
 
-Nastácia assentiu.
+Três pedrinhas de vidro caíram sobre ela. Uma mão pequena apanhou a que havia rolado pro chão. A rachadura ficou branca contra a luz.
 
-A menina colocou a mão junto ao rosto dela. Vi os dedos passarem sobre a parte queimada da pele. Uma luz fraca surgiu perto do pulso de Silver. Amanda olhou pra mão da garota, e a Nastácia fechou os olhos.
-
-A luz cresceu. Tinha visto aquela porra lá em Abissar, quando a menina encostou na minha mão. Dessa vez consegui enxergar umas formas entre os dedos dela, embora Silver nem tivesse tocado em mim.
-
-— Hardman?
-
-O sujeito ficou olhando.
-
-Vi pequenas embarcações coloridas se movendo sobre uma mesa. Havia uma mão estendida do outro lado da projeção.
-
-Ouvi uma voz de mulher.
-
-— Tire-o.
-
-Dois bracinhos passaram um cordão por cima da cabeça. A mão do outro lado tomou o pingente, e três pedras de vidro caíram sobre a mesa. Uma rolou até a borda e desapareceu.
-
-A imagem mudou. Uma mão pequena apanhou uma das pedras junto à base de um pedestal. Quando a aproximou da luz, a rachadura ficou branca.
-
-Nastácia abriu os olhos. Tinha a mão fechada junto ao peito.
-
-— Lembro-me de ter escondido aquela pedra.
-
-Silver manteve os dedos sobre o rosto dela. A mesa apareceu novamente, mas dessa vez consegui enxergar a menina do outro lado. Tinha os cabelos presos atrás da cabeça e olhava pro cordão entre os dedos de uma mão adulta.
+Vi a mesa outra vez. Dessa vez, uma mão adulta puxava o cordão, e a menina tava do outro lado.
 
 — Eu posso guardar no quarto. Não vou trazer mais pra cá.
 
-Ouvi a mesma voz de mulher.
+Nastácia arregalou o olho.
 
-— Tire-o.
-
-A mão adulta puxou o cordão. As três pedras caíram sobre a mesa.
-
-Nastácia abriu os olhos outra vez.
-
-— Fui eu que disse isso?
-
-Silver ficou olhando pra ela. A capitã virou a cabeça.
-
-— Não. Minha mãe estava do outro lado.
-
-A luz se espalhou sobre o rosto dela.
-
-Apareceu uma sala de paredes prateadas. Uma mulher de cabelos escuros tava deitada num equipamento, com uma série de aparelhos presos ao corpo. Reconheci a roupa dos funcionários do Império Prateado. Havia uma moça do outro lado de um vidro, batendo contra a proteção com as mãos.
-
-Ouvi a voz de um dos funcionários, embora não soubesse se o som vinha daquelas imagens ou de dentro da minha cabeça.
-
-— Senhora Belin, é necessário que a jovem permaneça imóvel.
-
-A mulher virou a cabeça na direção do vidro.
-
-A moça continuou batendo.
+A imagem mudou. Havia uma mulher deitada numa instalação do Império Prateado. Do outro lado de um vidro, uma moça batia com as mãos contra a proteção. Conhecia aquele rosto das fotografias antigas da Lebargan. Nastácia.
 
 — Mãe!
 
-A imagem mudou. Vi o rosto da jovem perto do vidro. Conhecia aquele rosto. Tinha visto as imagens antigas da capitã durante as aulas na Lebargan, antes de a mulher sofrer o acidente.
+O funcionário junto ao equipamento falou com a mulher deitada.
 
-Nastácia.
+— Se prosseguirmos, a jovem não poderá voltar à vida que tem agora.
 
-— MÃE, ABRE!
-
-A voz dela ficou mais alta. Dois funcionários vieram pelo outro lado e tentaram afastá-la do vidro. A imagem tremeu. Ouvi a moça chamar pela mãe outra vez.
-
-— O organismo da senhora não suportará outra intervenção — disse uma voz. — Se prosseguirmos, a jovem não poderá voltar à vida que tem agora.
-
-A mulher deitada olhou na direção da filha.
+Ela olhou pra filha.
 
 — Quero continuar vivendo.
 
-O funcionário aproximou-se do aparelho.
+Vi a moça se debatendo sobre outro leito. Depois, um teto branco. Uma mão jovem se ergueu diante de uma superfície prateada e tocou o rosto refletido nela.
 
-— Preciso da sua autorização.
+O mesmo rosto da moça.
 
-— Prossigam.
+— Senhora Belin?
 
-Silver fez um movimento com os dedos. A luz cresceu tanto que tive de proteger os olhos.
-
-A moça apareceu deitada em outro aparelho. Tava tentando levantar a cabeça, e um dos funcionários segurava-lhe os ombros. Ouvi a voz dela ficar fraca. A imagem se desfez antes que pudesse ver o que os sujeitos faziam.
-
-Depois vi um teto.
-
-Uma mão se ergueu diante dele. A pele parecia jovem. Os dedos tocaram o rosto que aparecia refletido numa superfície prateada.
-
-Era a Nastácia outra vez.
-
-— Senhora Belin? Consegue me ouvir?
-
-O reflexo abriu a boca.
+O reflexo abriu a boca, espantado.
 
 — Nastácia?
 
-A mulher tocou a superfície com os dedos. Um dos funcionários tentou aproximar-se. A imagem ficou escura.
-
-A luz junto ao pulso de Silver diminuiu. A menina afastou a mão quando a capitã agarrou o próprio rosto.
-
-Amanda procurou o rosto da capitã.
-
-Nastácia tentou olhar pra Silver.
-
-— Lembro-me daquele vidro.
-
-A capitã apertou a mão contra a testa.
-
-— Eu batia nele. Queria que minha mãe abrisse.
-
-Silver ainda tava perto dela. Nastácia tentou se levantar, mas Amanda precisou sustentá-la.
-
-— Mas eu também a vi batendo.
-
-A mulher levou os dedos ao rosto, passou-os pela face queimada e ficou olhando pras próprias mãos.
-
-— Minha filha.
-
-O Hardman levantou a cabeça. Nastácia começou a chorar.
-
-— Eu...
-
-A mulher olhou pro rosto de Amanda.
+A luz se apagou. Silver afastou a mão. Kord amparou a menina. A capitã olhou pros próprios dedos.
 
 — Eu sou Belin.
 
-Tinha ouvido o nome daquela desgraçada durante boa parte da minha vida. A mulher que tinha comandado a Lebargan antes da Nastácia. A capitã que, segundo o Sr. Peron, não permitia que ninguém fizesse uma escolha.
+Na Ala 66, tinham me ensinado que Nastácia havia matado a própria mãe.
 
-Na Ala 66, tinham me ensinado que Nastácia havia matado a própria mãe. Lembrei da moça batendo no vidro, chamando por ela.
-
-Amanda segurou-lhe o rosto.
-
-— Olha pra mim.
-
-A mulher ergueu a cabeça.
-
-Silver recuou pra perto da Vivian. A ruiva ofereceu-lhe o braço, e Silver encostou a cabeça nele. Vivian examinou-lhe o pulso.
-
-Nastácia estendeu a mão na direção de Amanda. Afastou os cabelos castanho-claros que caíam sobre o rosto da garota e deixou a palma encostada em sua bochecha.
+Amanda segurou-lhe o rosto. A mulher afastou os cabelos que caíam sobre a bochecha da garota.
 
 — Minha menina.
 
-Amanda fechou os olhos. Tinha as mãos apoiadas sobre a roupa da capitã.
-
-A mão de Nastácia começou a escorregar. Amanda segurou-a antes que caísse.
-
-— Não.
-
-A Vivian tocou o braço da mulher. Tentou encontrar alguma coisa dentro da bolsa, mas parou quando voltou a examinar o rosto da capitã. O Hardman chamou a ruiva baixinho.
-
-Amanda ficou olhando pros olhos de Nastácia.
+A mão escorregou. Amanda segurou-a contra o rosto.
 
 — Não, porra.
 
-A mulher não respondeu. Vivian procurou o pulso dela, esperou um pouco e olhou pro Hardman. Balançou a cabeça.
-
-Amanda abaixou a cabeça e encostou o rosto na mão que ainda segurava.
+Vivian procurou o pulso da capitã e olhou pro Hardman. Balançou a cabeça. Amanda baixou a testa sobre a mão que ainda segurava.
 
 Deixei a espada cair junto ao piso.
 
