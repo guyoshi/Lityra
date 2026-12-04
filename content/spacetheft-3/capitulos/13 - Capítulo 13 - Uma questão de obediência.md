@@ -438,9 +438,19 @@ Nastácia procurou outra identificação no próprio painel. Surgiu uma fotograf
 
 Quando a garota se aproximou, a fotografia já havia dado lugar à ficha de origem.
 
-— Não há registro de atualização — disse Nastácia.
+— Não há registro de atualização — disse Amanda.
 
-O documento havia sido incorporado durante a recuperação dos sistemas de Belzetar. O campo destinado à fonte original estava incompleto.
+O documento havia sido incorporado durante a recuperação dos sistemas de Belzetar. O campo destinado à fonte original estava incompleto. Nastácia voltou à fotografia e apontou para um dos homens que apareciam ao fundo.
+
+— Consegue encontrar a ficha dele?
+
+Amanda consultou os arquivos. O homem havia morrido antes da data de nascimento da própria capitã.
+
+— Conhecia ele, capitã?
+
+Nastácia demorou a responder.
+
+— Pensei que conhecesse.
 
 — Posso pedir que o pessoal do arquivo procure a versão antiga.
 
