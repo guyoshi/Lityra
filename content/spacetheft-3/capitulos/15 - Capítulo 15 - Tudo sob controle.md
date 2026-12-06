@@ -458,7 +458,7 @@ O desgraçado levantou-se tão depressa que o Kord começou a rir. O piloto indi
 
 Hardman pediu que o piloto mostrasse a trajetória de saída. O’reilly conseguiu falar com a Fera quando nos aproximamos da região de espera. A resposta do Zekko veio pelo comunicador da cabine. O barbudo informou que tínhamos oito passageiros e pediu que preparassem a doca.
 
-Peguei o tricórnio da bolsa e coloquei-o na cabeça. O engenheiro virou o painel na minha direção. A região marcada no mapa ficava longe daquela merda de sistema.
+Peguei o tricórnio da bolsa e coloquei-o na cabeça. O engenheiro virou o painel na minha direção. A região marcada no mapa ficava longe daquele sistema.
 
 — Vamos precisar de combustível, Jasmey.
 
