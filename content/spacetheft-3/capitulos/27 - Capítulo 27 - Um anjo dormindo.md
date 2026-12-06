@@ -216,7 +216,7 @@ O quarto da Luna ocupava um espaço enorme. Tinha um visor que ia de uma extremi
 
 Luna tinha deixado os cabelos espalhados sobre o travesseiro.
 
-— Bonita essa porra de quarto, hein?
+— Bonito esse quarto, hein?
 
 — Gostou, querido?
 
