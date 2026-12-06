@@ -304,7 +304,7 @@ Achei que fosse fazer o mesmo movimento de antes. O filho da puta atacou pelo ou
 
 Tzough precisou mudar a posição do pé de metal pra recuperar o equilíbrio. O velho tentou erguer novamente o cutelo. Vi os dedos machucados se abrirem um pouco no cabo. Dessa vez, consegui aproveitar o instante em que o velho precisou mudar a direção do braço.
 
-Acertei-o no peito. A espada entrou até encontrar costela e travou ali; o tranco subiu pelo meu braço inteiro.
+Acertei-o no peito. A espada entrou até encontrar costela e travou ali. O tranco subiu pelo meu braço inteiro.
 
 O velho deixou o cutelo cair. Agarrou meu casaco e tentou me puxar pra perto. Tive de apoiar a mão de metal contra a estrutura atrás dele pra não cairmos juntos.
 
