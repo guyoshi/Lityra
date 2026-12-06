@@ -300,7 +300,7 @@ Kord chegou antes de mim. Indicou uma cabine no fim do corredor, perto de um com
 
 — Jasmey Badrock.
 
-O sujeito ficou quieto. Na Lebargan, eu tava acostumado a ouvir uma porrada de gente gritar meu nome. Aparentemente, a notícia ainda não tinha chegado àquele pedaço de nave.
+O sujeito ficou quieto. Na Lebargan, eu tava acostumado a ouvir um monte de gente gritar meu nome. Aparentemente, a notícia ainda não tinha chegado àquele pedaço de nave.
 
 — Diz de onde a gente veio, imbecil — resmungou Genrir.
 
@@ -324,7 +324,7 @@ Ele não terminou.
 
 Cheguei mais perto pra examinar a faixa na perna dele. Hardman pediu que verificássemos a respiração e os sinais vitais antes de mover o homem. O traje que trazia estava danificado junto à cintura, mas havia uma roupa de emergência no armário da cabine. Genrir pegou a roupa.
 
-— Vamos botar essa porra em você. Consegue levantar um pouquinho? — Genrir abriu o traje e fez sinal pra Kord ajudá-lo.
+— Vamos botar esse traje em você. Consegue levantar um pouquinho? — Genrir abriu o traje e fez sinal pra Kord ajudá-lo.
 
 O sujeito tentou se apoiar em mim e soltou um gemido. Kord ajudou a erguê-lo.
 
@@ -476,7 +476,7 @@ Olhei pro sujeito.
 
 — Você veio me buscar. Eu não tenho nada pra pagar.
 
-— Não te cobrei nada, Sargas. Nem sabia que tinha essa porra de aparelho contigo.
+— Não te cobrei nada, Sargas. Nem sabia que tinha esse aparelho contigo.
 
 Ele insistiu.
 

@@ -138,7 +138,7 @@ O feniciniano ficou puto com a oferta do sujeito e começou a falar num idioma q
 
 Hardman parou diante de uma mulher de cabelos amarelos, bem curtos. Usava um avental com bolsos na altura dos joelhos e tinha um dos dedos da mão direita coberto por uma proteção metálica. Estava tentando convencer um cliente de que a peça que ele trazia não era um emissor de campo.
 
-— É a porra do suporte do emissor — disse ela. — O emissor foi arrancado daqui. Tá vendo os buracos?
+— É o suporte do emissor — disse ela. — O emissor foi arrancado daqui. Tá vendo os buracos?
 
 O sujeito virou a peça de lado.
 
@@ -438,7 +438,7 @@ Molt arrastou uma caixa pra perto da gente e sentou nela. Era um sujeito enorme,
 
 Ele coçou o pescoço. Hardman olhou pra mim com uma expressão bastante clara. Fiquei quieto.
 
-No teto do depósito havia um sistema de plataformas que descia as cargas de um nível pro outro. Cada uma trazia quatro cabos presos a uma estrutura central. Um operador poderia erguer uma porrada de caixas sem tocar em nenhuma delas. Eu conhecia sistemas parecidos da Lebargan.
+No teto do depósito havia um sistema de plataformas que descia as cargas de um nível pro outro. Cada uma trazia quatro cabos presos a uma estrutura central. Um operador poderia erguer várias caixas de uma vez sem tocar em nenhuma delas. Eu conhecia sistemas parecidos da Lebargan.
 
 Molt tinha sentado sob a extremidade de uma das plataformas.
 
@@ -654,7 +654,7 @@ Ela pegou o cartão e o partiu no meio.
 
 — E tu sabia que ele trabalhava com isso, Mera?
 
-— Se soubesse que ia ter esse trabalho todo pra resolver a porra do negócio, cobrava mais caro pelo endereço.
+— Se soubesse que ia ter esse trabalho todo pra resolver o negócio, cobrava mais caro pelo endereço.
 
 Genrir riu, mas Mera já tava procurando alguma coisa debaixo do balcão.
 

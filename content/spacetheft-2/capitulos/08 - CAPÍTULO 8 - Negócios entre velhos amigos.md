@@ -98,7 +98,7 @@ Uma das portas do elevador se abriu. Dois homens entraram falando sobre um carre
 
 — Sei lá. Já faz um tempo que tô com ele.
 
-Hardman olhou pra mim, indignado. O Hardman sabia muito bem que eu não tinha feito aquela porra. O homem abriu as três garras.
+Hardman olhou pra mim, indignado. O Hardman sabia muito bem que eu não tinha feito aquilo. O homem abriu as três garras.
 
 — Essa aqui abre garrafa.
 
@@ -152,7 +152,7 @@ Hardman começou a perguntar pelo sistema de alimentação, e deixei os dois dis
 
 O salão principal ocupava o espaço onde antes os passageiros aguardavam o embarque. Tinham aproveitado os assentos antigos, todos voltados pra um palco instalado diante das janelas. Os lotes eram apresentados sobre uma plataforma que girava devagar, iluminada de baixo por luzes brancas.
 
-Havia uma porrada de bandeiras holográficas suspensas sobre alguns dos convidados. Um homem cercado por quatro sujeitos com roupas verdes ocupava uma fileira quase inteira. A bandeira dele tinha a imagem de uma criatura branca com quatro mandíbulas abertas. Mais perto do palco, uma mulher de cabelos longos e pele azulada examinava uma pequena réplica de nave.
+Havia várias bandeiras holográficas suspensas sobre alguns dos convidados. Um homem cercado por quatro sujeitos com roupas verdes ocupava uma fileira quase inteira. A bandeira dele tinha a imagem de uma criatura branca com quatro mandíbulas abertas. Mais perto do palco, uma mulher de cabelos longos e pele azulada examinava uma pequena réplica de nave.
 
 Na parede oposta, alguns painéis exibiam catálogos de mercadorias que não estavam disponíveis fisicamente no recinto. Rotas de transporte, registros de defesa de instalações, nomes de pessoas procuradas. Reconheci o símbolo de recompensa do Mestre num dos anúncios. Não fiquei muito tempo olhando.
 
@@ -280,7 +280,7 @@ Grall olhou pro Hardman e depois pra mim.
 
 — Pera aí, Luna, o baixinho não vale mais que esse aqui?
 
-— Quem te contou essa porra, Grall?
+— Quem te contou isso, Grall?
 
 — Tem um cartaz teu lá embaixo. Quer que eu vá buscar?
 
@@ -498,7 +498,7 @@ Tessel mostrou-nos uma imagem bastante ruim de uma cápsula azul sendo carregada
 
 — Ele foi pra Valon — disse Luna. — Levou um aparelho de inspeção que me interessava mesmo antes de tu aparecer aqui. Astrolábio de Arcturus. Pelo que descobrimos, registra os sistemas das naves, a tecnologia e até as partes mais vulneráveis. O velho guardava as análises que fazia.
 
-— Quer dizer que, se a gente achar essa porra, dá pra descobrir onde tá a Fera e onde atirar?
+— Quer dizer que, se a gente achar o aparelho, dá pra descobrir onde tá a Fera e onde atirar?
 
 — Para localizar sinais, temos o cronógrafo, se estiverem ao alcance. O que me interessa são os registros. Se já analisaram a Fera, podemos consultar o arquivo de longe. Para uma análise nova, precisamos nos aproximar, e ainda existe o problema da blindagem.
 
@@ -556,7 +556,7 @@ Kurt juntou as fichas.
 
 — Temos uma nave em condições de chegar lá. O que não temos é nada que eu aceite pôr dentro daquele oceano.
 
-Hardman olhou pra mim. Eu já tava pensando no que poderíamos fazer com uma porra de aparelho daqueles.
+Hardman olhou pra mim. Eu já tava pensando no que poderíamos fazer com um aparelho daqueles.
 
 — A gente arranja — falei, olhando pra Luna.
 
@@ -652,7 +652,7 @@ Genrir me mostrou o dedo do meio. Grall soltou uma gargalhada. Genrir virou-se n
 
 — Gostei desse cara.
 
-Amanda trouxe mais duas cadeiras pro corredor. Buni abriu espaço sobre a mesa, tirando uma porrada de embalagens e a cesta que Vivian tava usando pra separar tecidos. Kord ajudou a ruiva a levar a cesta até o alojamento e voltou com ela. Quando viu Luna, parou.
+Amanda trouxe mais duas cadeiras pro corredor. Buni abriu espaço sobre a mesa, tirando um monte de embalagens e a cesta que Vivian tava usando pra separar tecidos. Kord ajudou a ruiva a levar a cesta até o alojamento e voltou com ela. Quando viu Luna, parou.
 
 — Você tem coragem.
 
@@ -710,7 +710,7 @@ Luna explicou o que tinha descoberto sobre Valon. Hardman repetiu algumas das in
 
 — Por enquanto, só de buscar o aparelho — respondeu Amanda.
 
-— Então eu posso ajudar a buscar essa porra.
+— Então eu posso ajudar a buscar o aparelho.
 
 O’reilly olhou pra ele.
 

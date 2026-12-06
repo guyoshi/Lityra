@@ -22,7 +22,7 @@ Mal terminei de prender o cinto e ela puxou o veículo pra cima. Os outros carro
 
 Gostei dela um pouco mais naquele instante. Tava tocando uma música com um grave bastante pesado. Por cima das batidas, uma voz repetia as mesmas palavras, cada vez mais distorcida. Uma sequência de luzes corria pelo painel, acompanhando o som.
 
-— Que música é essa? Gostei dessa porra.
+— Que música é essa? Gostei.
 
 — Vazia. — Luna aumentou o volume e bateu os dedos no controle, acompanhando o ritmo.
 
@@ -134,7 +134,7 @@ Entreguei-lhe uma das garrafas.
 
 Na plataforma de estacionamento, vi uma mulher tentando colocar uma caixa enorme no banco traseiro de um carro. O motorista estava do outro lado, pedindo que ela empurrasse com mais força. Enquanto Luna destrancava o veículo, a caixa escapou das mãos da mulher e se abriu.
 
-Uma porrada de bolas de tecido de várias cores se espalhou pelo chão. Me abaixei pra pegar uma que rolou na minha direção e vi um sujeito do outro lado da plataforma, entre dois veículos. Vestia roupa escura e uma das peças da proteção do rosto tinha uma cor diferente das demais. Reconheci o filho da puta.
+Um monte de bolas de tecido de várias cores se espalhou pelo chão. Me abaixei pra pegar uma que rolou na minha direção e vi um sujeito do outro lado da plataforma, entre dois veículos. Vestia roupa escura e uma das peças da proteção do rosto tinha uma cor diferente das demais. Reconheci o filho da puta.
 
 — Luna.
 
@@ -412,11 +412,11 @@ Ela ergueu a cabeça.
 
 — A Sombra? Que desperdício.
 
-— Pois é. A gente arranja o Olho de Domongo, segue aquela porra até onde ninguém conseguia chegar e, no fim, os filhos da puta ficam com o gerbe.
+— Pois é. A gente arranja o Olho de Domongo, segue o Olho até onde ninguém conseguia chegar e, no fim, os filhos da puta ficam com o gerbe.
 
 — Olho de Domongo?
 
-— Um troço que apontou pra onde tinha a maior quantidade de gerbe. — Olhei pro planeta acima das torres. — Nem sei como saímos vivos dali. Não sobrou nada da Aurora. Aquela porra de estrela também não tava lá do mesmo jeito quando fomos embora. O Hardman tem os registros. Nem ele sabe explicar direito.
+— Um troço que apontou pra onde tinha a maior quantidade de gerbe. — Olhei pro planeta acima das torres. — Nem sei como saímos vivos dali. Não sobrou nada da Aurora. Aquela estrela também não tava lá do mesmo jeito quando fomos embora. O Hardman tem os registros. Nem ele sabe explicar direito.
 
 Ela passou o dedo pela borda do meu chapéu.
 

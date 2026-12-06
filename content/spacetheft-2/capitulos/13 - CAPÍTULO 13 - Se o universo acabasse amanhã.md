@@ -16,7 +16,7 @@ Luna tinha escolhido um lugar longe do porto, onde havia umas construções baix
 
 Não tínhamos dinheiro pra passar muito tempo ali, mas as duas embarcações precisavam ser abastecidas, e a cápsula ainda tinha de receber algumas das peças que Tessel havia conseguido em Nacar. Aproveitei a oportunidade pra tirar a camisa.
 
-— Porra, Hardman, se tá olhando pra mim desse jeito é porque descobriu alguma merda.
+— Porra, Hardman, se tá olhando pra mim desse jeito é porque descobriu alguma coisa.
 
 — A proteção está se soltando. Deixe-me ver.
 
@@ -112,7 +112,7 @@ Amanda sorriu um pouquinho.
 
 — Lembra quando ele desmontou o controle de uma das subnaves pra tentar descobrir por que você conseguia fazer aquela curva?
 
-— Porra, e eu achando que alguém tinha deixado aquele negócio desmontado porque ia trocar alguma peça.
+— E eu achando que alguém tinha deixado aquele negócio desmontado porque ia trocar alguma peça.
 
 Genrir começou a rir.
 
@@ -124,7 +124,7 @@ Ela riu e ficou olhando pras embarcações sobre o mar. Genrir também ficou qui
 
 — Mas o desgraçado era bom de nave, né, Badrock?
 
-Era. Lembrava da puta satisfação que sentia toda vez que conseguia fazer alguma coisa que ele ainda não tinha conseguido. Nunca tinha imaginado que ia sentir falta de competir com o sujeito.
+Era. Lembrava da satisfação que sentia toda vez que conseguia fazer alguma coisa que ele ainda não tinha conseguido. Nunca tinha imaginado que ia sentir falta de competir com o sujeito.
 
 Amanda ajeitou o cabelo atrás da orelha.
 
@@ -214,7 +214,7 @@ Sentei junto dela. Ela abriu a garrafa e colocou um pouco da bebida nos copos. T
 
 — Nem começa, querido — disse ela, quando me viu cheirando o copo.
 
-— Se eu acordar numa porra de deserto de novo, pelo menos vou saber o que bebi.
+— Se eu acordar num deserto de novo, pelo menos vou saber o que bebi.
 
 Experimentei. Era boa pra caralho. Luna esperou que tomasse outro gole antes de beber do próprio copo.
 
@@ -242,7 +242,7 @@ Ergui um dos pés e chutei a água. Um monte de pontos azuis voou na direção d
 
 Comecei a rir. Luna chutou água na minha cara. Corri atrás dela. Ela tentou sair do meu alcance, mas consegui agarrá-la pela cintura. Ela virou-se rindo, colocou os braços em torno do meu pescoço e tentou me jogar pra trás.
 
-— Tu tá tentando derrubar um dos melhores pilotos dessa porra de galáxia, Luna.
+— Tu tá tentando derrubar um dos melhores pilotos dessa galáxia, Luna.
 
 — Ainda bem que não tá pilotando nada.
 
@@ -264,7 +264,7 @@ Luna deitou a cabeça sobre meu peito. A música continuava tocando, e as primei
 
 — Quando resolver essa história do Mestre, do Tzough e da Lebargan, o que tu vai fazer, Badrock?
 
-— Porra, Luna, vou ter uma nave enorme. Uma porrada de dinheiro. Dá pra comprar uma casa num lugar desses e arranjar uma mulher bonita.
+— Porra, Luna, vou ter uma nave enorme. Um monte de dinheiro. Dá pra comprar uma casa num lugar desses e arranjar uma mulher bonita.
 
 Ela ergueu a cabeça.
 
@@ -334,7 +334,7 @@ A música terminou e recomeçou. Luna abaixou um pouco o volume.
 
 — Tu ainda vai atrás da Lebargan depois de Valon, né? Mesmo que a gente encontre o que precisa na Fera, não vai ser fácil entrar naquela nave.
 
-— Tem outro jeito de controlar aquela porra sem arrebentar metade da nave. A gente cresceu ouvindo que só o capitão tinha a chave. Descobri que existe outra antes de sair de lá.
+— Tem outro jeito de controlar aquela nave sem arrebentar metade da nave. A gente cresceu ouvindo que só o capitão tinha a chave. Descobri que existe outra antes de sair de lá.
 
 — Outra chave? Sabe onde tá?
 

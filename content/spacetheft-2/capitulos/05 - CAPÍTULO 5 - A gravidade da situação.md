@@ -400,7 +400,7 @@ Hardman examinou a baía.
 
 — As travas da Princesa continuam fechadas. E mesmo que consigamos sair com ela, o Mestre receberá nossa trajetória assim que nos conectarmos à Carta.
 
-Olhei pro casco. Dava pra ver os veículos de serviço alinhados junto ao compartimento de carga. Um deles ainda trabalhava junto ao suporte lateral da Prosépina. Eu tinha imaginado que bastaria chegar ali com o Hardman e ligar a porra da nave. Ele já tava procurando outra saída.
+Olhei pro casco. Dava pra ver os veículos de serviço alinhados junto ao compartimento de carga. Um deles ainda trabalhava junto ao suporte lateral da Prosépina. Eu tinha imaginado que bastaria chegar ali com o Hardman e ligar a nave. Ele já tava procurando outra saída.
 
 Uma porta enorme começou a descer entre os hangares.
 
@@ -414,7 +414,7 @@ Os guardas apareceram na varanda acima de nós.
 
 — Puta merda. Vai!
 
-Tive vontade de correr na outra direção. A Princesa tinha custado uma porrada de trabalho, e o pessoal da Sombra ainda tava com tudo lá dentro. Mas os guardas já tinham chegado à varanda. Corri pra Prosépina atrás de Amanda. Um oficial desceu a escada antes dos outros. Acertei o sujeito com o paralisador. Ele perdeu os movimentos e caiu sentado nos últimos degraus, obrigando os companheiros a desviar. O indicador da arma ficou vermelho. Genrir atirou contra o piso próximo aos oficiais. Os homens recuaram atrás da proteção da varanda e responderam. Um disparo atingiu a caixa que Kord carregava, espalhando parte do conteúdo pela plataforma. Kord deixou a caixa cair e agarrou Vivian. Buni recolheu um dos recipientes. Amanda abriu a escotilha.
+Tive vontade de correr na outra direção. A Princesa tinha custado um trabalhão, e o pessoal da Sombra ainda tava com tudo lá dentro. Mas os guardas já tinham chegado à varanda. Corri pra Prosépina atrás de Amanda. Um oficial desceu a escada antes dos outros. Acertei o sujeito com o paralisador. Ele perdeu os movimentos e caiu sentado nos últimos degraus, obrigando os companheiros a desviar. O indicador da arma ficou vermelho. Genrir atirou contra o piso próximo aos oficiais. Os homens recuaram atrás da proteção da varanda e responderam. Um disparo atingiu a caixa que Kord carregava, espalhando parte do conteúdo pela plataforma. Kord deixou a caixa cair e agarrou Vivian. Buni recolheu um dos recipientes. Amanda abriu a escotilha.
 
 — Entra!
 

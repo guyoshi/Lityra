@@ -2,7 +2,7 @@ Nunca tinha visto uma estação espacial tão feia. Dava pra ver que tinham tent
 
 — Provavelmente. Ainda está funcionando. Devem ter outras prioridades.
 
-Apontei pro enorme anúncio que ocupava metade do casco da estação. Tinha uma porrada de moedas luminosas saindo de dentro de uma garrafa.
+Apontei pro enorme anúncio que ocupava metade do casco da estação. Tinha um monte de moedas luminosas saindo de dentro de uma garrafa.
 
 — Isso! Os caras têm dinheiro pra fazer aquela merda de anúncio do cassino, mas não pra endireitar a torre. Gostei daqui!
 
@@ -96,7 +96,7 @@ Suri olhou pra ele.
 
 — Sou o engenheiro responsável pelo equipamento. Gostaria de verificar se podemos testar o casco nas condições especificadas pelo fabricante.
 
-— Mostra a porra do casco, então. Tem imagem dele aí?
+— Mostra o casco, então. Tem imagem dele aí?
 
 Hardman abriu o painel. Suri aproximou o rosto da imagem que ele mostrava. O’reilly deu uma olhada na oficina enquanto os dois discutiam as dimensões da cápsula. Parou diante de uma unidade de teste desmontada no fundo e voltou quando Suri chamou um dos funcionários.
 
@@ -296,7 +296,7 @@ Luna ganhou outra vez. Pegou meu disco antes que eu fizesse a aposta seguinte.
 
 Apontei. A esfera passou tão longe da minha peça que nem tive o que dizer. Luna me devolveu o disco, toda satisfeita. O pior era que o Genrir tinha visto. Guardei o que restava.
 
-Encontramos O’reilly numa mesa onde seis jogadores discutiam sobre a posição de umas peças. Suri tava sentada de costas pra nós, com a faixa vermelha ainda amarrada na cabeça. Tinha um copo na mão e uma porrada de fichas sobre a mesa. O’reilly aproximou-se.
+Encontramos O’reilly numa mesa onde seis jogadores discutiam sobre a posição de umas peças. Suri tava sentada de costas pra nós, com a faixa vermelha ainda amarrada na cabeça. Tinha um copo na mão e um monte de fichas sobre a mesa. O’reilly aproximou-se.
 
 — Boa... — começou O’reilly, mas desistiu de completar a saudação quando a mulher virou os quatro olhos na direção dele.
 
@@ -362,7 +362,7 @@ Suri bebeu.
 
 — E eu com isso, bocudo? Minha câmara não funciona com boa vontade.
 
-— Vi uma unidade de teste desmontada lá na tua oficina. Deixa o nosso engenheiro dar uma olhada. Tenho um mecânico, um feniciniano que entende de equipamento de exploração e gente pra carregar aquela merda toda.
+— Vi uma unidade de teste desmontada lá na tua oficina. Deixa o nosso engenheiro dar uma olhada. Tenho um mecânico, um feniciniano que entende de equipamento de exploração e gente pra carregar tudo aquilo.
 
 Hardman se aproximou.
 

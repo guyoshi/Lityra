@@ -36,7 +36,7 @@ Genrir se aproximou do terminal.
 
 — Tá vendo, capitão? O baixinho vale mais que você!
 
-— Deixa eu ler essa merda.
+— Deixa eu ler isso.
 
 O anúncio oferecia pagamento pela nossa captura e entrega a representantes autorizados do Mestre Estelar. Abaixo da fotografia de Hardman, havia uma observação solicitando que fosse entregue vivo, em condições de prestar esclarecimentos sobre as naves e a carga.
 
@@ -570,4 +570,4 @@ Hardman examinou a articulação da prótese e fez uma careta.
 
 Peguei o painel de navegação com a mão esquerda. Tinha acabado de apanhar de um sujeito que nem se deu ao trabalho de falar comigo. Não gostava da ideia de passar o resto da vida desviando de gente que queria receber a minha recompensa.
 
-— Primeiro quero descobrir como a gente toma a porra da Fera Sideral.
+— Primeiro quero descobrir como a gente toma a Fera Sideral.

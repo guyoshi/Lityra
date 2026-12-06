@@ -92,7 +92,7 @@ Hardman inclinou-se sobre a miniatura.
 
 Mizar abriu um sorriso.
 
-— O fabricante da miniatura nunca viu a porra da minha nave por dentro. Tô corrigindo do jeito que o velho fez quando remodelou o armamento.
+— O fabricante da miniatura nunca viu a minha nave por dentro. Tô corrigindo do jeito que o velho fez quando remodelou o armamento.
 
 Hardman perguntou se poderia examinar a peça. Mizar a entregou.
 
@@ -166,7 +166,7 @@ Hardman conectou o cartão ao painel. Apareceu a imagem de um velho de cabelo es
 
 Genrir soltou uma risada. O homem da gravação também riu.
 
-— A cápsula tá funcionando. Testamos tudo quando chegamos. Agora vamos procurar um lugar pra descer. Quando voltar, quero ver aquela miniatura pronta. E não põe a porra das armas no lugar errado de novo.
+— A cápsula tá funcionando. Testamos tudo quando chegamos. Agora vamos procurar um lugar pra descer. Quando voltar, quero ver aquela miniatura pronta. E não põe as armas no lugar errado de novo.
 
 A gravação terminou. Mizar pegou o cartão assim que Hardman terminou de copiar o registro.
 
@@ -232,7 +232,7 @@ Ele guardou o painel.
 
 Não achei nada de útil pra dizer ao engenheiro. Kord voltou a andar, e Genrir esperou que o careca se afastasse antes de me dar um tapa nas costas.
 
-— Eu iria contigo. Queria ver a cara do Tzough quando descobrisse que o Badrock voltou pra pegar a porra da nave dele.
+— Eu iria contigo. Queria ver a cara do Tzough quando descobrisse que o Badrock voltou pra pegar a nave dele.
 
 — Sabia que podia contar contigo.
 
@@ -482,7 +482,7 @@ Hex colocou o orçamento sobre a mesa.
 
 Genrir apareceu na entrada.
 
-— Tem uma porrada de coisa velha nesse entreposto. A gente podia pegar umas peças e vender.
+— Tem muita coisa velha nesse entreposto. A gente podia pegar umas peças e vender.
 
 Kord olhou pra ele.
 

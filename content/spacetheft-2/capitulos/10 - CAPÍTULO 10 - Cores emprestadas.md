@@ -466,7 +466,7 @@ Um disparo atingiu a estrutura da cápsula. Hardman levantou a cabeça.
 
 — CUIDADO!
 
-Vi um dos recipientes de instrumentos se partir. Uma porrada de peças pequenas espalhou-se pelo chão.
+Vi um dos recipientes de instrumentos se partir. Várias peças pequenas espalhou-se pelo chão.
 
 Genrir e Grall foram até Amanda. O sujeito de cabelos compridos empurrou uma caixa vazia na direção da passagem, e Genrir usou a cobertura pra se aproximar da entrada.
 
@@ -494,7 +494,7 @@ Olhei pra cápsula. Ainda faltava um bom pedaço até a passagem de carga.
 
 A estrutura oscilou e Hardman agarrou um dos suportes, berrando que não acelerássemos. Fui ajudar o careca. Era difícil empurrar direito com o engenheiro tentando frear a cápsula do outro lado.
 
-— Hardman, a gente tá tentando levar essa porra pra lá!
+— Hardman, a gente tá tentando levar a cápsula pra lá!
 
 — Eu também, Jasmey! Se a inclinarem mais, vamos deixar metade dela aqui!
 

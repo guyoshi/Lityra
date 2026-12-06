@@ -370,7 +370,7 @@ Eu olhei pra leitura da Fera. Estava se afastando. Tzough ainda nos enviou uma �
 
 Não gostei do jeito que ele falou aquilo. A transmissão foi encerrada. Deixei a Princesa continuar pelo corredor de saída e me espreguicei na cadeira.
 
-— Viram aquela merda? Fugimos do Tzough! Com a nossa nave, sem perder a carga... Porra, dava pra ter gravado a cara dele.
+— Viram isso? Fugimos do Tzough! Com a nossa nave, sem perder a carga... Porra, dava pra ter gravado a cara dele.
 
 — Jasmey, por favor, olhe para o painel.
 
@@ -404,7 +404,7 @@ Hardman assentiu.
 
 — É possível.
 
-— E quando encontrarem o gerbe? — Kord apontou pro corredor. — Vocês vão contar pra polícia onde a gente arranjou aquela porra toda?
+— E quando encontrarem o gerbe? — Kord apontou pro corredor. — Vocês vão contar pra polícia onde a gente arranjou tudo aquilo?
 
 Amanda olhou pra ele.
 

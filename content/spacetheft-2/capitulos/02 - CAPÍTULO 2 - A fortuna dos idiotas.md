@@ -6,7 +6,7 @@ O vendedor olhou pro carro que eu tinha apontado.
 
 — Quero. O vermelho é do caolho ali.
 
-Genrir largou o copo junto ao painel do vendedor e foi examinar as entradas de ventilação do vermelho.
+Genrir largou o copo junto ao painel do vendedor, com os anéis de prata batendo no vidro, e foi examinar as entradas de ventilação do vermelho.
 
 — Tem o mesmo motor desse aí, Badrock?
 
@@ -26,9 +26,11 @@ Ele me mostrou os números. Nem deixei o sujeito terminar a explicação.
 
 — Pode cobrar.
 
+Os dois anéis de ouro que eu tinha comprado na rua de cima, um deles com uma pedra vermelha do tamanho de uma unha, pesavam na mão boa enquanto eu confirmava o pagamento. Nunca tinha usado um anel na vida. Agora tava com vontade de comprar mais.
+
 — Jasmey! — chamou Hardman.
 
-O engenheiro vinha atravessando o salão da concessionária, acompanhado de O’reilly e Buni. Usava uma roupa nova, cinza-clara, com bolsos suficientes pra enfiar metade das ferramentas da Princesa. Ao olhar pro vendedor, apertou os lábios.
+O engenheiro vinha atravessando o salão da concessionária, acompanhado de O’reilly e Buni. Usava uma roupa nova, cinza-clara, com bolsos suficientes pra enfiar metade das ferramentas da Princesa. Ao olhar pro vendedor, apertou os lábios. Atrás dele, O’reilly vinha com o cabelo louro-escuro preso num rabo de cavalo e a pulseira de couro no pulso e três anéis de ouro com pedras nos dedos, e Buni com as luvas grossas enfiadas no cinto.
 
 — Outro, Jasmey? Não cabem três carros na Princesa!
 
@@ -78,7 +80,7 @@ Ele olhou pro painel que segurava. Depois olhou pros carros.
 
 Hardman levou as duas mãos à cabeça.
 
-Fecharam a pista ao público. Kord apareceu na varanda de observação com uma garrafa de necroriano e começou a berrar que apostava no carro vermelho. Amanda encostou-se no parapeito ao lado de Vivian. A ruiva fez alguns sinais. Hardman respondeu alguma coisa que não consegui ouvir.
+Fecharam a pista ao público. Kord apareceu na varanda de observação, com anéis de ouro nos dois polegares e uma garrafa de necroriano e começou a berrar que apostava no carro vermelho. Amanda encostou-se no parapeito ao lado de Vivian. A ruiva fez alguns sinais. Hardman respondeu alguma coisa que não consegui ouvir.
 
 — O que ela disse? — perguntei.
 
@@ -246,7 +248,7 @@ Hardman abriu a boca, pensou melhor e foi até o painel da parede.
 
 O andar tinha quartos suficientes pra todo mundo, uma sala com vista pro mar e um terraço menor que ainda não havíamos destruído. A água da piscina principal escorria por canais de vidro junto à fachada. À noite, as luzes das outras torres acendiam uma após a outra, e dava pra ver veículos passando por vias suspensas até bem longe.
 
-Eu tinha dormido em celas, no chão de naves fedidas e em lugares onde precisava conferir se a comida ainda tava viva antes de botar na boca. Agora havia um painel perto da cama que me perguntava qual temperatura eu preferia pra toalha. Testei uma porrada de temperaturas. Quando descobri que podia pedir outra sem devolver a primeira, enchi o encosto da cadeira. Na Lebargan, até pra trocar uma roupa rasgada a gente tinha que explicar o que tinha feito com a anterior.
+Eu tinha dormido em celas, no chão de naves fedidas e em lugares onde precisava conferir se a comida ainda tava viva antes de botar na boca. Agora havia um painel perto da cama que me perguntava qual temperatura eu preferia pra toalha. Testei várias temperaturas. Quando descobri que podia pedir outra sem devolver a primeira, enchi o encosto da cadeira. Na Lebargan, até pra trocar uma roupa rasgada a gente tinha que explicar o que tinha feito com a anterior.
 
 — Jasmey! — chamou Amanda, do corredor.
 
@@ -302,7 +304,7 @@ Genrir apareceu certa vez com três facas, uma jaqueta cheia de placas brilhante
 
 Ficou apertando o botão a tarde inteira. Quando a luz começou a falhar, apareceu na sala com o tapa-olho na mão. Hardman tava ajustando uma das ferramentas que tinha comprado.
 
-— Ô, baixinho. Arruma isso aqui pra mim, que a porra da luz fica apagando.
+— Ô, baixinho. Arruma isso aqui pra mim, que a luz fica apagando.
 
 — Meu nome é Hardman, Genrir. E não sou fabricante de tapa-olhos.
 
@@ -558,7 +560,7 @@ Ficamos ali mais um pouco. Vivian encostou a cabeça no ombro dela.
 
 Lá atrás, ouvi o Genrir berrar. Buni tinha conseguido derrubá-lo dentro da água e agora tentava sair correndo antes que o sujeito levantasse. Amanda olhou pros dois e sorriu.
 
-Quando o sol começou a baixar, Kord já tinha arranjado uma fogueira e convencido metade dos hóspedes a ouvir suas canções. Um sujeito de seis dedos acompanhava o ritmo numa caixa de madeira. O’reilly cantava junto, e Buni tentava decorar a letra. Quando o careca começou aquela de Geores, do tesouro e da sucata, o sujeito da caixa acompanhou o refrão. Disse que tinha aprendido a música num transporte de carga e nunca estivera em Geores. O careca esperou que terminassem o refrão e começou outra.
+Quando o sol começou a baixar, Kord já tinha arranjado uma fogueira e convencido metade dos hóspedes a ouvir suas canções. Um sujeito de seis dedos acompanhava o ritmo numa caixa de madeira. O’reilly cantava junto, e Buni tentava decorar a letra.
 
 "Se o pirata perde o rumo,
 Deixa o vento decidir,
@@ -705,7 +707,7 @@ Hardman olhou pra mim.
 
 — O senhor assinou um contrato — disse o representante. — Preciso de uma data para informar ao Mestre.
 
-Eu ia cumprir aquela merda. Só não tava a fim de marcar a hora ali na frente de todo mundo.
+Eu ia cumprir aquilo. Só não tava a fim de marcar a hora ali na frente de todo mundo.
 
 O’reilly aproximou-se do homem e indicou o painel.
 
