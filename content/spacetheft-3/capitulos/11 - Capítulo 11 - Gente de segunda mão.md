@@ -6,7 +6,7 @@ Stellar empurrou o painel de volta pro O’reilly.
 
 — São os registros da Fera Sideral. Se usarem isso, vai aparecer o nome do capitão na lista de passageiros.
 
-O barbudo olhou pra mim. Tinha acabado de conseguir uma merda de transporte de volta ao terminal onde deixáramos a Costurada, e agora precisava descobrir como mandar nossas coisas pra Fera sem que tivéssemos de ir junto.
+O barbudo olhou pra mim. Tinha acabado de conseguir um transporte de volta ao terminal onde deixáramos a Costurada, e agora precisava descobrir como mandar nossas coisas pra Fera sem que tivéssemos de ir junto.
 
 Madame puxou uma cadeira pra perto da mesa.
 
@@ -28,7 +28,7 @@ Madame apontou pras outras bolsas junto à porta.
 
 — A gente leva o necessário, querido. O resto vai voltar pra Fera.
 
-O caolho ainda não tinha esquecido a porra da exigência do terminal. Tivemos que deixá-las lacradas na Costurada antes de entrar em Neonópolis.
+O caolho ainda não tinha esquecido a exigência do terminal. Tivemos que deixá-las lacradas na Costurada antes de entrar em Neonópolis.
 
 O’reilly pediu que o sujeito aguardasse até termos recuperado a embarcação. Mandou uma mensagem ao Zekko, solicitando a retirada da Costurada, das armas e dos pertences que não levaríamos conosco. Hardman acrescentou a orientação de que permanecessem na área de espera até novo contato.
 
@@ -186,7 +186,7 @@ Genrir abriu o olho.
 
 — Volta a dormir, desgraçado.
 
-A Carvoeira começou a desacelerar algumas horas depois. Stellar pediu que aguardássemos o aviso do trabalhador. O calor dentro do compartimento havia aumentado bastante, e eu já tava com vontade de arrancar aquela porra de cobertura da cabeça.
+A Carvoeira começou a desacelerar algumas horas depois. Stellar pediu que aguardássemos o aviso do trabalhador. O calor dentro do compartimento havia aumentado bastante, e eu já tava com vontade de arrancar aquela cobertura da cabeça.
 
 Quando a porta abriu, o homem fez sinal pra que saíssemos.
 
@@ -202,7 +202,7 @@ Stellar ergueu a mão. Seel pegou uma das caixas vazias que o trabalhador havia 
 
 Saímos do terminal por uma porta de serviço.
 
-O vento trouxe uma porrada de poeira na nossa direção. Protegi os olhos com a mão. A luz das construções mal alcançava a região onde estávamos, mas consegui enxergar umas montanhas enormes no horizonte.
+O vento trouxe um monte de poeira na nossa direção. Protegi os olhos com a mão. A luz das construções mal alcançava a região onde estávamos, mas consegui enxergar umas montanhas enormes no horizonte.
 
 Genrir começou a tossir.
 
@@ -216,7 +216,7 @@ Madame, Buni e Vivian nos aguardavam perto de um abrigo junto à saída dos pass
 
 A Carvoeira acionou os propulsores. A poeira começou a se erguer junto à plataforma, e tivemos de esperar que a embarcação se afastasse antes de atravessar o restante do caminho.
 
-Stellar nos levou até um veículo pequeno que tinha espaço pra transportar uma porrada de coisas na parte de trás. Madame examinou os assentos e ajudou Buni a prender as bolsas junto às crianças. O’reilly perguntou ao motorista se poderia levar todos nós.
+Stellar nos levou até um veículo pequeno que tinha espaço pra transportar um monte de coisas na parte de trás. Madame examinou os assentos e ajudou Buni a prender as bolsas junto às crianças. O’reilly perguntou ao motorista se poderia levar todos nós.
 
 — Se os dois grandes forem atrás.
 
