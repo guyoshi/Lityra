@@ -276,7 +276,7 @@ O engenheiro tirou os óculos. Começou a limpá-los na parte menos suja da cami
 
 Peguei o pano que ainda tava no bolso e estendi pro sujeito. Hardman não pegou.
 
-— Antes de descermos, ele me pediu que voltasse mesmo sem o instrumento. Eu tinha pensado em convidá-lo para viajar na Prosépina depois de Valon. — Apertou os óculos na mão. — Eu confiei naquele desgraçado.
+— Antes de descermos, ele me pediu que voltasse mesmo sem o instrumento. Eu tinha pensado em convidá-lo para viajar na Prosépina depois de Valon. — Apertou os óculos na mão. — Eu confiei naquele filho da puta.
 
 Colocou os óculos de volta.
 
