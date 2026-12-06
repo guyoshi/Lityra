@@ -130,7 +130,7 @@ A primeira coisa que vimos quando chegamos ao sistema de Doldon foi uma instala�
 
 O’reilly solicitou a recuperação das mensagens que havíamos perdido durante as viagens. Hex fez o mesmo da Andrômeda.
 
-Tinha uma porrada de coisa que não interessava a ninguém. Avisos de abastecimento, alterações nas rotas comerciais, uma resposta do pessoal da oficina de Nacar sobre um dos instrumentos que Hardman havia comprado. Então O’reilly parou de mexer no painel.
+Tinha um monte de coisa que não interessava a ninguém. Avisos de abastecimento, alterações nas rotas comerciais, uma resposta do pessoal da oficina de Nacar sobre um dos instrumentos que Hardman havia comprado. Então O’reilly parou de mexer no painel.
 
 — Jasmey... chegou alguma coisa de Geores quando tu ficou na cabine em Nacar?
 
