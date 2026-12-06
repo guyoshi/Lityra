@@ -46,7 +46,7 @@ Ergui a espada. A empunhadura era um pouquinho menor que a que costumava utiliza
 
 A mulher desembainhou a sua. Não era espada de Dale. Era um facão de lâmina larga e fio único, de ponta cortada em diagonal, quase um palmo mais longo que o meu, com o aço prateado marcado por décadas de uso. A empunhadura vinha enrolada em tiras de pano branco, escurecidas onde a mão dela se apoiava.
 
-Tinha passado uma porrada de tempo imaginando como seria lutar contra a Nastácia. O Vek costumava dizer que a gente teria sorte se conseguisse tocar a capitã com a ponta da espada durante um exercício. O Eric discordava. Dizia que conseguiria derrubá-la se tivesse outra pessoa pra acompanhá-lo.
+Tinha passado muito tempo imaginando como seria lutar contra a Nastácia. O Vek costumava dizer que a gente teria sorte se conseguisse tocar a capitã com a ponta da espada durante um exercício. O Eric discordava. Dizia que conseguiria derrubá-la se tivesse outra pessoa pra acompanhá-lo.
 
 Naquela época eu tinha os dois braços, e nem assim teria conseguido defender o primeiro golpe dela.
 
@@ -200,7 +200,7 @@ Apertei a espada.
 
 — Tô olhando.
 
-A mulher tentou me atingir no peito. Afastei a lâmina e, sem pensar, joguei o peso na perna de trás e levei o braço direito pra golpear, do jeito que fazia quando tinha dois braços. O lado esquerdo ficou aberto. Era o mesmo vacilo que me custou o braço, o que a capitã tinha avisado uma porrada de vezes, e meu corpo o repetiu como se nada tivesse mudado.
+A mulher tentou me atingir no peito. Afastei a lâmina e, sem pensar, joguei o peso na perna de trás e levei o braço direito pra golpear, do jeito que fazia quando tinha dois braços. O lado esquerdo ficou aberto. Era o mesmo vacilo que me custou o braço, o que a capitã tinha avisado tantas vezes, e meu corpo o repetiu como se nada tivesse mudado.
 
 Ela viu. Segurou meu antebraço de metal, puxou-o e levou a espada pra região em que a prótese se prendia ao ombro, no ponto que já tinha descoberto que doía. A dor veio inteira. Foi ela que me acordou.
 
@@ -352,7 +352,7 @@ Ela pediu que mantivessem a frequência aberta. Ouvi Kurt falar alguma coisa com
 
 — Tá bom, querida. Mantém o canal aberto.
 
-Samara passou a instrução pros postos. Algumas das embarcações que conseguíamos enxergar além da barreira começaram a se afastar umas das outras. Ainda havia uma porrada de coisa acontecendo na Lebargan, mas os canhões daquela região pararam.
+Samara passou a instrução pros postos. Algumas das embarcações que conseguíamos enxergar além da barreira começaram a se afastar umas das outras. Ainda havia muita coisa acontecendo na Lebargan, mas os canhões daquela região pararam.
 
 Hardman chamou Kord. Entregou-lhe o Cronógrafo e pediu que verificasse as identificações das embarcações que ainda permaneciam do lado de fora.
 
@@ -366,7 +366,7 @@ Olhei pra Amanda. A garota continuava junto à capitã, segurando-lhe a mão. Ab
 
 Ela ergueu a cabeça.
 
-Tinha vontade de falar uma porrada de coisa. De pedir desculpa pelo que havia acontecido com o Eric, de dizer que ainda podia viajar com a gente, de perguntar o que lembrava. Não consegui dizer nenhuma dessas merdas.
+Tinha vontade de falar um monte de coisa. De pedir desculpa pelo que havia acontecido com o Eric, de dizer que ainda podia viajar com a gente, de perguntar o que lembrava. Não consegui dizer nenhuma dessas merdas.
 
 Apontei pra roupa da Nastácia.
 
@@ -394,11 +394,11 @@ A mulher veio até nós e examinou o aparelho. Pediu ao Hardman que conservasse 
 
 — Não posso garantir que não dê. Mas a punição é desativada primeiro.
 
-Coloquei as chaves lado a lado na palma da mão de metal. Tinham a mesma forma, as mesmas marcas e até a porra da ferrugem no mesmo lugar.
+Coloquei as chaves lado a lado na palma da mão de metal. Tinham a mesma forma, as mesmas marcas e até a ferrugem no mesmo lugar.
 
 Mostrei as duas peças ao engenheiro.
 
-— Lembra da primeira vez que mostrei essa porra pra você, Hardman?
+— Lembra da primeira vez que mostrei a chave pra você, Hardman?
 
 Ele examinou as chaves. Passou o dedo pelas letras que já havia lido a bordo da Prosépina e levantou os olhos.
 
@@ -418,7 +418,7 @@ Os braceletes dos Dales foram se abrindo e caíram no piso, no convés e, pelos 
 
 Vi uma mão, depois outra, passando os dedos pelo lugar onde nunca tinha havido nada além do metal. No comunicador do posto, alguém começou a chorar enquanto tentava informar que as travas estavam soltas. A Samara abriu uma comunicação com a Ala 66. Um dos funcionários disse que os pequenos estavam recolhendo os braceletes do chão.
 
-Lembrei do Eric sentado na cabine da Princesa, morrendo de medo de mexer a porra do braço enquanto o Hardman trabalhava. Lembrei do meu próprio pulso e do Sr. Peron me entregando aquele saco.
+Lembrei do Eric sentado na cabine da Princesa, morrendo de medo de mexer o braço enquanto o Hardman trabalhava. Lembrei do meu próprio pulso e do Sr. Peron me entregando aquele saco.
 
 Amanda olhou pro próprio pulso. O dela também tinha caído no chão, e ela nem percebeu quando.
 
@@ -430,7 +430,7 @@ A voz do O’reilly chegou de longe.
 
 Vi Obscuro passar acima da torre. O bicho abriu as asas e pousou na parte do convés que os Dales haviam desocupado. O barbudo tava agarrado às correias. Levantou um dos braços quando me viu.
 
-Dock apareceu pela escada com Stellar. Tinha uns trabalhadores atrás dos dois, ajudando a trazer os feridos da região dos depósitos. Buni vinha apoiado em um deles. O grandalhão tinha uma proteção junto ao nariz e uma porrada de manchas na roupa.
+Dock apareceu pela escada com Stellar. Tinha uns trabalhadores atrás dos dois, ajudando a trazer os feridos da região dos depósitos. Buni vinha apoiado em um deles. O grandalhão tinha uma proteção junto ao nariz e várias manchas na roupa.
 
 — Ô, grandalhão!
 

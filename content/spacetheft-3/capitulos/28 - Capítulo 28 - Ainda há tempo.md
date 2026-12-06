@@ -92,7 +92,7 @@ Balancei a cabeça. A Luna tava lá em cima e eu não podia fazer mais porra nen
 
 A Engenheira abriu uma bolsa pequena que trazia presa à cintura. Retirou um aparelho de formato achatado e passou o dedo sobre a superfície. Uma série de pontos luminosos apareceu acima dele.
 
-Havia uma figura luminosa pequena na projeção, acompanhada de uma porrada de números que eu não entendia.
+Havia uma figura luminosa pequena na projeção, acompanhada de vários números que eu não entendia.
 
 — Se tava junto com a gente, deve ser ela, Engenheira.
 
@@ -190,7 +190,7 @@ A Engenheira assentiu.
 
 — Lembra-se de algum lugar de lá? Da casa em que vivia antes de chegar à Lebargan?
 
-Abri a boca pra responder. Consegui imaginar uma porrada de planetas, mas não sabia qual deles era o meu.
+Abri a boca pra responder. Consegui imaginar vários planetas, mas não sabia qual deles era o meu.
 
 — Foi o que me disseram na Lebargan.
 
@@ -224,7 +224,7 @@ Mostrou-me outra leitura do laboratório. Dessa vez havia uma distribuição de 
 
 Aproximei-me da projeção. Lembrei de quando a ruiva fechara o corte na minha barriga, depois que o Kord me puxou pra dentro da nave. Tinha visto aquilo acontecer de novo e de novo desde que saímos da Lebargan.
 
-— Ela fecha ferida igual você, Engenheira. Já salvou a gente uma porrada de vezes. E foi ela que conseguiu fazer o Olho do Domongo funcionar.
+— Ela fecha ferida igual você, Engenheira. Já salvou a gente tantas vezes. E foi ela que conseguiu fazer o Olho do Domongo funcionar.
 
 A mulher levantou os olhos.
 
@@ -268,7 +268,7 @@ A mulher apontou pro meu braço.
 
 — Também não esperaria que sua amiga consertasse isso com as mãos.
 
-— O Hardman já consertou isso uma porrada de vezes.
+— O Hardman já consertou isso várias vezes.
 
 A Engenheira sorriu.
 
@@ -324,7 +324,7 @@ Ela demorou um pouco a responder.
 
 Lembrei da pergunta que ela tinha me feito antes de eu sair daquele laboratório. Naquela volta, nem tinha me dado ao trabalho de responder direito.
 
-Tentei lembrar da primeira vez que tinha visto o Sr. Peron. Da cara da Amanda quando a conheci. Tinha lembranças dos dois. Não sabia quais eram as primeiras. Tentei ir mais pra trás e acabei lembrando de uma porrada de histórias que o Jelles me contava.
+Tentei lembrar da primeira vez que tinha visto o Sr. Peron. Da cara da Amanda quando a conheci. Tinha lembranças dos dois. Não sabia quais eram as primeiras. Tentei ir mais pra trás e acabei lembrando de um monte de histórias que o Jelles me contava.
 
 — Então, se tiraram as lembranças da Amanda, a mulher que eu conheci deixou de existir?
 
@@ -418,7 +418,7 @@ Lembrei de quando o Jelles mandou que atirássemos em todos aqueles dekraazianos
 
 — E se algumas quiserem continuar na Lebargan depois de saber o que aconteceu?
 
-Pensei no Vek. Tinha passado uma porrada de tempo querendo provar que o sujeito tava errado. Nunca tinha pensado que, mesmo sabendo de tudo, ele pudesse escolher ficar.
+Pensei no Vek. Tinha passado muito tempo querendo provar que o sujeito tava errado. Nunca tinha pensado que, mesmo sabendo de tudo, ele pudesse escolher ficar.
 
 — Pelo menos elas precisam saber que podem sair.
 
@@ -458,7 +458,7 @@ Olhei pro vidro. A Lebargan tava cheia de gente que nunca tinha conhecido outro 
 
 — Talvez possa ajudar, se quiser. Mas você me falou dos registros que encontraram. Há coisas que pode mostrar aos seus antigos companheiros sem pedir nada à menina. Pense nas crianças. Elas merecem saber de onde vieram, mesmo que não consigam se lembrar.
 
-Fiquei olhando pra estrela. Tinha pensado uma porrada de vezes no que faria quando todos os Dales recebessem minhas ordens. Nem tinha pensado no que fariam se não precisassem receber ordens de ninguém.
+Fiquei olhando pra estrela. Tinha pensado tantas vezes no que faria quando todos os Dales recebessem minhas ordens. Nem tinha pensado no que fariam se não precisassem receber ordens de ninguém.
 
 — Ainda quero tomar a Lebargan, Engenheira. Mas quero que aqueles caras possam sair de lá se quiserem. E que nenhuma criança tenha que passar pela mesma merda que a gente passou.
 

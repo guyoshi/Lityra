@@ -82,7 +82,7 @@ Tessel pegou uma cópia da relação de materiais médicos que Vivian havia soli
 
 Passei boa parte da volta no quarto. A Luna tinha deixado umas roupas pra mim sobre a cama. Nenhuma delas servia direito no braço de metal, e precisei deixar uma das mangas dobrada.
 
-Tessel trouxe comida. Deixei o recipiente sobre a mesa e abri os arquivos que o Kurt trouxera. Reconheci uma das estruturas que sustentavam as velas, quase toda coberta por pedaços de metal. Abri a relação dos mortos. O nome do barbudo tava lá. Passei o dedo sobre a identificação do O’reilly. Tinha uma porrada de coisa que eu ainda queria perguntar pro Kurt, mas não consegui abrir mais nenhuma imagem.
+Tessel trouxe comida. Deixei o recipiente sobre a mesa e abri os arquivos que o Kurt trouxera. Reconheci uma das estruturas que sustentavam as velas, quase toda coberta por pedaços de metal. Abri a relação dos mortos. O nome do barbudo tava lá. Passei o dedo sobre a identificação do O’reilly. Tinha muita coisa que eu ainda queria perguntar pro Kurt, mas não consegui abrir mais nenhuma imagem.
 
 O sujeito voltou algumas horas depois e perguntou se precisava de outra coisa.
 
@@ -212,7 +212,7 @@ A porta do quarto tava entreaberta. Bati duas vezes.
 
 Empurrei a porta.
 
-O quarto da Luna ocupava uma porrada de espaço. Tinha um visor que ia de uma extremidade da parede à outra, com uma mesa baixa junto ao vidro. Uma parte do piso era coberta por um tecido azul bem grosso, e havia uns recipientes de vidro perto da cama. Do lugar em que a mulher tava deitada, dava pra enxergar a luz de uma estrela refletida no casco das naves que nos acompanhavam.
+O quarto da Luna ocupava um espaço enorme. Tinha um visor que ia de uma extremidade da parede à outra, com uma mesa baixa junto ao vidro. Uma parte do piso era coberta por um tecido azul bem grosso, e havia uns recipientes de vidro perto da cama. Do lugar em que a mulher tava deitada, dava pra enxergar a luz de uma estrela refletida no casco das naves que nos acompanhavam.
 
 Luna tinha deixado os cabelos espalhados sobre o travesseiro.
 
@@ -388,7 +388,7 @@ O sujeito tirou a proteção que usava sobre a cabeça e ficou parado junto à e
 
 Afastei-me pra deixar que a Hex se aproximasse. A mulher sentou-se no lugar que eu ocupava. Tessel foi buscar uma cadeira pro Grall.
 
-Fiquei olhando pros quatro. Tinham passado uma porrada de tempo viajando com a Luna, muito mais do que eu. Sabiam de coisas a respeito dela que nunca tive a oportunidade de perguntar.
+Fiquei olhando pros quatro. Tinham passado muito tempo viajando com a Luna, muito mais do que eu. Sabiam de coisas a respeito dela que nunca tive a oportunidade de perguntar.
 
 Deixei a mão da mulher sobre a cama e saí do quarto.
 
@@ -402,7 +402,7 @@ Tentei imaginar pra onde poderia ir quando a nave chegasse a algum lugar. Pensei
 
 Olhei pro braço de metal.
 
-Tinha uma marca perto de um dos dedos que o Hardman havia tentado limpar uma porrada de vezes. Passei o polegar sobre ela.
+Tinha uma marca perto de um dos dedos que o Hardman havia tentado limpar várias vezes. Passei o polegar sobre ela.
 
 Continuei olhando pra estrela, até que uma voz conhecida me fez erguer a cabeça.
 

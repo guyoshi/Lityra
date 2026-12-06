@@ -80,11 +80,11 @@ O engenheiro mostrou-lhe a região da parede onde acreditava que ficava o mecani
 
 — Diz pra ela vir aqui.
 
-O homem apareceu junto à entrada. Tinha uma porrada de Dales atrás dele. Galáxia disparou antes que conseguisse atravessar. O Major se protegeu do outro lado do suporte e fez sinal para que os demais ocupassem a passagem.
+O homem apareceu junto à entrada. Tinha um grupo de Dales atrás dele. Galáxia disparou antes que conseguisse atravessar. O Major se protegeu do outro lado do suporte e fez sinal para que os demais ocupassem a passagem.
 
 Olhei pro Buni. O grandalhão tinha conseguido deslocar a caixa, e o Kord tentava abrir a parede. Hardman pediu que não puxassem a proteção até que soubessem se havia alguma coisa do outro lado.
 
-O Major disparou de novo. Um dos moradores caiu sobre a bancada. Fui ajudá-lo e senti a porra do meu lado esquerdo pulsar quando tentei levantá-lo.
+O Major disparou de novo. Um dos moradores caiu sobre a bancada. Fui ajudá-lo e senti meu lado esquerdo pulsar quando tentei levantá-lo.
 
 Galáxia veio até nós e ajudou-me a sustentar o homem.
 
@@ -210,7 +210,7 @@ Buni levou o Hardman até o Nox.
 
 Zekko colocou a caixa sobre o piso.
 
-— Arrancaram a identificação da parede. Se não fosse aquela merda de mapa, eu ainda tava tentando descobrir onde começava a ala.
+— Arrancaram a identificação da parede. Se não fosse aquele mapa, eu ainda tava tentando descobrir onde começava a ala.
 
 Dalia apareceu junto à porta, levando um dos pequenos pela mão.
 
@@ -366,7 +366,7 @@ Vek baixou o painel. Olhou pro próprio bracelete e tornou a encarar a mulher.
 
 O sujeito abriu a relação que havíamos separado na oficina. Mostrou o registro de compensação associado ao número 731. Apontei pra identificação da equipe.
 
-— O Jelles mandou a gente buscar três caixas naquela nave. Eu quase deixei o Vek morrer pra trazer aquela merda de carga de volta.
+— O Jelles mandou a gente buscar três caixas naquela nave. Eu quase deixei o Vek morrer pra trazer aquela carga de volta.
 
 — Você não me deixou morrer — disse Vek.
 
@@ -396,9 +396,9 @@ O Magistrate desceu um degrau. Galáxia ergueu a arma, e Kord fez sinal pros mor
 
 Olhei pros Dales que estavam perto do Klest.
 
-— O Jelles me contou que eu vim de um lugar no braço menor da galáxia. Disse que tinha chegado com outras seis crianças e que nenhuma delas sobreviveu. Passei uma porrada de tempo acreditando nele. Alguém aqui viu esse planeta?
+— O Jelles me contou que eu vim de um lugar no braço menor da galáxia. Disse que tinha chegado com outras seis crianças e que nenhuma delas sobreviveu. Passei muito tempo acreditando nele. Alguém aqui viu esse planeta?
 
-Ninguém disse nada. Tinha uns sujeitos no convés que conheciam a história. Já tinha contado aquela merda mais de uma vez durante as viagens que fizemos juntos.
+Ninguém disse nada. Tinha uns sujeitos no convés que conheciam a história. Já tinha contado aquilo mais de uma vez durante as viagens que fizemos juntos.
 
 — Onyx, lembra de onde veio?
 
@@ -442,7 +442,7 @@ Vek entregou o painel ao Nox. Afastou-se da capitã, mas não ergueu a arma. Ama
 
 — De onde tiraram isso, Jasmey?
 
-— Silens. Tem uma porrada de arquivo que o Nox conseguiu tirar de lá.
+— Silens. Tem um monte de arquivos que o Nox conseguiu tirar de lá.
 
 — Como sabe que não alteraram esses registros, Jasmey?
 
@@ -538,7 +538,7 @@ Briggs foi até ele.
 
 — Devolva. À ala.
 
-O homem olhou pro menino. Tinha visto o garoto ficar quieto durante toda aquela merda de conversa.
+O homem olhou pro menino. Tinha visto o garoto ficar quieto durante toda aquela conversa.
 
 — Ele tá assustado, senhor.
 
@@ -738,7 +738,7 @@ O Vek fechou os olhos.
 
 A menina passou a mão pelo rosto dele.
 
-Vivian tentou encontrar alguma coisa na bolsa. Colocou as mãos sobre o peito do sujeito, e vi aquela luz que conhecia surgir junto aos dedos dela. A ruiva começou a tremer. Tinha uma porrada de sangue no piso. Amanda ficou esperando que o rapaz abrisse os olhos.
+Vivian tentou encontrar alguma coisa na bolsa. Colocou as mãos sobre o peito do sujeito, e vi aquela luz que conhecia surgir junto aos dedos dela. A ruiva começou a tremer. Tinha muito sangue no piso. Amanda ficou esperando que o rapaz abrisse os olhos.
 
 — Vivian...
 

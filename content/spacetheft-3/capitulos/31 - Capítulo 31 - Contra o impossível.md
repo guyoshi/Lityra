@@ -32,7 +32,7 @@ Olhei pras duas regiões que o sujeito indicou.
 
 — Desses aqui. A Stellar tá tentando falar com os dois.
 
-O piloto pegou a caneca que havia deixado junto ao painel. Tinha uma porrada de marcas no vidro da frente da Boêmia. Algumas eram tão antigas que nem se conseguia distinguir de que lado do vidro estavam. Lembrei da quantidade de vezes que mandei o pessoal da Fera substituir uma proteção que ainda servia. Talvez tivesse conseguido economizar uns créditos se tivesse conhecido aquele sujeito antes.
+O piloto pegou a caneca que havia deixado junto ao painel. Tinha várias marcas no vidro da frente da Boêmia. Algumas eram tão antigas que nem se conseguia distinguir de que lado do vidro estavam. Lembrei da quantidade de vezes que mandei o pessoal da Fera substituir uma proteção que ainda servia. Talvez tivesse conseguido economizar uns créditos se tivesse conhecido aquele sujeito antes.
 
 O Kord apareceu entre os assentos.
 
@@ -104,7 +104,7 @@ O piloto assentiu.
 
 Fiquei ao lado do engenheiro até que Luméria começasse a desaparecer da parte visível do vidro. Quando ele quis voltar ao painel, ajudei-o a chegar ao banco. O sujeito abriu o registro de socorro novamente e pediu ao Rigel que incluísse a capacidade das naves que estavam levando os feridos. Queria saber de quantas viagens ainda precisariam. Fiquei ali com ele, anotando os nomes dos transportes que conseguíamos reconhecer.
 
-Nas horas seguintes, examinamos os registros que Hardman havia conseguido guardar da Lebargan. Tinha umas coisas que eu reconhecia de longe. Outras precisavam de uma porrada de explicações do sujeito até que conseguisse imaginar em que parte da nave ficavam.
+Nas horas seguintes, examinamos os registros que Hardman havia conseguido guardar da Lebargan. Tinha umas coisas que eu reconhecia de longe. Outras precisavam de várias explicações do sujeito até que conseguisse imaginar em que parte da nave ficavam.
 
 Apontei pra uma das docas.
 
@@ -282,7 +282,7 @@ O Kord nos chamou algumas horas depois. As duas embarcações haviam diminuído 
 
 Aproximei-me do vidro.
 
-Tinha passado uma porrada de tempo procurando a Lebargan desde que deixara de ser um Dale. Começava a reconhecer o espaço que a nave ocupava antes de conseguir enxergá-la. Algumas das estrelas desapareciam, e, conforme nos movíamos, outras surgiam do lado oposto.
+Tinha passado muito tempo procurando a Lebargan desde que deixara de ser um Dale. Começava a reconhecer o espaço que a nave ocupava antes de conseguir enxergá-la. Algumas das estrelas desapareciam, e, conforme nos movíamos, outras surgiam do lado oposto.
 
 — É ali.
 
@@ -384,7 +384,7 @@ O engenheiro comparava as posições que Rigel havia encaminhado ao painel.
 
 — Não enquanto essas embarcações estiverem entre nós e a barreira. E não temos como atravessar o campo de tiro delas com a proteção da Boêmia.
 
-Lembrei do Temparalizador. A segunda célula tinha se esgotado na Arca, e mesmo que o Hardman tivesse encontrado outra, não adiantaria ativar um campo daquele tamanho dentro da Boêmia. A porra da nave continuaria do lado de fora da bolha, cercada pelos Dales.
+Lembrei do Temparalizador. A segunda célula tinha se esgotado na Arca, e mesmo que o Hardman tivesse encontrado outra, não adiantaria ativar um campo daquele tamanho dentro da Boêmia. A nave continuaria do lado de fora da bolha, cercada pelos Dales.
 
 A voz voltou ao canal.
 
@@ -422,7 +422,7 @@ Ele agarrou meu braço.
 
 Apertei a mão dele e voltei pra frente.
 
-O piloto tinha conseguido estabilizar a Boêmia. As quatro embarcações que conseguíamos identificar permaneciam ao redor da gente. Uma delas veio pra perto do vidro e virou até que pudéssemos distinguir as armas do lado de fora. Reconheci o suporte de um canhão espaço-quântico, do tipo que os Dales disponibilizavam para missões em que precisávamos atingir corpos velozes. Tinha usado aquela merda quando ainda vestia o uniforme deles.
+O piloto tinha conseguido estabilizar a Boêmia. As quatro embarcações que conseguíamos identificar permaneciam ao redor da gente. Uma delas veio pra perto do vidro e virou até que pudéssemos distinguir as armas do lado de fora. Reconheci o suporte de um canhão espaço-quântico, do tipo que os Dales disponibilizavam para missões em que precisávamos atingir corpos velozes. Tinha usado um daqueles quando ainda vestia o uniforme deles.
 
 Kord mostrou uma mensagem que acabara de chegar.
 

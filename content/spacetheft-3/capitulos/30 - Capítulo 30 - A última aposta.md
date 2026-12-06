@@ -12,7 +12,7 @@ Kurt olhou pra carta.
 
 Pedi que encaminhasse a transmissão ao pessoal de Noxara. O sujeito abriu o canal dos postos e mandou o registro junto com as solicitações de socorro que começaram a chegar. Outros pilotos fizeram a mesma coisa. Quando conseguimos nos aproximar de Noxara, já tinha gente procurando plataformas que pudessem receber os transportes vindos de Luméria.
 
-Kurt não conseguiu pousar na plataforma que a gente costumava utilizar. Tinha uma porrada de veículos esperando pra recolher o material das embarcações que chegavam a Noxara, e o homem que atendia às chamadas pediu que aguardássemos autorização pra descer em outra região.
+Kurt não conseguiu pousar na plataforma que a gente costumava utilizar. Tinha vários veículos esperando pra recolher o material das embarcações que chegavam a Noxara, e o homem que atendia às chamadas pediu que aguardássemos autorização pra descer em outra região.
 
 — O Lias me mandou a posição de uma plataforma menor — disse Kurt.
 
@@ -73,6 +73,12 @@ O sujeito tentou colocar os óculos, mas ainda tava chorando. Peguei a armação
 — Desculpa, cara.
 
 Hardman levou a mão à boca. Agarrei-lhe o ombro e fiquei perto dele até que conseguisse respirar direito.
+
+Hardman procurou na bolsa presa à cadeira e tirou um chapéu branco de aba curta, com um broche redondo na faixa.
+
+— Achei nos destroços da Fera, quando os moradores começaram a examinar o casco. Quando soubemos que os Dales tinham te levado, achei que iam te matar. Guardei pra ficar com alguma coisa sua.
+
+Peguei o chapéu. Fiquei olhando pra ele por um tempinho, com o polegar sobre o broche. Sorri, endireitei a aba e coloquei-o na cabeça.
 
 Apontei pra proteção que havia colocado junto à perna.
 
@@ -218,7 +224,7 @@ O engenheiro continuava olhando pra imagem. Tinha uma das mãos fechada junto ao
 
 — É a mesma coisa que fizeram em Kaséia, Jasmey.
 
-Não sabia o que dizer pro sujeito. Lembrei do sujeito me contando como tinha chegado a Kaséia e encontrado aquela porra de névoa. Tinha procurado a irmã lá.
+Não sabia o que dizer pro sujeito. Lembrei do sujeito me contando como tinha chegado a Kaséia e encontrado aquela névoa. Tinha procurado a irmã lá.
 
 — Conseguiram tirar alguém de lá? — perguntei.
 
@@ -248,7 +254,7 @@ Havia gente dormindo perto das entradas dos alojamentos. Algumas das bancadas de
 
 Kord pegou dois recipientes que a mulher entregava aos moradores. Deixamos um deles perto de uma senhora que tava sentada junto à parede e seguimos até a instalação médica.
 
-Vivian tava guardando uma porrada de embalagens dentro de um armário. Assim que me viu, deixou o que segurava sobre a bancada e veio me abraçar.
+Vivian tava guardando várias embalagens dentro de um armário. Assim que me viu, deixou o que segurava sobre a bancada e veio me abraçar.
 
 — Cuidado com esse lado aqui, ruiva. Ainda dói um pouquinho.
 
@@ -262,7 +268,7 @@ A ruiva fez sinal de que queria examinar o ferimento. Tirei a jaqueta e sentei p
 
 Vivian parou de mexer na faixa.
 
-— Ela viu os registros do laboratório. Aquela merda do chão que mudava de cor quando a gente pisava. Pelo jeito, servia pra descobrir uma porrada de coisa sobre quem entrava lá.
+— Ela viu os registros do laboratório. Aquele chão que mudava de cor quando a gente pisava. Pelo jeito, servia pra descobrir muita coisa sobre quem entrava lá.
 
 A ruiva olhou pro Kord. Fiz o sinal que ela utilizava quando queria perguntar alguma coisa.
 
@@ -460,7 +466,7 @@ Olhei pra imagem de Luméria que Nox havia deixado aberta em outro painel.
 
 — Quero chegar à Lebargan. É pra lá que levaram os meninos.
 
-Não fazia ideia de como chegaria lá. A Costurada tinha voltado com uma porrada de feridos e ainda tava sendo utilizada pelas equipes que procuravam gente nos destroços. A Fera era aquela montanha de metal que eu tinha visto durante a descida.
+Não fazia ideia de como chegaria lá. A Costurada tinha voltado com um monte de feridos e ainda tava sendo utilizada pelas equipes que procuravam gente nos destroços. A Fera era aquela montanha de metal que eu tinha visto durante a descida.
 
 — A Boêmia — disse Stellar.
 
@@ -524,7 +530,7 @@ Nox apoiou os braços sobre a bancada.
 
 Kord tirou o Cronógrafo do bolso. Abriu a relação que havia preparado com Seel.
 
-— Se aparecer aquela merda de sinal de novo e estiver perto o suficiente, posso tentar separar dos outros. Já fiz isso antes.
+— Se aparecer aquele sinal de novo e estiver perto o suficiente, posso tentar separar dos outros. Já fiz isso antes.
 
 O careca mostrou ao Nox duas das leituras. O sujeito pediu que lhe encaminhasse a sequência completa. Kord puxou uma cadeira e começou a trabalhar com ele.
 
@@ -600,7 +606,7 @@ Ele assentiu. Pegou a primeira embalagem que a ruiva lhe ofereceu e ficou espera
 
 Deixei os dois e fui procurar Zekko.
 
-O sujeito tava numa das oficinas externas, com Dalia e Rigel. Haviam separado uma porrada de material das equipes de busca. Dotty tentava limpar as ferramentas que tinham conseguido recolher perto dos destroços da Fera.
+O sujeito tava numa das oficinas externas, com Dalia e Rigel. Haviam separado um monte de material das equipes de busca. Dotty tentava limpar as ferramentas que tinham conseguido recolher perto dos destroços da Fera.
 
 — Ô, Zekko!
 
@@ -692,7 +698,7 @@ Fui até a rampa. Ulysses conversava com Stellar sobre os transportes que perman
 
 Dotty veio nos trazer uma embalagem de material que Zekko havia esquecido junto à bancada. Entreguei-a ao sujeito. Miro vinha atrás dela com uma caixa de comida.
 
-— Separei o que dá pra comer sem precisar esquentar, capitão. A June ainda tem uma porrada de gente pra alimentar aqui.
+— Separei o que dá pra comer sem precisar esquentar, capitão. A June ainda tem muita gente pra alimentar aqui.
 
 Ajudei-o a levar a caixa pra dentro.
 
@@ -704,7 +710,7 @@ A Dotty olhou pra nave.
 
 Assenti. Olhei pros moradores que ficaram perto da rampa.
 
-Tinha uma porrada de gente ali que conhecia há poucas voltas. Tinham perdido gente nas oficinas, precisavam cuidar dos feridos da Fera e agora tinham de arranjar lugar pros transportes que saíam de Luméria. Mesmo assim, alguns deles tinham decidido embarcar.
+Tinha um monte de gente ali que conhecia há poucas voltas. Tinham perdido gente nas oficinas, precisavam cuidar dos feridos da Fera e agora tinham de arranjar lugar pros transportes que saíam de Luméria. Mesmo assim, alguns deles tinham decidido embarcar.
 
 Stellar despediu-se de Ulysses. Pedi que esperasse um pouco e chamei o pessoal que ainda tava junto à rampa. Kord veio até a entrada da nave.
 

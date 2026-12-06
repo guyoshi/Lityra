@@ -88,7 +88,7 @@ Zekko olhou pro Hardman.
 
 Hardman agradeceu. Dalia pegou uma das alças da caixa.
 
-— Anda, Zekko. Se tiver painel funcionando lá dentro, quero olhar antes que você resolva arrancar a porra dos fios.
+— Anda, Zekko. Se tiver painel funcionando lá dentro, quero olhar antes que você resolva arrancar os fios.
 
 Os dois foram com Nox e Stellar pela saída do depósito.
 
@@ -136,7 +136,7 @@ Pedi que conservasse contato com a gente e informasse se conseguisse falar com a
 
 Seguimos pela passagem que o Hardman tinha indicado. Galáxia foi na frente comigo. Buni empurrava a cadeira do engenheiro, e Kord vinha ao lado dele. Vivian ajudou os moradores a carregar o material.
 
-Tinha passado uma porrada de vezes por aquele corredor. Lembrei de esperar o Eric junto à entrada do depósito enquanto o sujeito procurava as peças que tinham pedido pra levar à instalação de treinamento. Não reconheci o homem que trabalhava ali naquela volta. O homem nos viu e correu pra dentro de uma sala.
+Tinha passado tantas vezes por aquele corredor. Lembrei de esperar o Eric junto à entrada do depósito enquanto o sujeito procurava as peças que tinham pedido pra levar à instalação de treinamento. Não reconheci o homem que trabalhava ali naquela volta. O homem nos viu e correu pra dentro de uma sala.
 
 — Para aí, cara! — gritei.
 
@@ -320,7 +320,7 @@ O careca pediu que aguardasse. Tentou chamar Stellar mais uma vez e recebeu uma 
 
 — Fica com o Hardman, Galáxia. Eu vou com o careca.
 
-Corremos até uma das estruturas que sustentavam as velas. Galáxia ficou junto ao pessoal enquanto atravessávamos. Tinha uma porrada de cabos presos ao piso. Kord precisou pular um deles e quase perdeu o equilíbrio. Alcancei o sujeito perto da base da torre.
+Corremos até uma das estruturas que sustentavam as velas. Galáxia ficou junto ao pessoal enquanto atravessávamos. Tinha vários cabos presos ao piso. Kord precisou pular um deles e quase perdeu o equilíbrio. Alcancei o sujeito perto da base da torre.
 
 O careca apontou pra abertura.
 
@@ -480,7 +480,7 @@ O’reilly foi até ele e apertou-lhe o ombro.
 
 — Tava pensando em te deixar ali pra ver se parava de cantar.
 
-O careca agarrou-lhe o braço e puxou-o pra perto. O barbudo o abraçou. Fiquei olhando pros dois. Tinha uma porrada de coisa que queria perguntar ao sujeito. Galáxia, que vigiava a passagem, chamou o pessoal.
+O careca agarrou-lhe o braço e puxou-o pra perto. O barbudo o abraçou. Fiquei olhando pros dois. Tinha muita coisa que queria perguntar ao sujeito. Galáxia, que vigiava a passagem, chamou o pessoal.
 
 — Os caras tão voltando!
 
@@ -620,7 +620,7 @@ Kord veio até mim.
 
 O careca fez o que pedi.
 
-Hardman olhou pra frente. A passagem continuava até uma das instalações superiores. Conseguíamos ouvir as vozes dos Dales do outro lado. Ainda tinha uma porrada de gente vindo na nossa direção.
+Hardman olhou pra frente. A passagem continuava até uma das instalações superiores. Conseguíamos ouvir as vozes dos Dales do outro lado. Ainda tinha um monte de gente vindo na nossa direção.
 
 Galáxia ergueu a arma e avançou até a primeira divisão do corredor.
 

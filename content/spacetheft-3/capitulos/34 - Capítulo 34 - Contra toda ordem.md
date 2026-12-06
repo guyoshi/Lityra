@@ -488,7 +488,7 @@ Hardman aproximou-se do visor.
 
 — Posso tentar.
 
-O androide demorou um pouco pra chegar perto. Vi parte de seu rosto através da abertura. Tinha uma porrada de marcas junto à lateral da cabeça.
+O androide demorou um pouco pra chegar perto. Vi parte de seu rosto através da abertura. Tinha várias marcas junto à lateral da cabeça.
 
 — Afaste-se da porta — disse ele.
 

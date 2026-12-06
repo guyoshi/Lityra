@@ -152,7 +152,7 @@ Kurt começou a rir. O Hardman também sorriu. Estendeu a mão e pegou a chave.
 
 — Nesse caso, aceito.
 
-Guardei a outra peça na jaqueta. Tinha passado uma porrada de tempo escondendo aquele negócio de todo mundo. Lembrei das primeiras voltas em que pilotava com o Eric. O desgraçado fazia questão de conferir os registros toda vez que eu conseguia alguma manobra que ele não conseguia. Nem sabia se todas as lembranças que tinha da infância eram minhas. Mas o Rigel e a Vega tinham me ensinado a pilotar a Fera. Tinha gente que ainda podia me ensinar uma porrada de coisas. Agora tinha um sujeito do meu lado em quem confiava o suficiente pra dividir o comando.
+Guardei a outra peça na jaqueta. Tinha passado muito tempo escondendo aquele negócio de todo mundo. Lembrei das primeiras voltas em que pilotava com o Eric. O desgraçado fazia questão de conferir os registros toda vez que eu conseguia alguma manobra que ele não conseguia. Nem sabia se todas as lembranças que tinha da infância eram minhas. Mas o Rigel e a Vega tinham me ensinado a pilotar a Fera. Tinha gente que ainda podia me ensinar muita coisa. Agora tinha um sujeito do meu lado em quem confiava o suficiente pra dividir o comando.
 
 O engenheiro guardou os registros. Kurt me perguntou se ainda pretendia sair naquela volta.
 
@@ -252,7 +252,7 @@ O grandalhão tava ajudando o pessoal da estufa. A Vivian havia arranjado umas m
 
 — Ô, grandalhão!
 
-Buni se levantou. Tinha um recipiente cheio de terra nas mãos e uma porrada de sujeira na camisa.
+Buni se levantou. Tinha um recipiente cheio de terra nas mãos e um monte de sujeira na camisa.
 
 — O’REILLY!
 
@@ -290,7 +290,7 @@ O O’reilly ajudou-o a fechar a embalagem. O grandalhão mostrou pro barbudo on
 
 — A Madame disse que a gente pode levar isso aqui, O’reilly. Só não pode levar o resto todo.
 
-Olhei pras prateleiras. Tinha uma porrada de recipientes que o sujeito já havia separado.
+Olhei pras prateleiras. Tinha vários recipientes que o sujeito já havia separado.
 
 — Ela tá certa, cara.
 
@@ -360,7 +360,7 @@ Kord olhou pra Vivian. A mulher balançou a cabeça e deu uma risadinha.
 
 — E Sajir, careca? Não queria voltar pra lá?
 
-— Quero mostrar aquele mar pras duas. Mas a gente vai quando der, Badrock. Tem uma porrada de lugar que ainda não vi.
+— Quero mostrar aquele mar pras duas. Mas a gente vai quando der, Badrock. Tem um monte de lugares que ainda não vi.
 
 Silver conseguiu prender a correia da bolsa e veio mostrar pra ela. Vivian colocou a mão sobre a cabeça da menina.
 
@@ -852,7 +852,7 @@ Madame segurava Lumo perto dele.
 
 A rampa se fechou.
 
-Fiquei na plataforma com o O’reilly, o Hardman e o Kurt até que a embarcação saísse da doca. O barbudo passou o braço pelos meus ombros. Disse que ainda tinha tempo pra beber mais uma porrada de necroriano antes de seguir viagem.
+Fiquei na plataforma com o O’reilly, o Hardman e o Kurt até que a embarcação saísse da doca. O barbudo passou o braço pelos meus ombros. Disse que ainda tinha tempo pra beber mais um pouco de necroriano antes de seguir viagem.
 
 — Ainda vai ajudar a Dotty, né, irmão? — perguntei.
 
@@ -972,7 +972,7 @@ As velas começaram a se abrir.
 
 Olhei pras estrelas.
 
-Havia espaço suficiente naquela cabine pra uma porrada de gente. Hardman aproximou o próprio painel do meu, como costumava fazer quando queria me mostrar alguma coisa sem precisar levantar. Fiquei olhando pras duas cartas.
+Havia espaço suficiente naquela cabine pra um monte de gente. Hardman aproximou o próprio painel do meu, como costumava fazer quando queria me mostrar alguma coisa sem precisar levantar. Fiquei olhando pras duas cartas.
 
 — E aí, engenheiro?
 

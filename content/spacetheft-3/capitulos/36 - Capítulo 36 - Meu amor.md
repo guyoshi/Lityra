@@ -16,7 +16,7 @@ Dock ajeitou o tricórnio na cabeça e chamou dois dos homens que tinham vindo c
 
 — Mas posso ajudar a carregar as pessoas.
 
-O sujeito mal conseguia enxergar de um dos olhos. Tinha uma porrada de sangue seco na roupa, e a Vivian precisou mostrar-lhe o lugar onde devia apoiar a mão enquanto examinava as costelas.
+O sujeito mal conseguia enxergar de um dos olhos. Tinha muito sangue seco na roupa, e a Vivian precisou mostrar-lhe o lugar onde devia apoiar a mão enquanto examinava as costelas.
 
 — Já ajudou bastante, cara. Vai cuidar dessas costelas antes de pegar os meninos no colo de novo.
 
@@ -320,7 +320,7 @@ Perguntei à Sifra se tinha visto a Amanda. A mulher disse que a garota havia id
 
 Na volta seguinte, Hardman conseguiu ir comigo até o núcleo de comando. Zekko e Samara nos acompanharam. Tive de andar devagar, pois a Sifra havia mandado que não fizesse força. O engenheiro havia comparado os registros antigos do Astrolábio com a estrutura que ainda existia no interior da Lebargan. Encontramos a entrada que a chave permitia liberar.
 
-A porra da peça encaixou. Quando a entrada se abriu e o painel reconheceu a autorização, retirei a chave. Uma projeção apareceu sobre o painel do núcleo, com as permissões de comando.
+A peça encaixou. Quando a entrada se abriu e o painel reconheceu a autorização, retirei a chave. Uma projeção apareceu sobre o painel do núcleo, com as permissões de comando.
 
 Fiquei olhando pro metal. Tinha passado tantas voltas tentando descobrir o que o Sr. Peron queria que fizesse com aquilo que precisei do Hardman me chamar pra prestar atenção no painel.
 
@@ -340,7 +340,7 @@ Dock olhou pro painel.
 
 — Então tira. Mas confere com a enfermaria antes.
 
-O engenheiro passou uma porrada de tempo discutindo com os técnicos. Pediu à Sifra que confirmasse o que a enfermaria precisava manter. Zekko conferiu as respostas dos sistemas. Quando terminaram, a arma principal continuava desligada e o retiro estava suspenso.
+O engenheiro passou um bom tempo discutindo com os técnicos. Pediu à Sifra que confirmasse o que a enfermaria precisava manter. Zekko conferiu as respostas dos sistemas. Quando terminaram, a arma principal continuava desligada e o retiro estava suspenso.
 
 O Dock ficou olhando pro corredor.
 
@@ -388,7 +388,7 @@ Ele assentiu e guardou a identificação. Ainda precisava conferir com os técni
 
 O Zekko olhou pro sujeito e começou a fazer perguntas sobre a manutenção. Deixei os dois conversando enquanto a Samara me mostrava as mensagens que haviam chegado dos postos.
 
-Tinha uma porrada de gente querendo saber se podia descer em Noxara.
+Tinha muita gente querendo saber se podia descer em Noxara.
 
 Aquela lua já tava cheia de gente que saíra de Luméria, e Ulysses nos mandara uma relação dos transportes que ainda precisavam de ajuda. Pedi ao Hardman que desse uma olhada nos registros. O engenheiro ficou examinando a lista até que me perguntou se podia conservar os dados.
 
@@ -490,7 +490,7 @@ O Kurt ficou olhando pro painel.
 
 Abaixei a cabeça.
 
-Tinha uma porrada de informação ali que eu teria adorado receber quando tava procurando a Aurora. Passei o dedo pela identificação da Luna e fiquei olhando pra tela até que a Hex me perguntou se queria que guardasse o registro por enquanto.
+Tinha muita informação ali que eu teria adorado receber quando tava procurando a Aurora. Passei o dedo pela identificação da Luna e fiquei olhando pra tela até que a Hex me perguntou se queria que guardasse o registro por enquanto.
 
 — Deixa comigo, querida.
 
@@ -548,7 +548,7 @@ O Hardman me olhou por cima dos óculos.
 
 O sujeito começou a rir. O’reilly pediu que a Hex preparasse os registros da transferência e chamou Ulysses pelo relé. A mulher conservou a parte destinada ao pagamento separada até que o representante confirmasse o recebimento.
 
-A resposta do representante do Mestre Estelar chegou algumas voltas depois. O barbudo e Hex acertaram a entrega do gerbe a um transportador autorizado por ele. Esperamos a confirmação da transferência da carga, da conferência do valor devido pelo contrato e da quitação. Fiquei esperando que o Hardman encontrasse uma porra de observação escondida no documento.
+A resposta do representante do Mestre Estelar chegou algumas voltas depois. O barbudo e Hex acertaram a entrega do gerbe a um transportador autorizado por ele. Esperamos a confirmação da transferência da carga, da conferência do valor devido pelo contrato e da quitação. Fiquei esperando que o Hardman encontrasse alguma observação escondida no documento.
 
 — E aí?
 

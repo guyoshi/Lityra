@@ -188,7 +188,7 @@ Não respondi.
 
 A mulher permaneceu em silêncio.
 
-— Tem uma porrada de gente querendo saber isso, capitã. Aproveita que tá aqui e me explica uma coisinha. Quanto custa uma criança?
+— Tem muita gente querendo saber isso, capitã. Aproveita que tá aqui e me explica uma coisinha. Quanto custa uma criança?
 
 Vek virou a cabeça.
 
@@ -554,7 +554,7 @@ Pouco depois, houve outra chamada. Dessa vez, o homem se levantou.
 
 Tentei enxergar a informação que aparecia no bracelete. O guarda virou o braço.
 
-A luz junto à entrada mudou de cor. Reconheci o aviso de aproximação de embarcações não autorizadas. Havia ouvido aquilo uma porrada de vezes quando ainda era um Dale.
+A luz junto à entrada mudou de cor. Reconheci o aviso de aproximação de embarcações não autorizadas. Havia ouvido aquilo tantas vezes quando ainda era um Dale.
 
 O guarda abriu o painel de comunicação. Samara apareceu na imagem.
 
@@ -910,7 +910,7 @@ Tessel começou a examinar a proteção que o médico da Lebargan havia colocado
 
 — Vou falar com o Kurt assim que sairmos dessa região. Quero saber como tá o pessoal em Noxara. Você fica aqui até o Tessel dizer que pode viajar, querido.
 
-Olhei pra ela. Luna tinha conseguido juntar uma porrada de gente pra ir até a Lebargan me buscar. A mesma mulher que me vendera pro Mestre Estelar.
+Olhei pra ela. Luna tinha conseguido juntar um monte de gente pra ir até a Lebargan me buscar. A mesma mulher que me vendera pro Mestre Estelar.
 
 — Por que veio me buscar, Luna?
 
