@@ -124,7 +124,7 @@ Fui pro lado da Amanda e ela me devolveu o olho de Domongo. Tive que ajeitar a r
 
 — Tenho o item, capitão.
 
-Jelles me examinou por um instante, pegou o olho e chegou a cheirar aquela merda. Eu já tinha passado tempo suficiente com aquilo na mão pra saber que não era uma boa ideia. Amanda estendeu discretamente um pano na minha direção. Quando fui pegar, vi que ela tava olhando pro sangue do Genrir na minha roupa, não pra gosma. Limpei o que consegui antes que o capitão voltasse a falar.
+Jelles me examinou por um instante, pegou o olho e chegou a cheirá-lo. Eu já tinha passado tempo suficiente com aquilo na mão pra saber que não era uma boa ideia. Amanda estendeu discretamente um pano na minha direção. Quando fui pegar, vi que ela tava olhando pro sangue do Genrir na minha roupa, não pra gosma. Limpei o que consegui antes que o capitão voltasse a falar.
 
 — Isso será útil. Quero você e os outros membros dos Nove no salão do conselho, imediatamente.
 
@@ -224,7 +224,7 @@ Ele me deu um tapinha no ombro.
 
 Ele sorriu e foi embora. Fiquei com o saco na mão por mais um instante, depois o guardei e segui pro conselho.
 
-No conselho, pendurei a jaqueta perto da entrada. A regata, que um dia tinha sido branca, tava manchada do sangue de Genrir e do Domongo. Tentei tirar o chapéu e desisti quando senti os cabelos puxarem. A gosma tinha colado aquela merda na minha cabeça.
+No conselho, pendurei a jaqueta perto da entrada. A regata, que um dia tinha sido branca, tava manchada do sangue de Genrir e do Domongo. Tentei tirar o chapéu e desisti quando senti os cabelos puxarem. A gosma tinha colado o chapéu na minha cabeça.
 
 O salão tinha duas portas grossas o bastante pra impedir que alguém escutasse do lado de fora. As paredes eram de diamante, herança de Sacenis e da época em que as frotas Dale se uniram sob a bandeira da Lebargan. Uma maravilha, a não ser quando você precisava se apresentar diante do capitão coberto de sangue. Era possível ver a minha cara de imbecil em praticamente qualquer direção.
 
