@@ -44,7 +44,7 @@ Amanda odiou perceber o quanto aquilo lhe trouxe alívio.
 
 O Magistrate recebeu Amanda no Salão de Conselho. Tinha uma armadura escura que lhe cobria o corpo até o pescoço e lâminas recolhidas nos antebraços. Amanda já havia acompanhado os dois em missões quando Nastácia ainda comandava a nave. A luz vermelha no centro do peito do Major refletia na mesa enquanto ele batia os dedos sobre o metal. Amanda nunca o ouvira falar.
 
-Amanda olhou para a mulher sentada ao fundo. Nastácia vestia branco. Os cabelos compridos, atravessados por mechas da mesma cor, estavam presos atrás da cabeça. A queimadura que cobria o lado direito de seu rosto deixava à mostra parte dos dentes. Amanda se lembrava das transmissões da capitã antes do ataque. Quando era pequena, tinha medo de vê-la durante os exercícios. Depois passou a admirar aquela mulher.
+Amanda olhou para a mulher sentada ao fundo. Nastácia vestia branco, em túnica e manto largos, presos na cintura por um cinto de bronze de onde pendiam correntes finas. Os cabelos compridos, atravessados por mechas da mesma cor, estavam presos atrás da cabeça. A queimadura que cobria o lado direito de seu rosto deixava à mostra parte dos dentes, e uma cicatriz de pontos antigos repuxava o canto da boca. O olho direito era branco e fosco, sem pupila. Uma braçadeira escura cobria o pulso dela. Amanda se lembrava das transmissões da capitã antes do ataque. Quando era pequena, tinha medo de vê-la durante os exercícios. Depois passou a admirar aquela mulher.
 
 Não havia mais nada daquela admiração quando olhou para o olho esquerdo de Nastácia.
 
