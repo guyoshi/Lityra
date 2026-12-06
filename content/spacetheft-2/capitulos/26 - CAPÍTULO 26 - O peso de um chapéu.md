@@ -386,7 +386,7 @@ Olhei pra embarcação da almirante. Tinha perdido a conta de quantas vezes a mu
 
 Hardman voltou a pedir que respondêssemos à transmissão de Cyrus.
 
-Entreguei o chapéu de Tzough a Genrir, que ficou olhando pra porra do objeto com uma expressão esquisita.
+Entreguei o chapéu de Tzough a Genrir, que ficou olhando pro chapéu com uma expressão esquisita.
 
 — Segura pra mim. E não põe na cabeça.
 
