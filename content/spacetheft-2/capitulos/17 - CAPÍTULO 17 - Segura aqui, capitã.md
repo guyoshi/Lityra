@@ -1,6 +1,6 @@
 Nunca pensei que fosse sentir falta da cantoria do Kord.
 
-Na primeira refeição que fizemos depois de Doldon, Hardman comeu na cabine enquanto consultava os registros da expedição. Fiquei com uma mesa inteira à minha disposição, sem precisar disputar uma garrafa com aquele careca ou ouvir o Genrir falar alguma merda sobre meu braço. Até dava pra esticar as pernas. Só que o Buni tinha deixado comida suficiente pra sete pessoas e, quando terminei de comer, fui guardar o restante na porra do recipiente que ele costumava usar. Não sabia como fechava aquilo.
+Na primeira refeição que fizemos depois de Doldon, Hardman comeu na cabine enquanto consultava os registros da expedição. Fiquei com uma mesa inteira à minha disposição, sem precisar disputar uma garrafa com aquele careca ou ouvir o Genrir falar alguma merda sobre meu braço. Até dava pra esticar as pernas. Só que o Buni tinha deixado comida suficiente pra sete pessoas e, quando terminei de comer, fui guardar o restante no recipiente que ele costumava usar. Não sabia como fechava aquilo.
 
 — Hardman, você sabe fechar esse negócio?
 
@@ -12,7 +12,7 @@ O engenheiro veio até a mesa, encaixou a tampa e girou duas das presilhas.
 
 O engenheiro mostrou uma linha azul que o Buni tinha feito num dos recipientes. Pediu que não encharcasse as outras bandejas e voltou aos registros. O grandalhão tinha deixado uma garrafa pequena junto às plantas. Enchi-a e fui colocando água com tanto cuidado que, quando terminei, nem tinha certeza de que tinha molhado alguma coisa. Voltei pra conferir a linha. Faltava pouco. O Buni teria achado graça da minha cara.
 
-Não tinha chegado nenhuma notícia de Doldon. O’reilly disse que mandaria uma mensagem quando encontrasse Buni. Talvez já tivesse encontrado a mulher. Se o Genrir tivesse encontrado um lugar pra beber, também era capaz de ter esquecido de mandar notícia. Pensei em mandar outra mensagem, mas já havia uma aguardando transmissão e não adiantava ficar apertando o mesmo botão longe dos relés. Deixei o painel de comunicações aberto. A Hex também tava consultando os postos por causa da subnave que levou Amanda. Antes de partirmos pra Valon, pedi que me chamasse mesmo que encontrasse só uma parte da identificação. Se recebesse alguma coisa antes de chegarmos a Valon, pretendia fazer aquela porra de viagem esperar.
+Não tinha chegado nenhuma notícia de Doldon. O’reilly disse que mandaria uma mensagem quando encontrasse Buni. Talvez já tivesse encontrado a mulher. Se o Genrir tivesse encontrado um lugar pra beber, também era capaz de ter esquecido de mandar notícia. Pensei em mandar outra mensagem, mas já havia uma aguardando transmissão e não adiantava ficar apertando o mesmo botão longe dos relés. Deixei o painel de comunicações aberto. A Hex também tava consultando os postos por causa da subnave que levou Amanda. Antes de partirmos pra Valon, pedi que me chamasse mesmo que encontrasse só uma parte da identificação. Se recebesse alguma coisa antes de chegarmos a Valon, pretendia fazer aquela viagem esperar.
 
 — Hardman, você vai passar a viagem inteira olhando pra esses números? A gente tá quase chegando a Valon.
 
