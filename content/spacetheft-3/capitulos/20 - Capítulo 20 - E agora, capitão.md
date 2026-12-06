@@ -34,7 +34,7 @@ O’reilly ainda segurava o comunicador.
 
 — Precisamos avisar do Genrir também, irmão.
 
-Tinha me esquecido de que o sujeito precisava avisar a tripulação. Genrir passava boa parte das voltas ensinando os homens a mexer nos canhões. Devia ter deixado uma porrada de coisas por fazer lá na Fera.
+Tinha me esquecido de que o sujeito precisava avisar a tripulação. Genrir passava boa parte das voltas ensinando os homens a mexer nos canhões. Devia ter deixado um monte de coisas por fazer lá na Fera.
 
 — Fala que ele morreu.
 
@@ -54,7 +54,7 @@ O’reilly saiu do comando. Fiquei com o chapéu sobre as pernas até o piloto c
 
 Alcançamos um pequeno posto comercial algumas horas depois. Hardman orientou o piloto durante o acoplamento e ficou com Seel pra cuidar dos reparos. O’reilly foi negociar o abastecimento e o envio das mensagens, sem mencionar Abissar. Fui buscar alguma coisa pra beber.
 
-Havia uma máquina no fim da passagem do posto. Reconheci a imagem de uma garrafa que costumava encontrar em Geores e tentei comprar duas. O preço que apareceu no painel era uma porra de um absurdo. Fiquei olhando pra imagem antes de escolher uma só.
+Havia uma máquina no fim da passagem do posto. Reconheci a imagem de uma garrafa que costumava encontrar em Geores e tentei comprar duas. O preço que apareceu no painel era um absurdo. Fiquei olhando pra imagem antes de escolher uma só.
 
 Na volta, encontrei Kord sentado junto à entrada da Costurada. O sujeito tinha saído pra esperar Vivian, que fora lavar o rosto num dos banheiros do posto.
 
@@ -122,7 +122,7 @@ Kord olhou pra mim.
 
 — Badrock, quando alguém morre na Lebargan, o que fazem com a pessoa?
 
-Passei a mão pela borda do chapéu. Tinha uma porrada de gente que eu vira sair da Lebargan pela abertura da Poderosa Desenir. Na época, esperava que, quando chegasse a minha vez, pelo menos alguns dos desgraçados que conhecia estivessem lá.
+Passei a mão pela borda do chapéu. Tinha muita gente que eu vira sair da Lebargan pela abertura da Poderosa Desenir. Na época, esperava que, quando chegasse a minha vez, pelo menos alguns dos desgraçados que conhecia estivessem lá.
 
 — Mandam pro espaço.
 
@@ -284,7 +284,7 @@ O engenheiro ampliou a representação.
 
 — Se estiver em Dekraaz, talvez possa examinar a menina — disse Hardman.
 
-— Ela conhece uma porrada de criaturas. Se não souber, pelo menos vai conseguir dizer o que precisa examinar. E a Vivian pode aprender alguma coisa com ela.
+— Ela conhece um monte de criaturas. Se não souber, pelo menos vai conseguir dizer o que precisa examinar. E a Vivian pode aprender alguma coisa com ela.
 
 Olhei na direção do compartimento dos passageiros.
 
@@ -402,7 +402,7 @@ Havia umas áreas de vegetação azul perto da entrada de um vale. Pedi que o pi
 
 A Costurada atravessou as nuvens. Uns relâmpagos iluminavam uma região bastante afastada, e Hardman pediu que não nos aproximássemos dela. O piloto encontrou uma área firme onde poderíamos pousar perto do terreno que eu havia indicado.
 
-Dessa vez conseguimos ver a porra do chão. Hardman conferiu a reserva depois do pouso. Ainda tínhamos o necessário pra sair de Dekraaz e chegar ao posto marcado.
+Dessa vez conseguimos ver o chão. Hardman conferiu a reserva depois do pouso. Ainda tínhamos o necessário pra sair de Dekraaz e chegar ao posto marcado.
 
 Acionei o filtro molecular antes que atravessássemos a escotilha. O piloto ficou a bordo, com a posição do grupo registrada. Seel e Silver saíram sem filtros, enquanto Vivian conferia o seu.
 
@@ -436,7 +436,7 @@ Nada.
 
 Desci pelo corredor. A iluminação roxa continuava funcionando, e o piso ainda mudava de cor quando passávamos. Silver parou pra experimentar. Colocou um pé sobre uma das partes do chão, retirou-o e pôs o outro. Vivian esperou que terminasse antes de acompanhá-la.
 
-Subimos os degraus em espiral. Tava com uma puta vontade de ver a cara da mulher quando aparecesse.
+Subimos os degraus em espiral. Tava com uma vontade danada de ver a cara da mulher quando aparecesse.
 
 O salão tava vazio.
 

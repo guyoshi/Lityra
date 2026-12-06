@@ -174,7 +174,7 @@ Hardman havia colocado o painel portátil sobre uma bancada menor. Seel estava d
 
 — Olha aqui, Badrock — disse Nox.
 
-O sujeito abriu uma relação de solicitações comerciais. Tinha uma porrada de números e palavras que, na minha opinião, podiam ter sido organizados de um jeito que não exigisse a ajuda de três sujeitos pra entender.
+O sujeito abriu uma relação de solicitações comerciais. Tinha um monte de números e palavras que, na minha opinião, podiam ter sido organizados de um jeito que não exigisse a ajuda de três sujeitos pra entender.
 
 Nox apontou pra uma das linhas.
 
@@ -310,7 +310,7 @@ Passei a mão pelo rosto.
 
 Nox fechou as imagens. Abriu novamente a relação de contratos e indicou o registro de pagamento. Algumas das entregas estavam associadas a serviços prestados pela Lebargan.
 
-O sujeito abriu a identificação de uma embarcação. Tinha a proa destruída e uma porrada de destroços em volta.
+O sujeito abriu a identificação de uma embarcação. Tinha a proa destruída e vários destroços em volta.
 
 Nox ampliou o manifesto. Reconheci o nome do transporte e me inclinei sobre a bancada.
 
@@ -430,7 +430,7 @@ Olhei pro sujeito.
 
 — Precisamos de algo que ela possa reconhecer, Jasmey. Esses documentos não mostram o que aconteceu especificamente com Amanda.
 
-Tinha vontade de pegar o painel do Nox e jogar aquela porra na cara de todos os Dales que conhecia. Queria ver o Vek repetir as mesmas merdas que me dissera na Lebargan depois de olhar pra fotografia daquele menino.
+Tinha vontade de pegar o painel do Nox e jogar aquilo na cara de todos os Dales que conhecia. Queria ver o Vek repetir as mesmas merdas que me dissera na Lebargan depois de olhar pra fotografia daquele menino.
 
 — Guarda tudo, Hardman. Mesmo o que parece não servir pra porra nenhuma.
 
@@ -520,7 +520,7 @@ O engenheiro saiu. Fui atrás do engenheiro, que já tava perto das bancadas de 
 
 — Eu sei quando está brincando. Também sei quando quer que os outros riam de mim.
 
-O sujeito me olhou por um instante. Tinha uma vermelhidão no rosto que eu já vira uma porrada de vezes quando conseguia deixá-lo puto.
+O sujeito me olhou por um instante. Tinha uma vermelhidão no rosto que eu já vira várias vezes quando conseguia deixá-lo puto.
 
 — Você me apresentou a gente que mal conhecia dizendo que eu era insuportável. Já me mandou calar a boca quando estava tentando evitar que se machucasse. E eu continuo fazendo o trabalho porque há pessoas que precisam dele. Não deveria ter de suportar isso para ficar com vocês.
 

@@ -1,4 +1,4 @@
-A tempestade havia se afastado do vale e ainda ocupava uma porrada de espaço na imagem do piloto quando deixamos a superfície de Dekraaz. Conduzi a Costurada pra longe da região indicada e mantive a trajetória até que pudéssemos utilizar os instrumentos sem a interferência das descargas.
+A tempestade havia se afastado do vale e ainda ocupava boa parte do espaço na imagem do piloto quando deixamos a superfície de Dekraaz. Conduzi a Costurada pra longe da região indicada e mantive a trajetória até que pudéssemos utilizar os instrumentos sem a interferência das descargas.
 
 Alcançamos o posto que havíamos marcado no caminho de volta, ainda com a reserva de emergência intacta. O’reilly foi direto ao serviço de mensagens. Queria saber se alguém tinha respondido aos pedidos que deixara nos postos anteriores sobre a mãe, além de procurar notícias da Fera. Demorou tanto a retornar que comecei a achar que o sujeito tinha encontrado algum trabalho melhor naquele lugar.
 
@@ -172,7 +172,7 @@ O careca examinou as duas peças.
 
 Kord deu uma risadinha. Ao tirar a camisa do apoio, encontrou no bolso dela o baralho com as três luas desenhadas no verso. Endireitou a ponta dobrada de uma das cartas e guardou o baralho no bolso interno da própria jaqueta. Dobrou a camisa e colocou-a na bolsa.
 
-Havia uma porrada de coisas que eu teria jogado fora se fossem minhas. O careca guardou quase tudo. Quando encontrei um registro de turnos entre as roupas, mostrei a ele. Kord folheou as anotações, reconheceu alguns dos nomes e disse que levaria uma cópia ao O’reilly antes de guardar o registro junto dos demais pertences.
+Havia um monte de coisas que eu teria jogado fora se fossem minhas. O careca guardou quase tudo. Quando encontrei um registro de turnos entre as roupas, mostrei a ele. Kord folheou as anotações, reconheceu alguns dos nomes e disse que levaria uma cópia ao O’reilly antes de guardar o registro junto dos demais pertences.
 
 O careca esperou junto à porta. Tirei uma das botas que tinha ficado debaixo da cama e a pus na bolsa. Não lembrava de ter visto o Genrir limpar aquelas porras de botas uma vez sequer.
 
@@ -226,7 +226,7 @@ O sujeito me olhou, aparentemente surpreso por eu não ter começado a discutir.
 
 Fui até o convés com O’reilly. Tinha poucas pessoas naquele lugar, e haviam fechado os acessos que levavam às áreas desocupadas da proa. Dotty terminava de distribuir a comida no recinto de Obscuro. O barbudo perguntou se a criatura tinha comido direito enquanto estivemos fora. A mulher disse que andava deixando parte da carne no recipiente.
 
-Quando o bicho chegou perto da grade, estendi a mão devagar. Obscuro ergueu a cabeça, soprou uma porrada de ar quente na minha cara e bateu uma das extremidades das asas contra a proteção.
+Quando o bicho chegou perto da grade, estendi a mão devagar. Obscuro ergueu a cabeça, soprou um bafo de ar quente na minha cara e bateu uma das extremidades das asas contra a proteção.
 
 — Tá de sacanagem comigo, cara.
 
@@ -340,7 +340,7 @@ O piloto auxiliar havia voltado às funções na Fera. Concordamos em deixá-lo 
 
 — Vou deixar dois horários com a Stellar, se ela conseguir arranjar alguém que faça o serviço de mensagens. Se não chegar nada num deles, tenta no outro. Vou manter a Fera onde os transportes consigam nos encontrar.
 
-— Não vai arranjar uma porra de trabalho que precise sair daqui. E vê o que esses caras vão querer que a gente transporte. Não quero a Cyrus atrás de nós outra vez.
+— Não vai arranjar um trabalho que precise sair daqui. E vê o que esses caras vão querer que a gente transporte. Não quero a Cyrus atrás de nós outra vez.
 
 O’reilly começou a rir. Lembrei da pergunta que o Genrir tinha feito naquela prisão.
 

@@ -246,7 +246,7 @@ O caolho chamou Kord antes de se soltar do assento.
 
 Kord assentiu. Seel e Genrir foram até o acesso de manutenção que ficava atrás do compartimento de passageiros. O’reilly se prendeu a um apoio perto da porta, de onde conseguia transmitir as informações entre os dois e Hardman.
 
-Acima da região escura, consegui ver uma porrada de pontos na projeção dos instrumentos. O piloto havia ampliado o mapa do cinturão. Ainda estávamos longe das maiores concentrações de destroços, mas havia uma região que se estendia pra perto de Abissar.
+Acima da região escura, consegui ver vários pontos na projeção dos instrumentos. O piloto havia ampliado o mapa do cinturão. Ainda estávamos longe das maiores concentrações de destroços, mas havia uma região que se estendia pra perto de Abissar.
 
 — É ali que a gente vai.
 

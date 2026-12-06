@@ -14,7 +14,7 @@ Peguei a pistola e o paralisador quântico que tinha trazido da Costurada, vesti
 
 — Tem nave lá fora, Badrock! Tão atirando do lado do terminal.
 
-O careca tentou chamar Vivian. A ruiva não respondeu, mas o comunicador do Buni apareceu entre os registros. Kord chamou o grandalhão e ouviu a voz dele no meio de uma porrada de gritos.
+O careca tentou chamar Vivian. A ruiva não respondeu, mas o comunicador do Buni apareceu entre os registros. Kord chamou o grandalhão e ouviu a voz dele no meio de um monte de gritos.
 
 — Tô com elas!
 
@@ -184,7 +184,7 @@ Pedi ao Seel que fosse com o engenheiro. O androide examinou a região por onde 
 
 Os dois seguiram pela passagem.
 
-Ulysses me chamou. Subimos uma escada que dava acesso a uma das plataformas intermediárias. Conseguia ver gente correndo lá embaixo, entre as oficinas. Algumas das lâmpadas suspensas haviam caído. Havia uma construção junto à parede da cavidade com uma porrada de fumaça saindo de dentro.
+Ulysses me chamou. Subimos uma escada que dava acesso a uma das plataformas intermediárias. Conseguia ver gente correndo lá embaixo, entre as oficinas. Algumas das lâmpadas suspensas haviam caído. Havia uma construção junto à parede da cavidade com muita fumaça saindo de dentro.
 
 Um homem do Império apareceu do outro lado de uma ponte. Atrás dele, outros dois apontavam as armas pros moradores que ainda tentavam descer. Ulysses gritou pra que as pessoas se abaixassem. O primeiro homem disparou, atingindo uma das proteções que separavam a plataforma da passagem inferior.
 
@@ -256,7 +256,7 @@ Estendi a mão de metal na direção da viga. Hardman mandou que não tocasse ne
 
 — Preciso que me ajude a trazer um apoio, Jasmey. Não adianta levantarmos a estrutura se ela cair quando Buni precisar soltá-la.
 
-O engenheiro mostrou a um dos trabalhadores onde poderiam colocar um suporte que June havia recuperado perto das bancadas. Ajudei-o a levar aquela porra até lá. Buni chamou o Seel.
+O engenheiro mostrou a um dos trabalhadores onde poderiam colocar um suporte que June havia recuperado perto das bancadas. Ajudei-o a levar o suporte até lá. Buni chamou o Seel.
 
 — Tá dando pra segurar?
 
@@ -518,7 +518,7 @@ Clutcher balançou a cabeça.
 
 — Não chegou.
 
-Fiquei olhando pro sujeito. Tinha atravessado uma porrada de coisa pra tentar encontrar uma arma que me ajudasse a recuperar Amanda. Se alguém tivesse me oferecido a garota em troca daquilo que eu queria, não sabia direito o que teria respondido antes de ir a Abissar.
+Fiquei olhando pro sujeito. Tinha atravessado muita coisa pra tentar encontrar uma arma que me ajudasse a recuperar Amanda. Se alguém tivesse me oferecido a garota em troca daquilo que eu queria, não sabia direito o que teria respondido antes de ir a Abissar.
 
 Lembrei do que tinha perguntado ao Hardman quando encontramos Silver. Se a menina conseguia fazer alguma coisa com a memória da Amanda. Nem tinha passado pela minha cabeça perguntar à garota o que ela queria.
 

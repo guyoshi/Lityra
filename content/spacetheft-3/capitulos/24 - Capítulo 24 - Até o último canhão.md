@@ -106,7 +106,7 @@ Ele assentiu e ocupou o assento auxiliar. Vega foi até o outro painel. Pedi ao 
 
 A região escura apareceu na imagem da popa. Aos poucos consegui distinguir as torres da Lebargan. A nave havia desativado parte do campo de ocultação e vinha acompanhando nosso deslocamento. A barreira temporal quântica ainda tava intacta ao redor do casco. Dava pra distinguir a distorção da luz junto às torres.
 
-Puta merda. Tinha passado tantas voltas imaginando como voltaria praquela nave. Nunca tinha imaginado que estaria sentado nos controles da Fera, com uma porrada de canhões apontados pra minha antiga casa.
+Puta merda. Tinha passado tantas voltas imaginando como voltaria praquela nave. Nunca tinha imaginado que estaria sentado nos controles da Fera, com um monte de canhões apontados pra minha antiga casa.
 
 — Abre a comunicação na frequência Dale, irmão.
 
@@ -128,7 +128,7 @@ Ela examinou alguma coisa que lhe mostraram fora da imagem.
 
 — Se mantiver a resistência, atacaremos.
 
-— Tem uma porrada de gente nessa nave que nunca te viu na vida. O que vai fazer com eles?
+— Tem muita gente nessa nave que nunca te viu na vida. O que vai fazer com eles?
 
 — Desligue os canhões e entregue a nave. Ninguém da sua tripulação morrerá se obedecer.
 
@@ -184,7 +184,7 @@ Rigel indicou as duas embarcações que se aproximavam. Uma delas havia começad
 
 Vega recebeu a confirmação da doca. A Carvoeira já havia deixado a região, e a mulher pediu que o responsável pelo posto fechasse o acesso.
 
-Virei a Fera na direção da embarcação mais próxima. A porra da nave demorava muito mais pra responder que qualquer subnave que eu conhecia, mas o Rigel sabia distribuir o impulso entre as unidades. Pedi que me ajudasse a concluir a curva.
+Virei a Fera na direção da embarcação mais próxima. A nave demorava muito mais pra responder que qualquer subnave que eu conhecia, mas o Rigel sabia distribuir o impulso entre as unidades. Pedi que me ajudasse a concluir a curva.
 
 — Canhão de prótons da proa, tá me ouvindo?
 
@@ -220,7 +220,7 @@ A Fera recebeu um golpe na região lateral. O painel piscou, e Rigel precisou co
 
 — Não com os propulsores de correção neste estado, Jasmey. As naves estão próximas demais. Não conseguimos estabilizar a trajetória da bolha e teríamos de desligar o restante da proteção para sustentá-la.
 
-Olhei pras indicações de tiro. Aquele era o tipo de coisa que eu não gostava de descobrir no meio de uma porra de batalha.
+Olhei pras indicações de tiro. Aquele era o tipo de coisa que eu não gostava de descobrir no meio de uma batalha.
 
 Outro golpe atingiu a proteção junto à base de um dos mastros. Pela imagem do convés, vi a estrutura entortar e uma parte da vela cair sobre a torre. Uma descarga atravessou a cobertura do posto. A projeção ficou branca. Quando a imagem voltou, havia fogo saindo debaixo das placas e uns sujeitos correndo na direção da escada. Vega chamou os trabalhadores que estavam no convés. Um deles respondeu que parte do caminho até a torre tava obstruída.
 
@@ -352,7 +352,7 @@ O engenheiro virou-se pra mim.
 
 — E quantas pessoas ainda estarão vivas quando esse canhão parar, Jasmey?
 
-O sujeito apontou pra imagem da nave. Havia uma porrada de regiões em vermelho, e as informações de algumas delas já nem apareciam.
+O sujeito apontou pra imagem da nave. Havia várias regiões em vermelho, e as informações de algumas delas já nem apareciam.
 
 Ouvi o homem da proa chamar pelo Kord. Tinha perdido a iluminação no posto. Ouvi a voz da Vega pelo comunicador, chamando os trabalhadores que desciam pras docas. Na imagem de uma das passagens, um homem arrastava outro pelo piso. O teto acima deles se abriu, e a câmera apagou. Olhei pro rosto do careca. O sujeito tinha a mão sobre o comunicador e esperava que eu dissesse o que fazer.
 
@@ -372,7 +372,7 @@ Minha voz saiu pelo alto-falante do comando. O Rigel olhou pra mim.
 
 — Tira a gente da direção da cidade, cara. É a última coisa que preciso que essa porra faça.
 
-O piloto começou a corrigir a trajetória. Acionei os propulsores que ainda respondiam. A porra da Fera mal se moveu.
+O piloto começou a corrigir a trajetória. Acionei os propulsores que ainda respondiam. A Fera mal se moveu.
 
 Zekko chamou Hardman. O homem havia conseguido isolar mais um dos setores, mas precisava sair das máquinas antes que a passagem fosse fechada. Dalia vinha com ele e alguns trabalhadores.
 
@@ -438,7 +438,7 @@ O disparo que atingiu a Fera em seguida fez desaparecer a imagem do visor.
 
 Bati contra o painel antes que conseguisse me segurar. Senti uma dor do caralho no lado esquerdo do corpo e caí junto ao assento. Alguma coisa atingiu a parte de trás da minha cabeça. Ouvi o Rigel gritar, e a luz do comando apagou.
 
-Demorei um pouco pra conseguir abrir os olhos. O pescoço tava quente e molhado. Havia uma luz vermelha perto do chão. A porra da cadeira tava caída do meu lado, e o painel que ficava diante dela havia se partido.
+Demorei um pouco pra conseguir abrir os olhos. O pescoço tava quente e molhado. Havia uma luz vermelha perto do chão. A cadeira tava caída do meu lado, e o painel que ficava diante dela havia se partido.
 
 Kord tava chamando Hardman. Por alguns ectons não ouvi a voz do engenheiro. Tentei me levantar e senti a perna ceder. Seel apareceu na entrada do comando. O androide levantou uma das placas que havia caído junto à passagem e veio na minha direção.
 
@@ -518,7 +518,7 @@ Dotty apareceu perto da entrada da doca. A mulher tinha um corte no braço e vin
 
 — Conseguiu abrir? — perguntou Zekko.
 
-— Começou a abrir. Aí caiu uma porrada de coisa na passagem. Não deu pra voltar.
+— Começou a abrir. Aí caiu um monte de coisa na passagem. Não deu pra voltar.
 
 O sujeito olhou pra região de onde tínhamos vindo. Dotty agarrou-lhe a roupa.
 
@@ -600,7 +600,7 @@ A comunicação do traje emitiu um aviso.
 
 Reconheci a voz do Vek.
 
-Retirei a pistola do suporte e deixei-a no chão. Fiz sinal pro Seel, que desligou a unidade do braço. A abertura se deslocou depois que o painel confirmou a equalização da pressão.
+Retirei a pistola do suporte e deixei-a no chão. Tirei o tricórnio do compartimento do traje e joguei-o ao lado dela. Não ia entregar o chapéu do Tzough pros Dales. Se a Fera ia cair, ele cairia junto. Fiz sinal pro Seel, que desligou a unidade do braço. A abertura se deslocou depois que o painel confirmou a equalização da pressão.
 
 Vek entrou acompanhado de dois Dales. Tava com a arma na mão.
 
@@ -612,13 +612,13 @@ O sujeito parou diante de mim. Olhou pro meu rosto, depois pra pistola no chão.
 
 Um dos homens segurou meu braço, e o outro mandou que Seel mantivesse as mãos onde conseguisse enxergá-las. O androide obedeceu. Passei pela estrutura de acoplamento sem olhar outra vez pro Vek. Ele veio atrás e pediu que o piloto se afastasse.
 
-Quando conseguimos ver a Fera pelo visor, havia pedaços da nave se desprendendo do casco. Uma das torres começou a girar em torno do próprio suporte antes de se soltar. O piloto afastou a subnave dos destroços.
+Quando conseguimos ver a Fera pelo visor, havia pedaços da nave se desprendendo do casco. Uma das torres começou a girar em torno do próprio suporte antes de se soltar. O piloto afastou a subnave dos destroços. O tricórnio do Tzough tinha ficado no piso da câmara, e foi com o resto.
 
 Procurei a Costurada entre as indicações que apareciam na projeção. Tentei encontrar a plataforma inferior. Não conseguia distinguir porra nenhuma daquela parte da nave.
 
 A Fera desapareceu por baixo de uma camada de nuvens. Ainda consegui distinguir uma parte do mastro de proa durante alguns instantes. Depois não consegui ver porra nenhuma.
 
-O Dale que estava comigo pediu que retirasse o traje quando o piloto confirmou a pressão interna. Tirou o tricórnio do compartimento e jogou-o junto às armas que haviam recolhido. Encontrou a chave quando examinou o bolso interno da minha jaqueta. Não fiz nada quando o sujeito retirou a peça e mostrou-a ao Vek. O sujeito guardou-a, tomou minha jaqueta e abriu a comunicação com a Lebargan.
+O Dale que estava comigo pediu que retirasse o traje quando o piloto confirmou a pressão interna. Encontrou a chave quando examinou o bolso interno da minha jaqueta. Não fiz nada quando o sujeito retirou a peça e mostrou-a ao Vek. O sujeito guardou-a, tomou minha jaqueta e abriu a comunicação com a Lebargan.
 
 — Capitã, estamos com Badrock. Encontramos a chave.
 

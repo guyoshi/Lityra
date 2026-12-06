@@ -1,6 +1,6 @@
 O filho da puta ainda tava com a minha caneca.
 
-Reconheci o recipiente quando cheguei à oficina. Tinha amassado uma das bordas na primeira volta em Noxara, quando deixei cair aquela merda perto da cama. Genrir tava sentado junto à bancada, bebendo. Kord ocupava o outro lado da mesa, com uma porrada de pedaços de tecido espalhados diante dele.
+Reconheci o recipiente quando cheguei à oficina. Tinha amassado uma das bordas na primeira volta em Noxara, quando deixei cair o recipiente perto da cama. Genrir tava sentado junto à bancada, bebendo. Kord ocupava o outro lado da mesa, com vários pedaços de tecido espalhados diante dele.
 
 — Essa caneca é minha, Genrir.
 
@@ -38,7 +38,7 @@ O careca recolheu o braço junto ao corpo.
 
 — Não. Essa é pra voltar, porra. A de esperar fica acesa.
 
-Kord tentou outra vez. Hardman havia arranjado os controles e Genrir ensinava os sinais que costumava utilizar quando precisava coordenar os homens das torres sem ocupar o canal do comando. O careca ainda tava tentando decorar aquela merda quando Nox apareceu com um painel debaixo do braço.
+Kord tentou outra vez. Hardman havia arranjado os controles e Genrir ensinava os sinais que costumava utilizar quando precisava coordenar os homens das torres sem ocupar o canal do comando. O careca ainda tava tentando decorar os sinais quando Nox apareceu com um painel debaixo do braço.
 
 — Ô, Badrock, o seu amigo conseguiu uma nave.
 
@@ -352,7 +352,7 @@ Hardman colocou o traje sobre a bancada.
 
 Hardman começou a distribuir as peças. Genrir levou uma delas pro Kord. Fui conferir a minha.
 
-A proteção que o engenheiro havia colocado sobre o ferimento da Lebargan ainda tava presa ao lado do corpo. Conseguia me mover sem sentir aquela porra de dor o tempo inteiro, mas Hardman não gostou quando tentei apertar o traje sozinho. Mandou que soltasse um dos fechos e colocou outra peça junto à região da costela.
+A proteção que o engenheiro havia colocado sobre o ferimento da Lebargan ainda tava presa ao lado do corpo. Conseguia me mover sem sentir aquela dor o tempo inteiro, mas Hardman não gostou quando tentei apertar o traje sozinho. Mandou que soltasse um dos fechos e colocou outra peça junto à região da costela.
 
 — Assim dá pra respirar, baixinho.
 

@@ -1,4 +1,4 @@
-Se não fosse pelo painel, eu não saberia dizer de que lado do planeta estávamos. O piloto da Fera conseguiu nos colocar em uma trajetória ao redor de Abissar, e o Hardman passou uma porrada de tempo examinando as leituras que chegavam ao comando.
+Se não fosse pelo painel, eu não saberia dizer de que lado do planeta estávamos. O piloto da Fera conseguiu nos colocar em uma trajetória ao redor de Abissar, e o Hardman passou um tempão examinando as leituras que chegavam ao comando.
 
 A primeira coisa que quis saber era se conseguiríamos pousar com a Fera. Tinha acabado de encontrar um planeta que mal conseguia enxergar, e não tava particularmente interessado em deixar minha nave em cima de uma pedra que eu não conseguia ver.
 
@@ -134,7 +134,7 @@ A Costurada atravessou uma corrente descendente. Senti a pressão contra as corr
 
 — SUBA! — gritou Seel.
 
-Acionei os propulsores. A nave inclinou-se, e uma porrada de material escuro passou pela câmera lateral. Ouvi um golpe debaixo do casco. O piloto segurou o controle auxiliar e me ajudou a corrigir a inclinação antes que a Costurada virasse de lado.
+Acionei os propulsores. A nave inclinou-se, e uma massa de material escuro passou pela câmera lateral. Ouvi um golpe debaixo do casco. O piloto segurou o controle auxiliar e me ajudou a corrigir a inclinação antes que a Costurada virasse de lado.
 
 — PORRA!
 
@@ -252,7 +252,7 @@ O engenheiro não respondeu. Continuou olhando na direção da estrutura.
 
 O trovão chegou enquanto eu procurava a estrutura com a lanterna. Não consegui iluminar nem o início da elevação.
 
-Veio outro relâmpago. As pontas agora estavam umas atrás das outras. A estrutura havia girado inteira na nossa direção, e uma abertura surgiu debaixo dela. Tinha uma porrada de dentes lá dentro.
+Veio outro relâmpago. As pontas agora estavam umas atrás das outras. A estrutura havia girado inteira na nossa direção, e uma abertura surgiu debaixo dela. Tinha uma fileira de dentes lá dentro.
 
 O clarão durou o suficiente pra que eu visse uma parte do pescoço descer por trás das elevações. As rochas que eu havia utilizado pra calcular a distância continuavam no lugar. A cabeça, porra, tava acima de todas elas.
 
@@ -320,7 +320,7 @@ O chão tremeu. O bicho esmagou a placa e a barra com a ponta de uma das unhas. 
 
 — Agora! — gritou Genrir.
 
-Corremos pra parede. Vivian viu uma fenda junto à base das rochas e puxou Buni pra lá quando a sombra de uma das pernas passou sobre nós. Seel arrastou Hardman pra dentro da fenda pouco antes de a pata atingir o chão. Uma porrada de pedras caiu da borda. O androide protegeu o engenheiro com o braço e recebeu uma das maiores na altura do ombro.
+Corremos pra parede. Vivian viu uma fenda junto à base das rochas e puxou Buni pra lá quando a sombra de uma das pernas passou sobre nós. Seel arrastou Hardman pra dentro da fenda pouco antes de a pata atingir o chão. Várias pedras caiu da borda. O androide protegeu o engenheiro com o braço e recebeu uma das maiores na altura do ombro.
 
 Genrir disparou contra as placas. Duas faíscas apareceram e o bicho nem diminuiu a velocidade.
 
@@ -462,7 +462,7 @@ Seel atravessou a sala e examinou a estrutura caída.
 
 — Há outra passagem atrás desta.
 
-Aproximei-me. A abertura era grande o suficiente pra uma pessoa passar deitada, mas Buni teria uma puta dificuldade pra atravessar. Hardman encontrou um caminho que contornava a estrutura por uma porta lateral. Genrir pediu que o grandalhão ficasse com O’reilly na entrada da sala, de onde conseguiriam acompanhar as duas passagens e nos avisar se precisássemos sair.
+Aproximei-me. A abertura era grande o suficiente pra uma pessoa passar deitada, mas Buni teria muita dificuldade pra atravessar. Hardman encontrou um caminho que contornava a estrutura por uma porta lateral. Genrir pediu que o grandalhão ficasse com O’reilly na entrada da sala, de onde conseguiriam acompanhar as duas passagens e nos avisar se precisássemos sair.
 
 Buni entregou a lanterna de mão a Genrir. O caolho guardou a arma no suporte pra conseguir utilizá-la. Fomos pela porta lateral com Hardman, Seel, Vivian e Kord.
 

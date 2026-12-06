@@ -132,7 +132,7 @@ Kord tava olhando pra porta. Genrir se aproximou dele e fez um gesto indicando o
 
 Hardman ocupou o terminal que o funcionário havia deixado aberto ao sair. A tela ainda mostrava as solicitações de acesso que o homem tinha autorização pra processar. O engenheiro abriu o registro de Nox e tentou localizar a identificação correspondente.
 
-A primeira pesquisa trouxe uma porrada de documentos. Havia relatórios sobre motores, equipamentos de transmissão e unidades de armazenamento. Em vários deles apareciam referências a outras instalações.
+A primeira pesquisa trouxe vários documentos. Havia relatórios sobre motores, equipamentos de transmissão e unidades de armazenamento. Em vários deles apareciam referências a outras instalações.
 
 Apontei para os relatórios que se acumulavam na tela.
 
@@ -226,7 +226,7 @@ Ouvi passos na escada. Amanda apareceu atrás do funcionário, com a mão junto 
 
 — Amanda!
 
-A filha da mãe disparou. Abaixei-me atrás da parede e ouvi o golpe no revestimento. Levei a mão ao cinturão por instinto. A porra da pistola ainda tava na Fera.
+A filha da mãe disparou. Abaixei-me atrás da parede e ouvi o golpe no revestimento. Levei a mão ao cinturão por instinto. A pistola ainda tava na Fera.
 
 — BADROCK! — gritou Genrir, perto de uma porta. — ELA NÃO TÁ DO NOSSO LADO, PORRA!
 
@@ -268,7 +268,7 @@ O barbudo consultou o horário combinado.
 
 — Ainda falta meia hora. Precisamos chegar ao ponto de encontro.
 
-Buni abriu a porta que Hardman havia indicado. Do outro lado, havia uma sala estreita com suportes destinados aos trajes utilizados pelos trabalhadores. Dois deles estavam pendurados junto a um armário aberto. Tiramos os nossos das bolsas e começamos a vestir aquela merda. Seel ficou junto à entrada. Era o único de nós que podia sair sem aquilo.
+Buni abriu a porta que Hardman havia indicado. Do outro lado, havia uma sala estreita com suportes destinados aos trajes utilizados pelos trabalhadores. Dois deles estavam pendurados junto a um armário aberto. Tiramos os nossos das bolsas e começamos a vestir os trajes. Seel ficou junto à entrada. Era o único de nós que podia sair sem aquilo.
 
 Vivian ajudou Kord a prender a proteção das costas. Hardman conferiu os fechos do Buni e pediu que o grandalhão se abaixasse pra ajustar o capacete. O’reilly tava colocando o próprio traje quando ouvimos um golpe na porta pela qual havíamos entrado.
 
@@ -312,7 +312,7 @@ Hardman acionou o bloqueio e apontou pro indicador.
 
 Buni soltou a alça. Coloquei o meu capacete e fechei as conexões junto ao pescoço. O’reilly conferiu a vedação da Vivian. Kord guardou o Cronógrafo no compartimento externo do traje e fechou-o. O engenheiro verificou os indicadores dos trajes e abriu a comunicação entre nós e o receptor de Seel.
 
-Um golpe atravessou a estrutura da câmara. Zarn tava tentando abrir aquela merda do outro lado.
+Um golpe atravessou a estrutura da câmara. Zarn tava tentando abrir a câmara do outro lado.
 
 Hardman iniciou a despressurização. A porta externa só começou a se mover quando o indicador chegou ao limite. A luz do lado de fora atingiu a região onde estávamos, e consegui enxergar o chão cinzento de Silens.
 
@@ -322,7 +322,7 @@ Pisei com força demais e quase fui parar em cima do Buni. O grandalhão agarrou
 
 Kord foi até uma elevação próxima e fez sinal pra que o acompanhássemos. Hardman projetou a posição do ponto de encontro nos nossos visores. Tava mais afastado do que eu gostaria.
 
-— Porra, Hardman, essa merda tá longe. Dá pra chegar lá com o ar que temos?
+— Porra, Hardman, tá longe. Dá pra chegar lá com o ar que temos?
 
 — Controle a respiração e não tente correr. Os indicadores estão dentro do previsto.
 
@@ -420,7 +420,7 @@ O’reilly contou os presentes. Vi Genrir olhar também.
 
 O indicador de pressão ficou verde. Hardman abriu a porta interna, e passamos pro compartimento dos passageiros. Tirei o capacete quando o engenheiro confirmou a pressão e deixei-o sobre um assento. O caolho soltou o próprio capacete e ficou examinando a proteção do Seel.
 
-Havia uma deformação no antebraço do androide. Hardman pediu que não utilizasse o armamento até conseguir examinar aquela merda.
+Havia uma deformação no antebraço do androide. Hardman pediu que não utilizasse o armamento até conseguir examinar o antebraço.
 
 O’reilly chamou Floyd novamente. A resposta demorou. O piloto da Viga Verde disse que continuava no hangar, mas tinham terminado de conferir a carga e mandado que aguardasse a liberação da partida.
 
@@ -432,7 +432,7 @@ Kord recuperou o Cronógrafo do traje e veio até mim.
 
 — Tá tudo aqui, Badrock.
 
-Hardman recuperou o painel da bolsa e começou a conferir os arquivos copiados. Havia registros que não conseguiam ser abertos, outros incompletos e aquela porra de mapa.
+Hardman recuperou o painel da bolsa e começou a conferir os arquivos copiados. Havia registros que não conseguiam ser abertos, outros incompletos e o mapa.
 
 Buni se inclinou para enxergar o mapa.
 

@@ -12,7 +12,7 @@ Vega desceu atrás de mim.
 
 Zekko pediu à Vega que lhe mostrasse o outro dano. Hardman chamou o Zekko de volta e entregou-lhe a relação de equipamentos de que precisaria pra examinar o braço do Seel. O androide desceu da plataforma com os demais, protegendo a parte deformada do antebraço.
 
-O’reilly foi até o comando. Antes de acompanhá-lo, fui guardar o traje e a bolsa no alojamento. Zekko havia separado nossas armas num recipiente no depósito depois de recuperar a Costurada em Luméria. Passei lá pra buscar minha pistola e a adaga. Encontrei Genrir recolhendo as coisas dele e avisei o Kord de que o restante ainda tava guardado. Tava com uma puta vontade de tomar um banho, mas o barbudo já havia começado a procurar os registros de abastecimento.
+O’reilly foi até o comando. Antes de acompanhá-lo, fui guardar o traje e a bolsa no alojamento. Zekko havia separado nossas armas num recipiente no depósito depois de recuperar a Costurada em Luméria. Passei lá pra buscar minha pistola e a adaga. Encontrei Genrir recolhendo as coisas dele e avisei o Kord de que o restante ainda tava guardado. Tava com vontade de tomar um banho, mas o barbudo já havia começado a procurar os registros de abastecimento.
 
 Tínhamos combustível suficiente pra chegar à região que Hardman encontrara em Silens. O problema era o caminho de volta. Um dos pilotos da Fera mostrou a última relação de postos comerciais naquela direção. O mais próximo ficava consideravelmente afastado do cinturão.
 
@@ -34,7 +34,7 @@ O barbudo levantou a cabeça.
 
 — A gente não sabe o que tem lá, Jasmey.
 
-— Tem uma porrada de naves que ninguém tá usando. Alguma coisa deve prestar.
+— Tem um monte de naves que ninguém tá usando. Alguma coisa deve prestar.
 
 Antes de sairmos daquela região, o piloto encontrou um relé comercial que ainda conseguíamos alcançar. O’reilly aproveitou a comunicação pra encaminhar ao contato de Stellar a mensagem destinada à Madame. Chamou Buni, que havia ido verificar as plantas, e deixou que o grandalhão gravasse a própria voz.
 
@@ -76,7 +76,7 @@ O androide depositou o pedaço de metal na bancada. Fiquei olhando pra coisa. Ti
 
 Hardman começou a rir e terminou de prender a placa. Seel ajudou-o a arrumar as ferramentas. O engenheiro veio comigo até a sala onde havia deixado os registros de Silens.
 
-Conseguíamos abrir outros arquivos desde que saímos da instalação, mas boa parte do que tínhamos trazido consistia em fragmentos. Hardman projetou a imagem que havíamos encontrado junto ao mapa. Havia três desenhos de equipamentos que eu não reconhecia, além de uma porrada de números que pareciam servir pra identificar partes de alguma coisa.
+Conseguíamos abrir outros arquivos desde que saímos da instalação, mas boa parte do que tínhamos trazido consistia em fragmentos. Hardman projetou a imagem que havíamos encontrado junto ao mapa. Havia três desenhos de equipamentos que eu não reconhecia, além de vários números que pareciam servir pra identificar partes de alguma coisa.
 
 — Esses aqui foram examinados pelo mesmo setor — explicou ele. — Mas não encontrei um documento que os relacione diretamente à Estrela Silver.
 
@@ -86,7 +86,7 @@ Hardman ampliou o desenho.
 
 — Parece uma unidade de energia. Não sabemos o que alimentava. E lembre-se de que Nastácia já possui uma arma capaz de destruir populações inteiras, Jasmey.
 
-O engenheiro mudou a imagem. Perdi a vontade de brincar com aquela merda.
+O engenheiro mudou a imagem. Perdi a vontade de brincar com aquilo.
 
 — E se estiver atrás da mesma tecnologia que o pessoal de Luméria usa nas memórias? Vai ver descobriu um jeito de fazer a gente gostar dela.
 
@@ -328,7 +328,7 @@ Hardman mandou que procurássemos apoio. Agarrei a estrutura mais próxima.
 
 O impacto veio do outro lado do casco.
 
-Senti o puxão no cabo. A luz do capacete iluminou uma porrada de partículas que se espalharam entre nós. A embarcação começou a mudar de rotação. Uma placa, que até então permanecera encostada a uma parede, desprendeu-se e atravessou a passagem.
+Senti o puxão no cabo. A luz do capacete iluminou uma nuvem de partículas que se espalharam entre nós. A embarcação começou a mudar de rotação. Uma placa, que até então permanecera encostada a uma parede, desprendeu-se e atravessou a passagem.
 
 — BAIXA, BADROCK!
 
@@ -394,7 +394,7 @@ Genrir encontrou uma abertura que dava pro espaço. A nave continuava girando, e
 
 — Tô vendo duas.
 
-— A que tem uma porra de peça torta do lado esquerdo. Vou piscar a luz.
+— A que tem uma peça torta do lado esquerdo. Vou piscar a luz.
 
 O caolho acionou o controle luminoso do traje, repetindo a sequência que havia ensinado ao careca em Silens. Kord confirmou a posição. A Costurada apareceu por um instante e sumiu por trás da estrutura.
 

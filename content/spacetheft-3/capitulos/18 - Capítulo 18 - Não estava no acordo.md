@@ -10,7 +10,7 @@ O careca abriu a projeção do Cronógrafo. O movimento chamou a atenção da me
 
 — Mas olha aqui. É a mesma coisa que tava aparecendo lá fora.
 
-O engenheiro aproximou-se do careca, que diminuiu a iluminação do painel em vez de fechá-lo. Consegui ver a indicação da assinatura registrada em Silens. O Hardman ficou comparando as duas sequências enquanto eu procurava alguma coisa atrás da menina que pudesse estar emitindo aquela porra de sinal.
+O engenheiro aproximou-se do careca, que diminuiu a iluminação do painel em vez de fechá-lo. Consegui ver a indicação da assinatura registrada em Silens. O Hardman ficou comparando as duas sequências enquanto eu procurava alguma coisa atrás da menina que pudesse estar emitindo aquele sinal.
 
 — Tem algum aparelho ligado aí atrás, garota?
 
@@ -168,7 +168,7 @@ O barbudo passou a luz pela parte inferior da estrutura. Hardman indicou a borda
 
 Seel apareceu na passagem. Pedi ao androide que nos ajudasse a retirar a cobertura. O sujeito segurou-a pelas extremidades e deslocou-a até que o Hardman pudesse alcançar os conectores. O engenheiro conseguiu estabelecer comunicação com uma parte do equipamento.
 
-Tinha uma porrada de registros incompletos. Hardman passou de um pro outro, tentando encontrar alguma referência semelhante à que havíamos conseguido na instalação de Silens. Pedi que procurasse alguma coisa que pudesse nos dizer o que tinha sido feito naquela sala.
+Tinha vários registros incompletos. Hardman passou de um pro outro, tentando encontrar alguma referência semelhante à que havíamos conseguido na instalação de Silens. Pedi que procurasse alguma coisa que pudesse nos dizer o que tinha sido feito naquela sala.
 
 Havia uma imagem de uma estrutura circular, com uma série de conexões ligadas à região central. Em seguida apareceu uma identificação que reconheci.
 
@@ -192,7 +192,7 @@ Hardman fez uma cópia do que conseguiu acessar. Seel mostrou-lhe outra parte do
 
 — É a hipótese mais consistente com o que encontramos — respondeu o engenheiro.
 
-— A Nastácia mandou uma porrada de gente atrás dessa menina, Hardman. Que diabo ela quer fazer com ela?
+— A Nastácia mandou um monte de gente atrás dessa menina, Hardman. Que diabo ela quer fazer com ela?
 
 — Não sabemos sequer o propósito da pesquisa, Jasmey. Talvez Nastácia tenha tido acesso a registros que não encontramos.
 
@@ -330,7 +330,7 @@ Ela continuou olhando pro aparelho.
 
 — Ele me ensinava coisas. Quando tinha um aparelho aqui, dava pra enxergar as partes bem pequenas. Eu gostava mais quando ele me ensinava do lado da cama.
 
-Silver foi buscar aquele negócio feito de tiras entrelaçadas que tínhamos visto sobre o apoio. Apertou uma das extremidades, e as tiras se abriram, formando uma porrada de pequenas pontas. Quando soltou os dedos, voltaram a se juntar.
+Silver foi buscar aquele negócio feito de tiras entrelaçadas que tínhamos visto sobre o apoio. Apertou uma das extremidades, e as tiras se abriram, formando várias pontas pequenas. Quando soltou os dedos, voltaram a se juntar.
 
 — Ele fez pra mim. Eu gostava de abrir e fechar, mas uma das tiras soltava toda vez. Ele ficou do meu lado até conseguir fazer ela não soltar mais.
 
@@ -554,7 +554,7 @@ Silver acompanhou as luzes da escotilha com os olhos.
 
 — Você construiu ela, Jasmey?
 
-— Não. Mas roubei uma porrada de nave antes de conseguir essa.
+— Não. Mas roubei um monte de naves antes de conseguir essa.
 
 Silver olhou pro Buni.
 
