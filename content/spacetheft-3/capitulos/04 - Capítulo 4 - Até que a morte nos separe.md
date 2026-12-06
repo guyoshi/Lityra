@@ -12,7 +12,7 @@ Buni, que havia nos acompanhado até a doca, pediu que eu entregasse o chapéu a
 
 Buni me devolveu o tricórnio.
 
-Tínhamos levado mais de uma volta pra chegar à região indicada pelos contratantes da Arca do Poente. O acesso por onde Luna havia entrado na Fera continuava fechado. Zekko e Hardman queriam aproveitar o tempo em que ficaríamos ali pra substituir algumas conexões da doca e terminar o teste que começara naquela porra de confusão.
+Tínhamos levado mais de uma volta pra chegar à região indicada pelos contratantes da Arca do Poente. O acesso por onde Luna havia entrado na Fera continuava fechado. Zekko e Hardman queriam aproveitar o tempo em que ficaríamos ali pra substituir algumas conexões da doca e terminar o teste que começara naquela confusão.
 
 O’reilly havia recebido uma relação dos volumes que deveríamos procurar. O pessoal do comando localizou alguns destroços perto da última posição informada, mas nenhuma embarcação que correspondesse às dimensões do transporte. Teríamos de examinar a região com uma das subnaves.
 
@@ -130,7 +130,7 @@ Terminei a aproximação. A unidade de acoplamento da Arca respondeu quando Seel
 
 Tinha um sujeito esperando por nós.
 
-Usava um casaco azul, todo sujo nas mangas, com uma porrada de botões dourados. O tecido perto do peito estava rasgado. Demorei um pouco pra perceber que não havia carne por baixo daquela merda. Entre as duas partes do casaco dava pra enxergar umas costelas.
+Usava um casaco azul, todo sujo nas mangas, com um monte de botões dourados. O tecido perto do peito estava rasgado. Demorei um pouco pra perceber que não havia carne por baixo daquela merda. Entre as duas partes do casaco dava pra enxergar umas costelas.
 
 O sujeito tirou o chapéu.
 
@@ -250,7 +250,7 @@ O’reilly colocou o manifesto sobre a mesa.
 
 — Precisamos encontrar estes volumes. Os donos autorizaram o pagamento de uma parte da carga, desde que apresentemos o registro de recuperação.
 
-Ruby puxou o painel. Tentou ampliá-lo com dois dedos, mas um deles tinha uma proteção metálica presa na ponta e não conseguiu fazer a porra da tela responder.
+Ruby puxou o painel. Tentou ampliá-lo com dois dedos, mas um deles tinha uma proteção metálica presa na ponta e não conseguiu fazer a tela responder.
 
 — Malvox, vê aí.
 
@@ -290,7 +290,7 @@ O careca acompanhou baixinho as primeiras notas. Um dos piratas bateu os dedos n
 
 Ruby acabou concordando em nos levar até o compartimento de carga, desde que ajudássemos a trazer de lá um recipiente que pertencia à tripulação. Queria também que O’reilly entregasse uma mensagem aos contratantes. O barbudo pediu que a gravasse no painel.
 
-— Posso gravar depois. Primeiro vamos buscar a porra das coisas.
+— Posso gravar depois. Primeiro vamos buscar as coisas.
 
 Seguimos o capitão por uma passagem que descia em direção à popa. Malvox ficou na sala com os outros. Genrir veio atrás carregando o baralho que havia conseguido ganhar num jogo que eu nem sequer vira começar. Espalhou as cartas na mão. Havia três luas desenhadas no verso, e uma das cartas tava com a ponta dobrada.
 
@@ -320,7 +320,7 @@ Kord virou-se pra mim.
 
 — Vai buscar os trajes, então. O Genrir te ajuda.
 
-O careca ficou tão feliz com a porra da tarefa que saiu imediatamente. O’reilly pediu que Ruby mostrasse o registro dos compartimentos. O capitão conhecia bem a Arca, embora não soubesse operar o painel que o barbudo lhe entregou. Indicou a disposição das bancadas de armazenamento e explicou onde ficava a caixa que procurava.
+O careca ficou tão feliz com a tarefa que saiu imediatamente. O’reilly pediu que Ruby mostrasse o registro dos compartimentos. O capitão conhecia bem a Arca, embora não soubesse operar o painel que o barbudo lhe entregou. Indicou a disposição das bancadas de armazenamento e explicou onde ficava a caixa que procurava.
 
 Seel encontrou uma passagem de manutenção que permitiria transferir a carga até a região pressurizada sem abrir a escotilha principal. Tínhamos de liberar espaço e usar a pequena plataforma que corria por um trilho junto à parede. O motor da plataforma ainda recebia energia, mas o controle não respondia.
 
@@ -354,7 +354,7 @@ O’reilly pediu que não começássemos a comparar as embarcações. Quando Kor
 
 Prendi o aparelho na alça do traje. O careca pediu que Vivian ficasse com a manta e começou a vestir o traje. A ruiva permaneceu na região pressurizada com O’reilly. Seel verificou os fechos dos nossos trajes antes de prender um cinto de segurança ao próprio corpo e entrar conosco na pequena câmara de transferência. O capitão ficou junto aos controles do lado de fora.
 
-Do outro lado, havia uma porrada de coisas flutuando. A gravidade artificial daquela seção tava inoperante. Prendemos os cabos de segurança aos pontos de fixação junto à entrada e começamos a retirar os volumes que obstruíam o trilho. Kord localizou a primeira identificação correspondente ao manifesto. Genrir encontrou outras duas perto da parede oposta.
+Do outro lado, havia um monte de coisas flutuando. A gravidade artificial daquela seção tava inoperante. Prendemos os cabos de segurança aos pontos de fixação junto à entrada e começamos a retirar os volumes que obstruíam o trilho. Kord localizou a primeira identificação correspondente ao manifesto. Genrir encontrou outras duas perto da parede oposta.
 
 Seel chegou à plataforma e retirou a proteção do motor. Mandou que ninguém tentasse movimentá-la enquanto examinava a ligação.
 
@@ -394,7 +394,7 @@ O cabo que mantinha nosso suporte preso à parede começou a se esticar. Seel em
 
 Genrir conseguiu prender um dos recipientes menores ao cabo que carregava. Empurrei o que tava mais perto da entrada. O’reilly abriu a câmara pelo controle do outro lado. Kord entrou primeiro, seguido por Genrir, e Seel ajudou a passar os dois volumes. Uma das caixas maiores bateu na parede atrás de mim. O cabo puxou meu corpo, e consegui me apoiar na moldura da escotilha. Seel segurou a parte traseira do meu traje e me empurrou pra dentro.
 
-Quando o indicador permitiu abrir a porta interna, Ruby tava esperando por nós. Tinha uma porrada de gente atrás dele, alguns com armas, outros tentando descobrir o que havia acontecido. Vivian se aproximou de Kord assim que o careca tirou o capacete. O sujeito tava com a respiração pesada, mas conseguiu se levantar sozinho.
+Quando o indicador permitiu abrir a porta interna, Ruby tava esperando por nós. Tinha muita gente atrás dele, alguns com armas, outros tentando descobrir o que havia acontecido. Vivian se aproximou de Kord assim que o careca tirou o capacete. O sujeito tava com a respiração pesada, mas conseguiu se levantar sozinho.
 
 — Algum idiota ligou os propulsores? — perguntei.
 
