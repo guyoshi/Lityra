@@ -530,7 +530,7 @@ Saímos juntos. Buni e O’reilly nos esperavam perto da passagem. Genrir entreg
 
 Prendi os cabos dos trajes novamente. Vivian não quis fixá-los diretamente à menina. Ela passou uma das extremidades por uma alça da cobertura que Silver usava e mostrou como podia soltá-la. A menina apertou a mão da ruiva.
 
-Quando chegamos à parte externa, a chuva tava caindo pra caralho. Silver caminhava com bastante cuidado por entre as pedras, escolhendo lugares que pareciam firmes antes de apoiar o pé. De vez em quando indicava uma depressão pra Vivian. Seel conseguia identificar a maior parte delas, e o Kord ajudou a comparar o percurso com o que havíamos registrado na vinda.
+Quando chegamos à parte externa, chovia pra valer. Silver caminhava com bastante cuidado por entre as pedras, escolhendo lugares que pareciam firmes antes de apoiar o pé. De vez em quando indicava uma depressão pra Vivian. Seel conseguia identificar a maior parte delas, e o Kord ajudou a comparar o percurso com o que havíamos registrado na vinda.
 
 A garota parou perto da abertura que havíamos contornado. A água escorria pra dentro dela, e o terreno da esquerda tinha começado a ceder.
 
