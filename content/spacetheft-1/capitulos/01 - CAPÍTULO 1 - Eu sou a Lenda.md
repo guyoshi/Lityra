@@ -170,7 +170,7 @@ Com Nastácia era diferente. Ela dizia: “Complete a missão, seja discreto, ma
 
 — Ok, capitão. Vamos seguir o manual — sussurrei, mais para mim do que para eles.
 
-Acendi a lanterna na direção de um deles. O coitado nem conseguia se virar pra fugir da luz. Tive que olhar pro chão pra lembrar onde tinha encontrado os dois quando entrei. Era a casa deles, afinal. Eu é que tinha invadido aquela porra.
+Acendi a lanterna na direção de um deles. O coitado nem conseguia se virar pra fugir da luz. Tive que olhar pro chão pra lembrar onde tinha encontrado os dois quando entrei. Era a casa deles, afinal. Eu é que tinha entrado sem permissão.
 
 Foi então que a Terceira Regra passou pela minha mente, uma que ninguém falava muito:
 
