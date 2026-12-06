@@ -42,7 +42,7 @@ Fui pra cabine, onde Amanda tinha projetado a imagem da Fera Sideral sobre a mes
 
 — Lembra por onde levaram a gente pra dentro, Kord?
 
-— Aí, por essa merda de abertura. — O careca apontou pro ventre da nave. — Tinha outra perto dos oficiais, mas trabalhador que chegasse perto dela tava fodido.
+— Aí, por essa abertura. — O careca apontou pro ventre da nave. — Tinha outra perto dos oficiais, mas trabalhador que chegasse perto dela tava fodido.
 
 Amanda aumentou a imagem até que os pixels começassem a aparecer e pediu que Kord identificasse a seção das máquinas na imagem.
 
