@@ -340,7 +340,7 @@ Kurt sorriu.
 
 Sentei na cadeira à frente dos dois. Lembrava de Hardman me contando das viagens com o pai e a irmã.
 
-— O sujeito levou o Hardman pra conhecer a galáxia. Imagina ter esse cara do lado o tempo inteiro perguntando como funciona cada coisa da nave.
+— O sujeito levou o Hardman pra conhecer a galáxia. Imagina ter esse cara do lado o tempo inteiro perguntando como funciona cada peça da nave.
 
 Kurt sorriu pro engenheiro.
 
