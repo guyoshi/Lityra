@@ -260,7 +260,7 @@ O’reilly mostrou a relação da carga que havíamos recuperado.
 
 — Temos dois volumes da Arca. Um deles corresponde aos componentes de armazenamento de energia. Vou conferir o conteúdo antes de mandar o relatório aos contratantes.
 
-— E a gente não pode usar essa merda?
+— E a gente não pode usar isso?
 
 — Precisamos acertar quais peças serão nossa parte do pagamento, irmão. Foi o que combinamos.
 
@@ -422,7 +422,7 @@ Contei o que tínhamos encontrado e expliquei que pretendíamos verificar uma re
 
 Hardman explicou quais unidades ainda funcionavam. Genrir confirmou que tínhamos gente pra operar algumas das torres, mas precisaríamos distribuir o pessoal antes de qualquer confronto. Uma mulher que trabalhava nos alojamentos perguntou se seria obrigada a embarcar na subnave de abordagem.
 
-— Não — respondi. — Quem quiser ficar aqui, fica. Quem quiser sair quando encontrarmos um porto, sai. Só não quero que levem a porra das máquinas junto.
+— Não — respondi. — Quem quiser ficar aqui, fica. Quem quiser sair quando encontrarmos um porto, sai. Só não quero que levem as máquinas junto.
 
 Zekko soltou uma risada. O homem tava com uma proteção sobre o corte na testa.
 
