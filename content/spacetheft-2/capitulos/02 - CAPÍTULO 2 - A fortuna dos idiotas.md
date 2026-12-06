@@ -280,7 +280,7 @@ Em uma estação comercial, tínhamos trocado uma pequena parte do gerbe por cr�
 
 Enquanto ele fazia contas, eu descobri que havia lugares onde o rum era servido em copos que mudavam de temperatura conforme a bebida. Kord descobriu um mercado inteiro de carnes defumadas. O’reilly passou uma tarde numa feira comprando presentes pra mãe. Buni adquiriu um punhado de sementes de uma fruta que conhecia da época em que vivia na fazenda.
 
-— Vai plantar onde essa porra, Buni? Dentro da nave?
+— Vai plantar isso onde, Buni? Dentro da nave?
 
 — Queria perguntar pro Hardman se dá pra fazer num vaso. Lá na fazenda a gente plantava direto no chão.
 
