@@ -482,7 +482,7 @@ Ulysses virou-se pra ela.
 
 O homem não respondeu.
 
-Nox perguntou ao Hardman se havia conseguido identificar os pontos de acesso da Lebargan que conhecia. O engenheiro abriu os registros que tinha conservado desde que a gente esteve naquela merda de nave.
+Nox perguntou ao Hardman se havia conseguido identificar os pontos de acesso da Lebargan que conhecia. O engenheiro abriu os registros que tinha conservado desde que a gente esteve naquela nave.
 
 — Tenho parte da estrutura. Algumas regiões foram modificadas durante a recuperação de Belzetar. Só poderei verificar as diferenças quando estivermos suficientemente próximos.
 
