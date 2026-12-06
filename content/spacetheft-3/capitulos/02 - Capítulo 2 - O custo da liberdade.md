@@ -400,7 +400,7 @@ O grandalhão examinou a bandeja e mostrou os recipientes que aproveitara da ant
 
 — Quando o Hardman arrumar a energia, posso botar mais umas aqui, Jasmey.
 
-— O’reilly ia ficar feliz pra caralho se a gente não precisasse comprar comida, mestre de cultivo.
+— O’reilly ia ficar feliz da vida se a gente não precisasse comprar comida, mestre de cultivo.
 
 Buni sorriu.
 
