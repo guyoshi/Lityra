@@ -24,7 +24,7 @@ Luna entrou com Hex. A mulher de cabelo prateado trazia o recibo da oficina onde
 
 — E ainda tem uma porta pra pagar — disse Hex, colocando o recibo bem na frente do meu painel.
 
-— Porra, a oficina não tinha uma usada?
+— A oficina não tinha uma usada?
 
 — Foi o que pedi, querido — respondeu Luna. — A Hex fez questão de me mostrar quanto custava uma nova. Quase fiquei com pena de você.
 
@@ -432,7 +432,7 @@ O bicho abriu as abas da cabeça. Buni baixou as mãos e virou um pouco o corpo.
 
 — Não corre, Grall. Acho que ele tá com medo.
 
-O grandalhão continuou falando baixo no meio daquela porra de barulho.
+O grandalhão continuou falando baixo no meio daquela barulheira.
 
 Genrir tava escondido atrás de uma pilha de recipientes.
 
