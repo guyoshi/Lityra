@@ -26,7 +26,7 @@ Olhei pra baixo. Tava nu, pisando na própria calça.
 
 Parei com uma perna dentro da calça.
 
-— Olha só. O Hardman falando palavrão de novo.
+— Gostei mais dessa última parte do aviso.
 
 — É, Jasmey. Conseguiu. Estou perdendo a paciência de uma maneira que nem sabia ser possível.
 
@@ -298,7 +298,7 @@ Ela me empurrou com tanta força que quase caí de novo. Um homem me segurou por
 
 Hardman tava do outro lado do salão, tentando se livrar de uma mulher que o agarrava pela gola. Ele conseguiu se soltar e veio na minha direção.
 
-Um porco passou entre meus pés. Tropecei no bicho e consegui me segurar numa mesa. De onde tinha saído um porco naquela porra de bar?
+Um porco passou entre meus pés. Tropecei no bicho e consegui me segurar numa mesa. De onde tinha saído um porco naquele bar?
 
 Kord chegou perto de mim e abriu caminho até a porta. Um bêbado ergueu uma arma, pronto pra atirar no meio da multidão. Acertei um golpe na cabeça do sujeito e apanhei a pistola antes que caísse.
 
