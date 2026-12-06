@@ -12,7 +12,7 @@ Ela voltou o rosto pro painel.
 
 O barbudo olhou pra mim. Ergui os ombros.
 
-— No momento, almirante, tem uma porrada de gente comandando alguma coisa nessa nave — falei.
+— No momento, almirante, tem um monte de gente comandando alguma coisa nessa nave — falei.
 
 A mulher não achou graça. O’reilly voltou a falar.
 
@@ -548,7 +548,7 @@ Genrir jogou um pedaço de pano nele. Buni apontou pra mim.
 
 — O Jasmey sabe pilotar a Fera?
 
-— Sei pilotar uma porrada de coisas, Buni. Essa aqui ainda tenho que aprender.
+— Sei pilotar um monte de coisas, Buni. Essa aqui ainda tenho que aprender.
 
 Hardman assentiu.
 
@@ -576,7 +576,7 @@ Genrir me entregou o tricórnio.
 
 Genrir sorriu. O’reilly anotou o nome dele depois que os operadores presentes concordaram.
 
-— E quem vai cuidar do dinheiro dessa porra? — perguntei.
+— E quem vai cuidar do dinheiro da nave? — perguntei.
 
 O Kord apontou pro barbudo. Vários trabalhadores concordaram.
 
