@@ -42,7 +42,7 @@ Ele tinha a camisa manchada de graxa e sangue. Vivian saiu de trás do Kord, apo
 
 — Tô bem. Bati a cabeça quando tentaram me fechar dentro do posto.
 
-O’reilly perguntou quem havia feito aquilo. Zekko deu o nome de dois homens que trabalhavam nas docas desde o tempo de Tzough. Um deles costumava usar uma porrada de anéis nos dedos. Eu me lembrava do sujeito. Genrir também.
+O’reilly perguntou quem havia feito aquilo. Zekko deu o nome de dois homens que trabalhavam nas docas desde o tempo de Tzough. Um deles costumava usar um monte de anéis nos dedos. Eu me lembrava do sujeito. Genrir também.
 
 — Aquele filho da puta da torre?
 
@@ -80,7 +80,7 @@ Tentei encontrar o estojo do Astrolábio. Não tava no lugar em que o engenheiro
 
 — Hardman! — gritei.
 
-Kord abriu o armário junto à bancada. Tinha uma porrada de cabos lá dentro, mas nenhum sinal do engenheiro. Seel examinou uma das proteções que tinham caído no piso.
+Kord abriu o armário junto à bancada. Tinha vários cabos lá dentro, mas nenhum sinal do engenheiro. Seel examinou uma das proteções que tinham caído no piso.
 
 — Há marcas recentes de impacto na parede. Alguém tentou abrir o compartimento inferior.
 
@@ -152,7 +152,7 @@ O engenheiro ergueu a cabeça.
 
 Mordi a língua.
 
-Buni começou a falar de uma porrada de coisas que o pessoal havia levado. Tentara impedir que entrassem na estufa porque estavam usando os recipientes da cozinha pra transportar peças. Um dos homens puxou o balde que o grandalhão utilizava pra molhar as plantas e jogou parte da água no corredor.
+Buni começou a falar das coisas que o pessoal havia levado. Tentara impedir que entrassem na estufa porque estavam usando os recipientes da cozinha pra transportar peças. Um dos homens puxou o balde que o grandalhão utilizava pra molhar as plantas e jogou parte da água no corredor.
 
 — As minhas sementes, Hardman! Preciso ver as minhas sementes!
 
@@ -408,7 +408,7 @@ O’reilly devolveu-me a chave.
 
 Concordei. Vivian segurou minha mão antes que guardasse a chave. Apontou pra peça, depois fez o sinal que costumava utilizar quando queria falar da Amanda.
 
-— É, ruiva. A primeira coisa que quero fazer quando encontrar aquela porra de nave é tirar a mulher de lá.
+— É, ruiva. A primeira coisa que quero fazer quando encontrar aquela nave é tirar a mulher de lá.
 
 O Hardman assentiu. Guardei a peça na jaqueta, e o O’reilly saiu pra chamar o restante do pessoal.
 
@@ -438,7 +438,7 @@ O homem soltou o ar pelo nariz.
 
 — Mostra, então. Melhor descobrir aqui do que lá dentro.
 
-O’reilly anotou os nomes. Hardman insistiu que precisaríamos verificar as condições da embarcação antes de decidir quem iria. Ninguém naquela sala tinha uma porrada de coisa pra ganhar se acabássemos espalhados pelos destroços da Lebargan. Pedi que o barbudo deixasse a relação disponível pra quem quisesse mudar de ideia.
+O’reilly anotou os nomes. Hardman insistiu que precisaríamos verificar as condições da embarcação antes de decidir quem iria. Ninguém naquela sala tinha muita coisa pra ganhar se acabássemos espalhados pelos destroços da Lebargan. Pedi que o barbudo deixasse a relação disponível pra quem quisesse mudar de ideia.
 
 Buni ergueu a mão.
 
@@ -514,7 +514,7 @@ Genrir pegou uma das cartas que trouxera da Arca.
 
 O caolho guardou a carta, rindo. Seguimos viagem com Kord examinando o Cronógrafo e Genrir na vigilância da popa.
 
-Eu aproveitei o tempo em que não precisava pilotar pra conferir se a chave continuava dentro da jaqueta. A porra da peça continuava lá, tão pequena que ainda me custava acreditar que podia ter alguma coisa a ver com o comando da Lebargan. Não conseguia imaginar o Sr. Peron me entregando aquele negócio se pretendesse que eu destruísse a nave. O velho nunca tinha falado comigo a respeito do que faria se Nastácia acordasse.
+Eu aproveitei o tempo em que não precisava pilotar pra conferir se a chave continuava dentro da jaqueta. A peça continuava lá, tão pequena que ainda me custava acreditar que podia ter alguma coisa a ver com o comando da Lebargan. Não conseguia imaginar o Sr. Peron me entregando aquele negócio se pretendesse que eu destruísse a nave. O velho nunca tinha falado comigo a respeito do que faria se Nastácia acordasse.
 
 Guardei a chave antes que alguém chegasse.
 
