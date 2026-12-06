@@ -180,7 +180,7 @@ Hardman se levantou pra enxergar as estruturas que sustentavam as velas. O sujei
 
 — Qual delas?
 
-Ele apontou. Tinha uma porrada de coisas que queria mostrar ao engenheiro, mas os vigias começaram a transmitir as instruções de pouso e precisei me concentrar.
+Ele apontou. Tinha um monte de coisas que queria mostrar ao engenheiro, mas os vigias começaram a transmitir as instruções de pouso e precisei me concentrar.
 
 O’reilly observava as plataformas junto ao convés.
 
@@ -238,7 +238,7 @@ O guarda olhou pro equipamento da perna do androide.
 
 Vek ficou olhando pros dois. Depois pediu que o guarda permanecesse na doca e indicou o caminho.
 
-Subimos por uma passagem que eu tinha atravessado uma porrada de vezes carregando as coisas que conseguia roubar durante as missões. O cheiro era o mesmo. Havia gente levando peças de um lado pro outro, crianças acompanhadas por Dales mais velhos e um sujeito sentado numa caixa, consertando o fecho de uma bota. Quase pedi que o cara me arranjasse uma daquelas quando percebi que era pra um moleque.
+Subimos por uma passagem que eu tinha atravessado tantas vezes carregando as coisas que conseguia roubar durante as missões. O cheiro era o mesmo. Havia gente levando peças de um lado pro outro, crianças acompanhadas por Dales mais velhos e um sujeito sentado numa caixa, consertando o fecho de uma bota. Quase pedi que o cara me arranjasse uma daquelas quando percebi que era pra um moleque.
 
 O’reilly teve de se afastar pra deixar passar um grupo de crianças. Uma delas olhou pro tricórnio, depois pro meu braço. Tava com uma faixa da Ala 66 presa à roupa.
 
@@ -388,7 +388,7 @@ O’reilly segurou meu braço esquerdo.
 
 — Nós combinamos uma coisa, irmão.
 
-Olhei de novo pro salão. Finch ainda discutia com um dos guardas. Eu tinha acabado de encontrar a Lebargan depois de tanto tempo procurando aquela merda. Precisava falar com a Nastácia. Precisava saber onde tava a Amanda.
+Olhei de novo pro salão. Finch ainda discutia com um dos guardas. Eu tinha acabado de encontrar a Lebargan depois de tanto tempo procurando por ela. Precisava falar com a Nastácia. Precisava saber onde tava a Amanda.
 
 — Só vou conversar com ela.
 
@@ -576,7 +576,7 @@ Amanda tava no corredor lateral. Tinha o cabelo preso, uma espada na mão e o un
 
 — AMANDA!
 
-Corri na direção dela. Desde Lylac, tinha imaginado aquele momento uma porrada de vezes. Na minha cabeça, precisava arrombar uma porta, derrubar um monte de Dales e carregar aquela filha da mãe de volta pra Fera. E lá tava ela, de pé, sem ninguém segurando seus braços. Tive uma vontade desgraçada de rir. Nem precisava tirar a arma da mão dela. A Amanda podia lutar do meu lado.
+Corri na direção dela. Desde Lylac, tinha imaginado aquele momento tantas vezes. Na minha cabeça, precisava arrombar uma porta, derrubar um monte de Dales e carregar aquela filha da mãe de volta pra Fera. E lá tava ela, de pé, sem ninguém segurando seus braços. Tive uma vontade desgraçada de rir. Nem precisava tirar a arma da mão dela. A Amanda podia lutar do meu lado.
 
 — Vem, querida! A gente tá saindo daqui!
 
@@ -606,7 +606,7 @@ Tentei segurar o pulso dela. A mulher afastou minha mão e bateu com o cabo da e
 
 — Para com essa merda!
 
-Ela veio outra vez. Conhecia aquele jeito de lutar. Tínhamos passado uma porrada de tempo praticando juntos. Sabia onde ela costumava colocar o pé antes de atacar e a maneira como mudava a posição da lâmina quando o sujeito tentava desarmá-la. Não consegui fazer nada direito. Tava tão preocupado em não acertá-la que deixei o lado esquerdo aberto.
+Ela veio outra vez. Conhecia aquele jeito de lutar. Tínhamos passado muito tempo praticando juntos. Sabia onde ela costumava colocar o pé antes de atacar e a maneira como mudava a posição da lâmina quando o sujeito tentava desarmá-la. Não consegui fazer nada direito. Tava tão preocupado em não acertá-la que deixei o lado esquerdo aberto.
 
 A ponta da espada entrou de lado, abaixo das costelas, antes que eu conseguisse me afastar.
 
