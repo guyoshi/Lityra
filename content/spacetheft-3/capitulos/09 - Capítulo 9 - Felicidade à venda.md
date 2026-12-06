@@ -54,7 +54,7 @@ Um dos homens ouviu o que eu disse.
 
 — Vai tomar no cu, Badrock.
 
-O homem riu e chamou o companheiro. Disse que havia enfrentado um bicho daqueles numa região distante das rotas comerciais. Contou como havia atravessado uma tempestade junto com outros caçadores, até encontrarem a criatura perto de um conjunto de rochas. A descrição era boa pra caralho. Quis saber quanto tinham recebido pela captura.
+O homem riu e chamou o companheiro. Disse que havia enfrentado um bicho daqueles numa região distante das rotas comerciais. Contou como havia atravessado uma tempestade junto com outros caçadores, até encontrarem a criatura perto de um conjunto de rochas. A descrição era boa mesmo. Quis saber quanto tinham recebido pela captura.
 
 — Não sei — respondeu ele. — A lembrança acaba quando os outros chegam perto da criatura. Comprei essa parte aqui.
 
