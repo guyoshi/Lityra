@@ -8,7 +8,7 @@ O sujeito olhou pras torres da Lebargan.
 
 — Se quiser trazer mais coisa de lá, fala comigo. A Vega tá acertando uns serviços pra Costurada.
 
-— Pode deixar, cara. E agradece ao seu amigo por ter deixado a gente usar essa porra de nave.
+— Pode deixar, cara. E agradece ao seu amigo por ter deixado a gente usar a nave.
 
 O piloto apareceu junto à entrada da embarcação.
 
@@ -80,7 +80,7 @@ O homem agradeceu. Uma das crianças saiu do alojamento e chamou-o pelo nome. Br
 
 Olhei pro braço do Dock. O rapaz havia ficado com uma marca mais clara junto ao pulso.
 
-— Ainda estranha ficar sem essa porra?
+— Ainda estranha ficar sem isso?
 
 — Toda vez que quero falar com alguém, olho pro braço primeiro.
 
