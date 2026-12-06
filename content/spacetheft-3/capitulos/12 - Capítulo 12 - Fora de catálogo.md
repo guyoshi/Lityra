@@ -326,7 +326,7 @@ Nox olhou pra mim.
 
 — Tô procurando essa merda há um bom tempo.
 
-O sujeito abriu um registro comercial que havia recuperado de um equipamento. Passou por uma porrada de linhas até encontrar uma identificação.
+O sujeito abriu um registro comercial que havia recuperado de um equipamento. Passou por várias linhas até encontrar uma identificação.
 
 ESTRELA SILVER.
 
@@ -402,7 +402,7 @@ Kord puxou uma cadeira pra junto da mesa. Um dos trabalhadores tinha um instrume
 
 — TÔ CANTANDO MELHOR QUE VOCÊ!
 
-O homem do outro lado da mesa começou a rir. Kord bateu duas vezes no instrumento e recomeçou. Na segunda tentativa, tinha uma porrada de gente cantando junto. O’reilly acabou acompanhando o refrão, embora não conhecesse a letra inteira.
+O homem do outro lado da mesa começou a rir. Kord bateu duas vezes no instrumento e recomeçou. Na segunda tentativa, tinha um monte de gente cantando junto. O’reilly acabou acompanhando o refrão, embora não conhecesse a letra inteira.
 
 Genrir pegou a garrafa de necroriano.
 
