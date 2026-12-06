@@ -324,7 +324,7 @@ Nox olhou pra mim.
 
 — A Stellar disse que você tava perguntando por isso.
 
-— Tô procurando essa merda há um bom tempo.
+— Tô procurando isso há um bom tempo.
 
 O sujeito abriu um registro comercial que havia recuperado de um equipamento. Passou por várias linhas até encontrar uma identificação.
 
