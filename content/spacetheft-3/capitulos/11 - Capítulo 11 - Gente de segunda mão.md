@@ -88,7 +88,7 @@ Stellar apontou pra minha bolsa.
 
 A mulher me ofereceu uma cobertura de tecido que os trabalhadores usavam pra proteger a cabeça durante as viagens. Guardei o tricórnio dentro da minha bolsa.
 
-Kord começou a rir quando coloquei aquela merda.
+Kord começou a rir quando coloquei aquilo.
 
 — Tá bonito, Badrock.
 
