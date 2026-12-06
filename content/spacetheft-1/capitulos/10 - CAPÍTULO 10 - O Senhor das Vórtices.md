@@ -306,7 +306,7 @@ Atravessei os corredores. Quase dei de cara com dois piratas numa passagem, mas 
 
 Carreguei pedra até ouvir a trombeta de novo. Dessa vez, deixei todo mundo correr pro refeitório. Fiquei num canto, tentando calcular quanto tempo tinha passado.
 
-Olhei pros homens que continuavam trabalhando sob chicotadas, depois pras estrelas acima do convés. Se conseguisse uma nave minha, ia poder ir pra qualquer uma delas. Depois de acabar com o Jelles e tirar quem quisesse sair da Lebargan, claro. Tava imaginando a porra do nome que daria à nave quando ouvi um estrondo. As velas solares se fecharam de uma vez, e tudo que não tava preso ao convés voou pra frente, inclusive eu.
+Olhei pros homens que continuavam trabalhando sob chicotadas, depois pras estrelas acima do convés. Se conseguisse uma nave minha, ia poder ir pra qualquer uma delas. Depois de acabar com o Jelles e tirar quem quisesse sair da Lebargan, claro. Tava imaginando o nome que daria à nave quando ouvi um estrondo. As velas solares se fecharam de uma vez, e tudo que não tava preso ao convés voou pra frente, inclusive eu.
 
 Agarrei uma pilastra com a mão de metal. Vi outros homens passarem direto por mim e serem lançados contra a barreira temporal quântica. O campo gravitacional os esticou até despedaçá-los. Apertei a pilastra com mais força. Se a Engenheira tivesse reconstruído meu braço original, provavelmente teria acabado de morrer de novo.
 
