@@ -14,7 +14,7 @@ Hardman colocou o painel sobre a estrutura e aproximou a cadeira.
 
 Olhei em volta. O piloto da Boêmia havia conseguido arranjar lugar pra todo mundo, mas quem precisasse ir de uma extremidade do compartimento de carga à outra tinha de passar por cima de alguma coisa.
 
-Olhei praquela porra de banco.
+Olhei pro banco.
 
 — Ô, Zekko, não vai fazendo buraco em tudo aí. Vai que o sujeito quer que a gente compre a nave depois.
 
@@ -680,7 +680,7 @@ Hardman aproximou a imagem que obtínhamos conforme a Boêmia avançava. O apare
 
 Rigel mostrou o fluxo de embarcações que saíam da região. O piloto perguntou se a estrutura tinha condições de receber a Boêmia.
 
-— Tem — respondi. — Já vi transporte maior que essa porra entrar ali.
+— Tem — respondi. — Já vi transporte maior que essa nave entrar ali.
 
 Kord recebeu outra identificação e abriu a comunicação que acompanhava o sinal. O posto solicitava informações sobre a disponibilidade das plataformas.
 
