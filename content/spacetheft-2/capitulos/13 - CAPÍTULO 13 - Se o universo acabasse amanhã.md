@@ -216,7 +216,7 @@ Sentei junto dela. Ela abriu a garrafa e colocou um pouco da bebida nos copos. T
 
 — Se eu acordar num deserto de novo, pelo menos vou saber o que bebi.
 
-Experimentei. Era boa pra caralho. Luna esperou que tomasse outro gole antes de beber do próprio copo.
+Experimentei. Era boa mesmo. Luna esperou que tomasse outro gole antes de beber do próprio copo.
 
 Luna tirou o pequeno aparelho de música da bolsa e começou a procurar alguma coisa. O primeiro som que saiu foi um grave comprido, seguido por uma sequência de notas agudas. Depois entraram as batidas.
 
