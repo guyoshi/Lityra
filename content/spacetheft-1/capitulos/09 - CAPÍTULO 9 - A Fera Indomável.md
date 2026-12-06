@@ -236,7 +236,7 @@ Ela me beijou e começou a tirar minha camisa. Levei a mão ao rosto dela, mas e
 
 Ela riu e me puxou de volta.
 
-A gente se beijou outra vez. Ela puxou a porta da cela até onde dava e largou a roupa num canto. Por um tempo, esqueci completamente a nave, o capitão e até a merda da fome. Alekta também parecia ter coisa melhor pra fazer do que discutir nossa fuga.
+A gente se beijou outra vez. Ela puxou a porta da cela até onde dava e largou a roupa num canto. Por um tempo, esqueci completamente a nave, o capitão e até a fome. Alekta também parecia ter coisa melhor pra fazer do que discutir nossa fuga.
 
 Quando finalmente paramos, ouvi alguém se mexer atrás das grades. Puta merda. Tinha gente nas outras celas.
 
