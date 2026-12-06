@@ -212,7 +212,7 @@ Ele olhou pra mão que eu lhe oferecia. Acabou apertando-a.
 
 Vek olhou pra prótese. Passei a mão de metal sobre a ponta do tricórnio.
 
-— Não precisa apertar essa outra. O Hardman ainda tá arrumando a porra do ombro.
+— Não precisa apertar essa outra. O Hardman ainda tá arrumando o ombro.
 
 O sujeito soltou minha mão. Reconheci dois dos homens que o acompanhavam. Um tinha treinado comigo quando éramos moleques e costumava reclamar porque eu pegava suas armas emprestadas. Acenei pra ele. O desgraçado mal levantou a cabeça.
 
