@@ -546,7 +546,7 @@ Zella levantou-se com dificuldade.
 
 — Eu compreendi.
 
-A capitã fez um gesto ao Magistrate, que havia retornado. O homem ativou a lança; os dentes da lâmina começaram a girar.
+A capitã fez um gesto ao Magistrate, que havia retornado. O homem ativou a lança, e os dentes da lâmina começaram a girar.
 
 Zella pensou em correr. A porta estava fechada. Vek permanecia junto à mesa, segurando sua espada. Ela olhou para ele.
 
