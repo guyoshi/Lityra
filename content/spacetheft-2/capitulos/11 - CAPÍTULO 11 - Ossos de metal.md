@@ -16,7 +16,7 @@ Buni tava junto à janela, tentando identificar uma embarcação que trazia uma 
 
 — Parece um tersário, Jasmey.
 
-Olhei pra figura. Parecia mesmo, só que o sujeito que tinha feito a pintura arranjara seis tentáculos pra porra do bicho.
+Olhei pra figura. Parecia mesmo, só que o sujeito que tinha feito a pintura arranjara seis tentáculos pro bicho.
 
 — Tem uns com mais tentáculos. No meu livro tem um bem parecido com esse.
 
@@ -274,7 +274,7 @@ Kord pegou uma das bandejas.
 
 Vivian pegou a bandeja da mão dele e apontou pra prateleira acima da mesa. O careca olhou pro espaço, depois pras coisas que tinha deixado ali.
 
-— Mas aí vou ter que tirar tudo que deixei nessa porra de prateleira.
+— Mas aí vou ter que tirar tudo que deixei nessa prateleira.
 
 Vivian estendeu uma das bandejas pra Buni e ficou esperando. O grandalhão sorriu tanto que o careca começou a recolher as coisas sem reclamar de novo.
 
@@ -340,7 +340,7 @@ Kurt sorriu.
 
 Sentei na cadeira à frente dos dois. Lembrava de Hardman me contando das viagens com o pai e a irmã.
 
-— O sujeito levou o Hardman pra conhecer a galáxia. Imagina ter esse cara do lado o tempo inteiro perguntando como funciona cada porra da nave.
+— O sujeito levou o Hardman pra conhecer a galáxia. Imagina ter esse cara do lado o tempo inteiro perguntando como funciona cada coisa da nave.
 
 Kurt sorriu pro engenheiro.
 
