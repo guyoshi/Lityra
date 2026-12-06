@@ -402,7 +402,7 @@ O sujeito chamou Zekko e mostrou-lhe a lista. A arma que Nastácia havia usado p
 
 Zekko assentiu. Samara ficou com os registros dos postos, e o engenheiro passou a organizar com os pilotos os lugares onde ainda podíamos enviar transportes de busca. Pediu à Vega que encaminhasse as posições recebidas pelo pessoal de Noxara.
 
-Nas voltas seguintes, os técnicos retiraram as unidades que alimentavam exclusivamente o armamento principal. Zekko conferiu as demais instalações com Hardman e mandou guardar as peças separadas, fora de funcionamento. Vi o engenheiro trabalhar tanto naquela porra de lista de resgates que precisei levar comida pra ele mais de uma vez.
+Nas voltas seguintes, os técnicos retiraram as unidades que alimentavam exclusivamente o armamento principal. Zekko conferiu as demais instalações com Hardman e mandou guardar as peças separadas, fora de funcionamento. Vi o engenheiro trabalhar tanto naquela lista de resgates que precisei levar comida pra ele mais de uma vez.
 
 A Lebargan começou a receber embarcações que não pertenciam aos Dales. Tinha gente trabalhando nos depósitos em que havíamos lutado, e a enfermaria abriu mais dois alojamentos pros feridos. Parte das crianças que haviam saído da Ala 66 ficou com Stellar e os moradores de Noxara enquanto Nox procurava os registros de origem. Outras permaneceram a bordo, longe das antigas salas de avaliação. Briggs ajudava a cuidar delas.
 
