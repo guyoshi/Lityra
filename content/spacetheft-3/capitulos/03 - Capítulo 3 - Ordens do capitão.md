@@ -492,7 +492,7 @@ Genrir olhou pra projeção.
 
 — CALA A BOCA, GENRIR!
 
-O caolho começou a rir. O’reilly pediu que deixasse o sujeito falar quando chegasse. Hardman continuou examinando os registros, procurando descobrir de que maneira a nave de Luna tinha conseguido se aproximar. Eu só queria saber quem havia tido a ideia de deixar aquela merda desprotegida.
+O caolho começou a rir. O’reilly pediu que deixasse o sujeito falar quando chegasse. Hardman continuou examinando os registros, procurando descobrir de que maneira a nave de Luna tinha conseguido se aproximar. Eu só queria saber quem havia tido a ideia de deixar a nave desprotegida.
 
 Zekko entrou no comando com o painel de serviço debaixo do braço.
 
@@ -510,7 +510,7 @@ Ele abriu o registro da solicitação.
 
 — Na volta passada, capitão. Eu fui lá na sala onde o senhor tava com o pessoal. Pedi autorização pra fazer o teste na doca. O senhor confirmou.
 
-A imagem da solicitação apareceu sobre o painel. Reconheci o número do setor e, logo abaixo, a minha autorização. Tinha uma porrada de informações que não me lembrava de ter lido.
+A imagem da solicitação apareceu sobre o painel. Reconheci o número do setor e, logo abaixo, a minha autorização. Tinha um monte de informações que não me lembrava de ter lido.
 
 Genrir se inclinou sobre meu ombro.
 
