@@ -184,7 +184,7 @@ Hardman veio atrás de nós. Ouviu a última parte do que eu disse.
 
 — Precisaríamos descobrir mais sobre o procedimento.
 
-Fiquei olhando a chuva do outro lado da vitrine. Tava tentando imaginar o que Amanda lembrava de mim quando ergueu aquela porra de espada. Lembrava do Eric? Lembrava de ter segurado minha mão depois que Nastácia o matou? E de quando me disse pra tomar a Lebargan?
+Fiquei olhando a chuva do outro lado da vitrine. Tava tentando imaginar o que Amanda lembrava de mim quando ergueu aquela espada. Lembrava do Eric? Lembrava de ter segurado minha mão depois que Nastácia o matou? E de quando me disse pra tomar a Lebargan?
 
 — Queria ter conseguido conversar com ela.
 
@@ -210,7 +210,7 @@ O sujeito voltou o rosto pra mim. Tinha uma proteção metálica em torno da boc
 
 Midas deu uma risada. Genrir apontou pro sujeito.
 
-— Conta pra ele aquela merda da nave.
+— Conta pra ele aquela história da nave.
 
 Midas falou de uma embarcação que havia ficado presa entre dois corpos celestes durante uma viagem de contrabando. Descreveu o piloto tentando soltar um dos reservatórios externos enquanto o restante da tripulação jogava carga pela escotilha pra reduzir a massa. O sujeito sabia contar uma história. Quando chegava numa parte interessante, diminuía a voz até que a gente precisasse aproximar o rosto.
 
@@ -370,7 +370,7 @@ Ela tentou se abaixar. Seel recuou outro passo.
 
 Galáxia ergueu a cabeça. Deixou as mãos caírem junto ao corpo.
 
-A mulher olhou pra nós. Hardman colocou as mãos nos bolsos. Eu tinha vontade de sair debaixo daquela porra de cobertura e deixar os dois conversarem, mas não sabia se devia deixar Seel ali com alguém que ele não conhecia.
+A mulher olhou pra nós. Hardman colocou as mãos nos bolsos. Eu tinha vontade de sair debaixo daquela cobertura e deixar os dois conversarem, mas não sabia se devia deixar Seel ali com alguém que ele não conhecia.
 
 — É a Galáxia — disse ela. — Lembra do apartamento perto das oficinas? Você me ajudou a arrumar o aquecedor. Tinha aquele vizinho que reclamava quando eu ensaiava. Você ia conversar com ele. Eu ficava sem saber o que dizer quando ele batia na nossa porta.
 
