@@ -682,7 +682,7 @@ Apontei pra um bichinho branco de penas que tinha pousado no ombro dela.
 
 — Caralho. Ele fala!
 
-Estendi a mão pra pegá-lo. Assim que toquei nas penas, o bicho se desfez numa porrada de cores. Caí de costas. O céu girou, as estrelas começaram a mudar de lugar. Aquilo tava pior que a mordida de uma jaspa, e a cara da Luna se desmanchou no meio de tudo aquilo. Comecei a rir sem conseguir parar. Uns sapatos com asas passaram voando sobre mim. Tentei pegar um, mas, quando estiquei os braços, percebi que já não tava no chão. Tava voando. Porra, eu tava voando sem nave nenhuma!
+Estendi a mão pra pegá-lo. Assim que toquei nas penas, o bicho se desfez num monte de cores. Caí de costas. O céu girou, as estrelas começaram a mudar de lugar. Aquilo tava pior que a mordida de uma jaspa, e a cara da Luna se desmanchou no meio de tudo aquilo. Comecei a rir sem conseguir parar. Uns sapatos com asas passaram voando sobre mim. Tentei pegar um, mas, quando estiquei os braços, percebi que já não tava no chão. Tava voando. Porra, eu tava voando sem nave nenhuma!
 
 — ISSO É MUITO BOM! — ri, enquanto olhava para todas as cores ao redor de mim.
 
