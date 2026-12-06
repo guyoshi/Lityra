@@ -384,7 +384,7 @@ Hardman abriu o painel que trouxera da nave.
 
 O careca olhou pra imagem e apontou pra uma das unidades.
 
-— Essa porra aí foi substituída quando a gente ainda trabalhava aqui. Tem uma passagem atrás da bancada. Vem que eu te mostro.
+— Essa aí foi substituída quando a gente ainda trabalhava aqui. Tem uma passagem atrás da bancada. Vem que eu te mostro.
 
 Ouvi disparos vindos do corredor. Kord pegou a barra de metal novamente.
 
