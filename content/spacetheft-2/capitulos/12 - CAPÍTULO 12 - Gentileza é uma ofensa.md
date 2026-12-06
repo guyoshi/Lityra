@@ -384,7 +384,7 @@ O’reilly assentiu.
 
 Suri girou uma das fichas entre os dedos. Suri bateu na cadeira.
 
-— Senta aqui, bocudo. Quero outra partida antes de voltar a falar daquela porra de cápsula.
+— Senta aqui, bocudo. Quero outra partida antes de voltar a falar daquela cápsula.
 
 Olhei pro Hardman.
 
@@ -554,7 +554,7 @@ Acompanhei Hardman até a outra nave. Queria pegar uma garrafa que havia deixado
 
 Kord tava sentado junto à mesa com Vivian. O careca fazia um movimento estranho com as mãos. A ruiva balançava a cabeça e corrigia a posição dos dedos. Kord repetiu o movimento, mas Vivian negou.
 
-— Porra, mulher, você acabou de fazer desse jeito! Deixa eu ver devagar.
+— Mulher, você acabou de fazer desse jeito! Deixa eu ver devagar.
 
 Ela tornou a mostrar o sinal, segurou o pulso do careca e corrigiu a posição de dois dedos. Dessa vez, quando ele tentou sozinho, Vivian levantou o polegar. Kord comemorou. Olhei pros dois.
 
