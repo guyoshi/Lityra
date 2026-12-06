@@ -214,7 +214,7 @@ Ela parou de sorrir.
 
 — Uhum.
 
-Ela voltou pra mesa onde tinha uma criatura deitada. Fiquei pensando naquela região que nem a Lebargan se atrevia a visitar. O Jelles podia ter a porra de uma boa razão pra querer encontrar a Aurora.
+Ela voltou pra mesa onde tinha uma criatura deitada. Fiquei pensando naquela região que nem a Lebargan se atrevia a visitar. O Jelles podia ter uma boa razão pra querer encontrar a Aurora.
 
 — A Aurora fica nessas escalas menores?
 
