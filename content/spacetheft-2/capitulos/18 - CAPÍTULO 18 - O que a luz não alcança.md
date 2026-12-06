@@ -1,6 +1,6 @@
 Se não fosse o indicador de profundidade, eu teria jurado que ainda estávamos na superfície.
 
-A cápsula girava devagar, empurrada pela água. Bolhas passavam pelo visor e desapareciam numa escuridão azulada. Hardman tinha desligado parte dos instrumentos externos pra evitar que algum componente avariado consumisse a energia de que precisaríamos durante o mergulho. Eu me agarrava aos controles, tentando manter o equipamento na posição em que ele queria, embora ainda não tivesse descoberto que porra de posição era aquela.
+A cápsula girava devagar, empurrada pela água. Bolhas passavam pelo visor e desapareciam numa escuridão azulada. Hardman tinha desligado parte dos instrumentos externos pra evitar que algum componente avariado consumisse a energia de que precisaríamos durante o mergulho. Eu me agarrava aos controles, tentando manter o equipamento na posição em que ele queria, embora ainda não tivesse descoberto que posição era aquela.
 
 — Menos inclinação, Jasmey. Vá devagar.
 
@@ -60,7 +60,7 @@ O engenheiro mostrou a reserva e os limites de operação no painel.
 
 Apontei pro mapa.
 
-— Posso levar essa porra pra cá, capitã?
+— Posso levar a gente pra cá, capitã?
 
 Luna olhou pro Tessel, que conferiu a região e assentiu.
 
@@ -304,7 +304,7 @@ Hardman apontou pro controle.
 
 Obedeci. Tessel girou a sonda. Na imagem seguinte, apareceu uma abertura enorme cercada de pequenas estruturas claras.
 
-— Tessel, aquilo ali é uma boca ou tem outra porra de coisa embaixo do bicho?
+— Tessel, aquilo ali é uma boca ou tem outra coisa embaixo do bicho?
 
 O feniciniano aproximou a câmera de uma das estruturas. Havia marcas profundas na pele. Algumas ainda tinham pedaços de tecido soltos, que se moviam com a corrente. A criatura permanecia de lado, sem apresentar movimento perceptível.
 
