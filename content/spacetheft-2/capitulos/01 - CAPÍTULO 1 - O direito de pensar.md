@@ -352,7 +352,7 @@ Elenko passou por Zella sem tocá-la.
 
 — Eu gosto de viver aqui, Zella. Minha casa tá aqui. Não vou deixar ninguém destruir isso de novo.
 
-Ela tentou responder, mas o guarda apertou-lhe o braço. A porta fechou-se atrás de Elenko. Só então Zella percebeu a mulher sentada à mesa central. Nastácia não usava a capa que aparecia nas transmissões. Tinha as mangas brancas dobradas junto aos pulsos e observava um conjunto de registros de manutenção. Uma mecha escura, atravessada por fios brancos, caía perto do olho que ainda enxergava.
+Ela tentou responder, mas o guarda apertou-lhe o braço. A porta fechou-se atrás de Elenko. Só então Zella percebeu a mulher sentada à mesa central. Nastácia não usava a capa que aparecia nas transmissões. Tinha as mangas brancas, largas, dobradas junto aos pulsos, e observava um conjunto de registros de manutenção. Uma mecha escura, atravessada por fios brancos, caía perto do olho que ainda enxergava.
 
 Ao lado dela estava o Magistrate. A armadura escura cobria quase todo seu corpo. Trazia uma lança de lâmina serrilhada, e duas aberturas estreitas nos antebraços escondiam outras lâminas. Não se moveu quando o Major empurrou Zella para o centro.
 
