@@ -44,7 +44,7 @@ Genrir tava sentado no lugar do copiloto.
 
 — Então senta do outro lado.
 
-O’reilly passou entre nós com um recipiente de comida e pediu que resolvêssemos aquela merda antes de Seel chegar. O androide apareceu carregando duas caixas de ferramentas que Hardman havia separado. Colocou-as junto à parede do compartimento de carga e prendeu as duas com as correias do piso.
+O’reilly passou entre nós com um recipiente de comida e pediu que resolvêssemos aquilo antes de Seel chegar. O androide apareceu carregando duas caixas de ferramentas que Hardman havia separado. Colocou-as junto à parede do compartimento de carga e prendeu as duas com as correias do piso.
 
 — O compartimento traseiro pode acomodar oito dos recipientes descritos no manifesto — informou ele.
 
@@ -398,7 +398,7 @@ Quando o indicador permitiu abrir a porta interna, Ruby tava esperando por nós.
 
 — Algum idiota ligou os propulsores? — perguntei.
 
-— O leme tá solto desde a última batalha — respondeu Ruby. — Tem uma unidade que dispara quando tentamos recuperar a energia da popa. Mandei desligar aquela merda.
+— O leme tá solto desde a última batalha — respondeu Ruby. — Tem uma unidade que dispara quando tentamos recuperar a energia da popa. Mandei desligar aquilo.
 
 O’reilly mostrou-me a imagem que recebera das câmeras externas da Costurada. Uma parte da estrutura externa da Arca havia se deslocado e batido numa das rochas. A embarcação continuava girando lentamente. O acoplamento ainda permanecia estável, mas não devia suportar outra pancada daquela.
 
