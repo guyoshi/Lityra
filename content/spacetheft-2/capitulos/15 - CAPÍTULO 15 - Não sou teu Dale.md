@@ -12,7 +12,7 @@ Aproximou a lanterna da articulação. Tinha uma peça de metal deformada entre 
 
 Ele começou a trabalhar. Kurt estava sentado do outro lado da mesa, com dois painéis à sua frente. Passava de um pro outro, verificando as respostas dos contatos que havia procurado depois que saímos de Lylac.
 
-— Kurt, nenhum daqueles teus contatos viu a porra da nave?
+— Kurt, nenhum daqueles teus contatos viu a nave?
 
 — Só um respondeu. Nunca viu essa identificação. A Hex tá procurando naves parecidas.
 
@@ -230,7 +230,7 @@ O’reilly baixou o painel e tentou se aproximar do grandalhão. Buni não olhav
 
 Buni voltou com uma bolsa. Tinha guardado duas mudas de roupa, um pouco de comida e o recipiente onde levava os créditos que ainda possuía.
 
-— Buni, que porra de bolsa é essa?
+— Buni, que bolsa é essa?
 
 — Vou procurar a Madame. Se encontrar ela, volto pra ajudar a Amanda.
 
@@ -244,7 +244,7 @@ Ele apertou a bolsa e olhou pro chão.
 
 Ele continuou olhando pro chão.
 
-— Tu nem conhece o cara que mandou a mensagem. Pode ser uma merda qualquer. Pode ser alguém querendo teu dinheiro.
+— Tu nem conhece o cara que mandou a mensagem. Pode ser mentira. Pode ser alguém querendo teu dinheiro.
 
 — Só vou perguntar, Jasmey.
 
@@ -496,7 +496,7 @@ Kord veio chamar o barbudo. Trazia uma jaqueta velha, que Vivian havia retirado 
 
 O’reilly entregou-lhe o cronógrafo enquanto terminava de guardar o próprio comunicador. Kord colocou o aparelho no bolso interno da jaqueta.
 
-— Depois me ensina a mexer nessa porra, que não quero apertar o botão errado.
+— Depois me ensina a mexer nisso, que não quero apertar o botão errado.
 
 Vivian veio até Hardman. Fez alguns sinais e apontou pro alojamento. O engenheiro assentiu.
 

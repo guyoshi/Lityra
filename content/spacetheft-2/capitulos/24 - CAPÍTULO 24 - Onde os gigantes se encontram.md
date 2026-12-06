@@ -88,7 +88,7 @@ Cyrus reorganizou as unidades. Uma delas se afastou levando os feridos da primei
 
 Tzough teria que escolher entre continuar junto à carga ou abandonar parte da vantagem que tinha conseguido.
 
-Enquanto os dois resolviam aquela merda, mais uma assinatura de saída surgiu perto do corredor. O sinal de identificação era de um pequeno transporte comercial. A nave ficou atrás da patrulha que nos acompanhara até ali, e perdi o interesse quando Hardman abriu o arquivo do Astrolábio.
+Enquanto os dois resolviam aquilo, mais uma assinatura de saída surgiu perto do corredor. O sinal de identificação era de um pequeno transporte comercial. A nave ficou atrás da patrulha que nos acompanhara até ali, e perdi o interesse quando Hardman abriu o arquivo do Astrolábio.
 
 A imagem que apareceu no painel era muito diferente da Fera que eu conhecia.
 
@@ -108,7 +108,7 @@ Mostrou-me dois acessos. O primeiro terminava sob uma estrutura que os sensores 
 
 Aproximei a nave o suficiente pra observar a região. O revestimento da Fera apresentava tantas placas sobrepostas que o Hardman teve de mudar a imagem várias vezes antes de encontrar uma parte que correspondia ao arquivo.
 
-— Hardman, onde tá essa porra de porta?
+— Hardman, onde tá essa porta?
 
 Ele ajustou a imagem mais uma vez e tirou a mão do painel.
 
@@ -198,7 +198,7 @@ Tirei o meu. A nave não respondia aos controles e havia um cheiro de material q
 
 Não tinha esquecido o cheiro da Fera.
 
-Assim que atravessamos a escotilha, ouvi gente gritando perto das torres, o barulho das ferramentas e uma trombeta que anunciava alguma ordem. Uma porrada de piratas corria pra um lado e pro outro. Vi dois trabalhadores tentando deslocar uma caixa enorme que havia tombado junto à plataforma de pouso.
+Assim que atravessamos a escotilha, ouvi gente gritando perto das torres, o barulho das ferramentas e uma trombeta que anunciava alguma ordem. Um monte de piratas corria pra um lado e pro outro. Vi dois trabalhadores tentando deslocar uma caixa enorme que havia tombado junto à plataforma de pouso.
 
 Hardman olhou pro convés superior.
 

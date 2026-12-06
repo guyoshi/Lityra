@@ -90,7 +90,7 @@ Puxei a cadeira da cabine.
 
 Amanda saiu. Fiz a verificação dos controles e descobri que Hardman havia retirado uma das proteções do sistema de comunicação. Havia um aviso no painel informando que a unidade externa estava desconectada. Peguei o comunicador.
 
-— Ô, Hardman, cadê a porra da unidade de comunicação?
+— Ô, Hardman, cadê a unidade de comunicação?
 
 — Está no terminal. Mandei trocar uma conexão. Já vou buscar.
 
@@ -444,7 +444,7 @@ Luna acoplou a Andrômeda à Prosépina. Kurt veio pra nossa cabine com o painel
 
 Hardman virou-se pra mim. Tinha ouvido a mesma coisa no depósito.
 
-— Não sei que merda enfiaram na cabeça daquele troço — falei antes que ele pudesse perguntar.
+— Não sei o que enfiaram na cabeça daquele troço — falei antes que ele pudesse perguntar.
 
 Luna tava encostada junto ao visor. Olhou pra mim, mas não disse nada. O’reilly puxou uma cadeira.
 

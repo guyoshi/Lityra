@@ -34,7 +34,7 @@ Olhei na direção da torre mais próxima. Genrir já vinha correndo.
 
 Olhei pro tricórnio na mão do Genrir. Pedi que me acompanhasse até a torre.
 
-O sujeito que ocupava o posto era um homem com uma porrada de anéis nos dedos. Tinha mais dois piratas com ele. Um deles apontou a arma quando nos viu subir a escada. Genrir mostrou o chapéu.
+O sujeito que ocupava o posto era um homem com vários anéis nos dedos. Tinha mais dois piratas com ele. Um deles apontou a arma quando nos viu subir a escada. Genrir mostrou o chapéu.
 
 — Tá vendo essa merda?
 
@@ -210,7 +210,7 @@ Ele continuou sentado. Aproximei-me e encostei na parede.
 
 — Sim.
 
-Tinha uma porrada de perguntas que queria fazer ao sujeito. Só que agora ele não tava tentando arrancar meu braço, e não sabia se devia apontar uma arma pra conseguir as respostas.
+Tinha um monte de perguntas que queria fazer ao sujeito. Só que agora ele não tava tentando arrancar meu braço, e não sabia se devia apontar uma arma pra conseguir as respostas.
 
 — Pra onde você levou a Amanda?
 
@@ -238,7 +238,7 @@ Respirei fundo. Tinha imaginado um monte de merda durante a viagem. A última co
 
 — Não possuo informações posteriores à minha saída.
 
-Passei a mão pelo rosto. Tava com uma puta vontade de sair procurando a Lebargan naquele instante, mas pelo menos não precisava mais imaginar o que teria acontecido com a Amanda assim que chegasse lá.
+Passei a mão pelo rosto. Tava com uma vontade danada de sair procurando a Lebargan naquele instante, mas pelo menos não precisava mais imaginar o que teria acontecido com a Amanda assim que chegasse lá.
 
 — E onde tá a Lebargan?
 
@@ -492,7 +492,7 @@ Kord riu e se abaixou pra falar com ela. Fez dois sinais, e a ruiva apontou pro 
 
 O’reilly pediu que nos reuníssemos com os trabalhadores que pretendiam ficar. Encontramos uma sala próxima às máquinas onde havia bancos suficientes. Genrir chegou com o tricórnio de Tzough numa mão e uma garrafa na outra. Pedi que colocasse as duas coisas sobre a mesa.
 
-Hardman trouxe uma relação dos problemas da nave. Antes de abrir os registros, pediu ao O’reilly que encaminhasse uma mensagem ao Atlas quando estivéssemos ao alcance de um relé comercial. Precisava avisar Mizar sobre o homem que tínhamos encontrado em Valon. Tinha proteção externa danificada, torres inoperantes, velas que não podiam ser recolhidas normalmente e uma porrada de unidades que precisavam de reparo. Não tinha dinheiro suficiente pra resolver metade daquelas merdas.
+Hardman trouxe uma relação dos problemas da nave. Antes de abrir os registros, pediu ao O’reilly que encaminhasse uma mensagem ao Atlas quando estivéssemos ao alcance de um relé comercial. Precisava avisar Mizar sobre o homem que tínhamos encontrado em Valon. Tinha proteção externa danificada, torres inoperantes, velas que não podiam ser recolhidas normalmente e várias unidades que precisavam de reparo. Não tinha dinheiro suficiente pra resolver metade daqueles problemas.
 
 — E não podemos contar com tudo que está nos depósitos. Ainda estão examinando parte da carga.
 
@@ -508,7 +508,7 @@ O’reilly distribuiu os painéis que tinha preparado. Havia uma relação de pe
 
 — Precisamos acertar como serão divididos os ganhos — disse o barbudo. — E o que acontece se alguém resolver sair.
 
-Lembrei do acordo que fizemos em Velas com a Luna. Não tinha muita vontade de discutir aquela merda outra vez, mas o O’reilly tava certo.
+Lembrei do acordo que fizemos em Velas com a Luna. Não tinha muita vontade de discutir aquilo outra vez, mas o O’reilly tava certo.
 
 Hardman propôs que as despesas da embarcação fossem cobertas antes de distribuirmos os ganhos. Zekko quis saber quem teria acesso aos registros de gastos. O engenheiro disse que podíamos mantê-los disponíveis para a tripulação. Uma mulher perguntou se teria de participar de abordagens. Olhei pro O’reilly. Ele negou com a cabeça, e respondi que não. Hardman lembrou que ainda precisaríamos combinar os serviços indispensáveis à nave antes de aceitar qualquer trabalho. O’reilly anotou que quem não quisesse participar de uma abordagem poderia dizer isso antes de partirmos.
 

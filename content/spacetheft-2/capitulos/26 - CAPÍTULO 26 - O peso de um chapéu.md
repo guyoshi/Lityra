@@ -64,7 +64,7 @@ O’reilly pegou o aparelho.
 
 — CONHEÇO, PORRA!
 
-O barbudo sorriu. Pedi ao Hardman que desse uma olhada no meu braço antes que precisasse usar aquela merda de novo.
+O barbudo sorriu. Pedi ao Hardman que desse uma olhada no meu braço antes que precisasse usar a prótese de novo.
 
 O engenheiro abriu a proteção da articulação e examinou o mecanismo. Tentou mover o cotovelo com a ferramenta que carregava. Não conseguiu.
 
@@ -166,7 +166,7 @@ Tzough soltou um assobio. A criatura avançou na direção de Seel. O androide l
 
 — BADROCK! — gritou Tzough.
 
-O velho veio pra cima de mim. Mal consegui sair do caminho do cutelo. Tentei atirar quando o velho recuou a arma, mas a pistola não disparou. Tinha gastado munição demais nas máquinas. Guardei a porra da pistola no cinturão e saquei a espada.
+O velho veio pra cima de mim. Mal consegui sair do caminho do cutelo. Tentei atirar quando o velho recuou a arma, mas a pistola não disparou. Tinha gastado munição demais nas máquinas. Guardei a pistola no cinturão e saquei a espada.
 
 Tzough olhou pro meu braço.
 
@@ -178,7 +178,7 @@ O velho atacou de novo.
 
 O Sr. Peron tinha me ensinado a utilizar a espada contra homens maiores. Dizia que não adiantava tentar fazer o braço de um homem mais forte parar de se mover. Eu tinha de procurar o momento em que ele precisaria mudar a direção do movimento.
 
-Com Tzough, a porra do momento passava depressa demais.
+Com Tzough, o momento passava depressa demais.
 
 O primeiro golpe quase arrancou a espada da minha mão. O segundo atingiu a proteção do braço de metal. Senti o tranco no ombro e recuei. O velho percebeu o problema com a articulação.
 
@@ -256,7 +256,7 @@ Tzough veio pra cima de mim. O velho tentou me obrigar a recuar em direção à 
 
 A gravidade havia se estabilizado. O capitão já não podia contar com a redução do peso pra saltar de um lado pro outro do convés. Continuava, entretanto, muito mais forte que eu. Se tentasse receber outro golpe com a espada, provavelmente ia acabar perdendo a arma de novo.
 
-Recuamos até a base da escada. Tzough apoiou a perna de metal no primeiro degrau. Duas batidas da ponta no degrau, o mesmo som que ele fazia em volta de mim na Fera, antes de me mandar pras máquinas. O velho batia duas vezes antes de golpear com toda a força. Eu tinha passado a porra da luta inteira deixando que escolhesse onde apoiar os pés.
+Recuamos até a base da escada. Tzough apoiou a perna de metal no primeiro degrau. Duas batidas da ponta no degrau, o mesmo som que ele fazia em volta de mim na Fera, antes de me mandar pras máquinas. O velho batia duas vezes antes de golpear com toda a força. Eu tinha passado a luta inteira deixando que escolhesse onde apoiar os pés.
 
 Dessa vez, não recuei pelo caminho que ele queria.
 
@@ -366,7 +366,7 @@ O anúncio foi repetido por um dos trabalhadores. O sujeito correu em direção 
 
 Nosterato tava caído perto da escada, com as mãos presas por uma corrente. Zekko segurava a espada do pirata.
 
-— Deixa esse cara vivo — disse Genrir. — O Kord vai querer ver a porra da cara dele depois.
+— Deixa esse cara vivo — disse Genrir. — O Kord vai querer ver a cara dele depois.
 
 O pirata tentou cuspir no sujeito. Zekko afastou-se e pediu que um dos homens o levasse pra longe da passagem.
 
@@ -398,4 +398,4 @@ A almirante aguardava.
 
 O barbudo assentiu.
 
-Afastei-me do painel com Genrir. Ainda havia um canhão disparando, gente pra tirar dos alojamentos e uma porrada de coisas quebradas naquela nave. Deixei o O’reilly falar com a almirante. O sujeito sabia muito melhor do que eu o que podia oferecer à Sombra.
+Afastei-me do painel com Genrir. Ainda havia um canhão disparando, gente pra tirar dos alojamentos e um monte de coisas quebradas naquela nave. Deixei o O’reilly falar com a almirante. O sujeito sabia muito melhor do que eu o que podia oferecer à Sombra.

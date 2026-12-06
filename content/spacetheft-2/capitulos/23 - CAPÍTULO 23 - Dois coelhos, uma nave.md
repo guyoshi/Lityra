@@ -32,7 +32,7 @@ Hardman fez que não com a cabeça.
 
 — Não vamos brigar dentro de uma cela, Jasmey. Nem sei se consigo abrir a grade com aquilo. Espere a inspeção.
 
-Encostei-me na parede. Se o Tzough tava com o pessoal, não queria ficar esperando a porra da inspeção. Tinha imaginado Buni encontrando a mulher, o Kord enchendo a cara e O’reilly tentando convencer os dois a voltarem pra nave. Agora só conseguia pensar na maneira como aquele velho recebia os trabalhadores.
+Encostei-me na parede. Se o Tzough tava com o pessoal, não queria ficar esperando a inspeção. Tinha imaginado Buni encontrando a mulher, o Kord enchendo a cara e O’reilly tentando convencer os dois a voltarem pra nave. Agora só conseguia pensar na maneira como aquele velho recebia os trabalhadores.
 
 — Viu a cara do Buni naquela gravação, Hardman? Se o Tzough descobrir que mandaram aquela mensagem...
 
@@ -102,7 +102,7 @@ O aparelho tava a pouca distância da grade, mas não conseguíamos alcançá-lo
 
 — O que vai fazer com isso?
 
-— Puxar aquela porra pra cá.
+— Puxar a ferramenta pra cá.
 
 Na primeira tentativa, acertei o painel e a manga caiu no chão. Na segunda, consegui prender o punho da jaqueta numa das saliências do aparelho. Puxei devagar. A ferramenta se desprendeu e caiu perto da grade. Hardman a recolheu.
 
@@ -114,7 +114,7 @@ O sujeito passou alguns ectons examinando as leituras.
 
 — A trava entrou em modo de emergência. O comando normal não responde.
 
-— Então não dá pra abrir essa merda pelo painel?
+— Então não dá pra abrir a grade pelo painel?
 
 — Vou tentar pelo acesso de manutenção.
 
@@ -180,7 +180,7 @@ O engenheiro colocou o painel diante dos controles auxiliares. Retirou o Astrol�
 
 — Esse modelo tem um controle de emergência separado. Preciso conferir a vedação antes de soltar a unidade.
 
-— Tá vendo aquela merda na câmera, Hardman? O pessoal tá vindo.
+— Tá vendo a imagem da câmera, Hardman? O pessoal tá vindo.
 
 Hardman pediu que esperasse. Chamou a unidade policial pelo canal interno e informou que a passagem entre as embarcações precisava ser evacuada por causa da perda de proteção lateral.
 
@@ -188,7 +188,7 @@ Uma voz respondeu que havia oficiais dentro da nave e ordenou que permanecêssem
 
 — Não vou desconectar enquanto houver alguém na estrutura de transferência — disse Hardman.
 
-Eu tava vendo a nave da Sombra pelo visor e ouvindo o Razor berrar atrás de nós. Lembrei da Luna esperando o Hardman conferir o casco em Valon, mesmo com o sinal do velho lá embaixo. Se mandasse o Hardman soltar aquela merda agora, o baixinho ia ter que escolher entre me escutar e matar alguém.
+Eu tava vendo a nave da Sombra pelo visor e ouvindo o Razor berrar atrás de nós. Lembrei da Luna esperando o Hardman conferir o casco em Valon, mesmo com o sinal do velho lá embaixo. Se mandasse o Hardman soltar a passagem agora, o baixinho ia ter que escolher entre me escutar e matar alguém.
 
 — Avisa quando puder soltar. Eu cuido da porta.
 
@@ -248,7 +248,7 @@ Desliguei a transmissão.
 
 — Se a gente parar, vai ficar preso de novo, Hardman. Ela não esqueceu aquela merda da prisão.
 
-O engenheiro abriu os registros de navegação da nave. O piloto de Razor havia mantido os dados do pedido de emergência no painel. Hardman copiou o arquivo enquanto eu tentava manter distância da unidade que nos acompanhava. Pedi que voltasse a gravação até o momento em que o O’reilly apareceu. Reconheci a estrutura dos suportes de energia atrás do barbudo, aquela mesma porra de metal atravessando o teto das máquinas. O Hardman tinha trabalhado perto dali. Ele abriu também os registros da Fera que Sargas havia nos entregado, com a imagem externa da embarcação e a identificação do ataque.
+O engenheiro abriu os registros de navegação da nave. O piloto de Razor havia mantido os dados do pedido de emergência no painel. Hardman copiou o arquivo enquanto eu tentava manter distância da unidade que nos acompanhava. Pedi que voltasse a gravação até o momento em que o O’reilly apareceu. Reconheci a estrutura dos suportes de energia atrás do barbudo, o mesmo suporte de metal atravessando o teto das máquinas. O Hardman tinha trabalhado perto dali. Ele abriu também os registros da Fera que Sargas havia nos entregado, com a imagem externa da embarcação e a identificação do ataque.
 
 — Temos três posições e um trecho da rota que eles mandaram. Veja aqui.
 
@@ -292,7 +292,7 @@ O engenheiro passou a mão pela testa.
 
 Hardman abriu o comunicador.
 
-Finalmente conseguimos iniciar a dobra. Hardman verificou mais uma vez os avisos dos compartimentos e deixou o setor danificado isolado. Não precisávamos de mais uma merda pra consertar durante a viagem.
+Finalmente conseguimos iniciar a dobra. Hardman verificou mais uma vez os avisos dos compartimentos e deixou o setor danificado isolado. Não precisávamos de mais nada pra consertar durante a viagem.
 
 Antes de iniciarmos a dobra, Hardman conseguiu transmitir a identificação da Fera e parte da comparação com os registros de Sargas. O trecho da rota e o restante dos dados ficaram aguardando o próximo relé.
 
@@ -314,19 +314,19 @@ O sujeito não tocou nela. Aproximou-se e examinou os dois arcos, a ponta de arp
 
 — Então era isto que o androide procurava em Lylac.
 
-— É. Só não sei quem contou praquele filho da puta que eu tinha essa merda.
+— É. Só não sei quem contou praquele filho da puta que eu tinha a chave.
 
 Hardman tirou os óculos.
 
 — Perguntei sobre essa chave depois que levaram Amanda, Jasmey.
 
-— Eu sei. Ela tava comigo quando descobri a chave. Foi o Peron que me entregou o objeto de onde saiu essa porra.
+— Eu sei. Ela tava comigo quando descobri a chave. Foi o Peron que me entregou o objeto de onde ela saiu.
 
 Contei ao sujeito o que havia acontecido na Prosépina, a palavra que tinha decifrado e a transformação do orbe. Hardman escutou sem me interromper. Quando terminei, pegou a chave e virou-a entre os dedos.
 
 — PR — leu Hardman.
 
-Virou a chave para que eu visse as letras. Balancei a cabeça antes que perguntasse. Já tinha passado um bom tempo tentando descobrir o que aquela porra significava.
+Virou a chave para que eu visse as letras. Balancei a cabeça antes que perguntasse. Já tinha passado um bom tempo tentando descobrir o que aquelas letras significavam.
 
 Ele colocou a peça sobre o painel.
 
@@ -336,7 +336,7 @@ Não tinha muito o que dizer.
 
 — Por que resolveu me contar agora, Jasmey?
 
-Olhei praquela porra de metal. Se o Hardman quisesse, poderia entregá-la à polícia e pedir que nos deixassem em paz. Por algum motivo, não tava mais tão preocupado com essa possibilidade.
+Olhei pra chave. Se o Hardman quisesse, poderia entregá-la à polícia e pedir que nos deixassem em paz. Por algum motivo, não tava mais tão preocupado com essa possibilidade.
 
 — Porque você precisa saber, Hardman.
 

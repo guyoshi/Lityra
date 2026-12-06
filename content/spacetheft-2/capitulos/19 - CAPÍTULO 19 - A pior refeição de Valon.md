@@ -178,7 +178,7 @@ Tentei tirar a bota sem me apoiar na parede e quase caí. Tessel veio me ajudar.
 
 — Fica com a minha bota inteira, porra!
 
-Luna começou a rir e precisou tapar o nariz. Hardman recolheu os trajes na câmara, lavou as partes contaminadas com a água de limpeza e pediu que usássemos os panos e o pouco material de descontaminação que havia a bordo. Tava com a pele do pulso esquerdo ardendo onde uma gota escorrera ao tirar a luva. Lavei a região até parar de arder. O engenheiro guardou os panos num recipiente fechado. A água de limpeza não ia durar muito se continuássemos daquele jeito. A porra do cheiro continuou na cabine.
+Luna começou a rir e precisou tapar o nariz. Hardman recolheu os trajes na câmara, lavou as partes contaminadas com a água de limpeza e pediu que usássemos os panos e o pouco material de descontaminação que havia a bordo. Tava com a pele do pulso esquerdo ardendo onde uma gota escorrera ao tirar a luva. Lavei a região até parar de arder. O engenheiro guardou os panos num recipiente fechado. A água de limpeza não ia durar muito se continuássemos daquele jeito. O cheiro continuou na cabine.
 
 O estojo estava sobre uma superfície que Luna havia coberto com material de proteção. Hardman limpou-o, verificou a vedação e utilizou um dos instrumentos que trouxera da Andrômeda para conferir a pressão interna. Só então abriu o recipiente.
 
@@ -190,7 +190,7 @@ Esperava encontrar uma máquina enorme. Depois de toda aquela confusão, pelo me
 
 O engenheiro conectou o instrumento ao painel. Uma pequena imagem surgiu na tela. Parecia a estrutura de uma embarcação sem o revestimento externo. Tessel encontrou a identificação junto à imagem e abriu a relação dos registros. Havia informações de dezenas de naves, algumas bastante antigas. Hardman encontrou a Fera Sideral e abriu o arquivo.
 
-Reconheci a estrutura central que Mizar tinha mostrado no entreposto. Faltava uma porrada de compartimentos que lembrava ter visto quando estava preso lá dentro.
+Reconheci a estrutura central que Mizar tinha mostrado no entreposto. Faltava vários compartimentos que lembrava ter visto quando estava preso lá dentro.
 
 — Hardman, olha ali. Aquela parte que o Kord...
 
@@ -258,7 +258,7 @@ Tessel ficou com a mão sobre o comando por um instante.
 
 Desativou a unidade de exploração e confirmou a liberação do suporte. Hardman acionou o mecanismo de emergência. A sonda se desprendeu, e a cápsula foi levada adiante pela corrente.
 
-Houve uma contração muito mais forte que as anteriores. A porra do indicador de movimento saiu da escala. Fui empurrado contra o assento, e a luz externa desapareceu. Ouvi Luna gritar e Hardman pedir que ninguém soltasse os cintos. A cápsula bateu contra alguma coisa, girou e começou a se mover tão depressa que nem conseguia distinguir as imagens das câmeras.
+Houve uma contração muito mais forte que as anteriores. O indicador de movimento saiu da escala. Fui empurrado contra o assento, e a luz externa desapareceu. Ouvi Luna gritar e Hardman pedir que ninguém soltasse os cintos. A cápsula bateu contra alguma coisa, girou e começou a se mover tão depressa que nem conseguia distinguir as imagens das câmeras.
 
 Uma luz azul passou pelo visor. Depois outra. Vi uma massa escura se afastar, movendo duas estruturas enormes de um lado pro outro. A água tava cheia de organismos luminosos.
 
@@ -270,7 +270,7 @@ Tentei levar a cápsula na direção contrária à criatura. O propulsor restant
 
 Hardman abriu a proteção do painel de emergência. Uma luz pequena acendeu sobre nossos assentos. O engenheiro conferiu a pressão interna, ligou a reserva de circulação de ar e acionou a liberação de parte do lastro de emergência. O feniciniano ficou acompanhando as leituras que ainda estavam disponíveis. A cápsula começou a subir.
 
-Peguei a mão de Luna. Tava gelada. Ainda havia uma porrada de sujeira debaixo das unhas dela.
+Peguei a mão de Luna. Tava gelada. Ainda havia sujeira debaixo das unhas dela.
 
 — Bonito passeio, né, capitã?
 
@@ -298,7 +298,7 @@ A resposta demorou.
 
 — Os quatro. O Badrock tá até com o chapéu. Quando chegar aqui, traz uma garrafa daquela bebida de Lylac.
 
-Eu tinha me esquecido de que ainda tava usando aquela porra. Tirei-o da cabeça e olhei pra borda amassada.
+Eu tinha me esquecido de que ainda tava usando o chapéu. Tirei-o da cabeça e olhei pra borda amassada.
 
 Quando a luz da superfície finalmente apareceu no visor, fiquei um bom tempo sem dizer nada. A água adquiriu uma cor azulada, depois clara. Vi o movimento das ondas acima de nós e, de repente, o casco atravessou a superfície. A estrela iluminou a cabine.
 

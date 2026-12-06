@@ -64,7 +64,7 @@ Aproximei a Prosépina da Andrômeda e acompanhei o desgraçado na entrada atmos
 
 A primeira coisa que me impressionou em Valon, depois da quantidade de água, foi a ausência de qualquer coisa que pudesse me ajudar a calcular a distância.
 
-A gente voava sobre o oceano, e o horizonte parecia não mudar nunca. Às vezes apareciam faixas de espuma que deviam ter uma extensão enorme, mas, sem uma construção ou uma árvore perto delas, não sabia dizer se tava olhando pra um pedaço de água do tamanho de uma sala ou do tamanho de uma cidade. Hardman teve de me mostrar a altura no painel quando comecei a descer demais. A porra das nuvens refletia no mar e dava a impressão de que havia outro céu debaixo da nave.
+A gente voava sobre o oceano, e o horizonte parecia não mudar nunca. Às vezes apareciam faixas de espuma que deviam ter uma extensão enorme, mas, sem uma construção ou uma árvore perto delas, não sabia dizer se tava olhando pra um pedaço de água do tamanho de uma sala ou do tamanho de uma cidade. Hardman teve de me mostrar a altura no painel quando comecei a descer demais. As nuvens se refletiam no mar e dava a impressão de que havia outro céu debaixo da nave.
 
 — E foi aqui que o velho resolveu procurar coisa? — perguntei.
 
@@ -78,7 +78,7 @@ Hardman apontou pra região do mapa onde a instalação flutuante estava marcada
 
 Kurt avisou que conseguia enxergar a instalação. Levei um tempo pra encontrar o negócio mesmo depois que ele marcou a posição. Parecia uma pequena mancha cinzenta cercada por círculos brancos.
 
-Quando chegamos perto, vi que a plataforma era formada por vários módulos flutuantes unidos por passagens articuladas. Havia torres finas nas extremidades, alguns alojamentos e uma porrada de equipamento meteorológico preso a braços que se estendiam sobre a água. Duas naves menores ocupavam a área de pouso.
+Quando chegamos perto, vi que a plataforma era formada por vários módulos flutuantes unidos por passagens articuladas. Havia torres finas nas extremidades, alguns alojamentos e muito equipamento meteorológico preso a braços que se estendiam sobre a água. Duas naves menores ocupavam a área de pouso.
 
 O sujeito que nos recebeu pelo rádio perguntou quantas pessoas estavam a bordo e se pretendíamos ficar durante a próxima frente de instabilidade.
 

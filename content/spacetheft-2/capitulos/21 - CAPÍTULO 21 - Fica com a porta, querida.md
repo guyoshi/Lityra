@@ -332,7 +332,7 @@ Hardman fechou os olhos por um instante.
 
 — Guarde-o antes que alguém veja. E não tente acionar a articulação enquanto estiver com o aparelho ali.
 
-Consegui prender o Astrolábio novamente. Tinha sido uma puta sorte aquele caçador não arrancar a cobertura inteira. O pulso esquerdo ainda ardia, e a mão de metal demorava a fechar. Hardman ajustou a proteção de maneira que a peça não encostasse na articulação.
+Consegui prender o Astrolábio novamente. Tinha sido sorte aquele caçador não arrancar a cobertura inteira. O pulso esquerdo ainda ardia, e a mão de metal demorava a fechar. Hardman ajustou a proteção de maneira que a peça não encostasse na articulação.
 
 Hardman se levantou e examinou a grade. Perguntou se eu tinha reparado no tipo de trava que Razor utilizou. Não tinha. Fui olhar o painel com ele.
 

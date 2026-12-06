@@ -154,7 +154,7 @@ Não deu tempo. Ouvi o estalo de um chicote, seguido por um grito. Um dos trabal
 
 — Tão descendo!
 
-Genrir empurrou duas caixas pra junto da entrada. O’reilly começou a mandar o pessoal recuar pelas passagens que ainda controlávamos. Nosterato apareceu acompanhado de uma porrada de homens armados. Tinham descido pelo elevador principal e atravessado uma das ligações com o corredor de serviço. Os trabalhadores que ainda vinham por ali começaram a voltar correndo.
+Genrir empurrou duas caixas pra junto da entrada. O’reilly começou a mandar o pessoal recuar pelas passagens que ainda controlávamos. Nosterato apareceu acompanhado de um monte de homens armados. Tinham descido pelo elevador principal e atravessado uma das ligações com o corredor de serviço. Os trabalhadores que ainda vinham por ali começaram a voltar correndo.
 
 — Bonita reunião, vermes! O capitão mandou buscar vocês!
 
@@ -308,7 +308,7 @@ Hardman olhou pro indicador.
 
 Olhei pra O’reilly. O barbudo fez sinal pra que continuasse.
 
-— Eu consegui fugir. Uma porrada de gente ficou pra trás. E agora vocês conseguiram tomar as máquinas antes mesmo de eu chegar aqui. O velho tá oferecendo dinheiro pra quem entregar vocês, né?
+— Eu consegui fugir. Muita gente ficou pra trás. E agora vocês conseguiram tomar as máquinas antes mesmo de eu chegar aqui. O velho tá oferecendo dinheiro pra quem entregar vocês, né?
 
 Ouvi uma pancada do outro lado da passagem. Um trabalhador foi ajudar a segurar a porta.
 

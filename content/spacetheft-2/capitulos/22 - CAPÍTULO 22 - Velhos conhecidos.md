@@ -430,7 +430,7 @@ O compartimento de limpeza era menor do que Kord lembrava. Havia uma pia, recipi
 
 Kord se ajoelhou atrás da estrutura e retirou o cronógrafo.
 
-— Se essa merda não ligar, vou ter carregado uma porra de uma jaqueta nesse calor à toa.
+— Se essa merda não ligar, vou ter carregado uma jaqueta nesse calor à toa.
 
 O’reilly abriu a tampa e o indicador acendeu. O aparelho tinha conservado alguns registros de posição obtidos de faróis de navegação durante a viagem. Havia também uma referência mais recente, recebida quando a Fera se aproximou da rota comercial. O barbudo comparou-a com o que havia visto no painel das máquinas e acrescentou à mensagem o próximo trecho da rota anunciado pelo capitão.
 
@@ -484,7 +484,7 @@ O barbudo aproximou o rosto e conferiu a indicação antes de sorrir.
 
 — Um relé recebeu. Não sei se alguém já abriu a gravação, mas saiu da Fera.
 
-Kord fechou a tampa. Tinha passado o turno inteiro esperando ver aquela merda de luz mudar. Olhou para Vivian, do outro lado da bancada, e fez o sinal de falar que ela lhe ensinara. Depois apontou para cima. A ruiva entendeu e sorriu. O careca teve vontade de atravessar a sala e abraçá-la. Quando um dos guardas passou pela bancada, Vivian apontou discretamente para a comida dele. Kord baixou a cabeça e voltou a comer.
+Kord fechou a tampa. Tinha passado o turno inteiro esperando ver a luz mudar. Olhou para Vivian, do outro lado da bancada, e fez o sinal de falar que ela lhe ensinara. Depois apontou para cima. A ruiva entendeu e sorriu. O careca teve vontade de atravessar a sala e abraçá-la. Quando um dos guardas passou pela bancada, Vivian apontou discretamente para a comida dele. Kord baixou a cabeça e voltou a comer.
 
 Zekko aproximou-se com sua comida. Buni fez espaço para que se sentasse. Genrir vinha atrás, reclamando que o filho da puta do arquimestre tinha mandado transportar a mesma caixa três vezes.
 

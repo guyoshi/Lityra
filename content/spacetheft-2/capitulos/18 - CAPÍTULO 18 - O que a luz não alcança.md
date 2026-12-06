@@ -4,11 +4,11 @@ A cápsula girava devagar, empurrada pela água. Bolhas passavam pelo visor e de
 
 — Menos inclinação, Jasmey. Vá devagar.
 
-— Porra, Hardman, tô virando o controle pra esquerda e essa merda ainda tá indo pra direita!
+— Porra, Hardman, tô virando o controle pra esquerda e ela ainda tá indo pra direita!
 
 — Está corrigindo antes de ela responder. A água oferece resistência. Solte um pouco o controle e espere.
 
-Fiz o que mandou. Tinha aprendido a pilotar uma porrada de embarcações que respondiam de maneiras diferentes, mas nunca tinha precisado esperar tanto pra descobrir se a curva que começara a fazer ia dar certo. A cápsula começou a endireitar-se, e Hardman pediu que eu não mexesse mais.
+Fiz o que mandou. Tinha aprendido a pilotar várias embarcações que respondiam de maneiras diferentes, mas nunca tinha precisado esperar tanto pra descobrir se a curva que começara a fazer ia dar certo. A cápsula começou a endireitar-se, e Hardman pediu que eu não mexesse mais.
 
 Luna tava tentando falar com Kurt pelo rádio. Não conseguiu ouvir nada além de interferência. Tessel apontou pro equipamento acústico, que havia começado a receber o sinal da sonda que ainda nos acompanhava.
 
@@ -264,7 +264,7 @@ Olhei pro sujeito. Tava com vontade de falar que o Buni provavelmente já tinha 
 
 — Você apagou a mensagem antes de perdermos Amanda, Jasmey.
 
-Fiquei mexendo nos dedos da prótese. Tinha vontade de falar que, se a Amanda estivesse ali, estaria me ajudando a encontrar aquela máquina. Não sabia o que ela teria dito se tivesse visto o Buni sair da nave. O Hardman tinha consertado aquela porra tantas vezes que já devia conhecer melhor o braço que a Engenheira.
+Fiquei mexendo nos dedos da prótese. Tinha vontade de falar que, se a Amanda estivesse ali, estaria me ajudando a encontrar aquela máquina. Não sabia o que ela teria dito se tivesse visto o Buni sair da nave. O Hardman tinha consertado meu braço tantas vezes que já devia conhecer melhor o braço que a Engenheira.
 
 — E por que continua me ajudando, cara?
 
@@ -336,4 +336,4 @@ O engenheiro diminuiu a iluminação externa. Por alguns ectons, só enxerguei a
 
 Tessel tentou iluminar a região com a câmera lateral. A luz revelou uma superfície de pele muito parecida com a do animal morto, mas não consegui ver onde começava nem onde terminava. O sinal do projetista soou outra vez.
 
-A superfície de pele se moveu, e vi uma fileira de estruturas claras se afastar. Uma porrada de água começou a passar pelo visor na direção da abertura. Tessel gritou que eu recuasse. Puxei os controles e os propulsores começaram a funcionar, mas a água já tava nos levando na direção contrária.
+A superfície de pele se moveu, e vi uma fileira de estruturas claras se afastar. Uma corrente de água começou a passar pelo visor na direção da abertura. Tessel gritou que eu recuasse. Puxei os controles e os propulsores começaram a funcionar, mas a água já tava nos levando na direção contrária.
