@@ -530,7 +530,7 @@ Flint agarrou meu braço.
 
 — CAPITÃO!
 
-O Major tinha se livrado do Seel. Uma arma saiu da proteção do ombro e disparou contra a parede perto de Flint. O impacto fez o homem perder o equilíbrio; o Major acertou-o de lado com o braço protegido. Flint bateu com a cabeça contra a parede e caiu. Seel tentou puxá-lo, mas o Major voltou a avançar. Flint não reagiu. Seel conseguiu tocar-lhe o pescoço antes de precisar voltar a segurar o braço armado do Major com as duas mãos.
+O Major tinha se livrado do Seel. Uma arma saiu da proteção do ombro e disparou contra a parede perto de Flint. O impacto fez o homem perder o equilíbrio, e o Major acertou-o de lado com o braço protegido. Flint bateu com a cabeça contra a parede e caiu. Seel tentou puxá-lo, mas o Major voltou a avançar. Flint não reagiu. Seel conseguiu tocar-lhe o pescoço antes de precisar voltar a segurar o braço armado do Major com as duas mãos.
 
 Skip conseguiu abrir espaço perto da porta. Kord puxou o rapaz pra passagem. Hardman me chamou. O Magistrate tinha se deslocado em minha direção, e precisei recuar pra não ser atingido pela lança.
 
