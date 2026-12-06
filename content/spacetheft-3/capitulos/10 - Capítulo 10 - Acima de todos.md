@@ -50,7 +50,7 @@ Kord mostrou-lhe a mensagem que pretendia enviar. Vivian fez sinal de que ficari
 
 O caolho voltou a se deitar. Deixamos nossas coisas nos quartos, com exceção dos documentos, dos comunicadores e do estojo que Hardman carregava. O Cronógrafo permaneceu com Kord. Não precisava daquela merda pra conversar com o imperador. Hardman preferiu levar o Astrolábio, caso nos mostrassem alguma referência técnica que ele pudesse comparar com os registros do aparelho. Pediu que não comentássemos de onde o tínhamos tirado.
 
-O veículo que nos levou ao palácio passou por uma região da cidade onde havia menos lojas e mais jardins. Os caminhos luminosos se cruzavam acima das árvores, e a quantidade de veículos diminuía à medida que nos aproximávamos de uma construção que se erguia sobre as demais. Era um edifício prateado, com uma parte tão estreita junto à base que tive dificuldade pra entender como sustentava toda aquela merda.
+O veículo que nos levou ao palácio passou por uma região da cidade onde havia menos lojas e mais jardins. Os caminhos luminosos se cruzavam acima das árvores, e a quantidade de veículos diminuía à medida que nos aproximávamos de uma construção que se erguia sobre as demais. Era um edifício prateado, com uma parte tão estreita junto à base que tive dificuldade pra entender como sustentava tudo aquilo.
 
 Hardman ficou examinando a estrutura durante o restante do percurso. Quando perguntei se tinha descoberto alguma coisa, respondeu que gostaria de ver as fundações.
 
@@ -108,9 +108,9 @@ A mulher indicou a mesa mais próxima e confirmou que poderia fazê-lo. Seel vir
 
 O sujeito foi até a mesa. O’reilly me puxou pelo braço e seguimos a funcionária.
 
-Subimos por um elevador cuja parede dava pra cidade. Conseguia enxergar uma porrada de prédios abaixo de nós. O veículo que nos trouxera já parecia uma coisa minúscula. Quando a porta abriu, a funcionária pediu que permanecêssemos numa sala de espera até recebermos uma confirmação.
+Subimos por um elevador cuja parede dava pra cidade. Conseguia enxergar um monte de prédios abaixo de nós. O veículo que nos trouxera já parecia uma coisa minúscula. Quando a porta abriu, a funcionária pediu que permanecêssemos numa sala de espera até recebermos uma confirmação.
 
-O lugar tinha um banco branco que se estendia por quase toda a parede e duas plantas que cresciam dentro de recipientes transparentes. Fui até uma delas. O Buni ia fazer uma porrada de perguntas a respeito daquilo. A raiz se espalhava dentro do recipiente sem nenhum tipo de terra, e uma luz azul brilhava junto à água.
+O lugar tinha um banco branco que se estendia por quase toda a parede e duas plantas que cresciam dentro de recipientes transparentes. Fui até uma delas. O Buni ia fazer um monte de perguntas a respeito daquilo. A raiz se espalhava dentro do recipiente sem nenhum tipo de terra, e uma luz azul brilhava junto à água.
 
 Hardman pediu que eu não tocasse.
 
@@ -136,7 +136,7 @@ A porta abriu.
 
 Não havia praticamente nada naquela sala. O piso refletia a luz que vinha de uma abertura no teto. Uma mesa estreita ocupava um dos lados, e a parede do fundo era feita de um material que permitia enxergar Luméria lá embaixo. Havia uma cadeira junto à janela.
 
-Um sujeito levantou-se quando nos aproximamos. Era tão prateado quanto as imagens que tinham espalhado pela cidade. Usava uma roupa comprida, ajustada na cintura, com um brilho diferente daquele que vinha das paredes. O rosto tava coberto por uma máscara lisa, que deixava duas aberturas escuras na região dos olhos. Nem as mãos escapavam daquela porra de cor.
+Um sujeito levantou-se quando nos aproximamos. Era tão prateado quanto as imagens que tinham espalhado pela cidade. Usava uma roupa comprida, ajustada na cintura, com um brilho diferente daquele que vinha das paredes. O rosto tava coberto por uma máscara lisa, que deixava duas aberturas escuras na região dos olhos. Nem as mãos escapavam daquela cor.
 
 — Capitão Badrock!
 
@@ -306,7 +306,7 @@ Apertei sua mão. Tive a impressão de que o sujeito já tava pensando em outra 
 
 Oberon nos acompanhou até a porta. Pedi que me mostrasse o catálogo. O homem disse que poderia encaminhá-lo ao nosso contato comercial e perguntou se tínhamos mais alguma solicitação.
 
-— Se eu te pagasse pra conseguir a relação dos projetos que não aparecem nessa porra de catálogo, conseguia?
+— Se eu te pagasse pra conseguir a relação dos projetos que não aparecem nesse catálogo, conseguia?
 
 Oberon parou diante da porta.
 
@@ -602,7 +602,7 @@ O’reilly perguntou como pretendia nos levar.
 
 — Primeiro preciso saber quantos vocês são.
 
-Contei nos dedos. Tinha uma porrada de gente, dois meninos e um sujeito que não podia entrar nos níveis superiores do palácio. A mulher esperou que terminasse.
+Contei nos dedos. Tinha um monte de gente, dois meninos e um sujeito que não podia entrar nos níveis superiores do palácio. A mulher esperou que terminasse.
 
 — Vocês vão precisar de mais de uma reserva.
 
