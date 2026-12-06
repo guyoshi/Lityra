@@ -1,6 +1,6 @@
 — Capitão!
 
-Gostava bastante quando me chamavam assim. Depois de quase três heptons, trinta voltas, no comando da Fera Sideral, ainda fazia questão de ajeitar o chapéu antes de responder, principalmente se houvesse mais alguém por perto.
+Gostava bastante quando me chamavam assim. Depois de quase três heptons, trinta voltas, no comando da Fera Sideral, ainda fazia questão de ajeitar o chapéu e girar os anéis de ouro antes de responder, principalmente se houvesse mais alguém por perto.
 
 — Pois não, meu caro.
 
@@ -12,7 +12,7 @@ Olhei pro sujeito. Tinha vindo até o comando com as botas molhadas.
 
 — O arquimestre mandou pedir autorização pra desligar o abastecimento.
 
-— Pelo amor do Divino Sacerdote, Jasmey, autoriza logo — disse O’reilly, que tava sentado do outro lado do painel. — Tem gente trabalhando lá embaixo.
+— Pelo amor do Divino Sacerdote, Jasmey, autoriza logo — disse O’reilly, que tava sentado do outro lado do painel, com o cabelo louro-escuro preso num rabo de cavalo, o pingente do colar balançando sobre o peito e os anéis de ouro nos dedos. — Tem gente trabalhando lá embaixo.
 
 Autorizei. O homem agradeceu e saiu. Voltei a me acomodar no assento de Tzough. Tinha levado duas voltas pra tirar o cheiro de bebida velha do estofamento. Ainda encontrava umas pedrinhas turquesa entre a almofada e o encosto. Deviam ter caído da barba do velho.
 
@@ -24,7 +24,7 @@ Autorizei. O homem agradeceu e saiu. Voltei a me acomodar no assento de Tzough. 
 
 Na primeira vez que paramos pra abastecer, achei que o sujeito estivesse brincando quando me trouxe a conta. Perguntei quanto o resto da frota costumava gastar. Ele me explicou, com uma paciência desgraçada, que aquela era a conta de uma única nave. Desde então, toda vez que recebia um pedido de autorização, sentia vontade de conferir se o chapéu branco ainda tava guardado no compartimento ao lado do assento.
 
-Aproximei o painel. Tinha uma porrada de números, quase todos precedidos por um sinal negativo.
+Aproximei o painel. Tinha um monte de números, quase todos precedidos por um sinal negativo.
 
 — O cara tá cobrando até pelo ar, O’reilly?
 
@@ -88,7 +88,7 @@ Mostrou uma mensagem que recebera no último porto. Era do Sargas. O sujeito tin
 
 Tinha encontrado a mulher no último porto. O O’reilly tava negociando o transporte de uns volumes, e ela passou parte da volta nas docas com a Vega, tentando descobrir se conseguíamos utilizar os mesmos suportes de carga que o cargueiro. A piloto ficou tão satisfeita com o acordo que até convidou a desgraçada pra comer com a gente.
 
-Alekta apareceu no meu alojamento depois da refeição. Olhou pro chapéu que eu tinha deixado em cima da mesa.
+Alekta apareceu no meu alojamento depois da refeição, com o cabelo ruivo na altura dos ombros, a faixa vermelha na cintura e os dois sabres curvos ainda presos ao cinturão. Olhou pro chapéu que eu tinha deixado em cima da mesa.
 
 — Então é capitão mesmo, hein?
 
@@ -100,7 +100,7 @@ Ela me puxou pelo casaco, beijou-me e fechou a porta com o pé. Na manhã seguin
 
 O cargueiro permaneceu no porto por mais uma volta. Genrir encontrou a ruiva na doca quando foi acompanhar o desembarque de uma caixa. No fim do serviço, os dois desapareceram. Vi o caolho voltar ao refeitório na manhã seguinte com um sorriso tão grande que dava pra contar os espaços entre os dentes dele.
 
-— Passou bem a noite, Genrir? — perguntou Kord.
+— Passou bem a noite, Genrir? — perguntou Kord, girando um dos anéis de ouro.
 
 — Excelente, careca. Excelente.
 
@@ -112,7 +112,7 @@ O careca afastou a tigela quando o sujeito se sentou.
 
 — Então joga essa fora também.
 
-Alekta veio buscar a assinatura do O’reilly. Genrir fez questão de puxar uma cadeira pra ela, mas a mulher preferiu ficar de pé. Conferiu os valores no painel e pediu ao barbudo que lhe mandasse a confirmação do pagamento.
+Alekta veio buscar a assinatura do O’reilly. Genrir, com os anéis de prata nos dedos, as correntes grossas sobre o peito e um dente de ouro novo brilhando no sorriso, fez questão de puxar uma cadeira pra ela, mas a mulher preferiu ficar de pé. Conferiu os valores no painel e pediu ao barbudo que lhe mandasse a confirmação do pagamento.
 
 — E aqueles suportes que a Vega me mostrou? O piloto disse que podemos fazer mais duas rotas se conseguirmos carregar os recipientes maiores. Quanto quer por eles, Badrock?
 
@@ -386,7 +386,7 @@ Abriu uma das embalagens. Tinha umas sementes bem pequenas dentro dela.
 
 — Não sei. Ainda não cresceu nenhuma.
 
-Tinha comprado também sementes de feijões verdes e de outras duas plantas que conhecia. Mostrou-me uma bandeja onde havia uma porrada de pontinhos claros na superfície úmida. Aproximei a cabeça. Eram uns bichinhos? Buni quase me arrancou o braço quando tentei tocar num deles.
+Tinha comprado também sementes de feijões verdes e de outras duas plantas que conhecia. Mostrou-me uma bandeja onde havia vários pontinhos claros na superfície úmida. Aproximei a cabeça. Eram uns bichinhos? Buni quase me arrancou o braço quando tentei tocar num deles.
 
 — NÃO, JASMEY!
 
@@ -432,7 +432,7 @@ Deixei que terminasse o que tava fazendo. O sujeito tinha deixado todas as suas 
 
 Antes de sair, ajudei-o a transportar um dos recipientes vazios pro canto da sala. O grandalhão reclamou que eu tinha colocado o recipiente na frente da saída de água. Tivemos que carregar aquilo de novo.
 
-Quando cheguei ao convés, ainda tava tentando imaginar como conseguir terra suficiente pra alimentar uma tripulação inteira. A Fera tinha os mastros negros, as velas estendidas parcialmente e uma porrada de placas de proteção que ainda esperavam substituição. Do lado de fora da barreira, as estrelas se estendiam por todo o céu. Era um espetáculo e tanto, especialmente quando conseguíamos olhar pra nave de longe o suficiente pra não enxergar as partes quebradas.
+Quando cheguei ao convés, ainda tava tentando imaginar como conseguir terra suficiente pra alimentar uma tripulação inteira. A Fera tinha os mastros negros, as velas estendidas parcialmente e várias placas de proteção que ainda esperavam substituição. Do lado de fora da barreira, as estrelas se estendiam por todo o céu. Era um espetáculo e tanto, especialmente quando conseguíamos olhar pra nave de longe o suficiente pra não enxergar as partes quebradas.
 
 O’reilly tava levando um carrinho de comida na direção da proa. Pedi que me acompanhasse até o recinto do Obscuro, e o sujeito disse que já tava indo pra lá.
 
@@ -496,7 +496,7 @@ Obscuro abaixou a cabeça pra comer. Fiquei admirando o bicho. Tinha visto Tzoug
 
 — Como é que o velho fazia pra montar nele?
 
-Dotty apontou pra um suporte junto à parede. Havia uma estrutura que parecia uma porrada de correias presas a duas placas curvas. Reconheci parte do equipamento que Tzough utilizava no dorso da criatura.
+Dotty apontou pra um suporte junto à parede. Havia uma estrutura que parecia um conjunto de correias presas a duas placas curvas. Reconheci parte do equipamento que Tzough utilizava no dorso da criatura.
 
 — O capitão fazia o bicho baixar o corpo. Só ele conseguia colocar isso aí. Eu ajudava a limpar quando precisava.
 
@@ -546,7 +546,7 @@ Dotty apontou pro carrinho que eu acabara de ajudar a limpar.
 
 Buni entregou a comida ao O’reilly e ficou do lado de fora olhando o Obscuro. Deixei os dois ali com a mulher.
 
-Quando retornava ao comando, passei por uns trabalhadores que descarregavam recipientes vazios de um carrinho. Um deles cantava o verso do saque e da sucata, e os demais respondiam com o refrão a cada vez que erguiam um recipiente. Mais adiante, ouvi outra cantoria vindo de uma sala próxima aos alojamentos. Kord tava sentado sobre um banco, batendo a sola da bota contra o piso. Genrir tinha uma garrafa e tentava acompanhar o sujeito, embora não conhecesse a letra. Vivian tava sentada ao lado do careca, com os pés apoiados sobre outro banco.
+Quando retornava ao comando, ouvi uma cantoria vindo de uma sala próxima aos alojamentos. Kord tava sentado sobre um banco, batendo a sola da bota contra o piso. Genrir tinha uma garrafa e tentava acompanhar o sujeito, embora não conhecesse a letra. Vivian tava sentada ao lado do careca, com os pés apoiados sobre outro banco.
 
 — Que porra de música é essa?
 
@@ -583,7 +583,7 @@ Peguei a garrafa do Genrir e bebi um gole. Era uma das poucas garrafas de necror
 
 Kord tirou o Cronógrafo do bolso da jaqueta. Tava tentando descobrir como apagar uma das posições que havia registrado durante a viagem.
 
-— Hardman disse pra não mexer nas rotas antigas. Essa aqui foi quando a gente parou no porto. Ele me ensinou a guardar os sinais das naves que passaram perto de nós, mas eu ainda tô tentando separar essa porra toda.
+— Hardman disse pra não mexer nas rotas antigas. Essa aqui foi quando a gente parou no porto. Ele me ensinou a guardar os sinais das naves que passaram perto de nós, mas eu ainda tô tentando separar tudo isso.
 
 Aproximei-me. Reconheci algumas das trajetórias registradas. O instrumento havia guardado as passagens que Kord identificara enquanto ajudava O’reilly a acompanhar as embarcações nas docas. Não indicava onde aqueles sujeitos estavam naquele momento. O careca mostrou uma leitura que tinha desaparecido quando a nave correspondente se afastara.
 
@@ -629,7 +629,7 @@ Hardman chegou pouco depois. O piloto mostrou as leituras dos emissores de campo
 
 — Quero que estejam preparados, porra.
 
-O sujeito saiu. O piloto pediu que eu assumisse o assento principal. Tínhamos levado um bom tempo pra aprender a trabalhar juntos. Eu conseguia comandar as mudanças de trajetória da Fera, mas precisava que os outros cuidassem da distribuição de energia, das velas e de uma porrada de sistemas que não existiam nas naves menores que costumava pilotar.
+O sujeito saiu. O piloto pediu que eu assumisse o assento principal. Tínhamos levado um bom tempo pra aprender a trabalhar juntos. Eu conseguia comandar as mudanças de trajetória da Fera, mas precisava que os outros cuidassem da distribuição de energia, das velas e de vários sistemas que não existiam nas naves menores que costumava pilotar.
 
 Virei a Fera devagar na direção das embarcações. Vega transferiu parte da energia aos emissores e pediu que aguardássemos até que a nave completasse o movimento. O mestre de velas confirmou que os suportes haviam voltado à posição antes de liberar o ajuste seguinte. Rigel conferiu o ângulo da vela antes de liberar os controles pra mim. Lá estavam os três, minúsculos no visor.
 
@@ -713,7 +713,7 @@ O’reilly explicou que enviaria um pedido de confirmação das condições de p
 
 — O anúncio também pede informações sobre a tripulação. Não houve confirmação de sobreviventes.
 
-Olhei novamente pra fotografia. Não gostava muito de ter que procurar uma embarcação desaparecida quando já tava há uma porrada de tempo procurando outra. Mas aquela, pelo menos, tinha uma última posição conhecida. E o Hardman parecia interessado naquelas merdas que carregava.
+Olhei novamente pra fotografia. Não gostava muito de ter que procurar uma embarcação desaparecida quando já tava há um tempão procurando outra. Mas aquela, pelo menos, tinha uma última posição conhecida. E o Hardman parecia interessado naquelas merdas que carregava.
 
 — Manda a mensagem, irmão.
 
