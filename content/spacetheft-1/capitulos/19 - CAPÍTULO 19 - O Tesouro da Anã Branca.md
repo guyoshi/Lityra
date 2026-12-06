@@ -214,7 +214,7 @@ Guardei o bracelete. O’reilly se aproximou.
 
 Ninguém respondeu. Hardman guardou o maçarico. Kord olhou pra nave.
 
-— Precisamos de uma ferramenta que não dependa de cortar o material. Essa porra é mais resistente que diamante.
+— Precisamos de uma ferramenta que não dependa de cortar o material. Esse material é mais resistente que diamante.
 
 — E tem alguma dessas escondida no teu bolso? — perguntou Kord.
 
