@@ -288,11 +288,11 @@ Quando a aceleração terminou e a bolha se estabilizou, tirei uma das mãos do 
 
 Esperei alguns ectons, conferi o radar mais uma vez e olhei pros meus companheiros. Nenhuma das duas naves tinha nos seguido.
 
-— CONSEGUIU! Seu filho da puta, você conseguiu! — Hardman ria.
+— CONSEGUIU, JASMEY! — Hardman ria.
 
-— Ouvi você falar filho da puta, Hardman? — Kord começou a rir.
+— Agora fala que eu sou um bom piloto — pedi.
 
-— Tá convivendo demais com o cabeludo — disse O’reilly.
+— Não abuse da sorte — disse O’reilly.
 
 Buni soltou uma gargalhada. Me levantei e abri os braços. Hardman tava com as mãos no rosto. Olhei de um pro outro. Finalmente tinha uma plateia à altura.
 
@@ -620,7 +620,11 @@ Tlic.
 
 — PORRA, JASMEY! É tão difícil ficar cinco ectons sem fazer alguma coisa pra me irritar?
 
-Buni parou de rir. Kord abaixou o pão. O’reilly olhou pra mim e fez um gesto discreto com a mão, pedindo pra eu deixar o cara em paz. Vivian acompanhava a conversa, apertando os lábios.
+Buni parou de rir. Kord abaixou o pão. Olhei pro careca.
+
+— Tá vendo? Já tô ensinando alguma coisa pro nosso engenheiro.
+
+O’reilly fez um gesto discreto com a mão, pedindo pra eu deixar o cara em paz. Vivian acompanhava a conversa, apertando os lábios.
 
 Empurrei o copo um pouquinho pro lado e esperei que ele se sentasse de novo. Ainda dava pra alcançar com a ponta do dedo.
 
