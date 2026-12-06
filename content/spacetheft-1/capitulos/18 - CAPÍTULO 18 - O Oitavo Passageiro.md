@@ -1,4 +1,4 @@
-Passamos algumas voltas naquela nebulosa. O efeito daquela merda que eu tinha bebido passou, mas o Kord ainda perguntava se eu precisava de ajuda toda vez que levantava da cadeira. Pelo vidro, não dava pra distinguir uma pedra a dez metros de distância de uma estrela a dez parsecs. Numa dessas voltas, enquanto eu discutia com Kord se baratas do mar eram venenosas, ouvi um alarme no comando. O impulso cessou. A Princesa saiu da dobra e os indicadores do motor ficaram vermelhos. Nos primeiros instantes, achei que Eric tivesse feito alguma manobra. Mas o sujeito tinha tirado a mão dos controles e olhava pro painel sem entender.
+Passamos algumas voltas naquela nebulosa. O efeito daquilo que eu tinha bebido passou, mas o Kord ainda perguntava se eu precisava de ajuda toda vez que levantava da cadeira. Pelo vidro, não dava pra distinguir uma pedra a dez metros de distância de uma estrela a dez parsecs. Numa dessas voltas, enquanto eu discutia com Kord se baratas do mar eram venenosas, ouvi um alarme no comando. O impulso cessou. A Princesa saiu da dobra e os indicadores do motor ficaram vermelhos. Nos primeiros instantes, achei que Eric tivesse feito alguma manobra. Mas o sujeito tinha tirado a mão dos controles e olhava pro painel sem entender.
 
 — Que aconteceu? — perguntou O’reilly.
 
@@ -328,7 +328,7 @@ Ouvi Kord berrar pelo rádio.
 
 Me empurrei pro fundo da câmara. O tersário já tinha estendido um tentáculo pela abertura.
 
-Agarrei a alavanca com a mão de metal e puxei com tanta força que ela se partiu. Fiquei com o pedaço na mão, olhando pra porra da alavanca quebrada.
+Agarrei a alavanca com a mão de metal e puxei com tanta força que ela se partiu. Fiquei com o pedaço na mão, olhando pra alavanca quebrada.
 
 — Merda.
 
