@@ -390,7 +390,7 @@ Vek desligou a projeção.
 
 — Por que não me contou do Lowell?
 
-— Nem conseguia falar contigo naquela volta. E depois que tiraram o sujeito, não tinha como provar aquela merda. Mas eu devia ter contado.
+— Nem conseguia falar contigo naquela volta. E depois que tiraram o sujeito, não tinha como provar aquilo. Mas eu devia ter contado.
 
 Ele guardou o painel. Tive vontade de perguntar se agora acreditava em mim.
 
