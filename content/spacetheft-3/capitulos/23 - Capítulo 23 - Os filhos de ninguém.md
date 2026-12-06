@@ -522,7 +522,7 @@ O engenheiro saiu. Fui atrás do engenheiro, que já tava perto das bancadas de 
 
 O sujeito me olhou por um instante. Tinha uma vermelhidão no rosto que eu já vira várias vezes quando conseguia deixá-lo puto.
 
-— Você me apresentou a gente que mal conhecia dizendo que eu era insuportável. Já me mandou calar a boca quando estava tentando evitar que se machucasse. E eu continuo fazendo o trabalho porque há pessoas que precisam dele. Não deveria ter de suportar isso para ficar com vocês.
+— Você me apresentou a gente que mal conhecia dizendo que eu era insuportável. Já me mandou calar a boca quando estava tentando evitar que se machucasse. E eu continuo fazendo o trabalho porque há pessoas que precisam dele. Não tenho de suportar essa merda para ficar com vocês.
 
 — Porra, cara, eu falo assim com todo mundo.
 
