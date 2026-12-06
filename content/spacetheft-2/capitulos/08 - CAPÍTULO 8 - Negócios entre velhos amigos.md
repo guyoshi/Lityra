@@ -752,7 +752,7 @@ O’reilly passou o painel pro Kord, que tava sentado do outro lado da mesa. O c
 
 — Quero isso aí no nosso acordo também.
 
-Amanda concordou. Tinha um monte de gente prestando atenção naquela porra de documento que eu nem pretendia assinar.
+Amanda concordou. Tinha um monte de gente prestando atenção naquele documento que eu nem pretendia assinar.
 
 — Na hora que uma nave vier atirando na nossa bunda, quero ver vocês fazendo votação.
 
