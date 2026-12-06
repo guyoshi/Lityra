@@ -1,4 +1,4 @@
-O Ziggy tava tentando roubar a porra do meu chapéu.
+O Ziggy tava tentando roubar meu chapéu.
 
 Toda vez que passava perto dele, o moleque estendia as duas mãos na direção do tricórnio. Acabei me abaixando ao lado do Buni pra deixar que pegasse numa das pontas. Ele agarrou o chapéu e não quis mais soltar.
 
