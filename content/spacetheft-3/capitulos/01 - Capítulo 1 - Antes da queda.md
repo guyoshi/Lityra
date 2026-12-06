@@ -518,7 +518,7 @@ Muito depois daquela viagem, na Lebargan em reconstrução, o suporte da nova pr
 
 Ele trouxe dois registros até a mesa. O primeiro dizia respeito às subnaves que necessitavam de manutenção. O segundo continha as autorizações de acesso aos arquivos de navegação que haviam sido recuperados das antigas unidades de armazenamento.
 
-Nastácia examinou a relação de embarcações. Tinha os cabelos presos atrás da cabeça, embora uma mecha branca se soltasse sempre que inclinava o rosto. Vek já se acostumara a permanecer à sua esquerda quando precisava lhe mostrar alguma coisa. O lado direito de seu rosto permanecia desfigurado desde o ataque à Lebargan.
+Nastácia examinou a relação de embarcações. Vestia o branco largo de sempre, com o cinto de bronze e as correntes tilintando a cada movimento. Tinha os cabelos presos atrás da cabeça, embora uma mecha branca se soltasse sempre que inclinava o rosto. Vek já se acostumara a permanecer à sua esquerda quando precisava lhe mostrar alguma coisa. O lado direito de seu rosto permanecia desfigurado desde o ataque à Lebargan.
 
 — Quantas poderão retornar ao serviço nesta volta?
 
