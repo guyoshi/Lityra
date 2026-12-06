@@ -452,7 +452,7 @@ O caolho passou o polegar pelo arranhão do capacete.
 
 Soltei uma risada. O sujeito ficou olhando pras naves.
 
-— E foi mal por aquela merda em Noxara.
+— E foi mal por aquilo em Noxara.
 
 Genrir tornou a olhar pra mim. Mantive a Costurada na trajetória indicada por Kord. Havia uma rocha girando a uma boa distância da nossa rota.
 
