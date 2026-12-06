@@ -72,7 +72,7 @@ Genrir apontou pro corredor da doca.
 
 — A câmara de retiro — disse Amanda.
 
-Eric assentiu. Olhei pro chão. Tinha pensado naquela mesma merda.
+Eric assentiu. Olhei pro chão. Tinha pensado na mesma coisa.
 
 — Câmara de quê? — perguntou O’reilly.
 
@@ -418,7 +418,7 @@ A nave sacudiu. Os sensores recalcularam a trajetória. A Princesa do Inverno ta
 
 Ampliei a leitura de Belzetar. Os emissores da torre militar mantinham o campo que prendia a Princesa. Jelles tava no alto da estrutura, junto ao acesso externo do posto de comando. A barreira temporal quântica ainda não tinha voltado. A torre tava exposta.
 
-Olhei pro painel da Prosépina. Conhecia aquela nave. Sabia quanto impulso ainda conseguiria tirar dela e quanto a blindagem podia aguentar. Tinha uma possibilidade, embora fosse uma bem merda.
+Olhei pro painel da Prosépina. Conhecia aquela nave. Sabia quanto impulso ainda conseguiria tirar dela e quanto a blindagem podia aguentar. Tinha uma possibilidade, embora fosse bem ruim.
 
 — Que tá fazendo? — Amanda perguntou quando me levantei.
 
