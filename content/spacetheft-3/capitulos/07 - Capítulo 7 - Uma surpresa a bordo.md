@@ -58,7 +58,7 @@ O engenheiro recuperou os óculos e os colocou.
 
 — Seel examinou os sinais dele quando tentou retirá-lo. Não conseguiu detectar atividade vital. O Crux também não teria sobrevivido àquele ferimento sem assistência imediata. O Skip viu o que aconteceu.
 
-Fiquei olhando pra parede. Tinha convidado aqueles três sujeitos pra uma aventura. Lembrei do Skip tentando arrumar a porra da bainha antes de entrarmos na Costurada.
+Fiquei olhando pra parede. Tinha convidado aqueles três sujeitos pra uma aventura. Lembrei do Skip tentando arrumar a bainha antes de entrarmos na Costurada.
 
 — A gente devia ter trazido os corpos.
 
@@ -122,7 +122,7 @@ Era uma pequena embalagem com uns pedaços de fruta. Peguei um deles.
 
 — Diz pra ela vir comer isso aqui comigo.
 
-— Tá ajudando o Buni. O cara tava tentando fazer comida pra você e quase botou fogo numa porra de panela. A Vivian mandou ele sair da cozinha.
+— Tá ajudando o Buni. O cara tava tentando fazer comida pra você e quase botou fogo numa panela. A Vivian mandou ele sair da cozinha.
 
 — Porra, careca, você andou ensinando o grandalhão?
 
@@ -332,7 +332,7 @@ Tava descansando no comando quando O’reilly recebeu uma nova comunicação do 
 
 A embarcação apareceu no radar antes que O’reilly terminasse de falar. Era pequena, com um compartimento mais comprido na parte traseira. Vinha devagar, na direção da Fera.
 
-Genrir entrou no comando com uma porrada de pressa.
+Genrir entrou no comando às pressas.
 
 — Tem um desgraçado vindo direto pra Fera, Badrock. O pessoal do posto mandou ele pra cá?
 
@@ -518,11 +518,11 @@ Buni segurou a mão dela.
 
 — Eu sei. Uma mulher me mostrou um anúncio daqueles caçadores que procuravam seus amigos. Tinha uma fotografia de vocês no registro. Foi assim que descobri que ainda estava com eles.
 
-Olhei pro O’reilly. Aquele maldito anúncio tinha circulado por uma porrada de sistemas.
+Olhei pro O’reilly. Aquele maldito anúncio tinha circulado por vários sistemas.
 
 O’reilly apontou pro próprio comunicador.
 
-— Eu mandei uma porrada de consulta pra Geores. Chegou alguma até você?
+— Eu mandei um monte de consultas pra Geores. Chegou alguma até você?
 
 — Pedi a uma conhecida que deixasse meu contato nos postos onde trabalhava. Já tava com os pequenos quando uma mulher de um dos terminais me mostrou uma consulta que o O’reilly tinha feito procurando por mim. Tinha sido encaminhada por mais de um posto. Ela não sabia onde vocês estavam, mas anotou o nome da embarcação. Fera Sideral. Fui perguntar aos pilotos que faziam aquelas rotas. Um deles tinha recebido uma comunicação de outros sujeitos que encontraram a Fera. Disse que o Badrock agora era capitão.
 
@@ -550,7 +550,7 @@ Buni abriu um sorriso.
 
 — Porra, Buni. Acabou de chegar!
 
-— E agora quero conhecer a porra da estufa que ele tá me falando desde que entrei aqui.
+— E agora quero conhecer a estufa que ele tá me falando desde que entrei aqui.
 
 Buni levantou-se tão depressa que bateu o joelho na mesa.
 
