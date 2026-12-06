@@ -380,7 +380,7 @@ A garota leu o número.
 
 — Eu tava nessa missão.
 
-Assenti. Lembrava daquela porra de missão como se tivesse acontecido na volta anterior.
+Assenti. Lembrava daquela missão como se tivesse acontecido na volta anterior.
 
 Ela ficou olhando pra identificação da equipe. Nastácia pediu que se afastasse do aparelho.
 
