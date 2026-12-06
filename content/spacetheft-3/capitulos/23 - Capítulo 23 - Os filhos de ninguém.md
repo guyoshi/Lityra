@@ -450,7 +450,7 @@ Stellar olhou pro sujeito.
 
 — Pois diga que espere. Vocês trouxeram a menina pra cá e o Império fez aquela merda toda. Não vou deixar que saiam com a única coisa que talvez faça aqueles caras recuarem.
 
-— Porra, Ulysses, até você com essa merda agora?
+— Porra, Ulysses, até você com isso agora?
 
 O homem apontou pro painel de Nox.
 
