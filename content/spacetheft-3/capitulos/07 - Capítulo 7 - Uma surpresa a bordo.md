@@ -62,7 +62,7 @@ Fiquei olhando pra parede. Tinha convidado aqueles três sujeitos pra uma aventu
 
 — A gente devia ter trazido os corpos.
 
-Olhei pras minhas mãos. Tinha ouvido os dois me chamarem de capitão uma porrada de vezes naquela volta. Lembrei do velho de joelhos, junto ao mastro da Fera. Virei a cabeça pro Hardman.
+Olhei pras minhas mãos. Tinha ouvido os dois me chamarem de capitão tantas vezes naquela volta. Lembrei do velho de joelhos, junto ao mastro da Fera. Virei a cabeça pro Hardman.
 
 — E se tivesse sido você?
 
