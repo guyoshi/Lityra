@@ -22,7 +22,7 @@ Encontramos Hardman no comando. O engenheiro havia acabado de confirmar a trajet
 
 O’reilly havia passado boa parte da viagem tentando conseguir informações sobre Luméria. Recebeu uma relação de tarifas do posto de entrada, a identificação dos setores onde poderíamos deixar a Fera e uma mensagem bastante entusiasmada de uma empresa que alugava veículos em Neonópolis.
 
-O que não conseguiu foi descobrir a porra da Estrela Silver.
+O que não conseguiu foi descobrir o que era a Estrela Silver.
 
 — Talvez os comerciantes conheçam alguém que trabalhe com isso — disse ele. — Se for uma tecnologia que ainda tá sendo desenvolvida, duvido que encontremos o nome num anúncio.
 
@@ -120,7 +120,7 @@ Kord se levantou.
 
 A ruiva já tava olhando. Tocou no braço do careca e apontou pra uma das torres. Uma mulher enorme aparecia projetada entre dois prédios. Tinha um vestido prateado e segurava um recipiente de bebida que brilhava quando ela o aproximava da boca.
 
-Do outro lado havia a imagem de um homem sentado numa cadeira. A roupa e o rosto eram da mesma cor. Não consegui ver se usava uma máscara ou se aquela merda era a cara dele.
+Do outro lado havia a imagem de um homem sentado numa cadeira. A roupa e o rosto eram da mesma cor. Não consegui ver se usava uma máscara ou se aquilo era a cara dele.
 
 Uma inscrição enorme ocupava a base da projeção.
 
@@ -306,7 +306,7 @@ Kord perguntou onde ficava. O homem enviou a indicação pro comunicador dele.
 
 Quando o careca voltou pra mesa, Genrir ergueu o recipiente de bebida.
 
-— Vê se consegue pagar essa porra cantando, Kord.
+— Vê se consegue pagar isso cantando, Kord.
 
 — Posso tocar enquanto o O’reilly passa a conta pra você, desgraçado.
 
@@ -408,7 +408,7 @@ Depois do descanso, O’reilly recebeu uma mensagem da Fera. Zekko informava que
 
 Na terceira volta, apareceu a conta do hotel.
 
-O’reilly abriu o registro na mesa do refeitório. Havia uma porrada de itens que nenhum de nós lembrava de ter solicitado. O barbudo encontrou a cobrança da garrafa que eu havia tirado do balcão, embora ainda estivesse fechada. Encontrou também uma contribuição de iluminação urbana e uma cobrança referente à substituição de um pano no quarto do Buni.
+O’reilly abriu o registro na mesa do refeitório. Havia vários itens que nenhum de nós lembrava de ter solicitado. O barbudo encontrou a cobrança da garrafa que eu havia tirado do balcão, embora ainda estivesse fechada. Encontrou também uma contribuição de iluminação urbana e uma cobrança referente à substituição de um pano no quarto do Buni.
 
 Madame levantou a cabeça.
 
@@ -440,6 +440,6 @@ Kord reconheceu o símbolo que o músico havia indicado e apontou pra uma porta 
 
 — É ali.
 
-Aproximei-me da entrada. Ouvi o som de vários instrumentos lá dentro, acompanhado de uma voz que conseguia atravessar toda aquela porra de barulho.
+Aproximei-me da entrada. Ouvi o som de vários instrumentos lá dentro, acompanhado de uma voz que conseguia atravessar toda aquela barulheira.
 
 O’reilly passou por mim e entrou com o careca.
