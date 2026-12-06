@@ -236,7 +236,7 @@ Amanda atirou. O impacto atingiu o androide nas costas. Ele soltou meu braço e 
 
 Hardman conseguiu abrir a porta do depósito. Corremos.
 
-Saímos numa área de movimentação de cargas. A plataforma da Prosépina ficava à esquerda, mas havia uma porrada de recipientes empilhados entre nós e a nave. Hardman olhou pro meu braço.
+Saímos numa área de movimentação de cargas. A plataforma da Prosépina ficava à esquerda, mas havia vários recipientes empilhados entre nós e a nave. Hardman olhou pro meu braço.
 
 — O braço, Jasmey! Consegue mexer?
 
