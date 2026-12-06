@@ -94,7 +94,7 @@ O barbudo sentou-se diante do painel e começou a examinar os nomes.
 
 — Quero ver quem tá trabalhando nas torres.
 
-O sujeito abriu a relação dos postos de defesa. Tinha mais espaço vazio naquela porra de lista do que nome.
+O sujeito abriu a relação dos postos de defesa. Tinha mais espaço vazio naquela lista do que nome.
 
 — Conseguimos utilizar algumas, capitão. Mas não ao mesmo tempo.
 
@@ -122,7 +122,7 @@ Aproximei a região de proa. Queria saber se ainda podíamos utilizar as outras 
 
 — Nesse caso vamos ter que tirar gente das máquinas, capitão.
 
-Olhei de novo pra extensão daquela porra de nave.
+Olhei de novo pra extensão da nave.
 
 O sujeito voltou a comer. Não sabia o que mais podia lhe perguntar. A porra da Fera continuava inteira no painel, e eu não conseguia utilizar nem metade dela.
 
@@ -364,7 +364,7 @@ Recebemos a confirmação na volta seguinte. Stellar e Madame haviam encontrado 
 
 O sujeito entregou ao Hardman uma relação dos contatos que havia conseguido durante nossa estadia. Kord guardou uma cópia no próprio aparelho. Buni levou parte das sementes da estufa e deixou as instruções de cuidado junto às plantas.
 
-Deixamos a Fera a bordo da Costurada, com o piloto auxiliar nos controles. Hardman, Kord, Vivian, Buni, Seel, Silver e eu seguimos até a plataforma. A menina vestia uma roupa que Vivian havia conseguido ajustar pra ela, com uma cobertura sobre os cabelos. Tava bem diferente da garota que havíamos encontrado debaixo daquela porra de chuva. Ainda trazia a embalagem com as coisas de Abissar, que não deixava longe de si por muito tempo.
+Deixamos a Fera a bordo da Costurada, com o piloto auxiliar nos controles. Hardman, Kord, Vivian, Buni, Seel, Silver e eu seguimos até a plataforma. A menina vestia uma roupa que Vivian havia conseguido ajustar pra ela, com uma cobertura sobre os cabelos. Tava bem diferente da garota que havíamos encontrado debaixo daquela chuva. Ainda trazia a embalagem com as coisas de Abissar, que não deixava longe de si por muito tempo.
 
 Stellar tava esperando perto da plataforma de carga quando chegamos ao posto. O piloto ficou na Costurada, aguardando a liberação pra voltar à Fera. A mulher abriu um sorriso ao ver Buni.
 
