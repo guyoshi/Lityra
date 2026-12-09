@@ -396,7 +396,7 @@ O Magistrate desceu um degrau. Galáxia ergueu a arma, e Kord fez sinal pros mor
 
 Olhei pros Dales que estavam perto do Klest.
 
-— O Jelles me contou que eu vim de um lugar no braço menor da galáxia. Disse que tinha chegado com outras seis crianças e que nenhuma delas sobreviveu. Passei muito tempo acreditando nele. Alguém aqui viu esse planeta?
+— O Jelles me contou que eu vim de um lugar no Braço de Origem. Disse que tinha chegado com outras seis crianças e que nenhuma delas sobreviveu. Passei muito tempo acreditando nele. Alguém aqui viu esse planeta?
 
 Ninguém disse nada. Tinha uns sujeitos no convés que conheciam a história. Já tinha contado aquilo mais de uma vez durante as viagens que fizemos juntos.
 
