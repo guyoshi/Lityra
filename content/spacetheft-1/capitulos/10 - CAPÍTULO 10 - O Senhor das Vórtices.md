@@ -286,6 +286,8 @@ Segurei o ombro dele quando tentou sair. Os três companheiros ergueram a cabeç
 
 — Que história é essa de miolos?
 
+Hardman me devolveu a pulseira.
+
 — Vou pedir a alguns amigos que distraiam os guardas. Quando chegar ao hall, erga a pulseira o mais alto possível. Farei o que puder para liberar a passagem.
 
 — Sabia que tu era um grande homem, Hardman. Apesar de tudo.
@@ -364,7 +366,7 @@ Uns piratas começaram a rir.
 
 Os homens riram ainda mais alto. Tzough riu junto.
 
-— Não o matem. Ainda não. Quero ouvir as histórias desse sujeito nos meus aposentos.
+— Não o matem. Ainda não. Tomem-lhe a pulseira. Quero ouvir as histórias desse sujeito nos meus aposentos.
 
 Ele se afastou. Os piratas me agarraram, me jogaram no chão e alguém me acertou na cabeça.
 
@@ -396,7 +398,7 @@ Ele jogou alguma coisa pra mim. Peguei no ar. Uma barra de ouro.
 
 — Exatamente! — Tzough bateu a palma na mesa. — Pense nas estrelas que explodiram. Nas pressões e temperaturas que forjaram este metal em eventos que duram de uma fração de segundo a poucos ectons. Quantas coisas precisaram acontecer para que essa barra acabasse em suas mãos?
 
-Virei o ouro entre os dedos. Ele caminhou até uma cadeira enfeitada com ossos e crânios, junto ao guarda-roupa.
+Virei o ouro entre os dedos e deixei a barra na mesa. Ele se acomodou numa cadeira enfeitada com ossos e crânios, junto ao guarda-roupa.
 
 — E ainda há idiotas que trocam tudo isso por uma garrafa de rum. Para mim, o tesouro tem outro valor. Veja de onde veio!
 
@@ -438,7 +440,7 @@ Tzough me olhou por um instante e começou a sorrir. Foi até o armário junto �
 
 — Mas que falta de educação a minha!
 
-Estendeu o copo com a mão aberta por baixo, como se estivesse me oferecendo uma joia. Peguei e virei de uma vez. O velho ficou olhando pro copo vazio. Depois pra garrafa, que ainda segurava na outra mão. Puta merda, aquilo era bom. Tinha valido a pena sair de Dekraaz só por aquele gole.
+Estendeu o copo com a mão aberta por baixo, como se estivesse me oferecendo uma joia. Peguei e virei de uma vez. Devolvi o copo. O velho ficou olhando pra ele, depois pra garrafa, que ainda segurava na outra mão. Puta merda, aquilo era bom. Tinha valido a pena sair de Dekraaz só por aquele gole.
 
 — Nunca entendi o fascínio de vocês pela Lebargan. A nave fica escondida enquanto seus homens se aventuram em meu território. O que há de tão especial nela?
 
@@ -448,7 +450,7 @@ Estendeu o copo com a mão aberta por baixo, como se estivesse me oferecendo uma
 
 — Não sirvo mais. Sou livre.
 
-Tzough olhou para a porta por onde eu tinha entrado.
+Tzough pousou a garrafa na mesa e olhou para a porta por onde eu tinha entrado.
 
 — É mesmo?
 
