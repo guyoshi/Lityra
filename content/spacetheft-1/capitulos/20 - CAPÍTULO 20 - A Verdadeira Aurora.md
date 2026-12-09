@@ -1,4 +1,4 @@
-As algemas de anulação neural começaram a piscar assim que os guardas as fecharam nos meus pulsos. A mão boa ficou dormente. Tentei mexer os dedos e demorei a conseguir. O braço metálico respondia aos comandos com um pequeno atraso. Não ia conseguir arrancar aquelas coisas na força, pelo menos não antes de receber uns tiros.
+Os guardas substituíram as correntes do Kord por algemas de anulação neural. Começaram a piscar assim que as fecharam nos meus pulsos. A mão boa ficou dormente. Tentei mexer os dedos e demorei a conseguir. O braço metálico respondia aos comandos com um pequeno atraso. Não ia conseguir arrancar aquelas coisas na força, pelo menos não antes de receber uns tiros.
 
 — Olha só quem voltou pra casa.
 
@@ -90,7 +90,7 @@ Os guardas abriram a passagem e nos separaram.
 
 Eric nem olhou pra mim. Baixou a cabeça e seguiu Klest.
 
-Fui arrastado na direção dos elevadores.
+Vek se juntou aos guardas que me arrastaram na direção dos elevadores.
 
 Antes de sair da doca, vi Amanda vindo pelo corredor lateral. Parou ao reconhecer o irmão.
 
@@ -302,7 +302,7 @@ A lâmina entrou na minha perna. Dei um passo pra trás. O moleque hesitou ao ve
 
 Ele olhou pra espada. Não tentou pegá-la.
 
-Passei por ele mancando. Apertei a mão contra o corte na perna e improvisei uma compressão com um pedaço do tecido que rasgou na queda. Tinha ensinado o moleque a ser um Dale e agora ele fazia exatamente o que eu esperava que fizesse. Não conseguia nem ficar com raiva dele.
+Passei por ele mancando. Apertei a mão contra o corte na perna e improvisei uma compressão com um pedaço do tecido rasgado do traje. Tinha ensinado o moleque a ser um Dale e agora ele fazia exatamente o que eu esperava que fizesse. Não conseguia nem ficar com raiva dele.
 
 No corredor seguinte, encontrei Vek.
 
@@ -419,9 +419,7 @@ O’reilly conferiu o corredor.
 
 — Temos a dívida com o Mestre. Se sairmos de mãos vazias, ainda teremos outro problema.
 
-Eric olhou pro Hardman. Vivian fez um gesto e apontou pro chão, depois para o casco da nave.
-
-Ela apontou pros outros, depois uniu as mãos e fez um gesto que não reconheci. Kord acompanhou os sinais.
+Eric olhou pro Hardman. Vivian apontou pro chão, depois pra parede do corredor e pros outros, depois uniu as mãos e fez um gesto que não reconheci. Kord acompanhou os sinais.
 
 — Ela também quer levar o gerbe, Badrock. Quer ajudar a gente a sair daqui com alguma coisa.
 
@@ -439,7 +437,7 @@ O’reilly fechou uma porta atrás de nós e derrubou um guarda que tentou alcan
 
 — Vambora, irmãos!
 
-— Esperem! — gritou Hardman, recarregando a arma.
+— Esperem! — gritou Hardman, recarregando a arma que tinha tomado dos guardas na doca.
 
 Viramos a esquina e encontramos uma barricada. Uma dúzia de Dales tinha armas apoiadas na estrutura. Klest tava no meio deles.
 
@@ -491,6 +489,6 @@ Entre os caixotes de armas confiscadas, encontrei o chapéu branco e enfiei na c
 
 Na bancada ao lado havia os gravitadores. Os corpos cilíndricos de metal escuro não tinham canos, mas um núcleo suspenso no meio de um anel giratório. Reconheci o zumbido antes mesmo de levantar um deles.
 
-Entreguei um ao Kord, outro ao Eric e peguei o terceiro. Eric conferiu o conteúdo da bolsa e ergueu o Olho do Domongo. Continuava inteiro.
+Entreguei um ao Kord, outro ao Eric e peguei o terceiro, depois de prender a pistola ao cinturão. Eric conferiu o conteúdo da bolsa e ergueu o Olho do Domongo. Continuava inteiro.
 
 — Agora sim. Vamos tirar nosso tesouro e dar o fora.
