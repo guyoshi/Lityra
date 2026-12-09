@@ -156,7 +156,7 @@ Buni começou a falar das coisas que o pessoal havia levado. Tentara impedir que
 
 — As minhas sementes, Hardman! Preciso ver as minhas sementes!
 
-— Já vamos, Buni. Só espere até conseguirmos levantar.
+— Já vamos, Buni. Só espere até conseguir andar direito.
 
 O engenheiro abriu o compartimento inferior com uma pequena chave que conservava presa por dentro do cinturão. Tirou o estojo do Astrolábio e o colocou sobre a bancada.
 
@@ -448,7 +448,7 @@ Buni ergueu a mão.
 
 — Vou tentar.
 
-Ele terminou de comer o pão. Genrir devolveu-lhe as cartas, e o sujeito passou o restante da reunião tentando descobrir qual delas tinha o valor maior.
+Ele terminou de comer o pão. Genrir pegou de volta as cartas que Kord tinha recolhido e entregou-as ao Buni, que passou o restante da reunião tentando descobrir qual delas tinha o valor maior.
 
 Levamos duas voltas pra deixar a Fera em condições de viajar. Durante esse tempo, O’reilly recebeu a confirmação dos contratantes da Arca. Podíamos ficar com parte dos componentes recuperados, desde que entregássemos o volume restante no posto de transporte indicado. O barbudo separou a mercadoria que devia ser entregue, e Hardman utilizou algumas das peças autorizadas pra recuperar uma das unidades auxiliares. Dalia pediu que O’reilly avisasse Alekta do que tínhamos perdido. Se a mulher ainda não tivesse deixado o último porto, talvez conseguisse encontrar substitutos antes de partir. O barbudo guardou o pedido junto às mensagens que encaminharia quando encontrássemos um relé. Ainda não tínhamos resolvido a falta de combustível nem a maior parte dos problemas nas torres. Pelo menos conseguíamos manter a propulsão estável sem desligar a iluminação da estufa.
 
