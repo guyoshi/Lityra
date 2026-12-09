@@ -98,6 +98,14 @@ Ele ficou quieto durante um tempo.
 
 Sentei perto dele. Não sabia o que dizer. Tinha ouvido a história daquele lugar na Princesa do Inverno e lembrava de como fiquei quieto quando o engenheiro falou da névoa. Já tinha ouvido falar daquele gás na Lebargan.
 
+— Quando meu pai comprou nossa nave, prometeu que passaríamos a vida conhecendo o universo. Às vezes me deixava escolher o próximo lugar na Carta, mesmo que precisasse mudar toda a rota que havia preparado.
+
+Hardman olhou pras estrelas junto à borda da lua.
+
+— Depois que ele morreu, ainda pensava em comprar outra nave. Queria voltar a Kaséia e levar minha irmã comigo.
+
+O sujeito ficou quieto. Pensei nas vezes em que tinha falado ao Hardman sobre tomar a Lebargan. Era a mesma nave que tinha feito aquilo com o planeta onde ele cresceu. E lá tava o engenheiro, com aquela perna fodida, indo comigo até ela.
+
 Hardman pediu a Rigel que guardasse as identificações dos postos que haviam encaminhado mensagens de Luméria. Se encontrássemos alguém tentando sair de lá, pelo menos conseguiríamos informar onde o pessoal de Noxara tava recebendo os transportes.
 
 O piloto assentiu.
