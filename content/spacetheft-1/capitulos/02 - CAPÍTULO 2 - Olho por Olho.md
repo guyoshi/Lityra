@@ -326,7 +326,7 @@ Jelles voltou a andar entre as cadeiras.
 
 — Então a gente precisa desses caras pra achar o tesouro? — perguntou Eric.
 
-— Precisamente. Dekraaz fica a aproximadamente 551 parsecs daqui, no extremo do braço Menor da galáxia.
+— Precisamente. Dekraaz fica a aproximadamente 551 parsecs daqui, no extremo do Braço de Origem.
 
 — E se eles não quiserem mostrar o caminho pra Aurora? Vamos obrigar os Dekraazianos? — perguntou Samara.
 
