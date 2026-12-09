@@ -292,4 +292,4 @@ A segunda comporta abriu. Tirei o orbe do saco, apertei-o contra o peito e olhei
 
 Eric fechou as comportas. Ouvi o lacre e olhei pra ele. Ergueu uma sobrancelha, daquele jeito que fazia sempre que alguém era retirado.
 
-Olhei de novo pra janela. Dois ciclares e cinco órbitas de serviço à Lebargan. Tanta gente tinha crescido ouvindo as histórias dele. Olhei pra sala, ainda esperando que a porta se abrisse e aparecesse mais alguém, mesmo sabendo que já era tarde. No fim, éramos três ali e dois estavam de plantão. Guardei o orbe no bolso, mas continuei segurando o vidro até meus dedos doerem.
+Olhei de novo pra janela. Dois ciclares e cinco órbitas de vida, boa parte delas a serviço da Lebargan. Tanta gente tinha crescido ouvindo as histórias dele. Olhei pra sala, ainda esperando que a porta se abrisse e aparecesse mais alguém, mesmo sabendo que já era tarde. No fim, éramos três ali e dois estavam de plantão. Guardei o orbe no bolso, mas continuei segurando o vidro até meus dedos doerem.
