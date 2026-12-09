@@ -118,7 +118,7 @@ Buni trouxe o pano. Vivian tomou-o da mão dele e entregou outro, indicando a po
 
 Quando terminou, Buni ergueu com uma mão a caixa de ferramentas que três de nós tínhamos arrastado pra cabine. Pôs no lugar sem nem interromper a conversa com Vivian. Fiquei olhando pra caixa. O sujeito nunca parecia perceber a força que tinha. Vivian pediu que afastasse a caixa um pouco mais. Buni obedeceu. O’reilly chegou a se levantar pra ajudar, mas voltou a sentar quando viu que não precisava. Buni tinha arranhado os dedos numa das bordas da caixa. Vivian pegou a mão dele e a cobriu com as duas dela. Quando o grandalhão voltou pra mesa, nem procurou o pano que tinha deixado junto à pia. Vivian se sentou, com uma expressão cansada. Achei que o Buni tinha exagerado na hora de pedir desculpa.
 
-Hardman voltou a examinar o bracelete. O’reilly ainda tava contando ao Buni como tinha aprendido a jogar no cargueiro. Olhei pras mãos do engenheiro e lembrei do que ele tinha me dito na sala das máquinas da Fera.
+Hardman voltou a examinar o bracelete. O’reilly tava contando ao Buni outra história do cargueiro. Olhei pras mãos do engenheiro e lembrei do que ele tinha me dito na sala das máquinas da Fera.
 
 — E o teu pai, Hardman? Você falou dele quando disse que conhecia a Aurora. Inventou essa parte também?
 
@@ -152,7 +152,7 @@ Ele largou a ferramenta por um instante.
 
 Hardman tirou a lupa do rosto.
 
-— Adoeceu. Perdeu os cabelos, emagreceu e começou a vomitar com frequência. Minha irmã e eu insistimos para que interrompesse a viagem e procurasse um médico. Ele não quis. Uma manhã, ela o encontrou morto na cama. Parecia estar dormindo.
+— Adoeceu. Perdeu os cabelos, emagreceu e começou a vomitar com frequência. Minha irmã e eu insistimos para que interrompesse a viagem e procurasse um médico. Ele não quis. Numa das voltas, ela o encontrou morto na cama. Parecia estar dormindo.
 
 Ninguém disse nada. Hardman recolocou a lupa.
 
@@ -168,7 +168,7 @@ O engenheiro piscou algumas vezes e voltou a olhar pro bracelete.
 
 — Aquilo não foi uma doença. Alguém matou meu povo.
 
-Minha mão boa ficou apertada contra o joelho. Conhecia aquele gás. Já tinha ouvido falar dele na Lebargan. Lembrei de uma conversa dos Dales sobre os mundos que tinham deixado de responder. Até então, nunca tinha conhecido ninguém que tivesse perdido a família num deles. Olhei pro Eric, mas ele tava olhando pro próprio pulso. Não abri a boca.
+Minha mão boa ficou apertada contra o joelho. Conhecia aquele gás. Já tinha ouvido falar dele na Lebargan. Lembrei de uma conversa dos Dales sobre os mundos que tinham deixado de responder. Lembrei do Zekko na Fera, me contando o que os Dales tinham feito ao planeta dele. Olhei pro Eric, mas ele tava olhando pro próprio pulso. Não abri a boca.
 
 — Como chegou a essa conclusão? — perguntou O’reilly.
 
@@ -244,11 +244,11 @@ Vivian apertou o próprio pulso e olhou pro Hardman.
 
 Jelles tinha um motivo a mais pra seguir o sinal: Eric fugira com o Olho do Domongo. Se o desgraçado pensasse um pouquinho, concluiria que o fugitivo tava tentando chegar à Aurora. O problema era que agora podia nos alcançar antes de chegarmos lá.
 
-— Não escutem esse desgraçado. Prometeu uma coisa ontem e olha o que fez hoje.
+— Não escutem esse desgraçado. Prometeu uma coisa na volta passada e olha o que fez agora.
 
 — Não tô mentindo, Kord. Quero tomar a Lebargan.
 
-Kord baixou a arma, mas continuou olhando pra mim. Vivian tocou o braço dele, apontou pro bracelete e fez alguns sinais pro Hardman. O engenheiro não traduziu. Recolheu a lupa e guardou as ferramentas uma por uma, sem me dirigir a palavra.
+Kord baixou a arma, mas continuou olhando pra mim. Guardei a minha. Vivian tocou o braço dele, apontou pro bracelete e fez alguns sinais pro Hardman. O engenheiro não traduziu. Recolheu a lupa e guardou as ferramentas uma por uma, sem me dirigir a palavra.
 
 Eric se levantou.
 
@@ -342,13 +342,13 @@ O painel deu um bip. Hardman apontou pro indicador verde.
 
 — Temperatura normalizada.
 
-Conferi a rota na Carta e ativei os controles de dobra.
+Hardman me cedeu o assento. Conferi a rota na Carta e ativei os controles de dobra.
 
 — Vamos embora.
 
 Hardman recostou na cadeira.
 
-Voltei pro quarto depois que ele confirmou que os motores estavam estáveis. Dormi até ouvir a voz dele pelo interfone.
+Voltei pro quarto depois que ele confirmou que os motores estavam estáveis e reassumiu os controles. Dormi até ouvir a voz dele pelo interfone.
 
 — Jasmey, está acordado?
 
