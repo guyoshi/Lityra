@@ -400,7 +400,7 @@ Kord guardou as referências que conseguiu obter. Pedi que fizesse uma cópia pr
 
 Saí da oficina. Fiquei perto da bancada onde Buni tinha tentado recuperar as plantas depois do ataque. Havia um recipiente com umas folhas amassadas e um pedaço de tecido molhado em volta das raízes.
 
-Tentei lembrar do planeta onde nasci. Diziam que era um lugar esquecido no braço menor da galáxia. Tinha repetido isso pra tanta gente que já nem sabia de quem ouvira a história pela primeira vez.
+Tentei lembrar do planeta onde nasci. Diziam que era um lugar esquecido no Braço de Origem. Tinha repetido isso pra tanta gente que já nem sabia de quem ouvira a história pela primeira vez.
 
 Conseguia lembrar do Eric reclamando quando não encontrava o que queria comer. Da Amanda me acordando pra ir treinar. Da cara do Vek toda vez que alguém dizia que ele não podia levar alguma coisa pra dentro do dormitório.
 
