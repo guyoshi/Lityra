@@ -330,7 +330,7 @@ Nox abriu o registro do serviço. A identificação da missão aparecia junto a 
 
 731.
 
-Tinha visto aquele número quando Jelles nos mostrou a nave que precisávamos encontrar. Lembrava do Major mostrando o lacre danificado no painel. Lembrava até do Vek tentando comer enquanto a Amanda mandava que terminasse de vestir o traje.
+Tinha visto aquele número quando Jelles nos mostrou a nave que precisávamos encontrar. Lembrava do Major mostrando o lacre danificado no painel. Lembrava até do Vek tentando terminar a comida enquanto o Sr. Peron mandava que se preparasse pra missão.
 
 — A gente levou três caixas de lá.
 
@@ -506,7 +506,7 @@ Hardman desligou o próprio painel e fechou o estojo.
 
 — Posso.
 
-O engenheiro saiu. Fui atrás do engenheiro, que já tava perto das bancadas de cultivo.
+O engenheiro saiu. Fui atrás dele e o alcancei perto das bancadas de cultivo.
 
 — Que foi agora?
 
@@ -560,7 +560,7 @@ Tive vontade de arrancar o painel da mão do careca.
 
 — A gente tava esperando uma entrega quando apareceram duas naves dos Dales. Pediram nossa identificação antes de liberar o transporte que vinha pra cá. Quando o cara mandou a relação das cargas, os Dales encontraram a identificação da Fera nos registros. Começaram a vir atrás da gente. A Lebargan saiu do campo de ocultação pouco depois.
 
-Hardman voltou à oficina assim que ouviu o nome da Lebargan no comunicador. Passou por mim e se aproximou de Kord.
+Hardman voltou à oficina, atraído pela nossa conversa sobre a Lebargan. Passou por mim e se aproximou de Kord.
 
 — O’reilly, qual é a posição da Fera?
 
