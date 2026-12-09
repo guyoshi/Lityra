@@ -38,7 +38,7 @@ O’reilly veio até o comando e enviou nossa identificação. A voz do piloto d
 
 — Encontramos o que procurávamos — disse o barbudo. — Preparem a recepção da Costurada.
 
-O piloto confirmou. Pedi que o Hardman verificasse se os propulsores aguentariam uma subida um pouco mais rápida. Queria sair daquela porra de planeta e voltar a enxergar as estrelas.
+O piloto da Fera confirmou. Pedi que o Hardman verificasse se os propulsores aguentariam uma subida um pouco mais rápida. Queria sair daquela porra de planeta e voltar a enxergar as estrelas.
 
 — Pode aumentar o impulso — disse ele. — Mas não muito.
 
@@ -54,9 +54,7 @@ Buni chamou a menina quando os primeiros pontos luminosos apareceram no visor. E
 
 — São estrelas — disse Kord.
 
-Silver ficou olhando pela imagem externa que o piloto havia colocado no painel dos passageiros.
-
-Silver aproximou o rosto do painel.
+Silver aproximou o rosto do painel dos passageiros, onde o piloto havia colocado a imagem externa.
 
 — Por que não apareciam lá embaixo? Tem mais dessas em outros lugares?
 
@@ -412,7 +410,7 @@ Hardman ainda tava conferindo os indicadores.
 
 — Mas passei, porra!
 
-O engenheiro tirou os óculos e limpou-os na roupa.
+O engenheiro tirou os óculos, limpou-os na roupa e tornou a colocá-los.
 
 — Não consigo compreender como alguém pode ficar tão contente por quase morrer.
 
