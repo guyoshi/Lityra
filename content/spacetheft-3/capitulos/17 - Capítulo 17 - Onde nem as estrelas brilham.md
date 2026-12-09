@@ -58,7 +58,7 @@ Zekko marcou o intervalo em que a Fera voltaria a passar sobre a área.
 
 — Espera a passagem seguinte antes de mandar alguém descer, irmão. Se ainda não conseguir falar com a gente, vê se a Vega consegue localizar a Costurada. O Hardman vai deixar a última posição registrada.
 
-O barbudo agradeceu. Ainda tava usando a faixa no pulso e precisou que o sujeito o ajudasse a levar duas reservas de ar até a doca. Vivian foi atrás deles com a bolsa médica.
+Zekko confirmou pelo comunicador. O barbudo ainda tava usando a faixa no pulso e precisou de ajuda pra levar duas reservas de ar até a doca. Vivian foi atrás deles com a bolsa médica.
 
 Hardman tinha conseguido substituir parte das ferramentas perdidas no cinturão com o que ainda havia nos depósitos. Separou as reservas de ar e os cabos. O’reilly mandou colocar na Costurada um recipiente com algumas das peças de reposição que havia separado pra negociar nos postos. Se precisássemos parar longe da Fera, teríamos com que pagar o abastecimento. Buni levou comida e uma lanterna de mão. Encontrei Seel debaixo da Costurada, ajudando o piloto auxiliar a conferir os apoios. Estendeu a mão pra que eu lhe passasse uma ferramenta. O piloto me mostrou a peça na bancada.
 
@@ -68,7 +68,7 @@ O androide apertou a última conexão e saiu debaixo da subnave.
 
 Entramos os oito com o piloto auxiliar. O sujeito ficou no assento ao lado do meu e me mostrou a trajetória que havia preparado com Hardman. O engenheiro ia acompanhar as leituras da parte de trás da cabine. Seel permaneceu próximo aos dois assentos, preso ao suporte de segurança, com acesso aos instrumentos.
 
-Kord instalou-se atrás de mim, com o Cronógrafo sobre uma pequena superfície que permitia fixar o aparelho. O careca conservou a projeção de Silens disponível. Genrir sentou-se ao lado do Buni e ficou olhando pro recipiente de comida que o grandalhão acabara de abrir.
+Kord instalou-se atrás de mim, com o Cronógrafo sobre uma pequena superfície que permitia fixar o aparelho. O careca conservou a assinatura que tínhamos registrado em Silens disponível. Genrir sentou-se ao lado do Buni e ficou olhando pro recipiente de comida que o grandalhão acabara de abrir.
 
 — Se a gente ficar preso lá embaixo, vou ter que te comer, grandalhão. Você tá acabando com a comida antes de sair da nave.
 
@@ -320,7 +320,7 @@ O chão tremeu. O bicho esmagou a placa e a barra com a ponta de uma das unhas. 
 
 — Agora! — gritou Genrir.
 
-Corremos pra parede. Vivian viu uma fenda junto à base das rochas e puxou Buni pra lá quando a sombra de uma das pernas passou sobre nós. Seel arrastou Hardman pra dentro da fenda pouco antes de a pata atingir o chão. Várias pedras caiu da borda. O androide protegeu o engenheiro com o braço e recebeu uma das maiores na altura do ombro.
+Corremos pra parede. Vivian viu uma fenda junto à base das rochas e puxou Buni pra lá quando a sombra de uma das pernas passou sobre nós. Seel arrastou Hardman pra dentro da fenda pouco antes de a pata atingir o chão. Várias pedras caíram da borda. O androide protegeu o engenheiro com o braço e recebeu uma das maiores na altura do ombro.
 
 Genrir disparou contra as placas. Duas faíscas apareceram e o bicho nem diminuiu a velocidade.
 
@@ -356,7 +356,7 @@ Genrir bateu no meu ombro.
 
 — Vai tomar no cu.
 
-O’reilly confirmou ao piloto que estávamos bem. Hardman examinou Seel e os trajes antes de permitir que continuássemos. O androide levantou o braço que havia usado pra proteger Hardman da pedra e confirmou que ainda conseguia movê-lo. A criatura havia se afastado, e nenhum de nós pretendia ir atrás dela.
+O’reilly confirmou ao piloto que estávamos bem. Genrir e eu guardamos as pistolas nos suportes dos trajes. Hardman examinou Seel e os trajes antes de permitir que continuássemos. O androide levantou o braço que havia usado pra proteger Hardman da pedra e confirmou que ainda conseguia movê-lo. A criatura havia se afastado, e nenhum de nós pretendia ir atrás dela.
 
 Seel confirmou que a parede era uma estrutura artificial. Hardman aproximou o Astrolábio do material e encontrou uma cavidade por trás dela.
 
