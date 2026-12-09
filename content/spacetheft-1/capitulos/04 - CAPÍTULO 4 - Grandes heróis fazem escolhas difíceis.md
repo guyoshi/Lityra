@@ -16,7 +16,7 @@ Vek passou a mão pelos cabelos escuros e curtos e empurrou um dos pães rechead
 
 — Obrigado, irmão.
 
-Fiquei olhando pro pão. Sabia que Vek gostava daqueles pães. Desde os primeiros turnos na origem oeste o desgraçado guardava metade do pão pra mim quando eu chegava atrasado. Uma vez comi a porção dele achando que era a minha e passei o treino inteiro ouvindo o sujeito reclamar. Empurrei a outra metade de volta.
+Fiquei olhando pro pão. Sabia que Vek gostava daqueles pães. Desde os primeiros turnos na origem oeste o desgraçado guardava metade do pão pra mim quando eu chegava atrasado. Uma vez comi a porção dele achando que era a minha e passei o treino inteiro ouvindo o sujeito reclamar. Parti o pão e empurrei metade de volta.
 
 — Come aí, irmão. Não tô com tanta fome.
 
@@ -152,7 +152,7 @@ Amanda chegou a tempo de ver o sujeito se afastando.
 
 — Nem eu. — Vek pegou a própria garrafa de volta, das mãos de Zia, e bebeu até a última gota. Tinha certeza de que, se deixasse alguma coisa ali, eu ia dar um jeito de beber também.
 
-Antes da missão ainda consegui aproveitar um pouco a sauna. Dessa vez saí de lá sem perder nenhum fio de cabelo. Fui pra cabine de ação, onde encontrei Zia, Nemes e mais quatro Dales.
+Antes da missão ainda consegui aproveitar um pouco a sauna. Dessa vez saí de lá sem perder nenhum fio de cabelo. Fui pra cabine de ação, onde encontrei Zia, Nemes e mais três Dales.
 
 — Precisava desse povo todo pra buscar água? — perguntou Nemes.
 
@@ -326,7 +326,7 @@ Eu ainda tava examinando o rasgo quando Denio gritou no comunicador:
 
 — Vai lá, Hella. Eu fico com o vazamento.
 
-Assim que ela saiu, a mangueira me acertou com um jato no rosto. Perdi o equilíbrio e, naquela gravidade ridícula, demorei a cair. O líquido que escapava congelava em pequenas esferas no vácuo, e fiquei com várias delas flutuando ao redor da cabeça.
+Assim que ela saiu, a mangueira me acertou com um jato na viseira. Perdi o equilíbrio e, naquela gravidade ridícula, demorei a cair. O líquido que escapava congelava em pequenas esferas no vácuo, e fiquei com várias delas flutuando ao redor da cabeça.
 
 — Droga!
 
