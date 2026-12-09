@@ -244,7 +244,7 @@ Vivian apertou o próprio pulso e olhou pro Hardman.
 
 Jelles tinha um motivo a mais pra seguir o sinal: Eric fugira com o Olho do Domongo. Se o desgraçado pensasse um pouquinho, concluiria que o fugitivo tava tentando chegar à Aurora. O problema era que agora podia nos alcançar antes de chegarmos lá.
 
-— Não escutem esse desgraçado. Prometeu uma coisa na volta passada e olha o que fez agora.
+— Não escutem esse desgraçado. Prometeu uma coisa em Moldar e olha o que fez agora.
 
 — Não tô mentindo, Kord. Quero tomar a Lebargan.
 
