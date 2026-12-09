@@ -1,10 +1,10 @@
-Saí da cabana com o colar na mão. As casas em volta tinham virado cinzas e havia corpos de dekraazianos entre os escombros. Apertei o colar até sentir as bordas contra a palma. Tinha recebido aquilo de alguém que confiara em mim. Guardei o colar quando o bracelete detectou alguém por perto. Me virei e dei de cara com um dekraaziano apontando uma arma Dale pra mim.
+Saí da cabana com o colar na mão. As casas em volta tinham virado cinzas e havia corpos de dekraazianos entre os escombros. Apertei o colar até sentir as bordas contra a palma. Tinha dado aquilo a alguém que confiara em mim. Guardei o colar quando o bracelete detectou alguém por perto. Me virei e dei de cara com um dekraaziano apontando uma arma Dale pra mim.
 
 — Espera. Não atira.
 
 Ativei o tradutor.
 
-Os tentáculos do rosto dele tremiam e o resto do corpo tava tão rígido que dava pra perceber de longe a força com que segurava aquela arma. Tentei mostrar as mãos sem fazer nenhum movimento brusco.
+Os braços dele tremiam e o resto do corpo tava tão rígido que dava pra perceber de longe a força com que segurava aquela arma. Tentei mostrar as mãos sem fazer nenhum movimento brusco.
 
 — Vocês mataram a todos — acusou ele.
 
@@ -72,7 +72,7 @@ Segui pro norte. A gravidade daquele planeta parecia pior a cada passo. Tive que
 
 — SOU EU! JASMEY!
 
-Saí do mato com as mãos erguidas e a arma apontada pra cima.
+Saí do mato com uma mão erguida e a arma apontada pra cima.
 
 — Larga a arma. Mãos pra cima — ordenou Klest.
 
@@ -136,7 +136,7 @@ Segui por uns cento e vinte ectons. Mantive o tradutor ligado, até que começou
 
 — Não. Precisamos de todos diante da ameaça dos céus.
 
-Cheguei a uma clareira. Havia construções bem organizadas em torno de um totem central. Alguns dekraazianos brincavam e outros se limpavam mutuamente. Tinham uma organização bem diferente da aldeia que a gente tinha destruído.
+Guardei o olho no bolso maior da jaqueta antes de chegar a uma clareira. Havia construções bem organizadas em torno de um totem central. Alguns dekraazianos brincavam e outros se limpavam mutuamente. Tinham uma organização bem diferente da aldeia que a gente tinha destruído.
 
 — Sente isso? — um dos reunidos questionou.
 
@@ -272,7 +272,7 @@ Os outros Dales saíram do mato atrás do capitão. Klest e Onyx me agarraram pe
 
 Um dos dekraazianos soltou a arma. Os outros foram fazendo o mesmo.
 
-Jelles se abaixou diante deles.
+Jelles avisou pelo rádio que o som agudo havia cessado. Reativei a audição. Ele se abaixou diante deles.
 
 — Vocês não têm aliados fora deste planeta. Não têm naves para nos perseguir. Quando partirmos, ninguém saberá o que aconteceu aqui. Entendam a posição em que estão.
 
@@ -304,7 +304,7 @@ Eu precisava que ele ouvisse aquilo. Mesmo que não acreditasse em mim.
 
 Jelles largou a arma no chão.
 
-Vek saiu da frente e avancei. Queria acertar a cara daquele filho da puta e não conseguia. Jelles se esquivava de quase tudo. Já tinha comemorado o terceiro vigésimo aniversário e ainda era mais rápido que muito Dale novo. Eu sabia disso dos treinos, sabia até como costumava se posicionar antes de um ataque. Mas, naquela hora, só conseguia pensar em acertar um soco na cara dele. Acabamos os dois no chão.
+Vek saiu da frente e avancei. Queria acertar a cara daquele filho da puta e não conseguia. Jelles se esquivava de quase tudo. Já tinha passado dos três ciclares de vida e ainda era mais rápido que muito Dale novo. Eu sabia disso dos treinos, sabia até como costumava se posicionar antes de um ataque. Mas, naquela hora, só conseguia pensar em acertar um soco na cara dele. Acabamos os dois no chão.
 
 Ele me jogou de costas e acertou meu estômago. Perdi o ar. Agarrei o braço dele e consegui inverter a posição. Dei um soco na cara do Jelles e vi sangue no lábio dele quando recuou.
 
