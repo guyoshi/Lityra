@@ -348,7 +348,7 @@ Kord se encostou na bancada.
 
 — E quantos sabem que você tá vivo?
 
-Olhei pro careca. A última vez que estivera na Lebargan, os desgraçados tinham visto a merda que acontecera em Zia. Não sabia o que Nastácia havia contado depois daquilo. Vek tava com ela, Eric morto, Amanda tinha sido levada de volta pelo Seel. Tinha passado tanto tempo imaginando o momento em que pisaria naquela nave outra vez que não gostava muito de pensar no que encontraria quando chegasse.
+Olhei pro careca. A última vez que estivera na Lebargan, os desgraçados tinham visto a merda que acontecera na Aurora. Não sabia o que Nastácia havia contado depois daquilo. Vek tava com ela, Eric morto, Amanda tinha sido levada de volta pelo Seel. Tinha passado tanto tempo imaginando o momento em que pisaria naquela nave outra vez que não gostava muito de pensar no que encontraria quando chegasse.
 
 — Vou falar com eles. Se ninguém quiser vir comigo, a gente volta.
 
