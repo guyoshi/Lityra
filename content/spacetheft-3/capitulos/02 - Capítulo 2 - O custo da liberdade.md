@@ -64,7 +64,7 @@ Deixei o dedo sobre a relação de créditos.
 
 Esfreguei a testa. A maioria dos trabalhadores havia partido com a Sombra. Dos que resolveram ficar, um monte aproveitara as nossas primeiras paradas pra ir embora. Tinha até um sujeito que me abraçou antes de sair da nave. Jurou que nunca ia se esquecer do dia em que matei o Tzough. Pensei que quisesse me oferecer algum presente. Pediu que lhe arranjasse uma passagem pra outro sistema.
 
-O O’reilly conseguiu a passagem. O Ederos, aquele velho que não queria sair da cela nem depois que a abrimos, também tinha acabado aceitando uma passagem quando encontramos um lugar onde pudesse viver sem depender dos turnos da Fera.
+O O’reilly conseguiu a passagem. O Eldon, aquele velho que não queria sair da cela nem depois que a abrimos, também tinha acabado aceitando uma passagem quando encontramos um lugar onde pudesse viver sem depender dos turnos da Fera.
 
 — Deixa os quatro saírem, irmão. Só vê se querem levar mais alguma coisa antes da gente partir.
 
@@ -112,7 +112,7 @@ O careca afastou a tigela quando o sujeito se sentou.
 
 — Então joga essa fora também.
 
-Alekta veio buscar a assinatura do O’reilly. Genrir, com os anéis de prata nos dedos, as correntes grossas sobre o peito e um dente de ouro novo brilhando no sorriso, fez questão de puxar uma cadeira pra ela, mas a mulher preferiu ficar de pé. Conferiu os valores no painel e pediu ao barbudo que lhe mandasse a confirmação do pagamento.
+Alekta veio buscar a assinatura do O’reilly. Genrir, com os anéis de prata nos dedos, as correntes grossas sobre o peito e o buraco do dente perdido bem à mostra no sorriso, fez questão de puxar uma cadeira pra ela, mas a mulher preferiu ficar de pé. Conferiu os valores no painel e pediu ao barbudo que lhe mandasse a confirmação do pagamento.
 
 — E aqueles suportes que a Vega me mostrou? O piloto disse que podemos fazer mais duas rotas se conseguirmos carregar os recipientes maiores. Quanto quer por eles, Badrock?
 
@@ -458,7 +458,7 @@ Dotty apontou pro carrinho.
 
 — Então puxa isso aqui.
 
-Peguei a alça com a mão boa. Tive de fazer força com o braço bom pra movimentar o recipiente. Quando chegamos à área de alimentação, senti um cheiro de carne crua tão forte que comecei a me perguntar se era realmente a melhor volta pra fazer amizade com Obscuro.
+Agarrei a alça com a mão esquerda e fiz força pra movimentar o recipiente. Quando chegamos à área de alimentação, senti um cheiro de carne crua tão forte que comecei a me perguntar se era realmente a melhor volta pra fazer amizade com Obscuro.
 
 Havia marcas profundas nas proteções da parede e uma abertura alta, voltada pro convés, por onde a criatura costumava sair. As luzes da parte de dentro estavam reduzidas. Demorei um pouco pra distinguir o bicho no fundo do compartimento.
 
