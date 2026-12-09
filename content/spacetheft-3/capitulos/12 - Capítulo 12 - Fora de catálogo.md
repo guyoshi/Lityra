@@ -290,9 +290,9 @@ Nox desligou o aparelho quando o androide pediu.
 
 — Claro.
 
-Hardman separou o arquivo. Galáxia abriu o recipiente de comida e estendeu-o pro Nox. O sujeito pegou um pedaço. Ela fechou a embalagem e deixou-a sobre a bancada.
+Hardman separou o arquivo e entregou uma cópia ao Seel. Galáxia abriu o recipiente de comida e estendeu-o pro Nox. O sujeito pegou um pedaço. Ela fechou a embalagem e deixou-a sobre a bancada.
 
-Ela se sentou perto dele.
+Ela puxou a cadeira pra mais perto do Seel.
 
 — Quando a gente saía da oficina, costumava dar uma volta até a hora do meu ensaio — disse Galáxia. — Se quiser sair um pouco daqui, posso te mostrar uns lugares.
 
@@ -316,7 +316,7 @@ Galáxia esperou que ele se levantasse.
 
 — Sim. Também gostaria de ouvir as músicas que canta atualmente.
 
-Os dois saíram. Nox ficou olhando a porta durante alguns instantes. Hardman recolheu o equipamento.
+Os dois saíram. Nox ficou olhando a porta durante alguns instantes. Hardman recolheu o Astrolábio.
 
 — A Estrela Silver — falei.
 
@@ -396,7 +396,7 @@ O’reilly colocou um copo diante de mim.
 
 Bebi. Puta que pariu. Tinha um gosto tão bom que durante um tempo fiquei só olhando pro copo.
 
-Kord puxou uma cadeira pra junto da mesa. Um dos trabalhadores tinha um instrumento parecido com o dele e começou a tocar aquela música de Geores que falava de saquear pelo espaço. O careca acompanhou a primeira parte. Genrir começou a cantar antes de todo mundo e errou a entrada.
+Kord puxou uma cadeira pra junto da mesa e tirou o instrumento das costas. Um dos trabalhadores tinha um instrumento parecido com o dele e começou a tocar aquela música de Geores que falava de saquear pelo espaço. O careca acompanhou a primeira parte. Genrir começou a cantar antes de todo mundo e errou a entrada.
 
 — ESPERA, GENRIR! — berrou Kord.
 
