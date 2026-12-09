@@ -164,7 +164,7 @@ Chegando à câmara de acesso, ele abriu um baú de ferramentas. Eric ficou junt
 
 — Pegue o traje branco no armário da direita. Possui proteção adicional contra radiação.
 
-Vesti o traje e pendurei o chapéu branco no gancho. Conferi as vedações dos pulsos e flexionei os dedos, exatamente como Peron tinha me ensinado.
+Vesti o traje, prendi a adaga à cintura e pendurei o chapéu branco no gancho. Conferi as vedações dos pulsos e flexionei os dedos, exatamente como Peron tinha me ensinado.
 
 — O kit de reparo deve estar sob o banco — avisou Hardman.
 
@@ -312,7 +312,7 @@ Senti uma pressão na perna direita. Um tentáculo viscoso tinha se enrolado aci
 
 — PORRA!
 
-Saquei a adaga que tinha prendido à cintura do traje. O primeiro golpe mal marcou o tentáculo. Apoiei o braço de metal contra a perna e cortei de novo. O pedaço se separou do corpo da criatura e ficou girando no vazio, soltando um líquido escuro que fervia e congelava ao mesmo tempo. Acionei os propulsores antes que o restante voltasse pra cima de mim.
+Saquei a adaga da cintura. O primeiro golpe mal marcou o tentáculo. Apoiei o braço de metal contra a perna e cortei de novo. O pedaço se separou do corpo da criatura e ficou girando no vazio, soltando um líquido escuro que fervia e congelava ao mesmo tempo. Acionei os propulsores antes que o restante voltasse pra cima de mim.
 
 Alcancei a câmara externa, entrei e puxei a alavanca de fechamento. Não se moveu.
 
