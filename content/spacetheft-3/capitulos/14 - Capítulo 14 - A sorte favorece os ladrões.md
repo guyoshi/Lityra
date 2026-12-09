@@ -236,7 +236,7 @@ Ela chamou Buni. O sujeito veio com os dois meninos nos braços. Madame pegou Lu
 
 — Vai lá ajudar o Hardman, meu amor. Eu fico com eles.
 
-Buni deu um beijo nela. Depois colocou Ziggy junto ao irmão. O moleque agarrou a perna dele antes que conseguisse sair.
+Buni deu um beijo nela. Depois colocou Ziggy no chão junto à mãe. O moleque agarrou a perna dele antes que conseguisse sair.
 
 — Já volto, Ziggy.
 
@@ -326,7 +326,7 @@ Genrir acompanhou a linha da passagem com o dedo.
 
 — Hardman, se não der pra passar, preciso saber qual vai ser a outra saída.
 
-Tive vontade de mandar o sujeito à merda. Kord tirou o dedo do painel e ficou olhando pros dois.
+Tive vontade de mandar o sujeito à merda. Kord levantou a cabeça e ficou olhando pros dois.
 
 — Porra, Genrir. Ele tá falando com você.
 
