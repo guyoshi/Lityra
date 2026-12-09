@@ -70,13 +70,13 @@ A multidão se abriu pra gente pousar. Tinha pirata de todo jeito, embora a maio
 
 — Vamos — comandou o homem careca. Um dos piratas chamou-o de contramestre antes de lhe entregar a corda.
 
-Um dos piratas desamarrou a corda da barra e começou a me puxar pela outra ponta. Fizeram o mesmo com Alekta.
+Um dos piratas soltou as amarras dos meus tornozelos, desamarrou a corda da barra e começou a me puxar pela outra ponta. Fizeram o mesmo com Alekta.
 
 Pisei no convés e me arrependi de respirar fundo. Suor, fumaça, ferrugem, carne podre. Tinha uns Dales que passavam voltas sem tomar banho, mas, perto daqueles sujeitos, pareciam ter acabado de sair da sauna. Olhei pro chão antes de dar o próximo passo.
 
 A poucos metros, uns homens eram torturados, e os gritos se misturavam ao barulho das ferramentas. Outros eram arrastados por cordas, deixando rastros no chão de metal. Mais adiante, queimavam lixo em montes enormes. A fumaça fazia arder os olhos. Ninguém parecia dar a menor importância a quem gritava.
 
-De repente, meu corpo inteiro deu um tranco. Até meus dentes bateram uns nos outros. Quando consegui me endireitar, percebi que tinham me eletrocutado. Deviam fazer aquilo com todo mundo que chegava, pra destruir equipamentos eletrônicos. Testei os dedos de metal. Ainda mexiam. Uma mão me agarrou pelo braço de carne antes que eu pudesse examinar o outro.
+De repente, meu corpo inteiro deu um tranco. Até meus dentes bateram uns nos outros. Quando consegui me endireitar, percebi que tinham me eletrocutado. Deviam fazer aquilo com todo mundo que chegava, pra destruir equipamentos eletrônicos. Testei os dedos de metal. Ainda mexiam. Um dos piratas soltou as amarras dos meus pulsos. Uma mão me agarrou pelo braço de carne antes que eu pudesse examinar o outro.
 
 — Opa, mais um forte! Precisamos carregar titânio na proa — disse um grandalhão coberto de tatuagens.
 
@@ -114,7 +114,7 @@ Ele foi embora olhando pra mim por cima do ombro. Continuei carregando pedra at�
 
 Os trabalhadores desceram correndo. Fui atrás, sem entender a pressa, até entrarem num corredor de luz vermelha. Tinha gente deitada no chão, sujeira acumulada nas paredes e um cheiro do caralho. O corredor terminava num salão enorme, tão escuro que nem dava pra ver o teto.
 
-Aí entendi a pressa. Tinha uma mesa no centro e todos se jogavam em cima dela. Uns subiam na madeira, outros arrancavam a comida da mão dos companheiros. Entrei no meio da confusão e levei uma cotovelada no estômago, depois um chute na perna. Ah, não. Puxei um sujeito pra trás, acertei outro com o cotovelo e abri caminho com o braço de metal. Quando cheguei à mesa, só tinha osso. Depois de tanto tempo sem comer carne assada, eu ia ter que disputar até os restos. Vi um sujeito fugir com um pedaço na mão enquanto outro tentava morder o braço dele.
+Aí entendi a pressa. Tinha uma mesa no centro e todos se jogavam em cima dela. Uns subiam na madeira, outros arrancavam a comida da mão dos companheiros. Entrei no meio da confusão e levei uma cotovelada no estômago, depois um chute na perna. Ah, não. Puxei um sujeito pra trás, acertei outro com o cotovelo e abri caminho com o braço de metal. Quando cheguei à mesa, só tinha osso. Depois daquele pedacinho de carne que tinha roubado da fogueira, ia ter que disputar até os restos. Vi um sujeito fugir com um pedaço na mão enquanto outro tentava morder o braço dele.
 
 — CHEGA!
 
