@@ -104,7 +104,7 @@ Hardman levou a mão às costas, encontrou a adaga e a puxou. Um alienígena de 
 
 — E não fica encarando um homem armado enquanto segura uma faca. Aqui isso é convite pra briga.
 
-Hardman guardou a adaga. Quando um sujeito passou entre nós oferecendo mapas de tesouros, fiz sinal pro Buni não tirar nada do bolso. O sujeito insistiu que tinha um mapa original da Aurora. Hardman perguntou em que sistema o sujeito tinha encontrado o tesouro. O vendedor enrolou o mapa e foi oferecer pra outra pessoa. Passamos por um ferreiro que amolava um machado numa roda que girava sozinha. O engenheiro diminuiu o passo pra olhar o mecanismo, mas logo teve de se afastar quando um cliente chegou.
+Hardman guardou a adaga na frente do cinturão. Quando um sujeito passou entre nós oferecendo mapas de tesouros, fiz sinal pro Buni não tirar nada do bolso. O sujeito insistiu que tinha um mapa original da Aurora. Hardman perguntou em que sistema o sujeito tinha encontrado o tesouro. O vendedor enrolou o mapa e foi oferecer pra outra pessoa. Passamos por um ferreiro que amolava um machado numa roda que girava sozinha. O engenheiro diminuiu o passo pra olhar o mecanismo, mas logo teve de se afastar quando um cliente chegou.
 
 Seguimos por algumas ruas até um corredor que se dividia em dois, com uma cerca no meio, pela qual víamos lá embaixo uma zona onde se vendiam tecidos. O caminho da direita descia até lá. O da esquerda seguia por uma ponte sobre as tendas, até o outro lado do vale. Fomos por ele, e paramos perto de uma tenda de pequenas esculturas, onde uma mulher nos acompanhava com os olhos, atrás de clientes.
 
@@ -136,7 +136,7 @@ Na porta da casinha havia uma mulher de peles amarelas, com quase todo seu corpo
 
 — Cada um tem seu gosto, cara. Buni, achamos teu lugar. Entra e se diverte.
 
-Sorri pra mulher de pele amarela na porta.
+Sorri pra mulher de pele amarela na porta. Hardman se voltou pro Buni.
 
 — Se preferir, podemos voltar mais tarde. Mas espere por nós aqui quando terminar, sim?
 
@@ -196,7 +196,7 @@ Pra lutarmos nossa batalha
 
 Yo-ho, yo-ho, essa é a vida de um pirata”
 
-Chamei Hardman pra entrar de vez, mas uma dançarina se aproximou e tentou puxá-lo pela mão. Ele pediu licença e escapou pro canto. Eu pedi uma garrafa de necroriano no balcão e bebi um bom gole. Porra, que saudade! Uma mulher sorriu pra mim, ergueu o copo e me ofereceu um beijo. Retribuí e fui procurar uma mesa. Encontrei uma num canto. Na última vez que tinha estado ali, eu, Vek e Amanda capturamos um sujeito que se escondia na cidade. Amarramos o desgraçado e fomos beber. Quando voltamos de manhã, ele tinha comido mais que nós e feito amizade com o dono do bar. Vek jurou que tinha sido a captura mais cara da Lebargan. Ainda pagamos a conta do preso. Fiquei olhando pro lugar onde os três costumávamos sentar.
+Chamei Hardman pra entrar de vez, mas uma dançarina se aproximou e tentou puxá-lo pela mão. Ele pediu licença e escapou pro canto. Eu pedi uma garrafa de necroriano no balcão e bebi um bom gole. Porra, que saudade! Uma mulher sorriu pra mim, ergueu o copo e me ofereceu um beijo. Retribuí e fui procurar uma mesa. Encontrei uma num canto. Na última vez que tinha estado ali, eu, Vek e Amanda capturamos um sujeito que se escondia na cidade. Amarramos o desgraçado e fomos beber. Quando voltamos no turno claro, ele tinha comido mais que nós e feito amizade com o dono do bar. Vek jurou que tinha sido a captura mais cara da Lebargan. Ainda pagamos a conta do preso. Fiquei olhando pro lugar onde os três costumávamos sentar.
 
 Hardman se sentou do meu lado e me trouxe de volta pra Geores.
 
@@ -204,7 +204,7 @@ Hardman se sentou do meu lado e me trouxe de volta pra Geores.
 
 — MANDA MAIS UMA AÍ!
 
-O sujeito do balcão me passou outra garrafa. Abri, apanhei um copo numa mesa vazia e enchi pro Hardman. Na mesa vizinha, um sujeito bateu a base do copo na madeira antes de beber. O companheiro dele fez o mesmo e murmurou um nome. Já tinha visto aquilo em outros bares. Era pra brindar com o pessoal que não voltava.
+O sujeito do balcão me passou outra garrafa. Abri, apanhei dois copos numa mesa vazia e enchi um pro Hardman e outro pra mim. Na mesa vizinha, um sujeito bateu a base do copo na madeira antes de beber. O companheiro dele fez o mesmo e murmurou um nome. Já tinha visto aquilo em outros bares. Era pra brindar com o pessoal que não voltava.
 
 — Aproveita um pouco a liberdade, homem. Não foi pra isso que saímos da Fera?
 
@@ -290,7 +290,7 @@ Hardman arrancou a chave da minha mão e guardou-a no outro bolso.
 
 — Tem razão, eu e a querida precisamos conversar a sós.
 
-Luna riu e aceitou se sentar comigo.
+Luna riu e se acomodou melhor ao meu lado.
 
 — Pirata perigoso, hein?
 
@@ -484,7 +484,11 @@ Buni saiu de trás de mim e foi até ela. Ainda tava tremendo, mas se colocou en
 
 — Buni, escute. Ainda conheço gente dos cais. Se conseguir sair daqui, posso voltar a trabalhar nos cargueiros. Não quero que morra por minha causa.
 
-— E qual seria essa outra saída? — Madame olhou pro Hardman. — Você não entende. Nunca nenhum homem me tratou como o Buni. Nunca me senti tão querida na cama.
+— E qual seria essa outra saída? — perguntou Hardman.
+
+Madame olhou pra ele.
+
+— Você não entende. Nunca nenhum homem me tratou como o Buni. Nunca me senti tão querida na cama.
 
 Ela segurou o rosto dele e o beijou.
 
@@ -650,7 +654,7 @@ Era um doce azul, duro, que eu nunca tinha visto.
 
 — O que é isso?
 
-— Néctar de rum necroriano, bem concentrado. Vai deixar a noite mais interessante.
+— Néctar de rum necroriano, bem concentrado. Vai deixar o turno mais interessante.
 
 — Necroriano? Deixa eu ver.
 
