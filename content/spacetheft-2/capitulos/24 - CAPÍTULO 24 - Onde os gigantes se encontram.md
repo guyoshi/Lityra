@@ -236,9 +236,9 @@ Olhei pro Hardman.
 
 Sorri. O engenheiro agradeceu ao sujeito, que correu pra procurar o outro trabalhador.
 
-Atravessamos a passagem. Atrás de nós, mais uma subnave desceu sobre o convés. Não parecia com as embarcações da Fera. Tinha o casco de um transporte comercial pequeno, bastante escuro. O visor registrou a identificação Vetor Mudo. Um dos piratas gritou pro piloto que aquela não era uma plataforma de desembarque.
+Atravessamos a passagem. Atrás de nós, mais uma subnave desceu sobre o convés. Não parecia com as embarcações da Fera. Tinha o casco de um transporte comercial pequeno, bastante escuro. Li a identificação no casco: Vetor Mudo. Um dos piratas gritou pro piloto que aquela não era uma plataforma de desembarque.
 
-Reconheci o formato do casco pela imagem que aparecera nos sensores quando aquele transporte saiu da dobra atrás da patrulha. A nave bateu contra a proteção da torre, e a escotilha se abriu antes que os homens chegassem perto.
+Era o nome que Amanda tinha encontrado nos registros de Lylac. Só então me lembrei do transporte que tinha saído da dobra atrás da patrulha. A nave bateu contra a proteção da torre, e a escotilha se abriu antes que os homens chegassem perto.
 
 Reconheci o filho da puta que saiu de dentro dela.
 
