@@ -130,7 +130,7 @@ Tentei entender a imagem. As linhas coloridas passavam umas por cima das outras 
 
 — Nem pensar, Lias. Já tá bom de água pra mim.
 
-Hardman voltou ao painel. Tessel, que devia ter achado a conversa sobre gelo bem mais interessante que a do Kurt, pediu ao engenheiro que lhe mostrasse em que condições aquelas formas de água sólida poderiam existir.
+Hardman voltou ao painel. Tessel, que parecia interessado naquele gelo tanto quanto nas criaturas do oceano, pediu ao engenheiro que lhe mostrasse em que condições aquelas formas de água sólida poderiam existir.
 
 Deixei os dois discutirem. Ainda tava tentando imaginar um pedaço de gelo quente.
 
@@ -196,7 +196,7 @@ Hardman examinou as leituras da estrutura antes de responder.
 
 — O casco pode ceder um pouco sob a pressão. É normal fazer algum barulho, mas pare a descida. Quero conferir os sensores.
 
-— Como assim, deformando, Hardman? Tá dizendo que o casco tá amassando?
+— Como assim, ceder, Hardman? Tá dizendo que o casco tá amassando?
 
 — Um pouco, sim. Foi projetado para aguentar isso. Só preciso conferir se ainda está dentro do limite.
 
