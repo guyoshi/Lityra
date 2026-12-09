@@ -20,7 +20,7 @@ O Olho do Domongo pulsava sobre a mesa. O feixe apontava na direção da estrela
 
 Eric ajustou a proa, mantendo a trajetória indicada pelo olho. Fiquei observando os movimentos dele. O sujeito tinha passado parte da viagem estudando os controles da Princesa e finalmente conseguia usar aquelas funções sem perguntar nada ao Hardman.
 
-A luz da anã branca entrou pelo visor e se espalhou pelos painéis prateados. Eric conferiu a rota mais uma vez. Tinha descoberto que podia alterar a distribuição das informações nos monitores do segundo comando e passou boa parte da última volta me mostrando as vantagens daquilo. Admiti que facilitava a leitura dos indicadores de dobra. Não contei que já tinha reorganizado os meus também.
+O brilho se espalhou pelos painéis prateados. Eric conferiu a rota mais uma vez. Tinha descoberto que podia alterar a distribuição das informações nos monitores do segundo comando e passou boa parte da última volta me mostrando as vantagens daquilo. Admiti que facilitava a leitura dos indicadores de dobra. Não contei que já tinha reorganizado os meus também.
 
 — O período orbital do planeta é de onze horas — disse Hardman. — Uma órbita inteira dura menos que uma noite de sono.
 
@@ -92,7 +92,7 @@ Hardman olhou pra nós dois, depois pros instrumentos.
 
 — Finalmente uma conversa produtiva.
 
-Completei duas órbitas, reduzindo a velocidade aos poucos enquanto Eric comparava os dados. Escolhi uma região de menor incidência de luz, onde os sensores conseguiam distinguir o limite entre atmosfera e superfície.
+Dei duas voltas em torno do planeta, reduzindo a velocidade aos poucos enquanto Eric comparava os dados. Escolhi uma região de menor incidência de luz, onde os sensores conseguiam distinguir o limite entre atmosfera e superfície.
 
 Mesmo com os filtros, a luz refletida pelo planeta doía nos olhos. Do outro lado, o céu era preto.
 
@@ -156,7 +156,7 @@ Eric olhou pros indicadores, depois pra mim. Desliguei os propulsores e só ent�
 
 — Puta merda, Badrock. É por isso que eu não te elogio.
 
-Kord levantou pra buscar os trajes. Hardman pediu que, antes de qualquer outra coisa, recolocássemos a grade do motor. Eu e Kord saímos primeiro, recuperamos a peça que tinha deixado presa ao casco e a fixamos no lugar. A Princesa tava pronta pra decolar quando precisássemos.
+Kord levantou pra buscar os trajes. Hardman pediu que, antes de qualquer outra coisa, recolocássemos a grade do motor. Eu e Kord vestimos os trajes e saímos primeiro, recuperamos a peça que tinha deixado presa ao casco e a fixamos no lugar. Voltamos pra buscar os outros. A Princesa tava pronta pra decolar quando precisássemos.
 
 Vivian apontou pro lado de fora e fez uma pergunta ao careca.
 
@@ -168,7 +168,7 @@ Kord pegou o capacete. Pela maneira como apertava a peça, não tava tão tranqu
 
 — Usem os filtros dos visores — disse Hardman. — A superfície é extremamente refletiva.
 
-Eric atirou meu capacete na minha direção.
+Eric me passou o capacete que eu tinha deixado junto à câmara.
 
 — Vê se não perde a cabeça dessa vez.
 
@@ -214,7 +214,7 @@ Guardei o bracelete. O’reilly se aproximou.
 
 Ninguém respondeu. Hardman guardou o maçarico. Kord olhou pra nave.
 
-— Precisamos de uma ferramenta que não dependa de cortar o material. Esse material é mais resistente que diamante.
+— Precisamos de uma ferramenta que não dependa de cortar o material — disse Hardman. — Esse material é mais resistente que diamante.
 
 — E tem alguma dessas escondida no teu bolso? — perguntou Kord.
 
@@ -274,7 +274,7 @@ Virei a cabeça. O grandalhão tava com os punhos fechados. Nunca tinha ouvido B
 
 — Eu não quero vocês brigando! Quero que a gente saia daqui junto. E quero levar o tesouro pra encontrar a Madame. Quero casar com ela.
 
-Vivian se aproximou do Kord e tocou o cano da arma, indicando o chão. Ele olhou pra ela, depois pro Buni. Baixou a pistola.
+Vivian se aproximou do Kord e tocou o cano da arma, indicando o chão. Ele olhou pra ela, depois pro Buni. Baixou a pistola e guardou a arma.
 
 — Tá. Mas se essa merda der errado, a gente vai embora. Com vocês ou sem vocês.
 
@@ -442,7 +442,7 @@ Ele colocou o chapéu na minha cabeça e ajeitou a aba.
 
 Olhei pras mãos do desgraçado. Não consegui responder. Duas vezes tinha perdido o chapéu, e nas duas o Eric tava envolvido.
 
-Ficamos ali até o fim do turno dele. Tinha sido bom conversar com alguém que conhecia a Lebargan antes de tudo dar errado.
+Ficamos ali até o fim do turno dele. Tinha sido bom conversar com alguém que conhecia a Lebargan antes de tudo dar errado. Acabei dormindo na cadeira enquanto outro dos nossos assumia a vigia.
 
 Acordei com uma explosão do lado de fora. O alarme do escudo disparou e vi a luz do bracelete piscando em vermelho. Um disparo tinha atingido o campo de proteção. O segundo passou tão perto da nave que senti o banco vibrar.
 
@@ -454,7 +454,7 @@ Kord pegou a corrente que tínhamos separado. Vesti o traje antes de ele prender
 
 — Não se acostuma — disse Kord, apertando a corrente.
 
-Eric saiu primeiro, levando o olho guardado e fazendo sinal pra mim. Passei pela câmara logo atrás dele.
+Eric vestiu o traje e saiu primeiro, levando o olho guardado e fazendo sinal pra mim. Passei pela câmara logo atrás dele.
 
 A sombra da Lebargan cobria uma parte imensa do céu. As torres de armamento já estavam voltadas pra Princesa. Parei alguns passos adiante da rampa.
 
@@ -482,7 +482,7 @@ Vek segurou o braço do Vlad.
 
 Traidores. Tinha ouvido aquela palavra muitas vezes na Lebargan. Era diferente ouvir da boca do Vek.
 
-Samara tomou nossas armas, o bracelete e a bolsa do Eric. Arrancou meu chapéu da mochila e jogou tudo num caixote de confiscos. Não deu atenção ao pequeno saco onde guardava o presente do Sr. Peron. Nos empurraram pra Orbe Azul e a rampa fechou. A decolagem foi rápida. Olhei pro painel de aproximação e reconheci a rota que nos levava de volta à Lebargan.
+Samara tomou nossas armas, o bracelete e a bolsa do Eric. Arrancou meu chapéu da mochila e jogou tudo num caixote de confiscos. Não deu atenção ao pequeno saco que eu guardava no bolso interno do traje. Nos empurraram pra Orbe Azul e a rampa fechou. A decolagem foi rápida. Olhei pro painel de aproximação e reconheci a rota que nos levava de volta à Lebargan.
 
 Por um instante, quase tive a sensação de estar voltando de uma missão.
 
