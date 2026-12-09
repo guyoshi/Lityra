@@ -254,7 +254,7 @@ A mulher fechou o aparelho e colocou-o sobre o colo.
 
 — E quanto à Vivian? Em que condições ficou depois de tentar salvá-lo?
 
-— Mal conseguia ficar de pé.
+— Ficou ajoelhada perto dele. Nem quis levantar quando o Kord tentou ajudar.
 
 — Talvez tenha feito tudo que estava ao seu alcance.
 
@@ -386,7 +386,7 @@ A mulher esperou que eu continuasse.
 
 Apertei os dedos da mão boa contra o joelho. Tinha ouvido a voz do barbudo desaparecer do comunicador. Toda vez que tentava dormir, lembrava daquela despedida.
 
-A mulher aproximou a cadeira da minha.
+A mulher se inclinou na minha direção.
 
 — E o que pretende fazer agora?
 
@@ -552,4 +552,4 @@ Kurt olhou pra abertura. A Segunda Chance começou a se afastar da plataforma.
 
 Fiquei mais um tempo junto do Kurt. Tinha vontade de voltar ao quarto da Luna, mas sabia que o pessoal ainda tava acertando o que fariam. Pedi ao rapaz que me avisasse se precisassem de ajuda.
 
-Antes de sair da doca, pedi ao Kurt que me avisasse assim que soubesse quando poderíamos viajar. Queria ver o pessoal de novo.
+Saí da doca pensando na viagem. Queria ver o pessoal de novo.
