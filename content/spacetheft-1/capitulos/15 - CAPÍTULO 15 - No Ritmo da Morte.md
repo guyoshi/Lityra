@@ -4,9 +4,9 @@ O velho de Olimpido era médico aposentado, pelo que descobrimos durante a viage
 
 Adormeci com o movimento do cardiçal e acordei quando a gente atravessava uma região de poeira fina. As duas luas mal apareciam no céu cinzento. O bicho levantava uma nuvem de poeira a cada passada, e uns insetos faziam um barulho do caralho lá embaixo. Vivian tava encolhida no canto, com os cabelos ruivos espalhados pelo rosto. Tinha os olhos bem abertos. Apesar de já ter passado das vinte órbitas, as feições dela eram bem mais jovens.
 
-Tirei o saquinho do bolso e fiquei girando o orbe entre os dedos enquanto o cardiçal andava. Vivian acompanhou as partículas coloridas por um instante. Mostrei o vidro a ela.
+Tirei o orbe do saquinho que guardava no bolso e fiquei girando o vidro entre os dedos enquanto o cardiçal andava. Vivian acompanhou as partículas coloridas por um instante.
 
-— Presente de um velho amigo.
+— Lembra dele?
 
 Guardei quando a plataforma balançou.
 
@@ -80,7 +80,7 @@ Reconheci uma nave pequena de casco branco e liso demais. Patrulha Dale. Virei o
 
 — Antes de tocar em qualquer uma, preste atenção ao campo ao redor — respondeu Hardman.
 
-Os pelos dos meus braços tinham começado a arrepiar. Conhecia bem aquela sensação.
+Os pelos do meu braço bom tinham começado a arrepiar. Conhecia bem aquela sensação.
 
 — Campo eletrostático de alta tensão. Descarga da Justiça, ou Justa-Elétrica. Cada objeto possui uma etiqueta de identidade vinculada ao proprietário. Se tentar retirá-lo do perímetro sem autorização, o campo fecha o circuito através do seu corpo.
 
@@ -110,7 +110,7 @@ Hardman chegou do meu lado e, vendo a segunda cabeça, ergueu as sobrancelhas.
 
 — Recrutando pessoas? — riu a cabeça direita — ele deve estar falando do mestre estelar.
 
-— Deve ser — respondeu a cabeça da esquerda — O Mestre Estelar está recrutando até hoje. Tem passado nos teleprojetores.
+— Deve ser — respondeu a cabeça da esquerda — O Mestre Estelar ainda está recrutando. Tem passado nos teleprojetores.
 
 — O Mestre Estelar? — Hardman segurou meu braço bom. — O autor da Carta Estelar? A carta usada pelos navegadores?
 
@@ -138,7 +138,7 @@ Kord riu pelo nariz. Hardman pigarreou.
 
 — Já ouvi falar disso em Geores. Não sabia que era aqui. Falta muito pro show?
 
-— Creio que seis horas planetárias. O show começa pelo meio do turno alto — disse a segunda cabeça.
+— Creio que seis horas. O show começa pelo meio do turno alto — disse a segunda cabeça.
 
 — Valeu, cabeças.
 
@@ -236,9 +236,7 @@ O mais chocante eram os restos de máquinas espalhados no centro da arena, com m
 
 — ...e o Homem-Azul está em vantagem! A precisão da Máquina Fenomenal diminui a cada golpe, assim como a quantidade de fluido que ainda resta dentro dela! Precisaria de reparos urgentes, mas aqui a luta é até a destruição, meus amigos! O vencedor enfrenta o Inigualável. Passamos da primeira fase, não há mais tempo para consertos!
 
-As máquinas lutavam ferozmente, e o tal Homem-Azul, humanoide de olhos vermelhos e cobertura de metal azul, estava na vantagem. O Máquina Fenomenal, um quadrúpede, tinha metade de uma perna e várias perfurações. A luta não durou: o Homem-Azul arrancou um membro do Máquina Fenomenal e o enfiou em sua cabeça, e ele parou de se mexer. O Homem-Azul se levantou, com o crânio amassado e o resto intacto. A plateia começou a bater os pés nas arquibancadas. Um dos vendedores passou recolhendo fichas de aposta. Perto da escada, um sujeito discutia o valor de um anel que pretendia apostar na luta seguinte. Um homem atrás de nós arrancou um pedaço de papel do bolso e o rasgou no meio. Tinha apostado no quadrúpede. O’reilly acompanhou o movimento do vencedor, que apoiou o pé no corpo da máquina derrotada. Hardman não tirava os olhos dela.
-
-Olhei pro Hardman. Ele não aplaudia. Tava acompanhando os restos do quadrúpede com os olhos.
+As máquinas lutavam ferozmente, e o tal Homem-Azul, humanoide de olhos vermelhos e cobertura de metal azul, estava na vantagem. O Máquina Fenomenal, um quadrúpede, tinha metade de uma perna e várias perfurações. A luta não durou: o Homem-Azul arrancou um membro do Máquina Fenomenal e o enfiou em sua cabeça, e ele parou de se mexer. O Homem-Azul se levantou, com o crânio amassado e o resto intacto. A plateia começou a bater os pés nas arquibancadas. Um dos vendedores passou recolhendo fichas de aposta. Perto da escada, um sujeito discutia o valor de um anel que pretendia apostar na luta seguinte. Um homem atrás de nós arrancou um pedaço de papel do bolso e o rasgou no meio. Tinha apostado no quadrúpede. O’reilly acompanhou o movimento do vencedor, que apoiou o pé no corpo da máquina derrotada. Olhei pro Hardman. Ele não aplaudia. Tava acompanhando os restos do quadrúpede com os olhos.
 
 — E aí? Gostou?
 
@@ -348,9 +346,9 @@ Hardman virou a cabeça na minha direção. Não dei tempo pra ele falar.
 
 — Fechado.
 
-O Mestre sorriu, se levantou e fez sinal pros homens soltarem as correntes. Um dos guardas hesitou, olhando pras espadas do patrão. O mercador fez um segundo gesto e o sujeito obedeceu. Esfreguei os pulsos. O’reilly esperou que soltassem Buni antes de se afastar da cadeira. Hardman veio até mim, mas o Mestre ainda tava ali e ele preferiu não falar nada.
+O Mestre sorriu, se levantou e fez sinal pros homens soltarem as correntes. Um dos guardas hesitou, olhando pras espadas do patrão. O mercador fez um segundo gesto e o sujeito obedeceu. Esfreguei os pulsos. Os guardas devolveram as armas e os pertences que tinham tirado da gente. O’reilly esperou que soltassem Buni antes de se afastar da cadeira. Hardman veio até mim, mas o Mestre ainda tava ali e ele preferiu não falar nada.
 
-— Há quartos reservados para vocês no F’Oxel, a dois quarteirões. Descansem. Na próxima volta formalizamos o acordo.
+— Há quartos reservados para vocês no F’Oxel, a dois quarteirões da entrada da cidade. Descansem. Na próxima volta formalizamos o acordo.
 
 O Mestre então se virou de costas e se retirou do galpão com seus guardas. Olhei para meus companheiros e assenti.
 
@@ -382,7 +380,7 @@ Buni assentiu.
 
 — Eu fico com esse aqui. Boa noite, meus amigos.
 
-Kord olhou pro Hardman, que soltou um suspiro. Entrei antes que resolvessem discutir. Pela porta aberta, ouvi Kord perguntar ao Hardman de que lado da cama queria ficar. Hardman respondeu que preferia ficar do lado que não tivesse os pés dele. Foi a última coisa que ouvi antes de fechar a porta.
+Kord olhou pro Hardman, que soltou um suspiro. Entrei no quarto antes que resolvessem discutir. Pela porta aberta, ouvi Kord perguntar ao Hardman de que lado da cama queria ficar. Hardman respondeu que preferia ficar do lado que não tivesse os pés dele. Foi a última coisa que ouvi antes de fechar a porta.
 
 Tinha uma bandeja de insetos assados sobre a cama. Crocantes, apimentados, com uma carne macia por dentro. Já tinha visto aqueles bichos em Geores e nunca provado. Depois de comer, me deitei e apertei o interruptor. As criaturinhas do abajur foram perdendo a luz até escurecer o quarto. Passei horas ali, pensando, até precisar mijar. Onde diabos ficava o banheiro?
 
@@ -446,13 +444,13 @@ Voltei pro meu quarto. Arranquei o abajur da parede e joguei no chão. A luz das
 
 Passei algumas dezenas de ectons tentando decidir se voltava lá pra quebrar a cara do Hardman. Fui até a janela e vi um vulto subindo pela parede em direção à janela do quarto dele, perpendicular à minha.
 
-Saí imediatamente. Vivian tava no corredor, perto da porta do quarto dela. Fiz sinal pra ficar em silêncio e apontei pro quarto de Hardman. Ela veio comigo.
+Peguei a pistola e saí imediatamente. Vivian tava no corredor, perto da porta do quarto dela. Fiz sinal pra ficar em silêncio e apontei pro quarto de Hardman. Ela veio comigo.
 
-A porta tava encostada, as luzes apagadas. Empurrei e acendi. Uma luminária voou na minha direção. Desviei. O homem que tinha arremessado aquilo se colocou atrás de Buni, com uma arma junto ao pescoço dele. Usava o capacete prateado que eu tinha visto perto do Mestre. Saquei a pistola.
+A porta tava encostada, as luzes apagadas. Empurrei e acendi. Uma luminária voou na minha direção. Desviei. O homem que tinha arremessado aquilo se colocou atrás de Buni, com uma arma junto ao pescoço dele. Usava o capacete prateado que eu tinha visto perto do Mestre. Ergui a pistola.
 
 — Mas que porra…
 
-Kord e O’reilly estavam caídos. Hardman tava encostado na parede, ainda de roupão, com as mãos erguidas.
+Kord e O’reilly estavam caídos. Hardman tava encostado na parede, ainda de pijama, com as mãos erguidas.
 
 — Solta ele.
 
