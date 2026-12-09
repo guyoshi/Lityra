@@ -446,7 +446,7 @@ Ele fechou a cara.
 
 — E onde fica isso, irmão? — perguntou O’reilly.
 
-— Braço de Demeroso, zona Lambda, décima quinta estrela do terceiro tráfego.
+— Braço do Espectro, zona Lambda, décima quinta estrela do terceiro tráfego.
 
 Procurei o planeta na Carta Estelar da nave. O percurso apareceu no visor.
 
