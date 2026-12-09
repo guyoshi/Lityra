@@ -42,7 +42,7 @@ O corredor que levava ao núcleo estava diferente. As paredes haviam recebido um
 
 Amanda odiou perceber o quanto aquilo lhe trouxe alívio.
 
-O Magistrate recebeu Amanda no Salão de Conselho. Tinha uma armadura escura que lhe cobria o corpo até o pescoço e lâminas recolhidas nos antebraços. Amanda já havia acompanhado os dois em missões quando Nastácia ainda comandava a nave. A luz vermelha no centro do peito do Major refletia na mesa enquanto ele batia os dedos sobre o metal. Amanda nunca o ouvira falar.
+O Magistrate recebeu Amanda no Salão de Conselho. Tinha uma armadura escura que lhe cobria o corpo até o pescoço e lâminas recolhidas nos antebraços. Amanda já havia acompanhado os dois em missões antes de Nastácia ficar ferida. A luz vermelha no centro do peito do Major refletia na mesa enquanto ele batia os dedos sobre o metal. Amanda nunca o ouvira falar.
 
 Amanda olhou para a mulher sentada ao fundo. Nastácia vestia branco, em túnica e manto largos, presos na cintura por um cinto de bronze de onde pendiam correntes finas. Os cabelos compridos, atravessados por mechas da mesma cor, estavam presos atrás da cabeça. A queimadura que cobria o lado direito de seu rosto deixava à mostra parte dos dentes, e uma cicatriz de pontos antigos repuxava o canto da boca. O olho direito era branco e fosco, sem pupila. Uma braçadeira escura cobria o pulso dela. Amanda se lembrava das transmissões da capitã antes do ataque. Quando era pequena, tinha medo de vê-la durante os exercícios. Depois passou a admirar aquela mulher.
 
@@ -62,7 +62,7 @@ Seel aguardava perto da porta. Nastácia fez um gesto para que se aproximasse.
 
 Nastácia olhou para Amanda. O Major abriu um painel com os dados da captura e destacou a imagem de Badrock, seguida da posição dos demais. Empurrou o registro na direção da capitã.
 
-— Seel cumpriu a instrução que recebeu.
+— Seel cumpriu a instrução que recebeu — disse Nastácia.
 
 O Major largou o painel sobre a mesa e virou-o para Amanda. Ela sorriu para o sujeito.
 
@@ -120,9 +120,7 @@ Amanda tentou afastá-lo. O sujeito segurou-a pelo pescoço, e o Magistrate deu 
 
 O Major obedeceu. Apontou para o registro da fuga e depois para a arma em seu antebraço.
 
-— Não será necessário.
-
-Nastácia voltou o olhar para Seel.
+— Não será necessário — respondeu Nastácia, voltando o olhar para Seel.
 
 — Leve Amanda aos alojamentos de observação. Quero que passe por uma avaliação médica. Ninguém fará outro interrogatório sem minha autorização.
 
@@ -330,7 +328,7 @@ O homem confirmou a autorização, e Nastácia voltou-se para Amanda.
 
 — Voltarei depois de terminar uma reunião. Não será necessário que permaneça no alojamento enquanto estiver aqui.
 
-Saiu com Seel. O androide ficou junto ao acesso externo, visível através do vidro da porta.
+Nastácia saiu. Seel ficou junto ao acesso externo, visível através do vidro da porta.
 
 Amanda sentou-se diante de um dos terminais. Abriu a primeira relação de arquivos e começou a procurar o próprio nome.
 
