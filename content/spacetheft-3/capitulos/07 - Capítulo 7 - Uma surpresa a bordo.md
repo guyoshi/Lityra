@@ -102,7 +102,7 @@ Tinha esperado tanto tempo pra encontrar a Amanda. Antes de conseguir conversar 
 
 — Foi ela que me disse pra tomar a Lebargan. E quando eu voltei pra fazer aquilo, ela tava defendendo a desgraçada que matou o Eric, Kord!
 
-Lembrei da Amanda em Lylac, agarrada ao meu braço enquanto o Seel tentava me levar. Ela tinha me mandado sair dali. A última coisa que aquela mulher quis fazer foi me tirar de perto daquele sujeito.
+Lembrei da Amanda em Lylac, agarrada ao meu braço enquanto o Seel tentava me levar. Ela tinha me mandado sair dali. Aquela mulher tinha feito de tudo pra impedir que aquele sujeito me levasse.
 
 — Kord, ela podia ter deixado o Seel me levar. Era só ficar olhando. Por que ia se arriscar daquele jeito pra depois me chamar de traidor?
 
@@ -182,7 +182,7 @@ Skip assentiu. Genrir acompanhou-o até a porta. Antes de sair, o rapaz se virou
 
 Na volta seguinte, chegamos ao posto. A Fera permaneceu afastada das plataformas comerciais. O’reilly negociou a transferência da carga e o abastecimento por meio das embarcações de serviço da instalação. Pedi que o barbudo arranjasse também lugares pros sujeitos que pretendiam partir. Tivemos de pagar parte dos transportes, porque nem todos tinham dinheiro suficiente pra chegar onde queriam.
 
-Consegui descer até a doca com a ajuda do Buni. O grandalhão insistiu em andar com a mão perto das minhas costas. Toda vez que parava, ele parava junto.
+Recolhi minha pistola na instalação médica e consegui descer até a doca com a ajuda do Buni. O grandalhão insistiu em andar com a mão perto das minhas costas. Toda vez que parava, ele parava junto.
 
 — Buni, não precisa ficar me seguindo.
 
@@ -192,7 +192,7 @@ Consegui descer até a doca com a ajuda do Buni. O grandalhão insistiu em andar
 
 Ele continuou me seguindo.
 
-Vega tava conferindo os últimos volumes que seriam levados ao posto. Skip aguardava com outros trabalhadores perto da plataforma. Uma mulher que cuidava dos alojamentos me entregou as chaves de dois compartimentos que utilizava. Disse que havia deixado algumas roupas limpas numa das bancadas.
+Vega tava conferindo o volume da Arca que ainda precisava ser entregue. Skip aguardava com outros trabalhadores perto da plataforma. Uma mulher que cuidava dos alojamentos me entregou as chaves de dois compartimentos que utilizava. Disse que havia deixado algumas roupas limpas numa das bancadas.
 
 — Não quero continuar viajando numa nave que vai entrar em guerra, capitão.
 
@@ -238,7 +238,7 @@ O engenheiro ergueu os olhos do painel.
 
 Ele voltou a mexer no painel.
 
-Fomos terminar a entrega da carga. O’reilly ficou no comando enquanto os trabalhadores do posto transferiam os volumes. Aproveitou a conexão com a instalação pra recuperar as mensagens que haviam ficado pendentes durante a viagem. Quando me encontrei com ele, estava examinando um aviso de pagamento da Arca.
+Fomos terminar a entrega da carga. O’reilly ficou no comando enquanto os trabalhadores do posto transferiam o último volume da Arca. Aproveitou a conexão com a instalação pra recuperar as mensagens que haviam ficado pendentes durante a viagem. Quando me encontrei com ele, estava examinando um aviso de pagamento da Arca.
 
 — O nosso amigo Ruby não vai ficar feliz quando descobrir que não mandaram bebida pra ele — disse o barbudo.
 
@@ -340,7 +340,7 @@ O’reilly abriu a comunicação.
 
 — Embarcação de transporte, aqui é a Fera Sideral. Identifique-se e informe o motivo da aproximação.
 
-Uma voz masculina respondeu. Disse que havia sido contratado pra transportar uma passageira e solicitou autorização de pouso.
+Uma voz masculina respondeu. Disse que havia sido contratado pra acompanhar uma passageira e solicitou autorização de pouso.
 
 — Quem contratou você, meu irmão?
 
