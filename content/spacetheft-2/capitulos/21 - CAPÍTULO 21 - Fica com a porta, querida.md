@@ -94,7 +94,7 @@ Kurt tentou encerrar a transmissão, mas Luna chamou o homem pelo canal auxiliar
 
 — Podem aproximar a unidade de embarque. Não atirem.
 
-O sujeito tirou as mãos dos controles e se levantou.
+Kurt tirou as mãos dos controles e se levantou.
 
 — Luna, não precisa ser assim. Ainda dá pra devolver o adiantamento.
 
@@ -304,7 +304,7 @@ Mostrei a proteção da articulação. O engenheiro examinou-a, preocupado com o
 
 — O que está fazendo?
 
-Retirei um pequeno volume que havia prendido entre a cobertura e o revestimento externo da prótese. Tinha recolhido os anéis e envolvido a peça numa tira de material de proteção que sobrara do mergulho. O engenheiro segurou a cobertura acolchoada enquanto puxava o volume com a mão esquerda.
+Retirei um pequeno volume que havia prendido entre a cobertura e o revestimento externo da prótese. Tinha recolhido os anéis e envolvido a peça numa tira de material de proteção que sobrara do mergulho. O engenheiro segurou a cobertura acolchoada enquanto eu puxava o volume com a mão esquerda.
 
 Quando abri a mão, o sujeito ficou olhando pros três anéis.
 
@@ -344,7 +344,7 @@ Um dos guardas passou diante da cela com o comunicador na mão. Atrás dele, Raz
 
 Razor reclamou que não tinham tempo pra atender pedido nenhum. O piloto insistiu que olhasse as imagens.
 
-Do lugar em que eu tava sentado, conseguia enxergar apenas uma parte do monitor junto à entrada da cabine. Hardman se aproximou da grade.
+Voltei a me sentar no banco. Dali, conseguia enxergar apenas uma parte do monitor junto à entrada da cabine. Hardman se aproximou da grade.
 
 Uma imagem apareceu na tela. Tinha sido gravada num lugar mal iluminado, perto de uma parede cheia de cabos. O homem que ocupava o centro do visor tava tão perto da câmera que, por um instante, só vi a barba.
 
