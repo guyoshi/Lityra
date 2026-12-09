@@ -342,7 +342,7 @@ O engenheiro respirou fundo.
 
 — Lias Hardman.
 
-Kurt afastou as fichas e estendeu a mão.
+Kurt estendeu a mão.
 
 — Kurt. Piloto.
 
@@ -510,7 +510,7 @@ Hardman pediu pra ver o cartão. Tessel o entregou, mas ficou acompanhando com a
 
 — Quem disse que ele levou o aparelho?
 
-— De um sujeito que fazia os transportes pra expedição — respondeu Luna. — Ele pode falar com a gente. Tenho que ir encontrá-lo.
+— Um sujeito que fazia os transportes pra expedição — respondeu Luna. — Ele pode falar com a gente. Tenho que ir encontrá-lo.
 
 Hex desligou o painel.
 
@@ -540,9 +540,7 @@ Luna apontou pra Tessel.
 
 — Conta pra ele.
 
-Tessel deixou a bolsa sobre a mesa.
-
-Tessel abriu outros registros. Havia imagens de Valon, um planeta coberto de água, e de veículos de exploração que não tinham transmitido dados suficientes para esclarecer o que acontecera com eles. O último registro da expedição do projetista era o abastecimento. Nem a data exata do desaparecimento constava dos arquivos.
+Tessel deixou a bolsa sobre a mesa e abriu outros registros. Havia imagens de Valon, um planeta coberto de água, e de veículos de exploração que não tinham transmitido dados suficientes para esclarecer o que acontecera com eles. O último registro da expedição do projetista era o abastecimento. Nem a data exata do desaparecimento constava dos arquivos.
 
 Hardman cruzou os braços.
 
