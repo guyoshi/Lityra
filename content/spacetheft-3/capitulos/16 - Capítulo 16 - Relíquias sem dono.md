@@ -346,11 +346,11 @@ Genrir agarrou outra alça.
 
 O grandalhão prendeu a carga junto à parede, usando a sobra do cabo que O’reilly havia passado pelo suporte. Seel aproximou-se do barbudo e segurou-o pela cintura. Genrir apontou pra uma travessa mais grossa que passava por cima de nós.
 
-— Prende nele, Seel! Ali!
+— Prende ele ali, Seel!
 
 O androide levou O’reilly até a travessa. O barbudo conseguiu transferir a fixação pouco antes que a outra estrutura se soltasse.
 
-— Vi o impacto, Badrock! Tão todos presos?
+— Vi o impacto, Badrock! Tão todos presos? — chamou Kord pelo comunicador.
 
 — Tamo tentando sair daqui, porra!
 
@@ -396,7 +396,7 @@ Genrir encontrou uma abertura que dava pro espaço. A nave continuava girando, e
 
 — A que tem uma peça torta do lado esquerdo. Vou piscar a luz.
 
-O caolho acionou o controle luminoso do traje, repetindo a sequência que havia ensinado ao careca em Silens. Kord confirmou a posição. A Costurada apareceu por um instante e sumiu por trás da estrutura.
+O caolho acionou o controle luminoso do traje, repetindo a sequência que havia ensinado ao careca antes de irmos pra Silens. Kord confirmou a posição. A Costurada apareceu por um instante e sumiu por trás da estrutura.
 
 — A Vega vai tentar acompanhar a volta de vocês. Não saiam ainda.
 
@@ -514,7 +514,7 @@ Passamos outra volta naquela região. A Fera avançava devagar, contornando as c
 
 Kord ficou no comando boa parte do tempo, mantendo o Cronógrafo perto do painel. De vez em quando reclamava dos sinais que apareciam e sumiam quando alguma das rochas passava entre nós e as estruturas.
 
-Eu tava comendo uma das coisas que Buni havia preparado quando o sujeito me chamou.
+Eu tava comendo uma das coisas que Buni havia preparado quando o Kord me chamou.
 
 — Badrock, vem cá.
 
