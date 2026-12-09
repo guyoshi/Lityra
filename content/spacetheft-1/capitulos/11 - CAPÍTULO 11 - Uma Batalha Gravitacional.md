@@ -216,7 +216,7 @@ Me arrastaram até a sala das máquinas e me jogaram aos pés do arquimestre.
 
 — Agora vai fazer o que eu mandar.
 
-Prendeu meus pulsos com algemas unidas por uma corrente curta.
+Mandou que me prendessem os pulsos com algemas unidas por uma corrente curta.
 
 Me botou pra cuidar do motor de gravidade. Passei horas lubrificando engrenagens, limpando resíduos e soltando rotores emperrados, com a corrente atrapalhando cada movimento. Depois me juntei aos homens que empurravam manualmente o motor das velas solares, que tinha parado. No fim, fui quebrar os diamantes roubados em pedaços menores. Achei que o braço de metal ia facilitar o serviço. Facilitava, mas também significava que o arquimestre me mandava quebrar os maiores.
 
@@ -444,23 +444,23 @@ Saltei em cima dele e puxei a pistola. Um pirata da Fera perfurou o sujeito ante
 
 Precisava chegar à outra nave. Quase levei um disparo de uma arma de elétrons livres. O tiro eletrocutou um grupo de piratas atrás de mim.
 
-Ouvi Tzough gargalhar. Por um instante pensei em aproveitar pra matar o velho, mas não adiantaria enquanto o inimigo estivesse em vantagem. Lembrei dos motores que tinha passado tanto tempo consertando. Desci correndo pras máquinas, ao lado de uns roedores verdes que também fugiam da batalha. Alguns homens tavam encolhidos nos cantos.
+Ouvi Tzough gargalhar. Por um instante pensei em aproveitar pra matar o velho, mas não adiantaria enquanto o inimigo estivesse em vantagem. Lembrei dos motores que tinha passado tanto tempo consertando. Enfiei a pistola no cinto e desci correndo pras máquinas, ao lado de uns roedores verdes que também fugiam da batalha. Alguns homens tavam encolhidos nos cantos.
 
 — VAMOS, HOMENS!
 
 Corri até os tubos de plasma e bati neles com a espada até a lâmina se partir. Continuei com a mão de metal até abrir fissuras por onde o plasma começou a escapar. A gravidade artificial diminuiu. Na volta pro convés, meus pés demoravam a tocar o chão a cada passo.
 
-Um canhão de chamas da Fera queimava os invasores. Com a gravidade baixa, os homens saltavam alto e lutavam no ar. As explosões arremessavam alguns pra fora da nave, direto contra a barreira quântica. Vi Zekko berrando e golpeando um inimigo que já tava morto. Lembrei do que tinha me contado na prisão. Desviei o olhar. Nosterato cortou a cabeça de outro homem perto de mim. Apanhei uma pistola e uma espada do chão. Um golpe acertou meu braço de metal. Se fosse o outro, provavelmente teria perdido mais um.
+Um canhão de chamas da Fera queimava os invasores. Com a gravidade baixa, os homens saltavam alto e lutavam no ar. As explosões arremessavam alguns pra fora da nave, direto contra a barreira quântica. Vi Zekko berrando e golpeando um inimigo que já tava morto. Lembrei do que tinha me contado na prisão. Desviei o olhar. Nosterato cortou a cabeça de outro homem perto de mim. Apanhei uma espada do chão. Um golpe acertou meu braço de metal. Se fosse o outro, provavelmente teria perdido mais um.
 
 Uma explosão lançou Zekko e outros homens pra longe. O disparo vinha da nave inimiga. Enxerguei o capitão deles e procurei um lugar onde pudesse me agarrar ao casco. Conferi a pistola, recuei até a outra ponta do convés e corri. Desviei de uma espada e saltei da elevação em direção à popa esquerda da outra nave.
 
-Os invasores apontaram as armas pra mim. Ergui o braço de metal. Um tiro acertou a prótese. Olhei depressa e vi só uma marca escura. Comecei a rir antes mesmo de agarrar a beirada. Subi. Dois sujeitos vieram pra cima de mim e arranquei a pistola de um deles com uma porrada. O capitão tava no fundo do convés. Ali não iam querer usar os canhões contra o próprio casco.
+Os invasores apontaram as armas pra mim. Ergui o braço de metal. Um tiro acertou a prótese. Olhei depressa e vi só uma marca escura. Comecei a rir antes mesmo de agarrar a beirada. Subi. Dois sujeitos vieram pra cima de mim e arranquei a pistola de um deles com uma porrada e a chutei pra longe. O capitão tava no fundo do convés. Ali não iam querer usar os canhões contra o próprio casco.
 
 A gravidade da outra nave era normal. Encostei num pilar das velas solares e olhei pra Fera. Uns homens tinham visto meu salto e estavam fazendo a mesma coisa. Ótimo. Já não era o único alvo.
 
 Vi Kiran, da prisão, lutando em cima de um mastro. Antes que pudesse chegar até ele, o inimigo enfiou a lâmina no rosto dele, abaixo do olho. Kiran despencou do mastro já morto, e o corpo bateu no convés com um estalo que ouvi mesmo no meio do barulho. Tinha dividido uma cela comigo e eu nem sabia o sobrenome do sujeito.
 
-Cortei uma corrente de sustentação das velas solares e me pendurei nela, balançando em direção ao capitão inimigo. Ele sacou uma amplificadora magnética. Conhecia aquela arma. Se me acertasse, eu seria puxado pro chão. Soltei a corrente quando disparou, caí em cima de um homem e perfurei o sujeito com a espada. Ele olhou pra baixo e o sangue desceu pela lâmina até a minha luva. Corri pro capitão. Os piratas que tinham me seguido ajudaram a conter os outros, mas um homem caiu sobre mim e me derrubou. Bati a cabeça no chão. Quando tentei me levantar, o convés inteiro parecia girar.
+Cortei uma corrente de sustentação das velas solares e me pendurei nela, balançando em direção ao capitão inimigo. Ele sacou uma amplificadora magnética. Conhecia aquela arma. Se me acertasse, eu seria puxado pro chão. Soltei a corrente quando disparou, caí em cima de um homem e perfurei o sujeito com a espada. Ele olhou pra baixo e o sangue desceu pela lâmina até minha mão. Corri pro capitão. Os piratas que tinham me seguido ajudaram a conter os outros, mas um homem caiu sobre mim e me derrubou. Bati a cabeça no chão. Quando tentei me levantar, o convés inteiro parecia girar.
 
 Quando consegui enxergar direito, o capitão inimigo já lutava com Tzough a poucos metros. O velho golpeava tão rápido que acertava até quem tentava passar perto. Um inimigo saltou nas costas dele e perfurou seu ombro. Tzough caiu de joelhos. Corri antes que o outro capitão o atingisse e enfiei a espada no ventre do homem e girei. O sangue quente espirrou na cara do velho, e o capitão tentou segurar com as mãos o que escorregava pra fora.
 
@@ -478,7 +478,7 @@ Os invasores hesitaram. Aos poucos, as espadas começaram a bater no chão.
 
 — Vejam só, capitão. Homens leais! — Tzough se abaixou perto dele. — Começou bem. Seus homens lutaram bem. Sabe qual foi seu erro? Ser o capitão desta nave. Isso lhe dá a honra de morrer primeiro.
 
-Tzough cortou a cabeça do homem em dois golpes. O primeiro abriu o pescoço; o segundo terminou o serviço. A cabeça rolou até a borda do convés e o corpo ficou ajoelhado um instante, esguichando, antes de tombar. Tzough abriu os braços e soltou um grito. Os piratas da Fera ergueram as armas e gritaram de volta. Por um instante, a adrenalina ainda me fez rir. Aí olhei pros homens desarmados.
+Tzough cortou a cabeça do homem em dois golpes. O primeiro abriu o pescoço, e o segundo terminou o serviço. A cabeça rolou até a borda do convés e o corpo ficou ajoelhado um instante, esguichando, antes de tombar. Tzough abriu os braços e soltou um grito. Os piratas da Fera ergueram as armas e gritaram de volta. Por um instante, a adrenalina ainda me fez rir. Aí olhei pros homens desarmados.
 
 — Quanto aos nossos convidados, levem-nos à prancha. Saqueiem a nave! Quero tudo que tiver valor antes de destruí-la.
 
