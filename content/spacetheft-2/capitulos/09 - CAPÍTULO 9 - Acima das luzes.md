@@ -362,7 +362,7 @@ Contei onde havíamos encontrado o sujeito, que estávamos inteiros e que ele n�
 
 Desliguei.
 
-Luna tava sentada sobre uma das bobinas, examinando um corte pequeno perto do punho. Tirei um pano limpo do bolso.
+Luna tinha saído do carro e tava sentada sobre uma das bobinas, examinando um corte pequeno perto do punho. Tirei um pano limpo do bolso.
 
 — Deixa eu fazer um curativo aí, Luna.
 
@@ -388,7 +388,7 @@ Peguei a mão dela.
 
 Ela olhou pra mão que eu segurava e sorriu.
 
-— Então, quanto vai me cobrar pela porta do teu carro?
+— Então, quanto vai me cobrar pela porta do teu carro? — perguntei.
 
 — Menos do que vale a nave que roubei de você. Pode ficar tranquilo.
 
