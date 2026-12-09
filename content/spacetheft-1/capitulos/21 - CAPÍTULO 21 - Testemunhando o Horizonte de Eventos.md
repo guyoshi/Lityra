@@ -88,7 +88,7 @@ Amanda tocou o comunicador.
 
 — Só saiam quando eu avisar que estamos em posição. Se não chegar nenhuma confirmação, não abram a comporta.
 
-Genrir ergueu o próprio bracelete.
+Genrir ergueu o próprio bracelete. Olhei pra Amanda.
 
 — Não demora, querida.
 
@@ -102,7 +102,7 @@ Passei meu gravitador à Amanda. Eric e Kord ficaram com os outros dois.
 
 — A gente se vê do lado de fora — disse ela.
 
-Eric entregou o gravitador que carregava ao O’reilly, pra ficar com as mãos livres quando chegássemos à câmara.
+Amanda e Genrir seguiram na direção da doca. Eric entregou o gravitador que carregava ao O’reilly, pra ficar com as mãos livres quando chegássemos à câmara.
 
 Conduzimos o grupo pelos corredores inferiores da Lebargan. As paredes mudavam de material conforme atravessávamos as naves incorporadas à frota. O cheiro de óleo e metal velho me era tão familiar quanto o do necroriano.
 
@@ -248,11 +248,11 @@ Abri o canal de Genrir.
 
 — Caolho, vamos descer. Pega o gravitador que ficou com vocês.
 
-A Princesa do Inverno e a Fogo Pálido pousaram na região onde tínhamos tentado extrair o gerbe. O’reilly trouxe o gravitador que Eric tinha lhe entregado. Agora tínhamos as três.
+A Princesa do Inverno e a Fogo Pálido pousaram na região onde tínhamos tentado extrair o gerbe. O’reilly trouxe o gravitador que Eric tinha lhe entregado. Agora tínhamos os três.
 
 Vesti o capacete e desci. Hardman conferiu as leituras do solo e pediu que começássemos longe dos apoios das naves.
 
-Kord, Genrir e eu empunhamos os gravitadores.
+Kord, Genrir e eu empunhamos os gravitadores. O’reilly ficou encarregado de levar as placas até a nave com os outros.
 
 Aquelas armas tinham um núcleo alimentado por fusão magnética. Podiam atrair carga, repelir estruturas ou concentrar forças em regiões pequenas. O problema não era erguer o gerbe, era arrancá-lo de uma superfície que não tinha cedido a ferramenta nenhuma.
 
@@ -288,7 +288,7 @@ Reconheci a embarcação que vinha descendo.
 
 A Prosépina pousou. Duas subnaves menores se posicionaram atrás dela. Uma delas era a Orbe Azul.
 
-Os Dales desceram com as armas erguidas. Apontei a minha, mas não disparei. Reconheci vários dos homens que tavam ali.
+Os Dales desceram com as armas erguidas. Passei o gravitador ao O’reilly e saquei a pistola, mas não disparei. Reconheci vários dos homens que tavam ali.
 
 Jelles veio pela rampa da Prosépina, com o casaco preto e as luvas de sempre.
 
@@ -348,7 +348,7 @@ Kord olhou pra mim.
 
 — VÃO! AGORA!
 
-Hardman correu pra Princesa. Vivian puxou Buni, e O’reilly levou Kord consigo. Amanda e Genrir seguiram atrás, desviando dos disparos. Vi os dois mudarem de direção quando chegaram perto da rampa da Prosépina.
+Kord e Genrir levaram seus gravitadores consigo. Hardman correu pra Princesa. Vivian puxou Buni, e O’reilly levou Kord consigo. Amanda e Genrir seguiram atrás, desviando dos disparos. Vi os dois mudarem de direção quando chegaram perto da rampa da Prosépina.
 
 A Princesa decolou com os cinco a bordo. O motor da Orbe Azul começou a funcionar logo depois.
 
@@ -426,7 +426,7 @@ Olhei pro painel da Prosépina. Conhecia aquela nave. Sabia quanto impulso ainda
 
 Ela olhou pra torre e levantou do assento.
 
-Assumi a pilotagem e acelerei em direção à Lebargan. Pedi a Amanda que transmitisse à Princesa a ordem de se preparar pra acelerar assim que o campo caísse.
+Assumi a pilotagem, prendi o cinto e acelerei em direção à Lebargan. Pedi a Amanda que transmitisse à Princesa a ordem de se preparar pra acelerar assim que o campo caísse.
 
 Os filtros do visor escureceram. O radar perdeu alguns pontos de referência, e os indicadores começaram a divergir conforme nos aproximávamos da região de gravidade intensa.
 
@@ -460,7 +460,7 @@ Ouvi um disparo vindo do corredor. Genrir caiu perto da porta do comando.
 
 Amanda correu na direção dele. Jelles saiu da passagem, com o traje retraído até os pulsos.
 
-Antes que eu conseguisse apontar a arma, ele agarrou Amanda e encostou a pistola na cabeça dela.
+Soltei o cinto e me levantei. Antes que eu conseguisse apontar a arma, ele agarrou Amanda e encostou a pistola na cabeça dela.
 
 — Filho da puta. Como entrou?
 
@@ -534,7 +534,7 @@ Apertei os dedos até ele largar minha garganta. Acertei o rosto dele e me arras
 
 — E agora preciso dar um jeito de tirar meus amigos daqui.
 
-Fechei o capacete do traje que ainda vestia e puxei a abertura de emergência. Jelles ativou o próprio traje pelo bracelete ao ouvir o aviso de despressurização.
+Guardei a pistola e fechei o capacete do traje que ainda vestia e puxei a abertura de emergência. Jelles ativou o próprio traje pelo bracelete ao ouvir o aviso de despressurização.
 
 A corrente de ar nos arrastou pro compartimento de carga e dali pra abertura externa. A Prosépina se afastou, enquanto Amanda continuava corrigindo a trajetória.
 
