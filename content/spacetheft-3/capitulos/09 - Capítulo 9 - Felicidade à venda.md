@@ -256,7 +256,7 @@ Midas indicou a lateral do próprio rosto.
 
 — Uma aqui. O sujeito dizia que tinha sido numa luta, mas o pessoal dele contava outra história.
 
-O engenheiro ficou pensativo. Não quis interromper outra vez. Midas terminou a história, e Kord voltou trazendo a mulher com quem havia tocado. Ela se chamava Vinyl e trabalhava em vários salões daquela região.
+O engenheiro ficou pensativo. Não quis interromper outra vez. Midas terminou a história, e Kord devolveu o instrumento ao homem de dentes luminosos antes de voltar trazendo a mulher com quem havia tocado. Ela se chamava Vinyl e trabalhava em vários salões daquela região.
 
 — O Badrock tá procurando uma coisa — disse Kord. — Fala pra ela aí, cara.
 
@@ -444,7 +444,7 @@ Buni abriu a porta do quarto quando ouviu o Kord. Tava de roupa limpa e carregav
 
 — Vim, grandão.
 
-O careca olhou pra Vivian. A ruiva ficou no quarto com ele. Seel pediu que Hardman o acompanhasse até nosso alojamento. Fui atrás dos dois.
+O careca foi buscar o próprio instrumento no quarto e voltou. Olhou pra Vivian. A ruiva ficou no quarto com ele. Seel pediu que Hardman o acompanhasse até nosso alojamento. Fui atrás dos dois.
 
 O engenheiro colocou o estojo do Astrolábio sobre a mesa, mas não o abriu.
 
@@ -492,7 +492,7 @@ Aquela mulher que tinha chorado no salão não parecia estar mentindo. Seel não
 
 Eu só tinha a porra de um ferimento que a Amanda havia deixado no meu lado.
 
-Quando Kord terminou de cantar, pedi que viesse comigo. Queria que me encaminhasse o contato da cantora.
+Quando Kord terminou de cantar, pedi que viesse comigo. Queria que conseguisse o contato da cantora.
 
 — Da Galáxia?
 
