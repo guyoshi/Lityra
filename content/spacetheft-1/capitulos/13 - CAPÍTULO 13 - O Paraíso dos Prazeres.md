@@ -110,7 +110,7 @@ Seguimos por algumas ruas até um corredor que se dividia em dois, com uma cerca
 
 — Olhe só. São bem feitas — disse Hardman, examinando as pequenas esculturas.
 
-— São religiosas. Tem deus de toda parte desta zona de Demeroso e de lugares ainda mais distantes. O pessoal gosta de carregar essas coisas por aí.
+— São religiosas. Tem deus de toda parte desta zona do Espectro e de lugares ainda mais distantes. O pessoal gosta de carregar essas coisas por aí.
 
 — E o que há de errado nisso?
 
@@ -628,9 +628,9 @@ Luna olhou para ela, curiosa e me respondeu:
 
 Luna se sentou no mato, e olhou para mim com aqueles olhos lindos. Então a acompanhei, também me sentando.
 
-— Sou de Zyr, exterior do Braço Principal.
+— Sou de Zyr, exterior do Braço do Silêncio.
 
-— Exterior do Braço Principal? Veio de longe, hein.
+— Exterior do Braço do Silêncio? Veio de longe, hein.
 
 — Um pouco, mas minha história começou mesmo quando cheguei em Sumatram.
 
