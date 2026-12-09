@@ -16,13 +16,13 @@ Nossa nave? Virei pro lugar onde a gente tinha pousado. A grama tava amassada, c
 
 — PORRA, HARDMAN! ROUBARAM NOSSA NAVE!
 
-— Jura? Só percebi agora. E pode se vestir, por favor? Já tive uma manhã desagradável o suficiente.
+— Jura? Só percebi agora. E pode se vestir, por favor? Já tive um turno desagradável o suficiente.
 
 Olhei pra baixo. Tava nu, pisando na própria calça.
 
 — Aquela filha da puta. Ela me drogou.
 
-— Eu avisei que não era seguro confiar naquela mulher. Avisei no Vegas, avisei no caminho, avisei antes de deixá-lo sozinho. Mas você preferiu pensar com a porra do seu pau!
+— Eu avisei que não era seguro confiar naquela mulher. Avisei no Vegas, avisei no caminho e mesmo assim você resolveu ficar sozinho com ela. Mas você preferiu pensar com a porra do seu pau!
 
 Parei com uma perna dentro da calça.
 
@@ -64,7 +64,7 @@ Kord apareceu atrás de mim, esfregando a nuca.
 
 — Eram quatro. Uns brutamontes, porra.
 
-— Três, Kord. Uma das pessoas era uma criança.
+— Três no ataque à nave, Kord. Uma das pessoas era uma criança.
 
 — Dois homens e um garoto?
 
@@ -302,7 +302,7 @@ Um porco passou entre meus pés. Tropecei no bicho e consegui me segurar numa me
 
 Kord chegou perto de mim e abriu caminho até a porta. Um bêbado ergueu uma arma, pronto pra atirar no meio da multidão. Acertei um golpe na cabeça do sujeito e apanhei a pistola antes que caísse.
 
-Saímos no meio de um monte de gente. A fumaça escapava pela porta, e ainda ouvi o velho gritar lá dentro, procurando o remo. O’reilly chegou logo depois.
+Saímos no meio de um monte de gente. Hardman apanhou uma pistola caída junto à porta e veio atrás de mim. A fumaça escapava pela porta, e ainda ouvi o velho gritar lá dentro, procurando o remo. O’reilly chegou logo depois.
 
 — O que aconteceu lá dentro? — perguntou Hardman.
 
@@ -322,7 +322,7 @@ Me virei pra descer a rua e dei de cara com Quinn. A boca dela se abriu a poucos
 
 — Esperei até ter uma linha de tiro livre. Por favor, não me obrigue a repetir a experiência.
 
-Ele voltou a olhar pros outros.
+Ele guardou a pistola e voltou a olhar pros outros.
 
 — Kord? O’reilly? Estão bem?
 
@@ -338,7 +338,7 @@ Voltei até Quinn e procurei no colete dela. Achei o maço de bilhetes no mesmo 
 
 Alcançamos Vivian e Buni e descemos as ruas correndo. Uma multidão se reunia diante do Sem-cabeça, que começava a arder. Vi o porco sair debaixo das pernas de um sujeito e sumir pela rua de cima. Pelo menos mais alguém tinha conseguido escapar.
 
-Guardei os bilhetes no saco. No cais, operários carregavam caixotes e desembarcavam mercadorias dos navios. Parei junto a um homem que puxava uma caixa.
+Guardei os bilhetes no bolso. No cais, operários carregavam caixotes e desembarcavam mercadorias dos navios. Parei junto a um homem que puxava uma caixa.
 
 — Ei, parceiro. Onde sai o transporte pra Moldar? Temos os bilhetes.
 
