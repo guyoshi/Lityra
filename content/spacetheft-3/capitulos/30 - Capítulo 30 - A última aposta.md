@@ -720,7 +720,7 @@ Um dos trabalhadores olhou pra nave.
 
 — E o que vai fazer quando encontrar a capitã?
 
-— Vou tirar o comando dela. Se conseguir chegar aos Dales que tão lá dentro, quero mostrar o que a gente encontrou na Ala 66. Talvez alguns deles resolvam ajudar.
+— Vou tirar o comando dela. Se conseguir chegar aos Dales que tão lá dentro, quero mostrar o que a gente descobriu sobre a Ala 66. Talvez alguns deles resolvam ajudar.
 
 — E se não ajudarem?
 
