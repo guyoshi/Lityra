@@ -372,9 +372,9 @@ Mostrou uma imagem da superfície registrada pela Afrélia. Reconheci o lugar on
 
 — Foi aqui que você atirou?
 
-Apontei pra rocha que vinha na direção do capitão. Vek mudou o ângulo da projeção. A trajetória passava adiante da posição do velho. O Jelles tava junto a uma elevação que o protegia dos detritos.
+Apontei pra rocha que vinha na direção do capitão. Vek mudou o ângulo da projeção. A trajetória passava adiante do lugar onde aparecia o velho, junto a uma elevação.
 
-— Daqui parecia que ia acertar ele, Vek. Ele tava gritando pra eu ajudar.
+— Na hora parecia que ia acertar ele, Vek. Ele tava gritando pra eu ajudar. Só descobri na Aurora que aquele filho da puta nem tava lá. Era uma projeção.
 
 O sujeito voltou a gravação. Abriu um registro de avaliação associado à missão. Meu nome tava lá. Abaixo dele, o Jelles tinha anotado que eu priorizara a preservação do comando diante do risco de perda da equipe. O registro fora concluído antes mesmo de chegarmos à Lebargan.
 
@@ -384,7 +384,7 @@ Vek passou a mão pela boca.
 
 Fiquei olhando pro meu nome. Tinha passado tanto tempo tentando entender por que o Jelles me mandara àquele asteroide.
 
-— Eu não sabia que ele tava protegido, cara.
+— Eu achei que ele ia morrer, cara.
 
 Vek desligou a projeção.
 
