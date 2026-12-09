@@ -634,8 +634,6 @@ Lembrei da primeira regra dos Dales.
 
 — Pois ainda bem, careca. Ia dar um trabalho do caralho me livrar de todas essas testemunhas.
 
-O barbudo levantou o copo, rindo.
-
 — O Genrir ia pedir outro baralho, irmão.
 
 — Ia pedir pra você apostar a porra da orelha que sobrou — disse Kord.
