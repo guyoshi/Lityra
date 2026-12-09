@@ -326,7 +326,7 @@ Fiquei olhando pro metal. Tinha passado tantas voltas tentando descobrir o que o
 
 — Aqui, Jasmey.
 
-Mostrei a outra chave ao engenheiro. O registro do núcleo reconhecia a mesma identificação nas duas peças.
+Mostrei a outra chave ao engenheiro. O registro do núcleo reconhecia a mesma identificação nas duas peças. Hardman ampliou a identificação, e duas palavras apareceram junto às letras PR: Protocolo de Ruptura.
 
 Hardman examinou as permissões. A Samara olhava por cima do ombro dele.
 
