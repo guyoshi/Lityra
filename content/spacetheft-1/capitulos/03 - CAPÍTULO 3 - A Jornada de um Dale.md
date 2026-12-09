@@ -76,7 +76,7 @@ O garoto não respondeu. Continuou a me encarar, os braços caídos.
 
 — Primeiro, segura essa porra direito. Vem cá.
 
-Ajeitei a espada na mão dele e apontei pra brecha que tinha deixado aberta. O Sr. Peron costumava bater de leve nos meus dedos com o cabo da espada quando eu segurava a lâmina daquele jeito. Na primeira vez, fiquei tão puto que passei o resto do treino tentando acertar a mão dele. Só muito depois entendi por que ele fazia aquilo. Peron dizia que contra homem maior não se tenta parar o braço dele; espera-se o instante em que o braço precisa mudar de direção, e é ali que se entra. A capitã dizia outra coisa, e dizia sem levantar a voz: que toda vez que eu atacava com o direito deixava o lado esquerdo aberto. Na época dei risada. Ainda tinha o braço inteiro pra me defender dela. Afastei o polegar do Dock da guarda e pedi que tentasse outra vez.
+Ajeitei a espada na mão dele e apontei pra brecha que tinha deixado aberta. O Sr. Peron costumava bater de leve nos meus dedos com o cabo da espada quando eu segurava a lâmina daquele jeito. Na primeira vez, fiquei tão puto que passei o resto do treino tentando acertar a mão dele. Só muito depois entendi por que ele fazia aquilo. Peron dizia que contra homem maior não se tenta parar o braço dele. Espera-se o instante em que o braço precisa mudar de direção, e é ali que se entra. A capitã dizia outra coisa, e dizia sem levantar a voz: que toda vez que eu atacava com o direito deixava o lado esquerdo aberto. Na época dei risada. Ainda tinha o braço inteiro pra me defender dela. Afastei o polegar do Dock da guarda e pedi que tentasse outra vez.
 
 — Se eu atacar aqui, o que você vai fazer?
 
