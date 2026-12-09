@@ -28,9 +28,9 @@ Genrir se inclinou sobre meu assento.
 
 — Quero ver tu dar beijo naquele que quebrou meu dente, Badrock.
 
-A Andrômeda recebeu indicação de uma doca maior, onde seria possível descarregar a cápsula. Conduzi a Prosépina até o módulo ao lado. Assim que os mecanismos de acoplamento se fecharam, Genrir saiu do assento.
+A Andrômeda recebeu indicação de uma doca maior, onde seria possível descarregar a cápsula. Conduzi a Prosépina até o módulo ao lado. Assim que os mecanismos de acoplamento se fecharam, Genrir soltou o cinto e saiu do assento.
 
-— Bora pro cassino — disse Genrir, soltando o cinto.
+— Bora pro cassino — disse.
 
 Amanda segurou-o pelo ombro.
 
@@ -382,7 +382,7 @@ O’reilly assentiu.
 
 — Se a gente fizer a unidade funcionar, você desconta o serviço do reparo da cápsula. Se não conseguir, não precisa descontar nada.
 
-Suri girou uma das fichas entre os dedos. Suri bateu na cadeira.
+Suri girou uma das fichas entre os dedos e bateu na cadeira.
 
 — Senta aqui, bocudo. Quero outra partida antes de voltar a falar daquela cápsula.
 
