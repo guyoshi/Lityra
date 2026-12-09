@@ -184,11 +184,9 @@ O Lorde riu. Afastou um dos recipientes para abrir espaço na mesa e quis saber 
 
 — Pois apaga umas lâmpadas aí, cara.
 
-Hardman tirou os óculos. O’reilly começou a falar a respeito da nossa solicitação.
+O’reilly começou a falar a respeito da nossa solicitação.
 
 — Estamos interessados nos projetos do Império. Particularmente em um que não encontramos nos registros comerciais.
-
-O Lorde colocou as mãos sobre a mesa.
 
 O Lorde tocou a mesa, e uma relação de fabricantes surgiu diante do O’reilly.
 
@@ -226,7 +224,7 @@ O engenheiro tirou os óculos.
 
 — Não oferecemos esse tipo de garantia, senhor Hardman.
 
-O sujeito prateado voltou a tocar a mesa e fechou os registros dos fabricantes.
+Hardman recolocou os óculos. O sujeito prateado voltou a tocar a mesa e fechou os registros dos fabricantes.
 
 — O senhor gostaria de adquirir alguma experiência, capitão? Temos algumas excelentes lembranças de comando. Um oficial da nossa frota comercializou as suas após deixar o serviço. Eram bastante apreciadas.
 
@@ -332,9 +330,7 @@ Oberon atravessou o salão. A mulher mostrou-lhe um registro.
 
 — Eu precisei pagar pelo alojamento, senhor!
 
-Oberon examinou o registro.
-
-Oberon indicou a data da notificação no painel.
+Oberon examinou o registro e indicou a data da notificação no painel.
 
 — O senhor recebeu este aviso antes do vencimento.
 
@@ -500,9 +496,7 @@ A Stellar apareceu junto a uma das plataformas quando os passageiros do último 
 
 — Galáxia me falou de você.
 
-Seel virou-se pra ela.
-
-Seel mostrou-lhe a identificação do terminal.
+Seel virou-se pra ela e mostrou-lhe a identificação do terminal.
 
 — Galáxia informou que poderia me ajudar a recuperar alguns registros.
 
@@ -516,7 +510,7 @@ A mulher olhou pras câmeras junto à cobertura da plataforma. Dois sujeitos com
 
 — Vendem lembranças em Luméria. Querem descobrir quem fornece algumas das minhas.
 
-Acompanhamos a mulher até uma estação de aluguel. Havia uma fileira de motos voadoras. Stellar passou o comunicador no leitor de uma delas e montou na moto e olhou para o restante de nós.
+Acompanhamos a mulher até uma estação de aluguel. Havia uma fileira de motos voadoras. Stellar passou o comunicador no leitor de uma delas, montou na moto e olhou pro restante de nós.
 
 — Vou levar o Seel. Preciso de mais dois pilotos.
 
