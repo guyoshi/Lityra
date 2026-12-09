@@ -352,7 +352,7 @@ A nave começou a receber os sinais do farol de rota mais próximo. Guardei a pe
 
 As estrelas voltaram a ocupar o visor.
 
-Havia uma embarcação enorme na direção indicada pelo Cronógrafo. Outras assinaturas surgiram atrás de nós, uma após a outra.
+Havia uma embarcação enorme na direção indicada pelos dados que o Cronógrafo tinha enviado. Outras assinaturas surgiram atrás de nós, uma após a outra.
 
 — Hardman, olha só quem tá aqui.
 
