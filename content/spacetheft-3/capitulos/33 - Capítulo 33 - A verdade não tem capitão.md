@@ -80,7 +80,7 @@ O engenheiro mostrou-lhe a região da parede onde acreditava que ficava o mecani
 
 — Diz pra ela vir aqui.
 
-O homem apareceu junto à entrada. Tinha um grupo de Dales atrás dele. Galáxia disparou antes que conseguisse atravessar. O Major se protegeu do outro lado do suporte e fez sinal para que os demais ocupassem a passagem.
+O Dale apareceu junto à entrada. Tinha um grupo de Dales atrás dele. Galáxia disparou antes que conseguisse atravessar. O Major se protegeu do outro lado do suporte e fez sinal para que os demais ocupassem a passagem.
 
 Olhei pro Buni. O grandalhão tinha conseguido deslocar a caixa, e o Kord tentava abrir a parede. Hardman pediu que não puxassem a proteção até que soubessem se havia alguma coisa do outro lado.
 
@@ -280,7 +280,7 @@ O homem voltou a olhar pro menino.
 
 — O posto recebeu ele depois que tiraram da família.
 
-Nox abriu outra ficha no painel. Mostrou ao Briggs os dois documentos em que aparecia a mesma identificação do bracelete. O Dale ficou examinando os registros, e o homem ao lado dele chamou alguém na escada.
+Nox pediu que Briggs abrisse a ficha seguinte e mostrou-lhe os dois documentos em que aparecia a mesma identificação do bracelete. O Dale ficou examinando os registros, e o homem ao lado dele chamou alguém na escada.
 
 — Klest, vem ver isso aqui.
 
@@ -442,7 +442,7 @@ Vek entregou o painel ao Nox. Afastou-se da capitã, mas não ergueu a arma. Ama
 
 — De onde tiraram isso, Jasmey?
 
-— Silens. Tem um monte de arquivos que o Nox conseguiu tirar de lá.
+— Silens. Tem um monte de arquivos que o Hardman trouxe de lá e o Nox conseguiu recuperar.
 
 — Como sabe que não alteraram esses registros, Jasmey?
 
@@ -606,7 +606,7 @@ O engenheiro levantou o painel.
 
 — Precisamos examinar os modelos antes de tentar removê-los. Não sabemos quais possuem os mecanismos dos braceletes adultos.
 
-Briggs ajudou a menina que chorava a se levantar. A criança ficou olhando pra ele e esperou que lhe dissesse pra onde ir.
+Briggs deixou a arma no chão e ajudou a menina que chorava a se levantar. A criança ficou olhando pra ele e esperou que lhe dissesse pra onde ir.
 
 — Vai com aquela mulher — disse o instrutor, apontando pra Stellar.
 
@@ -688,7 +688,7 @@ O desgraçado se levantou atrás do Vek.
 
 O sujeito virou-se.
 
-O Major agarrou o braço dele antes que conseguisse erguer a espada. Torceu-o e atingiu o Vek no peito com tanta força que o rapaz caiu sobre o piso. A adaga escapou da outra mão dele.
+O Major agarrou o braço dele antes que conseguisse erguer a espada. Torceu-o até tomar-lhe a arma e atingiu o Vek no peito com tanta força que o rapaz caiu sobre o piso. A adaga escapou da outra mão dele.
 
 Corri pra lá. O homem voltou a erguer a arma que havia tirado do Vek. Tentei disparar, mas o sujeito já tava sobre ele.
 
@@ -770,7 +770,7 @@ Olhei pra ele.
 
 — Tão vindo pelo mesmo acesso. O Nox ficou lá pra ajudar.
 
-Hardman pediu que Buni aproximasse a cadeira. O engenheiro tinha os dois aparelhos junto ao painel. Abriu o Cronógrafo e mostrou uma leitura ao Kord.
+Hardman recolocou os óculos e pediu que Buni aproximasse a cadeira. O engenheiro tinha os dois aparelhos junto ao painel. Abriu o Cronógrafo e mostrou uma leitura ao Kord.
 
 — Consegue conferir esta identificação?
 
