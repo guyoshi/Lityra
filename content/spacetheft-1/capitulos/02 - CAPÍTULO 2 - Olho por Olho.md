@@ -38,7 +38,9 @@ Vek abriu a mão, como se ainda esperasse que eu entregasse a adaga.
 
 — Justo.
 
-— Arranja outra. Cadê meu chapéu?
+— Arranja outra.
+
+— Cadê meu chapéu?
 
 — Onde você sempre deixa.
 
