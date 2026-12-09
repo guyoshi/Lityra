@@ -16,7 +16,7 @@ Encontrei O’reilly no refeitório. Tinha uma tigela de comida à sua frente e 
 
 Miro apontou pra fila.
 
-— Recebemos a resposta do pessoal da Arca do Poente, irmão.
+— Recebemos a resposta do pessoal da Arca do Poente, irmão — disse O’reilly.
 
 — Já?
 
@@ -346,7 +346,7 @@ Tessel baixou o painel por um instante.
 
 — Capitã, já tenho a direção. Só preciso conferir o registro.
 
-Tessel viu que a mão da ruiva começava a tremer e encerrou a leitura.
+A mão da ruiva começou a tremer. Tessel encerrou a leitura.
 
 — Chega, capitã. Dá pra trabalhar com isso.
 
