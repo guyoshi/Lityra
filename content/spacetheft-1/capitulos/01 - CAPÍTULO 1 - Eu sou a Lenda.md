@@ -8,7 +8,7 @@ Lá de cima, o céu roxo até que era bonito. Os instrumentos indicavam rajadas 
 
 Ao pousar, liguei a respiração artificial. Sem ela, já estaria tossindo meu pulmão para fora naquele gás nojento. O monitor brilhava com as condições locais:
 
-— Gravidade próxima do nível 1, pressão atmosférica estável, nenhuma toxina detectada, desinfecção por contato e isolamento térmico ativados. Tudo em ordem para o desembarque.
+— Gravidade próxima do nível 1, pressão atmosférica estável, atmosfera imprópria para respiração, desinfecção por contato e isolamento térmico ativados. Tudo em ordem para o desembarque.
 
 Essa cautela me salvou mais de uma vez. Quando ainda estava na Ala 66, achava que todo planeta tinha ar e gente sorridente. Hoje? Espero só não explodir ao respirar. A maioria dos mundos é hostil. Já pisei em planeta que derrete bota e em planeta onde o vento chega a dois mil quilômetros por hora. Perdemos um companheiro num lugar onde chovia vidro das nuvens. Conseguem imaginar como deve ter sido doloroso? A pior parte nem foi a chuva. O traje do Orten aguentou a tempestade inteira, as agulhas de vidro quicando na viseira como granizo de cristal. O que o matou foi achar um caco bonito demais: tirou a luva para guardá-lo de souvenir, e a chuva, que até então só fazia barulho, passou a fazer buraco. Acharam o Orten sentado numa pedra, sorrindo, a mão aberta no colo com o souvenir ainda dentro. Desde então, na Lebargan, ninguém tira a luva por planeta nenhum, por mais bonito que seja.
 
@@ -136,11 +136,11 @@ O Domongo fez uma curva e abriu a boca na minha direção. Se eu continuasse seg
 
 Bati com tanta força que achei que tinha quebrado todas as costelas, as minhas e as do Domongo. A carcaça amorteceu a queda, mas fui arremessado contra o chão. Aí doeu de verdade.
 
-Tirei o cabelo da cara e me levantei meio torto. A boca do Domongo tava praticamente arrancada, pendurada por um pedaço de carne. O olho continuava lá. Obrigado, Trimonius.
+Sacudi a cabeça pra afastar o cabelo dos olhos e me levantei meio torto. A boca do Domongo tava praticamente arrancada, pendurada por um pedaço de carne. O olho continuava lá. Obrigado, Trimonius.
 
 — Eu sei, eu sei. Não adianta me olhar assim, eu preciso do seu olho, cara.
 
-Sem a adaga, tive que tirar o olho na mão. Segurei com as duas, puxei e senti as conexões nervosas arrebentarem. Aquela gosma preta espirrou na minha cara. Limpei os olhos e admirei o troféu. O olho era tão grande que nem cabia numa mão só. Valeu cada costela.
+Sem a adaga, tive que tirar o olho na mão. Segurei com as duas, puxei e senti as conexões nervosas arrebentarem. Aquela gosma preta espirrou na viseira. Limpei o vidro e admirei o troféu. O olho era tão grande que nem cabia numa mão só. Valeu cada costela.
 
 — Missão cumprida! Quase morri duas vezes e acho que tenho dois novos inimigos lá embaixo. Nada mal pra um início de hepton.
 
@@ -178,7 +178,7 @@ Foi então que a Terceira Regra passou pela minha mente, uma que ninguém falava
 
 — Grande filosofia, né? — falei para a criatura imóvel. — Três regras. Uma me manda matar você. Outra me manda obedecer alguém que mandou te matar. E a última diz que eu tenho que pensar por conta própria. Vai entender.
 
-Guardei o detonador e apaguei a lanterna. Fui embora.
+Afastei o dedo do controle de disparo e apaguei a lanterna. Fui embora.
 
 Que se dane. Que queiram me punir. Eu tinha o Olho, e ninguém ia sentir falta de uns polvoides assustados no meio de um planeta roxo perdido.
 
