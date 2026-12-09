@@ -36,7 +36,7 @@ Assenti. O barbudo aproximou-se, mas não chegou a dizer nada. O engenheiro apon
 
 — Recuperamos dois setores. O pessoal das torres está tentando assumir outra unidade. Se conseguirem, o capitão vai perder parte do controle.
 
-— Limitar?
+— Quanto controle?
 
 — Ainda pode comandar os canhões e a propulsão pelos controles locais. O Astrolábio mostrou a distribuição de energia, não como assumir todos os equipamentos.
 
@@ -80,7 +80,7 @@ Seel acompanhou o trabalho do engenheiro. Quando Hardman terminou, consegui mant
 
 Agradeci e seguimos pelas passagens que os trabalhadores haviam recuperado, enquanto Hardman voltava aos controles. O caminho até a proa tava cheio de gente. Tivemos de abrir espaço pra uma mulher que descia com uma manta suja de sangue nos braços.
 
-O’reilly acompanhou a gente até o posto que os trabalhadores haviam ocupado perto de um dos elevadores. Genrir apareceu carregando a pistola e uma espada que parecia ter encontrado em algum lugar particularmente sujo. Tava com um pedaço de tecido amarrado em torno da cabeça.
+O’reilly acompanhou a gente até o posto que os trabalhadores haviam ocupado perto de um dos elevadores. Genrir tinha deixado o material médico com os trabalhadores do posto. Apareceu carregando a pistola e uma espada que parecia ter encontrado em algum lugar particularmente sujo. Tava com um pedaço de tecido amarrado em torno da cabeça.
 
 — O Kord quebrou o nariz do Nosterato, porra!
 
@@ -256,7 +256,7 @@ Tzough veio pra cima de mim. O velho tentou me obrigar a recuar em direção à 
 
 A gravidade havia se estabilizado. O capitão já não podia contar com a redução do peso pra saltar de um lado pro outro do convés. Continuava, entretanto, muito mais forte que eu. Se tentasse receber outro golpe com a espada, provavelmente ia acabar perdendo a arma de novo.
 
-Recuamos até a base da escada. Tzough apoiou a perna de metal no primeiro degrau. Duas batidas da ponta no degrau, o mesmo som que ele fazia em volta de mim na Fera, antes de me mandar pras máquinas. O velho batia duas vezes antes de golpear com toda a força. Eu tinha passado a luta inteira deixando que escolhesse onde apoiar os pés.
+Recuei até os últimos degraus da escada. Tzough apoiou a perna de metal no degrau acima do meu. Duas batidas da ponta no degrau, o mesmo som que ele fazia em volta de mim na Fera, antes de me mandar pras máquinas. O velho batia duas vezes antes de golpear com toda a força. Eu tinha passado a luta inteira deixando que escolhesse onde apoiar os pés.
 
 Dessa vez, não recuei pelo caminho que ele queria.
 
@@ -300,7 +300,7 @@ Tzough soltou uma risada. Olhou pro meu chapéu.
 
 O velho avançou.
 
-Achei que fosse fazer o mesmo movimento de antes. O filho da puta atacou pelo outro lado. A lâmina rasgou a proteção da prótese e a pele por baixo. Senti uma dor que me fez soltar um grito. Consegui afastar o corpo antes que o corte atingisse o ombro.
+Achei que fosse fazer o mesmo movimento de antes. O filho da puta atacou pelo outro lado. A lâmina rasgou a proteção da prótese junto à junção com o ombro e abriu a pele ali. Senti uma dor que me fez soltar um grito. Consegui afastar o corpo antes que a lâmina entrasse mais fundo.
 
 Tzough precisou mudar a posição do pé de metal pra recuperar o equilíbrio. O velho tentou erguer novamente o cutelo. Vi os dedos machucados se abrirem um pouco no cabo. Dessa vez, consegui aproveitar o instante em que o velho precisou mudar a direção do braço.
 
@@ -308,7 +308,7 @@ Acertei-o no peito. A espada entrou até encontrar costela e travou ali. O tranc
 
 O velho deixou o cutelo cair. Agarrou meu casaco e tentou me puxar pra perto. Tive de apoiar a mão de metal contra a estrutura atrás dele pra não cairmos juntos.
 
-Soltei-me.
+Soltei o cabo da espada e me livrei da mão dele.
 
 Tzough recuou um passo, depois outro. Levou a mão ao ferimento no peito, e o sangue passou por entre os dedos, escuro, em pulsos. Ajoelhou-se junto à base do mastro. O chapéu de três pontas caiu atrás dele.
 
