@@ -48,7 +48,7 @@ Pus as pernas pra fora da pedra onde tava deitado. Tinha agulhas espetadas no pe
 
 — Valeu. — Vesti o casaco de couro preto. Era estranhamente familiar. — Onde arranjaram isso?
 
-Os três se olharam e fizeram aquele barulho que eu não entendia mais. Passei a mão pelo bolso interno do casaco e encontrei o saquinho do Sr. Peron. Tirei o orbe e girei o vidro na mão boa. Nem o rio tinha conseguido quebrar aquela coisa. Guardei de novo.
+Os três se olharam e fizeram aquele barulho que eu não entendia mais. Passei a mão pelo bolso interno do casaco e encontrei o saquinho do Sr. Peron. Tirei o orbe e girei o vidro na mão boa. Nem o rio tinha conseguido quebrar aquela coisa. Guardei de novo. No fundo do bolso encontrei o colar que tinha tirado da mão do Als-keb. O ouro ainda tava escurecido. Passei a corrente pela cabeça e ajeitei o colar por baixo do casaco.
 
 — É, tinha esquecido. Dá licença.
 
