@@ -112,7 +112,7 @@ Zekko chamou o Buni pra ajudar a retirar a proteção da passagem. Fui junto. En
 
 Buni sustentou a ponta enquanto o careca foi atrás do aparelho. Quando voltou, Zekko mandou que nos afastássemos das tubulações. Usou um pulso curto pra aliviar o peso da proteção. Buni arrastou-a até a parede, e eu segurei a borda pra não deixar que batesse no posto de controle.
 
-— Guarda isso aí, Zekko. Vamos precisar de abrir mais passagem — falei.
+— Guarda isso aí, Zekko. Vamos precisar abrir mais passagens — falei.
 
 — Se a carga durar, abre.
 
@@ -172,7 +172,7 @@ Olhei pro lado. A ruiva tinha acabado de empurrar um trabalhador ferido pra trá
 
 — Já devia ter virado comida, vadia.
 
-Vivian acertou a ferramenta no pulso do desgraçado e conseguiu se livrar da mão que a segurava. Fez sinal pro trabalhador continuar rastejando. Antes que pudesse alcançar a proteção, Nosterato bateu na ferramenta e a espada curva abriu o lado do corpo dela, abaixo das costelas. A ruiva caiu junto à parede.
+Vivian acertou a ferramenta no pulso do desgraçado e conseguiu se livrar da mão que a segurava. Fez sinal pro trabalhador continuar rastejando. Antes que pudesse alcançar a proteção, Nosterato sacou a espada curva, afastou a ferramenta com um golpe e abriu o lado do corpo dela, abaixo das costelas. A ruiva caiu junto à parede.
 
 Kord passou por mim berrando. Atirei contra o pirata que tentou interceptá-lo. O careca chegou perto do Nosterato, acertou-o no rosto e recebeu uma pancada no estômago. Tentei ir atrás dele, mas outro homem apareceu entre nós.
 
@@ -252,7 +252,7 @@ Olhei novamente pro mapa. Lembrei daquela vez em que Tzough tinha mandado jogar 
 
 — Não sei, irmão. Tem um monte que só quer sair daqui.
 
-— E tem como falar com elas?
+— E tem como falar com esse pessoal?
 
 Hardman apontou pro painel.
 
@@ -326,7 +326,7 @@ Uma mulher quis saber se podia levar os filhos de outra trabalhadora até o hall
 
 Uma explosão transmitida pela estrutura fez as lâmpadas se apagarem. Hardman avisou que havíamos perdido a ligação com uma das unidades auxiliares. O’reilly foi verificar os trabalhadores que ocupavam o corredor.
 
-Aproveitei a saída e voltei à sala onde tínhamos deixado o androide. Precisava abrir a passagem próxima dali para o pessoal da manutenção das torres. O sujeito continuava preso sob a plataforma. Tinha conseguido arrancar parte da proteção de uma das pernas, mas o metal que a prendia não havia se movido.
+Voltei à sala onde tínhamos deixado o androide. Precisava abrir a passagem próxima dali para o pessoal da manutenção das torres. O sujeito continuava preso sob a plataforma. Tinha conseguido arrancar parte da proteção de uma das pernas, mas o metal que a prendia não havia se movido.
 
 — Ainda tá aí, desgraçado?
 
