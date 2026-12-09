@@ -156,7 +156,7 @@ O grandalhão largou a bolsa no chão.
 
 — Vai devagar, grandalhão. Tá com medo da gente.
 
-O sujeito guardou o recipiente e foi até a porta lateral. Genrir pediu que esperasse por ele, pois a passagem era estreita.
+O sujeito guardou o recipiente de comida na bolsa, pegou-a do chão e foi até a porta lateral. Genrir pediu que esperasse por ele, pois a passagem era estreita.
 
 Hardman recuperou o Astrolábio e começou a examinar o equipamento do centro da sala. O’reilly veio nos ajudar. Encontramos uma abertura na lateral da bancada, onde havia alguns conectores. Hardman utilizou o painel portátil pra verificar se havia energia disponível.
 
@@ -240,9 +240,7 @@ Levantei o braço.
 
 — Isso aqui o Hardman vive consertando. Não precisa abrir, hein?
 
-Silver tocou a proteção que cobria meus dedos. Tentei dobrá-los um por um, e ela acompanhou o movimento com bastante atenção.
-
-Silver acompanhou o movimento até a região onde a prótese se unia ao meu corpo.
+Silver tocou a proteção que cobria meus dedos. Tentei dobrá-los um por um, e ela acompanhou o movimento com bastante atenção. Depois examinou a região onde a prótese se unia ao meu corpo.
 
 — Você perdeu parte do corpo. Os componentes que colocaram aqui não reproduzem inteiramente os sinais anteriores.
 
@@ -356,7 +354,7 @@ O’reilly sentou-se perto do grandalhão.
 
 — A unidade parou de registrar as voltas. Eu sei quando preciso recarregar os aparelhos. Às vezes a água entra e eu tenho que tirar os recipientes da sala.
 
-Olhei pras paredes. A menina tinha feito um negócio que parecia uma bolsa com as tiras de material que havíamos encontrado sobre o apoio. Havia pequenas peças dentro dela. Perguntei se tinha alguma nave por ali.
+Olhei pras paredes. A menina tinha feito um negócio que parecia uma bolsa com tiras de material semelhantes às do brinquedo. Havia pequenas peças dentro dela. Perguntei se tinha alguma nave por ali.
 
 — Tem uma — disse ela. — Mas não funciona. Não consigo fazer ela sair daqui.
 
@@ -548,9 +546,7 @@ Quando conseguimos alcançar a região do pouso, Seel chamou o piloto pelo comun
 
 — É ali, Silver — disse Buni.
 
-A menina ergueu a cabeça. A luz da nave permitia distinguir uma pequena parte do casco.
-
-Silver acompanhou as luzes da escotilha com os olhos.
+A menina ergueu a cabeça e acompanhou as luzes da escotilha com os olhos. A luz da nave permitia distinguir uma pequena parte do casco.
 
 — Você construiu ela, Jasmey?
 
