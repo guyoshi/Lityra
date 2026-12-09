@@ -280,7 +280,7 @@ Ela sorriu. Outros se aproximaram, alguns dos quais eu não via desde antes da b
 
 O rapaz fechou a projeção. Io perguntou se Genrir continuava vivo. Disse que tava na Fera. Quis saber do Kord, e o careca se apresentou antes que eu pudesse responder.
 
-— Disseram que fizeram um baita estrago naquele olho dele — comentou Io.
+— Disseram que fizeram um baita estrago no olho do Genrir — comentou Io.
 
 — Eu sei. Fui eu que fiz — respondi.
 
@@ -648,7 +648,7 @@ O sujeito me empurrou de volta pro assento.
 
 — Fique sentado.
 
-O sujeito assumiu os controles. Seel abriu a imagem externa. A plataforma começou a se recolher, embora a Costurada ainda estivesse apoiada nela. Hardman acionou os propulsores e levantou a nave antes que a estrutura saísse debaixo de nós.
+Assumiu os controles. Seel abriu a imagem externa. A plataforma começou a se recolher, embora a Costurada ainda estivesse apoiada nela. Hardman acionou os propulsores e levantou a nave antes que a estrutura saísse debaixo de nós.
 
 Um disparo atingiu a proteção lateral. O apoio esquerdo bateu contra a borda da plataforma. Kord segurou Skip quando o rapaz foi jogado contra o assento. O engenheiro conseguiu virar a Costurada na direção da abertura. Seel indicou a passagem entre duas embarcações que estavam sendo movimentadas na doca.
 
