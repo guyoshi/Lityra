@@ -1,4 +1,4 @@
-O Hardman precisava que eu segurasse uma das extremidades do suporte enquanto Zekko apertava os encaixes. O sujeito tinha conseguido prender a cadeira do engenheiro junto à parede, mas o banco onde ele tava sentado ocupava boa parte da passagem pra cabine.
+O Hardman precisava que eu segurasse uma das extremidades do suporte enquanto Zekko apertava os encaixes. O sujeito tinha conseguido prender a cadeira do engenheiro junto à parede com uma trava que permitia soltá-la quando precisasse circular, mas o banco onde ele tava sentado ocupava boa parte da passagem pra cabine.
 
 — Mais pra cima, Jasmey.
 
@@ -96,7 +96,7 @@ Ele ficou quieto durante um tempo.
 
 — Foi assim que encontrei Kaséia.
 
-Sentei perto dele. Não sabia o que dizer. Tinha ouvido a história daquele lugar na Prosépina e lembrava da dificuldade que tive pra entender por que alguém faria aquilo a um planeta inteiro. Na época, a Nastácia ainda era minha capitã.
+Sentei perto dele. Não sabia o que dizer. Tinha ouvido a história daquele lugar na Princesa do Inverno e lembrava de como fiquei quieto quando o engenheiro falou da névoa. Já tinha ouvido falar daquele gás na Lebargan.
 
 Hardman pediu a Rigel que guardasse as identificações dos postos que haviam encaminhado mensagens de Luméria. Se encontrássemos alguém tentando sair de lá, pelo menos conseguiríamos informar onde o pessoal de Noxara tava recebendo os transportes.
 
@@ -216,7 +216,7 @@ Passamos boa parte da volta procurando aquelas embarcações. O piloto precisou 
 
 — Podia ter ficado com o pessoal da June, cara.
 
-O sujeito colocou os óculos.
+O sujeito ajeitou os óculos.
 
 — E quem examinaria a Lebargan?
 
@@ -302,7 +302,7 @@ Hardman abriu o estojo do Astrolábio.
 
 — Deixa que eu falo com eles, meu caro.
 
-O Kord abriu a frequência que o Seel havia guardado.
+O Kord abriu a frequência que o Seel havia guardado e me passou o comunicador.
 
 — Aqui é Jasmey Badrock. Quero falar com a capitã Nastácia.
 
@@ -318,7 +318,7 @@ Recebemos uma solicitação de identificação. O piloto encaminhou os dados da 
 
 O sujeito encerrou a comunicação.
 
-Kord tentou abrir o canal de novo. O aparelho indicou que a frequência estava ocupada.
+Devolvi o aparelho ao Kord, que tentou abrir o canal de novo. O aparelho indicou que a frequência estava ocupada.
 
 — Filhos da puta.
 
@@ -472,9 +472,9 @@ O sujeito fez o que pedi.
 
 A comunicação chegou incompleta. O careca tentou repetir a mensagem e recebeu a confirmação de que o pedido havia sido encaminhado.
 
-O careca ficou esperando a confirmação de recebimento. Pedi ao piloto que não fizesse mais nada enquanto eu conversava com o pessoal.
+O careca ficou esperando a confirmação de recebimento pelo pessoal de Noxara. Pedi ao piloto que não fizesse mais nada enquanto eu conversava com o pessoal.
 
-Fui até o compartimento de carga. Tinha uma arma curta que um dos moradores havia emprestado pra mim antes de sairmos de Noxara. O paralisador quântico continuara com o pessoal que protegia os alojamentos. Hardman nem quis ouvir falar em tirar o gravitador das equipes de resgate enquanto ainda houvesse gente procurando sobreviventes da Fera. Peguei-a no recipiente em que havíamos guardado os equipamentos e coloquei-a junto à cintura.
+Fui até o compartimento de carga. Tinha uma arma curta que um dos moradores havia emprestado pra mim antes de sairmos de Noxara. O paralisador quântico continuara com o pessoal que protegia os alojamentos. Hardman nem quis ouvir falar em tirar o gravitador das equipes de resgate enquanto ainda houvesse gente procurando sobreviventes da Fera. Peguei a arma curta no recipiente em que havíamos guardado os equipamentos e coloquei-a junto à cintura.
 
 Galáxia percebeu o que tava fazendo.
 
@@ -530,7 +530,7 @@ Fui até o Hardman. O sujeito tinha voltado a examinar os registros da doca.
 
 — Pretendo estar preparado, Jasmey.
 
-Apoiei a mão no banco dele. Olhei pro compartimento. Galáxia tava ajudando Stellar, Zekko distribuía o material e o Buni tinha se levantado pra carregar uma das caixas da Vivian. Tinha viajado com quase todos aqueles desgraçados na Prosépina. Naquela época, se alguém me perguntasse por que permanecia naquela nave, provavelmente falaria do gerbe.
+Apoiei a mão no banco dele. Olhei pro compartimento. Galáxia tava ajudando Stellar, Zekko distribuía o material e o Buni tinha se levantado pra carregar uma das caixas da Vivian. Tinha viajado com o Hardman, a Vivian, o Buni e o careca na Prosépina. Naquela época, se alguém me perguntasse por que permanecia naquela nave, provavelmente falaria do gerbe.
 
 O Hardman levantou a cabeça.
 
