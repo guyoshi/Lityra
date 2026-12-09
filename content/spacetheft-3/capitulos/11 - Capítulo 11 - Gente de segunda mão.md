@@ -198,7 +198,7 @@ Um homem do posto olhou na nossa direção.
 
 — A carga de oficina vai praquele lado!
 
-Stellar ergueu a mão. Seel pegou uma das caixas vazias que o trabalhador havia trazido e seguiu com ela. Fizemos a volta pela lateral da construção. Quando o homem perdeu interesse, a mulher indicou uma passagem entre duas estruturas de armazenamento.
+Stellar ergueu a mão. Seel pegou uma das caixas vazias que o trabalhador havia trazido e seguiu com ela. Fizemos a volta pela lateral da construção. Quando o homem perdeu interesse, Seel deixou a caixa junto aos outros recipientes, e Stellar indicou uma passagem entre duas estruturas de armazenamento.
 
 Saímos do terminal por uma porta de serviço.
 
@@ -226,7 +226,7 @@ Seel olhou pro Buni.
 
 — Eu também posso — disse Genrir.
 
-O caolho tomou a decisão antes que alguém pudesse lhe pedir. Subiu pela lateral do veículo e sentou-se junto a uma caixa. Fui atrás dele.
+Seel subiu primeiro. O caolho tomou a decisão antes que alguém pudesse lhe pedir, subiu pela lateral do veículo e sentou-se junto a uma caixa. Fui atrás dele.
 
 A viagem foi uma merda.
 
@@ -286,7 +286,7 @@ O’reilly me deu uma cotovelada.
 
 Stellar conversou com o homem em voz baixa. Ele pediu que aguardássemos. Buni ajeitou a cobertura do Ziggy, que tinha começado a reclamar. Lumo olhava pra luz acima da entrada, quieto, com a mão fechada sobre o tecido da roupa de Madame.
 
-A mulher que segurava o comunicador desapareceu pela passagem lateral. Voltou acompanhada de um sujeito alto, com os cabelos presos atrás da cabeça. Tinha uma proteção de couro sobre um dos ombros e uma cicatriz que atravessava a parte inferior do queixo.
+A mulher que segurava o comunicador desapareceu pela passagem lateral. Voltou acompanhada de um sujeito alto, com os cabelos presos atrás da cabeça e uma arma na mão. Tinha uma proteção de couro sobre um dos ombros e uma cicatriz que atravessava a parte inferior do queixo.
 
 — Stellar.
 
@@ -336,7 +336,7 @@ A mulher levantou o recipiente pra mostrar uma abertura na parte inferior. Buni 
 
 A mulher que nos acompanhava levou-nos até uma construção baixa. Havia dois alojamentos disponíveis, com colchões e algumas coberturas. Madame examinou o lugar, abriu a pequena janela que dava pra passagem e pediu que Buni colocasse as bolsas junto à parede.
 
-Ziggy tentou sair do colo dele assim que viu uma caixa colorida perto do chão. O grandalhão sentou-se ao lado da caixa. Lumo continuou segurando a mão de Madame até que ela colocou os dois sobre um dos colchões.
+Ziggy tentou sair do colo dele assim que viu uma caixa colorida perto do chão. O grandalhão sentou-se ao lado da caixa. Lumo continuou segurando a mão de Madame até que ela o colocou sobre um dos colchões. Buni acomodou Ziggy ao lado do irmão.
 
 — Agora vocês vão dormir um pouquinho — disse ela.
 
@@ -386,7 +386,7 @@ O homem fechou o painel.
 
 Stellar guardou o recipiente no bolso.
 
-— Não enche o saco dele, Badrock. Ainda precisa me pagar a outra parte.
+— Não enche o saco dele. Ainda precisa me pagar a outra parte.
 
 Uma mulher que aguardava junto à bancada aproximou-se. Entregou ao sujeito um pequeno aparelho e pediu que verificasse uma lembrança. O homem abriu o registro. Ela apontou pra imagem de duas pessoas sentadas perto de uma janela.
 
