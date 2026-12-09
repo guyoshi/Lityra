@@ -70,7 +70,7 @@ O O’reilly conseguiu a passagem. O Eldon, aquele velho que não queria sair da
 
 Na Lebargan, aqueles quatro teriam precisado de autorização até pra procurar trabalho em outro setor. A história que a gente aprendia na Ala 66 dizia que a capitã Belin tinha transformado o que restara da nave numa fortaleza. Era a mãe da Nastácia. O Sr. Peron me contava que, na época dela, até os sujeitos que nunca tinham empunhado uma espada tiveram que aprender a lutar. Quem não servisse pra porra nenhuma acabava do lado de fora da nave.
 
-Ainda peguei o fim do comando da Belin, mas era moleque e nunca cheguei a conversar com a mulher. Lembrava muito mais das histórias que o Sr. Peron contava do que da própria capitã. A Nastácia tinha matado a mãe e assumido a Lebargan. Pelo menos era assim que os instrutores contavam a história. Quando eu comecei a aprender a pilotar, já era o nome dela que a gente gritava.
+A Belin morreu antes de eu nascer. Tudo que sabia daquela mulher vinha das aulas e das histórias que o Sr. Peron me contava. A Nastácia tinha matado a mãe e assumido a Lebargan. Pelo menos era assim que os instrutores contavam a história. Quando eu comecei a aprender a pilotar, já era o nome dela que a gente gritava.
 
 O barbudo assentiu.
 
