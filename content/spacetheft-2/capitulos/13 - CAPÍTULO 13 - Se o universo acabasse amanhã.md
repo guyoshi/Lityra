@@ -14,7 +14,7 @@ O grandalhão examinou a planta mais um pouco antes de devolvê-la à água.
 
 Luna tinha escolhido um lugar longe do porto, onde havia umas construções baixas erguidas entre as pedras. Os proprietários alugavam mesas e assentos, forneciam bebidas e deixavam que os visitantes utilizassem a praia. Uma estrada de carga passava atrás das construções. Foi por ela que o pessoal da Andrômeda mandou transportar os recipientes de combustível até as naves.
 
-Não tínhamos dinheiro pra passar muito tempo ali, mas as duas embarcações precisavam ser abastecidas, e a cápsula ainda tinha de receber algumas das peças que Tessel havia conseguido em Nacar. Aproveitei a oportunidade pra tirar a camisa.
+Não tínhamos dinheiro pra passar muito tempo ali, mas as duas embarcações precisavam ser abastecidas, e a cápsula ainda tinha de receber algumas das peças que Tessel havia conseguido em Nacar. Aproveitei a oportunidade pra tirar a camisa. O colar que trazia no pescoço ficou exposto ao sol. O ouro ainda tava escuro nos mesmos lugares.
 
 — Porra, Hardman, se tá olhando pra mim desse jeito é porque descobriu alguma coisa.
 
