@@ -44,7 +44,7 @@ Ergui a espada. A empunhadura era um pouquinho menor que a que costumava utiliza
 
 — Dessa vez não vai ter o Major pra mandar atrás de mim, capitã.
 
-A mulher desembainhou a sua. Não era espada de Dale. Era um facão de lâmina larga e fio único, de ponta cortada em diagonal, quase um palmo mais longo que o meu, com o aço prateado marcado por décadas de uso. A empunhadura vinha enrolada em tiras de pano branco, escurecidas onde a mão dela se apoiava.
+A mulher desembainhou a sua. Não era espada de Dale. Era um facão de lâmina larga e fio único, de ponta cortada em diagonal, quase um palmo mais longo que o meu, com o aço prateado marcado por muitas órbitas de uso. A empunhadura vinha enrolada em tiras de pano branco, escurecidas onde a mão dela se apoiava.
 
 Tinha passado muito tempo imaginando como seria lutar contra a Nastácia. O Vek costumava dizer que a gente teria sorte se conseguisse tocar a capitã com a ponta da espada durante um exercício. O Eric discordava. Dizia que conseguiria derrubá-la se tivesse outra pessoa pra acompanhá-lo.
 
@@ -156,9 +156,7 @@ A capitã chamou outro homem. Ele olhou pra passagem por onde vinham mais Dales 
 
 — Não vai levar a menina, capitã.
 
-Nastácia virou a espada na minha direção.
-
-Nastácia veio pra cima de mim outra vez.
+Nastácia virou a espada na minha direção e veio pra cima de mim outra vez.
 
 Fiquei entre ela e a escada.
 
@@ -186,7 +184,7 @@ Ouvi a voz do Hardman.
 
 — JASMEY!
 
-Não virei a cabeça. Reconheci o ruído da cadeira no piso, os passos da Amanda empurrando-a e o arrastar do Seel, apoiado num Dale.
+Não virei a cabeça. Reconheci o ruído da cadeira no piso e ouvi passos atrás de mim.
 
 Nastácia acertou minha espada e me fez recuar.
 
@@ -206,7 +204,7 @@ Ela viu. Segurou meu antebraço de metal, puxou-o e levou a espada pra região e
 
 Bati o braço de metal contra a lâmina dela e girei pra dentro, fechando o lado esquerdo. Nastácia ainda empurrava pra onde eu devia estar. A espada do Dale era um palmo mais curta que a minha antiga, e a capitã media a distância pela espada que conhecia. Entrei perto demais pra ela, antes que conseguisse colocar a arma diante do corpo.
 
-A ponta da minha lâmina atingiu a capitã abaixo do peito. A mulher segurou meu braço e olhou por cima do meu ombro. Amanda tinha acabado de passar pelo acesso da torre. Puxei a espada quando senti o peso da Nastácia ceder. Ela caiu de joelhos.
+A ponta da minha lâmina atingiu a capitã abaixo do peito. A mulher segurou meu braço e olhou por cima do meu ombro. Amanda tinha acabado de passar pelo acesso da torre, empurrando a cadeira do Hardman. Um Dale ajudava Seel a caminhar. Puxei a espada quando senti o peso da Nastácia ceder. Ela caiu de joelhos.
 
 — Capitã! — gritou um dos Dales.
 
@@ -226,7 +224,7 @@ A mulher assentiu.
 
 — Queria que tivesse um lugar onde viver.
 
-— Eu tinha o Eric, porra!
+— Eu tinha o Eric, porra! E você matou ele!
 
 Nastácia abriu a boca, mas precisou apoiar a mão no chão pra não cair. Hardman chamou a Vivian, e Amanda abriu espaço pra ruiva examinar o ferimento. A proteção que ela retirou da bolsa começou a ficar vermelha antes que terminasse de colocá-la.
 
@@ -400,7 +398,7 @@ Mostrei as duas peças ao engenheiro.
 
 — Lembra da primeira vez que mostrei a chave pra você, Hardman?
 
-Ele examinou as chaves. Passou o dedo pelas letras que já havia lido a bordo da Prosépina e levantou os olhos.
+Ele examinou as chaves. Passou o dedo pelas letras que já havia lido durante nossa fuga da Sombra e levantou os olhos.
 
 — Lembro, Jasmey.
 
@@ -458,7 +456,7 @@ O Dock olhou pros companheiros.
 
 Um dos homens junto à escada repetiu meu nome.
 
-O Kord olhou pro tricórnio no chão e abriu um sorriso. O careca se abaixou junto ao banco do Hardman, apoiando a perna machucada. O engenheiro tirou os óculos. Vivian segurou o ombro dele.
+O Kord olhou pro tricórnio no chão e abriu um sorriso. O careca se abaixou junto à cadeira do Hardman, tomando cuidado com a perna machucada. O engenheiro tirou os óculos pra enxugar os olhos e tornou a colocá-los. Vivian segurou o ombro dele.
 
 Um dos Dales junto à escada perguntou à Samara quem ia ocupar o conselho. Outro queria saber se o Badrock tinha mesmo autorização pra comandar a nave. A mulher pediu que deixassem a passagem livre pros feridos.
 
