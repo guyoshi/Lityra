@@ -1,4 +1,4 @@
-Dormi mal pra caralho. Toda vez que fechava os olhos, lembrava da cara do Vek na doca. Se fosse ele no meu lugar, teria salvado o capitão. Tentei me lembrar de alguma missão em que a gente tivesse discutido o código, mas geralmente os dois concordavam. Qualquer Dale teria feito o que eu fiz, não teria? Quando as luzes do dormitório acenderam, eu ainda tava tentando me convencer disso.
+Dormi mal pra caralho. Toda vez que fechava os olhos, lembrava da cara do Vek na doca. Se fosse ele no meu lugar, teria salvado o capitão. Tentei me lembrar de alguma missão em que a gente tivesse discutido o código, mas geralmente concordávamos. Qualquer Dale teria feito o que eu fiz, não teria? Quando as luzes do dormitório acenderam, eu ainda tava tentando me convencer disso.
 
 E ainda tinha o Sr. Peron. Em duas voltas, perdi meu mestre e a namorada do meu melhor amigo. Olhei pra fora. A Lebargan já tava a caminho de outro lugar. Nem sabia se íamos pra uma nova missão ou se só estávamos mudando de posição.
 
@@ -78,7 +78,7 @@ Ele ficou me olhando. Dei uns tapinhas no ombro do garoto. Eu detestava criança
 
 Passei boa parte do resto da volta assistindo às lutas de sezários. São bichinhos coloridos e desgraçadamente agressivos. Apostei minha sobremesa no pintado porque o vermelho tava apanhando de todos os lados. Aí o vermelho conseguiu virar a luta. O dono do desgraçado pegou minha sobremesa e comeu bem devagar, olhando na minha cara. Pior que eu já tava sem apetite e fiquei com vontade de comer só porque era ele quem tava comendo.
 
-Na janta, no refeitório da ala leste, tinha salsicha de novo. Dessa vez, umas salsichas tão secas que tive que pedir água. Ainda tava mastigando quando percebi que tinha gente olhando pra mim. Em outra volta, eu até teria chamado o pessoal pra contar como tinha sido a missão. Dessa vez, mal consegui terminar de comer.
+Na janta, no refeitório da origem leste, tinha salsicha de novo. Dessa vez, umas salsichas tão secas que tive que pedir água. Ainda tava mastigando quando percebi que tinha gente olhando pra mim. Em outra volta, eu até teria chamado o pessoal pra contar como tinha sido a missão. Dessa vez, mal consegui terminar de comer.
 
 — Aí, Badrock! Você foi foda, cara!
 
@@ -356,7 +356,7 @@ Klest adorava subnaves e nunca tinham deixado o sujeito pilotar uma. Ele e o irm
 
 — O capitão tá apostando alto nessa Aurora — comentou Samara.
 
-O corredor da Prosépina era todo de mármore, com uma trilha de LEDs até a cabine de comando. O Klest entrou cheirando o ar e murmurou que a nave ainda tinha cheiro de nova. Se deixassem, o Klest beijava o painel. Eric já tava examinando os comandos e perguntando se tinham alterado o sistema de impulso desde a última missão. Quando Jelles assumiu os controles pelo bracelete, os dois saíram da frente do painel. Sentei perto do Vek. Se não fosse eu a pilotar, pelo menos ia aproveitar a viagem pra descansar.
+O corredor da Prosépina era todo de mármore, com uma trilha de LEDs até a cabine de comando. O Klest entrou cheirando o ar e murmurou que a nave ainda tinha cheiro de nova. Se deixassem, o Klest beijava o painel. Eric já tava examinando os comandos e perguntando se tinham alterado o sistema de impulso desde a última missão. Quando Jelles assumiu os controles pelo bracelete, os dois saíram da frente do painel. Escolhi um assento perto do Vek. Se não fosse eu a pilotar, pelo menos ia aproveitar a viagem pra descansar.
 
 Vi o capitão guardar alguma coisa no bolso. Reconheci a ponta em forma de arpão da chave. Pelo jeito, preferia levá-la consigo a deixá-la nas mãos de outro Dale durante a missão. Se alguém tomasse a ponte enquanto estivéssemos fora, ainda não teria acesso aos controles centrais.
 
@@ -546,4 +546,4 @@ Vi Vlad se aproximar pelo lado. Ele arremessou alguma coisa na minha direção. 
 
 Quando consegui abrir os olhos, já dava pra ver estrelas por cima das ruínas. Tava deitado no chão, com a cabeça doendo no ponto onde Vlad tinha me acertado. As casas estavam queimadas. Me levantei e procurei a entrada da cabana. Afastei o que restava da cortina e liguei a lanterna. Havia três corpos carbonizados junto ao móvel onde eu tinha mandado que se deitassem. A pele tinha rachado como casca de pão e o ar ainda cheirava a gordura queimada. Os pais ainda envolviam o filho com os braços. Me ajoelhei pra olhar melhor. Na mão de Als-keb tava o colar que eu tinha dado a ele.
 
-Tive que abrir os dedos do menino um por um; estavam duros e quebradiços. Tirei o colar. O ouro tava escurecido. Apertei aquilo na minha mão e gritei.
+Tive que abrir os dedos do menino um por um. Estavam duros e quebradiços. Tirei o colar. O ouro tava escurecido. Apertei aquilo na minha mão e gritei.
