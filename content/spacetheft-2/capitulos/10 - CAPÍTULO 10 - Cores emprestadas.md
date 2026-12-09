@@ -466,7 +466,7 @@ Um disparo atingiu a estrutura da cápsula. Hardman levantou a cabeça.
 
 — CUIDADO!
 
-Vi um dos recipientes de instrumentos se partir. Várias peças pequenas espalhou-se pelo chão.
+Vi um dos recipientes de instrumentos se partir. Várias peças pequenas se espalharam pelo chão.
 
 Genrir e Grall foram até Amanda. O sujeito de cabelos compridos empurrou uma caixa vazia na direção da passagem, e Genrir usou a cobertura pra se aproximar da entrada.
 
