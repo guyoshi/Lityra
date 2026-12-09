@@ -130,9 +130,7 @@ O Lorde voltou a sentar-se. Abriu a relação de produtos disponíveis e mostrou
 
 — Espero que esteja satisfeita com nossos serviços.
 
-— Foi justamente para discutir as condições dos nossos acordos que vim até aqui.
-
-— Seus funcionários atacaram uma embarcação que estava sob minha observação, Lorde. Gostaria de compreender por quê.
+— Foi justamente para discutir as condições dos nossos acordos que vim até aqui. Seus funcionários atacaram uma embarcação que estava sob minha observação, Lorde. Gostaria de compreender por quê.
 
 O homem inclinou a cabeça.
 
@@ -470,7 +468,7 @@ Sifra acomodou uma das crianças no colo de Amanda enquanto ajustava a outra. O 
 
 — Não sei. Não consegui perguntar.
 
-Amanda afastou o cabelo que caía sobre a testa dele. O pequeno voltou a procurar a insígnia.
+Amanda afastou o cabelo que caía sobre a testa do menino. O pequeno voltou a procurar a insígnia.
 
 Sifra levou os dois para uma sala onde havia preparado um berço improvisado e alguns recipientes de alimentação. Amanda deixou o menino perto do irmão. O outro estendeu a mão na direção de uma pequena peça de tecido que Sifra havia dobrado junto à lateral do berço e segurou-a contra o corpo.
 
