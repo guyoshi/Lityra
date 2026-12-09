@@ -312,7 +312,7 @@ Hardman acionou o bloqueio e apontou pro indicador.
 
 Buni soltou a alça. Coloquei o meu capacete e fechei as conexões junto ao pescoço. O’reilly conferiu a vedação da Vivian. Kord guardou o Cronógrafo no compartimento externo do traje e fechou-o. O engenheiro verificou os indicadores dos trajes e abriu a comunicação entre nós e o receptor de Seel.
 
-Um golpe atravessou a estrutura da câmara. Zarn tava tentando abrir a câmara do outro lado.
+Um golpe sacudiu a estrutura da câmara. Zarn tava tentando abrir a câmara do outro lado.
 
 Hardman iniciou a despressurização. A porta externa só começou a se mover quando o indicador chegou ao limite. A luz do lado de fora atingiu a região onde estávamos, e consegui enxergar o chão cinzento de Silens.
 
@@ -402,7 +402,7 @@ A Costurada surgiu acima da elevação. Reconheci a proteção amassada assim qu
 
 Kord guardou o Cronógrafo e acenou. A abertura da câmara de entrada se iluminou. O’reilly mandou Buni seguir com Vivian. O grandalhão entrou primeiro, levando as bolsas. Hardman e Kord foram atrás dos dois.
 
-Genrir acompanhou Seel até a nave. Um dos guardas disparou. A proteção da Costurada recebeu o golpe, e o piloto chamou pelo comunicador.
+Genrir acompanhou Seel até a nave. Um dos guardas disparou. A proteção da Costurada recebeu o golpe, e Vega chamou pelo comunicador.
 
 — Preciso fechar!
 
@@ -420,7 +420,7 @@ O’reilly contou os presentes. Vi Genrir olhar também.
 
 O indicador de pressão ficou verde. Hardman abriu a porta interna, e passamos pro compartimento dos passageiros. Tirei o capacete quando o engenheiro confirmou a pressão e deixei-o sobre um assento. O caolho soltou o próprio capacete e ficou examinando a proteção do Seel.
 
-Havia uma deformação no antebraço do androide. Hardman pediu que não utilizasse o armamento até conseguir examinar o antebraço.
+Havia uma deformação no antebraço do androide. Hardman pediu que não utilizasse o armamento até conseguir examinar o dano.
 
 O’reilly chamou Floyd novamente. A resposta demorou. O piloto da Viga Verde disse que continuava no hangar, mas tinham terminado de conferir a carga e mandado que aguardasse a liberação da partida.
 
@@ -442,7 +442,7 @@ O engenheiro ampliou a representação da rota.
 
 — Fica bem longe, Buni. Vamos precisar examinar os registros quando chegarmos à Fera.
 
-O piloto informou que a nave aguardava na região combinada. Já havíamos nos afastado de Silens, mas ainda não podíamos iniciar a dobra. Havia duas embarcações deixando a instalação e uma delas tava tentando falar conosco.
+Vega informou que a Fera aguardava na região combinada. Já havíamos nos afastado de Silens, mas ainda não podíamos iniciar a dobra. Havia duas embarcações deixando a instalação e uma delas tava tentando falar conosco.
 
 — Quer que responda?
 
@@ -454,9 +454,9 @@ Fui até o Buni, que tava desatando uma das correias. Bati no ombro dele.
 
 — Vai lá no banheiro, grandalhão, antes que a gente invente outra merda pra fazer.
 
-O desgraçado levantou-se tão depressa que o Kord começou a rir. O piloto indicou a porta do pequeno sanitário junto à cabine.
+O desgraçado levantou-se tão depressa que o Kord começou a rir. Vega indicou a porta do pequeno sanitário junto à cabine.
 
-Hardman pediu que o piloto mostrasse a trajetória de saída. O’reilly conseguiu falar com a Fera quando nos aproximamos da região de espera. A resposta do Zekko veio pelo comunicador da cabine. O barbudo informou que tínhamos oito passageiros e pediu que preparassem a doca.
+Hardman pediu que Vega mostrasse a trajetória de saída. O’reilly conseguiu falar com a Fera quando nos aproximamos da região de espera. A resposta do Zekko veio pelo comunicador da cabine. O barbudo informou que tínhamos oito passageiros e pediu que preparassem a doca.
 
 Peguei o tricórnio da bolsa e coloquei-o na cabeça. O engenheiro virou o painel na minha direção. A região marcada no mapa ficava longe daquele sistema.
 
@@ -470,7 +470,7 @@ Olhei pra indicação do cinturão. Havia destroços pra caralho naquela região
 
 — Manda o Zekko preparar a Fera, irmão.
 
-Buni voltou do banheiro quando o piloto começou a corrigir a trajetória. Sentou-se perto da Vivian.
+Buni voltou do banheiro quando Vega começou a corrigir a trajetória. Sentou-se perto da Vivian.
 
 — Jasmey, você disse que a gente ia tentar voltar pra Noxara.
 
