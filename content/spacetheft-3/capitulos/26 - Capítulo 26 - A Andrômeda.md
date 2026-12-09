@@ -364,7 +364,7 @@ Assenti.
 
 — Fui atrás dele depois da missão. Quando cheguei ao conselho, o Jelles já tinha mandado o sujeito pro retiro.
 
-Vek ficou olhando pra minha cara. Abriu o registro de execução do retiro. A ordem constava como cumprida, com a confirmação de que Lowell tinha sido lançado ao espaço. Tinham feito com o sujeito a mesma coisa que fizeram com o Sr. Peron.
+Vek ficou olhando pra minha cara. Abriu o registro de execução do retiro. A ordem de retiro do Lowell constava como cumprida.
 
 Vek virou o painel. A análise original identificava benzeno sob a rocha. Havia outra versão, autorizada pelo Jelles, que indicava água. O Lowell não tinha se enganado porra nenhuma.
 
