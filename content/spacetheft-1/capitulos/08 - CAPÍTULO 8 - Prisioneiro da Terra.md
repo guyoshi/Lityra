@@ -18,7 +18,7 @@ Fiquei sentado, olhando pra pistola. Aquilo era um sinal de socorro? A maldita m
 
 A uns sessenta ectons dali, encontrei uma formação rochosa. Usei o braço de metal pra improvisar um abrigo e guardei minhas coisas. O frio não chegava a ser um problema. As nuvens escuras retinham o calor, e o vento impedia que a temperatura subisse demais.
 
-Passei a noite esperando. Na segunda manhã, resolvi voltar ao rio pra buscar água. Perdi praticamente o dia inteiro nisso. Achei uma toca no caminho e apanhei um inseto comprido, áspero e grudento. Já tinha comido coisa pior. Não lembrava exatamente o quê, mas com certeza já tinha. Quando cheguei ao rio, enchi as seis garrafas que tinha levado e aproveitei pra tomar um banho naquela água morna. Foi aí que vi um objeto luminoso atravessando as nuvens. Saí da água, enfiei a roupa de qualquer jeito e disparei de volta pro abrigo. Tive que parar por um instante pra enfiar a outra bota. Ia ser uma beleza finalmente ser resgatado e aparecer diante da tripulação com um pé descalço e a calça caindo.
+Passei a noite esperando. Na segunda manhã, resolvi voltar ao rio pra buscar água. Perdi praticamente o dia inteiro nisso. Achei uma toca no caminho e apanhei um inseto comprido, áspero e grudento. Já tinha comido coisa pior. Não lembrava exatamente o quê, mas com certeza já tinha. Quando cheguei ao rio, enchi as seis garrafas que tinha levado e aproveitei pra tomar um banho naquela água morna. Foi aí que vi um objeto luminoso atravessando as nuvens. Saí da água, enfiei a roupa de qualquer jeito, ajeitei as armas na cintura e disparei de volta pro abrigo. Tive que parar por um instante pra enfiar a outra bota. Ia ser uma beleza finalmente ser resgatado e aparecer diante da tripulação com um pé descalço e a calça caindo.
 
 Virei uma das garrafas enquanto corria e terminei de comer o inseto. Ouvi passos pesados atrás de mim. Ah, não. A mesma criatura de olhos brancos que tinha me perseguido desde que acordei naquele planeta. Já tinha escapado dela pelo menos três vezes, subindo em lugares onde ela não conseguia me alcançar. Dessa vez, não tinha árvore nem pedra alta por perto. Só um terreno plano até o abrigo. Parei de correr e saquei a espada.
 
@@ -212,7 +212,7 @@ Continuei gritando. Ela se levantou, tentou me agarrar e, quando fui segurá-la,
 
 Alekta me acertou outro chute, dessa vez bem no saco. Fui ao chão. Tinha passado um bom tempo imaginando o que diria quando encontrasse os primeiros piratas que me tirariam daquele planeta. Nenhuma das frases começava comigo encolhido no chão, tentando respirar.
 
-Tava tentando voltar a respirar quando os piratas me algemaram pelos braços e pernas. Fizeram o mesmo com Alekta.
+Tava tentando voltar a respirar quando os piratas amarraram meus pulsos e tornozelos. Fizeram o mesmo com Alekta.
 
 — EU VOU TE MATAR, JASMEY! TÁ ME OUVINDO? VOU TE MATAR!
 
