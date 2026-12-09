@@ -280,7 +280,7 @@ Juro que vi os cabelos dela se erguerem um pouquinho, com umas faíscas passando
 
 — Sempre tão agradável, você? Segure o animal, Jasmey.
 
-Ela colocou os óculos de lentes roxas e fez um corte com o bisturi. Um líquido azul saiu da criatura. Quando a Engenheira ergueu a mão direita, o líquido subiu e ficou flutuando. Enquanto isso, a esquerda mexia nas entranhas do animal. Olhei pro meu braço. Não tava tão curioso pra saber como tinha sido a minha cirurgia.
+Ela ajeitou os óculos de lentes roxas e fez um corte com o bisturi. Um líquido azul saiu da criatura. Quando a Engenheira ergueu a mão direita, o líquido subiu e ficou flutuando. Enquanto isso, a esquerda mexia nas entranhas do animal. Olhei pro meu braço. Não tava tão curioso pra saber como tinha sido a minha cirurgia.
 
 — O que você tá fazendo agora?
 
@@ -310,7 +310,7 @@ O animal soltou um guincho baixinho.
 
 — Pode soltar agora.
 
-Afrouxei a mão de metal devagar. O bicho se levantou sobre as duas patas, cambaleando.
+Afrouxei as duas mãos devagar. O bicho se levantou sobre as duas patas, cambaleando.
 
 — Terá de reaprender a andar. As células novas ainda não estão sincronizadas com as antigas. Algumas memórias se perderam, infelizmente. Mas continua sendo o mesmo animal.
 
