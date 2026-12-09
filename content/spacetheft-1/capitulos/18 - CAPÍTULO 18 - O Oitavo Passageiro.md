@@ -260,7 +260,7 @@ Iluminei a perna. Era o cabo do kit.
 
 — Foi nada. O cabo bateu na minha bota.
 
-— Avise antes de gritar assim, por favor.
+— Não me dê outro susto desses, por favor.
 
 Ouvi o Eric rir do outro lado.
 
@@ -312,7 +312,7 @@ Senti uma pressão na perna direita. Um tentáculo viscoso tinha se enrolado aci
 
 — PORRA!
 
-Saquei a adaga da cintura. O primeiro golpe mal marcou o tentáculo. Apoiei o braço de metal contra a perna e cortei de novo. O pedaço se separou do corpo da criatura e ficou girando no vazio, soltando um líquido escuro que fervia e congelava ao mesmo tempo. Acionei os propulsores antes que o restante voltasse pra cima de mim.
+Saquei a adaga que tinha prendido à cintura do traje. O primeiro golpe mal marcou o tentáculo. Apoiei o braço de metal contra a perna e cortei de novo. O pedaço se separou do corpo da criatura e ficou girando no vazio, soltando um líquido escuro que fervia e congelava ao mesmo tempo. Acionei os propulsores antes que o restante voltasse pra cima de mim.
 
 Alcancei a câmara externa, entrei e puxei a alavanca de fechamento. Não se moveu.
 
@@ -336,7 +336,7 @@ A luz interna acendeu. A comporta começou a descer. O tersário tentou passar, 
 
 O indicador de pressão subiu até a faixa segura. A gravidade voltou, e caí de quase dois metros junto com os restos da criatura. Só depois de a segunda comporta abrir consegui tirar o capacete.
 
-Hardman e Buni vieram correndo pelo corredor. O engenheiro segurou a porta aberta enquanto Buni me oferecia a mão. Tentei levantar sem ajuda, mas a perna direita ainda doía demais.
+Hardman e Buni vieram correndo pelo corredor. O engenheiro segurou a porta aberta enquanto Buni me oferecia a mão.
 
 — Quando eu pedir sua posição, responda, por favor! Perdemos o sinal por alguns instantes.
 
@@ -398,9 +398,11 @@ Buni fechou a mão.
 
 — Aí não conseguem mexer os tentáculos.
 
-— Tem equipamento criogênico no armário de emergência. Vi quando conferi as máquinas — disse Kord, abrindo a porta. — Uns canhões de nitrogênio. Começou a distribuí-los.
+— Tem equipamento criogênico no armário de emergência. Vi quando conferi as máquinas — disse Kord, abrindo a porta. — Uns canhões de nitrogênio.
 
-Peguei um dos canhões e conferi a carga.
+Começou a distribuí-los.
+
+Peguei um dos canhões e conferi a carga. Prendi o paralisador à cintura.
 
 — Eu, Eric e Kord vamos descer.
 
@@ -412,7 +414,7 @@ Peguei um dos canhões e conferi a carga.
 
 Kord entregou uma lanterna pra ele.
 
-Descemos os quatro. O barulho das máquinas abafava quase todos os sons do compartimento. Minha perna doía a cada degrau, mas conseguia apoiar o pé. Iluminei o chão antes de tirar as duas mãos da escada.
+Descemos os quatro. O barulho das máquinas abafava quase todos os sons do compartimento. Minha perna doía a cada degrau, mas conseguia apoiar o pé. Desci com a lanterna presa ao cinto e iluminei o chão assim que cheguei ao último degrau.
 
 O’reilly veio comigo pela esquerda. Eric e Kord foram pela direita. Chegamos à parede dos disjuntores e a lanterna revelou uma camada preta sobre os interruptores.
 
@@ -440,7 +442,7 @@ Tentei recarregar. Ouvi um disparo atrás de mim e uma nuvem branca cobriu parte
 
 Era Kord, atirando na boca do monstro. Minha arma ficou pronta. Disparei contra as partes que prendiam O’reilly e Buni, depois golpeei os tentáculos congelados com a mão de metal. Os dois caíram no chão. O’reilly puxou Buni pelo braço pra longe da boca.
 
-O tersário se contorceu. Eric tinha conseguido se levantar e voltou a atirar. Kord gritou pro O’reilly apagar a lanterna, que iluminava a parte errada da criatura. Vi a boca aparecer no meio da névoa branca. Peguei o paralisador quântico que roubei de Tzough. Tinha levado comigo antes de descer. Mirei na massa exposta e disparei. Uma luz azul cobriu a criatura e a imobilizou. O nitrogênio continuou espalhando frio pela superfície do corpo.
+O tersário se contorceu. Eric tinha conseguido se levantar e voltou a atirar. Kord gritou pro O’reilly apagar a lanterna, que iluminava a parte errada da criatura. Vi a boca aparecer no meio da névoa branca. Peguei o paralisador quântico que roubei de Tzough. Mirei na massa exposta e disparei. Uma luz azul cobriu a criatura e a imobilizou. O nitrogênio continuou espalhando frio pela superfície do corpo.
 
 Fiquei com a arma erguida, esperando que algum tentáculo voltasse a se mexer.
 
@@ -494,7 +496,7 @@ Hardman virou pra mim, esperando a resposta.
 
 — Vai lá fazer o que precisa. E coloca essa merda bem longe do quarto.
 
-Levamos um tempão pra transferir o tersário. Kord e Eric empurravam enquanto eu e Buni puxávamos a massa congelada. O’reilly indicava o caminho e Vivian mantinha a lanterna apontada pras bordas, pra não deixar nenhum tentáculo fora da cápsula. Hardman preparou o equipamento e o campo de contenção antes de autorizar que fechássemos a tampa.
+Antes de transferir o tersário, Hardman examinou a perna do O’reilly e o peito do Eric. Levamos um tempão pra levar a criatura até a cápsula. Kord e Eric empurravam enquanto eu e Buni puxávamos a massa congelada. O’reilly indicava o caminho e Vivian mantinha a lanterna apontada pras bordas, pra não deixar nenhum tentáculo fora da cápsula. Hardman preparou o equipamento e o campo de contenção antes de autorizar que fechássemos a tampa.
 
 O sistema de criogenia ligou. Hardman esperou as leituras estabilizarem e conferiu o segundo campo. Buni ficou olhando um dos tentáculos pelo visor e avisou que, se a cápsula aquecesse, o bicho voltaria a se mexer. Hardman registrou a temperatura em que a massa começara a endurecer. Assim saberíamos quando não era mais seguro chegar perto dela. Depois voltou à sala das máquinas, verificou a câmara de detritos e isolou a entrada de coleta. O comando confirmou a vedação do circuito de refrigeração. Faltava reabastecê-lo com a reserva de fluido. Kord foi ajudar. A grade que eu tinha deixado presa ao casco teria de ser recolocada quando saíssemos da nebulosa. Quando voltei a olhar a cápsula, uma camada de gelo cobria o visor.
 
