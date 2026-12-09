@@ -118,7 +118,7 @@ No topo, o fedor de enxofre quase me fez desistir de respirar. Havia sulfeto no 
 
 — Aparece, Domongo!
 
-A rocha tremeu de novo. Ergui a arma e vi uma sombra passar à direita. Virei bem a tempo de dar de cara com uma serpente enorme, coberta de placas azul-cobalto e violeta, com fendas magenta brilhando entre elas. Na testa, um olho laranja maior que uma manga. Era ele! Aí a criatura abriu a boca e me mostrou duas fileiras de dentes afiados. Uma cobra com pele de pedra que ainda por cima voava. Claro. Por que facilitar?
+A rocha tremeu de novo. Ergui a arma e vi uma sombra passar à direita. Virei bem a tempo de dar de cara com uma serpente enorme. A cabeça era larga, coberta de escamas grossas de um azul intenso, sobrepostas feito pedras de um mosaico. Entre elas brilhavam linhas magenta, e pelo pescoço se espalhavam desenhos circulares violetas. Na testa, um único olho laranja, maior que uma manga, com uma pupila preta e estreita na vertical. Era ele! Aí a criatura escancarou a boca. O interior era vermelho e, entre as fileiras de dentes amarelados, sobressaíam duas presas compridas. Uma cobra com pele de pedra que ainda por cima voava. Claro. Por que facilitar?
 
 Me joguei no chão quando ela veio pra cima de mim e raspei o corpo na pedra. O Domongo se virou. Fedia a metal, a sangue de ferro, embora eu não visse veia nenhuma. Guardei a arma, saquei a adaga e esperei a próxima investida. Quando passou raspando minha cabeça, saltei e enterrei a lâmina na carapaça. O metal rangeu. Eu fiquei pendurado nela, torcendo pra adaga do Vek ser tão boa quanto ele dizia.
 
