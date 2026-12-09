@@ -620,7 +620,7 @@ Procurei a Costurada entre as indicações que apareciam na projeção. Tentei e
 
 A Fera desapareceu por baixo de uma camada de nuvens. Ainda consegui distinguir uma parte do mastro de proa durante alguns instantes. Depois não consegui ver porra nenhuma.
 
-O Dale que estava comigo pediu que retirasse o traje quando o piloto confirmou a pressão interna. Encontrou a chave quando examinou o bolso interno da minha jaqueta. Não fiz nada quando o sujeito retirou a peça e mostrou-a ao Vek. O sujeito guardou-a, tomou minha jaqueta e abriu a comunicação com a Lebargan.
+O Dale que estava comigo pediu que retirasse o traje quando o piloto confirmou a pressão interna. Encontrou a chave quando examinou o bolso interno da minha jaqueta. Não fiz nada quando o sujeito retirou a peça e mostrou-a ao Vek. O sujeito guardou-a, tomou minha jaqueta e examinou o colar que eu trazia no pescoço. Deixou-o comigo e abriu a comunicação com a Lebargan.
 
 — Capitã, estamos com Badrock. Encontramos a chave.
 
