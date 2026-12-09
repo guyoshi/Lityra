@@ -70,7 +70,7 @@ Ela ergueu a peça um pouco.
 
 — Está sendo examinado. Quero saber o que aconteceu com uma unidade que recebeu instruções expressas de recuperar isto.
 
-— Por que Peron entregou a peça a você?
+— Por que Peron entregou a peça a você? — perguntou Nastácia.
 
 — Talvez gostasse mais de mim do que de você.
 
@@ -124,7 +124,7 @@ Lembrei do lacre partido na Desforra.
 
 — Depois que voltei ao comando, consegui recuperar uma gravação dele retirando a peça de um depósito de Belzetar. Foi então que compreendi o que provavelmente havia acontecido com a memória.
 
-Lembrei do pó vermelho na manga do uniforme do velho na última vez que tinha conversado com ele antes do retiro.
+Lembrei do pó vermelho na manga do uniforme do velho, numa das últimas vezes que tinha conversado com ele antes do retiro.
 
 — Quero saber como Peron a entregou a você — continuou Nastácia.
 
@@ -410,7 +410,7 @@ Vlad olhou pro painel que conservava junto à porta.
 
 — A ordem é manter o prisioneiro disponível pro interrogatório da capitã, senhor.
 
-— E continuará disponível.
+O Major digitou uma resposta no painel de serviço e mostrou-a a Vlad: “E continuará disponível.”
 
 O sujeito segurou meu braço esquerdo. Tentei afastá-lo e senti a dor no lado do corpo. Ele encostou uma das extremidades do equipamento na proteção que o médico havia colocado sobre o ferimento.
 
@@ -418,13 +418,11 @@ Vek surgiu junto à entrada.
 
 — Major.
 
-O homem não virou a cabeça.
+O Major não virou a cabeça. Apontou para a saída.
 
-O Major apontou para a saída.
+— A capitã pediu que eu conduzisse o interrogatório — disse Vek.
 
-— A capitã pediu que eu conduzisse o interrogatório.
-
-— Você teve sua oportunidade.
+O Major mostrou-lhe outra mensagem no painel: “Você teve sua oportunidade.”
 
 Vek entrou na sala e abriu o registro do médico no bracelete.
 
@@ -432,9 +430,9 @@ Vek entrou na sala e abriu o registro do médico no bracelete.
 
 O Major afastou o equipamento e abriu o painel de serviço. Marcou a identificação do Vek junto ao registro do interrogatório e virou a tela pra ele.
 
-— Pode colocar.
+— Pode colocar — respondeu Vek.
 
-O sujeito soltou meu braço. Fez sinal para Vlad fechar a porta depois que saíssem.
+O Major soltou meu braço. Fez sinal para Vlad fechar a porta depois que saíssem.
 
 Vek permaneceu no corredor.
 
