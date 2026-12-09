@@ -360,13 +360,13 @@ A Fera prosseguiu até uma região próxima de Vésper onde conseguíamos utiliz
 
 Recebemos a confirmação na volta seguinte. Stellar e Madame haviam encontrado uma mulher que levava peças de reposição a Noxara e conseguido negociar alguns lugares na embarcação. Stellar encontraria a Costurada numa plataforma comercial afastada da Cidade das Luzes. Deixaríamos nossa subnave a cargo de um dos pilotos da Fera, que faria a viagem de volta depois de nos desembarcarmos.
 
-— Levem o que precisam — disse O’reilly. — Não contem que terão como voltar aqui na mesma hora.
+— Levem o que precisam — disse O’reilly. — Não contem com a possibilidade de voltar aqui na mesma hora.
 
 O sujeito entregou ao Hardman uma relação dos contatos que havia conseguido durante nossa estadia. Kord guardou uma cópia no próprio aparelho. Buni levou parte das sementes da estufa e deixou as instruções de cuidado junto às plantas.
 
 Deixamos a Fera a bordo da Costurada, com o piloto auxiliar nos controles. Hardman, Kord, Vivian, Buni, Seel, Silver e eu seguimos até a plataforma. A menina vestia uma roupa que Vivian havia conseguido ajustar pra ela, com uma cobertura sobre os cabelos. Tava bem diferente da garota que havíamos encontrado debaixo daquela chuva. Ainda trazia a embalagem com as coisas de Abissar, que não deixava longe de si por muito tempo.
 
-Stellar tava esperando perto da plataforma de carga quando chegamos ao posto. O piloto ficou na Costurada, aguardando a liberação pra voltar à Fera. A mulher abriu um sorriso ao ver Buni.
+Stellar tava esperando perto da plataforma de carga quando chegamos ao posto. Peguei minha bolsa e o paralisador quântico que guardava na Costurada. O piloto ficou a bordo, aguardando a liberação pra voltar à Fera. A mulher abriu um sorriso ao ver Buni.
 
 — Sua mulher tá querendo te matar, grandão.
 
