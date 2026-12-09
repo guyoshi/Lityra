@@ -312,7 +312,7 @@ Hardman pediu que Genrir abrisse a boca, examinou a gengiva e entregou uma gaze 
 
 — Quando voltarmos, preciso examinar isso.
 
-Genrir apertou a gaze contra a gengiva. Amanda pediu que Genrir mantivesse a gaze no lugar.
+Genrir apertou a gaze contra a gengiva. Amanda pediu que não a tirasse de lá.
 
 Hardman examinou a manga de Kord, verificou que não havia ferimento importante e apontou pro braço de Genrir.
 
