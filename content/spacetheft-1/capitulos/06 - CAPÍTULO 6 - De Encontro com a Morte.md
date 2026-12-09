@@ -304,7 +304,7 @@ Eu precisava que ele ouvisse aquilo. Mesmo que não acreditasse em mim.
 
 Jelles largou a arma no chão.
 
-Vek saiu da frente e avancei. Queria acertar a cara daquele filho da puta e não conseguia. Jelles se esquivava de quase tudo. Já tinha passado dos três ciclares de vida e ainda era mais rápido que muito Dale novo. Eu sabia disso dos treinos, sabia até como costumava se posicionar antes de um ataque. Mas, naquela hora, só conseguia pensar em acertar um soco na cara dele. Acabamos os dois no chão.
+Vek saiu da frente e avancei. Queria acertar a cara daquele filho da puta e não conseguia. Jelles se esquivava de quase tudo. Devia ter umas quarenta e cinco órbitas e ainda era mais rápido que muito Dale novo. Eu sabia disso dos treinos, sabia até como costumava se posicionar antes de um ataque. Mas, naquela hora, só conseguia pensar em acertar um soco na cara dele. Acabamos os dois no chão.
 
 Ele me jogou de costas e acertou meu estômago. Perdi o ar. Agarrei o braço dele e consegui inverter a posição. Dei um soco na cara do Jelles e vi sangue no lábio dele quando recuou.
 
