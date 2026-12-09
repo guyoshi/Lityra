@@ -72,7 +72,7 @@ Zekko pegou o estojo.
 
 — Melhor ainda.
 
-Entregou o Astrolábio a Nox, que o acomodou na bolsa que trazia consigo. Hardman mostrou como deveria selecionar os registros que já havíamos obtido da Lebargan. Stellar perguntou se tínhamos certeza de que ainda seria possível atravessar a região indicada.
+Zekko entregou o Astrolábio a Nox, que o acomodou na bolsa que trazia consigo. Hardman mostrou como deveria selecionar os registros que já havíamos obtido da Lebargan. Stellar perguntou se tínhamos certeza de que ainda seria possível atravessar a região indicada.
 
 — Vão ter que olhar quando chegarem lá — respondi. — Se não der por ali, procura o acesso do outro lado.
 
@@ -136,7 +136,7 @@ Pedi que conservasse contato com a gente e informasse se conseguisse falar com a
 
 Seguimos pela passagem que o Hardman tinha indicado. Galáxia foi na frente comigo. Buni empurrava a cadeira do engenheiro, e Kord vinha ao lado dele. Vivian ajudou os moradores a carregar o material.
 
-Tinha passado tantas vezes por aquele corredor. Lembrei de esperar o Eric junto à entrada do depósito enquanto o sujeito procurava as peças que tinham pedido pra levar à instalação de treinamento. Não reconheci o homem que trabalhava ali naquela volta. O homem nos viu e correu pra dentro de uma sala.
+Tinha passado tantas vezes por aquele corredor. Lembrei de esperar o Eric junto à entrada do depósito enquanto o sujeito procurava as peças que tinham pedido pra levar à instalação de treinamento. Não reconheci o homem que trabalhava ali naquela volta. Assim que nos viu, correu pra dentro de uma sala.
 
 — Para aí, cara! — gritei.
 
@@ -428,7 +428,7 @@ Afastou-se um pouquinho e olhou pro meu rosto.
 
 Comecei a rir. O filho da puta tinha voltado.
 
-O careca chamou-o de longe. O’reilly virou a cabeça, e eu consegui enxergar a parte da orelha que faltava junto à proteção. O sujeito levou a mão até o lugar quando percebeu que tava olhando.
+O careca chamou-o de longe. O’reilly virou a cabeça, e eu consegui enxergar a parte da orelha que faltava junto à proteção. O sujeito levou a mão até o lugar quando percebeu que eu tava olhando.
 
 — Não faz essa cara, irmão. Ainda consigo ouvir você falando merda.
 
@@ -470,7 +470,7 @@ O sujeito ficou um tempinho abraçado ao barbudo. Quando se afastou, precisou ti
 
 — Posso perguntar o mesmo sobre sua orelha.
 
-O barbudo deu uma risadinha e apertou-lhe o ombro.
+O barbudo deu uma risadinha e apertou-lhe o ombro. Hardman recolocou os óculos.
 
 Kord ergueu uma mão.
 
