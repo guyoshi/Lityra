@@ -308,7 +308,7 @@ Io deixou a bebida sobre a mesa. A mulher que havia me reconhecido se afastou um
 
 Uma moça perto da entrada perguntou se era verdade que eu pretendia voltar pra Lebargan. Disse que sim.
 
-— O Sr. Peron me falou uma porrada de vezes de como era viver nessa nave quando os Dales podiam escolher a própria vida. Porra, alguns dos mais velhos aqui chegaram a conhecer aquela Lebargan. A gente pode recuperar essa merda! Quero que venham comigo. Vamos tirar a Nastácia do comando e fazer isso direito.
+— O Sr. Peron me contou uma porrada de histórias sobre a época em que os Dales podiam escolher a própria vida. Porra, tem gente aqui que também cresceu ouvindo essas histórias. A gente pode recuperar essa merda! Quero que venham comigo. Vamos tirar a Nastácia do comando e fazer isso direito.
 
 Esperei que Io dissesse alguma coisa. O homem esfregou a mão na lateral do recipiente.
 
