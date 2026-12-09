@@ -154,7 +154,7 @@ Fiz a cara mais solene que consegui. Ela que se entendesse com as putas do Eric.
 
 Amanda foi atrás do irmão. Passei pela cabine do mensageiro e pedi que convocassem os Nove pro conselho.
 
-No caminho, ouvi uma voz que conhecia desde moleque. O Sr. Peron era um dos Dales mais antigos ainda vivos, com dois ciclares — quarenta órbitas — e mais cinco de Lebargan.
+No caminho, ouvi uma voz que conhecia desde moleque. O Sr. Peron era um dos Dales mais antigos ainda vivos. Tinha dois ciclares e cinco órbitas de idade.
 
 — Ah, o notório Badrock!
 
@@ -192,13 +192,13 @@ Olhei pra minha roupa, coberta de gosma e sangue. Tinha acabado de voltar de uma
 
 Peron me encarou.
 
-— Mais? — Peron riu pelo nariz. — Dois ciclares e cinco órbitas aqui, rapaz, e amanhã me despedem com meia dúzia de gente olhando. A Lebargan já foi um lar. Quem não tinha pra onde ir vinha pra cá. A gente saía atrás de glória e aventura. Hoje sai porque mandam.
+— Mais? — Peron riu pelo nariz. — Passei boa parte da minha vida servindo a esta nave, rapaz, e amanhã me despedem com meia dúzia de gente olhando. Os velhos de quando eu era garoto diziam que a Lebargan já foi um lar. Quem não tinha pra onde ir vinha pra cá. Saíam atrás de glória e aventura. Hoje a gente sai porque mandam.
 
 Não sabia bem o que dizer. Eu tinha ouvido aquelas histórias desde pequeno.
 
 — Pelas histórias que o senhor conta, até parece que era melhor mesmo. Mas o senhor conheceu a Belin. A Nastácia precisou matar a própria mãe pra tomar o comando. Não podia ser lá grande coisa naquela época.
 
-— Com a Belin, rapaz, ninguém tinha escolha. Estou falando de antes dela.
+— Com a Belin, rapaz, ninguém tinha escolha. Eu era garoto naquela época. Estou falando do que os veteranos contavam sobre a Lebargan de antes dela.
 
 — Mas olha o que a gente tem aqui, Sr. Peron. Tá faltando o quê?
 
