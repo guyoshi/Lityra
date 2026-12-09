@@ -230,7 +230,7 @@ O sujeito pressionou meu braço de metal contra a estrutura. A articulação nã
 
 — Responda.
 
-Amanda atirou. O impacto atingiu o androide nas costas. Ele soltou meu braço e virou-se. Joguei o corpo pra frente e acertei-lhe a lateral da perna. Consegui fazê-lo perder o equilíbrio por um instante. Amanda me puxou pelo ombro.
+Amanda atirou. O impacto atingiu o androide nas costas. Ele soltou meu braço e virou-se. Joguei o corpo pra frente e acertei-lhe a lateral da perna. Consegui fazê-lo perder o equilíbrio por um instante. Recolhi a pistola com a mão esquerda antes que Amanda me puxasse pelo ombro.
 
 — VAI!
 
