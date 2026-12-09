@@ -350,7 +350,7 @@ Luna ficou olhando pra mim.
 
 — Tem hora que eu não sei se tu é corajoso ou completamente idiota.
 
-Puxei a aba do chapéu pra baixo. Ela riu.
+Peguei o chapéu que tinha deixado ao lado dela e puxei a aba pra baixo. Ela riu.
 
 Agarrei-a pela cintura e trouxe-a pra perto. Luna passou os braços em volta do meu pescoço.
 
