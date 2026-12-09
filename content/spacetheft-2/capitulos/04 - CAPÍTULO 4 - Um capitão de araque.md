@@ -164,7 +164,7 @@ Amanda interrompeu a transmissão.
 
 — Eu ouvi. Só não sei por que aquele velho ainda tá tão interessado em conversar comigo.
 
-Amanda deixou a transmissão encerrada. Hardman apontou uma região do mapa.
+Hardman apontou uma região do mapa.
 
 — Vê os anéis? Se contornar por fora, dá pra usar os detritos pra dificultar a aproximação das naves menores. Depois a gente sai pelo outro lado.
 
