@@ -1,4 +1,4 @@
-Briggs havia incluído Amanda nos exercícios com os Dales mais novos antes de ela voltar às missões. Dock conseguiu tirar a espada das mãos do adversário antes que ela terminasse de amarrar os cabelos.
+Briggs havia incluído Amanda nos exercícios com os Dales mais novos antes de ela voltar às missões. Dock lutava com outro aprendiz enquanto ela amarrava os cabelos.
 
 O rapaz desviou do golpe, segurou o pulso do outro Dale e bateu com o cabo da própria arma no cotovelo dele. A espada caiu. Dock afastou-a com o pé e esperou que o instrutor anunciasse o fim do exercício.
 
@@ -12,7 +12,7 @@ O rapaz abriu um sorriso. Amanda terminou de prender os cabelos e apontou para o
 
 — Pega uma espada pra mim. Quero ver se consegue fazer isso comigo também.
 
-Dock correu até o suporte. Trouxe duas espadas, deixou que Amanda escolhesse uma e foi até o centro da área de treinamento.
+Dock correu até o suporte, devolveu a arma que usara e trouxe duas espadas. Deixou que Amanda escolhesse uma e foi até o centro da área de treinamento.
 
 — Vai começar de qual lado?
 
@@ -542,7 +542,7 @@ Elenko assentiu. No terminal, o encarregado abriu outra solicitação. O nome de
 
 — Mais alguma coisa?
 
-Ela afastou a mão do painel.
+Ela se afastou do balcão.
 
 — Não.
 
