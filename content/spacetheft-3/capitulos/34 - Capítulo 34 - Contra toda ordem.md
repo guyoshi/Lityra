@@ -16,7 +16,7 @@ O rapaz parou junto ao posto da enfermaria. Havia dois Dales discutindo com uma 
 
 — Temos ordem de manter os prisioneiros nos alojamentos.
 
-— Vieram dois meninos de Noxara. A mãe deles veio buscar os dois. Preciso saber onde estão.
+— Vieram dois meninos de Noxara. A mãe deles pode ter vindo buscar os dois. Preciso saber onde estão.
 
 O homem levou a mão à arma. Buni não esperou que terminassem a conversa.
 
@@ -258,7 +258,7 @@ Buni parou. Por um instante, as pernas não lhe obedeceram. Lembrou-se do irmão
 
 O homem apontou para Madame. Um dos guardas tentou atravessar a cobertura, e Dock se colocou no caminho dele. Outro conseguiu passar pelo lado oposto.
 
-Buni agarrou uma das embalagens que haviam ficado junto à saída e empurrou-a na direção do Dale. O sujeito caiu. Madame puxou a arma que o homem havia deixado no chão e apontou-a para o Major.
+Buni agarrou uma das embalagens que haviam ficado junto à saída e empurrou-a na direção do Dale. O sujeito caiu. Madame apanhou a pistola que o Dale deixara cair e apontou-a para o Major.
 
 — NÃO CHEGA PERTO DELES!
 
@@ -434,7 +434,7 @@ O homem olhou pras armas. Retirou uma ferramenta do suporte e foi até a abertur
 
 Galáxia ficou junto à entrada enquanto o trabalhador mexia no painel. Ouvi gente correndo no corredor de onde havíamos vindo.
 
-Ela fez sinal pro Kord e apontou pra escada. O careca foi até a mulher. O careca ainda não conseguia correr, mas tinha uma arma e conseguia se proteger perto da entrada. Galáxia pediu que ele ficasse onde estava enquanto ia verificar a passagem.
+Ela fez sinal pro Kord e apontou pra escada. O careca foi até a mulher. Ainda não conseguia correr, mas tinha uma arma e conseguia se proteger perto da entrada. Galáxia pediu que ele ficasse onde estava enquanto ia verificar a passagem.
 
 — Não vai longe, querida — falei.
 
@@ -492,7 +492,7 @@ O androide demorou um pouco pra chegar perto. Vi parte de seu rosto através da 
 
 — Afaste-se da porta — disse ele.
 
-Recuei. Ouvi o sujeito mexer em alguma coisa. O Hardman pediu que tentasse novamente quando conseguiu restabelecer a alimentação do controle. A trava fez um barulho, e a porta abriu alguns dedos.
+Recuei. Ouvi o sujeito mexer em alguma coisa. O Hardman pediu que tentasse novamente quando conseguiu restabelecer a alimentação do controle interno. A trava fez um barulho, e a porta abriu alguns dedos.
 
 Seel conseguiu empurrá-la com o braço que ainda movimentava. Vivian me ajudou a afastar a cadeira do Hardman pra que ele tivesse espaço.
 
