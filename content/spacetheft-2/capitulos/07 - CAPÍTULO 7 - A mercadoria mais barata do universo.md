@@ -174,7 +174,7 @@ Ela olhou pros dois lados do corredor.
 
 — É desse material que precisamos.
 
-Hardman aproveitou pra perguntar se ela conhecia algum fornecedor de células de antigravidade. Mera apontou pra uma peça exposta atrás do balcão.
+Hardman aproveitou pra perguntar se ela conhecia algum fornecedor de células de antigravidade. A mulher apontou pra uma peça exposta atrás do balcão.
 
 — Aquilo é um regulador de gravidade. Não tem célula nenhuma aqui. Se eu tivesse uma em condições de uso, não ia deixar em cima de uma prateleira.
 
