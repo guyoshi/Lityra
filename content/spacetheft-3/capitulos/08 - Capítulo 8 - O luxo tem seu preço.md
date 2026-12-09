@@ -92,7 +92,7 @@ Vivian ajudou a preparar as coisas dos pequenos. Buni carregou as duas bolsas, u
 
 — Então veste as três calças de uma vez. Sobra espaço.
 
-O caolho colocou a bolsa debaixo do assento. Hardman levou o Astrolábio no estojo junto às suas ferramentas. Disse que poderia precisar consultá-lo se encontrássemos algum equipamento ou referência à Estrela Silver. Kord guardou o Cronógrafo no bolso da jaqueta. O’reilly confirmou a autorização dos passageiros. No registro do Seel, o campo destinado ao proprietário permanecia vazio.
+O caolho colocou a bolsa debaixo do assento. Hardman levou o Astrolábio no estojo junto às suas ferramentas. Disse que poderia precisar consultá-lo se encontrássemos algum equipamento ou referência à Estrela Silver. Kord guardou o Cronógrafo no bolso da jaqueta e levou o próprio instrumento musical junto à bagagem. O’reilly confirmou a autorização dos passageiros. No registro do Seel, o campo destinado ao proprietário permanecia vazio.
 
 Toquei no campo vazio.
 
@@ -150,7 +150,7 @@ O homem sorriu.
 
 — Seja bem-vindo a Luméria!
 
-Tirei a pistola do cinturão antes que a mulher pedisse. Ela informou que as armas deveriam permanecer lacradas na embarcação ou num depósito do terminal. Hardman quis saber se podíamos conservar ferramentas e equipamentos de navegação. A mulher examinou o estojo do Astrolábio e pediu que o engenheiro o abrisse. Hardman apresentou o aparelho como um instrumento auxiliar de navegação. Não falou do acervo do projetista nem da capacidade de analisar estruturas. A mulher registrou o equipamento entre os instrumentos pessoais de navegação.
+Tirei a pistola do cinturão antes que a mulher pedisse. Ela informou que as armas deveriam permanecer lacradas na embarcação ou num depósito do terminal. Deixamos as nossas lacradas na Costurada. Hardman quis saber se podíamos conservar ferramentas e equipamentos de navegação. A mulher examinou o estojo do Astrolábio e pediu que o engenheiro o abrisse. Hardman apresentou o aparelho como um instrumento auxiliar de navegação. Não falou do acervo do projetista nem da capacidade de analisar estruturas. A mulher registrou o equipamento entre os instrumentos pessoais de navegação.
 
 Kord mostrou o Cronógrafo. O sujeito que examinava a Costurada aproximou-se e perguntou se era um equipamento de comunicação.
 
@@ -294,9 +294,9 @@ Não demorou muito pra que Kord voltasse segurando um pequeno instrumento que o 
 
 Algumas pessoas pararam de comer. O careca começou a acrescentar umas notas que eu conhecia de outras músicas que cantava na Prosépina. O músico acompanhou. Madame bateu o pé debaixo da mesa, e Vivian ergueu um dos pequenos o suficiente pra que pudesse ver o Kord. Quando o careca terminou, havia gente aplaudindo perto da plataforma.
 
-Kord devolveu o instrumento emprestado.
+Kord devolveu o instrumento emprestado. O músico se apresentou como Oris.
 
-— Você toca em algum lugar da cidade?
+— Você toca em algum lugar da cidade? — perguntou ele.
 
 — Cheguei agora, cara.
 
