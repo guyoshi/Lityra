@@ -596,6 +596,46 @@ Devolvi-a ao engenheiro.
 
 Hardman colocou-a junto ao copo. O barbudo voltou a encher as bebidas.
 
+Vivian passou ao Kord um pequeno embrulho. O careca escondeu-o atrás das costas.
+
+— Ei, quero mostrar algo pra você. Sabe o que tenho aqui, Badrock?
+
+O Buni deixou de mastigar. O O’reilly se inclinou sobre a mesa, e até o Hardman afastou o copo pra enxergar melhor.
+
+— Se for outra coisa do engenheiro, cara...
+
+Kord abriu o tecido. Era o Olho de Domongo.
+
+— Puta merda! Ainda tão carregando essa porra?
+
+Vivian fez alguns sinais.
+
+— Ela trouxe na bolsa quando saiu da Fera — disse Kord. — Quer ficar com ele?
+
+Olhei pra ruiva. Ela fez sinal de que não queria mais o objeto. O careca colocou-o sobre o tecido, num prato vazio.
+
+— Vai que a gente acha mais gerbe, irmão — disse O’reilly.
+
+— Porra, quase morri pra arrancar esse negócio da cabeça de uma cobra voadora. Nem quero saber pra onde aponta agora.
+
+Buni afastou o prato da própria comida.
+
+— Não vai apertar isso aí em cima da mesa, né, Jasmey?
+
+Peguei o prato e perguntei à Vivian se podíamos acabar com aquilo. Ela assentiu. Fechei o tecido em volta do Olho e apertei com a mão de metal. Ouvi um estalo úmido. Quando abri o tecido, aquela porra já não passava de uma massa esmagada.
+
+— Jasmey! — gritou Buni, afastando também o copo.
+
+O careca começou a gargalhar. Vivian tornou a embrulhar os restos pra descartar com os resíduos da enfermaria.
+
+— Ih, Badrock. Todo mundo viu você fazer isso — disse Kord.
+
+Lembrei da primeira regra dos Dales.
+
+— Pois ainda bem, careca. Ia dar um trabalho do caralho me livrar de todas essas testemunhas.
+
+O barbudo levantou o copo, rindo.
+
 — O Genrir ia pedir outro baralho, irmão.
 
 — Ia pedir pra você apostar a porra da orelha que sobrou — disse Kord.
@@ -868,7 +908,7 @@ Ele riu. Kurt acompanhou-o até o elevador, e o barbudo foi comigo até a regiã
 
 Na volta seguinte, a Hex veio nos procurar. A Andrômeda tava pronta pra seguir viagem.
 
-Fui com o Hardman até a doca. Hex me abraçou, e o Grall apertou meu braço de metal antes de subir a rampa com o Tessel.
+Fui com o Hardman até a doca. Hex me abraçou, e o Grall apertou meu braço de metal. Tessel mostrou ao Hardman uma confirmação de recebimento no painel. Mizar tinha recebido a parte das gravações de Valon que conseguíramos recuperar e mandara agradecer. O engenheiro sorriu e pediu que lhe mandasse um abraço. Os dois subiram a rampa.
 
 Kurt ficou do lado de fora, com a bolsa junto aos pés. Olhou pros companheiros e depois pro Hardman.
 
@@ -970,7 +1010,7 @@ Sentei no posto ao lado do sujeito. A Samara confirmou que os responsáveis pela
 
 As velas começaram a se abrir.
 
-Olhei pras estrelas.
+Olhei pras estrelas. Ajeitei o colar sob a camisa.
 
 Havia espaço suficiente naquela cabine pra um monte de gente. Hardman aproximou o próprio painel do meu, como costumava fazer quando queria me mostrar alguma coisa sem precisar levantar. Fiquei olhando pras duas cartas.
 
