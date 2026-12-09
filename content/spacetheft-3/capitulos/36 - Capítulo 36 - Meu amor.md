@@ -140,7 +140,7 @@ O androide aproximou o rosto do dela. Ficou algum tempo examinando as informaç�
 
 Hardman pediu que aproximássemos a cadeira. Retirou uma ferramenta e tentou abrir a proteção que havia se partido junto à lateral da mulher. Tinha umas conexões que o sujeito não conseguia identificar, e o Seel tentou mostrar-lhe as que reconhecia.
 
-A Vivian olhou pra Silver.
+Pedi ao morador que procurasse alguém da enfermaria. A Vivian olhou pra Silver.
 
 A menina havia ficado junto ao Kord. Quando viu a ruiva se afastar um pouco pra deixar espaço pro engenheiro, aproximou-se da Galáxia.
 
@@ -274,9 +274,9 @@ Ficamos ali até que o morador voltasse com dois funcionários da enfermaria. Tr
 
 Hardman pediu aos funcionários que arranjassem outro apoio pro sujeito. Um deles foi buscar uma cadeira no corredor. O Seel esperou até que pudessem levá-lo junto com ela.
 
-A Vivian fez sinal pra que o Kord fosse com Silver. A menina soltou a roupa da ruiva, estendeu a mão pro careca e deixou que o sujeito a ajudasse a ficar de pé.
+A Vivian fez sinal pra que o Kord fosse com Silver e colocou a menina no chão. Silver soltou a roupa da ruiva e segurou a mão do careca.
 
-Fiquei com o engenheiro.
+Fiquei com o engenheiro. Ele recolocou os óculos.
 
 — Vamos pra enfermaria — disse ele.
 
@@ -318,7 +318,7 @@ Perguntei à Sifra se tinha visto a Amanda. A mulher disse que a garota havia id
 
 — Deixa ela ficar lá, querida. Se quiser falar comigo, pede que me chame.
 
-Na volta seguinte, Hardman conseguiu ir comigo até o núcleo de comando. Zekko e Samara nos acompanharam. Tive de andar devagar, pois a Sifra havia mandado que não fizesse força. O engenheiro havia comparado os registros antigos do Astrolábio com a estrutura que ainda existia no interior da Lebargan. Encontramos a entrada que a chave permitia liberar.
+Na volta seguinte, Hardman conseguiu ir comigo até o núcleo de comando. Zekko, Samara e Dock nos acompanharam. Tive de andar devagar, pois a Sifra havia mandado que não fizesse força. O engenheiro havia comparado os registros antigos do Astrolábio com a estrutura que ainda existia no interior da Lebargan. Encontramos a entrada que a chave permitia liberar.
 
 A peça encaixou. Quando a entrada se abriu e o painel reconheceu a autorização, retirei a chave. Uma projeção apareceu sobre o painel do núcleo, com as permissões de comando.
 
@@ -348,8 +348,6 @@ O Dock ficou olhando pro corredor.
 
 — Agora você pode ir pra onde quiser, cara.
 
-O rapaz olhou pro corredor.
-
 Samara olhou pro painel.
 
 — Precisaremos de gente para manter os postos ocupados. Alguns aceitaram continuar até terminarmos os resgates. Outros querem saber quem vai responder pelas decisões daqui pra frente.
@@ -364,7 +362,7 @@ O Dock pegou o painel que tinha trazido com a relação das crianças.
 
 — Vou lá ajudar o Briggs.
 
-O rapaz saiu. Fiquei olhando pro painel. O Hardman pediu que retirasse a chave e a guardasse junto com a outra.
+O rapaz saiu. Fiquei olhando pro painel. O Hardman pediu que conferisse se as duas chaves estavam bem guardadas.
 
 — Precisaremos organizar as autorizações de operação, Jasmey. Não podemos deixar qualquer pessoa controlar as instalações.
 
