@@ -438,7 +438,7 @@ Malvox bateu a mão no meu ombro.
 
 — Badrock — chamou Genrir. — O O’reilly tá dizendo que não vai entrar lá de novo.
 
-O barbudo tinha razão. A plataforma estava avariada, as caixas continuavam soltas e não tínhamos equipamento suficiente pra recuperar o restante sem arriscar outra pancada. Tirei as mãos dos controles. Seel conferiu a alimentação dos propulsores.
+O barbudo tinha razão. O recipiente que Ruby queria também tinha ficado lá dentro. A plataforma estava avariada, as caixas continuavam soltas e não tínhamos equipamento suficiente pra recuperar o restante sem arriscar outra pancada. Tirei as mãos dos controles. Seel conferiu a alimentação dos propulsores.
 
 — A unidade defeituosa permanece isolada. A embarcação está em trajetória estável neste momento.
 
