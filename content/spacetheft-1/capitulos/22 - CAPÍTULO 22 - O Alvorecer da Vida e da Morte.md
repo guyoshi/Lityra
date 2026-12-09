@@ -4,7 +4,7 @@ Abri os olhos e dei de cara com Kord. O careca tava tão perto que consegui cont
 
 Tentei me levantar. Senti uma dor no abdome e Vivian me empurrou de volta pelo ombro.
 
-Meu chapéu tava amassado sobre a mesa ao lado. Estiquei a mão pra pegar, mas não consegui chegar até ele.
+Meu chapéu tava amassado sobre a mesa ao lado, fora da mochila do traje. Estiquei a mão pra pegar, mas não consegui chegar até ele.
 
 Hardman se inclinou pra verificar o painel junto à cama. Tinha os olhos vermelhos e o macacão manchado de graxa.
 
@@ -82,7 +82,7 @@ Kord apontou pro corredor.
 
 Esperei até Hardman permitir que me levantasse. Buni me ofereceu o braço e fomos devagar até o compartimento de carga. Kord abriu a porta.
 
-Tinha placas de gerbe presas aos suportes de carga. Uma delas tinha se soltado durante a fuga e tava encostada na parede. Perderíamos uma parte considerável do tesouro que havíamos posto na Fogo Pálido, mas a Princesa ainda carregava uma fortuna.
+Tinha placas de gerbe presas aos suportes de carga. Uma delas tinha se soltado durante a fuga e tava encostada na parede. Tínhamos perdido uma parte considerável do tesouro que havíamos posto na Fogo Pálido, mas a Princesa ainda carregava uma fortuna.
 
 Pensei no chão da Aurora. Naquela porra de planeta inteiro que tínhamos acabado de ver desaparecer.
 
@@ -158,7 +158,7 @@ Apertei o orbe na palma da mão e murmurei a palavra que tinha decifrado.
 
 A criaturinha parou de se mover. O vidro perdeu a forma, e o objeto começou a se reorganizar entre meus dedos. Quando consegui abrir a mão, tinha uma chave sobre ela. Metal escuro e corroído. Dois arcos desiguais, a ponta em forma de arpão, três dentes e o último em gancho. PR.
 
-Aproximei a chave do rosto. Reconheci até as marcas de ferrugem. Era idêntica à que Jelles tinha me mostrado em Belzetar. Idêntica. O velho tinha me entregado outra chave da Lebargan. A que Jelles guardara em Belzetar devia ter sido destruída com a torre. E eu tinha uma na mão.
+Aproximei a chave do rosto. Reconheci até as marcas de ferrugem. Era idêntica à que Jelles tinha me mostrado em Belzetar. Idêntica. O velho tinha me entregado outra chave da Lebargan. Imaginei que a que Jelles guardara em Belzetar tivesse sido destruída com a torre. E eu tinha uma na mão.
 
 — Onde conseguiu isso? — perguntou Amanda.
 
@@ -172,7 +172,7 @@ Um aviso apareceu no painel. Os campos da Lebargan estavam voltando a funcionar.
 
 — Como? — Amanda se inclinou sobre os controles. — Jelles tá morto!
 
-Uma transmissão Dale abriu na frequência geral. Reconheci o convés exterior da Lebargan no visor. Uma mulher de roupas brancas segurava um homem pelos cabelos. Tinha uma queimadura que atravessava o lado direito do rosto, parte dos dentes expostos e o olho cego. Os cabelos encaracolados, negros e brancos, moviam-se devagar sob a baixa gravidade. Na outra mão, segurava um facão prateado. A câmera mostrou o rosto do prisioneiro.
+Uma transmissão Dale abriu na frequência geral. Reconheci o convés exterior da Lebargan no visor. Uma mulher de túnica e manto brancos, longos e esfarrapados, segurava um homem pelos cabelos. Tinha uma queimadura que atravessava o lado direito do rosto, parte dos dentes expostos e o olho direito branco e fosco, sem pupila. Os cabelos encaracolados, negros e brancos, estavam soltos, como os de quem acabara de sair do leito, e moviam-se devagar sob a baixa gravidade. Um cinto de bronze com correntes prendia o manto na cintura, e uma braçadeira escura cobria o pulso. Na outra mão, segurava um facão prateado. A câmera mostrou o rosto do prisioneiro.
 
 — Eric! — Amanda gritou.
 
@@ -238,7 +238,7 @@ Genrir ajeitou a roupa perto do curativo.
 
 Buni olhou pro chão. Vivian tocou o braço dele.
 
-— Buni, e a Madame? Você não precisa desistir de ir atrás dela por nossa causa.
+— Buni, e a Madame? Você não precisa desistir de ir atrás dela por nossa causa — falei.
 
 — Ainda vou encontrar ela. Mas não quero abandonar vocês.
 
