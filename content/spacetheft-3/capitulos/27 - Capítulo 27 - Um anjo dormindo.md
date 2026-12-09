@@ -178,7 +178,7 @@ Apontou pra uma embarcação que tinha uma parte dourada junto ao casco.
 
 Sorri um pouquinho. A mulher ficou olhando pra mim.
 
-Luna ficou olhando pra nave mais um pouco. Quando se levantou, precisou apoiar a mão sobre a mesa. Ofereci meu braço.
+Ela voltou a olhar pras naves. Quando se levantou, precisou apoiar a mão sobre a mesa. Ofereci meu braço.
 
 — Tá se sentindo bem, princesa?
 
@@ -386,11 +386,11 @@ Ninguém respondeu.
 
 O sujeito tirou a proteção que usava sobre a cabeça e ficou parado junto à entrada. Quando conseguiu chegar perto da cama, apoiou uma das mãos sobre o encosto e começou a chorar.
 
-Afastei-me pra deixar que a Hex se aproximasse. A mulher sentou-se no lugar que eu ocupava. Tessel foi buscar uma cadeira pro Grall.
+Deixei a mão da Luna sobre a cama e me afastei pra deixar que a Hex se aproximasse. A mulher sentou-se no lugar que eu ocupava. Tessel foi buscar uma cadeira pro Grall.
 
 Fiquei olhando pros quatro. Tinham passado muito tempo viajando com a Luna, muito mais do que eu. Sabiam de coisas a respeito dela que nunca tive a oportunidade de perguntar.
 
-Deixei a mão da mulher sobre a cama e saí do quarto.
+Saí do quarto.
 
 Desci a escada devagar. Tive vontade de chamar o Hardman. Nem sabia o que ia dizer pra ele. Fiquei um tempinho junto ao comunicador do corredor, mas acabei me afastando. A Hex e os outros ainda tavam lá em cima. Queria ficar sozinho.
 
