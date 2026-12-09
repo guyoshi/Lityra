@@ -1,4 +1,4 @@
-Hardman levou quase uma volta pra terminar o aparelho. Quando finalmente anunciou que tava pronto, tinha fuligem até nas sobrancelhas. Passou esse tempo soldando microcircuitos, recalibrando cristais de energia e programando sequências que eu não fazia a menor ideia de pra que serviam. Umas duas vezes, o aparelho começou a soltar faísca. Em outra, Hardman precisou largá-lo depressa porque tava quente demais. Buni entrou na frente do painel pra esconder a fumaça de um guarda, e eu comecei a discutir com Kord sobre quem tinha deixado uma ferramenta fora do lugar. Pelo menos aquela discussão nem precisou ser ensaiada.
+Devolvi a célula a Hardman assim que tivemos uma oportunidade nas máquinas. Ele levou quase uma volta pra terminar o aparelho. Quando finalmente anunciou que tava pronto, tinha fuligem até nas sobrancelhas. Passou esse tempo soldando microcircuitos, recalibrando cristais de energia e programando sequências que eu não fazia a menor ideia de pra que serviam. Umas duas vezes, o aparelho começou a soltar faísca. Em outra, Hardman precisou largá-lo depressa porque tava quente demais. Buni entrou na frente do painel pra esconder a fumaça de um guarda, e eu comecei a discutir com Kord sobre quem tinha deixado uma ferramenta fora do lugar. Pelo menos aquela discussão nem precisou ser ensaiada.
 
 Kord, O’reilly e Buni já sabiam do plano. O’reilly não parava de falar que ia reencontrar a mãe. Toda vez que tocava no assunto, prendia os cabelos loiro-escuros num rabo de cavalo e abria aquele sorriso no meio da barba. O sujeito já tava quase descrevendo a comida que ia encontrar em casa.
 
@@ -50,7 +50,7 @@ Ele apertou os lábios e voltou a bater no ferro torto.
 
 — Beleza. E as armas? E a comida? A gente pode passar um tempão no espaço sem achar lugar pra pousar.
 
-— Kord cuidou das armas. Foi designado para a manutenção de uma nave há duas voltas e levou algumas no saco de ferramentas. Quanto à comida, Buni conseguiu roubar pães no almoço de ontem. Estão bem embalados, debaixo da nossa cama.
+— Kord cuidou das armas. Foi designado para a manutenção de uma nave há duas voltas e levou algumas no saco de ferramentas. Quanto à comida, Buni conseguiu roubar pães no almoço da volta passada. Estão bem embalados, debaixo da nossa cama.
 
 — Então era isso que eu tava sentindo à noite! Achei até que alguém tivesse arranjado coisa melhor pra comer.
 
@@ -230,7 +230,7 @@ Os motores ligaram e a nave começou a se mover na direção da saída da Fera. 
 
 A comporta fechou antes que pudesse ouvir a resposta inteira. Corri pro interior da nave e atravessei a segunda comporta. Finalmente, a gente decolou.
 
-Corri pelo corredor central até a cabine. Hardman tava no painel de navegação. Kord e Buni estavam afivelados à direita, Vivian e O’reilly à esquerda.
+Corri pelo corredor central até a cabine, guardando a arma que tinha tomado de Alekta no cinto. Hardman tava no painel de navegação. Kord e Buni estavam afivelados à direita, Vivian e O’reilly à esquerda.
 
 — Onde está Alekta? — perguntou Hardman.
 
@@ -256,7 +256,7 @@ Vivian soltou um som e apontou pro vidro lateral. Quando olhei, vi duas naves me
 
 — Se continuarmos de costas para aquelas naves, não chegaremos longe.
 
-Empurrei Hardman pro lado e sentei no comando.
+Hardman soltou o cinto quando me viu tentar alcançar os controles. Empurrei o sujeito pro lado e sentei no comando, afivelando o meu.
 
 — Pode até ter pilotado umas dezenas de naves, meu amigo, mas já comandei centenas. Deixa comigo.
 
@@ -294,7 +294,7 @@ Esperei alguns ectons, conferi o radar mais uma vez e olhei pros meus companheir
 
 — Não abuse da sorte — disse O’reilly.
 
-Buni soltou uma gargalhada. Me levantei e abri os braços. Hardman tava com as mãos no rosto. Olhei de um pro outro. Finalmente tinha uma plateia à altura.
+Buni soltou uma gargalhada. Soltei o cinto, me levantei e abri os braços. Hardman tava com as mãos no rosto. Olhei de um pro outro. Finalmente tinha uma plateia à altura.
 
 — Sete órbitas — disse O’reilly. — Sete órbitas naquela merda.
 
@@ -372,7 +372,7 @@ Buni olhou pro Hardman. Depois assentiu, meio sem jeito.
 
 — Deixar a gente? — Kord riu. — Desde quando essa nave é tua? A gente acha um lugar seguro, arranca o rastreador, vende a nave e divide o dinheiro. Depois você faz o que quiser com a tua parte.
 
-Me levantei e apontei a arma pra ele. O’reilly sacou a própria arma e apontou pra mim. Hardman ergueu as mãos. Vivian se encolheu no assento, com a mão na boca.
+Apontei a arma pra ele. O’reilly sacou uma das armas que Kord tinha escondido na nave e apontou pra mim. Hardman ergueu as mãos. Vivian se encolheu no assento, com a mão na boca.
 
 — Isso não é um negócio, porra.
 
@@ -382,7 +382,7 @@ Me levantei e apontei a arma pra ele. O’reilly sacou a própria arma e apontou
 
 — CHEGA! Acabamos de fugir daquele inferno e vocês já querem se matar? Somos seis pessoas e temos uma nave. Cada um tem seus motivos. A decisão é de todos, pelo menos por enquanto.
 
-Olhei pro O’reilly, que continuava com a arma apontada. Baixei a minha. Não ia conseguir chegar à Aurora se acabasse comprando briga com todos aqueles sujeitos. Principalmente com Hardman.
+Olhei pro O’reilly, que continuava com a arma apontada. Baixei a minha e guardei a arma. O’reilly fez o mesmo. Não ia conseguir chegar à Aurora se acabasse comprando briga com todos aqueles sujeitos. Principalmente com Hardman.
 
 — Mas como a gente vai decidir? — perguntou Buni.
 
@@ -592,7 +592,7 @@ A estrela negra que irá lhes levar
 
 Yo ho ho e um Necroriano”
 
-Depois da canção, fomos catar o que Kord tinha trazido pra comer. Tinha uns pães amassados e comida que eu preferia não identificar. O’reilly encontrou um copo de metal no armário da nave e encheu de água pra mim. Bebi, larguei o copo na mesa e bati de leve na borda com a unha do dedo de metal.
+Depois da canção, fomos catar o que Buni tinha conseguido trazer pra comer. Tinha uns pães amassados e comida que eu preferia não identificar. O’reilly encontrou um copo de metal no armário da nave e encheu de água pra mim. Bebi, larguei o copo na mesa e bati de leve na borda com a unha do dedo de metal.
 
 Tlic.
 
@@ -696,7 +696,7 @@ Corri pro painel. Sumatram tava a poucos ectons de distância. Hardman acendeu a
 
 — Desacelerando a dobra antes que a gente bata nos detritos do sistema.
 
-— Sumatram não tem Cerca de Dobra. Mundos ricos costumam instalar uma. O ruído da cerca desestabiliza a bolha na borda do sistema, e depois são três dias de propulsão convencional até o porto.
+— Sumatram não tem Cerca de Dobra. Mundos ricos costumam instalar uma. O ruído da cerca desestabiliza a bolha na borda do sistema, e depois são três voltas de propulsão convencional até o porto.
 
 — Por isso pirata gosta de Sumatram.
 
