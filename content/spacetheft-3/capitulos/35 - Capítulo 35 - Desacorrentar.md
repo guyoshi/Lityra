@@ -246,21 +246,21 @@ Vi a mesa outra vez. Dessa vez, uma mão adulta puxava o cordão, e a menina tav
 
 Nastácia arregalou o olho.
 
-A imagem mudou. Havia uma mulher deitada numa instalação do Império Prateado. Do outro lado de um vidro, uma moça batia com as mãos contra a proteção. Conhecia aquele rosto das fotografias antigas da Lebargan. Nastácia.
+A imagem mudou. Havia uma mulher deitada numa instalação do Império Prateado. Do outro lado de um vidro, uma menina de umas dez órbitas batia com as mãos contra a proteção. Reconheci o rosto das fotografias antigas da Lebargan. Nastácia.
 
 — Mãe!
 
 O funcionário junto ao equipamento falou com a mulher deitada.
 
-— Se prosseguirmos, a jovem não poderá voltar à vida que tem agora.
+— Se prosseguirmos, a menina não poderá voltar à vida que tem agora.
 
 Ela olhou pra filha.
 
 — Quero continuar vivendo.
 
-Vi a moça se debatendo sobre outro leito. Depois, um teto branco. Uma mão jovem se ergueu diante de uma superfície prateada e tocou o rosto refletido nela.
+Vi a menina se debatendo sobre outro leito. Depois, um teto branco. Uma mão pequena se ergueu diante de uma superfície prateada e tocou o rosto refletido nela.
 
-O mesmo rosto da moça.
+O mesmo rosto da menina.
 
 — Senhora Belin?
 
