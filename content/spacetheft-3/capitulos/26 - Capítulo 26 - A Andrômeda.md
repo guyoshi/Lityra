@@ -364,7 +364,7 @@ Assenti.
 
 — Fui atrás dele depois da missão. Quando cheguei ao conselho, o Jelles já tinha mandado o sujeito pro retiro.
 
-Vek ficou olhando pra minha cara. Abriu o registro de execução do retiro. A ordem de retiro do Lowell constava como cumprida.
+Vek ficou olhando pra minha cara. Abriu o registro do retiro de Lowell. A ordem constava como cumprida.
 
 Vek virou o painel. A análise original identificava benzeno sob a rocha. Havia outra versão, autorizada pelo Jelles, que indicava água. O Lowell não tinha se enganado porra nenhuma.
 
