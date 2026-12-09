@@ -6,7 +6,7 @@ O feniciniano tentava recuperar a imagem das câmeras externas. Uma fileira de e
 
 — DESLIGUE OS PROPULSORES! Não tem espaço, Jasmey!
 
-Soltei os controles. A cápsula girou e Luna ficou com uma das pernas presa entre duas caixas que haviam se soltado. Hardman tentava alcançar o painel auxiliar quando o espaço iluminado pelos faróis começou a diminuir. Vi as dobras de uma parede avermelhada se esticarem em volta do casco. Uma baba grossa se acumulou nos cantos da janela, e a passagem se fechou atrás de nós.
+Desliguei os propulsores. A cápsula girou e Luna ficou com uma das pernas presa entre duas caixas que haviam se soltado. Hardman tentava alcançar o painel auxiliar quando o espaço iluminado pelos faróis começou a diminuir. Vi as dobras de uma parede avermelhada se esticarem em volta do casco. Uma baba grossa se acumulou nos cantos da janela, e a passagem se fechou atrás de nós.
 
 Senti um aperto começar do lado dos propulsores e percorrer a cápsula até onde eu tava sentado. Fomos empurrados adiante. O tecido afrouxou um pouquinho e tornou a nos apertar mais atrás. Lembrei-me do tersário que quase comeu a gente na Princesa do Inverno. Perguntei ao Hardman se a cápsula tinha algum equipamento de contenção ou de resfriamento que pudesse fazer a criatura nos largar.
 
@@ -88,7 +88,7 @@ Olhou pra mim. Tive vontade de reclamar daquela última parte, mas peguei o outr
 
 Nunca levei tanto tempo pra vestir um traje.
 
-O cotovelo da prótese emperrou na manga rígida. Luna precisou me ajudar a encaixar a proteção, e fiquei esperando Hardman terminar de conferir a vedação enquanto ela prendia o cabelo dentro do capacete. Os trajes de inspeção tinham um campo próprio nas articulações, independente dos sistemas da cápsula. O engenheiro conferiu a carga dos dois, verificou os carretéis junto à escotilha e os engates dos cabos em nossos trajes.
+Deixei o chapéu sobre o assento. O cotovelo da prótese emperrou na manga rígida. Luna precisou me ajudar a encaixar a proteção, e fiquei esperando Hardman terminar de conferir a vedação enquanto ela prendia o cabelo dentro do capacete. Os trajes de inspeção tinham um campo próprio nas articulações, independente dos sistemas da cápsula. O engenheiro conferiu a carga dos dois, verificou os carretéis junto à escotilha e os pontos de engate nos trajes.
 
 — Cuidado com os cabos perto das dobras. Se prenderem, me avisem antes de puxar. Mantenham a comunicação aberta.
 
@@ -106,7 +106,7 @@ Um animal comprido apareceu debaixo de uma das carapaças. Tinha parte da pele e
 
 — Luna, olha isso aqui.
 
-Ela aproximou a lanterna. Tentou afastar o material com a luva, mas o bicho já mal mexia a cauda. Uma contração fez o líquido correr entre nós. Agarrei-a pela cintura enquanto ela se segurava num suporte.
+Ela aproximou o capacete pra iluminar o bicho. Tentou afastar o material com a luva, mas o bicho já mal mexia a cauda. Uma contração fez o líquido correr entre nós. Agarrei-a pela cintura enquanto ela se segurava num suporte.
 
 — Deixa, querida. A gente precisa sair daqui antes de acabar igual a ele.
 
@@ -136,7 +136,7 @@ Luna tentou alcançar um dos fechos do cinto, mas a armação tinha dobrado sobr
 
 — Lias, tem como tirar o homem daqui?
 
-Hardman pediu que não deslocássemos a placa. O corpo tava preso debaixo dela e não havia espaço pra transportá-lo pela câmara de saída. Luna ainda ficou olhando pro assento. Passei a lanterna pela lateral da embarcação, procurando alguma identificação que pudéssemos levar. Tessel pediu que mantivesse a luz sobre uma série de marcas na parede.
+Hardman pediu que não deslocássemos a placa. O corpo tava preso debaixo dela e não havia espaço pra transportá-lo pela câmara de saída. Luna ainda ficou olhando pro assento. Virei o capacete pra iluminar a lateral da embarcação, procurando alguma identificação que pudéssemos levar. Tessel pediu que mantivesse a luz sobre uma série de marcas na parede.
 
 Foi aí que vi um estojo cinzento atrás de uma placa de metal. Tessel reconheceu as inscrições pela imagem do capacete.
 
@@ -144,7 +144,7 @@ Foi aí que vi um estojo cinzento atrás de uma placa de metal. Tessel reconhece
 
 — Se não tiver nada dentro dessa porra...
 
-Luna segurou a lanterna pra que pudesse ver os fechos. Uma das travas tava emperrada. Tentei movê-la com a mão de metal e não consegui. Ela enfiou a luva por trás da placa e me pediu que sustentasse o peso enquanto tentava liberar o recipiente.
+Luna virou o capacete pra iluminar os fechos. Uma das travas tava emperrada. Tentei movê-la com a mão de metal e não consegui. Ela enfiou a luva por trás da placa e me pediu que sustentasse o peso enquanto tentava liberar o recipiente.
 
 Luna soltou a primeira trava e puxou o estojo um pouco pra frente. Enfiou os dedos na segunda e conseguiu liberá-la.
 
@@ -166,7 +166,7 @@ A lanterna que deixara junto à escotilha apareceu finalmente no meio da água. 
 
 A tampa fechou. Tive de ficar do lado de fora enquanto ela passava pelo processo de retorno. O indicador do meu traje começou a apitar. Olhei pro visor e vi que a reserva de ar tava chegando à faixa que o Hardman tinha mandado evitar. A parede se moveu outra vez. Prendi os pés no suporte e abracei o casco, rezando pra que a porra da escotilha abrisse logo.
 
-Quando a luz de entrada acendeu, nunca fiquei tão feliz de ver um buraco na vida. Entrei. Hardman fechou a escotilha e começou a retirar o líquido da câmara. O muco que cobria minha luva ficou grudado na parede. Mesmo depois que a água sumiu, uma porção daquela baba continuou escorrendo do traje.
+Quando a luz de entrada acendeu, nunca fiquei tão feliz de ver um buraco na vida. Recolhi a lanterna portátil e entrei. Hardman fechou a escotilha e começou a retirar o líquido da câmara. O muco que cobria minha luva ficou grudado na parede. Mesmo depois que a água sumiu, uma porção daquela baba continuou escorrendo do traje.
 
 O cheiro veio assim que o engenheiro abriu a tampa interna e soltou meu capacete. Um azedo do caralho misturado com o fedor de animal apodrecido. Luna já tava sentada perto da passagem, tentando tirar uma pasta amarelada da própria manga com um pano. Quando Hardman me ajudou a sair do traje, uma das luvas roçou a calça dele.
 
@@ -180,7 +180,7 @@ Tentei tirar a bota sem me apoiar na parede e quase caí. Tessel veio me ajudar.
 
 Luna começou a rir e precisou tapar o nariz. Hardman recolheu os trajes na câmara, lavou as partes contaminadas com a água de limpeza e pediu que usássemos os panos e o pouco material de descontaminação que havia a bordo. Tava com a pele do pulso esquerdo ardendo onde uma gota escorrera ao tirar a luva. Lavei a região até parar de arder. O engenheiro guardou os panos num recipiente fechado. A água de limpeza não ia durar muito se continuássemos daquele jeito. O cheiro continuou na cabine.
 
-O estojo estava sobre uma superfície que Luna havia coberto com material de proteção. Hardman limpou-o, verificou a vedação e utilizou um dos instrumentos que trouxera da Andrômeda para conferir a pressão interna. Só então abriu o recipiente.
+Recuperei meu chapéu e fui ver o estojo. Estava sobre uma superfície que Luna havia coberto com material de proteção. Hardman limpou-o, verificou a vedação e utilizou um dos instrumentos que trouxera da Andrômeda para conferir a pressão interna. Só então abriu o recipiente.
 
 Esperava encontrar uma máquina enorme. Depois de toda aquela confusão, pelo menos alguma coisa do tamanho do Hardman. O objeto cabia na palma da minha mão, com três anéis metálicos encaixados em torno de uma peça central escura. Os anéis podiam se recolher junto ao corpo do instrumento. Tessel conferiu as inscrições enquanto Hardman examinava uma conexão na parte inferior.
 
@@ -190,7 +190,7 @@ Esperava encontrar uma máquina enorme. Depois de toda aquela confusão, pelo me
 
 O engenheiro conectou o instrumento ao painel. Uma pequena imagem surgiu na tela. Parecia a estrutura de uma embarcação sem o revestimento externo. Tessel encontrou a identificação junto à imagem e abriu a relação dos registros. Havia informações de dezenas de naves, algumas bastante antigas. Hardman encontrou a Fera Sideral e abriu o arquivo.
 
-Reconheci a estrutura central que Mizar tinha mostrado no entreposto. Faltava vários compartimentos que lembrava ter visto quando estava preso lá dentro.
+Reconheci a estrutura central que Mizar tinha mostrado no entreposto. Faltavam vários compartimentos que lembrava ter visto quando estava preso lá dentro.
 
 — Hardman, olha ali. Aquela parte que o Kord...
 
