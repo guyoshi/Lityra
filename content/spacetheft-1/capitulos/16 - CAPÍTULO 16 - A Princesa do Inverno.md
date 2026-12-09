@@ -12,7 +12,7 @@ Eric sorriu por baixo das sobrancelhas grossas. Tinha os mesmos olhos pequenos, 
 
 — Então pode pedir que ele tire a arma do pescoço de Buni?
 
-Eric olhou pro Buni, soltou o braço dele e baixou a arma. Buni correu pra perto de Hardman, esfregando o pescoço.
+Eric olhou pro Buni, soltou o braço dele e baixou a arma. Buni correu pra perto de Hardman, esfregando o pescoço. Guardei a pistola.
 
 Estendi a mão e tirei o chapéu da cabeça do Eric.
 
@@ -162,7 +162,7 @@ Ela apontou outra vez, sem tirar os olhos dele.
 
 — Deixe-a examinar o olho — disse Hardman. — Acho que percebeu alguma coisa.
 
-Eric não cedeu. Kord avançou quando ele fez menção de erguer a pistola. O’reilly segurou o pulso dele e tomou a arma. O olho escapou da outra mão e Vivian o apanhou antes que caísse no chão. Kord prendeu o braço do Eric.
+Eric não cedeu. Kord avançou quando ele levou a mão à pistola. O’reilly segurou o pulso dele e tomou a arma. O olho escapou da outra mão e Vivian o apanhou antes que caísse no chão. Kord prendeu o braço do Eric.
 
 — MAS QUE...
 
@@ -174,7 +174,7 @@ Por um momento, achei que tivesse visto feixes minúsculos de luz dentro dos olh
 
 — Apague a luz, Kord.
 
-O careca chegou ao interruptor. No escuro, dava pra enxergar o raio púrpura com muito mais nitidez.
+O careca soltou o braço do Eric e chegou ao interruptor. No escuro, dava pra enxergar o raio púrpura com muito mais nitidez.
 
 Hardman se aproximou, sem tocar no olho.
 
@@ -192,7 +192,7 @@ Vivian fez alguns sinais pro Kord, apontando pro olho e depois pro teto.
 
 — A Aurora — dissemos eu e Eric ao mesmo tempo.
 
-Vivian assentiu. Kord soltou Eric, O’reilly devolveu a pistola depois de receber um aceno do Hardman, e Vivian estendeu o olho ao dono. O sujeito demorou um instante pra pegá-lo.
+Vivian assentiu. O’reilly devolveu a pistola depois de receber um aceno do Hardman, e Vivian estendeu o olho ao dono. O sujeito demorou um instante pra pegá-lo. Kord acendeu a luz novamente.
 
 Lembrei do úrgalo que a Engenheira tinha trazido de volta à vida em Dekraaz. Era ela que o Jelles queria encontrar. Se tivesse conseguido, talvez já estivesse na Aurora.
 
@@ -232,7 +232,7 @@ Hardman olhou pro braço de metal que eu apoiava na mesa.
 
 — Nenhuma liga metálica sobrevive à energia de uma supernova ou à força gravitacional de um buraco negro. A Lebargan não é indestrutível.
 
-Kord bateu as mãos nos joelhos e se levantou do sofá.
+Kord bateu as mãos uma na outra.
 
 — Chega. Vamos buscar o tesouro e entregar a parte do Mestre. Não quero cruzar com uma Sombra Cósmica porque vocês dois resolveram brincar de guerra.
 
@@ -244,7 +244,7 @@ O careca se aproximou da mesa.
 
 — Medo? O teu capitão vai trazer a Lebargan inteira atrás de nós. E você sabe o que aquela nave pode fazer. Eu quero sair vivo da Aurora. Não tô disposto a morrer pra ajudar você a se vingar.
 
-O’reilly tirou os pés do sofá.
+O’reilly se aproximou da mesa.
 
 — Irmão, se a Lebargan chegar antes de a gente tirar o gerbe, não sobra nada pro Mestre. Nem pra nós. Uma coisa de cada vez.
 
@@ -254,7 +254,7 @@ Buni soltou uma risada nervosa. Ninguém acompanhou.
 
 Hardman apoiou as mãos na mesa.
 
-— Você não está sozinho nisso, Jasmey. Não somos Dales. Não temos os recursos da Lebargan. Alguns de nós mal voltaram a ver as estrelas depois de anos de cativeiro.
+— Você não está sozinho nisso, Jasmey. Não somos Dales. Não temos os recursos da Lebargan. Alguns de nós mal voltaram a ver as estrelas depois de órbitas de cativeiro.
 
 Bati a mão de metal na mesa. O barulho fez todo mundo se calar.
 
@@ -306,7 +306,7 @@ Ele riu pelo nariz.
 
 — Tomara.
 
-— Amanhã o Mestre entrega a nave. Aí traçamos a rota.
+— Na próxima volta o Mestre entrega a nave. Aí traçamos a rota.
 
 Eric se ajeitou no sofá. Disse que não precisava de cobertor. Ótimo, porque eu não ia dar o meu. Dormi até ouvir um grito vindo do corredor no turno claro.
 
@@ -390,7 +390,7 @@ O Mestre Estelar apareceu antes que eu alcançasse a nave.
 
 Ele fez um sinal pros seguranças. Um deles trouxe um painel fino com o acordo que tínhamos discutido na volta anterior. O’reilly leu as condições enquanto eu conferia a embarcação atrás do mercador. Cinquenta por cento do tesouro, entrega da nave e obrigação de retornar com a parte combinada. Hardman pediu pra ver o documento também.
 
-Hardman ficou ao meu lado, ajeitando a gola. Tinha passado a volta anterior inteira falando da Carta Estelar. Olhei pro Mestre e depois pra ele.
+Hardman ficou ao meu lado, ajeitando a gola. Lembrei da empolgação dele quando soube quem tinha criado a Carta Estelar. Olhei pro Mestre e depois pra ele.
 
 — Esse aqui queria te fazer umas perguntas sobre a Carta.
 
@@ -436,11 +436,11 @@ Ele tirou os óculos pra observar melhor.
 
 Ele acompanhou a luz até a estrutura da cúpula. Hardman começou a explicar o princípio da atração pelo gerbe. O Mestre o ouviu sem interromper, e quando o engenheiro terminou, voltou a examinar Vivian. Ela já tinha afastado a mão do objeto.
 
-Eric guardou o olho. Vivian afastou a mão.
+Eric guardou o olho.
 
 — Estamos prontos pra embarcar.
 
-O Mestre colocou os óculos de volta. Confirmamos o acordo no painel e ele entregou a chave.
+O Mestre colocou os óculos de volta. Confirmamos o acordo no painel e ele me entregou a chave.
 
 — A Princesa do Inverno está à disposição. Voltem diretamente a mim quando encontrarem o tesouro. Boa viagem, Badrock.
 
