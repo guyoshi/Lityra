@@ -68,7 +68,7 @@ Kord aproximou a cadeira. Hardman deixou que o ajudássemos a sentar.
 
 — Depois que soubemos que estava na Lebargan, não recebemos mais nenhuma notícia sua. Achei que não voltaria, Jasmey.
 
-O sujeito tentou colocar os óculos, mas ainda tava chorando. Peguei a armação da mão dele e ajeitei-a em seu rosto.
+O sujeito tirou os óculos pra enxugar o rosto. Quando tentou recolocá-los, ainda tava chorando. Peguei a armação da mão dele e ajeitei-a em seu rosto.
 
 — Desculpa, cara.
 
@@ -186,7 +186,7 @@ Ele ficou olhando pra mim.
 
 — Eu também estou feliz que você tenha saído, Jasmey.
 
-Fiquei mais um tempo junto dele. Contei como a Luna tinha morrido e falei do encontro com a Engenheira na Andrômeda. O sujeito tirou os óculos e ficou escutando. Quando terminei, entreguei-lhe o contato que ela havia deixado.
+Fiquei mais um tempo junto dele. Contei como a Luna tinha morrido e falei do encontro com a Engenheira na Andrômeda. O sujeito tirou os óculos e ficou escutando. Quando terminei, ele voltou a colocá-los e entreguei-lhe o contato que ela havia deixado.
 
 — Quer ver os registros de Silens. A gente precisa falar com ela quando der. Mas não manda os exames da garota sem conversar com ela e com a Vivian.
 
@@ -206,7 +206,7 @@ O sujeito pousou a mão sobre a minha.
 
 — Certamente.
 
-Kord chamou-me da oficina.
+Kord chamou-me de uma das outras bancadas.
 
 — Vem cá, Badrock. A gente precisa te mostrar uma coisa.
 
@@ -314,7 +314,7 @@ Kord aproximou-se.
 
 — Foram os Dales, Kord! Os Dales!
 
-O sujeito soltou minha roupa e bateu com a mão na bancada. Os recipientes que Vivian tinha acabado de guardar caíram no chão. Kord tentou segurar-lhe o braço, e o grandalhão empurrou o careca com tanta força que ele bateu contra o armário.
+O sujeito soltou minha roupa e bateu com a mão na bancada. O que tava sobre a bancada caiu no chão. Kord tentou segurar-lhe o braço, e o grandalhão empurrou o careca com tanta força que ele bateu contra o armário.
 
 — BUNI!
 
@@ -624,7 +624,7 @@ Zekko olhou pras caixas.
 
 — Tá bom. Se os Dales tentarem me botar pra trabalhar pra eles, pelo menos não vou ter ferramenta suficiente.
 
-— Vai lá ajudar o Buni e volta inteiro, porra.
+— Vamos ajudar o Buni e voltar inteiros, porra.
 
 Rigel perguntou onde pretendíamos encontrar a Lebargan. Mostrei a última posição conhecida da nave. Ele examinou a carta e disse que precisaria conversar com o piloto da Boêmia antes de partirmos. Acompanhei-o até o posto de comunicações.
 
