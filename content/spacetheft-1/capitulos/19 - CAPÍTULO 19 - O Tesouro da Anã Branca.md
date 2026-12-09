@@ -1,4 +1,4 @@
-Depois que Hardman e Kord terminaram de reabastecer o circuito de refrigeração, voltamos à dobra. Passei o restante do percurso revezando o comando com Eric. Tava quase dormindo quando Buni me cutucou.
+Depois que Hardman e Kord terminaram de reabastecer o circuito de refrigeração, voltamos à dobra. Vivian cuidou do tornozelo do O’reilly e do peito do Eric durante o percurso. O sujeito já não tava tossindo sangue quando voltou ao comando. Passei o restante da viagem revezando a pilotagem com ele. Tava quase dormindo quando Buni me cutucou.
 
 — Hm?
 
