@@ -58,7 +58,7 @@ O engenheiro fechou os olhos. Lembrou-se de Jasmey junto à escotilha, estendend
 
 Tentou outra vez. O aparelho informou que não fora possível estabelecer a comunicação. Hardman manteve o botão pressionado até que Kord se aproximasse.
 
-Kord se aproximou. Hardman retirou os óculos e tentou limpar o rosto, mas as lágrimas continuavam caindo. Quis pedir ao rapaz que o deixasse sozinho. Em vez disso, agarrou-lhe a mão. Kord sentou-se ao seu lado, com a bolsa apoiada contra a parede, e esperou que ele recuperasse o fôlego.
+Hardman retirou os óculos e tentou limpar o rosto, mas as lágrimas continuavam caindo. Quis pedir ao rapaz que o deixasse sozinho. Em vez disso, agarrou-lhe a mão. Kord sentou-se ao seu lado, com a bolsa apoiada contra a parede, e esperou que ele recuperasse o fôlego.
 
 Quando conseguiu falar, Hardman apontou para a alça improvisada.
 
@@ -76,7 +76,7 @@ O rapaz voltou a olhar para a imagem externa.
 
 — Vamos achar aquele filho da puta, Lias.
 
-Hardman assentiu. Ainda não sabia de que maneira.
+Hardman assentiu e recolocou os óculos. Ainda não sabia de que maneira.
 
 A Costurada pousou numa das plataformas das oficinas externas. Stellar havia encaminhado a posição de dois veículos que os moradores enviaram para receber os sobreviventes. Um deles aguardava perto da entrada da plataforma, e Ulysses vinha no outro, acompanhado de trabalhadores.
 
@@ -168,7 +168,7 @@ Repetiu a solicitação. Durante algum tempo, só receberam a identificação do
 
 Kord tentou perguntar a respeito de O’reilly. O canal foi encerrado.
 
-Hardman olhou para a projeção da comunicação. Pediu que o rapaz guardasse o registro e tentou repetir a informação para si mesmo. Jasmey estava vivo. A última conversa que tinham tido em Noxara lhe voltava à cabeça desde a queda, e durante todo aquele tempo acreditara que talvez nunca pudesse falar com ele outra vez. Afastou os óculos para enxugar os olhos. Galáxia, que havia aguardado junto à entrada, aproximou-se dos dois.
+Hardman olhou para a projeção da comunicação. Pediu que o rapaz guardasse o registro e tentou repetir a informação para si mesmo. Jasmey estava vivo. A última conversa que tinham tido em Noxara lhe voltava à cabeça desde a queda, e durante todo aquele tempo acreditara que talvez nunca pudesse falar com ele outra vez. Afastou os óculos para enxugar os olhos e tornou a ajustá-los no rosto. Galáxia, que havia aguardado junto à entrada, aproximou-se dos dois.
 
 — Escutou o que ele disse, Hardman? Recolheram o Seel.
 
