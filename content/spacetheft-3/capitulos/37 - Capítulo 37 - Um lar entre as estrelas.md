@@ -998,6 +998,10 @@ Aproximei meu banco do dele.
 
 — Então vamos por aí.
 
+Afastei meu painel pra deixar mais espaço pro dele.
+
+— E se achar outro lugar que queira conhecer no caminho, a gente muda a rota, cara.
+
 Hardman sorriu e começou a preparar a rota. Tentei ajudá-lo, mas o engenheiro afastou minha mão quando viu o lugar onde pretendia mexer.
 
 — Por favor, Jasmey. Deixe que eu termine.
