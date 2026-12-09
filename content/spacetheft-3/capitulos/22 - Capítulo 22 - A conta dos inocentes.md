@@ -142,9 +142,7 @@ O androide recuou. Havia uma marca escura na proteção do ombro, mas conseguiu 
 
 Ulysses chamou pelo comunicador. Pediu que o pessoal que ainda estivesse nos níveis mais próximos da entrada atravessasse as pontes e seguisse pra região de cultivo.
 
-Mais dois homens passaram pela abertura. Stellar atirou contra um deles e se abaixou quando ouviu a arma do outro. Seel levantou o braço, mas o indicador ainda estava vermelho.
-
-Seel tornou a baixar o braço antes que precisasse avisá-lo. Peguei a pistola com as duas mãos. Uma descarga atingiu a estrutura atrás da qual eu tava. Senti uns pedaços de material baterem no meu rosto. Porra, tinha saudade nenhuma de ficar preso numa passagem da Lebargan esperando alguém vir buscar a gente.
+Mais dois homens passaram pela abertura. Stellar atirou contra um deles e se abaixou quando ouviu a arma do outro. Seel levantou o braço, mas tornou a baixá-lo antes que precisasse avisá-lo. O indicador ainda estava vermelho. Peguei a pistola com as duas mãos. Uma descarga atingiu a estrutura atrás da qual eu tava. Senti uns pedaços de material baterem no meu rosto. Porra, não tinha saudade nenhuma de ficar preso numa passagem da Lebargan esperando alguém vir buscar a gente.
 
 Stellar apontou pra uma porta junto à parede.
 
@@ -200,7 +198,7 @@ O sujeito olhou pra mim.
 
 — Dá pra chegar na casa de um monte de gente, Badrock.
 
-Stellar chamou os moradores que estavam perto da escada. Dois deles ajudaram a mulher ferida a descer. Entreguei o paralisador ao sujeito que ficou vigiando o prisioneiro e expliquei que o efeito não durava pra sempre. O Ulysses pediu que deixasse a arma com o pessoal dos alojamentos depois de levar o homem pra um lugar seguro. Ulysses conseguiu falar com o pessoal da outra entrada e descobriu que havia homens do Império impedindo os veículos de se aproximarem da cidade.
+Stellar chamou os moradores que estavam perto da escada. Dois deles ajudaram a mulher ferida a descer. Entreguei o paralisador ao sujeito que ficou vigiando o prisioneiro e expliquei que o efeito não durava pra sempre. O Ulysses pediu que deixasse a arma com o pessoal dos alojamentos depois de levar o homem pra um lugar seguro. Em seguida, conseguiu falar com o pessoal da outra entrada e descobriu que havia homens do Império impedindo os veículos de se aproximarem da cidade.
 
 A saída de serviço não podia ser nossa única opção.
 
