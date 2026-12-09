@@ -44,7 +44,7 @@ Hardman perguntou ao Rigel se conseguiriam receber a Carvoeira. O piloto respond
 
 — Tenho de voltar pra Noxara com essa nave, Badrock. Tem gente esperando carga minha lá embaixo.
 
-— Se a Vega arranjar um lugar pra gente descer sem passar por aquelas naves, deixa a gente lá e volta, meu caro.
+— Se a Vega arranjar um lugar pra gente embarcar na Fera sem passar por aquelas naves, deixa a gente lá e volta, meu caro.
 
 Rigel pediu que esperássemos. Vega apareceu na comunicação e mandou o piloto afastar-se da trajetória que havia escolhido. A Fera começou a mudar de direção. O careca acompanhou a indicação no painel e mostrou ao homem a posição que Vega havia encaminhado.
 
@@ -140,7 +140,7 @@ Nastácia olhou pra ele.
 
 — Não negociarei com sua tripulação. O Badrock conhece as condições.
 
-Olhei pro tricórnio. A mulher queria a porra da chave que eu carregava dentro da jaqueta. E agora queria a Fera também. Tinha visto o que os Dales fizeram em Noxara. Se voltasse pra lá sem aquela nave, com que porra de arma ia enfrentar a Lebargan quando levassem mais alguém? A Costurada não tinha condições de chegar perto de uma daquelas torres.
+Olhei pro tricórnio. A mulher queria a porra da chave que eu carregava dentro da jaqueta. E agora queria a Fera também. Tinha visto o que os homens do Império fizeram em Noxara. Se voltasse pra lá sem aquela nave, com que porra de arma ia enfrentar a Lebargan quando levassem mais alguém? A Costurada não tinha condições de chegar perto de uma daquelas torres.
 
 — Deixa a gente sair daqui, capitã.
 
@@ -446,7 +446,9 @@ Kord tava chamando Hardman. Por alguns ectons não ouvi a voz do engenheiro. Ten
 
 Mexi o pé.
 
-— Tá funcionando, cara. O sujeito ajudou-me a sentar.
+— Tá funcionando, cara.
+
+O sujeito ajudou-me a sentar.
 
 Hardman tava caído perto do painel auxiliar. Kord havia conseguido tirar uma parte da estrutura que prendia o casaco do engenheiro, mas ainda não conseguia mover a placa que repousava sobre a perna dele.
 
@@ -526,7 +528,7 @@ O sujeito olhou pra região de onde tínhamos vindo. Dotty agarrou-lhe a roupa.
 
 Vega apareceu junto à plataforma e mandou que entrássemos. A Costurada estava com a escotilha aberta, e havia trabalhadores acomodados junto às paredes do compartimento de carga. Vega e os trabalhadores tinham retirado os recipientes que ocupavam parte do espaço pra conseguir levar mais gente.
 
-Seel ajudou Hardman a subir. Kord foi atrás dele. Rigel levou o trabalhador ferido e voltou pra ajudar Dalia. Zekko chamou Dotty, que entrou com o outro homem.
+Seel ajudou Hardman a subir, mas ficou na plataforma pra ajudar os outros. Kord foi atrás do engenheiro. Rigel levou o trabalhador ferido e voltou pra ajudar Dalia. Zekko chamou Dotty, que entrou com o outro homem.
 
 Olhei pra passagem que levava às docas inferiores.
 
@@ -628,7 +630,7 @@ Ouvi a voz de Nastácia.
 
 Vek confirmou. Continuei junto ao visor. O sujeito não fechou a projeção.
 
-Continuei procurando entre os destroços até que o piloto virou a nave. Lembrei do barbudo ajeitando meu chapéu no painel. Tinha mandado o sujeito trabalhar.
+Continuei procurando entre os destroços até que o piloto virou a nave e desligou a projeção. Lembrei do barbudo ajeitando meu chapéu no painel. Tinha mandado o sujeito trabalhar.
 
 Encostei a testa no visor. Porra, O’reilly. Eu devia ter ido com você. Tentei lembrar em que momento tinha ouvido a voz do sujeito pela última vez. Lembrava da despedida, lembrava de ter mandado que entrasse na nave. Tinha dado aquela porra de ordem e o sujeito não conseguira sair.
 
