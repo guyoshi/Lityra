@@ -256,7 +256,7 @@ Buni se levantou. Tinha um recipiente cheio de terra nas mãos e um monte de suj
 
 — O’REILLY!
 
-O barbudo deixou a bolsa no chão antes que o sujeito viesse abraçá-lo. Buni quase derrubou a terra, e precisei segurar o recipiente até que conseguissem se afastar.
+O barbudo deixou a bolsa no chão antes que o sujeito viesse abraçá-lo. Buni quase derrubou a terra, e precisei pegar o recipiente da mão dele antes que abraçasse o barbudo.
 
 — Vai levar tudo isso pra onde, grandalhão? — perguntei.
 
@@ -588,7 +588,7 @@ O engenheiro começou a rir.
 
 — Pelo menos sabia onde encontrá-las.
 
-Fiquei olhando pra peça. O Eric tinha mania de pegar as coisas que achava interessantes e levar pro lugar onde dormia. Uma vez, na Princesa do Inverno, o Hardman passou um tempão procurando uma ferramenta e o sujeito ficou ouvindo ele reclamar enquanto tentava arranjar uma desculpa pra abrir o próprio alojamento.
+Fiquei olhando pra peça. Uma vez, na Princesa do Inverno, encontrei a chave inglesa que o Hardman procurava debaixo do travesseiro do Eric. Deixei o engenheiro e o Kord discutindo até o café.
 
 Devolvi-a ao engenheiro.
 
@@ -600,7 +600,7 @@ Hardman colocou-a junto ao copo. O barbudo voltou a encher as bebidas.
 
 — Ia pedir pra você apostar a porra da orelha que sobrou — disse Kord.
 
-O O’reilly tocou a lateral da cabeça e começou a gargalhar. Até o Hardman precisou tirar os óculos pra limpar os olhos.
+O O’reilly tocou a lateral da cabeça e começou a gargalhar. Até o Hardman precisou tirar os óculos pra limpar os olhos antes de colocá-los de novo.
 
 — O caolho ia roubar minhas cartas — falei.
 
@@ -727,7 +727,7 @@ E agora tá devendo até o próprio calção.
 
 O O’reilly bateu a mão na mesa. O Buni acompanhou o careca no último verso. Vivian levantou a cabeça e apontou pro meu chapéu imaginário.
 
-— Nem tenho mais essa porra, querida!
+— Nem tô usando essa porra, querida!
 
 A ruiva começou a rir. O barbudo aproveitou que o Kord repetia o ritmo e começou a cantar junto. A Vivian acompanhou a batida tocando os dedos na mesa. Buni tentou cantar uma das partes, mas errou a entrada. O O’reilly começou a acompanhá-lo, e o careca teve de diminuir o ritmo até que os dois conseguissem continuar.
 
@@ -912,7 +912,7 @@ Ficamos junto ao vidro quando a Andrômeda se ergueu da plataforma. A bandeira d
 
 — Boa viagem, princesa.
 
-O engenheiro ainda tava olhando pro lugar por onde a nave havia saído. Tirou os óculos e passou a mão pelos olhos. Ofereci-lhe o apoio. O sujeito o pegou e permaneceu ali mais um pouquinho. Esperei com ele.
+O engenheiro ainda tava olhando pro lugar por onde a nave havia saído. Tirou os óculos, passou a mão pelos olhos e colocou-os de volta. Ofereci-lhe o apoio. O sujeito o pegou e permaneceu ali mais um pouquinho. Esperei com ele.
 
 Nas voltas seguintes, terminamos os serviços que impediam a Lebargan de partir. A Costurada continuou ajudando o pessoal de Noxara. Vega preferiu permanecer naquela região. Dalia foi com ela quando terminou o trabalho na doca. A mulher tinha ajudado a recuperar material da Fera e queria aproveitar as oficinas de Noxara pra manter a Costurada e os transportes que faziam aquele serviço. O Zekko tentou arranjar mais uma coisa pra ela consertar antes de partir.
 
