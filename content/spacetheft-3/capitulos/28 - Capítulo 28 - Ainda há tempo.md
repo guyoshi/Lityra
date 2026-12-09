@@ -186,7 +186,7 @@ A Engenheira assentiu.
 
 — De onde você veio, Jasmey?
 
-— Do braço menor da galáxia.
+— Do Braço de Origem.
 
 — Lembra-se de algum lugar de lá? Da casa em que vivia antes de chegar à Lebargan?
 
