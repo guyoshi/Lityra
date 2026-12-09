@@ -1,6 +1,6 @@
 A Lebargan tinha duas seções principais, as origens leste e oeste. Eu tinha ficado na oeste, junto com Amanda e Vek. Eric e Genrir moravam na leste, o que, depois da briga no corredor, me parecia uma excelente distribuição dos dormitórios. A gente recebia um quarto quando saía da Ala 66. Quase todos tínhamos sido recolhidos ainda crianças nos mundos de onde viemos. Diziam que eu era de um planetinha esquecido no braço menor da galáxia. Se alguém me levasse pra lá, provavelmente eu nem reconheceria o lugar. Agora, cada parede daquela maldita ala eu conhecia de cor.
 
-Até a gente deixar de ser pirralho, nem sequer convivia com os Dales. Ficávamos presos numa sala, estudando e treinando pra virar guerreiros. Quando me soltaram, eu queria ver tudo de uma vez. As estrelas, as nebulosas, a primeira dobra espacial, aquela luz azul na frente da nave e o rastro vermelho ficando pra trás. Tive vontade de me meter em todas as naves que encontrasse. Imaginem a paciência dos Dales que me receberam. Nos primeiros treinos de pilotagem, eu costumava descobrir o ponto de equilíbrio da nave antes que o instrutor terminasse de explicar a manobra. O Eric conhecia os modelos, os motores, até o ano de fabricação das coisas mais velhas da doca. Eu tinha mais facilidade nos controles. Uma vez ele passou a volta inteira me explicando por que certa nave não conseguia fazer uma curva tão fechada quanto eu pretendia. Quando voltamos do treino, foi conferir os registros de voo pra descobrir como eu tinha conseguido. Desde então, toda vez que um instrutor anunciava uma prova de pilotagem, aquele desgraçado fazia questão de ficar do meu lado.
+Até a gente deixar de ser pirralho, nem sequer convivia com os Dales. Ficávamos presos numa sala, estudando e treinando pra virar guerreiros. Quando me soltaram, eu queria ver tudo de uma vez. As estrelas, as nebulosas, a primeira dobra espacial, aquela luz azul na frente da nave e o rastro vermelho ficando pra trás. Tive vontade de me meter em todas as naves que encontrasse. Imaginem a paciência dos Dales que me receberam. Nos primeiros treinos de pilotagem, eu costumava descobrir o ponto de equilíbrio da nave antes que o instrutor terminasse de explicar a manobra. O Eric conhecia os modelos, os motores, até a data de fabricação das coisas mais velhas da doca. Eu tinha mais facilidade nos controles. Uma vez ele passou a volta inteira me explicando por que certa nave não conseguia fazer uma curva tão fechada quanto eu pretendia. Quando voltamos do treino, foi conferir os registros de voo pra descobrir como eu tinha conseguido. Desde então, toda vez que um instrutor anunciava uma prova de pilotagem, aquele desgraçado fazia questão de ficar do meu lado.
 
 Até a comida era controlada pelo bracelete, pra manter a nossa saúde em dia. Os cozinheiros dos refeitórios tinham as porções de cada origem no painel, e o encarregado do abastecimento sabia quando alguém recebia uma segunda ração. Naturalmente, a primeira coisa que aprendíamos como bons piratas era a burlar isso. O bracelete servia pra falar com os outros, registrar missões, controlar o traje e o escudo espacial, e agora também tinha aquela porra da Unidale, a rede social da Lebargan. Eu preferia a época em que, pra saber da vida de alguém, você tinha que pagar um necroriano pro sujeito. Quase arrebentei a cara de um idiota que resolveu me fotografar no banheiro. Fora dos horários de trabalho, treino e missão, a gente podia fazer o que quisesse. O resto do tempo pertencia à Lebargan.
 
@@ -24,7 +24,7 @@ Reli a mensagem. Continuava sem fazer sentido.
 
 Deitei pensando no que faria na volta seguinte. Talvez uma visita a Arnedany. Tava precisando de uma aventura em que o pagamento viesse acompanhado de alguma diversão.
 
-As luzes do dormitório acenderam e fiquei mais meia hora na cama, fazendo uso de um dos poucos direitos que ainda tinha. Levantei quando a fome apertou. No refeitório oeste só tinham deterorgis e beterrabas grelhadas. Não, obrigado. Atravessei pro lado direito, encarei a fila do filé de medusas e encostei o bracelete no visor pra pegar a minha porção. Quando me virei, vi Genrir do outro lado do refeitório, de tapa-olho. O estrago tinha sido permanente. Por um instante, pensei em acenar. Achei melhor não desperdiçar o gesto se ele estivesse olhando pro lado errado.
+As luzes do dormitório acenderam e fiquei mais meia hora na cama, fazendo uso de um dos poucos direitos que ainda tinha. Levantei quando a fome apertou. No refeitório oeste só tinham deterorgis e beterrabas grelhadas. Não, obrigado. Atravessei pra origem leste, encarei a fila do filé de medusas e encostei o bracelete no visor pra pegar a minha porção. Quando me virei, vi Genrir do outro lado do refeitório, de tapa-olho. O estrago tinha sido permanente. Por um instante, pensei em acenar. Achei melhor não desperdiçar o gesto se ele estivesse olhando pro lado errado.
 
 Depois de comer, escolhi o treino de esgrima das 1:300, dali a sessenta ectons. Ainda tava pensando naquele tapa-olho. O Genrir finalmente parecia um pirata. Aposto que ia inventar uma história do caralho sobre como tinha perdido o olho. Subi a rampa, contornei a torre de Belzetar e encontrei os outros Dales na área de treinamento, junto com Briggs, que se julgava o maior mestre de lâminas da Lebargan.
 
@@ -124,7 +124,7 @@ Algumas horas depois, o capitão me mandou uma mensagem pedindo que eu o encontr
 
 — Irmã? Eu não tenho irmã, Jasmey.
 
-— Até onde você sabe. Tem uma garota lá na Direita com a tua cara. O problema é que, se eu beijasse a coitada e fechasse os olhos, ia acabar pensando em você.
+— Até onde você sabe. Tem uma garota lá na origem leste com a tua cara. O problema é que, se eu beijasse a coitada e fechasse os olhos, ia acabar pensando em você.
 
 — Vai se foder. — Vek caiu na risada.
 
@@ -242,7 +242,7 @@ Olhei a hora no bracelete e me levantei. Porra, tinha prometido ao Sr. Peron que
 
 — Tenho um compromisso. A gente se fala depois.
 
-Desci até o último piso da popa. A Lebargan era feita de dezenas de naves que alguém tivera a brilhante ideia de juntar, e, por incrível que parecesse, aquela gambiarra funcionava. Atravessei o vão entre a Coreste e a Poderosa Desenir. Corriam histórias de radiação gama e de Dales que tinham desaparecido naquele corredor. A maioria passava por ali quase correndo. Eu gostava de olhar em volta, embora naquela hora não tivesse tempo pra procurar fantasma.
+Peguei o saco com o orbe no armário e desci até o último piso da popa. A Lebargan era feita de dezenas de naves que alguém tivera a brilhante ideia de juntar, e, por incrível que parecesse, aquela gambiarra funcionava. Atravessei o vão entre a Coreste e a Poderosa Desenir. Corriam histórias de radiação gama e de Dales que tinham desaparecido naquele corredor. A maioria passava por ali quase correndo. Eu gostava de olhar em volta, embora naquela hora não tivesse tempo pra procurar fantasma.
 
 Na Poderosa Desenir, liguei a lanterna do bracelete. Aquelas paredes antigas de mármore ainda me impressionavam. Desenir tinha tomado a nave muitas vidas atrás, tornando-a a segunda da frota Dale. Segui pelo corredor em espiral até uma porta com um painel. Encostei o bracelete e anunciei que vinha pro retiro do Sr. Peron. Os retiros eram sempre na décima quarta hora. Tava em cima da hora.
 
@@ -288,7 +288,7 @@ Ele ainda tava olhando pra mim. Eu queria acreditar que tinha conseguido tranqui
 
 Javes acionou a alavanca da primeira comporta. Eric cruzou os braços sobre o peito, como mandava o rito, e levou a cadeira até o espaço entre as duas comportas, onde a prendeu. Quando voltou, Javes fechou a primeira barreira.
 
-A segunda comporta abriu. Apertei o orbe contra o peito e olhei pela janela. O corpo do velho começou a inchar e os olhos ficaram vermelhos. Ele tremia. Vi sangue sair pelos orifícios do corpo e congelar no vácuo antes que uma rajada o empurrasse pro espaço. A cadeira ficou vazia. Eu ainda tava olhando quando já mal conseguia distinguir o Sr. Peron lá fora.
+A segunda comporta abriu. Tirei o orbe do saco, apertei-o contra o peito e olhei pela janela. O corpo do velho começou a inchar e os olhos ficaram vermelhos. Ele tremia. Vi sangue sair pelos orifícios do corpo e congelar no vácuo antes que uma rajada o empurrasse pro espaço. A cadeira ficou vazia. Eu ainda tava olhando quando já mal conseguia distinguir o Sr. Peron lá fora.
 
 Eric fechou as comportas. Ouvi o lacre e olhei pra ele. Ergueu uma sobrancelha, daquele jeito que fazia sempre que alguém era retirado.
 
