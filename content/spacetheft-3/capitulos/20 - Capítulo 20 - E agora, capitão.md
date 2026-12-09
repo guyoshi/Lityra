@@ -178,7 +178,7 @@ Voltamos pro compartimento. Hardman fechou a escotilha interna, e o piloto inici
 
 O’reilly perguntou se estávamos prontos.
 
-Lembrei da sala iluminada de azul na Poderosa Desenir. Das cadeiras vazias e do Eric olhando pra mim depois de mandar o Sr. Peron embora. Lembrei principalmente da mão do velho, que ainda apertava a minha antes de fecharem a comporta.
+Lembrei da sala iluminada de azul na Poderosa Desenir. Das cadeiras vazias e do Eric olhando pra mim depois de mandar o Sr. Peron embora. Lembrei principalmente da mão do velho, que apertei antes que o Eric levasse a cadeira pra câmara.
 
 O Genrir não tava sentindo nada. Mesmo assim, tive vontade de entrar naquela câmara e puxar o desgraçado de volta.
 
@@ -478,9 +478,9 @@ Silver olhou pras bancadas.
 
 — Pois vai ficar querendo, igual a mim.
 
-Vivian tocou meu ombro. Levantei-me.
+Vivian tocou meu ombro. Levantei-me, e Hardman recolheu o Astrolábio.
 
-Saímos sem levar nenhum dos aparelhos.
+Saímos sem levar nenhum dos aparelhos do laboratório.
 
 Na volta à Costurada, Buni pediu que andássemos um pouquinho mais depressa. O céu havia escurecido numa região próxima ao vale. Seel indicou o lado por onde a tempestade se aproximava, e conseguimos alcançar a nave antes que as primeiras descargas atingissem aquela região.
 
