@@ -228,7 +228,7 @@ Buni apareceu carregando a unidade de respiração.
 
 — Posso ajudar a trazer o homem? Se ele não conseguir andar, eu consigo carregar.
 
-— Pode, Buni. Fica perto da escotilha com a unidade. Quando a gente chegar com ele, tu ajuda a trazer pra dentro.
+— Pode, Buni. Me passa a unidade e fica perto da escotilha. Quando a gente chegar com ele, tu ajuda a trazer pra dentro.
 
 Kord pegou o próprio capacete.
 
@@ -334,9 +334,7 @@ Enquanto ajustávamos o equipamento, reparei num troço preso ao peito do homem.
 
 Ele assentiu.
 
-— Meu cronógrafo.
-
-— O comunicador da nave foi destruído. Tive que esperar o sinal de um relé. Achei que ninguém fosse receber.
+— Meu cronógrafo. O comunicador da nave foi destruído. Tive que esperar o sinal de um relé. Achei que ninguém fosse receber.
 
 Hardman pediu que aproximasse o objeto da câmera, mas o homem gemeu quando Kord tentou acomodar a perna dele no traje.
 
@@ -346,7 +344,7 @@ Terminamos de ajustar a roupa.
 
 — Quem atacou vocês?
 
-O sujeito olhou pra ele.
+O sujeito olhou pra mim.
 
 — Tinha uma bandeira.
 
