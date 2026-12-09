@@ -292,9 +292,9 @@ O engenheiro passou a mão pela testa.
 
 Hardman abriu o comunicador.
 
-Finalmente conseguimos iniciar a dobra. Hardman verificou mais uma vez os avisos dos compartimentos e deixou o setor danificado isolado. Não precisávamos de mais nada pra consertar durante a viagem.
-
 Antes de iniciarmos a dobra, Hardman conseguiu transmitir a identificação da Fera e parte da comparação com os registros de Sargas. O trecho da rota e o restante dos dados ficaram aguardando o próximo relé.
+
+Finalmente conseguimos iniciar a dobra. Hardman verificou mais uma vez os avisos dos compartimentos e deixou o setor danificado isolado.
 
 O engenheiro guardou o painel e acomodou o Astrolábio de volta sob a cobertura da minha prótese. Aproveitei o tempo em que não precisava mexer nos controles pra afastar a pequena proteção que cobria a parte interna do antebraço de metal.
 
