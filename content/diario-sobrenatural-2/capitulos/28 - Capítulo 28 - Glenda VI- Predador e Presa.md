@@ -42,7 +42,7 @@ Na escada, D. Tereza recolhia os últimos pratos do jantar que ninguém terminou
 
 — Ele sobrevive, D. Tereza.
 
-— Hum. — Ela ajeitou a bandeja no quadril. — Eu já vou indo. Deixei o resto do assado coberto na cozinha, se ele quiser beliscar mais tarde. Amanhã eu não venho, é domingo.
+— Hum. — Ela ajeitou a bandeja no quadril. — Eu já vou indo. Deixei o resto do assado coberto na cozinha, se ele quiser beliscar mais tarde. Hoje vim só por causa do jantar. Amanhã é minha folga.
 
 Quando ela esticou o braço para pegar um copo esquecido na balaustrada, a manga subiu, e eu vi o pulso: um arroxeado largo, em arco, com quatro marcas mais escuras na lateral. Dedos. Ela puxou o tecido de volta depressa, olhando para a escada em vez de olhar para mim.
 
@@ -52,7 +52,7 @@ Eu não perguntei. Naquela casa, certas perguntas só tinham resposta em forma d
 
 Subi para o meu quarto e bati a porta. Depois gritei. Não consegui evitar.
 
-Jennifer tinha visto Diego comigo. Não era uma mentira. Também não era o que ela pensava. Eu conhecia aquele homem desde criança, conhecia a maneira como entrava nos quartos sem ser convidado. Ela o vira deitado ao meu lado e pensara o pior. A parte terrível era que eu já não sabia se a visão dela mostrava uma coisa que acontecera ou uma coisa que ainda podia acontecer.
+Jennifer tinha mesmo visto Diego comigo, mas havia interpretado a cena de outra forma. Eu conhecia aquele homem desde criança, conhecia a maneira como entrava nos quartos sem ser convidado. Ela o vira deitado ao meu lado e pensara o pior. A parte terrível era que eu já não sabia se a visão dela mostrava uma coisa que acontecera ou uma coisa que ainda podia acontecer.
 
 Queria explicar. Queria que me acreditasse. Mas não suportaria ouvir outra vez a pergunta que estava no rosto dela. Bateram na porta.
 
@@ -70,7 +70,7 @@ Veio devagar, sorrindo, e falou num tom tão terno que me embrulhou o estômago.
 
 — Ela… está passando por uma fase difícil. Perdeu a mãe.
 
-Diego me olhou. Eu era uma excelente mentirosa. Mas naquele momento estava diante de um adversário do meu nível.
+Diego ficou me olhando. Apertei a manga da blusa.
 
 — Você sempre foi minha sobrinha preferida, sabia?
 
@@ -78,11 +78,11 @@ Não respondi, porque qualquer resposta seria um presente.
 
 — Mesmo sendo uma excelente contadora de histórias — ele continuou, e eu senti o veneno como quem sente gosto de sangue na boca. — Mas essa história… — inclinou a cabeça, fingindo pena — …essa história não é verdade. Acho que a sua amiga sabe de algo. Algo que não quer compartilhar comigo. Algo que pode ser do meu interesse.
 
-Estendeu a mão e pegou uma mecha do meu cabelo, enrolando nos dedos sem desviar os olhos dos meus. Fiquei imóvel. Eu sabia que qualquer reação brusca seria usada contra mim como histeria. E sabia mais uma coisa, que aprendi nos dois meses naquela casa: Diego nunca tinha me machucado de verdade, e não por falta de vontade. Era porque eu lhe dava, todos os dias, exatamente aquilo de que ele precisava para não precisar tirar. O sorriso na hora certa. A obediência bem-humorada. O olhar um pouco mais baixo do que o meu queixo. A mão que segurava o meu cabelo sabia quanto apertar: o suficiente para lembrar, o suficiente para não deixar marca. Com D. Tereza ele não tinha esse cuidado. Com as outras… eu ainda não sabia. Mas começava a imaginar.
+Estendeu a mão e pegou uma mecha do meu cabelo. Fiquei imóvel. Ainda me lembrava da dor na nuca, da noite anterior. Olhei para a porta trancada.
 
 — Eu sei que você entrou no meu quarto escondida — ele disse, baixo, perto do meu ouvido. — E eu não gosto de gente assim.
 
-A ameaça veio em forma de proximidade. Ele inclinou o rosto perto o bastante para eu sentir o perfume caro e, por trás dele, um cheiro que eu associei a couro e álcool. Eu queria arrancar a mão dele do meu cabelo e quebrar os dedos um por um. Em vez disso, mantive o rosto neutro. Batidas fortes na porta.
+Ele se inclinou na minha direção. Não respondi. Ouvi batidas fortes na porta.
 
 — Glenda? — Jason. — Glenda, abre aí.
 
@@ -90,9 +90,9 @@ Diego se afastou com um sorriso que não chegou aos olhos e destrancou a porta t
 
 — Por que vocês estavam trancados? — perguntou, tentando soar firme e falhando no final.
 
-Diego abriu a boca para responder, e eu soube que, se ele falasse, plantaria uma versão dos fatos que eu levaria meses para desmanchar. Me antecipei com uma mentira limpa, uma mentira útil.
+Diego abriu a boca. Falei antes dele.
 
-— Ele só estava me ajudando — eu disse, com a voz certa, um pouco quebrada, o suficiente para parecer vulnerável sem parecer teatral. — Eu tive uma discussão com meus amigos. E bati o dedo do pé. Uma coisa idiota.
+— Ele só estava me ajudando — eu disse. Minha voz saiu baixa. — Eu tive uma discussão com meus amigos. E bati o dedo do pé. Uma coisa idiota.
 
 Jason passou a mão no rosto e o cansaço dele parecia vir de semanas, não de um dia.
 
@@ -102,17 +102,17 @@ Diego me lançou um olhar rápido, quase orgulhoso da minha resposta, e saiu do 
 
 Jason se jogou na minha cama e cobriu o rosto com o braço, e falou sem me olhar.
 
-— A Pri foi embora. De táxi. Disse que não aceita viver num lugar assim, e eu nem sei… — Parou. — Combinei de encontrar com ela mais tarde, num restaurante. Não sei se ela vai aparecer. Eu odeio isso, sabe? Odeio me apaixonar. É ridículo. Eu queria ser como ele.
+— A Pri foi embora. De táxi. Disse que não aceita viver num lugar assim, e eu nem sei… — Parou. — Combinei de encontrar com ela mais tarde, num restaurante. Não sei se ela vai aparecer. Por que eu fui me apaixonar, hein? Queria ser como ele.
 
 Ergui uma sobrancelha, mais por hábito do que por surpresa.
 
 — Como ele?
 
-— Trazer cada dia uma mulher diferente — Jason continuou, e havia raiva e admiração misturadas, uma combinação patética e humana demais. — E depois dar o fora. Não ficar preso. Não sentir essas coisas. Ele faz parecer fácil.
+— Meu pai sai com uma mulher hoje, outra amanhã. E nunca fica assim. — Jason passou a mão no rosto. — Eu queria conseguir parar de pensar nela, só isso.
 
 A palavra “fácil” me deu vontade de rir, mas eu não ri. Encostei na parede, cruzando os braços, como numa conversa de família.
 
-— Você queria ser como Diego… — falei, e deixei o tom mais brando do que a frase. — Eu queria que você continuasse sendo como é. Você é um cara legal, Jason. Isso é raro nesta casa.
+— Não fala besteira, Jason. Ainda bem que você não é igual ao seu pai.
 
 Ele me deu um sorriso curto, de lado.
 
@@ -122,7 +122,7 @@ Ele me deu um sorriso curto, de lado.
 
 Jason soltou uma risada sem humor e balançou a cabeça.
 
-— Nunca. É até estranho. Eu moro na mesma casa, mas é como se essa parte da vida dele acontecesse em outro lugar. Quando eu percebo, a mulher já chegou. Quando eu acordo, ela já foi embora. É quase um lance profissional.
+— Não. Às vezes escuto alguém chegando, mas ele nunca me apresenta ninguém. De manhã, não tem mais ninguém na casa.
 
 — E como ele consegue isso? — perguntei, casual. — Não dá pra trazer alguém pra dentro de casa sem ninguém ver.
 
@@ -136,17 +136,17 @@ Mantive o rosto neutro.
 
 — Pelos fundos. Pela garagem. — Fez um gesto vago, apontando para baixo, sem olhar para mim. — Tem um elevador lá.
 
-Isso era novo.
+Lembrei do elevador que Jason mencionara no dia em que cheguei.
 
-— Elevador? Desde quando essa casa tem elevador?
+— Aquele elevador de serviço que você comentou quando cheguei?
 
 — Desde sempre. Mas ninguém usa. Só ele. É um elevador velho… e só ele tem a chave.
 
-Silêncio. Senti as peças se rearranjando dentro de mim, frias, precisas, encaixando sem esforço emocional.
+Eu não sabia que Diego tinha esse acesso reservado.
 
-— E vai pra onde esse elevador?
+— E você chegou a ver alguma dessas mulheres?
 
-— Direto pro último andar. — Deu de ombros. — Ele usa um dos quartos de cima. Perto da sala de jogos.
+— Uma ou outra, de longe. Nunca soube o nome delas. Achei que eram namoradas dele.
 
 Assenti e deixei que ele continuasse falando.
 
@@ -168,73 +168,53 @@ Estendi a mão, e ele bateu de volta. Saiu arrastando os passos, e eu ouvi a por
 
 A casa ficou quieta depois que ele saiu. Ouvi o motor afastar-se e fui até a janela conferir se o portão tinha fechado.
 
-Desci até a garagem, no subsolo, fingindo procurar uma caixa antiga que ninguém nunca encontrava. Cheiro de óleo e poeira, o silêncio de um lugar que existe para não ser observado. Nove carros de Diego, enfileirados sob lâmpadas frias, da Mercedes até o utilitário alto, de estribos laterais. Eu já tinha passado por aquele utilitário dezenas de vezes sem olhar de verdade. Naquela noite eu olhei. No vidro traseiro, pequeno, brilhante o bastante para existir até num vídeo pobre, havia um adesivo cromado de clube de tiro. O mesmo que eu tinha ampliado pixel por pixel numa filmagem granulada de segurança, diante do McDonald’s, ao lado do carro de Kátia Sobral.
+Desci até a garagem, no subsolo, fingindo procurar uma caixa antiga que ninguém nunca encontrava. Cheiro de óleo e poeira, o silêncio de um lugar que existe para não ser observado. Nove carros de Diego, enfileirados sob lâmpadas frias, da Mercedes até o utilitário alto, de estribos laterais. Eu conhecia alguns dos carros da entrada, mas raramente tinha motivo para descer até a garagem. Naquela noite examinei o utilitário de perto. No vidro traseiro, pequeno, brilhante o bastante para existir até num vídeo pobre, havia um adesivo cromado de clube de tiro. Reconheci o desenho que anotara enquanto assistia à filmagem de Kátia. A parte legível da placa também coincidia. Ainda não sabia quem dirigia o veículo naquela noite, mas a possibilidade de ser o mesmo carro já era difícil de ignorar.
 
 Fiquei parada ali por um tempo longo demais.
 
-Eu tinha ido morar com Diego por causa de uma suspeita, e aquele adesivo a tinha feito crescer. Não o adesivo em si, mas o que ele representava: uma jornalista desaparecida a poucos quilômetros da casa dele, uma lembrança dos meus quinze anos que eu passei tanto tempo chamando de imaginação, e a certeza incômoda de que as duas coisas moravam no mesmo bairro. Eu queria uma matéria. Eu queria vê-lo cair do pedestal na primeira página da Paper. E agora eu olhava para a prova, e ela não tinha o menor interesse em ser uma matéria.
+Quando li sobre o desaparecimento de Kátia na Paper, muito antes de vir para São Paulo, lembrei de Diego. Ela havia desaparecido perto da casa dele, mas isso, por si só, não significava nada. Eu nem conseguia ter certeza do que tinha acontecido comigo aos quinze anos. Queria descobrir se outras mulheres tinham passado por algo parecido. Quando surgiu a oportunidade de ficar no Morumbi e participar da seleção, aceitei. Agora tinha um motivo concreto para continuar investigando aquele homem, embora ainda não pudesse acusá-lo pela morte de ninguém.
 
-Ao fundo da garagem, no canto mais escuro, uma porta metálica, sem qualquer identificação, discreta demais para algo que claramente não era comum. O elevador. Me ocorreu uma pergunta tão simples que quase doeu: como eu nunca tinha questionado para onde aquilo ia?
+Ao fundo da garagem, no canto mais escuro, uma porta metálica, sem qualquer identificação, discreta demais para algo que claramente não era comum. O elevador.
 
-A resposta veio não em palavras, mas em linhas. Pelas janelas altas da garagem dava para ver a fachada lateral da casa, e o alinhamento não mentia. O elevador subia direto para um dos quartos do último andar, exatamente ao lado da sala de jogos. Exatamente ao lado do quarto escuro de Gisele.
+Lembrei da suíte de Diego e do barulho que ouvira na noite anterior.
 
 Voltei para a casa e, ao chegar ao térreo, encontrei Diego encostado na bancada da cozinha, fingindo ler alguma coisa enquanto me observava pelo reflexo do vidro. Ele não desviou o olhar quando percebeu que eu tinha notado. Apenas sustentou, como quem marca território.
 
 Diego continuava a olhar para mim através do vidro, e eu esperei que fosse ele a desviar primeiro.
 
-Subi de volta para o quarto sem pressa, com a decisão tomada. Abri o notebook e pesquisei empresas de plantão, serviços de emergência, palavras-chave que evocassem urgência sem levantar pânico. Vazamento de gás. Inspeção emergencial. Protocolo obrigatório. Aquelas coisas que ninguém questiona quando são ditas com convicção suficiente. Liguei.
+Subi para o meu quarto. Não podia continuar perguntando sobre a vida de Diego sem despertar a atenção dele. Tirei a filmadora da mochila. Tinha voltado a pensar na conversa com Olga e nos objetos do guarda-roupa.
 
-Usei uma voz jovem, levemente irritada, o tom perfeito de quem mora numa casa grande demais e está cansada de lidar com adultos incompetentes. Disse que havia cheiro estranho de gás vindo da garagem, que a residência era antiga, que havia risco, que precisava de alguém ali ainda aquela noite. Confirmei endereço e nome, aceitei a taxa de urgência. Fechei o notebook e me sentei na cama, esperando.
+Ouvi o elevador e, algum tempo depois, vi Diego no jardim, falando ao telefone. Parecia discutir algum assunto da empresa. Lembrei da porta que vira na noite anterior e fui até o último andar com a filmadora.
 
-Quando a campainha tocou, eu já estava pronta. Ouvi Diego atender antes mesmo de sair do quarto e desci apenas o suficiente para escutar sem ser vista.
+A porta da suíte de Diego estava entreaberta. Vi a cama e a cômoda que conhecia da outra visita. Dessa vez, fui até a sala de Gisele. Por um instante, fiquei ouvindo o zumbido de um aparelho. O ar ali dentro era diferente, mais pesado, com um cheiro que não combinava com limpeza nem com descuido; combinava com morte e decomposição. Liguei a filmadora. Ainda funcionava no escuro, apesar da lente trincada.
 
-— Boa noite. Residência do senhor Diego Henrique Tavolieri? — Um técnico uniformizado, prancheta na mão, a voz treinada para não aceitar negativas fáceis. — Recebemos um chamado de vazamento de gás na garagem.
+No primeiro instante, vi apenas formas. Sombras longas. Um contorno espesso que parecia ocupar mais espaço do que deveria. Então o vulto se moveu, lento, seguro. Lá estava Gisele, no terrário que ocupava quase uma parede inteira, com a cabeça erguida, sem pressa. O corpo imenso se desenhava no escuro como algo antigo, quase indecente num ambiente doméstico. Congelei por um segundo, não por pânico, mas por cálculo, porque eu não era burra. Ela só me observou, indiferente. O cheiro não vinha dela.
 
-— Deve haver algum engano — Diego disse. — Ninguém aqui chamou…
+No fundo da sala havia uma pequena escada. Subia até o sótão, que ficava sob a cobertura da casa. Fui até lá com a filmadora. O cheiro piorou. Levei a mão ao nariz por reflexo, mas continuei. Quando cheguei ao alto da escada, minha pele inteira se arrepiou.
 
-— O chamado partiu deste endereço, senhor. Ordem de serviço, risco de explosão, procedimento padrão. Preciso que o senhor nos acompanhe durante a verificação. Protocolo de segurança. Poderia nos indicar o caminho da garagem?
+Na imagem esverdeada, comecei a distinguir manchas de sangue por todos os lugares. As manchas secas se espalhavam por várias alturas da parede e pelas frestas das tábuas, antigas demais para que alguém tivesse tentado limpá-las recentemente. Num canto, armas e ferramentas estavam organizadas de um jeito quase metódico: machados, facas, cordas, fita adesiva, baldes, panos. Em uma prateleira improvisada havia um frasco de comprimidos. Acendi a pequena luz que havia no cômodo e li o rótulo. Um medicamento que não reconheci. Havia um aviso no rótulo.
 
-Diego tentou dispensá-los, mas não conseguiu. Havia coisas que nem ele podia ignorar sem parecer culpado de algo maior. Era tudo de que eu precisava.
-
-Corri sem barulho. Subi as escadas dois degraus de cada vez, o coração batendo tão depressa que quase tropecei no último degrau. No último andar, a sala depois da sala de jogos me recebeu com poeira e objetos velhos demais para terem valor afetivo. Caixas, móveis cobertos, nada além de abandono organizado. A porta do elevador estava ali, imóvel, com a porta metálica fechada.
-
-Se o elevador levava a esse andar, para onde ele ia com as mulheres? Um pensamento horrível me ocorreu, que soaria como loucura se eu não conhecesse até onde um ser humano é capaz de ir.
-
-Saí e fui direto à porta ao lado. O quarto escuro de Gisele.
-
-Estava trancada, claro, mas isso não me impediu. Tirei um grampo do cabelo e comecei a trabalhar. A fechadura cedeu com facilidade demais para algo que guardava um segredo tão grande. Abri a porta devagar, respeitando o silêncio, e fui engolida pela escuridão. O ar ali dentro era diferente, mais pesado, com um cheiro que não combinava com limpeza nem com descuido; combinava com morte e decomposição. Acendi a lanterna do celular.
-
-No primeiro instante, vi apenas formas. Sombras longas. Um contorno espesso que parecia ocupar mais espaço do que deveria. Então o vulto se moveu, lento, seguro. Lá estava Gisele, no terrário que ocupava quase uma parede inteira, acompanhando a luz com a cabeça, sem pressa. O corpo imenso se desenhava no escuro como algo antigo, quase indecente num ambiente doméstico. Congelei por um segundo, não por pânico, mas por cálculo, porque eu não era burra. Ela só me observou, indiferente. O cheiro não vinha dela.
-
-Foi então que vi o tapete levemente dobrado em um dos cantos. O tipo de coisa que só chama atenção de quem passa tempo demais observando detalhes. Me aproximei, mantendo o feixe de luz longe da cabeça da cobra, e puxei o tapete com cuidado. Debaixo dele havia um alçapão.
-
-Encaixei os dedos na borda e levantei devagar. O cheiro veio antes do que eu vi. Não era só sangue; era ferro e decomposição e um tipo de umidade quente que parece doença. Levei a mão ao nariz por reflexo, mas continuei.
-
-A escada descia para um espaço estreito e escuro. Desci um degrau de cada vez, com o corpo tenso, tentando não fazer barulho. A lanterna tremia, e eu odiei isso também, porque tremor é sinal de medo, e medo é uma linguagem que predadores entendem bem. Quando meus pés tocaram o chão, minha pele inteira se arrepiou.
-
-A luz revelou manchas de sangue por todos os lugares. Não eram respingos acidentais. Havia manchas secas em várias alturas da parede e outras nas frestas das tábuas, antigas demais para que alguém tivesse tentado limpá-las recentemente. Num canto, armas e ferramentas estavam organizadas de um jeito quase metódico: machados, facas, cordas, fita adesiva, baldes, panos. Em uma prateleira improvisada havia um frasco de comprimidos. Aproximei a lanterna e li o rótulo com a calma de quem lê uma receita de bolo. Um sedativo de uso hospitalar, com um aviso impresso em letras garrafais: não combinar com álcool.
-
-Peguei o frasco e guardei no bolso como quem recolhe prova de um crime. Minha mente fazia ligações rápidas demais: o quarto, a bebida, a tontura aos quinze anos, o jeito como Jason falava das mulheres, como visitas e não pessoas. Virei a lanterna para a mesa no centro e vi o caderno de capa preta, fechado por um elástico. O mesmo que dormia no fundo do guarda-roupa de Diego, agora ali, aberto. A lista de letras, uma por linha. E dessa vez a última letra intacta que eu tinha visto, o O, estava riscada com força. Abaixo dela, a lápis, recém-escrita, havia outra letra. Virei a luz para ter certeza.
+Reconheci o frasco como algo que precisaria mostrar a alguém. Guardei-o. Minha mente fazia ligações rápidas demais: o quarto, a bebida, a tontura aos quinze anos, o jeito como Jason falava das mulheres, como visitas e não pessoas. No centro, sobre uma mesa, vi o caderno de capa preta que encontrara no guarda-roupa de Diego. Estava aberto. A lista de letras, uma por linha. E dessa vez a última letra intacta que eu tinha visto, o O, estava riscada com força. Abaixo dela, a lápis, recém-escrita, havia outra letra. Li outra vez.
 
 G.
 
 Eu não sou supersticiosa, mas senti como se alguém tivesse encostado uma mão gelada na minha nuca.
 
-Ao fundo, numa área mais escura, havia uma arca grande, fechada por um cadeado. Podia-se ouvir o motor trabalhando, um zumbido baixo e constante. Tinha frio vindo dela. Apanhei um alicate entre as ferramentas e forcei o cadeado até que se rompesse. Devolvi a ferramenta.
+Ao fundo, numa área mais escura, havia uma arca grande. Podia-se ouvir o motor trabalhando, um zumbido baixo e constante. Tinha frio vindo dela. Assim que abri a arca, desejei não ter feito aquilo.
 
 O frio me atingiu antes de tudo. Depois veio um braço de pele pálida, arroxeada, e uma mão frouxa com os dedos manchados. O resto do corpo estava atrás de um plástico opaco. Puxei o plástico só o suficiente para ver um rosto, a boca entreaberta como se tivesse tentado falar alguma coisa e desistido no meio do caminho. Levei a mão ao colar, por reflexo. A pedra estava escura, fria, morta contra o meu peito. Nenhum laranja. Aquele lugar tinha cheiro de pesadelo e o meu aviso sobrenatural não via nada de anormal: os monstros de verdade não acendem nada.
 
-Não havia dignidade nem tentativa de ocultar o que tinha sido feito ali; apenas eficiência. Embaixo de uma das mesas improvisadas, vi uma mala. Dentro, papéis dobrados de qualquer jeito, uma bolsa de mulher, um documento amassado. O nome estava ali, claro demais para ser coincidência: Olga Cruz.
+Não havia dignidade nem tentativa de ocultar o que tinha sido feito ali; apenas eficiência. Embaixo de uma das mesas improvisadas, vi uma mala. Dentro, papéis dobrados de qualquer jeito, uma bolsa de mulher, um documento amassado. O nome estava ali: Olga Cruz. Liguei a gravação e registrei o documento e as páginas do caderno. Minhas mãos tremiam tanto que precisei conferir se a imagem estava legível.
 
 Foi nesse momento, e não antes, que me dei conta de algo simples e perigoso. Eu tinha passado tempo demais ali.
 
-Fechei a arca e recoloquei o cadeado como se ainda estivesse preso. Subi os degraus depressa, fechei o alçapão com cuidado extremo e reposicionei o tapete exatamente como estava, alisando a dobra que eu mesma tinha causado. A cobra se mexeu no terrário, um deslizar lento e silencioso, e percebi que minhas mãos estavam sujas. Limpei na calça sem pensar. Não era o tipo de sujeira que sai com água, de qualquer forma.
+Fechei a arca e desliguei a filmadora. Desci os degraus depressa, com a sensação de que ainda podia sentir aquele cheiro na roupa. A cobra se mexeu no terrário. Ouvi passos no corredor.
 
-Comecei a trancar a porta com o grampo, mas o mecanismo resistiu. Na segunda tentativa, o metal arranhou alto demais no silêncio, e precisei conter a vontade de olhar por cima do ombro. Quando a fechadura cedeu, guardei o grampo e me virei para sair. Foi então que ouvi passos apressados na escada.
+Saí para o corredor. Já era tarde para voltar ao meu quarto sem ser vista.
 
 Diego surgia subindo, dois degraus de cada vez, o rosto tenso. Nossos olhares se cruzaram no meio do lance, e por um instante breve demais para virar acusação, longo demais para ser ignorado, eu soube que ele estava avaliando. Assim como eu.
 
-— Os rapazes do gás não encontraram vazamento nenhum — ele disse, sem tentar disfarçar a pressa. — Alguém ligou de dentro desta casa. O que você está fazendo aqui em cima?
+— Glenda. — Ele parou diante de mim. — O que eu lhe disse sobre o meu quarto?
 
 Eu não hesitei.
 
@@ -242,150 +222,132 @@ Eu não hesitei.
 
 Ele franziu a testa.
 
-— A porta estava trancada.
+— Você entrou no quarto?
 
-— Pois é — eu disse, dando de ombros. — Uma pena. Fiquei até decepcionada.
+— A porta estava aberta. Achei que você estivesse lá dentro.
 
 O olhar dele se estreitou por um segundo, calculando se havia ironia ali ou apenas ignorância. Mantive o sorriso, dócil o bastante para ser subestimada.
 
-— Quem sabe um dia você me apresenta — continuei.
+— Você tinha dito que ia me apresentar a ela — continuei.
 
 Passei por ele sem pedir licença, descendo as escadas com cuidado, as pernas ainda tremendo. Ele não me seguiu. Ficou parado no meio do lance, os olhos fixos nas minhas costas, e eu senti o peso desse olhar até o fim do corredor.
 
 No meu quarto, tranquei a porta e sentei diante do computador. O som do discador da internet parecia ridículo naquele momento. Digitei o que importava com dedos que já não tremiam: *desaparecimento Olga Cruz*.
 
-As páginas carregaram devagar. Quando o nome apareceu, senti uma certeza brutal se fixar dentro de mim: **Olga Cruz, vinte e poucos anos, desaparecida desde a noite de sexta-feira, 28/03/03, última vez vista nas imediações do Parque Alfredo Volpi, no Morumbi.**
+As páginas carregaram devagar. Quando o nome apareceu, senti uma certeza brutal se fixar dentro de mim: **Olga Cruz, vinte e poucos anos, desaparecida desde a noite de sábado, 29/03/03, última vez vista nas imediações do Parque Alfredo Volpi, no Morumbi.**
 
-Sexta. Ontem. Enquanto eu escrevia títulos sobre Vila Velha, enquanto eu mandava um táxi até a serra para buscar Jennifer, enquanto ouvia um ruído de madeira forçada no andar de cima e voltava correndo para o quarto, dizendo a mim mesma que não era nada. Era ela. Ela estava ali em cima. A uma escada de distância.
+No sábado, eu tinha me lembrado do encontro de Olga. Depois viera a ligação sobre Jennifer, e nada mais me parecera importante. Agora sabia que Olga desaparecera naquela mesma noite. Lembrei do ruído de madeira no andar de cima e de como voltei correndo para o quarto, convencendo a mim mesma de que não era nada. Ela estava naquela mesma casa.
 
 Fiquei olhando o monitor sem piscar, porque piscar parecia dar ao mundo a chance de mudar o que estava escrito ali. Depois fechei a página.
 
-O prazo da Paper era aquele mesmo sábado, e eu tinha deixado as horas passarem sem tocar no telefone nem escrever uma linha. Rodrigo já devia ter achado alguém melhor. Eu tinha, enfim, a melhor matéria da minha vida: tragédia, impacto, estrutura, fontes, personagens, exatamente a fórmula dele. E soube, ali, com uma clareza que não doeu, que ela jamais seria escrita. Matéria precisa de leitor, e de juiz, e eu não queria nenhum dos dois. A vaga morreu naquela tela, e eu nem lamentei.
+O prazo da Paper terminava naquele domingo. Abri o arquivo da matéria. A história de Jennifer estava ali. Fechei sem anexar o texto. Depois abri o e-mail e escrevi para Rodrigo: “Agradeço pela oportunidade, mas decidi retirar minha candidatura. Glenda.” Enviei. Eu tinha passado meses querendo entrar naquele jornal. Agora olhava para o nome de Olga na notícia e não conseguia pensar na vaga.
 
-Eu poderia ter ligado para a polícia. Era o que se espera de uma pessoa decente, e eu sabia disso. Mas eu pensei em tudo que a polícia teria que atravessar para chegar até aquele alçapão: um homem que cumprimentava delegados pelo nome no clube de tiro, uma casa que se limparia sozinha antes da primeira viatura, um frasco de comprimidos roubado e uma lembrança de adolescente bêbada. E pensei em Olga, e em uma jornalista chamada Kátia, e em um caderno com uma lista em que eu tinha acabado de descobrir meu próprio lugar.
+Eu poderia ter ligado para a polícia. Era o que se espera de uma pessoa decente, e eu sabia disso. Mas eu pensei em o que aconteceria quando eu contasse à polícia: um homem que cumprimentava delegados pelo nome no clube de tiro, uma casa que se limparia sozinha antes da primeira viatura, uma gravação tremida e uma lembrança de adolescente bêbada. E pensei em Olga, e em uma jornalista chamada Kátia, e em um caderno com uma lista em que eu tinha acabado de descobrir meu próprio lugar.
 
-Digitei também o nome impresso no rótulo do frasco. Li sobre efeito, sobre tempo, sobre o que acontecia com quem misturava aquilo com álcool. Li até ter certeza.
+Procurei informações sobre o medicamento. Aos poucos, fui reconhecendo a semelhança entre os relatos que lia e o que me lembrava daquela festa. Não havia como voltar três anos e descobrir o que estivera no meu copo. Mesmo assim, o que tinha encontrado naquela casa mudou tudo.
 
 Peguei o telefone. Fiquei com ele na mão, pensando em quantas vezes Diego recebera visitas de policiais e saíra sorrindo. Desliguei antes de discar.
 
 Do lado de fora, o portão da garagem rangeu. Fui até a janela e vi Diego sair para a rua de bermuda, tênis e camiseta, o fone no pescoço, alongando um joelho. Corria toda noite, duas horas, chovesse ou não, como quem precisa lembrar ao corpo quem manda. Naquela noite saiu do mesmo jeito, porque um homem como Diego precisa provar a si mesmo que nada o abala.
 
-Esperei o som dos passos dele sumir no fim da rua. Então desci até o corredor do andar dele, passei pelos troféus de artilharia alinhados no fim, e me ajoelhei diante da porta. Digitei 2107. Vermelho. 2506. Vermelho. 1208. Vermelho.
+Pensei em voltar ao quarto dele, mas encontrei a porta trancada. Voltei para o meu quarto e fiquei sentada até ouvir o portão da garagem.
 
-Ele tinha trocado. D. Tereza havia dito: *Ele muda senha quando quer se sentir importante. Só que é preguiçoso. Muda, mas não muda de verdade. Sempre as mesmas datas.* Os troféus de artilharia guardavam as datas que Diego considerava vitórias. Eu só precisava descobrir qual era a mais recente. Digitei devagar: 2803. O bipe soou seco, a luz mudou, e a fechadura cedeu.
+Já passava das dez da noite quando Diego voltou da corrida e foi direto para o quarto. Bati à porta.
 
-Entrei no quarto dele. O perfume caro continuava no ar, e tudo estava arrumado: a cama, os papéis, a garrafa de uísque na cômoda, os dois copos de cristal. O espelho do guarda-roupa estava descoberto. Não queria olhar, mas olhei mesmo assim. Não havia ninguém atrás de mim.
+— Podemos conversar?
 
-Diego só voltaria da corrida mais tarde. Desliguei o ar-condicionado, porque estava gelado ali dentro, e desci à cozinha. O assado que D. Tereza deixara coberto continuava sobre o fogão. Vi o pano limpo dobrado ao lado da travessa, peguei um pedaço de carne e voltei para o corredor.
+Ele abriu e me olhou com desconfiança.
 
-Parei diante da escada que levava ao último andar. Pensei em Olga, escondida a poucos metros de todos nós. Depois subi.
+— Sobre o quê?
 
-Voltei ao meu quarto. Abri o armário e tirei um vestido que não usava havia meses. Passei batom vermelho e perfume, mais do que costumo passar. Guardei o batom no bolso. Depois peguei o frasco que tinha trazido do último andar.
+— Sobre a Jennifer. Eu não queria que as coisas tivessem terminado daquele jeito.
 
-Quando voltei ao quarto dele, sentei na beira da cama e esperei, com a calma de quem já aceitou a própria decisão.
+Ele me deixou entrar. Conversamos por algum tempo. Reconheci na cômoda a garrafa de uísque igual àquela que Jason me mostrara no primeiro dia. Diego bebeu e se sentou.
 
-Ele não demorou. Ouvi o portão, o elevador de serviço subindo em silêncio, os passos no corredor. A maçaneta girou. Diego entrou e parou por meio segundo, aquele meio segundo em que o cérebro dele avaliou a cena e decidiu como usá-la a seu favor. Estava suado, o cabelo preso, a camiseta colada ao peito. Vi o brilho satisfeito nos olhos dele quando percebeu o vestido, o batom e a porta fechada. Eu tive de desviar o rosto para que não visse a repulsa no meu.
+— Você entrou no meu quarto. Mexeram nas minhas coisas, Glenda. E hoje foi lá em cima mesmo depois de eu ter mandado ficar longe. Agora quer conversar sobre aquela garota?
 
-— Está quente aqui — disse, olhando em volta. — Desligou o ar?
+Baixei os olhos.
 
-— Eu queria que esquentasse.
+— Eu sei que não devia ter mexido nas suas coisas.
 
-Ele sorriu devagar.
+— O que você viu?
 
-— Glenda… — murmurou meu nome tão perto que senti seu hálito no rosto.
+Demorei a responder. Queria que ele acreditasse que eu estava assustada. E estava.
 
-Eu me levantei com calma, mantendo o rosto neutro o suficiente para parecer tímida, e caminhei até ele, tentando não olhar para o corredor. A distância entre nós diminuiu num ritmo que parecia sensual e que era só contagem.
+— A Jennifer disse que ouviu coisas no andar de cima.
 
-— Feche a porta — pedi, a voz baixa, quase cúmplice. — Só pra ninguém interromper.
+Diego se levantou e fechou a porta do dormitório.
 
-Ele sorriu de lado, aquele sorriso de homem que acha graça na própria facilidade, e empurrou. Foi a segunda vez que ele fechou uma porta comigo dentro de um quarto. Mas daquela vez ele não sabia que quem tinha escolhido o quarto era eu.
+— Sente-se, Glenda.
 
-Deixei que se aproximasse. Quando a mão dele veio ao meu pescoço, aceitei o toque sem recuar. Ele me virou de leve, e senti a velha memória atravessar a pele. Foi nesse instante que tirei o batom do bolso e o coloquei sobre a escrivaninha, sem olhar, deixando-o à vista sobre a madeira.
+— Prefiro ficar de pé.
 
-Diego acompanhou o gesto com os olhos e se aproximou mais, curioso e excitado pela ideia de que aquilo era proibido. Pegou o batom, o rodou entre os dedos, cheirou.
+Ele pousou o copo na cômoda. O sorriso desapareceu.
 
-— Você é ousada — murmurou. — Quem te contou que eu guardo lembranças?
+— Eu não perguntei o que você prefere.
 
-— Ninguém. — Virei o rosto o suficiente para que ele visse um sorriso curto, fabricado na medida. — Só imaginei que um homem como você gostasse de ter alguma coisa de mim.
+— Agora me conta o que a sua amiga sabe.
 
-Era a verdade, nas mãos certas. Ele riu baixo, satisfeito.
+O colar se acendeu, laranja. No espelho do guarda-roupa, vi dois olhos brancos a uma altura impossível. A criatura estava ali, parada atrás de nós. Pela primeira vez, não desviei o olhar.
 
-— Eu sou louca por você — falei, me virando para ele como quem o impede de algo. — Mas eu quero que esse momento seja… único.
+Diego levou a mão à cabeça. O copo caiu. Eu havia adulterado a bebida. Agora, vendo Diego daquele jeito, entendi que não conseguiria fingir que aquilo não tinha sido uma escolha minha.
 
-Servi o uísque eu mesma, com a delicadeza de quem faz um capricho romântico. Dois copos. No dele, o que eu tinha dissolvido, bem mais do que o frasco recomendava. O outro ficou comigo. Ergui o meu num brinde.
+Ele tentou avançar na minha direção, mas perdeu o equilíbrio. Recuei. Quando voltou a me encarar, já não precisei fingir que estava ali para pedir desculpas.
 
-Ele hesitou um instante mínimo, o instinto tentando lembrar que predador também é bicho e que bicho às vezes sente cheiro de armadilha. Mas o ego venceu, como sempre vencia. Derramei um pouco da minha bebida sobre o decote, de propósito, como quem se atrapalha, e vi o olhar dele descer, a atenção capturada pelo que não importava. Diego bebeu o dele com vontade.
-
-Eu não descrevo o que não merece poesia. Só digo o suficiente: ele me puxou, a boca dele encontrou o meu pescoço, o quarto se encheu de respiração e pressa, e eu mantive a mente acima do corpo, como aprendi a fazer desde muito cedo. Os olhos no relógio de ouro no pulso dele, o mesmo que eu o vi derrubar no chão quando estava deitada sob aquela cama, a poucos metros de onde estávamos. Contei. Cada minuto. Eu tinha quinze anos e a idade que tenho, ao mesmo tempo, e as duas aguentaram juntas. O que ele acreditava estar prestes a tomar nunca chegou a acontecer.
-
-Foi então que o vi. Por cima do ombro de Diego, no espelho da porta do guarda-roupa, dois pontos claros, altos demais, a dois metros do chão. O homem sem lábios, a pele aberta, o facão pingando. Eu o conhecia de vitrines, de vidro de elevador, de para-brisa molhado, sempre nas noites em que eu cansava de ter medo. Naquela, ele não correu, não ergueu a lâmina; ficou parado atrás de nós, como plateia. Entre o corpo dele e o meu, a pedra do colar acendeu, laranja, pela primeira vez naquela noite, e eu fechei a mão sobre ela até a luz parar de vazar entre os dedos. Eu estava com medo, claro, e o medo era a única coisa em mim que não era plano. Olhei de volta. Contei mais um minuto.
-
-O primeiro sinal foi pequeno. Um piscar lento demais. A mão dele procurou a beirada da cama para se apoiar.
-
-— Que porra… — ele murmurou, e tentou se levantar.
-
-As pernas falharam no meio do movimento, e a pose de predador escorregou para algo ridículo, humano, vulnerável. Ele cambaleou, apertou os olhos, tentando fixar os olhos em mim, e eu o empurrei de costas no colchão, ajoelhada sobre o peito dele, prendendo-o ali do jeito que ele sempre prendeu os outros. Só que agora eu estava em cima, e ele embaixo.
-
-— Agora quem está no controle sou eu — eu disse, sem gritar, sem tremor, com a mesma voz que usava para narrar coisas num papel quando queria que parecessem verdade.
-
-A mão dele veio fraca para o meu braço, mas já não era mão de dono. Era mão de homem com medo. Alcancei a gaveta da cômoda, puxei a placa de fundo falso com a facilidade de quem já tinha ensaiado, e peguei o revólver prateado. O metal estava frio e pesado, e senti algo parecido com alívio quando apontei para a cabeça dele.
-
-Diego tentou falar, mas a língua parecia pesada demais para as palavras. Peguei a garrafa de uísque, a preferida dele, a que ele guardava com tanto carinho, destampei e derramei devagar sobre o rosto dele, sobre a boca, sobre o nariz, sem pressa, como quem batiza um cadáver.
-
-— Engole — eu disse, e vi a humilhação entrar primeiro que o álcool.
-
-Ele tossiu, engasgou, virou o rosto, tentou se proteger, e eu dei um tapa seco na cara dele.
+— Olha pra mim, Diego.
 
 — Você lembra daquele dia? — perguntei, e pela primeira vez vi o medo puro no olhar dele, o medo de quem percebe que a presa tem memória.
 
-Ele tentou negar com a cabeça, mas o corpo não obedecia. Me inclinei, perto o bastante para que sentisse o meu perfume como eu tinha sentido o dele, e falei baixo, como uma confidência.
+Ele tentou negar com a cabeça. Fiquei onde estava, entre ele e a porta.
 
-— Quinze anos. Meu aniversário. Eu subi pra tirar os sapatos. Você entrou com uma bebida. Eu dormi. E acontece que eu acordei… só um pouco… mas foi o suficiente pra ver você de pé, ao lado da cama, se ajeitando. Eu passei anos tentando transformar isso em imaginação, porque é isso que o predador faz: ele ensina a presa a duvidar de si mesma.
+— Quinze anos. Meu aniversário. Eu subi pra tirar os sapatos. Você entrou com uma bebida. Eu dormi. E acontece que eu acordei… só um pouco… mas foi o suficiente pra ver você de pé, ao lado da cama, se ajeitando. Passei anos tentando me convencer de que tinha sido um sonho. Você sabe muito bem que não foi.
 
-Diego fechou os olhos. Dei outro tapa, mais forte.
+Diego fechou os olhos.
 
-— Abre. Olha pra mim — ordenei. — Quando eu vi que uma jornalista chamada Kátia Sobral tinha desaparecido a poucos quilômetros da sua casa, o meu corpo inteiro me disse o seu nome. Eu não precisava de prova pra saber. Mas eu encontrei a prova. Um utilitário com um adesivo do seu clube de tiro, estacionado ao lado do carro dela, numa filmagem que a polícia nunca soube olhar.
+— Olha pra mim. Quando vi a notícia sobre Kátia Sobral, uma jornalista que eu admirava, pensei em você. Não tinha prova nenhuma. Depois encontrei um carro parecido com o seu na filmagem. Ainda podia estar enganada. Até ver o que você guardava aqui.
 
 Respirei fundo e senti a minha própria calma assustar até a mim, porque havia um prazer estranho ali, um prazer que eu não queria admitir, mas que era real.
 
-— Eu vim pra essa casa pra te investigar. — Vi o canto da boca dele tremer, não de riso, de pânico. — Eu ia te expor. Eu ia destruir seu nome na primeira página, com vergonha pública. Eu queria justiça.
+— Eu queria entrar na Paper. Queria descobrir se o que aconteceu comigo tinha acontecido com outras pessoas. Se encontrasse alguma coisa, ia denunciar você. Eu queria justiça.
 
-Pausei, deixando o silêncio trabalhar, e depois corrigi, com honestidade cruel:
+Esperei que respondesse. Ele não respondeu.
 
-— Mas eu abri a arca, Diego. Eu vi a Olga. E eu li a sua lista. E eu mudei de ideia. Porque justiça é limpa. E você… é sujo.
+— Mas eu abri a arca, Diego. Vi a Olga. Li a sua lista. — Fiz uma pausa. — Quantas foram? Quantas mais iam acabar ali?
 
-Ele tentou se erguer de novo, um impulso desesperado, e eu o empurrei com o joelho. A arma ficou firme, apontada para a cabeça dele, e a minha voz não subiu nem um centímetro.
+Ele tentou se erguer. Dei um passo para trás e olhei para a porta.
 
-— O que eu quero agora não é te denunciar. É te fazer sentir.
+— Você não sabe do que tá falando — ele respondeu, com dificuldade.
 
-Peguei uma faca da própria escrivaninha, uma dessas lâminas que homens guardam como decoração de virilidade, e enfiei na coxa dele num movimento curto, preciso. Diego soltou um gemido que não tinha nada de elegante, e o sangue começou a manchar o lençol como uma assinatura. Ele levou as mãos à perna, mas as mãos tremiam, descoordenadas. Desci de cima dele com calma, como quem sai de uma cadeira. Dei um passo para trás, e outro, até o guarda-roupa.
+Eu tinha diante de mim o homem que durante anos conseguira fazer com que eu duvidasse de mim mesma. Pensei em Olga, no caderno, na mão de Tereza e em Jennifer, a quem eu não conseguira contar a verdade.
 
-— Existem animais que não podem ser domados, Diego — eu disse, e deixei a frase cair com a simplicidade de uma verdade antiga. — Porque eles são o que são. Selvagens.
+Poderia ter saído daquele quarto. Poderia ter chamado alguém. Foi ali que fiz a escolha que não poderia desfazer.
 
-E abri a porta do guarda-roupa. Ele acompanhou o meu gesto com os olhos arregalados, e naquele segundo eu vi a compreensão invadir o olhar dele, tarde, inteira, impossível de desfazer. Ele tentou recuar, mas recuo exige pernas, e as dele estavam falhando.
+— Existem animais que não podem ser domados, Diego. Porque eles são o que são. Selvagens.
 
-A cobra deslizou de dentro dos cabides, pesada o bastante para fazer a madeira ranger. Diego tentou se afastar e chamou por Gisele, como se o nome pudesse detê-la. Seu grito perdeu força quando o animal se lançou sobre ele. Fiquei junto à cômoda, com o revólver abaixado, sem desviar os olhos.
+Ouvi um ruído vindo da sala de Gisele. Quando ela apareceu no dormitório, Diego enfim compreendeu o que eu tinha feito.
 
-Olhei para o chão do quarto. Um pequeno pedaço do assado ainda estava perto do rodapé. Recolhi-o com a ponta dos dedos e senti o cheiro de gordura no vestido. A porta do terrário tinha ficado aberta.
+Diego gritou o nome dela. Por um instante tive vontade de voltar atrás. Fiquei junto à porta, tremendo, enquanto o grito se perdia. Quando finalmente consegui olhar para ele, Diego estava morto.
 
-O quarto escuro no andar de cima, o terrário de Gisele, o calor do quarto de Diego e o resto da comida de D. Tereza. Tudo estivera naquela casa o tempo inteiro.
+Não me senti feliz. Pensei que passaria o resto da vida me lembrando daquele som também.
 
-Não consegui desviar os olhos. Quando tudo terminou, percebi que estava tremendo. Sentei na beira da cama, esperando o coração desacelerar. Não me senti feliz. Só sabia que Diego não voltaria a entrar no meu quarto. Quando o silêncio voltou ao quarto, me movi como alguém que termina um trabalho: repus a placa de fundo falso com a gaveta vazia e guardei o revólver na cintura, sob a blusa, porque ninguém sabia que ele existia e o corpo me dizia que a noite não ia acabar naquela casa; lavei os copos no banheiro e os coloquei de volta na cômoda. Recolhi a faca e lavei. Quebrei um dos copos de cristal ao lado da cama, para que o corte na coxa tivesse um culpado. Recolhi o batom da escrivaninha. Deixei a garrafa de uísque derrubada, como se tivesse caído sozinha, e a porta do guarda-roupa aberta. Subi uma última vez ao último andar para deixar também a porta do terrário escancarada, porque o que viesse depois precisava ter uma explicação com escamas.
+Peguei o revólver que encontrara na visita anterior. Não sabia o que me esperava do lado de fora daquela casa, mas precisava sair.
 
-Voltei ao banheiro para lavar o rosto. Quando levantei os olhos para o espelho sobre a pia, percebi que fazia anos que eu não olhava para um espelho sem contar o que haveria atrás de mim. Havia só o meu rosto, a mecha branca, um olho de cada cor, uma mancha de sangue na maçã que limpei com o polegar. Nada a dois metros do chão. Esperei um segundo a mais, por hábito. O nada continuou. Voltei ao quarto e olhei o espelho do guarda-roupa, ainda aberto sobre a cena: só eu. Soube, sem precisar de prova, que ele não voltaria. A água levou o sangue, mas não levou a sensação de leveza. Pelo contrário: quanto mais a água corria, mais a minha respiração voltava ao normal. Consegui encarar meu próprio reflexo sem precisar desviar os olhos.
+Voltei ao banheiro para lavar o rosto. Quando levantei os olhos para o espelho sobre a pia, percebi que fazia anos que eu não olhava para um espelho sem contar o que haveria atrás de mim. Havia só o meu rosto, a mecha branca e um olho de cada cor. Nada a dois metros do chão. Esperei um segundo a mais, por hábito. O nada continuou. Olhei novamente para o espelho: só eu. Soube, sem precisar de prova, que ele não voltaria. Lavei o rosto. Aos poucos, minha respiração voltou ao normal. Consegui encarar meu próprio reflexo sem precisar desviar os olhos.
 
-O celular de Diego estava no bolso da bermuda dele, no chão. Peguei com nojo controlado. Mantinha a senha de fábrica, preguiçoso até no que importava. Abri a galeria e encontrei o que imaginava. Fotos e mais fotos de mulheres. Registros. Troféus. Provas. Reconheci a roupa de uma delas: a mesma da última foto de Kátia Sobral nos jornais.
+O celular de Diego, que ele deixara no quarto, acendeu sobre a cômoda. Peguei-o. O aparelho estava desbloqueado. Abri a galeria e encontrei o que imaginava. Fotos e mais fotos de mulheres. Registros. Troféus. Provas. Reconheci a roupa de uma delas: a mesma da última foto de Kátia Sobral nos jornais.
 
-Escolhi três imagens do telefone de Diego, as que mostravam mais claramente o que ele fizera, e as enviei para Jason a partir do número do próprio pai. O telefone confirmou o envio das três. Não escrevi nenhuma mensagem. Imaginei a cara do meu primo ao vê-las e tive vontade de ligar antes que as abrisse. Não liguei.
+Escolhi três imagens do telefone de Diego, incluindo a da mulher cuja roupa eu reconhecera. Na primeira mensagem escrevi: “Reconhece alguma delas?”. Queria que Jason olhasse para aquelas mulheres e tentasse se lembrar de onde as conhecia, dos jornais ou das pessoas que o pai recebia. Se eu simplesmente dissesse que Diego era um assassino, Jason o defenderia antes mesmo de perguntar por quê. Precisava ver o que estava guardado naquele aparelho.
+
+Enviei as três para o número do meu primo. A partir do telefone de Diego, não de uma cópia no meu. Se eu as mandasse do meu número, ele poderia achar que eu as encontrara na internet. Pensei em assinar a mensagem, mas preferi que ele visse as imagens primeiro. Depois, longe da mansão, eu ligaria e explicaria de onde as tinha tirado. O aparelho confirmou o envio.
 
 Pensei no Lucas. Durante dois anos o Jason tinha guardado a memória do irmão como quem guarda uma coisa frágil dentro de uma casa que o pai ocupava.
 
 Guardei o aparelho na mochila: ainda ia precisar dele. Depois eu pensaria no que dizer à polícia.
 
-Voltei ao meu quarto, peguei minha mochila, o notebook, as poucas coisas que eu nunca tinha desfeito completamente, como quem já tinha decidido há muito tempo que ia partir. Desci pela escada de serviço. Na cozinha, parei diante do pote de farinha onde D. Tereza escondia o troco da feira e deixei lá dentro todo o dinheiro vivo que eu tinha, dobrado num envelope, com um bilhete: *Não venha segunda. Fique longe desta casa, e leve isto. O que fizeram com a sua mão não vai se repetir. Sinto muito por não ter dito antes. G.* A casa estava em silêncio, o tipo de silêncio que parece de gente dormindo e é de gente que não vai acordar nunca mais.
+Voltei ao meu quarto, peguei minha mochila, o notebook, a filmadora e as poucas coisas que eu nunca tinha desfeito completamente, como quem já tinha decidido há muito tempo que ia partir. Desci pela escada de serviço. Na cozinha, parei diante do pote de farinha onde D. Tereza escondia o troco da feira e deixei lá dentro todo o dinheiro vivo que eu tinha, dobrado num envelope, com um bilhete: *Não volte a esta casa. Fique com este dinheiro. O que fizeram com a sua mão não vai se repetir. Sinto muito por não ter dito antes. G.* A casa estava em silêncio, o tipo de silêncio que parece de gente dormindo e é de gente que não vai acordar nunca mais.
 
 Na garagem, as lâmpadas frias zumbiam sobre os nove carros enfileirados. Na parede, ao lado do elevador, o quadro de chaves. Tirei as do utilitário de estribos cromados, o único dos nove que eu reconhecia de uma filmagem granulada. Parei diante deles, com as chaves na mão. Os faróis apagados me olhavam de volta.
 
 Antes de entrar no utilitário, peguei meu celular. A conversa com Jennifer ainda estava ali. Fiquei olhando para o nome dela, pensando na última coisa que lhe dissera. Escrevi «Jennifer, eu...» e apaguei.
 
-Guardei o aparelho, entrei no carro e liguei o motor. Na saída da garagem, a roda traseira raspou contra a guia, e o barulho me fez soltar um palavrão tão alto que olhei para os bancos vazios. Corrigi o volante e segui pela rua sem voltar para ver o estrago.
+Guardei o aparelho, entrei no carro e liguei o motor. Na saída da garagem, a roda traseira raspou contra a guia, e o barulho me fez soltar um palavrão tão alto que olhei para os bancos vazios. Corrigi o volante e segui pela rua sem voltar para ver o estrago. Ainda precisava descobrir onde Jennifer estava.

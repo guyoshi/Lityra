@@ -4,23 +4,23 @@ Desliguei a filmadora do lado de fora do presídio. O sol estava forte, e a roup
 
 Queria encontrar Jennifer outra vez. Ela tinha visto coisas que o rapaz não podia explicar. Além disso, havia alguma coisa nela que não combinava com aquele ambiente, uma tristeza quieta que me deixou curiosa mesmo depois de sair.
 
-Consegui uma carona de volta para São Paulo com um casal simpático, simpático demais, talvez. Disseram que vinham do Acre e que estavam chegando por Campinas. O plano era seguir para o sul e talvez descer até a Argentina e o Chile. Eu ouvi, assenti, perguntei pouco. Gente que viaja assim costuma ser útil por um motivo simples: não quer saber da sua vida.
+Consegui uma carona de volta para São Paulo com um casal que estava viajando pelo interior. O caminho levou pouco mais de duas horas. Eles falavam em descer para o sul e talvez conhecer a Argentina e o Chile.
 
-Desci perto do terminal da Barra Funda e peguei um ônibus até a casa do pai do Jason. O céu já tinha aquela cor de latinha amassada quando eu cheguei. Abri o portão com a chave que Jason tinha me dado e entrei como se a casa também me pertencesse, não por arrogância, mas por postura. Quem entra como visita vira alvo mais rápido.
+Desci perto do terminal da Barra Funda e peguei um ônibus até a casa do pai do Jason. O céu já tinha aquela cor de latinha amassada quando eu cheguei. Abri o portão com a chave que Jason tinha me dado e entrei.
 
 Fui direto para a cozinha beber alguma coisa. Peguei suco de laranja natural da geladeira, misturei com um pouco de vodca. Já eram dezenove horas e Jason ainda não tinha chegado. Jason devia estar por aí com Priscila. Desde que se reaproximaram, os dois pareciam incapazes de passar uma noite longe um do outro. Eu não ia reclamar: a casa ficava mais tranquila.
 
-O quarto era organizado de um jeito quase ofensivo. Claro, limpo, com pôsteres alinhados como se existisse alguém ali dentro que acreditasse que ordem fosse uma forma de proteção. Nas prateleiras, mini modelos de carros, bem cuidados. Próximo à cama, a mesa com o desktop montado: preto, com aquele ar de máquina cara para quem quer parecer adulto. Vi um adesivo no gabinete: “256MB / 80GB / XP”. Para mim, podia ser uma oração em latim. Só precisava que funcionasse.
+Subi ao quarto de Jason para usar o computador dele. O quarto era organizado de um jeito quase ofensivo. Claro, limpo, com pôsteres alinhados como se existisse alguém ali dentro que acreditasse que ordem fosse uma forma de proteção. Nas prateleiras, mini modelos de carros, bem cuidados. Próximo à cama, a mesa com o desktop montado: preto, com aquele ar de máquina cara para quem quer parecer adulto. Vi um adesivo no gabinete: “256MB / 80GB / XP”. Para mim, podia ser uma oração em latim. Só precisava que funcionasse.
 
-Liguei a máquina e conectei à internet. O barulho da conexão discada começou a cantar aquela música irritante, como se o computador estivesse arrancando a própria garganta para puxar um fio invisível até o mundo. Enquanto a conexão negociava com a linha telefônica, observei os pôsteres: cantoras favoritas, o time de futebol e um pôster horizontal maravilhoso dos Mamonas Assassinas, com aquela energia de coisa proibida e ao mesmo tempo inocente. Eu gostei mais do que gostaria de admitir. Sorri ao ver o pôster. Jason continuava gostando das mesmas bobagens de quando éramos pequenos. Por um instante senti falta do garoto com quem eu corria pela casa quando éramos crianças.
+Liguei a máquina e conectei à internet. Esperei aquele barulho infernal da conexão discada terminar. Enquanto a conexão negociava com a linha telefônica, observei os pôsteres: cantoras favoritas, o time de futebol e um pôster horizontal maravilhoso dos Mamonas Assassinas, com aquela energia de coisa proibida e ao mesmo tempo inocente. Eu gostei mais do que gostaria de admitir. Sorri ao ver o pôster. Jason continuava gostando das mesmas bobagens de quando éramos pequenos. Por um instante senti falta do garoto com quem eu corria pela casa quando éramos crianças.
 
-Quando a internet finalmente “entrou”, abri meu e-mail. Tinha um alerta, exatamente o tipo de alerta que eu programo para não perder tempo procurando o óbvio.
+Quando a internet finalmente “entrou”, abri meu e-mail. Entre as mensagens havia o boletim da Paper, que eu assinava desde o ano anterior.
 
 “Um ano sem respostas: Onde está Kátia Sobral?”
 
-Kátia era uma jornalista investigativa de renome. Desaparecera na região do Morumbi, a poucos quilômetros dali. Antes de desaparecer, passou por um PUB e depois seguiu para o carro. Era o que a cronologia oficial dizia. Ela deveria dirigir para casa. Não dirigiu. Os fóruns de crimes não resolvidos estavam cheios de teorias, aquelas teorias que pessoas fazem quando querem sentir que o mundo é decifrável.
+Era a mesma Kátia cujos textos eu guardava. A Paper tinha dedicado uma matéria à colega desaparecida. Desaparecera na região do Morumbi, a poucos quilômetros dali. Antes de desaparecer, passou por um PUB e depois seguiu para o carro. Era o que a cronologia oficial dizia. Ela deveria dirigir para casa. Não dirigiu. Os fóruns de crimes não resolvidos estavam cheios de teorias, aquelas teorias que pessoas fazem quando querem sentir que o mundo é decifrável.
 
-Cliquei na notícia, abri o vídeo da última vez em que ela foi vista. Eu já tinha visto aquele vídeo várias vezes. Naquela noite, voltei a assistir porque a notícia mencionava um detalhe que eu não lembrava.
+Cliquei na notícia, abri o vídeo da última vez em que ela foi vista. Lembrava de ter visto aquele vídeo antes. A notícia mencionava um detalhe que me escapara, então voltei a assistir.
 
 No fundo, eu reconheci o edifício Penthouse, os comércios, o McDonald’s com o letreiro lançando luz como um farol ridículo numa cena que nunca deveria ter acontecido. Mas dessa vez havia algo a mais. Algo que eu não tinha notado. Rebusquei o trecho em que Kátia chega ao local. Pausei. Voltei. Pausei de novo.
 
@@ -32,9 +32,9 @@ Mas o que me fez travar o mouse de vez foi o frame exato em que Kátia abria a p
 
 A luz do letreiro do McDonald’s refletiu no vidro traseiro do SUV ao lado, revelando um detalhe: um adesivo cromado de um clube de tiro exclusivo. Pequeno, mas brilhante o suficiente para existir mesmo num vídeo pobre, como uma assinatura.
 
-Anotei a placa que consegui ler, incompleta, e o desenho do adesivo. Não bastava para acusar ninguém, mas era uma pista que eu podia tentar identificar fora daquela filmagem.
+Anotei a parte da placa que consegui ler e desenhei o adesivo no caderno. Lembrei da jaqueta de Diego no shopping, mas o símbolo da filmagem estava borrado demais para afirmar que era o mesmo. Procurei outras imagens do clube. Encontrei fotografias de vários associados e nenhum dado que permitisse identificar o motorista. Guardei a anotação entre as páginas do caderno.
 
-Ainda assim, a curiosidade, aquele órgão vital que o Jason sempre dizia que eu tinha no lugar do coração, não me deixava parar. Eu já tinha uma peça. Agora queria o resto do tabuleiro.
+Jason sempre dizia que eu tinha curiosidade demais. Guardei as anotações e voltei às pesquisas sobre Vila Velha.
 
 Encontrei algumas notícias de enchentes de três anos atrás, uma página contendo informações básicas sobre a cidade, e uma reportagem com uma tal de Luiza Salomandra. Eram os únicos tópicos que valiam o clique. O de Luiza, porém, veio com um título que tinha o tipo de ousadia que chama atenção: “Relatos de uma Médium em Vila Velha — por Luiza Salomandra.”
 
@@ -86,7 +86,7 @@ Uma foto de um coelho segurando um ovo, com os dizeres “Feliz Páscoa”. Abai
 “Nem acredito que nunca mais terei reportagens novas aos domingos com vocês :(”
 “Descansem em paz, Nat e Heb.”
 
-O blog não tinha parado por falta de tempo. Tinha parado porque os donos tinham morrido.
+As publicações haviam acabado com a morte dos donos do blog.
 
 Eu digitei os nomes dos dois na busca, com a paciência de quem já sabe que vai encontrar o que procura. As notícias apareceram rápido.
 
@@ -106,11 +106,11 @@ E o escuro… se mexia.
 
 Minha mente tentou catalogar: sombra, artefato da imagem, compressão do arquivo. Mas, aos poucos, o contorno ficou impossível de negar. Parecia um corpo nu de um homem, sujo, com sangue em várias partes. E o rosto vinha se desenhando como uma piada de mau gosto.
 
-Ele sorria. Um sorriso grande demais, aberto demais. Dentro da boca, nada: nem dentes, nem língua. Os olhos apertados, quase em arco, como se ele estivesse rindo sem som. Eu entendi. A minha respiração acelerou, mas eu não me levantei de imediato. O corpo queria fugir, a cabeça queria prova. Eu virei lentamente.
+Ele sorria. Um sorriso grande demais, aberto demais. Dentro da boca, nada: nem dentes, nem língua. Os olhos apertados, quase em arco, como se ele estivesse rindo sem som. Minha respiração acelerou. Virei lentamente.
 
 — Glenda? — disse uma voz na porta.
 
-Eu gritei. Um grito curto, feio, que eu detesto em mim, porque denuncia mais do que deveria.
+Dei um grito antes de conseguir me conter.
 
 Virei de vez. Não havia nada atrás de mim. Olhei para a porta e vi Diego parado, olhando como se eu fosse uma cena divertida.
 
@@ -118,11 +118,11 @@ Virei de vez. Não havia nada atrás de mim. Olhei para a porta e vi Diego parad
 
 — Me desculpe se lhe assustei, querida. Só queria lhe dizer que comprei alguns cupcakes para você e o Jason.
 
-Ele segurava um saco de papel. Eu reparei no jeito como ele entrou sem pedir licença. Não era sobre cupcakes. Era sobre entrar.
+Ele segurava um saco de papel. Nem tinha batido à porta.
 
-— Ah, obrigada, Diego. Pode deixar que eu como mais tarde quando o Jason chegar — eu disse, e forcei um sorriso pequeno, o bastante para não provocar.
+— Obrigada, Diego. Como mais tarde, quando o Jason chegar.
 
-Diego retribuiu o sorriso, mas não saiu. Entrou no quarto e caminhou até perto demais de mim. Eu me afastei da janela como se fosse casual e mantive os olhos nele. Ele tirou um cupcake de chocolate do saco com uma calma estudada.
+Diego retribuiu o sorriso, mas não saiu. Entrou no quarto e parou bem à minha frente. Dei um passo para o lado. Ele tirou um cupcake de chocolate do saco.
 
 — Minha querida, comprei bastante pra vocês comerem mais tarde, mas tem um aqui que tenho certeza que vai adorar comer agora — disse, aproximando o doce. — O Jason me disse que é apaixonada por chocolates, é verdade?
 
@@ -130,13 +130,13 @@ Diego retribuiu o sorriso, mas não saiu. Entrou no quarto e caminhou até perto
 
 — Experimente, Glenda — ele insistiu, e aproximou o cupcake do meu rosto. — Dê só uma mordida. Você adora chocolate.
 
-Eu recuei alguns centímetros. Ele sorriu. E então a mão livre dele tocou meu ombro direito nu. O polegar se mexeu devagar, como se estivesse escrevendo uma frase no meu corpo.
+Recuei. Ele pôs a mão no meu ombro.
 
-Aquilo me irritou de um jeito frio. Irritação, para mim, é sempre sinal de perigo: significa que alguém acha que pode.
+— Diego, eu disse que não estou com fome.
 
-Olhei para o cupcake, abri a boca e mordi. Não por vontade. Por estratégia. Diego afastou o doce, satisfeito, e manteve o sorriso.
+Ele continuou ali, com o doce diante de mim. Acabei dando uma mordida. Só queria que saísse do quarto.
 
-Ele deu uma mordida no mesmo cupcake, como se isso significasse alguma intimidade, e apertou meu ombro antes de tirar a mão.
+Ele deu uma mordida no mesmo cupcake. Olhei para a porta.
 
 — Os outros cupcakes estão na cozinha, se quiser mais — disse, piscando, e caminhou para a saída.
 
@@ -150,11 +150,11 @@ Quando terminei, já eram quase meia-noite. Jason ainda não tinha chegado.
 
 Desliguei o computador e fui para o meu quarto. A casa estava quieta. Ouvi o relógio do corredor bater e descobri que ainda me lembrava daquele rosto sorridente que tinha aparecido na fotografia.
 
-Antes de deitar, resolvi explorar um pouco a casa. Eu não gosto de dormir em territórios desconhecidos. Subi pela escada no corredor e cheguei a um salão enorme: mesa de sinuca, um fliperama encostado na parede. O “salão de jogos” que Jason tinha dito. Na parede, um quadro enorme de uma mulher de biquíni. Nas prateleiras, jogos e bonecos. Um Xbox largado numa mesinha ao lado dos controles.
+Antes de deitar, resolvi conhecer o salão de jogos que Jason tinha mencionado. Subi ao segundo andar e passei pela porta fechada da suíte de Diego antes de entrar num salão enorme: mesa de sinuca, um fliperama encostado na parede. O “salão de jogos” que Jason tinha dito. Na parede, um quadro enorme de uma mulher de biquíni. Nas prateleiras, jogos e bonecos. Um Xbox largado numa mesinha ao lado dos controles.
 
 O lustre no meio da sala era fantástico, digno daqueles filmes de Hollywood em que, no meio da luta, alguém corta a corrente e ele cai em cima de alguém. Eu gostei do lustre, o que provavelmente diz alguma coisa errada sobre mim.
 
-Segui pelo salão e vi uma mesa de tênis ao lado da de sinuca. Na lateral dela, uma mancha estranha, meio roxa, talvez vermelho escuro. Passei a mão por cima. Não era pó nem tinta fresca. Era mancha de algo que já tinha acontecido.
+Segui pelo salão e vi uma mesa de tênis ao lado da de sinuca. Na lateral dela, uma mancha estranha, meio roxa, talvez vermelho escuro. Passei a mão por cima. A mancha parecia antiga e não saiu quando passei a mão.
 
 Um boneco tinha caído de uma prateleira. Um personagem gordo e grande. Eu o peguei e coloquei de volta no lugar, observando o ângulo da queda, se havia vento, se o chão vibrava. Não senti nada. Mesmo assim, a casa parecia estar mexendo em detalhes pequenos demais para serem ignorados.
 
@@ -162,19 +162,19 @@ A porta do fundo da sala fez um som, como se estivesse sendo empurrada. Não est
 
 Saí e me vi num dos terraços da casa. A mansão tinha pelo menos três, como uma escadaria gigante onde cada degrau era um andar. Segui até o limite e segurei a cerca, gelada, tal como o ar daquela noite. Ventava muito. Eu estava só com uma blusinha, e os pés, congelados, por culpa do meu hábito idiota de andar descalça.
 
-A vista era bonita, ou seria, se desse para ver alguma coisa naquela escuridão. Olhei para baixo. A queda não parecia nada amigável. Embora eu estivesse no terceiro andar, os tetos eram altos, e a sensação era de quinto. Vi um reflexo fraco na piscina lá embaixo.
+A vista era bonita, ou seria, se desse para ver alguma coisa naquela escuridão. Olhei para baixo. A queda não parecia nada amigável. Embora eu estivesse no segundo andar, os tetos eram altos e a queda parecia maior do que eu imaginava. Vi um reflexo fraco no vidro que cobria a piscina lá embaixo.
 
 Fechei a porta e fui em direção às escadas. Então ouvi, de novo, o som de um boneco caindo.
 
 Caminhei até ele e, antes de pegar, ouvi o barulho da porta sendo empurrada novamente. Ela estava aberta outra vez. Eu tinha fechado com a mão, com intenção, com certeza.
 
-Fiquei imóvel por meio segundo, o suficiente para registrar que aquilo já não era uma simples distração. Caminhei de costas até a escada, os olhos fixos na porta. Medo é útil quando te faz agir. Quando te faz fantasiar, ele só te atrapalha.
+Fiquei olhando para a porta aberta. Caminhei de costas até a escada, sem tirar os olhos dela.
 
 Desci rápido para o meu quarto. Fechei a porta ao entrar, coloquei o caderno na mesa de cabeceira e puxei os cobertores. Onde Jason estava até aquela hora? Não era da minha conta. Se ele tinha voltado e eu não vi, ele apareceria de manhã com cara de ressaca e um sorriso idiota. Fechei os olhos e adormeci.
 
-Meus sonhos sempre foram estranhos. Dessa vez, sonhei que estava com meus pais no shopping, subindo uma escada rolante. Lá em cima, Diego estava de costas, esperando. Ele se virou e sorriu para mim. Eu recuei, mas a escada rolante continuava, inevitável, me levando cada vez mais perto dele. Senti algo agarrar minhas pernas. Olhei para baixo e vi uma mão completamente preta me segurando com força.
+Meus sonhos sempre foram estranhos. Dessa vez, sonhei que estava com meus pais no shopping, subindo uma escada rolante. Quando olhei para o lado, eles tinham desaparecido. Tentei descer, mas a escada continuava subindo. Senti algo agarrar minhas pernas. Olhei para baixo e vi uma mão completamente preta me segurando com força.
 
-Acordei num susto. Estava tudo bem: eu na cama, no meu quarto, sem Diego, sem mãos pretas. Deitei a cabeça novamente e fechei os olhos.
+Acordei num susto. Eu estava na cama, no meu quarto. Deitei a cabeça novamente e fechei os olhos.
 
 Aos poucos, a minha mente começou a se distanciar de novo, mas eu senti algo nas pernas. Por um instante, o cérebro tentou me pregar a peça perfeita: “é a mão preta”. Só que eu estava acordada o suficiente para perceber que aquilo não era imaginação. Algo fora dos meus sonhos agarrou meus pés com força.
 
@@ -188,7 +188,7 @@ Quando saí do banheiro, vi Jason descendo as escadas com uma cara de sono que p
 
 — Ia ficar de vela. Não estava com nenhum amigo.
 
-Jason sorriu. O corpo dele se movia cansado, mas leve. Feliz. Era irritante ver alguém feliz num lugar que cheirava a segredo.
+Jason sorriu. O corpo dele se movia cansado, mas leve. Pelo jeito, tinha se divertido.
 
 — Você saiu com a menina da lanchonete, não é? Aquela que estudou com você? — perguntei.
 
@@ -214,11 +214,11 @@ Jason sorriu. O corpo dele se movia cansado, mas leve. Feliz. Era irritante ver 
 
 — Eu era péssimo? Suas amigas eram todas loucas. A começar pela Camila. Ela dizia que eu tinha que beijar girando a língua o tempo todo. Eu sentia que estava beijando uma máquina de lavar.
 
-— A Camila dizia mesmo que você não sabia beijar — eu ri. — Mas a questão é, Jason, que eu te ajudei a escolher as garotas porque eu sei as garotas que prestam. Eu conheço as falsas e as mentirosas, as que escondem as coisas. E eu não quero ver meu priminho de coração partido.
+— A Camila dizia mesmo que você não sabia beijar — ri. — Olha, Jason, só vai com calma com essa menina, tá? Você mal sabe o que aconteceu com ela desde que saiu de Vila Velha.
 
 — Tá, tá. Vou começar a escolher o seu tipo de companhia também.
 
-— Ah não, querido, comigo isso não funciona. Sei escolher bem minhas companhias e, no momento, a melhor companhia pra mim é minha sombra.
+— Ah, não, querido. Comigo isso não funciona. Cuida da sua vida.
 
 Enquanto ele passava manteiga no pão de forma, o sorriso no rosto dele denunciava: ele parecia realmente feliz com Priscila. Se aquela menina magoasse meu primo, ela se veria comigo. Eu só precisava estar pronta.
 
@@ -228,9 +228,9 @@ Enquanto ele passava manteiga no pão de forma, o sorriso no rosto dele denuncia
 
 — Entendi. Você por acaso… não entrou no meu quarto ou viu alguém entrando, não é?
 
-— Eu? Ficou maluca. Eu não entro no seu quarto sem bater. Não quero ter a visão do inferno e te ver sem roupas. E como assim se vi alguém entrar? Fora eu, só tem meu pai e a Gisele. Mas a Gisele vive trancada no quarto escuro lá em cima.
+— Eu? Ficou maluca. Eu não entro no seu quarto sem bater. Não quero ter a visão do inferno e te ver sem roupas. E como assim se vi alguém entrar? Fora eu, só tem meu pai e a Gisele. Mas a Gisele fica naquela sala dentro da suíte do meu pai.
 
-Gisele. A cobra. Claro.
+Só podia ser Gisele, a cobra.
 
 — Certo… não. Falei isso porque… sei lá. Senti como se alguém puxasse minhas pernas essa noite.
 

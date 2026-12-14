@@ -16,7 +16,7 @@ Primeiro veio uma música baixa, distorcida. Depois o som estalou e virou um chi
 
 — Droga… — ela murmurou, e desligou.
 
-O silêncio que ficou foi mais pesado do que o chiado.
+O rádio se calou.
 
 Olhei para o céu outra vez e vi os pássaros. Muitos, rodando em círculos perfeitos, como puxados por uma corda invisível. Pássaros comuns, com comportamento errado. A garganta fechou, e senti aquele aviso antigo.
 
@@ -40,7 +40,7 @@ Minha mãe, então, começou a inclinar o corpo para fora da janela, para olhar 
 
 Ela não respondeu.
 
-A mão dela continuava no volante, mas o gesto era vazio. O carro seguiu em frente como se a estrada o puxasse sozinha.
+Ela continuava com a mão no volante, sem olhar para a estrada.
 
 Eu toquei no braço dela. Ela resistiu, empurrando minha mão de volta, e o pé afundou mais no acelerador. A velocidade aumentou. O motor ficou mais alto. A minha pele arrepiou inteira.
 
@@ -72,7 +72,7 @@ E então tudo apagou.
 
 Quando acordei, eu estava do lado de fora.
 
-A claridade bonita tinha morrido. Era noite, ou algo parecido, e a única luz vinha do fogo: o carro tombado entre árvores, a lataria aberta como um animal ferido, as chamas lambendo o motor com um som úmido, cuspindo faíscas. O cheiro era insuportável: gasolina, borracha, fumo, ferro quente.
+Era noite. O carro estava tombado entre as árvores, com a lataria aberta e fogo saindo do motor. Cheirava a gasolina, borracha e ferro quente.
 
 Tentei levantar e o corpo respondeu com atraso. A cabeça girou. A garganta ardeu quando respirei. Minhas mãos estavam sujas, tremendo, cortadas, e uma tinha sangue sob as unhas.
 
@@ -90,9 +90,9 @@ Eu chorei sem som, porque o choque comeu a minha voz. E foi aí que eu vi a Kell
 
 Ela estava do outro lado do fogo, entre duas árvores, o rosto molhado como se tivesse chovido só nela. A blusa era a mesma. O buraco no peito era o mesmo, escuro e absoluto, e o olhar dela me atravessava com uma calma que me deu medo. Kelly abriu a boca, e eu esperei uma frase, um perdão, um julgamento.
 
-O que saiu não foi voz. Foi fumaça.
+O que saiu de sua boca não foi uma voz, e sim fumaça.
 
-A fumaça subiu, e quando se juntou ao fumo do carro, o ar ao meu redor começou a ganhar formas erradas. Sombras se alongaram, tentáculos negros surgiram como se o escuro tivesse decidido ter mãos, e olhos vermelhos se acenderam dentro deles, piscando, observando, como brasas vivas enterradas no breu.
+Da fumaça saíram braços compridos e escuros. Entre eles, vi olhos vermelhos.
 
 Tentei ficar de pé, tentei correr, tentei qualquer coisa que não fosse assistir. Mas meu corpo estava preso ali.
 
@@ -102,7 +102,7 @@ A resposta não veio do ar. Veio por dentro, entupindo a minha cabeça com uma c
 
 “Eu quero você, Jennifer.”
 
-Eu reconheci o Agouro na mesma hora. Aquela voz sombria que vem da mente. Houve um silêncio curto, como se a própria voz tivesse perdido alguma coisa de vista. Então as sombras se aproximaram. Uma delas tocou meu pulso e uma imagem atravessou a minha cabeça como um relâmpago: meu quarto, eu sentada no chão, os gritos dos meus pais no corredor, a porta batendo, a sensação de que o mundo inteiro era uma briga que eu nunca ia vencer. Outro relâmpago veio em seguida, mais duro: eu tentando fazer silêncio com a própria dor.
+Reconheci o Agouro. Uma das sombras tocou meu pulso. Vi meu quarto, a porta fechada, meus pais gritando no corredor. Depois me vi no banheiro, chorando. Tentei afastar aquela mão.
 
 Tentei me mexer de novo, porque eu não era mais aquela criança. Eu já tinha visto coisa demais pra me render tão rápido.
 
@@ -110,19 +110,19 @@ Então virei o rosto e vi um livro, perto do carro, aberto numa página que não
 
 Quando levantei o olhar, o ar tinha ficado mais pesado. O fumo subia em linhas e se torcia, como puxado por algo maior no alto. As sombras recuaram um pouco, como animais obedientes quando o dono chega.
 
-E no fundo, entre as árvores, alguém parado. Era o próprio escuro tomando forma. Uma figura alta, de vestes negras longas, rasgadas, o tecido balançando como pele morta ao vento. O rosto era uma caveira de bode: ossos expostos, chifres longos, dois buracos escuros no lugar dos olhos. Não parecia um demônio de história de igreja. Parecia uma coisa anterior a qualquer história, a qualquer nome.
+E no fundo, entre as árvores, alguém parado. Era o próprio escuro tomando forma. Uma figura alta, de vestes negras longas, rasgadas, o tecido balançando como pele morta ao vento. O rosto era uma caveira de bode: ossos expostos, chifres longos, dois buracos escuros no lugar dos olhos. Aquela criatura parecia mais antiga do que qualquer história de demônios que eu ouvira na igreja.
 
-As sombras agarraram meus braços, minhas pernas, meu tronco, puxando para direções diferentes, como para testar até onde eu aguentava sem me partir. Resistir não adiantou. A força vinha menos dos tentáculos do que da certeza por trás deles.
+As sombras agarraram meus braços e pernas. Tentei puxá-los de volta, mas não consegui.
 
 E, no meio daquele caos, minhas mãos começaram a arder.
 
 Primeiro como calor, depois como dor, depois como luz. Vi as chamas subindo pelos meus dedos.
 
-Eu quis gritar, mas o grito ficou preso no mesmo lugar onde sempre ficou preso a minha vida inteira.
+Abri a boca. Não saiu som.
 
 O fogo nas minhas mãos explodiu em luz.
 
-E eu acordei na cama, ofegante, com o coração batendo como se estivesse tentando fugir, e as minhas mãos quentes de verdade.
+Acordei ofegante. Minhas mãos estavam quentes de verdade.
 
 Meu pai abriu a porta no susto, ainda de pijama, o rosto cansado de noites mal dormidas.
 
@@ -132,11 +132,11 @@ A pergunta dele tinha uma delicadeza que me feriu mais do que o pesadelo. Eu est
 
 — Foi um pesadelo, pai.
 
-Ele hesitou, como quem quer perguntar o nome do horror, mas tem medo de ouvir a resposta.
+Ele ficou parado na porta.
 
 — Sonhou com… a sua mãe?
 
-Eu engoli a verdade e a substituí por uma mentira mais suportável.
+Olhei para as mãos.
 
 — Sonhei.
 
@@ -146,13 +146,25 @@ Mentir para um pai enlutado é uma das coisas mais feias que já fiz. Mas o prob
 
 Eu sorri pra não o preocupar mais. Ele fechou a porta e desceu as escadas.
 
-Ouvi o barulho das panelas pouco depois. Meu pai não era grande cozinheiro, mas desde que mamãe morrera insistia em preparar o café da manhã. Às vezes queimava o pão. Eu reclamava e depois comia mesmo assim. Era uma das poucas coisas que fazíamos juntos sem precisar falar do acidente.
+Ouvi o barulho das panelas pouco depois. Meu pai não era grande cozinheiro, mas desde que mamãe morrera insistia em preparar o café da manhã. Às vezes queimava o pão. Eu reclamava e depois comia mesmo assim.
 
-Pensei em descer e contar a ele sobre os sonhos. Em vez disso, fui lavar o rosto. Eu queria protegê-lo, mas não gostava de perceber que estava aprendendo a esconder coisas justamente da pessoa que mais confiava em mim.
+Quando desci, ele já tinha posto duas xícaras de chá na mesa. Sentei ao lado dele.
+
+— Quer que eu te leve à escola hoje?
+
+— Você não vai se atrasar?
+
+— Um pouquinho.
+
+— Então vamos a pé até a esquina. Dá pra você pegar o ônibus de lá.
+
+Ele sorriu. No ano anterior eu teria inventado uma desculpa para ir sozinha. Agora gostava daqueles minutos com ele. No domingo tínhamos até combinado de ir à feira, só nós dois. Queria aprender a fazer aquele bolo de fubá que ele comprava depois da missa.
+
+Pensei em contar a ele sobre os sonhos enquanto terminávamos o chá. Em vez disso, subi para escovar os dentes. Eu queria protegê-lo, mas não gostava de perceber que estava aprendendo a esconder coisas justamente da pessoa que mais confiava em mim.
 
 Lá fora chovia, de um jeito insistente e frio.
 
-Na escola, atravessei as três primeiras aulas como quem atravessa uma cidade destruída fingindo que é rua normal. Junior, como sempre, não falava. Depois da partida do Pedro, ficara ainda mais quieto.
+Passei as três primeiras aulas sem prestar atenção. Junior, como sempre, não falava. Depois da partida do Pedro, ficara ainda mais quieto.
 
 No intervalo, enquanto eu mastigava sem fome, ouvi uma conversa na mesa ao lado. Duas meninas, uma loira, outra morena. A loira falava com o entusiasmo sujo de quando a tragédia é dos outros.
 
@@ -174,7 +186,7 @@ Levantei o olhar devagar. A raiva veio fria, dessas que endurecem decisões.
 
 — Vocês não cansam dessa fome de fofoca? — eu perguntei.
 
-As duas viraram o rosto como se eu fosse um inseto inconveniente.
+As duas se viraram para mim.
 
 — Qual é, menina… se manda — a loira disse.
 
@@ -182,7 +194,7 @@ Antes de responder, eu vi à esquerda dela um homem pálido, de chapéu coco, pa
 
 Eu voltei a encarar as duas.
 
-— Dizem que falar mal dos mortos faz com que eles perturbem — eu disse, num tom baixo demais pra ser provocação e alto demais pra ser medo. — E acreditem… eles gostam.
+— Continuem falando dela — eu disse. — Só não reclamem se ela resolver aparecer na casa de vocês.
 
 A morena se levantou com agressividade.
 
@@ -208,11 +220,11 @@ Olhei para o homem pálido, sem saber o que dizer, e ele virou o copo, jogando o
 
 Elas gritaram e saíram correndo. O espírito olhou para mim uma última vez e sumiu, e eu fiquei ali sem satisfação nenhuma.
 
-Eu sempre odiei meninas daquele tipo, a facilidade com que transformavam pessoas em história. Dor em novela. Tragédia em entretenimento. Mas uma palavra ficou presa na minha cabeça: “assassino”. Vinícius estava preso por algo que não fez.
+Nunca suportei gente que transformava o sofrimento dos outros em entretenimento. Mas uma palavra ficou presa na minha cabeça: “assassino”. Vinícius estava preso por algo que não fez.
 
 Depois que os Elos foram destruídos, a polícia finalmente conseguira entrar na casa dos Marques e examinar o lugar. Antes disso, os investigadores voltavam sem conseguir explicar o que tinham ido fazer lá. Agora havia corpos, marcas e depoimentos. A morte do Pézinho acabou registrada como acidente; as dos homens do Mandioca continuavam sem explicação. Havia também uma filmadora no meu quarto. Eu a guardava porque mostrava coisas impossíveis, mas também mostrava Vini com um facão na mão. Se a entregasse, não sabia que parte escolheriam acreditar.
 
-E eu nunca tinha tido permissão pra visitá-lo. Quando saí da escola, fui pra casa como quem já tinha decidido. Tomei banho, me arrumei, peguei meus documentos, e depois fui até a casa do Alberto.
+Eu nunca tinha tido permissão pra visitá-lo. Saí da escola, fui para casa, tomei banho e peguei meus documentos. Depois fui até a casa do Alberto.
 
 Eu e Alberto tínhamos estudado juntos no começo da vida e depois sumimos um da vida do outro, como acontece em cidade pequena. Reencontrei-o quando ele foi matricular a irmã, e ele foi uma das poucas pessoas que me fizeram lembrar como é sorrir sem culpa.
 
@@ -234,7 +246,7 @@ Ela gritou o nome do filho. Alberto apareceu com um sorriso enorme de aparelho.
 
 — Oi, Jenni! Olha só. Achei que você tinha evaporado.
 
-Ele me abraçou. Eu retribuí do meu jeito, sem festa, mas com verdade.
+Ele me abraçou. Dessa vez não fiquei parada com os braços ao lado do corpo.
 
 — Preciso de uma ajuda — eu disse, direta, antes que eu perdesse coragem.
 
@@ -276,7 +288,7 @@ Olhei pra ele e sorri, em agradecimento.
 
 — Jenni… cuidado.
 
-Eu assenti e fui embora sem prometer nada, porque promessa, naquele ano, virava dívida.
+Assenti e fui embora.
 
 Peguei o ônibus para a Penitenciária Estadual D. Edileno. Quarenta minutos de interior de São Paulo molhado e cinza.
 
@@ -304,7 +316,7 @@ Vinícius estava sentado num banco comprido, em frente a uma mesa pequena, cabe�
 
 Ele levantou o rosto. O choque foi físico.
 
-O rosto dele estava destruído. Um olho quase fechado, roxo de hematoma, a boca com uma cicatriz feia, como se alguém tivesse tentado marcar a existência dele, uma curta barba jovem por fazer e um cansaço que deixava ele mais velho do que realmente era.
+Um olho estava quase fechado de tão inchado. Havia uma cicatriz na boca e hematomas na face. Tinha uma barba curta por fazer. Parecia mais velho do que no ano anterior.
 
 Eu sentei do outro lado.
 
@@ -314,7 +326,7 @@ Ele soltou um riso que falhou no meio.
 
 — É bom ver um rosto familiar. É… muito bom.
 
-E então ele desabou. Encostou a testa em mim como se minha presença fosse uma parede que impedia o mundo de esmagá-lo de vez. Eu o abracei e senti a violência daquele alívio.
+Ele encostou a testa no meu ombro e começou a chorar. Eu o abracei.
 
 — Ninguém veio me visitar, Jennifer. Ninguém…
 
@@ -328,7 +340,7 @@ Vini engoliu seco.
 
 — Mas você não é.
 
-Ele me olhou como se eu tivesse oferecido uma mentira bonita.
+Ele balançou a cabeça.
 
 — Eu sou, Jennifer. Você sabe que eu sou.
 
@@ -342,7 +354,7 @@ A vergonha queimou em mim. Lembrei da delegacia, do silêncio, de todas as vezes
 
 — Se eu tivesse estado lá naquele dia… eu nunca teria deixado você levar a culpa.
 
-— Alguém tinha que ser responsabilizado — ele respondeu, como se repetisse uma frase que já tinha sido usada contra ele mil vezes. — Meu pai, o Mandioca, a Priscila… parecia que eu estragava a vida de todo mundo. Aí eu vi o Junior na delegacia, daquele jeito. Ele era só um moleque. Achei que, assumindo, pelo menos não iam levar ele também.
+— Alguém ia ter que pagar, Jen. — Ele esfregou os olhos. — Meu pai, o Mandioca, a Priscila… eu já tinha feito merda demais. Aí vi o Junior na delegacia. O moleque tava acabado. Não queria que levassem ele também.
 
 Disse o que vinha crescendo em mim desde o copo.
 
@@ -362,13 +374,13 @@ Vini franziu o cenho.
 
 — E você acredita nisso? Acredita em justiça?
 
-A palavra “justiça” soou como uma coisa frágil, quase infantil.
+Não soube o que responder.
 
-— Eu acredito na verdade, Vini.
+— Eu acredito em você, Vini.
 
 Ele balançou a cabeça.
 
-— Verdade não mantém ninguém vivo. O que mantém é o que as pessoas não sabem. Mesmo que descobrissem… ninguém ia acreditar. E se acreditassem, iam fazer de tudo pra enterrar. Consegue imaginar? “Assassino de criança é solto porque um demônio foi o culpado.”
+— Imagina eu falando isso pro juiz, Jen. Que um demônio fez aquilo. Tu acha mesmo que alguém ia me soltar depois de ouvir isso?
 
 Não consegui responder. Vini esperava uma solução, e eu só tinha um copo quebrado para oferecer.
 
@@ -376,13 +388,13 @@ Então a porta se abriu.
 
 Eu virei pronta pra pedir mais alguns minutos ao guarda e dei de cara com uma garota.
 
-Ela entrou com um caderno na mão, segura demais praquele lugar. O guarda fechou a porta atrás dela como se aquilo fosse normal.
+Ela entrou com um caderno na mão. O guarda fechou a porta atrás dela como se aquilo fosse normal.
 
 — Com licença — ela disse, se aproximando. — Você é o Vinícius?
 
 — S-sou — ele respondeu, confuso.
 
-Ela sentou ao meu lado no banco. Olhou pra mim com curiosidade calma.
+Ela sentou ao meu lado no banco. Olhou pra mim.
 
 — E você é… parente dele?
 
@@ -392,15 +404,15 @@ Eu forcei a resposta.
 
 — Hum.
 
-Ela não comentou. Só sorriu de um jeito educado demais.
+Ela sorriu.
 
 — Meu nome é Glenda Mendes. Prazer.
 
-Ela estendeu a mão. Eu apertei por educação, mas a mão dela tinha uma firmeza que não combinava com “prazer”.
+Ela estendeu a mão. Apertei a mão dela por educação.
 
 — O que você faz aqui? — eu perguntei. — Até onde eu sei, só é permitido uma visita por vez.
 
-— Eu tenho autorização — ela respondeu, simples. — Sou jornalista. Tô desenvolvendo uma matéria e preciso do depoimento dele.
+— Tenho autorização para entrevistá-lo — ela respondeu. — Tô preparando uma matéria e preciso do depoimento dele.
 
 — Não. Ele não quer matéria nenhuma — eu cortei antes que Vinícius tivesse tempo de respirar.
 
@@ -426,21 +438,21 @@ O nome foi uma lâmina no rosto dele.
 
 — Priscila? Como… como ela tá?
 
-Glenda nem piscou ao responder, e eu entendi que aquilo não era informação: era teste.
+Glenda consultou o caderno.
 
 — Trabalhando bastante, pagando aluguel… se virando.
 
 — Mas… o que ela falou de mim?
 
-Glenda fingiu procurar no caderno como quem escolhe palavras.
+Glenda folheou o caderno.
 
 — Você quer saber se ela sente algo? Sinceramente… ela nem mencionou que foi sua namorada. Não parece sentir falta alguma.
 
-Eu vi o golpe acontecer. Vi a pele dele tremer antes da lágrima existir. E eu vi Glenda escrever como quem faz um corte limpo, sem tremor na mão.
+Vini baixou a cabeça. Vi que os olhos dele estavam cheios de lágrimas, enquanto Glenda anotava alguma coisa.
 
 Eu lancei um olhar duro, mas ela não se importou.
 
-— Vinícius — ela continuou, com aquela voz limpa demais — eu sei que é difícil, mas me responda: por que você tirou a vida daquela garota?
+— Vinícius — ela continuou —, eu sei que é difícil, mas me responda: por que você tirou a vida daquela garota?
 
 Eu me levantei na hora.
 
@@ -448,13 +460,13 @@ Eu me levantei na hora.
 
 Glenda não se abalou.
 
-— “Já chega” pra quem? Pra ele? Ele é o assassino. E a garota que morreu? Ela tá bem agora? — ela disse, e então baixou a voz num tom sedutor, venenoso: — O que você falar aqui, eu levo pra São Paulo. Isso pode virar notícia. Pode espalhar. Pode… ajudar. A entenderem o seu lado.
+— E a família da garota? Você acha que não merece uma resposta? — Ela voltou a olhar para Vini. — Se você tem outra versão do que aconteceu, posso levar isso pra São Paulo. Mas preciso que me conte.
 
 Eu sentei de novo.
 
-Porque ela estava certa numa coisa: podia ajudar. O problema era o preço. E eu já sabia que preço, em Vila Velha, nunca vinha barato.
+Talvez aquela garota pudesse ajudá-lo. Só não queria que o Vini acabasse se complicando ainda mais por causa da matéria.
 
-Vinícius respirou como se estivesse escolhendo entre dois infernos.
+Vinícius respirou fundo.
 
 — Eu não tô pronto.
 
@@ -462,7 +474,7 @@ Vinícius respirou como se estivesse escolhendo entre dois infernos.
 
 — Eu não matei — ele disse, e a raiva veio junto, por baixo da voz. — Eu sou inocente.
 
-Glenda inclinou a cabeça, impiedosa.
+Glenda pousou a caneta.
 
 — Não. Você matou. E teve um motivo.
 
@@ -470,9 +482,9 @@ Vinícius explodiu, e o grito dele parecia a primeira coisa viva naquele lugar.
 
 — EU SOU INOCENTE, DROGA! E NÃO IMPORTA O QUE EU FALE, VOCÊ VAI DIZER QUE É MENTIRA!
 
-Glenda olhou pra mim como se quisesse medir o quanto eu aguentava. Eu tremi, em lágrimas. Ela então voltou pro Vinícius, fria.
+Glenda olhou pra mim. Eu já estava chorando. Ela voltou a olhar para Vinícius.
 
-— Experimenta. De mentira eu entendo muito bem.
+— Então me conta o que aconteceu. Eu tô te ouvindo.
 
 Ele fungou, abaixou a cabeça, e quando falou, a voz parecia quebrada por dentro.
 
@@ -488,13 +500,13 @@ Ele assentiu. Ela murmurou, quase pra si mesma:
 
 — O que é estranho? — eu perguntei.
 
-Glenda me olhou, e dessa vez olhou de verdade.
+Glenda olhou pra mim.
 
-— Você parece muito convincente. Ou você fala a verdade… ou você é um mentiroso tão bom quanto eu.
+— Vocês estão mesmo dizendo que foi um demônio?
 
 — Ele não tá mentindo — eu disse, e levantei parte da blusa, mostrando a cicatriz do fragmento de chumbo do ano anterior. — A gente não saiu inteiro de lá.
 
-Pela primeira vez, os olhos dela mudaram.
+Ela ficou olhando para a cicatriz por alguns segundos.
 
 — Ok… um demônio. Mas como foi que um demônio matou uma garota? — ela disse — E por que você foi acusado?
 
@@ -506,11 +518,11 @@ Olhei pro Vini, e ele me olhou. Tínhamos que tomar cuidado com o que falávamos
 
 Glenda anotou algo e então se virou para Vini.
 
-— É, ninguém acredita mesmo — Glenda concordou, e a concordância dela foi assustadora. — Escute, eu não to aqui pra saber exatamente a verdade. Eu só preciso de uma boa história. E uma boa história que possa convencer as pessoas. E talvez essa história pudesse te ajudar. Então você não precisa me contar tudo como aconteceu. É só misturar verdade e mentira até ficar crível. O mundo engole melhor assim.
+— Entende o problema, Vinícius? Se eu levar isso pro jornal, vão se prender à parte do demônio. E o que aconteceu com você vai acabar ficando de lado. Talvez a gente consiga contar essa história de outro jeito, sem falar do sobrenatural.
 
-— Ainda seria mentira.
+— Mas foi isso que aconteceu — respondi.
 
-— Seria o tipo de mentira que salva.
+— Eu sei. Só tô tentando encontrar uma forma de fazer as pessoas te ouvirem.
 
 O alarme de fim de visita soou, seco, metálico. Eu olhei pra Vinícius com urgência.
 
@@ -522,13 +534,13 @@ Glenda e eu saímos em silêncio. Do lado de fora, a chuva parecia mais pesada e
 
 — Eu sei o que vocês querem. Querem taxá-lo como louco — falei, controlando a voz com esforço. — Você não faz ideia do que ele passou, nem do que vivemos. 
 
-Glenda respondeu sem remorso.
+Glenda parou ao meu lado.
 
 — Você tem razão nisso. Eu não faço ideia sobre o que ele passou. Mas eu tenho duas certezas: ele é inocente… e você não é irmã dele.
 
 Aquilo me quebrou. Ela achava que ele era inocente? Glenda me alcançou com passos tranquilos.
 
-— Eu tenho uma semana pra fechar essa matéria — ela disse. — Isso pode salvar seu amigo. Se vocês conseguirem uma versão que substitua o improvável por circunstância aceitável… me liga.
+— Eu tenho uma semana pra fechar essa matéria — ela disse. — Isso pode salvar seu amigo. Se vocês tiverem alguma coisa que ajude a provar o que aconteceu naquela casa… me liga.
 
 Ela arrancou uma folha do caderno, escreveu um número e me entregou. Depois sorriu e foi embora.
 
@@ -542,19 +554,19 @@ Quando cheguei em casa, abri o guarda-roupa e peguei a filmadora que a Priscila 
 
 Embrulhei a filmadora num casaco e enfiei no fundo da mochila. Não era plano, só não queria deixá-la num armário onde meu pai pudesse abrir. Foi quando ouvi ele mexer na fechadura da porta da frente. Reconheci o barulho das chaves: ele sempre deixava cair uma antes de acertar a fechadura. Antes eu teria fingido que não ouvi. Naquela noite, desci para lhe desejar boa-noite e fiquei alguns minutos na cozinha, ouvindo as reclamações dele sobre o trabalho.
 
-Depois subi e deitei, pensando no que restava. Talvez se Junior publicasse o Diário. Havia detalhes demais pra parecer invenção. Havia cicatrizes demais pra ser boato. Talvez… se a verdade tivesse páginas, ela pudesse sobreviver do lado de fora.
+Subi e me deitei. Se Junior aceitasse publicar o Diário, talvez alguém voltasse a investigar o caso. Tínhamos as datas, os depoimentos e as cicatrizes.
 
-A mentira útil ainda poderia ser uma opção. Mas eu não conseguia aceitar que a morte da Kelly virasse “versão”.
+Talvez fosse possível contar parte da história, como Glenda sugerira, mas eu queria que as pessoas soubessem o que realmente acontecera com Kelly.
 
 Eu levantei e fui até a casa do Junior. Bati na porta.
 
-Depois de alguns minutos, ele abriu com cara de sono, cabelo bagunçado, aquele olhar vazio que parecia sempre atrasado na vida.
+Depois de alguns minutos, ele abriu a porta. Estava de pijama, com o cabelo bagunçado.
 
 — Jennifer?
 
 — A gente precisa conversar.
 
-— Agora? — ele bocejou, como se a realidade fosse inconveniente.
+— Agora? — Ele bocejou.
 
 — É sobre o Diário. O livro com as nossas histórias.
 
@@ -570,7 +582,7 @@ Ele recuou um passo.
 
 — Eu fui ver o Vinícius hoje — eu disse, e a minha voz não tremeu. — Ele tá pegando lá dentro por carregar a culpa que não é dele.
 
-Junior desviou o olhar. A defesa dele sempre começava ali: no silêncio.
+Junior desviou o olhar.
 
 — Jennifer… eu não tô pronto pra todo mundo saber.
 
@@ -582,13 +594,13 @@ Junior ficou de cabeça baixa alguns segundos. Quando levantou, o rosto estava t
 
 — Não vamos publicar. A verdade não sai de Vila Velha. Ninguém pode saber.
 
-Eu ri, sem alegria nenhuma, do jeito que se ri quando alguém decepciona.
+Soltei um riso curto.
 
 — Você continua fraco, Junior. Um medroso. E se você não se tocou… era você quem devia estar na prisão se o Vinícius não tivesse se culpado no seu lugar.
 
-Eu não disse para ferir. Eu disse para atravessar.
+Ele abriu a boca, mas eu não esperei que respondesse.
 
-Depois virei as costas e fui embora, e a chuva bateu no meu rosto como punição.
+Voltei para casa debaixo da chuva. Meu pai já tinha apagado a luz da cozinha.
 
 Naquela noite, eu dormi com o corpo cansado e a mente acesa.
 

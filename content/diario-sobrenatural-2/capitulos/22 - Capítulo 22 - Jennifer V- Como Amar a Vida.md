@@ -20,7 +20,7 @@ Tentei falar, mas minha voz saiu num sussurro trêmulo.
 
 Filipo franziu a testa, com uma compreensão inquieta.
 
-— Não deixe esses sonhos passarem em branco. Para as médiums, sonhar é como deixar seu corpo material e se liberar para o mundo espiritual. Às vezes, esses pesadelos são mais do que simples sonhos. Podem ser visões ou reflexos de algo mais profundo — disse ele, seu tom grave. 
+— Conta isso pra Sra. Olívia. Meu avô dizia que, quando um médium dorme, pode ver coisas do outro lado. Talvez não tenha sido só um sonho. 
 
 — Eu vi um crânio de bode em meu sonho — falei, o que fez Filipo franzir o cenho e me olhar com extrema preocupação.  
 
@@ -34,7 +34,7 @@ Sentei à mesa. O aroma do chá e das peras trouxe um pouco de alívio.
 
 A Sra. Olívia me observou como se entendesse mais do que dizia.
 
-— Os pesadelos muitas vezes refletem os medos mais profundos. Mas são também uma oportunidade de nos prepararmos melhor — disse ela, sua voz carregada de um tom enigmático. — Me diga, o que você viu, menina. 
+— O que foi que você viu, menina? Me conta desde o começo. 
 
 Contei o que Filipo me disse e o que sonhei. A Sra. Olívia não demonstrou reação alguma. Ficou cortando uma pera em fatias cada vez mais finas, até eu pedir que parasse.
 
@@ -50,17 +50,17 @@ Ela pousou a faca.
 
 Fiquei olhando para a pera.
 
-— Eu procurei a minha mãe depois que ela morreu. Não encontrei. Nem uma vez.
+— Uma vez achei que tinha visto minha mãe no espelho, depois que ela morreu. Quando me virei, não havia ninguém. Nunca soube se era ela. Procurei outras vezes, mas não encontrei.
 
 Olívia não tentou me consolar com uma explicação. Pousou a mão sobre a mesa, perto da minha, e esperou até eu conseguir respirar melhor.
 
-— Acho que não é hora de falarmos sobre isso. Mas de fato seu amigo estava certo. Cabras, bodes, não são coisa boa. Acho que o que você está vendo, tem a ver com uma força maligna extremamente perigosa. É por isso que você deve se preparar e blindar sua mente e alma contra essas forças. 
+— Não vamos tentar descobrir tudo isso agora, Jennifer. Seu amigo tem razão em se preocupar com o que você viu. Antes de enfrentar essa coisa, você precisa aprender a se proteger. 
 
 — E como eu posso fazer isso? — perguntei. 
 
 — Você já aprendeu uma forma. Equilíbrio espiritual. E agora... precisa aprender a usar sua vitalidade — disse a Sra. Olívia. 
 
-Terminado o chá, a Sra. Olívia me levou para a sala, acendeu uma vela em cada canto, mesmo de manhã, e me sentou no sofá. O salão cheirava a cera e a terra molhada, e os espelhos cobertos de preto pareciam escutar.
+Terminado o chá, Olívia me levou para a sala e acendeu as velas. Cheirava a cera e terra molhada. Os espelhos continuavam cobertos.
 
 A Sra. Olívia pousou na minha frente um vaso escuro, colocou um pouco de pó dentro e ateou fogo. Uma chama azul subiu pelo gargalo. Não senti calor.
 
@@ -108,31 +108,41 @@ Ergui uma sobrancelha e a questionei:
 
 — Então... tudo o que fizemos... foi em vão? — perguntei. 
 
-— Não inverta a situação, Jennifer. Os demônios querem que você pense dessa forma. Em uma guerra, nem sempre se vence a batalha. O que importa no final é quem sobrevive. E você está aqui, se preparando para lutar. 
+— Vocês libertaram aqueles espíritos, não libertaram? Não foi em vão. E agora o Varkhel está muito mais fraco. 
 
 — Eu não tenho certeza se é isso que eu quero — falei — digo, eu quero ser forte... mas de que vai adiantar eu lutar contra um ser que nunca pode morrer? Pra que eu gastaria toda a minha vida para isso? 
 
 — Eu não sei o que você é obrigada a enfrentar, menina. Mas sei que pode decidir o que fazer hoje. Os mortos não vão deixar de aparecer só porque você gostaria que deixassem. Isso não significa que tenha de passar a vida lutando contra eles. 
 
-Aquilo era demais para mim. Eu não via mais sentido naquilo que eu estava fazendo. 
+Olhei para o vaso. Não queria passar o resto da vida fazendo aquilo.
 
 — Ok. Vamos terminar logo isso. Você disse que eu posso transferir minha vitalidade. Como posso fazer isso? — indaguei. 
 
 Sra. Olívia pareceu perceber meu desconforto e se levantou, apagando as chamas azuis com um copo de água. 
 
-— Você precisa aprender a ter um apego forte à sua vida. Tão forte a ponto de que você consiga transferir este apego a algum outro objeto ou outra pessoa. Você precisa amar a vida. 
+— Você precisa ter apego à própria vida. Assim pode aprender a transferir parte da sua vitalidade a um objeto ou a outra pessoa. O medo pode fazer você perder o controle, mas os sentimentos também podem ajudar a recuperá-lo. Você precisa amar a vida.
 
-Fiquei olhando para as mãos. Durante anos eu tinha desejado desaparecer, ou pelo menos acordar num mundo em que nada me alcançasse. Mas agora queria voltar a Vila Velha. Queria ouvir meu pai reclamar do trabalho, ver Pedro entrar na cozinha atrás de comida, conversar com Junior sem que ele fugisse de mim. Eram coisas pequenas. Eu tinha começado a fazer planos sem perceber.
+Pensei no café da manhã com meu pai. Fazia meses que eu já não procurava desculpas para ficar no quarto. Tinha voltado a ouvir meus discos, e até combinara de ir à feira com ele. Queria voltar para casa, ver Pedro na cozinha atrás de comida e conversar com Junior sem que ele fugisse. Não estava tudo bem. Mas agora eu tinha coisas que queria fazer.
 
-— Eu não sei fazer isso ainda — admiti. — Mas quero aprender. Não estou pronta para abrir mão da minha vida. 
+— Eu não sei se consigo — admiti. — Mas quero tentar. 
 
-Sra. Olívia sorriu para mim e também se levantou. 
+Olívia se levantou.
 
-— Sim, podemos encerrar por hora — disse ela — vou fazer o almoço. Fique a vontade. 
+— Vamos almoçar.
 
-— Obrigada, Sra. Olívia — agradeci, ansiosa, seguindo para a sala.
+— Antes, posso tentar com a Leila de novo?
 
-Estava cansada, e aquilo que a Sra. Olívia me disse surgia como facas ricocheteando em meu cérebro. Quando eu achava que minha vida tinha um sentido, ela deixava de ter. 
+Ela pegou o xale e me acompanhou ao estábulo. Leila bateu o casco quando abri a porteira. Aproximei a mão de seu pescoço e senti o medo que ela carregava. Dessa vez não tentei fazê-lo desaparecer. Prestei atenção à minha própria respiração e lembrei do meu pai rindo quando queimou as duas torradas no mesmo dia.
+
+A égua baixou a cabeça. Continuou respirando depressa por alguns segundos, mas depois parou de bater o casco. Encostou o focinho na minha mão.
+
+— Sra. Olívia, olha!
+
+Ela sorriu.
+
+— Estou vendo.
+
+Ri. Retirei a mão antes que me sentisse tonta e fui buscar um pouco de feno. Leila comeu sem se afastar de mim.
 
 Após o almoço, decidi sair para tomar um ar do lado de fora. Pedro ficou dentro de casa, no sofá, lendo um gibi velho que achou numa gaveta, à luz de uma vela que fazia questão de acender em pleno dia. E enquanto eu descansava perto de uma árvore, Filipo se sentava do meu lado. 
 
@@ -140,7 +150,7 @@ Após o almoço, decidi sair para tomar um ar do lado de fora. Pedro ficou dentr
 
 Olhei para ele e forcei um sorriso. 
 
-— É tudo — respondi — tudo não parece fazer sentido. 
+— O Agouro ainda existe. A gente achou que tinha acabado com ele. Agora nem sei o que vai acontecer quando voltarmos pra casa. 
 
 Filipo olhou para cima. Então se levantou e saltou sobre um dos galhos da árvore, pegando algo. Quando desceu, em sua mão havia uma maçã. 
 
@@ -152,17 +162,17 @@ Soltei um risinho em resposta. Filipo então começou a saborear a fruta.
 
 — Eu não sou uma das mais crentes ao que está na bíblia, Filipo. Mas sim, nada disso faz sentido. 
 
-— Eu entendo — disse Filipo. — Cada um tem a sua versão do que faz sentido. Uns dizem que Deus permitiu o mal por causa do livre-arbítrio. Outros, que criou o bem e o mal porque não existe um lado sem o outro. Outros, que ele é onisciente, mas escolhe não prever o que os homens farão. A questão é que cada um acredita no próprio sentido. Hoje, para mim, faz sentido encontrar e cuidar da minha irmã. Daqui a dez anos... se eu estiver vivo... talvez faça sentido uma barbearia. Eu sempre quis ter uma.
+— Meu avô tinha uma resposta pra cada uma dessas perguntas. Eu não tenho. — Filipo deu outra mordida na maçã. — Só quero trazer minha irmã de volta. E depois… sei lá. Talvez abra uma barbearia. Sempre quis ter uma.
 
 — Uma barbearia? — ri. 
 
-— Sim, era a profissão do meu pai — disse Filipo — eu o ajudava. Um dia vou abrir a minha própria. 
+— Sim, era a profissão do meu pai. Eu ajudava. Uma vez deixei um cliente com as costeletas de tamanhos diferentes. Meu pai teve de acertar as duas e ainda disse que a culpa era dele. Depois me fez praticar num boneco da minha irmã. — Filipo sorriu. — Ela ficou uma semana sem falar comigo. Um dia vou abrir a minha própria. 
 
 — É — falei — faz sentido. 
 
-Ele tinha dito “era” do pai. Depois ficou calado, e os dedos dele abriam e fechavam em torno de uma navalha que não estava ali.
+Ele olhou para a maçã na mão e deixou de sorrir. Não perguntei mais sobre o pai.
 
-Olhei para a estrada. Filipo se deitou, de olhos no céu. Como eu queria ficar sozinha, voltei à sala, onde Pedro agora dormia no sofá, e digitei uma mensagem para Glenda.
+Olhei para a estrada. Filipo se deitou na grama. Antes de entrar perguntei se ele cortaria o meu cabelo de graça quando abrisse a barbearia. Ele disse que faria um desconto. Voltei à sala sorrindo e peguei o celular para escrever à Glenda.
 
 Fechei os olhos um segundo e vi cinza caindo como neve sobre uma estrada de terra, e um livro grande ardendo sem fazer fumaça. Abri os olhos: era só o sol por entre as folhas.
 
@@ -172,7 +182,15 @@ Não demorou para que eu recebesse a resposta:
 
 “Sim, querida, às 21hrs”
 
-Guardei o celular e me deitei. Às 19 horas desci para a janta e depois subimos de volta. A Sra. Olívia perguntou se eu queria treinar mais um pouco, e recusei. Quando todos já estavam na cama, desci à cozinha e acompanhei o relógio. 20 horas. 20 e meia. Por fim, 21 horas.
+Desde a ligação do meu pai, eu mantinha o aparelho no silencioso. Ele continuava ligando e mandando mensagens. Naquela tarde, o visor mostrou um número que eu não conhecia. Pensei que pudesse ser Glenda e atendi.
+
+— Filha? Sou eu.
+
+— Pai...
+
+— Me deixa ir buscar você. Pelo amor de Deus.
+
+Fechei os olhos. Disse que estava bem, que sentia saudade e que mandaria notícias. Ele ainda falava quando desliguei. Fiquei um tempo com o telefone na mão. Depois escrevi que continuava bem, guardei o celular e me deitei. Às 19 horas desci para a janta e depois subimos de volta. A Sra. Olívia perguntou se eu queria treinar mais um pouco, e recusei. Quando todos já estavam na cama, desci à cozinha e acompanhei o relógio. 20 horas. 20 e meia. Por fim, 21 horas.
 
 Em situações normais, eu voltaria para a cama. Mas naquela noite abri a porta e corri pelo terreno da Sra. Olívia até a estrada dos fundos. Sabia que era perigoso. O Cara-de-Larva ainda podia nos encontrar. Mesmo assim, depois de tantos dias me escondendo, eu queria escolher uma coisa por vontade própria. Não queria que a minha vida se resumisse a esperar pelo próximo ataque.
 
@@ -232,77 +250,63 @@ Lá dentro, música alta, luzes piscantes, gente dançando. Eu nunca estivera nu
 
 — Olha quem apareceu — Glenda me disse com um sorriso nos lábios — os vivos tendem a ser mais impulsivos, enquanto os mortos... só estão mortos. 
 
-Glenda pegou uma garrafa na mesa, tornou a encher o copo e me ofereceu.
+Glenda encheu o copo e me ofereceu. Dei um gole e fiz uma careta.
 
-Eu não bebia, mas um resquício de rebeldia não me faria mal. Aceitei o copo e bebi um gole, imediatamente o afastando de perto de mim. 
+— Isso é horrível.
 
-— Isso é horrível! — falei, fazendo uma careta. 
+— Sério? — Ela bebeu do próprio copo. — Bom, sobra mais pra mim.
 
-— No começo sempre é. Mas o que vem depois, é bom demais — falou Glenda rindo.  
+Pedi um refrigerante ao barman. Glenda afastou uma mecha do meu cabelo.
 
-— O que é bom? Ficar bêbada? — perguntei.
+— Olha, me desculpa por ontem — falei. — Eu estou passando por uns problemas.
 
-Glenda se virou para mim e esticou a mão. Recuei, e ela sorriu. Então tentou novamente, tocando meus cabelos, colocando minha franja para trás. 
+— Relaxa. Você veio hoje, não veio?
 
-— Existe uma zona cinza entre estar sóbrio e bêbado. É dessa zona que estou te falando. 
+Sorri. A música mudou.
 
-— Olha, me desculpe por ontem, ok — falei — eu estou passando por uns problemas... 
+— Liz Vitali?
 
-— Relaxa. Você veio hoje, não veio? — perguntou Glenda com um sorriso. 
+— Olha só. Reconheceu em três segundos.
 
-Eu não soube como reagir, apenas desviei o olhar e pensei no que falar. 
+— Claro. Tenho o disco.
 
-— Você continua investigando o que houve em Vila Velha?
+Cantei baixinho o refrão. Glenda se inclinou para me ouvir.
 
-— Você não veio aqui para conversar sobre Vila Velha? — perguntou Glenda rindo para mim. 
+— Você canta bem, Jenni.
 
-— Não sei — respondi, forçando um sorriso. — Ei, eu conheço essa música. Liz Vitali, não é? 
+— Você está perto demais da caixa de som. Deve ser isso.
 
-— Olha só, então ela conhece um bom rock — Glenda me disse. 
+Ela riu e apontou para a banda.
 
-— Claro que conheço. Eu gosto das músicas dela. What if I scream out all of my fears, What if I weren't the only one here — cantei, sem olhar diretamente para Glenda. 
+— Vamos lá na frente?
 
-— Olha só garota. Sua voz é linda — ela me disse. 
+Fui com ela. A vocalista terminava a música e os guitarristas conversavam perto da bateria. Glenda se virou para mim.
 
-— Minha voz o quê? Claro que não — respondi rindo. 
+— E se a gente cantasse uma?
 
-— É sério, sua voz é linda. E você tem afinação. É só perder essa vergonha — riu Glenda. 
+— No palco? Não.
 
-Antes que eu respondesse, ela pegou minha mão e, ao beber mais um gole, se levantou e me puxou pela multidão. 
+— Então espera aqui.
 
-— Aonde você vai? — perguntei. 
+Ela chamou a vocalista, falou alguma coisa no ouvido dela e subiu os degraus. Voltou-se para mim e estendeu a mão. Hesitei. O palco nem era tão alto, mas eu conseguia ver todos os rostos olhando naquela direção.
 
-— Sério, vem cá — Glenda me falou. 
+— Só vem ficar comigo. Se você quiser descer, a gente desce.
 
-Ela me puxou até a frente de um palco, no núcleo da multidão, onde uma banda de rock tocava ao vivo. Glenda olhou para mim com cara de quem ia aprontar.
+Subi. Quando um dos músicos me ofereceu o segundo microfone, recuei.
 
-— O que acha de subir no palco? — perguntou Glenda. 
+— Glenda, não consigo. Tá me dando falta de ar.
 
-Que tipo de pedido era aquele?
+Ela me segurou pela mão.
 
-— Não, ficou maluca? Tem muita gente olhando — respondi. 
+— Quer descer?
 
-— É por isso que quero que você venha. Quero que todos nos vejam — ela disse me estendendo a mão novamente. 
+Olhei para os degraus. Queria. Mas também queria ouvir Glenda cantar.
 
-Eu nunca fui de sentir medo. Rodeada dos mortos eu sempre me senti normal. Mas ali eu tremia da cabeça aos pés, eu, uma garota que vê espíritos. Meus lábios secaram, a respiração acelerou, mas o toque da mão de Glenda me deu o mínimo de segurança para subir os degraus. Pisei no palco e, após alguns passos, estava no centro de todos.
+— Canta você primeiro.
 
-— Não é para mim que você deve olhar agora — ela disse, me virando para frente. Dezenas de pessoas me olhavam, gritavam e assoviavam. Eu estava congelada, extremamente envergonhada. 
+— Tá feito.
 
-— Ei, podemos usar um pouco isso aí — perguntou Glenda. 
-
-Me virei e vi que ela pedia o microfone emprestado para um dos membros da banda. 
-
-— O que… o que v-você vai fazer? — perguntei. 
-
-— Eu não. Nós. Vamos cantar — ela me disse. 
-
-— O quê? N-n-não, v-você tá e-equivocada, eu não canto em público. N-nunca fiz isso. Vamos descer daqui, por favor, Glenda — falei, me desvencilhando dos braços dela, buscando uma saída dali de cima — eu to passando mal, sério. To com falta de ar...
-
-— Ei — Glenda me disse segurando minhas mãos — fique calma. Não é difícil. Pense que sou só eu e você aqui em cima. Olhe para mim se se sentir desconfortável com as pessoas. 
-
-— N-não, não é assim, isso não vai funcionar. Elas vão me odiar. 
-
-— Odiar? Você é foda, menina. Vamos lá, vamos arrebentar. Podem começar — Glenda disse aos integrantes da banda. Olhei para trás, nervosa, a respiração mais intensa. Fechei os olhos e tentei me manter calma. Glenda começou a cantar e senti lágrimas descerem.
+Ela pediu Into the Dark à banda. Fiquei junto à lateral do palco enquanto ela começava. Reconheci a introdução e, aos poucos, parei de olhar para o público.
 
 “Break my life, drown my soul,
 
@@ -328,17 +332,11 @@ Their icy fingers pointed, blamed,
 
 Yet no eyes saw my silent shame.”
 
-E então tudo se silenciou. Era minha vez de começar a cantar. Mas eu não consegui. Eu estava travada. 
+Quando chegou a minha parte, Glenda olhou para mim, sem estender o microfone. Eu podia ficar ali até a música acabar. Ela cantaria o resto.
 
-— Não, não dá, desculpe — falei, abrindo os olhos. 
+Dei um passo na direção dela e pedi o microfone. Minhas mãos tremiam tanto que precisei segurá-lo com as duas.
 
-No instante em que os abri, no entanto, Glenda veio em minha direção e senti a boca dela encostar na minha. Eu fiquei sem reação alguma, as pessoas aplaudiam e gritavam, meu rosto estava totalmente molhado. Quando ela se afastou de mim, lentamente, abri meus olhos e a vi sorrindo. 
-
-— Sinto o gosto das suas lágrimas — ela me disse. Tentei sorrir, mas o que acho que o que saiu foi uma microexpressão de pânico. 
-
-Então ela recuou e esticou o microfone para mim. 
-
-— CANTA, CANTA, CANTA — começaram a gritar, enquanto eu olhava dela para o microfone. Aquelas vozes me incentivando me davam uma confiança que eu nunca tinha sentido. E de repente eu não era mais a Jennifer com medo e insegura que cantava sozinha. Apanhei o microfone e Glenda me virou para a multidão.
+Olhei para Glenda. Ela sorriu e começou a cantar baixinho comigo, até eu conseguir continuar sozinha.
 
 “What if I scream out all my fears?
 
@@ -352,67 +350,39 @@ In the echo of my cries,
 
 I found a spark in darkened skies.
 
-Glenda’s voice, a distant song,
+A distant voice, a hopeful song,
 
 Calling me where I belong.”
 
-Mantive os olhos fechados o tempo todo, e quando terminei e os abri, vi emoção, aplausos, gritos, sorrisos, tudo que jamais imaginei ver sobre mim. Sorri e enxuguei as lágrimas. Não acreditava que tinha tido coragem.
+Abri os olhos antes da última frase. Havia gente cantando junto. Quando terminei, ouvi os aplausos e comecei a rir. Eu não sabia o que fazer com as mãos. Entreguei o microfone à vocalista.
 
-— Vem cá — disse Glenda, tomando o microfone da minha mão. — Pessoal, essa aqui é a Jennifer. Ela é uma pessoa incrível e eu trouxe ela aqui hoje porque ela precisa saber o que é viver. Vamos mostrar para ela o que é viver? 
+— Viu? — Glenda perguntou.
 
-O público gritou em resposta e eu sorri. Meu coração quase saltou pela boca quando fui empurrada do palco para cima das pessoas. Não alcancei o chão: a multidão me levantou, em êxtase, enquanto a vocalista continuava cantando Into the Dark. Vi Glenda sendo levada também. Vi as luzes piscando, a fumaça subindo, as pessoas eufóricas. Que sensação era aquela? Cada flash aumentava meu sorriso, até que me vi gargalhando sozinha enquanto me carregavam.
+— Não olha pra minha cara. Estou chorando.
 
-Fomos colocadas ao chão, e Glenda se aproximou de mim e encostou seu rosto no meu. 
+Ela riu. Eu me aproximei, e ela esperou até que eu segurasse sua mão. Nos beijamos. Ouvi os assobios e escondi o rosto no ombro dela.
 
-— Essa vai ser a melhor noite de sua vida, gata — ela me disse me beijando mais uma vez. 
+— Pessoal, essa aqui é a Jennifer! — disse Glenda, pegando o microfone. — Aplausos pra ela!
 
-Me segurei em seus braços e fiquei ali com ela quase dois minutos. Quando nos separamos, sorri e fechei os olhos.
+A banda voltou a tocar. Descemos do palco e fui eu quem puxou Glenda para perto da multidão. Algumas pessoas levantaram os braços. Acabei sendo erguida, assustada no começo, até que vi Glenda rindo ao meu lado. Ri também. Quando voltei ao chão, ainda conseguia sentir o baixo vibrando no peito.
 
-— Meu Deus, que horas que vou acordar? — falei. 
+— Meu Deus. Meu pai nunca vai acreditar nisso — falei.
 
-— Ah você estava dormindo até agora? Acho que preciso te acordar então — disse Glenda me puxando até perto do balcão — o que você tem aí pra acordar? — ela perguntou para o barman que pareceu não entender devido ao barulho — PARA ACORDAR, MINHA AMIGA ESTÁ COM SONO, O QUE VOCÊS TÊM PARA ACORDÁ-LA? 
+— Então vem, cantora. Vamos brindar.
 
-O barman entendeu. Logo voltou com uma bandeja com duas taças de um líquido transparente, um pote de sal e duas fatias de limão.
+No balcão Glenda pediu duas doses. Experimentei a minha, fiz uma careta e empurrei a segunda que ela me ofereceu.
 
-— Uuh, Tequila — ela me disse, animada — Primeiro você põe o sal na boca, depois você bebe, e por último, morda o limão, ta bem? 
+— Não, obrigada. Quero lembrar dessa noite amanhã.
 
-— Como é? — indaguei, confusa. 
+— Justo.
 
-— Me acompanhe — ela disse, fazendo exatamente o que ela tinha me dito. Ao chupar o limão, sacudiu a cabeça e sorriu — Isso é… bom demais. Vamos, experimente. 
+Pedi outro refrigerante. Depois voltei para a pista com ela. Não sabia dançar e quase pisei no pé de um rapaz. Glenda achou graça. Tentei acompanhá-la até perder a vergonha de errar. Quando a música acabou, pedi que ficássemos para ouvir mais uma.
 
-— Eu já te disse, não gosto muito de bebidas alcoólicas — falei. 
+Perto da saída, Glenda pegou um copo de vinho e me pediu para segurá-lo enquanto ia ao banheiro.
 
-— Isso não é bebida alcoólica, menina, é chama pura. Vamos logo. 
+— Vou lá fora — falei. — Tá muito quente aqui.
 
-Sorri e tentei. Coloquei o sal no punho, e ao encostar na língua, peguei a taça e a virei. Era muito forte, imediatamente comecei a tossir. 
-
-— O LIMÃO, O LIMÃO — Glenda me disse, pegando o limão e enfiando em minha boca. 
-
-O chupei e fiz uma careta enquanto Glenda se matava de rir. 
-
-— E aí, o que achou? — ela perguntou. 
-
-— Isso é… até que não é tão ruim — falei. 
-
-— Não acredito que você nunca tinha tomado uma dose de tequila na vida, garota — Glenda me disse. Imediatamente ela correu até o barman e pediu mais uma. 
-
-— Vai com calma — falei para ela. 
-
-— Não se preocupe, eu sei manter o controle — ela me disse. 
-
-Após três doses de tequila, Glenda me puxou para a multidão e começou a dançar comigo. Eu não sabia dançar, mas a vergonha tinha passado, meu corpo se mexia sozinho, eu estava confiante. Ninguém ali parecia saber dançar de fato. Glenda tirou uma bala do bolso e passou para mim por sua boca. Era doce e refrescante. O sabor se misturou em nossas bocas, fechei os olhos e senti as mãos dela em meus seios. As luzes piscavam loucamente, a música estava altíssima, e tudo estava lento e mais animado que o normal. Eu estava muito, muito feliz. Depois de nos beijarmos, comecei a rir sem razão. Glenda me acompanhou e me deu uma mordidinha no pescoço.
-
-— Acho que eu já estou na zona cinza — falei, sentindo a boca dela sobre minha nuca. 
-
-— Então agora divirta-se! — disse a menina no pé de meu ouvido. 
-
-Sorri para ela e continuei a dançar. Glenda nos trouxe um copo de vinho tinto, mas antes que começássemos a beber, ela parou. 
-
-— Ufa! Está quente aqui dentro. Vamos dar uma volta por aí. Leva esse copo com você — Glenda disse, me dando o copo de vinho — vou ao banheiro e já volto. 
-
-Assenti sem responder. Apanhei o copo e cruzei devagar a balada, que eu antes pensava ser apenas um bar.
-
-Na saída, olhei para o segurança e ri mais uma vez sem razão. Jennifer, você não está bêbada, controle-se, eu pensava.
+Peguei o copo dela e atravessei a pista. Na saída, ainda estava cantarolando a música.
 
 Com a brisa gelada, já estava fora do bar, mas ao olhar para o lado me assustei com o casal me olhando mais uma vez. O susto me fez chacoalhar os braços e derramar vinho, que caiu em cima de uma garota de um grupo de amigos, de roupas claras que não pareciam baratas.
 
@@ -452,7 +422,7 @@ Glenda olhou para mim e em seguida para a mulher alta. Eu não sabia o que ela i
 
 — O quê? Se refere a eu ter te beijado? É normal, bobinha. Já passamos da época em que para beijar era necessário pagar um café, levar para sair três vezes, conhecer os pais e casar — disse ela, rindo para mim. Passamos um tempo olhando uma para a outra antes que ela continuasse — Desde a primeira que lhe vi... eu senti muito fogo por você. E modéstia a parte, sou uma pescadora muito boa. 
 
-Minha cabeça ainda girava, eu estava alegre, com um sorriso no rosto, mas não conseguia processar ainda tudo aquilo que havia acontecido. 
+Eu ainda sorria. Não sabia como perguntar aquilo sem parecer idiota.
 
 — Sabe o que é — falei — eu nunca senti algo assim em minha vida. 
 
@@ -462,9 +432,9 @@ Glenda me olhou, esperando que eu continuasse.
 
 Hesitei antes de me expressar. 
 
-— Fogo. Emoção. E uma vontade imensa de... viver. 
+— Eu queria fazer isso de novo. Cantar, sair... e te ver. Acho que nunca fiz tantos planos numa noite só.
 
-— Então deixa essa chama queimar, garota — Glenda me disse, segurando minha mão. 
+— Então me liga amanhã, garota — disse Glenda, apertando minha mão.
 
 Glenda se aproximou e me beijou de novo. Desta vez não havia ninguém a gritar nem a correr atrás de nós. Só o barulho da rua lá em cima e a mão dela na minha.
 

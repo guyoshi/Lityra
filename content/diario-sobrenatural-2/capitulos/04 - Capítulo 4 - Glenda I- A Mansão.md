@@ -4,11 +4,11 @@ Minha mãe entrou no quarto e viu as roupas espalhadas.
 
 — Glenda, pelo amor de Deus. Você sempre deixa tudo para a última hora.
 
-— Não deixei. Estou decidindo qual versão de mim vai morar na casa do Diego.
+— Mãe, são dois meses. Você queria que eu levasse três vestidos?
 
 Ela revirou os olhos. Minha mãe tinha esse talento para ignorar uma piada quando não gostava da resposta.
 
-Eu estava de mudança para o Morumbi por algum tempo. Não era bem o tipo de aventura que as minhas amigas imaginavam para mim, mas a casa era enorme, eu conhecia Jason desde criança e, pelo menos, estaria perto da Paper. O jornal era a única coisa naquela cidade que me interessava de verdade.
+Eu estava de mudança para o Morumbi por algum tempo. A casa era enorme, eu conhecia Jason desde criança e, o melhor de tudo, estaria perto da Paper. Já tinha uma entrevista marcada para o programa de formação do jornal.
 
 Meus pais resolveram “aproveitar a vida” e viajar pela Europa no começo do ano. Do jeito que anunciaram, parecia mais um comunicado do que um convite. Perguntaram se eu queria ir, com o tom educado de quem já conta com a recusa para não ter de lidar com a culpa.
 
@@ -16,53 +16,47 @@ Eu recusei.
 
 Eu queria ficar sozinha em casa, sair com minhas amigas e não prestar contas de cada passo. Dois meses sem ouvir minha mãe perguntar aonde eu ia já seria uma viagem maravilhosa.
 
-A minha mãe, claro, achou isso “perigoso”. Duas palavras que ela usa para tudo: perigoso e sensato. O sensato, para ela, era eu não ficar sozinha. Então teve a sua ideia sensata: me mandar para a casa do “tio” Diego, ex-marido da minha tia Muriel. Muriel era minha tia de sangue. Diego continuava sendo chamado de tio por uma dessas conveniências familiares que ninguém se dá ao trabalho de rever. A separação também não abalou a confiança dos meus pais nele. Dinheiro e boas maneiras, pelo visto, valiam como atestado de caráter.
+A minha mãe, claro, achou isso “perigoso”. Duas palavras que ela usa para tudo: perigoso e sensato. O sensato, para ela, era eu não ficar sozinha. Então teve a sua ideia sensata: me mandar para a casa do “tio” Diego, ex-marido da minha tia Muriel. Muriel era minha tia de sangue. Diego continuava sendo chamado de tio por uma dessas conveniências familiares que ninguém se dá ao trabalho de rever. A separação não mudou muito o convívio dele com os meus pais.
 
-Nunca gostei muito de Diego, embora não soubesse explicar aquilo aos meus pais sem começar uma discussão inútil. Mas aceitei. A localização da casa era boa e Jason estaria lá. Eu podia aguentar o resto.
+Acabei aceitando. A localização da casa era ótima e fazia anos que eu não passava tanto tempo com Jason.
 
-A mansão dele ficava no Morumbi, a poucos minutos da Paper, o jornal que eu leio como se fosse mapa e religião desde que eu era um filhote de gente. Para mim, a Paper era uma porta. E eu estava cansada de viver do lado de fora.
+A mansão dele ficava no Morumbi, a poucos minutos da Paper. Eu lia aquele jornal desde pequena. Guardava algumas reportagens e gostava de procurar outras matérias assinadas pelos mesmos jornalistas. Kátia Sobral era uma das minhas favoritas. Eu tinha uma pasta cheia de recortes das investigações que ela publicara na Paper. Quando vi o anúncio do programa Jovens Talentos, mandei meus textos no mesmo dia. Eram três meses de formação com bolsa para jovens de dezoito a vinte e um anos que já tivessem terminado o ensino médio. Se me saísse bem, talvez conseguisse colaborar com o jornal depois.
 
-Naquela época, Diego e tia Muriel moravam em São Paulo, no Morumbi, e era Jason quem passava boa parte do tempo na nossa casa, no Rio. Às vezes vinha para o fim de semana e acabava ficando vários dias. Outras vezes, passava as férias quase inteiras comigo. Eu nunca tinha ido à casa de Diego, nem quando ele ainda vivia com tia Muriel. Os adultos combinavam onde deixar a gente, e a nossa casa costumava ganhar. Era como se nós dois estivéssemos sempre “sobrando”: ele porque precisava de alguém da idade dele por perto, eu porque meus pais achavam mais fácil delegar a minha presença do que lidar com ela. Criança é isso: é alguém que os outros estacionam.
+Quando éramos crianças, Diego e tia Muriel moravam em São Paulo, no Morumbi, e era Jason quem passava boa parte do tempo na nossa casa, no Rio. Às vezes vinha para o fim de semana e acabava ficando vários dias. Outras vezes, passava as férias quase inteiras comigo. Eu nunca tinha ido à casa de Diego, nem quando ele ainda vivia com tia Muriel. Os adultos combinavam onde deixar a gente, e a nossa casa costumava ganhar. Era como se nós dois estivéssemos sempre “sobrando”: ele porque precisava de alguém da idade dele por perto, eu porque meus pais achavam mais fácil delegar a minha presença do que lidar com ela. Criança é isso: é alguém que os outros estacionam.
 
 Então crescemos como irmãos. Corríamos na chuva, inventávamos regras para jogos que não precisavam de regras, apostávamos corrida contra carros na rua como se a vida fosse um vídeo-game e não um risco real. Eu lembro do cheiro do corredor depois de limpar o chão, do barulho da TV ligada sem ninguém assistir.
 
-Meus pais sempre estiveram ocupados com a empresa. Reuniões, viagens, “pessoas importantes”. Quando Jason vinha, ficávamos juntos por horas, inventando maneiras de não atrapalhar os adultos. Diego aparecia nos almoços, nas festas, às vezes em reuniões que tinham cara de negócio e eram chamadas de encontros de família. Para os meus pais, era impecável. Sabia desempenhar o papel certo com perfeição: falava baixo quando devia, sorria no momento exato, dizia meu nome como se fosse uma responsabilidade que ele carregava com orgulho.
+Meus pais sempre estiveram ocupados com a empresa. Reuniões, viagens, “pessoas importantes”. Quando Jason vinha, ficávamos juntos por horas, inventando maneiras de não atrapalhar os adultos. Diego aparecia nos almoços, nas festas, às vezes em reuniões que tinham cara de negócio e eram chamadas de encontros de família. Ele se dava bem com os meus pais e costumava conversar com eles sobre a empresa.
 
-Aos meus quinze anos, as coisas mudaram. Quinze anos é uma idade curiosa: é quando você deixa de ser “menina” no olhar do mundo e, de repente, o mundo inteiro começa a te olhar de um jeito que ele acha que tem direito. Você começa a notar o que antes passava despercebido: o tempo de uma mão no ombro, um comentário que parece brincadeira mas não é, um olhar que dura um segundo a mais do que deveria, uma porta que fecha com calma demais.
-
-Foi mais ou menos nessa época que eu simplesmente parei de ver meu primo.
-
-Eu decidi. Disse para os meus pais que estava ocupada, inventei desculpas para não receber Jason e passei a evitar as reuniões em que Diego pudesse aparecer. Jason sentiu minha falta, eu senti a dele, mas eu sabia que seria melhor assim. E às vezes “melhor” não tem explicação bonita, só tem instinto.
+Por volta dos quinze anos, comecei a recusar alguns dos convites de família e as visitas de Jason ficaram mais raras. Senti falta das nossas tardes juntos, principalmente quando ele me ligava e lembrava de alguma besteira que tínhamos feito na infância.
 
 Depois disso, tudo mudou rápido. Tia Muriel se separou do Diego quando Lucas, irmão mais novo de Jason, ainda era pequeno. Ela se mudou com os dois para um sítio em Vila Velha, enquanto Diego continuou em São Paulo. Jason passou o resto dos anos de escola lá com a mãe. Eu nunca mais o vi direito. A distância virou hábito, e hábito vira silêncio sem a gente perceber.
 
-Dois anos atrás, ele me ligou com a notícia que ninguém sabe como receber: o Lucas tinha levado um tiro e não resistiu. Nove anos. Nove. 
+Dois anos atrás, ele me ligou com a notícia que ninguém sabe como receber: o Lucas tinha levado um tiro e não resistiu. Só tinha nove anos. 
 
 Até então, Jason era um rapaz feliz, que sonhava alto. Mas, depois do Lucas, ficou sozinho de um jeito que eu não sabia consertar com conversa. Diego queria que ele voltasse para São Paulo, para a casa “com mais segurança” que nunca deixara de ser dele. Jason preferiu ficar no sítio com a mãe até terminar o ensino médio.
 
-Desde então, eu e Jason quase não nos falávamos. Não por falta de assunto. Por falta de espaço.
+Desde então, eu e Jason quase não nos falávamos.
 
-Quando meus pais anunciaram que eu ficaria com Diego, eu relutei, claro. Mas o Morumbi e a Paper fizeram a decisão ficar mais simples. Jason já tinha terminado o colégio e voltaria a morar com o pai para prestar vestibulares em São Paulo. Contei a ele da vaga que eu poderia conseguir na Paper, e ele disse que seria bom ter companhia. Não falamos em quanto tempo ficaríamos. Eu só queria não estar sozinha naquela casa.
+Jason já tinha terminado o colégio e voltaria a morar com o pai para prestar vestibulares em São Paulo. Contei a ele da seleção da Paper, e ele disse que seria bom ter companhia. Tínhamos bastante assunto atrasado.
 
-No táxi, eu gravei um diário em vídeo no meu estilo. Um tipo de registro que parece espontâneo para quem assiste e calculado para quem faz. 
+No sábado, depois de desembarcar em São Paulo, peguei um táxi para a casa de Diego. Tirei a filmadora da mochila e comecei a gravar meu diário. 
 
-A câmera tremia porque eu segurava com uma mão só, encostando o aparelho no vidro do carro para disfarçar.
+A câmera tremia porque eu segurava com uma mão só, encostando o aparelho no vidro do carro para firmar a imagem.
 
 — Oi… Glenda aqui, começando meu… diário em vídeo pessoal — eu disse, e dei um sorrisinho de quem está brincando com a própria vida. — Se você estiver assistindo isso, pode significar duas coisas: ou eu estou viva… ou eu estou morta. Eu prefiro a primeira opção. Não estou com vontade de morrer, obrigada.
 
-— Eu vou ficar um tempo na casa de um parente. Coisas de família. E… vou tentar arrumar um trabalho. Se eu conseguir, você vai ver a minha cara em algum lugar que preste. Se eu não conseguir… você vai ver a minha cara mesmo assim, mas reclamando.
+— Eu vou ficar um tempo na casa de um parente. Coisas de família. E vou tentar conseguir uma vaga na Paper. Se eu passar, vocês vão me ver trabalhando num jornal. Se não passar… vão me ver reclamando do jornal.
 
 Eu finalizei com um beijo rápido e desliguei.
 
-O taxista me olhou pelo retrovisor como se eu tivesse acabado de confessar um crime. Deixei que achasse. Pessoas relaxam quando te colocam numa caixinha simples: “menina dramática”, “metida a jornalista”.
+O taxista me olhou pelo retrovisor. Acenei para ele e guardei a filmadora.
 
-Quando desci do táxi e vi a mansão de Diego pela primeira vez, algo em mim recuou. Veio com a clareza seca de um aviso. A ideia de voltar para o Rio veio clara e prática, como uma porta ainda destrancada: eu posso ir embora agora e ninguém vai me impedir.
-
-Só que então eu o vi vindo na minha direção. Jason. Óculos escuros, postura de quem tenta parecer mais velho do que é. Eu fiz o cumprimento padrão: um soco leve no braço.
+Quando desci do táxi, tive que esperar um pouco até Jason aparecer do outro lado do portão, de óculos escuros. Ele abriu o portão e eu o cumprimentei com um soco leve no braço.
 
 — Está mais fortinho, olha só. Até parece homem — eu disse.
 
-Ele abriu o portão com pressa e me puxou para um abraço apertado demais, como se quisesse garantir que eu era real. Abraço apertado, num homem, costuma ser um pedido de alguma coisa. No Jason era medo, e eu o conhecia bem o bastante para saber a diferença.
+Ele me puxou para um abraço apertado. Fazia muito tempo que não nos víamos.
 
 — E você parece cada vez menos aquela menina delicada.
 
@@ -74,13 +68,13 @@ Ele riu, mas o riso dele não ficou inteiro. Veio com um fundo de coisa não dit
 
 — Eu sei — eu disse, e apertei os olhos contra o sol. — Não tive tempo de falar isso pessoalmente antes, mas… sinto muito pelo Lucas. Queria muito estar perto de você quando aconteceu. 
 
-O sorriso dele caiu. Caiu de uma vez, como se alguém tivesse puxado um tapete invisível.
+Jason parou de sorrir.
 
 — Não vamos falar do Lucas, tá bom?
 
-— Desculpa — falei, forçando um suspiro. — Como sua mãe está?
+— Desculpa. — Soltei o ar devagar. — Como sua mãe está?
 
-— Melhor… quer dizer, do jeito dela. Está trabalhando, vivendo do jeito dela — Jason fez uma pausa mínima antes de completar: — E eu… eu só estou tentando não deixar isso me comer por dentro. Minha mãe culpa meu pai… culpa o mundo… 
+— Melhor… quer dizer, do jeito dela. Está trabalhando, vivendo do jeito dela — Jason fez uma pausa mínima antes de completar: — E eu… sei lá. Sinto falta dele. Minha mãe culpa meu pai, briga com todo mundo… 
 
 — E você culpa quem? — perguntei.
 
@@ -92,19 +86,19 @@ Ele ficou sério de um jeito que eu não lembrava.
 
 — Não. E se não encontraram até agora é porque ninguém está com vontade de encontrar. Bala perdida, Glenda. — Ele soltou a expressão como quem cospe algo amargo. — Você sabe o que isso significa.
 
-— Que no final ninguém leva culpa — eu respondi. — E que todo mundo finge que é azar.
+— Que até agora ninguém foi preso — respondi.
 
-Jason assentiu e olhou para o portão como se o metal fosse mais fácil de encarar do que a realidade.
+Jason assentiu. Ficou olhando para o portão.
 
 — Bom. Vamos entrar. Meu pai está lá dentro te esperando.
 
-Jason trancou o portão. Aquele som devia significar segurança. Para mim, era o sinal de que não havia volta. 
+Jason trancou o portão e me levou até a entrada. 
 
-A mansão era impecável. Piscina enorme à frente, jardim podado com uma precisão quase ofensiva. Três andares sem contar a cobertura, paredes brancas, sacadas com vidro, tudo limpo, caro, organizado demais. Casa assim é feita para ser mostrada, não vivida.
+A mansão era impecável. Uma piscina coberta ocupava parte do térreo, junto ao jardim bem cuidado. A casa tinha três pisos acima da garagem, sem contar a cobertura. Adorei as sacadas de vidro. Já conseguia me imaginar tomando café numa delas.
 
-O lugar parecia seguro até demais. Cercas elétricas, alarmes, mas, curiosamente, nenhuma câmera.
+Havia cercas elétricas e alarmes, embora eu não visse nenhuma câmera.
 
-Pelo caminho até a entrada havia um chafariz e uma árvore alta que fazia sombra sobre nós. Eu já via a cozinha por causa de uma parede inteira de vidro no térreo. Transparência, pensei. Ou a aparência de transparência.
+Pelo caminho até a entrada havia um chafariz e uma árvore alta que fazia sombra sobre nós. Eu já via a cozinha por causa de uma parede inteira de vidro no térreo.
 
 Entramos. Jason pendurou a chave na entrada e seguiu até a sala à esquerda. Um projetor no teto exibia um filme na parede. 
 
@@ -124,7 +118,7 @@ Ele riu e eu fui até a prateleira com garrafas.
 
 — Posso abrir qualquer uma?
 
-— Qualquer uma… menos aquela ali — ele apontou para uma garrafa de Johnnie Walker. — Meu pai guarda desde que eu me lembro ser gente.
+— Qualquer uma… menos aquela ali. — Ele apontou para uma garrafa de Johnnie Walker. — Meu pai guarda desde que eu me lembro ser gente. Tem outra igual no quarto dele.
 
 Eu peguei uma champagne que parecia cara demais para ficar parada.
 
@@ -132,13 +126,13 @@ Eu peguei uma champagne que parecia cara demais para ficar parada.
 
 — Vou pegar taças — ele disse, indo para a cozinha.
 
-Enquanto ele se afastava, o filme gritou. Wendy subia a escada com a faca. Jack avançava como uma coisa inevitável. Uma lembrança ruim veio em flash, rápida demais para eu segurar, forte o bastante para me deslocar do presente.
+Enquanto ele se afastava, fiquei assistindo ao filme. Wendy subia a escada com a faca e Jack avançava atrás dela.
 
 Jason estalou os dedos na minha frente.
 
 — Ei. Volta do país das maravilhas, Alice.
 
-Eu sorri numa medida segura. Sorriso demais chama pergunta. Sorriso de menos chama atenção.
+Sorri e estendi a mão para pegar as taças.
 
 — Quer que eu abra pra você? — ele perguntou, oferecendo duas taças.
 
@@ -150,25 +144,25 @@ Examinei o estrago sem pressa.
 
 — Espero que seu pai não tenha ataque.
 
-— Por que eu teria ataque? — disse uma voz atrás de mim, casual como uma mão no ombro e gelada na coluna.
+— Por que eu teria ataque? — disse uma voz atrás de mim.
 
-Eu me virei. Diego estava ali, camisa regata, corpo marcado de treino recente, pele brilhando de suor. O sorriso dele tinha a confiança de quem nunca precisou pedir espaço para existir. Eu nunca confiei em quem nunca precisou pedir.
+Eu me virei. Diego estava ali, camisa regata, corpo marcado de treino recente, pele brilhando de suor. Ele estava sorrindo.
 
 — Só achei ruim não terem separado uma taça pra mim, Jason.
 
 — É pra já, velho — Jason disse, bebendo da própria taça enquanto ia buscar outra.
 
-Diego se aproximou um pouco demais.
+Diego se aproximou.
 
-— Você está linda, Glenda. Está a cara da sua mãe. — Ele me estudou com calma, como se eu fosse um quadro numa parede. — Ela era assim quando era mais jovem.
+— Você está linda, Glenda. Está a cara da sua mãe. — Ele olhou para mim. — Ela era assim quando era mais jovem.
 
-Eu não ri. 
+— Obrigada, tio. 
 
 — Sente-se, fique à vontade — ele continuou, como se fosse anfitrião de hotel. — Nesses dois meses, a casa é sua. Pode nadar, treinar, usar o salão de jogos… e, se quiser, conhecer a Gisele. 
 
-— Desculpe? — perguntei, no mesmo tom que eu usaria para perguntar o horário.
+— Quem é Gisele?
 
-— Minha cobra de estimação. Fica lá em cima, perto da sala de jogos. Só cuidado pra não tropeçar nela andando por aí.
+— Minha cobra de estimação. Fica numa sala da minha suíte, lá no último piso. Depois mostro a você.
 
 — Você tem uma cobra…
 
@@ -176,31 +170,45 @@ Eu não ri.
 
 Jason voltou com a taça.
 
-— E essa Gisele… consegue comer um humano? — eu perguntei, com curiosidade suficiente para parecer brincadeira.
+— E essa Gisele… consegue engolir uma pessoa? — perguntei.
 
 Diego riu alto, prazeroso.
 
 — Jason, sua prima quer saber se a Gisele engole um humano.
 
-Jason riu também, mas o riso dele vinha fácil demais, como quem já ouviu a piada antes.
+Jason também riu.
 
-— Se passar do ombro, o resto entra fácil — ele disse, e entregou a taça ao pai. — Aqui, pai.
+— Sei lá. Eu não pretendo descobrir. — Jason entregou a taça ao pai. — Aqui, pai.
+
+— Ela me conhece há anos. Nunca me deu trabalho — disse Diego.
 
 Diego pegou a taça.
 
 — Não vai beber, Glenda?
 
-— Vou — eu disse, e dei um gole pequeno. — Onde vou dormir?
+— Vou. — Ergui a taça. — Obrigada por me receber, tio. Acho que vou gostar daqui.
 
 — Vem, eu te mostro — Jason falou, já indo em direção à escada.
 
-Passei por Diego. Ele assentiu e sorriu como se estivesse satisfeito com alguma coisa que eu não tinha autorizado. Subi com Jason.
+Passei por Diego e subi com Jason.
 
 No primeiro piso, um corredor longo iluminado por vidraças. O tipo de luz que não deixa canto em paz.
 
 — Isso aqui é… enorme — eu comentei.
 
-— Espera até ver o salão de jogos. Ainda gosta de sinuca?
+— Espera até ver o salão de jogos, lá no segundo andar. Ainda gosta de sinuca?
+
+Ouvi um ruído de metal atrás de uma parede.
+
+— Que barulho foi esse?
+
+— Deve ser o elevador de serviço. Essa casa tem cada invenção do meu pai…
+
+— E o quarto dele fica onde?
+
+— Lá em cima, depois do salão de jogos. Mas nem pensa em entrar sem ele chamar. Meu pai é um saco com essas coisas. Até eu tenho que bater.
+
+— Nossa, que cerimônia.
 
 — Faz tempo que não jogo.
 
@@ -208,25 +216,47 @@ No primeiro piso, um corredor longo iluminado por vidraças. O tipo de luz que n
 
 Ele abriu uma porta rosa clara e acendeu a luz.
 
-Quarto grande, paredes em tom marrom-claro, cama de casal com cortinas laterais abertas, armários ornamentados com uma rusticidade fabricada. A janela dava para árvores, só árvores. Um lugar que tentava parecer acolhedor.
+Quarto grande, paredes em tom marrom-claro, cama de casal com cortinas laterais abertas, armários ornamentados com uma rusticidade fabricada. A janela dava para árvores, só árvores. Gostei principalmente da cama.
 
-— Gostei — eu disse. — Não fica longe da escada, tem luz, e dá pra ouvir se alguém sobe.
+— Gostei. Nossa, essa cama é maior que a minha.
 
-Jason sorriu, sem perceber o que eu tinha acabado de elogiar.
+Jason sorriu.
 
-— A D. Tereza deu uma limpada quando soube que você vinha. Faz tempo que ninguém dorme aqui. Ah, e eu pedi pra cobrir o espelho grande. Tua mãe comentou que você não gosta muito de se olhar. Não sei por quê, mas achei melhor deixar do teu jeito.
+— A D. Tereza deu uma limpada quando soube que você vinha. Faz tempo que ninguém dorme aqui.
 
-— Que eficiência. Agora só falta colocar um mordomo na porta — respondi. Ele riu, satisfeito por ter ajudado.
+Deixei a mochila junto à cama e fui até a escrivaninha. Havia um pequeno espelho de mesa ao lado do abajur.
 
-— Quanta gentileza!
+Gritei e derrubei o espelho no chão. O vidro se partiu.
 
-Ele saiu dizendo que ia preparar algo para comermos.
+— GLENDA! Que foi?!
 
-Quando fiquei sozinha, eu não fiz a típica coisa de “jogar malas no chão e suspirar”. Eu entrei e deixei o olhar trabalhar. Móveis, quinas, distâncias, reflexos. Larguei a mochila perto da porta, numa posição em que eu mesma não tropeçaria se precisasse sair rápido.
+Recuei até bater as pernas na cama. Não conseguia tirar os olhos do chão. Jason se aproximou, mas estendi a mão na direção dele.
 
-Sentei na cama. O colchão era tão bom que me deu raiva.
+— Não… espera. Não chega perto.
 
-O espelho maior já estava debaixo de um lençol claro. Jason tinha cumprido o que prometera. Mas havia uma superfície estreita e descoberta na porta lateral do guarda-roupa. Tirei uma toalha da mala e cobri também aquela faixa. Verifiquei se não sobrara nenhum pedaço de vidro à mostra. Só então consegui desfazer a tensão dos ombros.
+Ele parou. Demorei alguns segundos para conseguir olhar ao redor do quarto.
+
+— Eu te pedi pra cobrir todos os espelhos, Jason.
+
+Meu primo olhou para os cacos.
+
+— Merda… eu esqueci desse. Desculpa, Glenda. Eu nem lembrava que tinha um aí.
+
+Sentei na cama. Minhas mãos ainda tremiam.
+
+— Você tá bem? — perguntou ele.
+
+Respirei fundo algumas vezes antes de responder.
+
+— Tô. Desculpa por ter gritado com você, querido. — Consegui sorrir. — E pelo espelho. Bonitinho ele, até.
+
+Jason não riu.
+
+— Deixa isso pra lá. Vou dar uma olhada nos outros quartos e banheiros, tá? Não quero que você passe por isso de novo.
+
+— Obrigada.
+
+Ele recolheu os cacos e saiu dizendo que ia preparar alguma coisa para comermos. O espelho do guarda-roupa estava coberto por um lençol claro. Fiquei sentada até minhas mãos pararem de tremer.
 
 À tarde, Jason fez batatas fritas e filé mignon para almoçarmos, um almoço de “bem-vinda”, desses que servem de fotografia mental. Eu mexi no prato mais do que comi. Jason não reparou. Ou escolheu não reparar.
 
@@ -242,87 +272,125 @@ O entrevistador era o tipo de homem que tenta parecer cansado para parecer impor
 
 — Sim.
 
+— Tem algum jornalista nosso cujo trabalho você acompanha?
+
+— Kátia Sobral. Gostava muito das reportagens dela.
+
+— Uma excelente profissional. É uma pena.
+
+— Vocês nunca descobriram o que aconteceu com ela?
+
+— Infelizmente, não. — Ele pegou os meus textos.
+
 Ele nem folheou as minhas folhas com cuidado. Passou o olho como quem já decidiu antes de ler.
 
-— Vou ser direto. Precisamos de alguém com flexibilidade, que viaje se necessário, que aguente horário ruim, que tenha cabeça criativa e seja bom… excelente no que faz.
+— Você é uma das candidatas mais novas que recebemos. A maioria já está na faculdade.
 
-— Ótimo. Essa pessoa sou eu — eu disse. — Eu posso viajar. Eu escrevo bem. Eu já escrevi matérias, inclusive. Trouxe algumas.
+— Isso é um problema?
+
+— Não. O programa existe justamente para descobrir gente com talento. Durante os três meses, vocês vão acompanhar o trabalho da redação e aprender a apurar e escrever matérias com nossos jornalistas. Mas a seleção é concorrida.
+
+— Eu já escrevi algumas matérias. Trouxe mais do que as que mandei na inscrição.
 
 Eu entreguei. Ele colocou óculos que estavam pendurados no peito e analisou com uma paciência que parecia ensaiada.
 
 Quando terminou, largou as folhas sobre a mesa, como se estivesse pousando algo sujo.
 
-— Sendo sincero: isto aqui é fraco. Não tem nervo. Não tem risco. É só isso?
+— Sendo sincero: você escreve bem, mas faltam fontes. A matéria sobre a biblioteca do bairro, por exemplo. Você diz que fecharam por falta de verba. Quem confirmou isso?
 
-Ele queria reação. Queria medir onde eu quebrava. Eu não dei nada disso.
+— A prefeitura disse que era por causa da reforma. Os funcionários me disseram que faltava dinheiro. Eu não consegui confirmar qual das duas versões era verdadeira.
 
-— Não é só isso — eu disse, e deixei a frase descansar.
+— Então não podia afirmar que era falta de verba.
+
+— Tem razão.
 
 Ele cruzou as mãos.
 
-— Olha… me responda com sinceridade: por que dentre todos os outros candidatos, eu deveria contratar você?
+— Olha… me responda com sinceridade: por que eu deveria escolher você para uma das vagas?
 
-Eu me inclinei um pouco, como se estivesse contando um segredo sem pedir permissão.
+Apoiei as mãos na mesa.
 
-— Porque eu sei fazer alguém parar para ouvir — eu disse. — E eu sei fazer alguém sentir que não pode perder o final.
+— Porque eu sei fazer alguém querer ler até o fim.
 
-Então respirei, como quem decide se vai entrar numa água fria. 
+Respirei fundo.
 
-— Quando eu tinha doze anos, meu pai foi assaltado na porta de casa — eu disse, mantendo o tom limpo, quase clínico. — Não roubaram nada dele. Só deram um tiro.
+— Quando eu tinha doze anos, meu pai levou um tiro na porta de casa. Não levaram nada dele. A ambulância demorou tanto que minha mãe decidiu levá-lo de carro ao hospital. Eu fui junto.
 
-— A ambulância demorou. Minha mãe queria gritar com o mundo. Eu fiquei no telefone, ligando e repetindo endereço, porque alguém precisava ser uma coisa firme ali. No hospital, eu reconheci o médico que atendeu meu pai. Eu já o tinha visto antes… num jantar de família.
+— Lá, reconheci um médico que já tinha visto num jantar de família. Foi ele quem deu a notícia à minha mãe. Meu pai tinha morrido.
 
-— Ele disse para minha mãe que fez tudo o que pôde. Ela acreditou. Eu não. O jeito como ele olhou para ela não era o jeito de um médico dando uma notícia. Era… íntimo. Como se já se conhecessem.
+Passei o dedo pelo canto de um dos olhos.
 
-Dei um sorriso curto, quase sem querer.
+— Naquela noite, vi o médico telefonar para ela. Alguns dias depois, ele apareceu em casa. Comecei a desconfiar dos dois. Encontrei mensagens que mostravam que se encontravam havia meses, antes da morte do meu pai.
 
-— Sabe quando você percebe uma coisa e o seu corpo chega na conclusão antes do seu cérebro aceitar?
+O entrevistador empurrou a caixa de lenços na minha direção. Peguei um.
 
-— Naquela noite, eu fui ao carro buscar uma bolsa e vi meu pai com os olhos abertos no banco de trás. Ele estava morto. A minha mãe ainda não sabia. O médico já sabia. E mesmo assim… ele segurou a mão dela como se fosse consolo, mas era posse.
+— Imprimi as mensagens e mostrei à minha mãe. Ela leu tudo sem dizer uma palavra.
 
-Eu deixei um segundo de silêncio. Um segundo a mais. E então dei o golpe que faz a história virar.
+— Você chegou a descobrir quem atirou no seu pai? — perguntou ele.
 
-— Eu voltei para casa e abri o computador. Entrei no e-mail da minha mãe. Não era bonito, mas era possível. E eu encontrei mensagens. Não eram declaradas, não eram explícitas, o que torna tudo pior. Eram frases pequenas, íntimas, combinando “encontros” com termos que parecem inocentes para quem não sabe ler subtexto.
+— Não.
 
-— Eu não chorei. Eu imprimi. Porque eu entendi ali, com doze anos, que a verdade não se sustenta por si. A verdade precisa ser segurada por alguma coisa. Por papel, por tinta, por prova. Senão ela vira boato… e boato morre.
+— Então não pode afirmar que o médico teve alguma coisa a ver com isso.
 
-Minha voz não tremeu. Ela só baixou.
+— Não. As mensagens só demonstrariam o relacionamento entre os dois.
 
-— Eu levei aquelas folhas para a sala e coloquei na mesa. Minha mãe leu e não falou nada. Só sentou, sem força nos joelhos. O médico apareceu em casa dois dias depois, porque era isso que ele fazia. Ele entrava nas casas dos outros como se tivesse chave.
+Ele esperou que eu continuasse.
 
-— E foi ali que eu aprendi o que eu aprendi. Existem pessoas que fazem coisas horríveis e conseguem continuar sendo respeitadas, porque ninguém narra a história direito. Porque ninguém conecta os pontos. Porque ninguém tem coragem de pôr o nome do monstro na boca.
+Desdobrei o lenço e o deixei sobre a mesa.
 
-O entrevistador estava completamente preso. Preso de um jeito feio, quase irritado. Como quem se vê acreditando contra a própria vontade.
+— Meus pais estão vivos. Estão na Europa.
 
-— E como acha que isso te ajuda a conseguir esta vaga?
+Ele tirou os óculos.
 
-Eu esperei. Silêncio também é linguagem.
+— Como é?
 
-— Não ajudaria — eu respondi. E deixei o ar ficar pesado. — Caso fosse verdade.
+— Eu inventei essa história.
 
-O cenho dele franziu.
+Por alguns segundos, nenhum de nós falou.
 
-— Tudo o que eu contei é mentira — eu disse, sem pressa. — Meus pais estão vivos. Eles estão na Europa. Eu não tive pai baleado, não teve médico amante, não teve e-mail invadido. Eu acabei de inventar tudo. Aqui. Com você na minha frente.
+— Isso é uma entrevista para um jornal, Glenda. Não é uma audição para uma peça de teatro.
 
-O olhar dele mudou. Primeiro choque. Depois defesa. Depois curiosidade.
+— Eu sei. Se essa fosse uma matéria, o que eu contei não bastaria. Teria que procurar o boletim de ocorrência, ouvir as pessoas envolvidas e confirmar as mensagens. E mesmo assim não poderia acusar o médico pelo crime.
 
-— Eu sei fazer alguém acreditar numa história — eu disse. — E jornalismo, no fim, é isso. Não é inventar. É contar a verdade de um jeito que ela não consiga ser ignorada. Se eu consigo prender sua atenção em uma mentira que eu criei em dois minutos… imagine o que eu faço com um fato real, com prova, com nome, com foto.
+Ele tornou a olhar para a matéria sobre a biblioteca.
 
-Ele ficou em silêncio de novo, olhando para as minhas matérias como se tivessem mudado de forma.
+— Pelo menos você entendeu o que está faltando aqui. Mas não volte a me contar uma mentira como se fosse uma reportagem.
 
-— Talvez você tenha uma chance, Glenda — ele disse, por fim.
+— Certo.
 
-Eu sorri na medida certa.
+— Os candidatos que passarem desta etapa vão entregar uma matéria experimental. Vou incluir você entre eles. Tem uma semana. Traga uma pauta, fontes e fatos que possamos conferir. Se for boa, você passa para a próxima etapa.
 
-— Vou te dar uma semana. Traga algo interessante para nós. Algo que tenha… risco. Se trouxer, a vaga é sua.
-
-— Com certeza — eu disse, e levantei. — Obrigada. De verdade.
+— Com certeza — eu disse, e levantei. — Muito obrigada.
 
 Voltei para a mansão e contei ao Jason. Ele me abraçou com uma alegria honesta que não imaginava receber dele. 
 
-À noite, no quarto, eu abri o notebook e entrei no meu e-mail. Nada. Eu precisava de uma pauta. Algo com dentes.
+À noite, abri o notebook no quarto, mas não havia e-mails novos. Precisava encontrar uma pauta que interessasse ao jornal.
 
-No dia seguinte, Jason disse que Diego queria sair conosco. Às onze fomos ao shopping. Diego deu “carta branca”: até mil reais para comprarmos o que quiséssemos. Eu não me sinto confortável usando dinheiro dos outros, especialmente do Diego.
+Jason tinha me mostrado a piscina aquecida do térreo, numa sala voltada para o jardim. Resolvi estrear o maiô que tinha trazido. Deixei a toalha numa espreguiçadeira e apaguei as luzes da sala. As lâmpadas dentro da água eram suficientes. As paredes ficaram azuis.
+
+Nadei algumas vezes de uma ponta à outra e parei junto à borda, pensando no que poderia apresentar ao Rodrigo. Tinha uma semana inteira. Alguma coisa haveria de aparecer.
+
+Quando ergui a cabeça, vi alguém junto à porta de vidro do corredor. Levei um susto.
+
+— Jason?
+
+— Sou eu — respondeu Diego.
+
+— Nossa, tio. Não ouvi você chegar.
+
+— A água está boa?
+
+— Uma delícia. Se eu soubesse que tinha isso aqui, teria vindo antes.
+
+Ele riu.
+
+— Aproveite. Boa noite, querida.
+
+— Boa noite!
+
+Ouvi os passos dele se afastarem. Dei mais algumas braçadas antes de pegar a toalha. Ainda tinha que pensar naquela maldita matéria.
+
+No dia seguinte, Jason disse que Diego queria sair conosco. Às onze fomos ao shopping. Diego deu “carta branca”: até mil reais para comprarmos o que quiséssemos. Não gosto muito de usar o dinheiro dos outros.
 
 Andando pelos corredores, vi um emblema na jaqueta dele.
 
@@ -336,7 +404,7 @@ Jason deu de ombros.
 
 — Não exatamente… mas isso não significa que não tenha arma em casa. Por segurança.
 
-Eu assenti e deixei um sorriso leve. “Segurança” de novo. A mesma palavra com cara de desculpa.
+Assenti.
 
 No fim, eu não comprei nada. Jason comprou um boné e um casaco. Quando saímos, ele quis almoçar e escolheu um restaurante. E foi ali que o dia resolveu me entregar coincidências demais.
 
@@ -368,25 +436,25 @@ Enquanto eu estava mergulhada na pesquisa, alguém bateu na porta. Eu levei um s
 
 — Sou eu, Glenda — disse a voz de Diego.
 
-Fechei a tela e levantei. Antes de abrir, passei pela janela e a deixei destrancada.
+Fechei a tela, destranquei a janela para deixar entrar um pouco de ar e fui abrir a porta.
 
 Quando abri, Diego estava encostado no batente, ocupando a entrada com o corpo. Sorriso tranquilo. Olhar calmo. Educação impecável.
 
 — Está tudo bem com você? — ele perguntou.
 
-— Está, sim. Tudo certo — eu disse, e forcei um sorriso que não parecia forçado.
+— Está, sim. Tudo certo — respondi.
 
 — Você está muito quieta.
 
 — Eu gosto de trabalhar no silêncio. Ajuda a pensar.
 
-Ele entrou um passo, sem pedir licença. Entrou sem agressividade, com naturalidade, o que é pior em certas pessoas.
+Ele deu um passo para dentro do quarto, sem pedir licença.
 
 — Queria lhe dar os parabéns por ter ido bem na entrevista. Jason me contou — disse ele. 
 
 — Ah, obrigada! — falei, simples. 
 
-Diego olhou de relance para o quarto como quem faz inventário.
+Diego deu uma olhada no quarto.
 
 — Eu achei que você ia aproveitar para… se distrair.
 
@@ -400,19 +468,23 @@ Ele sorriu, como se eu tivesse dito algo fofo.
 
 — Que pena. Você combinaria com as unhas vermelhas — ele comentou, com a mesma naturalidade de quem sugere um filme. — Vermelho é uma cor… forte.
 
-A voz do Jason apareceu na porta, um alívio que não demonstrei.
+Ouvi a voz de Jason na porta. Soltei o ar.
 
 — Pai? Estão conversando?
 
-Diego sorriu para mim, um sorriso curto, satisfeito, e se virou para o filho.
+Diego sorriu e se virou para o filho.
 
-— Só estava vendo se sua prima está confortável.
+— Só estava vendo se sua prima está confortável. — Diego olhou para mim. — Glenda, fique à vontade no salão de jogos. Mas a minha suíte é particular. Jason já lhe explicou?
+
+— Explicou.
+
+— Ótimo. Não gosto de repetir as coisas.
 
 — Ahm… Jason, pode entrar um segundo? — eu pedi, sem olhar para Diego.
 
 — Claro — Jason disse.
 
-Diego saiu e puxou a porta com calma. A casa inteira parecia respirar com ele.
+Diego saiu e encostou a porta.
 
 Quando tive certeza de que ele estava longe, eu fui direta, porque com Jason eu podia ser.
 
@@ -430,7 +502,7 @@ Ele se irritou.
 
 — E o que você tem a ver com isso? 
 
-— Nada — eu disse, num tom calmo o suficiente para não virar briga e firme o suficiente para não virar pedido. — Mas eu não sou cega. E eu não gosto quando você tenta me vender uma versão mais bonita do que a real.
+— Nada — respondi. — Mas eu não sou cega. E eu não gosto quando você tenta me vender uma versão mais bonita do que a real.
 
 — A Priscila é uma das melhores pessoas que eu já conheci — ele falou, levantando. — E o que eu tenho com ela não é da sua conta.
 
@@ -440,9 +512,9 @@ Ele soltou um ar pelo nariz, irritado, mas a raiva dele apontava para dentro: er
 
 — Obrigado, Glenda, mas não preciso de seus conselhos — ele disse, já perto da porta.
 
-Eu podia deixar ele ir. Mas eu precisava de uma peça.
+Lembrei da notícia que tinha lido sobre a irmã da Priscila.
 
-— Ei — eu chamei, como se fosse casual. — Como foi que a irmã da Priscila morreu exatamente?
+— Ei — chamei. — Como foi que a irmã da Priscila morreu exatamente?
 
 Jason parou. O corpo dele fez um micro-ajuste, como quem engole algo que não gosta de lembrar.
 

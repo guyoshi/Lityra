@@ -20,7 +20,7 @@ Pensei em dizer que tudo ficaria bem. Desisti. Eu mesmo não acreditaria numa fr
 
 Ele virou tão depressa que achei que ia me empurrar. Estava com os olhos vermelhos, de quem não dormia direito havia dias. Mesmo assim, a maneira como falou me irritou.
 
-— “Se esforçando”. — Ele riu sem humor. — Cara, ela tá aqui há dias. E o quê? Ela aprende a respirar fundo e fazer cara de concentrada? A minha irmã tá presa numa cidade cheia de demônios. Tu acha que eu posso ficar esperando alguém “pegar o jeito”?
+— “Se esforçando”. — Ele riu sem humor. — Cara, faz dois dias que estamos aqui. Ela já conseguiu alguma coisa que nos permita entrar na cidade? A minha irmã tá presa numa cidade cheia de demônios. Tu acha que eu posso ficar esperando alguém “pegar o jeito”?
 
 — Tu não faz ideia do que ela tá passando.
 
@@ -140,15 +140,15 @@ Jennifer sentou ao meu lado, deixando uma distância pequena entre nós, do jeit
 
 — Mesmo assim eu fui. E nada aconteceu. Fui e voltei de táxi. Estava rodeada de pessoas… nada aconteceu. 
 
-— Rodeada de pessoas? Você? A tua coragem é muito problemática.
+— E se tivesse acontecido alguma coisa no caminho?
 
-— E a sua preocupação é muito barulhenta.
+— Pedro, eu já voltei. Tá tudo bem.
 
-— É meu charme — eu disse, e aí tentei aliviar o clima, mas antes que eu fizesse piada de verdade, ela falou, como se fosse um pensamento antigo saindo:
+Eu ia continuar reclamando, mas ela perguntou:
 
 — Você ainda ama a Kelly?
 
-A pergunta me pegou no meio do peito. Não foi agressiva. Foi só… inusitada.
+A pergunta me pegou desprevenido.
 
 Olhei para o jardim para não encarar Jennifer. Kelly. Bastou ouvir o nome e me lembrei do baile, de Junior correndo com ela e, depois, do tiro. Eu ainda não conseguia pensar naqueles momentos sem misturar saudade e raiva.
 
@@ -186,7 +186,7 @@ Jennifer tocou meu braço, leve.
 
 Eu fiquei em silêncio, mastigando aquele pensamento como quem mastiga vidro.
 
-— Eu sei… — eu murmurei, mas não era verdade inteira. Era só a parte que eu conseguia dizer.
+— Eu sei… — eu murmurei, sem conseguir dizer tudo o que pensava.
 
 — Eu nunca amei ninguém.
 
@@ -206,17 +206,11 @@ Ela soltou o ar devagar.
 
 — E eu não quero sentir isso de novo. — ela completou. — Não depois do que senti com minha mãe. 
 
-Olhei para ela. Jennifer tinha ajudado tanta gente naquele ano, inclusive a mim, e ainda achava que não podia se permitir gostar de alguém. Quis fazer uma piada para animá-la. Pela primeira vez, não encontrei nenhuma que prestasse.
+Olhei para ela. Eu conhecia aquele medo. Depois da Kelly, também tinha achado que nunca mais ia gostar de alguém daquele jeito.
 
-E eu, burro como sempre, tentei puxar uma piada pra não chorar.
+— Não quero te perder também, Jen.
 
-— Então tá explicado por que tu nunca se apaixona — eu disse, tentando soar leve. — Tu escolhe gente pra ficar do seu lado que não te obriga a sentir demais. Bem mais seguro… emocionalmente aprovado pela Anvisa.
-
-Jennifer ficou quieta.
-
-Silêncio total.
-
-A piada caiu no chão e ninguém pegou.
+Ela ficou quieta. Esperei que respondesse.
 
 — O que foi? — eu perguntei, porque o meu corpo já começou a ficar atento. — Jen?
 
@@ -252,13 +246,17 @@ Subi pro quarto de novo, devagar, e quando entrei vi Filipo sentado na cama dele
 
 Ele demorou a responder.
 
-— Ele dizia que quem tem razão não precisa levantar a voz. — Os ombros não se mexeram. — Eu levantei. Aí os dois erramos.
+— Ele dizia que quem tem razão não precisa levantar a voz. — Olhou para mim. — Eu também fui injusto com a Jennifer. Desculpa, Pedro.
 
 Eu não consegui dizer mais nada. Também não queria existir naquele minuto.
 
 Sentei na minha cama, longe da dele, e fiquei olhando pro chão. O celular da Jennifer estava em cima de uma cômoda, perto da parede, vibrando com a luz acendendo e apagando. Uma mensagem nova. Eu não devia. Eu sabia que não devia. Mas tinha coisas naquele mundo que tiravam o direito da gente ser educado. Levantei, dei dois passos, e olhei. “Você disse que queria me ver… eu também quero ser vista. Me encontre no porão. MJ”
 
-Guardei o celular no bolso antes que a razão resolvesse aparecer tarde demais. Mel Jones estava ali conosco? E queria me ver?
+Nos últimos dois dias eu tinha falado com a Mel sempre que a Jennifer me emprestava o celular. Ela me perguntou do Filipo, contou que também tinha vergonha de cantar na frente dos outros e me fez prometer que, quando nos encontrássemos, eu ia cantar Starman com ela. Pedi que escolhesse outra música se tinha amor aos próprios ouvidos.
+
+Agora ela estava ali? E queria me ver?
+
+Guardei o celular no bolso.
 
 Peguei o toco de vela da cozinha e desci as escadas devagar, protegendo a chama com a mão, evitando fazer barulho. O corredor parecia mais estreito, mais longo. A casa da Sra. Olívia tinha aquele ar de lugar que respira por conta própria, mas naquele momento parecia estar prendendo o ar.
 
@@ -308,7 +306,7 @@ Olívia desceu dois degraus, devagar, como quem pisa num campo minado.
 
 Eu abri a boca. Nenhuma palavra saiu.
 
-Ela olhou para o chão. Para o objeto partido. E o rosto dela mudou. Não foi raiva. Foi algo pior. 
+Ela olhou para o chão. Para o objeto partido. Pela expressão dela, achei que algo muito pior do que raiva estivesse surgindo. 
 
 — Não… — ela hesitou — o amuleto manteve esta casa segura por anos.
 
@@ -396,7 +394,7 @@ O garoto se virou. Tinha o meu rosto, só que mais fino, os olhos secos. Levanto
 
 — Ela nem percebeu que você foi embora.
 
-Eu quis responder, mas o azulejo começou a se mover sob os meus pés. Não eram os ladrilhos. Eram coisas brancas saindo pelas juntas, uma atrás da outra, empilhando-se até alcançarem meus tornozelos. Minha mãe continuou cantarolando. A colher bateu duas vezes na borda da panela.
+Eu quis responder, mas o azulejo começou a se mover sob os meus pés. Vi então coisas brancas saindo pelas juntas dos ladrilhos, uma atrás da outra, até alcançarem meus tornozelos. Minha mãe continuou cantarolando. A colher bateu duas vezes na borda da panela.
 
 TUM. TUM.
 

@@ -1,10 +1,10 @@
-Anotei no caderno a hora em que vi minha mãe morta no banheiro. Na página anterior estava Kelly. Antes, a faca na minha mão, perto do professor Caetano. Eu não confiava mais na minha memória. Procurei um padrão nas datas, nas horas, nos lugares. A única coisa que encontrei foi o pouco que vinha dormindo.
+Anotei no caderno de anotações a hora em que vi minha mãe morta no banheiro. Na página anterior estava Kelly. Antes, a faca na minha mão, perto do professor Caetano. Eu não confiava mais na minha memória. Procurei um padrão nas datas, nas horas, nos lugares. A única coisa que encontrei foi o pouco que vinha dormindo.
 
 Naquela manhã, antes de sair para a escola, encontrei o toca-fitas que Kelly me dera no ano anterior. A etiqueta ainda dizia: “As melhores por Kelly Lorraine”.
 
 Coloquei os fones. Ouvi alguns segundos e tirei. Não aguentava mais. Mesmo assim apertei o play outra vez. Era quase uma mania: fazia aquilo, ficava mal e depois me odiava por ter feito. Eu sabia que era estupidez, mas não conseguia parar.
 
-De repente senti uma raiva enorme. Não foi crescendo aos poucos. Estava triste num segundo e, no outro, queria arrebentar tudo que havia no quarto.
+A tristeza deu lugar a uma raiva repentina. Queria arrebentar tudo que havia no quarto.
 
 — CHEGA! — gritei, antes mesmo de perceber que tinha aberto a boca.
 
@@ -12,7 +12,7 @@ Atirei o toca-fitas contra a parede. O aparelho se partiu. Fiquei olhando os ped
 
 Me agachei para juntar as peças, mas desisti. Peguei a mochila e saí. Se ficasse mais um minuto ali, podia quebrar outra coisa.
 
-Naquela tarde, não vi a Jennifer na aula. Isso era estranho de um jeito quase estatístico: não era do feitio dela faltar.
+Na quinta-feira, não vi a Jennifer na aula. Isso era estranho de um jeito quase estatístico: não era do feitio dela faltar.
 
 Às 17 horas, quando saí da escola, dei a volta pela rua de cima para passar em frente à casa dela. Uma daquelas decisões pequenas que a gente faz por impulso e depois finge que foi coincidência. Ao virar a esquina, vi a porta da casa da Jennifer aberta.
 
@@ -34,9 +34,9 @@ Me levantei para pegar o inseticida no andar de baixo. Passei ao lado do toca-fi
 
 Batidas.
 
-Nós não tínhamos costume de receber visitas. A minha mãe trabalhava demais, eu passava o tempo na escola ou escrevendo, e a nossa casa tinha o silêncio de duas pessoas que vivem juntas mas estão cada vez mais longe uma da outra. Batidas na porta não eram “visita”. Eram evento.
+Nós não tínhamos costume de receber visitas. A minha mãe trabalhava demais, eu passava o tempo na escola ou escrevendo, e a nossa casa tinha o silêncio de duas pessoas que vivem juntas mas estão cada vez mais longe uma da outra. Por isso estranhei as batidas na porta.
 
-Caminhei até a porta e abri. A menina que eu tinha visto no dia anterior, enquanto voltava do cemitério, estava ali, parada, como se tivesse sido deixada por alguém.
+Caminhei até a porta e abri. A menina que eu tinha visto na segunda, enquanto voltava do cemitério, estava ali, parada, como se tivesse sido deixada por alguém.
 
 — Manu — eu disse, e foi estranho reconhecer o nome com tanta facilidade.
 
@@ -70,7 +70,7 @@ A Manu olhou para o chão e, estranhamente, encarou o nada por alguns segundos. 
 
 — Você veio andando da sua cidade até aqui? — perguntei, tentando não mostrar o absurdo.
 
-— Eu preciso voltar para lá — ela disse, e lágrimas escorreram dos olhos. Não era choro espalhafatoso, era vazamento, como se o corpo estivesse perdendo líquido por pressão interna.
+— Eu preciso voltar pra lá — ela disse, limpando as lágrimas com as costas da mão.
 
 Eu já sabia que ia fazer alguma coisa idiota.
 
@@ -84,7 +84,7 @@ Ali estava: Vila Velha. Agora eu precisava encontrar Alvorada Alegre. Deslizei o
 
 A Manu fez menção de se levantar e ir embora.
 
-— Ok. Obrigado — disse, simples, como se eu tivesse acabado de lhe dizer onde ficava a padaria.
+— Tá. Obrigada.
 
 Eu me levantei rápido e segurei o impulso dela com a voz.
 
@@ -118,7 +118,7 @@ O meu corpo recuou antes do meu cérebro.
 
 — Kelly. Você está tentando se livrar dela, não é? Dos sentimentos?
 
-A pergunta não parecia curiosidade. Parecia diagnóstico.
+Pelo jeito como perguntou, tive a impressão de que já sabia a resposta.
 
 — Por que está me perguntando isso? — eu disse, recuando mais alguns passos.
 
@@ -130,15 +130,21 @@ Com a Kelly.
 
 Pensei se a Kelly teria “trazido” a Manu até mim, como se quisesse me puxar para mais um capítulo. A ideia me deu náusea.
 
-Olhei para o mapa, depois para os pés descalços dela, e fiz as contas com raiva. Caminhar quase 80 quilômetros era insano. Eu podia levá-la no carro da minha mãe, algumas horas para ir e voltar. E “voltar” era a palavra que eu ainda conseguia fingir que existia.
+Olhei para o mapa, depois para os pés descalços dela, e fiz as contas com raiva. Caminhar quase 80 quilômetros era insano. Eu podia levá-la no carro da minha mãe, algumas horas para ir e voltar. 
 
 — Eu te dou uma carona. Minha mãe me ensinou a dirigir. Acho que consigo te levar até lá. Além disso…
 
 Passei atrás do sofá e puxei uns chinelos da minha mãe, os que ela usava dentro de casa.
 
-— Calce isso. Não sei como é que você não está com os pés doendo.
+— Calça isso. Não sei como é que você não tá com os pés doendo.
 
-A Manu olhou para os chinelos e sorriu. Um sorriso pequeno, agradecido demais para uma pessoa com amnésia. Odiei o modo como me atingiu, porque eu já tinha perdido uma garota e não queria começar a me importar com outra.
+— São grandes — ela disse, andando dois passos e quase perdendo um chinelo. — Pareço um pato.
+
+— Um pato muito elegante.
+
+Ela riu e tentou andar de novo. Fui buscar um copo de água e um pacote de bolachas antes de sairmos.
+
+Manu olhou para os chinelos e sorriu, agradecida. Aquilo me fez lembrar da Kelly. Eu mal conhecia a Manu e já estava preocupado com ela.
 
 — Qual seu nome? — ela perguntou.
 
@@ -150,7 +156,7 @@ Antes de sair, subi ao quarto e peguei uma mochila pequena. Enfiei nela o diári
 
 Saímos. Parei na porta por um instante, com a chave da minha mãe na mão. Ela chegaria do trabalho, veria o carro desaparecido e encontraria a casa vazia. Ia telefonar para todo mundo. Depois do que acontecera com a Kelly, não suportava nem que eu demorasse a atender quando ligava.
 
-Quase voltei para deixar um bilhete. A Manu já estava descendo os degraus, descalça, e eu me convenci de que estaria de volta antes de anoitecer. Era uma desculpa idiota. Só percebi o tamanho da burrice muito depois. O carro estava ali, silencioso. Destranquei.
+Voltei à cozinha e deixei um bilhete: Mãe, fui ajudar uma menina perdida a voltar pra casa. Peguei o carro. Volto à noite. Desculpa. Te amo. Quando alcancei Manu, ela estava tentando ajeitar os chinelos nos pés. Destranquei o carro.
 
 — Entra.
 
@@ -170,9 +176,9 @@ A Manu assentiu sem olhar para mim. Ela estava olhando para o relógio no braço
 
 Eu inclinei o corpo para ver. Os ponteiros estavam imóveis em 11 horas e 6 minutos.
 
-— Deve ter acabado a bateria — eu disse, mas a frase saiu fraca. “Bateria acabou” era a desculpa que a gente dava para não admitir que o tempo podia parar em algum lugar. — Não tenho reserva, mas não são caras.
+— Deve ter acabado a pilha — falei. — Quando a gente parar em alguma cidade, eu vejo se acho uma.
 
-Liguei o carro e soltei o freio de mão. As aulas com a minha mãe não tinham sido em vão, mas o volante parecia ter vida própria quando eu estava sozinho. Saímos devagar, fomos até a avenida, e eu fiz o que sempre fazia quando tinha medo: falei qualquer coisa para dar forma ao silêncio.
+Liguei o carro e soltei o freio de mão. Sem minha mãe no banco do passageiro, eu tinha medo até de trocar de marcha. Saímos devagar e, na avenida, tentei puxar assunto.
 
 — Gosta de que tipo de música?
 
@@ -192,7 +198,11 @@ Chegamos à estrada sul ao som de “Tempo Perdido”. Aumentei o volume sem per
 
 — Não conheço.
 
-— Não conhece Legião Urbana? O que fizeram com sua memória? — eu ri, mas quando vi o desconforto no rosto dela, parei. Voltei a atenção à estrada e comecei a cantar baixinho.
+— Não conhece Legião Urbana? — perguntei. Ela mexeu a cabeça e acompanhou a música batendo os dedos no joelho.
+
+— Essa parte eu gostei. Aumenta?
+
+Aumentei o volume e comecei a cantar baixinho.
 
 A Manu parecia assustada. Eu também. Nunca tinha dirigido sozinho, e o meu medo era menos de morrer do que de errar. Peguei os óculos escuros numa caixinha ao lado do banco e coloquei. Fiquei me achando um motorista experiente por uns três segundos.
 
@@ -208,7 +218,7 @@ A Manu parecia assustada. Eu também. Nunca tinha dirigido sozinho, e o meu medo
 
 Ela parou. Eu entendi a frase não dita.
 
-— Tem a família dele. Ele vive com o filho e a mulher.
+— Pelo que ele diz, tem a família dele. Uma mulher e um filho.
 
 — E você se dá bem com o seu… meio-irmão?
 
@@ -428,7 +438,7 @@ Eu não respondi. Só a Manu agradeceu. Eu ainda estava processando tudo: o Ref�
 
 — Junior, talvez estejamos no apocalipse — a Manu disse, com uma lógica fria que me irritou pela sensatez. — Acha mesmo válido se preocupar com isso?
 
-E havia uma conta mais fria por baixo, que eu não pedi: se o mundo acabasse, ninguém ia me cobrar a Kelly. Passou tão rápido que eu quase não ouvi.
+Se o mundo acabasse, ninguém mais me cobraria a morte da Kelly.
 
 — Tem razão. Amanhã eu explico tudo para ela. Quer dizer… não sei como vou explicar. Até onde eu sei, só os mais novos conseguem compreender o que envolve demônios…
 
@@ -436,13 +446,13 @@ Quando eu disse isso, a dúvida se abriu como um buraco: como o Pollux sabia? No
 
 A Manu sentou numa cadeira perto da mesa, esfregando a testa.
 
-— Estou tão confusa… é como se minha cabeça tivesse vários buracos. Eu me lembro de rostos, de pedaços, mas nada completo. E aquilo lá fora… foi assustador.
+— Eu tento lembrar, mas não consigo. Lembro de alguns rostos… — Ela esfregou a testa. — Aquilo lá fora me deu muito medo.
 
-— Acredite, Manu. Você não faz ideia do que é assustador — eu disse, e percebi tarde demais que isso não acalmava ninguém.
+— Você não viu nem metade do que essas coisas conseguem fazer. — Assim que falei, me arrependi.
 
 Ela me olhou aflita.
 
-— Você é ótimo para acalmar as pessoas.
+— Então não me conta o resto.
 
 — Desculpe — eu ri, quase sem humor. — Vou me deitar um pouco. Pode dormir na cama. Eu durmo no chão.
 
@@ -468,7 +478,7 @@ Então ouvi estalos perto do meu ouvido. Estalos pequenos, como ossos finos part
 
 Eu virei os olhos para o pequeno espelho na mesa do computador. Eu não conseguia ver muito bem, mas havia algo acima de mim. Algo… pendurado no teto, talvez, ou parado no ar.
 
-Senti um respingar na bochecha. Um. Depois outro. O líquido escorreu pelo rosto e chegou aos lábios. Era viscoso, gelado, como se não tivesse temperatura humana. Tentei mexer. Nada.
+Senti duas gotas caírem na minha bochecha. O líquido escorreu pelo rosto e chegou aos lábios. Era viscoso, gelado, como se não tivesse temperatura humana. Tentei me mexer, mas não consegui.
 
 Então senti mãos no meu rosto, na minha cabeça, apertando. Mãos grandes. Eu quis gritar, mas a boca não abria. O ar não entrava. O corpo não obedecia. E eu tive a certeza desesperadora de que aquele era o tipo de morte que ninguém encontra.
 

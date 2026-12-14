@@ -1,24 +1,24 @@
-Depois do almoço, Velho-Sábio chamou Bruno e Banjo para o fundo do pátio. Voltava da Torre Branca com o chapéu torto, a expressão cansada e mais um requerimento sem autorização. O gabinete de Lucan prometera reavaliar a travessia; a Vigilância de Beker continuava a impedir o acesso aos registros completos. Nem chegara a tirar o casaco, mas já tinha preparado outro exercício. Apoiou o cajado na borda do poço e sentou-se num banquinho de três pernas, esticando a perna que doía.
+Depois do almoço, Velho-Sábio chamou Bruno e Banjo para o fundo do pátio. Voltava da Torre Branca com o chapéu torto, a expressão cansada e mais um requerimento sem autorização. O gabinete de Lucan prometera reavaliar a travessia; o acesso aos registros completos continuava restrito. Nem chegara a tirar o casaco, mas já tinha preparado outro exercício. Apoiou o cajado na borda do poço e sentou-se num banquinho de três pernas, esticando a perna que doía.
 
-— Hoje vocês vão trocar de função. Bruno, faça uma linha de gelo daqui até o poço. Fina, sem engrossar. Banjo, você leva uma pedra por cima dela sem deixar cair. E não adianta correr. — O mago apontou a sombra do poço, ainda longe do sapato. — Até a sombra chegar aqui.
+— Hoje vamos treinar a distância entre vocês. Bruno, faça uma linha de gelo daqui até o poço. Fina, sem engrossar. Banjo, mantenha três pesos suspensos sobre ela, em alturas diferentes, sem que toquem o gelo. Se o Bruno engrossar a linha, você precisa desviar os três sem perder a formação. E não adianta correr. — O mago apontou a sombra do poço, ainda longe do sapato. — Até a sombra chegar aqui.
 
 Bruno examinou a sombra. Ainda faltava um bom pedaço até alcançar o sapato do mago. Olhou para o muro. Do lado de fora, os vigilantes continuavam na rua.
 
-— Só isso? Ficar olhando uma pedra passear?
+— Só isso? Ficar olhando peso passear?
 
 — Pelo menos vinte passos — respondeu Velho-Sábio. — Ontem a Eshley conseguiu amparar o saco quando vocês perderam o controle. Numa passagem estreita, pode não haver ninguém na posição certa para ajudar.
 
-Bruno abriu a boca para aceitar a aposta, mas preferiu estender a mão e fazer o gelo. Ela saiu clara e fina como um fio de pesca, atravessou o pátio sem tocar o chão e foi se firmar na pedra do poço com um estalinho. Banjo apoiou a pedrinha na ponta, mordendo a língua, e a pedrinha começou a andar. Um passo. Dois. Dez. A linha tremia. Bruno tentava mantê-la fina, mas bastava pensar em outra coisa para o gelo engrossar no meio. Pensou em Beatriz reclamando da couve no jantar e precisou corrigir a espessura antes que a pedra caísse.
+Bruno abriu a boca para reclamar, mas preferiu estender a mão e fazer a linha. Ela saiu clara e fina como um fio de pesca, atravessou o pátio sem tocar o chão e foi se firmar na pedra do poço com um estalinho. Banjo suspendeu três pedras, cada uma numa altura, e começou a conduzi-las sobre o gelo. Um passo. Dois. Dez. A linha tremia. Bruno tentava mantê-la fina, mas bastava pensar em outra coisa para o gelo engrossar no meio. Pensou em Beatriz reclamando da couve no jantar e precisou corrigir a espessura antes que o gelo tocasse as pedras.
 
-Quinze passos. Dezessete. A pedra parou. Banjo olhava para o banco onde Beatriz costumava deixar a bola amarela, e perdeu a concentração. A linha de gelo estalou e se partiu antes que Banjo conseguisse segurá-la.
+Quinze passos. Dezessete. As pedras pararam. Banjo olhava para o banco onde Beatriz costumava deixar a bola amarela. A linha de gelo estalou e se partiu; ele recolheu os pesos no ar.
 
 — Desculpa — disse Banjo. — Eu só...
 
 — Dezessete — contou Velho-Sábio. — Faltaram três para o ponto que precisamos. Vamos tentar outra vez.
 
-Banjo deixou a pedra cair na palma e esfregou os dedos, dormentes. Do outro lado do portão, um vigilante mudou de posição. Velho-Sábio esperou que ele se afastasse antes de mandar os irmãos recomeçarem.
+Banjo pousou as pedras junto ao poço e esfregou os dedos, dormentes. Do outro lado do portão, um vigilante mudou de posição. Velho-Sábio esperou que ele se afastasse antes de mandar os irmãos recomeçarem.
 
-— De novo? — Bruno encarou o gelo quebrado. — Pô, seu Velho-Sábio, o Breno e a Bia sumiram! A gente nem sabe onde eles estão, e o senhor quer que eu fique aqui brincando com pedrinha? Não aguento mais isso!
+— De novo? — Bruno encarou o gelo quebrado. — Pô, seu Velho-Sábio, o Breno e a Bia sumiram! A gente nem sabe onde eles estão, e o senhor quer que eu fique aqui brincando com pedra? Não aguento mais isso!
 
 — Bruno — disse Banjo, baixinho.
 

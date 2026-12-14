@@ -8,15 +8,15 @@ A gente também conheceu duas meninas novas que chegaram juntas: uma parecia a l
 
 Coisas ruins começaram a acontecer. Todos nós perdemos algo. Lunaris… teve de voltar ao céu… tudo por culpa do Skyboy.”
 
-Reli o post e fiz uma careta. “Starman”. Pelo amor de Deus. Imagina a professora fazendo a chamada: “Starman Souza, presente?” Eu ia virar piada até me formar. E olha que a concorrência nessa categoria já era forte.
+Reli o post e fiz uma careta. “Starman”. Pelo amor de Deus. Imagina a professora fazendo a chamada: “Starman Souza, presente?” Eu ia virar piada até me formar. Já tiravam sarro de mim sem saber do blog.
 
-Mas no blog ninguém precisava saber que eu era o Pedro, o gordinho que corria cem metros e precisava de férias. Podia ser um herói espacial. Sem uniforme, porque lycra em mim devia ser proibida pelo governo.
+Nos textos do blog eu não precisava ser o Pedro, o gordinho que chegava por último na corrida da Educação Física. Podia ser um herói espacial. Sem uniforme, porque lycra em mim devia ser proibida pelo governo.
 
 O meu último texto tinha recebido um monte de comentários. Tinha gente perguntando se a história era verdadeira, uns mandando eu procurar um padre e um sujeito chamado AnjoSombrio_666 que escreveu “isso é coisa do capeta”. Obrigado, Anjo Sombrio. Sem você eu jamais teria pensado nessa possibilidade.
 
 Escolhi os codinomes porque pareciam nomes de super-heróis e porque não conseguia escrever “Kelly” sem ficar olhando para a palavra durante um tempão. Nem “Junior”. Eu ainda estava bravo com ele. Muito. Às vezes começava a digitar um insulto, apagava e voltava à história. Transformar tudo numa aventura era bem mais fácil do que contar a verdade.
 
-Jaguariúna era uma cidade nova, com uma escola nova e um monte de gente que não sabia nada de Vila Velha. Isso tinha suas vantagens. Ninguém me olhava com pena. Em compensação, eu precisava aprender onde ficava a cantina, que, convenhamos, era uma questão de sobrevivência.
+Jaguariúna era uma cidade nova, com uma escola nova e um monte de gente que não sabia nada de Vila Velha. Só os caras do fórum de videogame sabiam que eu tinha me mudado. Eu usava o mesmo apelido lá e tinha até colocado o endereço do blog na assinatura. Isso tinha suas vantagens. Ninguém me olhava com pena. Em compensação, demorei dois dias pra achar a cantina. Dois dias!
 
 E os comentários faziam bem. Um completo desconhecido escrevia “continua, cara!”, e por alguns minutos eu tinha vontade de continuar mesmo. Não só a história. O resto também.
 
@@ -36,9 +36,7 @@ Minha mãe apareceu com aquela cara de “Pedro, pelo amor de Deus, é cedo”, 
 
 Quando terminei, fui pro quarto, vesti o uniforme do colégio Joana Andrade, enfiei o caderno na mochila e desci.
 
-No caminho, eu passei pela esquina do orelhão e olhei pra ele como se fosse um velho amigo. Eu tinha mania de pensar “se der alguma merda, eu ligo daqui”: orelhão era botão de emergência. E às vezes eu parava e testava a ficha no bolso só pra sentir que eu tinha uma saída.
-
-Ridículo. Eu sei.
+Passei pelo orelhão da esquina e conferi se o cartão telefônico estava no bolso. Fazia isso quase todo dia desde Vila Velha. Se acontecesse alguma coisa, pelo menos eu podia ligar pra casa.
 
 Na escola, tudo parecia normal: o pessoal reclamando das aulas, discutindo Dragon Ball e quase saindo no soco para decidir se GTA Vice City era melhor que o III. Entrei na discussão, claro. Não existe tristeza no mundo que me faça aceitar uma opinião absurda sobre videogame.
 
@@ -94,7 +92,7 @@ Eu engoli seco.
 
 — Bom… Na verdade, se quiser tentar falar com espírito, começa com um copo virado numa mesa — ele soltou, como quem entrega um truque de mágica. — Ou um tabuleiro com letras.
 
-A sala explodiu. Gargalhada alta. Adolescentes rindo porque são idiotas. Eu não ri. E eu odiei não rir, porque quando eu não fazia piada, eu virava o alvo perfeito. Senti o rosto quente, mas fiquei quieto.
+A turma caiu na gargalhada. Normalmente eu faria uma piada pra rirem comigo, não de mim. Dessa vez não consegui pensar em nenhuma. Fiquei quieto, com o rosto quente.
 
 — Eu acho que o Pedro nem tá tão errado, professor.
 
@@ -120,7 +118,7 @@ Mas eu dei dois passos no corredor e ouvi:
 
 Eu parei.
 
-Eu juro que tentei ignorar. Juro. Eu fiz o que eu sempre fazia: sarcasmo mental, cara de “tanto faz”.
+Juro que tentei ignorar. Continuei andando.
 
 — Balofo! — o moleque repetiu, rindo com dois amigos.
 
@@ -140,11 +138,11 @@ Ele veio pra cima. Eu aguentei o primeiro soco meio de lado. O segundo pegou no 
 
 Eu acertei um murro. Depois outro. Eu ouvi a galera gritar “porrada!” como se fosse entretenimento de intervalo. Eu derrubei ele, ele me puxou pela camisa, eu chutei o estômago dele e ele ficou enrolado, tentando respirar.
 
-Foi aí que apareceu o inspetor. Claro. A escola sempre chega quando dá tempo de te ferrar, nunca quando dá tempo de te salvar.
+Só então apareceu o inspetor. Bela hora pra chegar.
 
 A multidão abriu, e eu saí no meio do povo, com o nariz ardendo e uma vontade absurda de desaparecer.
 
-Na aula de Química eu sentei de cabeça baixa, limpando o nariz com a toalhinha de pano que eu carregava na mochila. A minha mão tremia um pouco, e eu odiei isso também.
+Na aula de Química eu sentei de cabeça baixa, limpando o nariz com a toalhinha de pano que eu carregava na mochila. A toalhinha tremia na minha mão. Torci para que ninguém reparasse.
 
 O professor Roberto começou a falar de tabela e período e coluna, e eu só queria que alguém desligasse a minha cabeça por cinco minutos.
 
@@ -154,12 +152,11 @@ Filipo sentou como se fosse a coisa mais normal do mundo.
 
 — E aí — ele disse, sorrindo de leve. — Pedro, né?
 
-— Sou — eu respondi, desconfiado.
+— Sou — eu respondi, guardando a toalhinha.
 
 — Quer fazer dupla?
 
-A minha cabeça respondeu: isso é armadilha.
-O meu corpo respondeu: aceita, pelo amor de Deus, antes que você pareça mais estranho ainda.
+Olhei para a folha de exercícios. Se ele soubesse a diferença entre uma coluna e um período, já era o meu melhor amigo naquela aula.
 
 — Pode ser.
 
@@ -173,13 +170,13 @@ A questão era uma daquelas que parecem escrita por alguém que odeia adolescent
 
 Eu nem tive tempo de reclamar. Filipo já estava escrevendo a resposta com uma facilidade irritante, como se tivesse um mapa dentro da cabeça. Ele não hesitou, não apagou, não pediu. Quando terminou, ele me passou a folha.
 
-— Você tem certeza? — eu perguntei, desconfiado.
+— Você tem certeza? — eu perguntei, conferindo a tabela.
 
 — Tenho — ele respondeu. — Eu gosto de Química.
 
-— “Gosto de Química” é frase de psicopata — eu falei, pra ver se ele ria.
+— Finalmente achei alguém que gosta dessa porcaria. — Apontei pra folha. — Quer fazer a próxima também?
 
-Ele riu, mas foi um riso curto.
+Ele riu.
 
 — Eu sou curioso, só isso.
 
@@ -195,7 +192,7 @@ Eu dei de ombros, fingindo que era normal.
 
 — Aham — ele disse, divertido. — Pacífico.
 
-— Se ele voltar, eu faço ele comer inseto.
+— Mas não espalha. Minha mãe ainda acha que eu sou um anjinho.
 
 Filipo abriu um sorriso.
 
@@ -203,7 +200,9 @@ Filipo abriu um sorriso.
 
 Eu travei. Não por medo de “ser descoberto”. Por vergonha. Porque uma coisa é escrever na internet e fingir que ninguém que te vê na vida real vai ler. Outra coisa é alguém olhar na sua cara e dizer “eu li”.
 
-— Leu? — eu disfarcei.
+— Leu? — eu disfarcei. — Você frequenta o fórum?
+
+— Já passei por lá.
 
 — Li. E eu sei que você colocou codinome pra tudo. Eu também faria isso.
 
@@ -217,7 +216,7 @@ Ele não riu.
 
 — É personagem — eu disse rápido. — Inventei. Baseado em… sei lá, filme.
 
-Filipo inclinou um pouco a cabeça, como quem não cai em mentira.
+Filipo apoiou os braços na carteira.
 
 — Pedro… eu não tô aqui pra te julgar. Nem pra rir de você.
 
@@ -225,7 +224,7 @@ Eu tentei manter a pose.
 
 — Tá. E você tá aqui pra quê?
 
-Ele hesitou, escolhendo o quanto revelar sem se entregar.
+Ele deu de ombros.
 
 — Eu já vi coisa que não devia existir — ele disse. — Coisa que não dá pra explicar. E quando eu li o seu blog… eu pensei: esse cara tá carregando o mesmo tipo de coisa.
 
@@ -235,9 +234,7 @@ Só que eu não podia. E nem queria.
 
 — Você tá exagerando — eu falei, com ironia. — Cê me conhece faz duas horas.
 
-— Eu conheço o seu texto — ele respondeu. — E eu sei que o que posta no blog tem muita inspiração.
-
-Os olhos dele não brilharam. Eles ficaram sérios. E isso me deu mais medo do que se ele tivesse empolgado.
+— Mas já li um monte de coisa que você escreveu — ele respondeu. — Gostei da história. Principalmente daquela casa.
 
 — Eu vou te contar uma história… — Filipo disse. — A história do Cara-de-Larva.
 
@@ -245,9 +242,9 @@ Eu soltei uma risadinha nervosa.
 
 — Ah não. Agora vai vir lenda urbana.
 
-— Vai — ele confirmou, sem humor nenhum. — E você vai fingir que tá rindo, mas vai guardar.
+— Vai. E é uma das boas — ele respondeu, puxando a carteira um pouco mais pra perto.
 
-Eu devia ter mandado ele parar. Devia ter levantado e ido embora. Só que eu fiquei. Porque eu sou assim: eu fico pra ouvir a parte ruim.
+Pronto, encontrei outro maluco que gostava de história de terror. Pelo menos eu não ia passar o resto da aula discutindo tabela periódica.
 
 — Existe uma história — ele começou, olhando pro chão como se estivesse vendo imagens — sobre um homem que era ruim, por prazer, sabe. Diziam que ele era seguidor… dos demônios mais perigosos que existem. Certo dia, pegaram ele. E não mataram rápido.
 
@@ -265,59 +262,53 @@ Eu engoli seco.
 
 — Dizem… que o Cara-de-Larva não morreu. Que seu espírito amaldiçoado continua por aí… e que antes de aparecer… ele deixa um rastro… de larvas.
 
-Na minha cabeça, por alguma razão, apareceu a imagem do lixo e as larvas do lado de fora. Respirei devagar, com a mão em cima do bolso da mochila onde a bombinha ficava. Não precisei dela. E tentei fazer piada, porque piada era o meu extintor.
+Lembrei das larvas que tinha visto no banheiro de manhã. Respirei devagar, com a mão em cima do bolso da mochila onde a bombinha ficava. Não precisei dela.
 
-— Tá, parabéns. Você acabou de me dar vontade de virar vegano.
+— Valeu, cara. Agora vou olhar duas vezes pro arroz do almoço.
 
 Ele não riu.
 
 — O que isso tem a ver com a minha história?
 
-Filipo me olhou por um segundo longo demais.
+— Me lembrou as criaturas do seu blog. Lá em Alvorada o pessoal contava essa história — ele respondeu.
 
-— Nada — ele disse, rápido. — É só… história. Lenda. Coisa que o pessoal conta pra assustar criança. Como a sua história.
+— Belo lugar pra passar férias, hein?
 
-Eu forcei um sorriso.
+Ele riu.
 
-— Fala sério… — falei. — Está zombando comigo?
-
-— Agora estou. Mas como disse que não estava aqui para te zoar, vou ser sincero — ele disse.
-
-— Algumas lendas só são lendas, porque ninguém sobrevive para provar que são reais. Se a sua história for real… você é um sobrevivente.
+— Pois é. Mas, falando sério, tem muita gente que acredita nessas coisas. Se a sua história for real, imagino que não tenha sido fácil passar por tudo aquilo.
 
 Respirei fundo.
 
 — Tá. Digamos que… uma parte seja real. E daí?
 
-— Tem uma personagem do seu blog — ele disse, como se fosse casual — a tal Nebula… ela é baseada em alguém?
+— E a Nebula? Achei muito legal aquela ideia de ver os mortos. Ela é baseada em alguém?
 
 — Bem… tem uma menina — eu admiti, rápido. — Uma amiga. Ela… ela vê espíritos mesmo.
 
-Filipo não pareceu chocado. Parece que ele esperava por isso.
+Ele arregalou os olhos.
 
 — Ela mora aqui?
 
-Eu fiquei defensivo na hora.
+Fazia tempo que eu não falava dela com ninguém.
 
 — Não. Em Vila Velha.
 
-Ele fez um “hm” baixo.
-
-— E ela… consegue ver sempre?
+— Nossa. E ela consegue ver sempre?
 
 — Sempre — eu falei. — Tipo… sempre mesmo.
 
-Filipo encostou na cadeira como se tivesse relaxado, mas os olhos dele ficaram mais atentos.
+— Cara, imagina ir ao cinema e ter que dividir o assento com um fantasma — ele comentou.
 
-— Entendi.
+— Se ele pagar a pipoca, pode sentar no meu colo.
 
 O sinal tocou e cortou a conversa no meio. A sala levantou, barulho, cadeira, caderno.
 
-Filipo pegou a mochila e ainda falou, como se fosse nada:
+Filipo pegou a mochila.
 
 — Depois me diz se você quer conversar sobre o que aconteceu de verdade, sem codinome. Como te disse, também passei por algumas coisas no passado.
 
-Eu assenti, desconfiado e aliviado ao mesmo tempo, o que é uma combinação horrível.
+Eu assenti. Fazia tempo que eu não tinha uma conversa tão boa na escola.
 
 Eu fui pra casa a pé com a cabeça cheia. Passei pelo orelhão de novo e vi que tinham pichado um nome esquisito nele.
 
@@ -335,7 +326,7 @@ Minha mãe virou com a colher na mão.
 
 — PEDRO!
 
-— Quase, mãe. Quase. Ele tá vivo. Infelizmente.
+— Calma, mãe. Ele tá vivo. Infelizmente.
 
 Meu pai levantou a sobrancelha, tentando não rir.
 
@@ -351,7 +342,7 @@ Minha mãe apontou a colher pra mim.
 
 Ela parou. Meu pai também.
 
-Silêncio na cozinha é sempre pior do que bronca, porque silêncio é adulto pensando.
+Eu preferia que minha mãe tivesse continuado brigando comigo.
 
 — Eu sei que isso mexeu com você, filho… — meu pai começou.
 
@@ -363,17 +354,17 @@ Eu fechei a cara na hora.
 
 — Eu falei pra não começar.
 
-Meu pai usou o sarcasmo como escudo.
+Meu pai dobrou o jornal.
 
 — Tá. Então vamos falar de coisas leves — ele disse. — Como foi a merenda? Te deram alimento ou só isopor temperado?
 
-— Hoje a sopa teve personalidade — eu respondi. — Um caldo ora salgado, ora doce, ora azedo.
+— A sopa tava horrível. Tinha um negócio boiando que até agora não sei o que era.
 
-Minha mãe soltou um riso curto, quase involuntário.
+Minha mãe soltou uma risada.
 
-— Tá querendo agradecer a sopa por não te chamar de balofo — ela provocou.
+— E mesmo assim você comeu, né?
 
-— Ainda — eu falei. — Amanhã ela me chama de “bolota” e eu viro vegetariano por vingança.
+— Comi. Tava com fome, ué.
 
 Meu pai apoiou o jornal na mesa e me olhou com aquela cara de “eu te conheço desde que você era um pacote de fraldas, não adianta”.
 
@@ -423,7 +414,7 @@ Eu respondi.
 
 “me chamo Mel Jones. vi seu blog. achei mto foda”
 
-Eu senti um calor estranho na cara, como se eu tivesse levado um elogio e uma bofetada ao mesmo tempo.
+Sorri para o monitor. Fazia tempo que ninguém elogiava alguma coisa que eu tinha feito.
 
 “serio? kkk valeu… sou o pedro”
 
@@ -459,7 +450,7 @@ só troca de lugar
 e tem morte q não acaba
 só aprende a respirar”
 
-Eu li duas vezes. Três. Eu não era bom com poema, mas aquilo não parecia frase de caderno. Parecia… recado.
+Li três vezes. Eu não era bom com poema, mas gostei daquele.
 
 Eu mandei o clássico:
 

@@ -16,7 +16,7 @@ Olhei em volta. Havia lâmpadas no teto, mas ninguém as acendera. Só velas. Al
 
 A mulher que me trouxe, chamada Lídia, virou um pouco o rosto para a voz, mas não respondeu. 
 
-— Ele está vivo — disse Lídia. — Foi trazido para Alvorada para ser salvo. 
+— Ele está vivo — disse Lídia. — Deem um pouco de água a ele, pelo menos. 
 
 Ela me examinou por um instante, ainda sem decidir se fizera bem em me trazer.
 
@@ -34,7 +34,13 @@ Comecei a me aproximar da mulher. Apertei os olhos para ver melhor seu rosto e m
 
 Eu sentei na ponta do banco mais próximo. Por alguma razão, minhas pernas tremiam. 
 
-Lídia sentou um banco atrás do meu, mas não relaxou. Ficou com o tronco ligeiramente inclinado para a frente, como alguém pronto para levantar a qualquer som. 
+Lídia trouxe um copo de água e se sentou um banco atrás do meu. Um menino que estava com a mãe lhe ofereceu metade de um pão.
+
+— Pode comer — disse a mãe. — Ele sempre guarda um pedaço pra quem chega.
+
+O menino ficou esperando que eu aceitasse. Peguei o pão e agradeci.
+
+Lídia não relaxou. Ficou com o tronco ligeiramente inclinado para a frente, como alguém pronto para levantar a qualquer som. 
 
 A mulher cega falou de novo, e agora eu tinha quase certeza de que era ela que comandava. Não pelo volume, mas pelo espaço que se abria quando ela falava.
 
@@ -80,7 +86,7 @@ O jeito como ela colocou “se” no fim fez uma tensão subir pelo meu estômag
 
 Do lado de fora, comecei a ouvir ruídos esquisitos. A igreja inteira sentiu. O som atravessava a madeira e entrava pelo chão, como se algo se arrastasse e tocasse as paredes, rodeando o prédio.
 
-Um estalo seco soou lá fora. Depois outro. E então um ruído úmido, como mastigação. O som não era alto. Era íntimo. Como alguém comendo perto demais do seu ouvido.
+Um estalo seco soou lá fora. Depois outro. E então um ruído úmido, como mastigação. Embora baixo, o som dava a impressão de que alguém mastigava bem junto ao meu ouvido.
 
 Lídia apertou o banco, e eu vi lágrimas nos olhos dela, não de emoção religiosa, mas de pavor contido. 
 
@@ -106,7 +112,7 @@ Ninguém parecia tentar me assustar. Falavam daquilo com a familiaridade de quem
 
 — Fica tranquilo, rapaz — disse um homem mais velho, sentado à esquerda, as mãos entrelaçadas com força demais. — Aqui dentro estamos seguros.
 
-— Seguros? — repeti, e só depois percebi o tom. Não era desafio. Era incredulidade crua. — Seguros de quê?
+— Seguros? Seguros de quê?
 
 A mulher cega passou o polegar lentamente sobre o dorso da própria mão, num gesto pequeno, como quem toca uma cicatriz antiga para organizar o pensamento. A manga do vestido subiu um pouco, revelando parte de uma tatuagem no braço: linhas angulares, uma ponta escura que desaparecia sob o tecido.
 
@@ -160,19 +166,19 @@ Ela virou o rosto na minha direção. Eu tive a impressão estranha de que, se o
 
 — Não profane o nome da Mãe, rapaz. Se está aqui hoje é por vontade dela. 
 
-— Estão sendo enganados — falei, sentindo a urgência subir, mesmo sabendo que palavras ali tinham peso errado. — Esse ser que acreditam ser o salvador, essa tal mãe… é apenas mais um deles. 
+— E vocês já viram essa Mãe? — perguntei. — Ela já falou com vocês? 
 
 — Não profane, rapaz — disse a mulher cega, sem surpresa. — Ou o mal que está lá fora irá te encontrar. E irá levar sua alma. 
 
-— O mal não está lá fora — insisti. — O mal… está aqui dentro. Dentro de cada um de vocês. Ele faz vocês acreditarem que está tudo bem, que é o caminho certo. Mas eles são traiçoeiros. 
+— É que já ouvi uma promessa parecida antes. Não acabou bem. 
 
 Elias soltou um riso curto, sem humor.
 
 — Você ainda é muito novo para confundir sobrevivência com verdade.
 
-— Chega — disse um homem alto, se levantando. — Você está assustado. Isso acontece. Mas não podemos deixar nos assustar. Estamos aqui em busca da paz eterna, não de medos e dúvidas. Se quer continuar duvidando, melhor abrirmos as portas e atirá-lo aos carniceiros. 
+— Chega — disse um homem alto, se levantando. — A gente está vivo por causa da Lucinda. Se não acredita nela, a porta está ali. Vai lá fora conversar com os carniceiros. 
 
-A mulher cega ergueu levemente a mão, e ele parou no mesmo instante. Não foi autoridade gritante. Foi hábito.
+A mulher cega ergueu levemente a mão, e ele parou no mesmo instante. Ninguém mais falou.
 
 — Ele entrou antes do sino terminar — disse ela. — A Mãe permitiu. Além disso… a menina veio com ele. E todos sabemos o que a mãe quer. 
 
@@ -198,7 +204,7 @@ O segundo tinha mais detalhes. Chifres longos. Um crânio no lugar da cabeça. O
 
 Era um homem com cabeça de cabra.
 
-O desenho ocupava quase a página inteira. Ao redor, palavras espalhadas, como lembretes deixados por alguém que tinha medo de esquecer no momento errado:
+O desenho ocupava quase a página inteira. Ao redor, havia nomes riscados e uma data antiga.
 
 Senti o frio subir pelos braços, em ondas, como se o corpo estivesse compreendendo algo antes da mente aceitar.
 
@@ -206,9 +212,13 @@ Senti o frio subir pelos braços, em ondas, como se o corpo estivesse compreende
 
 — Vários de nós — respondeu a mulher cega. — Ela aparece de formas diferentes. Mas o núcleo… — houve uma pausa breve — … nunca muda.
 
-— Vocês também já viram essa cabra? — murmurei, mais para mim do que para eles.
+Lembrei da figura na estrada e do pavor de Pollux.
 
-A mulher cega não me respondeu. Apenas continuou parada.
+— Vocês também já viram essa cabra?
+
+— Os antigos a desenharam de muitas formas — respondeu Lucinda. — Nem todos compreendiam o que viam.
+
+Lídia olhou para a página. Virou-a antes que eu pudesse ler o que estava escrito no verso.
 
 Lídia se mexeu no banco atrás de mim. O som do tecido raspando na madeira soou alto demais naquele instante.
 
@@ -232,7 +242,7 @@ A mulher cega estava sentada nos fundos, no mesmo lugar, reta como uma coluna an
 
 Levantei do chão, devagar, com o cuidado de não fazer barulho desnecessário. Procurei um canto que tivesse ar de banheiro e encontrei uma porta estreita, um corredor curto e um espaço úmido com cheiro de detergente barato e pedra velha.
 
-Quando urinei, as minhas mãos tremiam. Não era medo direto. Era o meu corpo respondendo a um perigo que a minha cabeça já não conseguia nomear.
+Quando urinei, as minhas mãos tremiam. Tentei firmá-las, sem conseguir.
 
 No espelho, por uma fração de segundo, eu achei que vi outra coisa por trás de mim. Não uma pessoa inteira. Um recorte. Um movimento em excesso. Como quando a televisão pega mal e a imagem repete uma sombra.
 
@@ -240,7 +250,7 @@ Me aproximei do vidro e forcei os olhos a focar. O meu rosto estava pálido, sua
 
 E então eu vi — ou achei que vi — que os meus olhos estavam vermelhos.
 
-Não era como “irritação” ou “sono”. Era vermelho por dentro, vivo demais, como se tivesse alguma luz fraca por trás da íris. 
+O vermelho parecia vir de dentro do olho, de uma luz fraca atrás da íris. 
 
 E foi aí que veio o grito.
 
@@ -250,33 +260,33 @@ Aquela roda de pessoas era sempre o mesmo desenho: um círculo para enquadrar o 
 
 Eu empurrei devagar, pedindo passagem sem voz, e vi no centro do círculo uma mulher caída no chão.
 
-O rosto dela estava contorcido de um jeito que não parecia só dor. Parecia punição. A pele tinha marcas irregulares, como se algo tivesse comido por dentro e tentado sair. A boca estava aberta, mas não para gritar; o grito tinha sido arrancado dela.
+O rosto dela estava contorcido de dor. Parecia que estava sendo castigada. A pele tinha marcas irregulares, como se algo tivesse comido por dentro e tentado sair. A boca estava aberta, mas não para gritar; o grito tinha sido arrancado dela.
 
 A mulher cega falou sem se levantar, e a voz dela atravessou o saguão com uma calma que me deu náusea.
 
 — A alma dela foi condenada. Porque tentou nos levar junto.
 
-As palavras não eram uma acusação emocional. Eram um veredito. Um carimbo.
+Pelo modo como falaram, parecia que já tinham decidido o que fazer com ela.
 
 Eu olhei para a mulher no chão e vi algo no bolso do casaco dela: pequenas larvas brancas, grossas, se contorcendo como se estivessem morrendo. Algumas caíam para fora e se retorciam no piso frio até pararem, uma a uma.
 
 — Lá fora — disse a cega, sem aumentar o tom. — Agora.
 
-Duas pessoas agarraram o corpo com a mesma naturalidade com que se pega um móvel velho para tirar da sala. Não foi crueldade explícita. Foi pior: foi hábito. Arrastaram a mulher até a porta. Eu segui, sem saber o porquê. Talvez porque eu ainda carregasse a ideia infantil de que “assistir” é uma forma de controlar.
+Duas pessoas agarraram o corpo com a mesma naturalidade com que se pega um móvel velho para tirar da sala. Nenhum dos dois pareceu incomodado. Arrastaram a mulher até a porta. Eu segui, sem saber o porquê. Talvez porque eu ainda carregasse a ideia infantil de que “assistir” é uma forma de controlar.
 
 Na entrada, vi Lídia. O rosto dela estava tenso, mas não surpreso. Ela parecia alguém que já tinha visto aquilo acontecer vezes demais.
 
 — O que aconteceu? — eu perguntei, e a minha voz saiu rouca, como se eu estivesse falando debaixo d’água.
 
-Lídia olhou para o corpo sendo levado e depois para mim, como se estivesse escolhendo a versão da verdade que eu aguentaria.
+Lídia esperou os dois passarem antes de me responder. Vi que era o mesmo menino do pão que se escondia atrás da saia da mãe.
 
-— Ela carregava más intenções. Isso… isso apodrece por dentro. — Lídia engoliu seco. — A Lucinda sabe quando alguém chega assim. Ela sente. Ela julga. 
+— É o que a Lucinda diz. Que ela carregava más intenções. — Lídia engoliu seco. — Era a dona da mercearia. Conheço aquela mulher há anos. 
 
 — O que “más intenções” significa? — perguntei. 
 
 — Significa que ela tentou quebrar nossa proteção e nos expor — explicou Lídia. — O estranho é que isso nunca aconteceu antes dentro da igreja. Qualquer um que tentasse romper nossa proteção, pereceria à entrada. Nunca conseguiria entrar. 
 
-Eu quase disse “como?”. Quase disse “porquê?”. Mas as perguntas morriam antes de virar som, porque Lucinda chamou o meu nome. 
+Quis perguntar como e por quê, mas Lucinda chamou o meu nome antes que eu conseguisse. 
 
 Eu congelei por um segundo, porque ouvir o meu nome ali dava a sensação de que eu tinha sido escolhido por um roteiro que eu não escrevi. Caminhei até o fundo, onde ela estava sentada. Havia pequenas marcas no chão em volta dela, como se alguém tivesse desenhado linhas com cinza ou pó. Um círculo discreto, quase apagado, mas feito de propósito.
 
@@ -320,17 +330,27 @@ Eu reconheci a ideia, mesmo sem saber o versículo exato. Fim dos tempos.
 
 Lucinda fechou o livro com cuidado, como se fosse um objeto vivo.
 
-— A Mãe me mostrou a localização da garota que procura — disse ela. — Ela está na escola. Sala sessenta e seis. Sexto andar. Está a sua espera.
+— A Mãe me mostrou a localização da garota que procura — disse ela. — Ela está na escola. Sala sessenta e seis. Sexto andar. Está à sua espera.
+
+— Na escola? — perguntei.
+
+Lídia assentiu.
+
+— Quando aconteceu a tragédia, muita gente foi pra lá. A prefeitura usava o prédio como abrigo. Depois trouxemos o que restou do pessoal pra cá.
+
+— Por que saíram de lá?
+
+— Aquela criatura apareceu — respondeu Elias.
 
 O meu corpo reagiu antes do meu pensamento. Um frio atravessou a coluna. Manu. Ela estava viva. 
 
 — O que é que você quer comigo? — eu perguntei, e o meu tom saiu mais firme do que eu me sentia por dentro.
 
-— Quero que a encontre — disse Lucinda. — Foi você quem chegou com ela. Só você consegue achá-la.
+— Quero que a encontre — disse Lucinda. — Foi você quem chegou com ela. Talvez seja por isso que a Mãe tenha mostrado a menina a mim.
 
 Aquilo não fazia o menor sentido. Eu queria discutir, exigir explicações, perguntar quem tinha inventado aquelas regras. Mas, se o pessoal acreditava nelas para sobreviver, talvez não fosse uma boa hora para brigar.
 
-— As forças lá fora estão mais fortes — ela continuou. — Não há tempo. A garota é a chave. Ela é nossa única chance.
+— Há muito tempo não recebemos ninguém de fora, rapaz. Talvez você possa nos ajudar. A menina saberá lhe dizer o que precisamos.
 
 Eu estava confuso. Pensei em minha mãe. Pensei no lago. Pensei no momento em que eu apontei a arma para Kelly e o mundo se dividiu para sempre. Pensei que, desde então, qualquer promessa de “salvação” vinha sempre com um preço escondido no rodapé.
 
@@ -338,15 +358,15 @@ Eu estava confuso. Pensei em minha mãe. Pensei no lago. Pensei no momento em qu
 
 Lucinda inclinou a cabeça ouvindo algo ao longe.
 
-— O mal mente. Mas a fome não. E a Mãe tem fome de ordem. 
+— Se não acredita em mim, rapaz, procure a menina e pergunte a ela. 
 
-A frase me deu vontade de recuar. Tudo ali dentro era uma máquina: pessoas como engrenagens, fé como lubrificante, medo como motor. E eu tinha acabado de entrar no mecanismo.
+Olhei para Lídia. Ela parecia querer me dizer alguma coisa, mas baixou a cabeça quando Elias se aproximou.
 
 — Vai antes do sino — disse Lucinda, como se já tivesse decidido. — Encontre a garota. E traga a chave de volta.
 
 Eu olhei para as portas abertas, para a luz falsa que a cidade fingia durante o dia, e tive a impressão de que Alvorada Alegre estava apenas pausando o próprio apodrecimento, esperando eu aceitar o papel que tinham escrito para mim.
 
-E, no fundo, eu já sabia: se eu ficasse ali, eu ia enlouquecer. Se eu saísse, eu podia morrer. Em Alvorada Alegre, essas duas opções não eram opostas. Eram só duas maneiras de a mesma história terminar.
+E, no fundo, eu já sabia: se eu ficasse ali, eu ia enlouquecer. Se eu saísse, eu podia morrer. Nenhuma das duas opções parecia muito melhor que a outra.
 
 A escola. Sexto andar. Sala 66.
 

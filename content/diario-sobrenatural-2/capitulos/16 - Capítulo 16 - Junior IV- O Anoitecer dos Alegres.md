@@ -58,13 +58,13 @@ As ruas estavam desertas. O céu, fechado, de nuvens pesadas. O silêncio da cid
 
 A estrada se estendia como um corredor sem portas. Tentei lembrar o caminho do dia, mas a noite alterava tudo. A mente reconhece lugares por referência, e ali só havia escuro, árvore e a sensação de que a estrada não queria ser percorrida.
 
-O carro fez um barulho estranho. Um som pequeno, mas naquelas circunstâncias insignificâncias eram alarmes. Antes que pudéssemos reagir, o veículo perdeu força e parou bruscamente. As luzes se apagaram. A noite tomou conta de um jeito mais absoluto, como se a única coisa que sustentava a realidade fosse eletricidade.
+O carro fez um barulho estranho. Olhei para Pollux. Antes que pudéssemos reagir, o veículo perdeu força e parou bruscamente. As luzes se apagaram. A noite tomou conta de um jeito mais absoluto, como se a única coisa que sustentava a realidade fosse eletricidade.
 
 Eu olhei para Pollux.
 
 — O que está acontecendo?
 
-Ele girou a chave. Nada. Girou de novo. Nada. O silêncio parecia um aviso. O vento lá fora passou a soar como sussurro, e eu odeio quando começo a descrever coisas como sussurro, porque é o meu cérebro dando sentido a ruídos naturais enquanto o medo procura padrões.
+Ele girou a chave duas vezes, mas o motor não pegou. O vento lá fora parecia trazer vozes. Tentei me convencer de que era só o vento.
 
 O vidro embaçou de repente. Comecei a tremer de frio, apesar de todas as janelas estarem fechadas. Passei a manga no vidro para conseguir enxergar.
 
@@ -96,7 +96,7 @@ E as criaturas reagiram. Eles se moveram como uma maré atraída por magnetismo,
 
 — Vamos ter que fugir daqui — Pollux sussurrou. — Enquanto eles estão distraídos.
 
-Pollux era velho e mancava. Se alguém tivesse de ficar para trás, a conta era óbvia. Eu a vi inteira, limpa, sem remorso.
+Pollux era velho e mancava. Se alguém tivesse de ficar para trás, a conta era óbvia.
 
 Ele destrancou a porta e abriu devagar. Desligou a lanterna no mesmo momento, e o mundo ficou escuro de novo, mas as criaturas perderam o foco por um segundo. Foi esse segundo que ele usou. Saímos.
 
@@ -130,7 +130,7 @@ Ela se ergueu com dificuldade, como alguém que acabou de acordar de um sono pes
 
 Ela levou a mão à testa, apertando os olhos de dor.
 
-Pollux se agachou, mas não para ajudar. Ele olhava para o horizonte, varrendo a estrada com uma expressão de compreensão amarga. Como quem enxerga o desenho completo.
+Pollux se agachou e olhou para o horizonte. Não tirava os olhos da estrada.
 
 — Merda — ele murmurou.
 
@@ -158,7 +158,7 @@ Antes que eu pudesse processar, uma mão agarrou meu tornozelo. Eu gritei e olhe
 
 E então eles vieram.
 
-Não eram dois ou três. Eram dezenas, centenas, surgindo do escuro, correndo de um jeito errado, como se o corpo estivesse sempre um segundo atrás da intenção. A estrada virou um corredor de carne e sombra. O som era um amontoado de pés, ossos, ruídos molhados.
+Dezenas, talvez centenas deles surgiam do escuro, correndo de um jeito errado, como se o corpo estivesse sempre um segundo atrás da intenção. A estrada virou um corredor de carne e sombra. O som era um amontoado de pés, ossos, ruídos molhados.
 
 Nós três corremos. Ouvi Pollux atrás de nós, a respiração pesada, a arma na mão, e tentei não olhar para trás, porque olhar para trás sempre foi o início do fim nas histórias que eu escrevia. Só que aquilo não era história.
 
@@ -174,7 +174,11 @@ A lanterna rolou pelo chão. Eu a peguei e vi Pollux no chão, lutando com a cri
 
 Outras criaturas surgiam ao redor. O grito foi uma ordem.
 
-Hesitei. Ver Pollux no chão, lutando pela vida, me fez querer virar e ajudar, mas eu já sabia como esse tipo de escolha terminava. Eu já tinha pago o preço de tentar salvar alguém sem ter poder suficiente.
+Dei um passo na direção dele.
+
+— POLLUX!
+
+Ele tornou a gritar para fugirmos. Manu estava atrás de mim, chorando. Olhei para ela e para o velho. Não conseguia chegar até ele.
 
 Segurei o braço de Manu e a puxei pela estrada, o asfalto prestes a virar parede. Criaturas apareciam dos lados, quase nos acertando, e meu corpo reagia com atraso, como se a mente não acompanhasse a velocidade da ameaça.
 
@@ -194,7 +198,7 @@ Ela ficou olhando para dentro como se o próprio corpo dela reconhecesse aquele 
 
 — Eu não sei se eu quero entrar aí.
 
-— A gente não tem escolha — eu disse, e a palavra “escolha” soou falsa até para mim. — Eles estão nos seguindo.
+— Eles estão vindo atrás da gente. Temos que sair daqui.
 
 — Junior… este lugar é mal.
 
@@ -226,7 +230,7 @@ De repente estava na mão da Manu. Não vi de onde tinha saído. Não houve gest
 
 Manu ergueu os olhos para mim e gritou.
 
-Não foi um grito de dor nem de aviso. Foi um som bruto, desorganizado, e antes que eu pudesse reagir, ela correu na minha direção. Senti a lâmina perfurar minha barriga como uma pressão quente e súbita, e o mundo perdeu eixo.
+Ela soltou um grito estranho e correu na minha direção antes que eu pudesse reagir. Senti a lâmina perfurar minha barriga como uma pressão quente e súbita, e o mundo perdeu eixo.
 
 Caí de costas, o ar escapando dos pulmões num som que não reconheci como meu. O choque veio atrasado, como se o corpo pedisse confirmação ao cérebro para doer. Vi o rosto da Manu acima de mim por um instante, contorcido em algo que não parecia dela, e então ela parou.
 
@@ -274,7 +278,7 @@ Ela demorou meio segundo a mais do que o normal para responder.
 
 A voz saiu baixa, educada, sem curiosidade. Olhei o lugar: prateleiras organizadas demais, embalagens alinhadas como se alguém tivesse passado a madrugada arrumando tudo para uma visita. Sobre o balcão, perto de uma caixa registradora velha, um prato com fatias de bolo e uma lata de biscoitos fechada. Tudo quase impecável, se não fossem as pequenas larvas se movendo perto da base da lata, escondidas pela sombra.
 
-— Eu… estou procurando uma amiga — falei. — Mais ou menos da minha idade. Cabelo escuro. Ela se chama Manu.
+— Eu… estou procurando uma menina — falei. — Uns doze anos. Cabelo escuro. Ela se chama Manu.
 
 A atendente ficou imóvel. Por um instante, eu pensei que ela não tinha ouvido. Mas ela respirou, e a respiração dela foi um gesto de decisão.
 
@@ -299,6 +303,8 @@ Eu parei. Não olhei para trás. Apenas senti o arrepio subir pela nuca.
 Do lado de fora, o sol estava alto, encoberto pelas nuvens e pela névoa fina, como um hálito que o lugar não conseguia prender. A névoa não vinha do chão nem do céu, existia entre as coisas, preenchendo os intervalos, e em certos ângulos fazia as casas parecerem deslocadas, como cenários montados um palmo para o lado.
 
 Caminhei por ruas que pareciam desenhadas para me perder. As larvas continuavam aparecendo num canto ou outro. O que aquilo significava? Por que eu estava ali? Que cheiro era aquele? Algo como carne começando a estragar sob açúcar. Entre um quarteirão e outro, eu ouvia sussurros, não como vozes em coro, mas como vários rádios mal sintonizados.
+
+Na esquina vi uma mulher recolher uma lata que caíra das mãos de um menino. Ele seguiu sem agradecer. Ela me viu, guardou a lata e entrou numa casa antes que eu pudesse falar. Foi a primeira pessoa que pareceu ter me notado desde que eu chegara ali.
 
 Andei pela cidade atrás do que eu procurava. Olhei nas praças, pontos de ônibus, do lado de fora de uma escola que parecia fechada havia anos, embora tivesse uma amarelinha marcada no chão, como se crianças tivessem acabado de brincar ali. As pessoas pareciam sempre focadas em seu mundo único, lentas e dispersas. E minha mente estava mais confusa que nunca.
 
@@ -332,9 +338,9 @@ Eu tentei parar alguém. Um homem com camisa social amassada passava por mim com
 
 O que eu estava procurando mesmo? Mas o homem não parou. Não respondeu. Apenas apertou o passo.
 
-O sino tocou de novo, mais insistente, e eu senti o ar esfriar num intervalo curto demais para ser natural. Um cheiro entrou na rua, no começo discreto, depois impossível de ignorar. Não era só lixo. Era carne. Carne velha. Um azedo que se agarrava à garganta e fazia a saliva ficar amarga.
+O sino tocou de novo, mais insistente, e eu senti o ar esfriar num intervalo curto demais para ser natural. Um cheiro entrou na rua, no começo discreto, depois impossível de ignorar. Além do cheiro de lixo, havia um fedor azedo de carne estragada que me deixou a boca amarga.
 
-Uma mulher atravessou a rua na minha frente, rápida, mas não apressada como os outros. A postura dela era diferente. Não tinha aquele transe obediente. Ela olhava ao redor, desconfiada. E, no instante em que os olhos dela passaram por mim, reconheci que ela era diferente dos demais, então fui atrás.
+Reconheci a mulher da lata atravessando a rua na minha frente, rápida, mas não apressada como os outros. A postura dela era diferente. Não tinha aquele transe obediente. Ela olhava ao redor, desconfiada. E, no instante em que os olhos dela passaram por mim, reconheci que ela era diferente dos demais, então fui atrás.
 
 — Ei! — chamei, e ela acelerou.
 
@@ -414,7 +420,7 @@ Quando chegamos à porta da igreja, a mulher passou na frente e abriu espaço co
 
 E quando os meus pés cruzaram a soleira, o som do lado de fora mudou.
 
-Não foi um grito. Não foi um rugido. Foi um conjunto de ruídos molhados, passos pesados misturados com algo se arrastando pelo chão, e um som baixo, satisfeito, como respiração depois de uma refeição.
+Ouvi passos pesados, algo se arrastando pelo chão e um ruído baixo que lembrava uma respiração satisfeita depois de uma refeição.
 
 A porta começou a fechar.
 

@@ -44,7 +44,7 @@ Bruno ergueu a cabeça ao ouvir *a sua*.
 
 — Por quê?
 
-— O sobrenome Vanterre ainda abre porta no Largo dos Ponteiros e fecha a boca de muita gente. Ele quer o garoto terminando o ciclo sem ninguém olhando de lado.
+— Ele não quer que o filho seja julgado pelo que aconteceu com ele. Quer que o Dário termine o ciclo sem ninguém olhando de lado.
 
 — Mano — disse Bruno, baixo. — Nem a Brenda sabia?
 
@@ -56,7 +56,7 @@ Bruno olhou para as lajes de pedra. Lembrou-se de Dário junto ao pilar do Arcan
 
 — Eu posso pedir desculpa?
 
-— Pode pedir. Mas ele não é obrigado a aceitar. E não repita o que eu disse aqui. — Tango guardou a maçã, levantou-se e ajeitou o cachecol. — Agora tenho aula.
+— Pode pedir. Mas ele não é obrigado a aceitar. E não repita o que eu disse aqui. — Tango guardou a maçã, levantou-se e ajeitou o cachecol. — Agora tenho um treino para orientar.
 
 Foi embora sem se despedir. Bruno ficou no banco até as pernas pararem de tremer. Quando se levantou, viu Dário no fim do corredor, saindo de uma sala lateral com um caderno debaixo do braço, de jaqueta azul e passo reto, os olhos no chão. Bruno foi atrás dele.
 

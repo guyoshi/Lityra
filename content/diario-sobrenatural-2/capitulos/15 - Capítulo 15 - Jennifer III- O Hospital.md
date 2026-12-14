@@ -14,17 +14,17 @@ Ele engoliu em seco.
 
 O corpo de Mike tinha ficado no chão da minha sala. Meu pai ainda não sabia de nada, mas acabaria voltando para casa e encontrando aquilo.
 
-Fiquei furiosa. Não porque eu não compreendesse a dor dele, mas porque havia um tipo de dor que não dá direito a ninguém de arrastar os outros para o abismo. Ainda assim, o meu impulso foi respirar. Com raiva, a gente abre portas que não consegue fechar.
+Eu sabia o que era perder um dos pais. Mas o Pedro estava ali, ferido por causa dele. Respirei antes de responder.
 
 — Aquilo não é um demônio, Filipo — eu disse, devagar, com o cuidado de quem tenta não despertar algo só por nomear. — Eu vi… nos olhos dele… dentro… havia…
 
 — Almas — ele completou.
 
-A palavra caiu na sala. Eu sabia o cheiro daquilo. Não era enxofre, nem fogo, nem “inferno” como as pessoas imaginam. Era ausência. Era roubo.
+A palavra caiu na sala. Eu sabia o cheiro daquilo. Eu associava aquilo à ausência de tudo que havia sido roubado daquela pessoa, não ao fogo ou ao enxofre das histórias sobre o inferno.
 
 — Você tem noção de que a notícia vai espalhar, não tem? A polícia vai querer saber o que aconteceu. E quando perguntarem, ninguém vai acreditar que um monstro apareceu, matou o seu pai e levou a alma dele. Eles vão concluir que você foi até a minha casa com o carro do seu pai e tentou me matar. E eu não vou negar.
 
-Eu tentei manter a minha mente no que era imediato: Pedro. Estável, disseram? Estável é uma palavra que os médicos usam quando querem que você aceite “quase”. E eu não queria “quase”. A ansiedade fez o que sempre faz comigo quando a realidade começa a escorregar: os meus dedos bateram um no outro, um hábito que eu odiava por me denunciar.
+Eu tentei manter a minha mente no que era imediato: Pedro. Tinham dito que ele estava estável, mas eu precisava saber se ficaria bem. A ansiedade fez o que sempre faz comigo quando a realidade começa a escorregar: os meus dedos bateram um no outro, um hábito que eu odiava por me denunciar.
 
 Olhei para Filipo outra vez. Ele estava com os cotovelos nos joelhos, o rosto vermelho, os olhos inchados.
 
@@ -70,11 +70,11 @@ A porta se abriu naquele instante e um médico entrou, interrompendo a discussã
 
 — Já providenciamos uma. Fique tranquila. A polícia está a caminho para saber o que aconteceu. Antes, respondam: vocês estão em perigo?
 
-Olhei para Filipo e pensei em dizer a verdade. O problema é que a verdade, às vezes, não salva. Só condena.
+Olhei para Filipo. Se eu contasse o que acontecera na minha casa, o médico chamaria a polícia antes de nos deixar ver Pedro.
 
 — O amigo de vocês levou um tiro. Tem alguém atrás de vocês?
 
-O meu instinto foi mentir com a segurança de quem sabe que, naquele momento, era a mentira que mantinha o mundo de pé.
+Olhei para o médico.
 
 — Foi bala perdida, doutor. Estávamos os três na cozinha, conversando sobre a escola. Quando ouvimos o disparo, o Pedro caiu no chão. Chamamos um táxi e viemos imediatamente.
 
@@ -86,7 +86,7 @@ O médico segurou o meu olhar por um segundo a mais do que precisava. Depois olh
 
 — Calma. A polícia já está chegando. Vocês têm algum telefone para eu ligar para os pais de vocês?
 
-— Não — Filipo respondeu antes de mim, sem levantar o rosto. — Eu… não sei o número do meu pai.
+— Não — Filipo respondeu antes de mim. Levantou a cabeça, como se fosse dizer mais alguma coisa, e voltou a olhar para o chão. — Não tenho ninguém para ligar.
 
 — Quando os policiais chegarem, vocês explicam. Eles vão poder ajudar.
 
@@ -104,7 +104,7 @@ Eu senti vontade de dizer coisas cruéis. Mas o meu cansaço era antigo, e a cru
 
 Filipo baixou a cabeça. Tinha perdido o direito de discutir.
 
-— Desculpa… nós não tínhamos escolha. O meu pai procura por selifas há semanas. Eu tenho entrado numa escola diferente toda semana, à procura de alguém que pudesse ajudar. Quando eu vi a história que o Pedro postou no blog… médiuns não veem espíritos em todo lado. Eles costumam aparecer, mas em momentos específicos. Você era a nossa única opção.
+— Desculpa. Meu pai e eu procurávamos uma selifa desde que saímos de Alvorada. Fomos atrás de médiuns, igrejas, qualquer notícia estranha. Quando li o blog do Pedro, achei que você podia ser uma. Nunca tínhamos encontrado alguém que visse os mortos em qualquer lugar.
 
 — Eu não sei nada sobre ser uma selifa — eu disse, e a frase saiu mais vazia do que eu queria. — Eu só vejo espíritos.
 
@@ -118,13 +118,13 @@ Filipo baixou a cabeça. Tinha perdido o direito de discutir.
 
 — Eu já te disse… que não dá. Da última vez que eu pus os pés do outro lado… eu vi uma coisa que não devia ter visto. Algo que até hoje eu não consigo esquecer.
 
-— Você tem noção de quantos ainda vão morrer por esse monstro? — Filipo perguntou, e não era acusação. Era desespero lúcido. — Se ele é um devorador de almas, ele tem fome. E a minha irmã precisa de mim. Eu sou tudo o que resta para ela agora.
+— Quantas pessoas ele ainda vai matar? — Filipo baixou a cabeça. — Eu preciso tirar a minha irmã de lá. Agora ela só tem a mim.
 
-Eu precisava ver Pedro. Precisava ver com os meus olhos que ele estava ali, inteiro o suficiente para continuar existindo.
+Queria ver o Pedro. Ainda não sabia quanto sangue ele tinha perdido.
 
 Saí do quarto e deixei Filipo sozinho. Caminhei pelos corredores, abrindo portas com o cuidado de quem teme encontrar mais do que procura, até finalmente o encontrar deitado numa cama. Conferi que ninguém me via, e entrei.
 
-O som do monitor cardíaco era a única coisa verdadeiramente viva naquele quarto.
+Ouvi o monitor cardíaco assim que entrei.
 
 Assim que entrei, Pedro se virou para mim. Os meus olhos marejaram antes de eu ter tempo de impedir. Eu sorri, porque havia uma gratidão que não cabia em palavras: ele estava ali.
 
@@ -158,7 +158,7 @@ Me aproximei e parei ao lado dele.
 
 Pedro sorriu.
 
-— Nunca imaginei ouvir uma garota dizer isso de mim — ele disse. — Eu também nunca tive muitos amigos, Jennifer. As pessoas não gostam de gordinhos, sabe. Assim como não gostam de pessoas que veem espíritos. Eles preferem os que consideram normais e rejeitam os diferentes.
+— Nunca imaginei ouvir uma garota dizer isso de mim. — Ele sorriu sem jeito. — Na escola nova o pessoal mal sabe meu nome e já me chama de gordo.
 
 — Que bom que você não é como os outros — eu disse.
 
@@ -170,7 +170,7 @@ Pedro soltou um suspiro meio riso, meio vergonha.
 
 — Não é que me incomode. É que… eu queria saber como é gostar de alguém e essa pessoa gostar de volta, sabe? Aquilo que a gente vê em filmes, tipo 10 Coisas que Eu Odeio em Você. O idiota encontra uma garota idiota que o completa e que o ama mesmo ele sendo idiota. Eu queria sentir isso com alguém.
 
-Eu não entendo muito de amor. Eu entendo de permanência. De gente que fica por culpa, por promessa, por medo. Mas o jeito que Pedro falava era simples, quase limpo.
+Nunca tinha pensado muito em namorar. Gostava de ter Pedro por perto, mesmo quando ele me irritava.
 
 — Eu não entendo muito de amor, Pedro — eu disse. — Mas enquanto você não encontra o seu amor… eu posso ser a sua idiota. Só não vou te beijar.
 
@@ -178,27 +178,27 @@ Pedro gargalhou, e eu ri junto. Por alguns segundos, o hospital pareceu só um h
 
 — Obrigado por salvar a minha vida, Jenni — ele disse.
 
-Eu sorri, mas o sorriso não durou. O meu cérebro, como sempre, puxou o fio errado.
+Sorri. Havia uma coisa que eu ainda não tinha conseguido contar a ele.
 
 — Eu vi o Junior esses dias.
 
-Pedro olhou para mim e não respondeu. O silêncio dele tinha raízes.
+Pedro olhou para mim e não respondeu.
 
-— Eu entendo o que você sente por ele, mas você precisa entender que ele também está passando por algo muito difícil.
+— Eu também tô com raiva dele. Mas o pai dele acabou de morrer.
 
 — Estava tudo bem até começarmos a falar dele.
 
-— Você disse que quer alguém que te ame em reciprocidade…
+— Eu sei. Mas você ainda gosta dele, não gosta?
 
 — O Junior não ama ninguém. Ele só pensa nele. Ele não pensou em mim quando beijou a Kelly, nem pensou nela quando puxou o gatilho…
 
-— Ele tentou se matar, Pedro. E eu sei que, pra alguém chegar nesse ponto, ele já deixou de se importar com tudo. Ele era seu amigo. Você era tudo o que ele tinha. A força que ele podia ter depois de tudo o que houve.
+— Ele tentou se matar, Pedro. Eu encontrei ele no lago. — Esperei que Pedro olhasse pra mim. — Ele tá muito mal. Eu não tô pedindo pra você esquecer o que aconteceu, mas achei que precisava saber.
 
-Pedro não respondeu, mas eu vi a frase atravessar algo nele. Não como perdão, ainda não, mas como dúvida.
+Pedro não respondeu. Pelo menos voltou a olhar para mim.
 
-— Você sabe que ele não fez aquilo por mal. Nós fomos enganados. E todos perdemos algo no final. Não é hora de guardar mágoas. Nós precisamos uns dos outros.
+— O Agouro enganou a gente. Enganou o Junior também. Eu queria que vocês pudessem conversar quando voltarmos.
 
-Pedro ficou em silêncio. Depois se virou de lado e ficou de costas para mim. Eu sabia o que aquilo significava: ele ouviu. Só não estava pronto para concordar.
+Pedro se virou de lado e ficou de costas para mim. Não insisti.
 
 O que eu tinha para dizer, eu disse. Esperei alguns minutos, puxei uma cadeira para perto da cama e apoiei a cabeça no braço dele, fechando os olhos. Eu estava exausta.
 
@@ -314,7 +314,7 @@ Pedro não respondeu. Virou o rosto para a janela.
 
 Peguei a mochila que estava ao lado da cadeira. A filmadora continuava lá no fundo, embrulhada no casaco. Eu e Pedro corremos até Filipo e saímos pela porta. O corredor estava escuro e silencioso, e havia pessoas paralisadas por toda a extensão, como num museu de corpos vivos.
 
-— Eu ainda acho isso assustadoramente sinistro — Pedro murmurou. — O que será que essas pessoas sentem quando ficam assim?
+— Que negócio sinistro — Pedro murmurou. — Será que eles conseguem ouvir a gente?
 
 Ele cutucou um dos médicos. A pele dele era gelada e dura como pedra.
 
@@ -326,13 +326,13 @@ Ele cutucou um dos médicos. A pele dele era gelada e dura como pedra.
 
 Ele abriu a carteira. Havia um molho de notas, e ele guardou sem hesitar.
 
-— Eu não queria concordar, mas ele tem razão — Pedro disse. — Se tiver um celular ajuda ainda mais. Podemos precisar.
+— A gente ainda tem seu celular, Jen? — Pedro perguntou.
 
-Filipo vasculhou os bolsos e retirou um celular cinza e pesado, de antena curta, com o carregador enrolado no fio.
+Conferi o bolso da mochila. Estava ali.
 
-— Isso não é certo — eu disse, mas a minha voz saiu mais fraca do que deveria.
+— Tenho. Mas não acho certo roubar o dinheiro desse homem — eu disse, e a minha voz saiu mais fraca do que deveria.
 
-Então ouvimos um ruído à frente. Não era um som qualquer. Eu reconheci aquilo como se reconhece uma cicatriz ao tocar sem querer: duas batidas consecutivas. O mesmo som que eu ouvira na minha casa.
+Então ouvimos um ruído à frente. Reconheci as duas batidas consecutivas. Era o mesmo som que eu ouvira na minha casa.
 
 Ele estava perto.
 

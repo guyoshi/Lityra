@@ -398,8 +398,8 @@ Olhei nos olhos vermelhos do demônio e senti algo invadindo a minha mente. Eu t
 
 — Não… faz… isso… Cacatua… — ouvi Kelly sussurrar, quase sem forças.
 
-Abri os olhos e os meus se encontraram com os dela pela última vez. Coloquei o dedo no gatilho. As lágrimas escorriam sem controle. Não era justo todos ali serem condenados por causa de uma única pessoa. E, na lógica cruel daquela cena, eu sabia exatamente quem tinha de ser.
+Abri os olhos e passei o olhar por cada um deles, pela última vez. Coloquei o dedo no gatilho. As lágrimas escorriam sem controle. Não era justo todos ali serem condenados por causa de uma única pessoa. E, na lógica cruel daquela cena, eu sabia exatamente quem tinha de ser.
 
-Sem dar tempo para mim mesmo de pensar de novo, tirei a arma da minha própria cabeça, virei o braço e mirei no peito de Kelly.
+Sem dar tempo para mim mesmo de pensar de novo, tirei a arma da minha própria cabeça, virei o braço e mirei na Kelly.
 
 E atirei.

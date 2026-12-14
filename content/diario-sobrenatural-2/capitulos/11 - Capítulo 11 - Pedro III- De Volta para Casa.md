@@ -8,53 +8,93 @@ Fui conferir a pia. Não havia larvas, mas uma mancha amarelada continuava no az
 
 Na rua, a padaria estava aberta e o pessoal seguia para o trabalho. Uma senhora varria a calçada. Tudo parecia absolutamente normal, o que depois do ano anterior deixara de ser uma boa notícia. Eu só queria encontrar o Junior na esquina e ouvir alguma teoria maluca dele. Em vez disso, estava em outra cidade, indo para outra escola, com a sensação de que havia alguma coisa me seguindo.
 
-Filipo apareceu perto do portão com o jeito de quem tenta ser simpático sem parecer carente. Tinha um sorriso fácil, mas os olhos nunca eram leves: procuravam rachaduras nas coisas.
+Antes de chegar à escola, passei pelo orelhão da banca de revistas. O telefone começou a tocar. Olhei para a banca, fechada, e para os dois lados da calçada. Não havia ninguém por perto.
 
-— E aí, Starman — ele disse, batendo de leve na minha mochila, com intimidade demais para um colega novo.
+Atendi.
+
+— Alô?
+
+— Bom dia, meu príncipe.
+
+Era uma voz de menina, um pouquinho rouca. Demorei a responder.
+
+— Mel?
+
+Ela riu.
+
+— Quem mais?
+
+— Minha avó nunca me ligou num orelhão. Mas, se quiser tentar me convencer a usar um agasalho, eu aceito.
+
+— Eu queria ouvir sua voz. Você tá indo pra escola?
+
+— Tô. Como você sabia que eu ia passar aqui?
+
+— Você não disse que passava por um orelhão todo dia?
+
+Eu tinha contado isso numa das nossas conversas. Só não lembrava de ter dito qual era.
+
+— E aí, minha voz é muito diferente do que você imaginava?
+
+— É mais bonita.
+
+Fiquei olhando para o chão, sorrindo.
+
+— A sua também. Achei que você fosse ter voz de locutora de rádio de madrugada.
+
+Ela riu outra vez. Perguntou se eu tinha dormido, se havia ouvido a música. Contei que tinha acordado assustado e acabei falando das larvas.
+
+— Queria poder estar aí com você — ela disse.
+
+— Eu também.
+
+O sinal da escola tocou ao longe.
+
+— Vai, príncipe. Não quero que você leve falta por minha causa.
+
+— Tá bom. Mas vou cobrar outra ligação.
+
+— Combinado.
+
+Desliguei e fiquei um instante com a mão no telefone. Nunca tinha ouvido aquela voz antes. Já estava com vontade de ouvi-la de novo.
+
+Filipo apareceu perto do portão e veio andando na minha direção.
+
+— E aí, Starman — ele disse, batendo de leve na minha mochila.
 
 Eu até tentei sorrir. Starman era um nome ótimo para um herói. Para um aluno chamado na frente da turma, nem tanto.
 
-— Não me chama assim que eu não ganho nada com isso — eu falei. — Vou processar teu blog.
+— Só não me chama assim na frente da turma. Já tenho apelido demais.
 
-Ele riu, e eu quase acreditei que estava tudo bem. Quase.
-
-Só que a risada dele morreu um pouco rápido demais, e ele me olhou de cima a baixo como se estivesse fazendo um check-up.
+Ele riu e depois reparou na minha cara de sono.
 
 — Você tá com cara de quem brigou com o travesseiro e perdeu.
 
 — Eu só dormi mal — eu disse. “Só” foi a palavra mais mentirosa da minha manhã.
 
-A gente entrou junto, e eu notei que ele falava mais do que o normal. Tapando buraco: se o silêncio aparecesse, alguma coisa entrava por ele.
+A gente entrou junto, conversando sobre a aula. Foi bom passar alguns minutos sem pensar naquela porcaria de torneira.
 
 Passei as aulas copiando matéria sem prestar atenção. No intervalo, abri a mochila atrás de um salgadinho e encontrei a bombinha da asma. Estava ali, graças a Deus. Sempre carreguei uma, mas depois de Vila Velha passei a conferir o bolso umas vinte vezes por dia. Nem minha mãe fiscalizava tanto a minha vida.
 
-No fim da manhã, avisaram que uma aula tinha sido cancelada. Devia ser bom, mas na minha cabeça “sair mais cedo” virou “ter mais tempo pra minha cabeça me comer vivo”.
+No fim da manhã, avisaram que uma aula tinha sido cancelada. Em qualquer outro dia eu teria comemorado. Naquele, não estava com vontade de voltar pra casa.
 
-Filipo caminhou comigo para fora, me mantendo perto. Parecia um “vamos juntos”. Era um “não se afasta de mim” disfarçado.
+Filipo caminhou comigo para fora. Aproveitei pra reclamar que tinham cancelado justamente uma das poucas aulas em que eu conseguia tirar nota decente.
 
-Eu fingi que não percebi, porque às vezes fingir é a única forma de continuar andando sem começar a correr.
+Passamos pelo pátio, pelo portão, e paramos na calçada. Vi gente indo embora, uma mãe chamando o filho pelo apelido, um professor ao telefone, e o mundo todo parecia tão inteiro. Eu me sentia um pedaço fora do lugar.
 
-Passamos pelo pátio, pelo portão, e ele ficou esperando ao meu lado, sem dizer por quê. Vi gente indo embora, uma mãe chamando o filho pelo apelido, um professor ao telefone, e o mundo todo parecia tão inteiro. Eu me sentia um pedaço fora do lugar.
-
-— Você tá pensando naquela história, né? — Filipo soltou, como quem joga uma isca.
+— Ainda tá preocupado com alguma coisa? — Filipo perguntou.
 
 Eu virei para ele.
 
-— Qual história?
+— Lembra daquela lenda que você me contou?
 
-Ele deu de ombros, só que com cautela demais pra quem não se importa.
+— A do Cara-de-Larva?
 
-— Aquela lenda que eu te contei… o Cara-de-Larva.
-
-O nome bateu em mim de um jeito ruim. Não como susto. Como nojo. Como quando alguém fala uma palavra e você sente o cheiro.
-
-Engoli seco. Pensei numa piada. Se eu fizesse os outros rirem, talvez esquecessem de perguntar por que eu estava tremendo.
+Engoli seco. Só de ouvir aquele nome me deu nojo de novo.
 
 — Cara-de-Larva é um nome péssimo, vamos combinar. Parece coisa de programa do Ratinho.
 
-Filipo sorriu, mas não riu. E aí eu entendi: ele não tinha dito aquilo pra zoar. Ele tinha dito pra medir minha reação.
-
-Meu estômago apertou. Senti uma pontinha de frio na nuca, mas ainda não era medo.
+Filipo sorriu. O meu estômago apertou só de lembrar da pia.
 
 — Aconteceu alguma coisa? — ele perguntou.
 
@@ -62,7 +102,7 @@ Hesitei. Minha vontade era dizer “não”, virar e ir embora. Mas lembrei da m
 
 — Ontem à noite… apareceu larva na minha casa — eu disse, rápido, como se falar rápido tornasse menos real.
 
-Filipo não fez cara de “que nojo”. Ele fez uma cara que eu não gostei. Uma cara de quem pensa “então é isso”.
+O sorriso dele sumiu.
 
 — Larva aonde?
 
@@ -72,13 +112,13 @@ Ele ficou um segundo quieto, olhando para o chão, e depois voltou para mim com 
 
 — Meu pai vem me buscar hoje. Se você quiser… a gente pode passar num lugar.
 
-— Num lugar? — eu repeti, porque aquilo soava vago demais pra minha vida já estar estranha demais.
+— Num lugar? — eu repeti.
 
 — Um senhor que ajuda com essas coisas. Não é centro espírita nem nada… é só alguém que sabe… rezas, oração, essas coisas antigas. E antes que você ria: eu tô falando sério.
 
 Eu quase disse “eu sempre rio”. Mas não saiu.
 
-— Tá me chamando pra quê? Pra uma benzedura? — perguntei. — Preciso levar a bombinha ou o padre fornece?
+— Tá me chamando pra quê? Pra uma benzedura? Minha mãe vai adorar saber disso.
 
 — Tô te chamando pra não ficar sozinho com isso. Se for só stress, beleza, você volta pra casa e eu te pago um refrigerante. Se não for… pelo menos a gente tenta alguma coisa.
 
@@ -86,9 +126,7 @@ Olhei para o portão da escola, depois para a rua, depois para a cara dele. Pens
 
 — Tá — eu disse. — Mas eu aviso lá em casa.
 
-— Claro — ele respondeu rápido demais. — Avisa.
-
-O “claro” dele parecia um “não perde tempo”. Mas eu ainda estava preso à esperança de que era só um dia estranho.
+— Claro. Meu pai ainda não chegou mesmo.
 
 O orelhão ficava ao lado de uma banca de revistas, perto do portão. Tirei o cartão telefônico do estojo e liguei para casa. Minha mãe atendeu quando eu já começava a contar os toques.
 
@@ -108,29 +146,25 @@ Apertei a mochila contra o quadril. A bombinha estava no bolso da frente, onde e
 
 — Tá aqui, mãe. Pode deixar.
 
-Ela ainda perguntou se eu tinha almoçado. Respondi que ia comer alguma coisa com o Filipo, outra parte do plano que eu estava inventando na hora. Desliguei e guardei o cartão. Pelo menos agora minha mãe sabia com quem eu tinha saído. Ou achava que sabia.
+Ela ainda perguntou se eu tinha almoçado. Respondi que ia comer alguma coisa com o Filipo, outra parte do plano que eu estava inventando na hora. Desliguei e guardei o cartão. Pelo menos agora minha mãe não ia ficar preocupada com a demora.
 
-O carro que parou na frente da escola era preto, simples, comum. Só que a sensação que eu tive quando ele encostou foi de que alguma coisa tinha acabado de me escolher.
+Um carro preto parou na frente da escola. Filipo acenou para o motorista.
 
 O pai do Filipo desceu um pouco o vidro.
 
-— Filipo — ele chamou. A voz dele era firme, mas não era grossa. Era uma firmeza cansada. De gente que já discutiu com o mundo e perdeu.
+— Filipo — ele chamou. Ele falou com firmeza, embora parecesse cansado.
 
 — Pai, esse é o Pedro — Filipo disse, abrindo a porta de trás. — Pedro, esse é o Mike.
 
 — Oi — eu respondi, tentando sorrir.
 
-Mike me olhou como quem mede uma pessoa em dois segundos, sem grosseria, só… urgência.
+Mike me cumprimentou com um aceno.
 
 — Entra aí, Pedro. A gente resolve isso rápido.
 
 Eu entrei. Filipo sentou do meu lado. O carro começou a andar.
 
-E aí veio aquele estalo pequenininho, quase bobo, que a gente só percebe depois que passa: o Mike trancou as portas.
-
-Foi só um clique normal de carro. Mas eu ouvi como decisão.
-
-Fiquei quieto. Não queria ser o cara que vê um gesto e monta um filme. Mike puxou assunto.
+As portas travaram com um clique. Meu pai também tinha mania de fazer isso quando saía de carro. Mike puxou assunto.
 
 — Você mora aqui há quanto tempo?
 
@@ -142,7 +176,7 @@ Eu congelei um pouco, porque essa pergunta, pra mim, era sempre um buraco.
 
 — Vila Velha.
 
-O retrovisor devolveu um olhar rápido. Mike não comentou. Só assentiu, como se essa palavra encaixasse alguma coisa na cabeça dele.
+Mike assentiu pelo retrovisor.
 
 Filipo falou por cima, tentando manter leve.
 
@@ -170,7 +204,7 @@ Filipo cutucou meu braço de leve, como quem diz “calma”.
 
 — É rapidinho — ele reforçou. — Ele só vai… orientar.
 
-Eu não tinha medo ainda. Eu tinha um desconforto. E desconforto é traiçoeiro porque parece frescura até virar pânico.
+Comecei a ficar incomodado. Não conhecia nenhuma daquelas ruas.
 
 Mais cinco minutos, e eu vi a placa da rodovia. A minha boca secou.
 
@@ -190,17 +224,17 @@ Ali eu senti a primeira fisgada de medo de verdade. Aquele medo que vira peso no
 
 — Filipo… — eu chamei, mais baixo. — Que lugar é esse?
 
-Ele sorriu, mas o sorriso dele não tinha dente.
+Ele tentou sorrir.
 
 — Relaxa, Pedro. É só… um passo antes da gente falar com a pessoa certa.
 
 “Pessoa certa”.
 
-O meu estômago fez aquele movimento de elevador. Tentei fazer uma coisa que eu não sei fazer: bancar o durão.
+Meu estômago apertou. Tentei falar firme.
 
 — Tá. Mas eu vou te falar uma coisa: se isso for algum tipo de brincadeira, eu juro que eu…
 
-Eu parei no meio, porque eu não tinha final. Eu sou péssimo em ameaça. Eu não intimido nem gato.
+Parei no meio. Nem sabia o que ia dizer.
 
 Mike falou sem virar.
 
@@ -208,9 +242,9 @@ Mike falou sem virar.
 
 A voz dele, nessa hora, tinha um detalhe que eu não tinha ouvido antes: pressa, e não de quem quer fazer mal: de quem quer chegar antes que alguma coisa aconteça.
 
-Fiquei quieto, a cabeça montando hipóteses idiotas: sequestro, jornal, polícia, minha mãe chorando, eu sumindo. Parecia exagero, mas quando você já viveu horror, o exagero vira prevenção. A estrada seguiu.
+Fiquei quieto. Pensei em sequestro. Pensei na minha mãe esperando que eu chegasse antes do jantar.
 
-E então, depois de mais um tempo, eu reconheci uma curva. Um canavial. Um poste específico.
+E então, quase duas horas depois de sairmos da escola, reconheci uma curva. Um canavial. Um poste específico.
 
 Vila Velha.
 
@@ -352,7 +386,7 @@ Filipo cerrou o maxilar.
 
 — Tem a ver porque… o que prendeu minha… uma pessoa lá… não é “normal”. E você… você vê espíritos. O Pedro falou. Eu li o que ele escreveu. Eu… eu procurei você por causa disso.
 
-Eu senti o estômago cair. Então era isso: plano, e amizade nenhuma. Eu sabia. Eu sabia e mesmo assim eu deixei.
+Eu senti o estômago cair. Então era isso. Desde quando ele estava planejando aquilo? Até a conversa sobre Star Wars passou pela minha cabeça. Eu tinha achado que tinha feito um amigo.
 
 — Você me usou — eu falei, a voz saindo com raiva e vergonha misturadas.
 
@@ -424,7 +458,7 @@ Jennifer recuou meio passo ao ver o caderno.
 
 — Sim — Filipo disse, e dessa vez a voz dele falhou. — Eu não tenho mais ninguém. Eu… eu trouxe isso comigo desde… desde o dia em que tudo aconteceu. Eu não sei mais pra onde ir.
 
-Mike apertou a mão na cintura, num gesto automático, e eu vi o contorno de uma arma por baixo da camisa. Ele não puxou. Nem ameaçou. Só estava ali, como quem leva extintor num incêndio.
+Mike apertou a mão na cintura, num gesto automático, e eu vi o contorno de uma arma por baixo da camisa. Ele não puxou. Mesmo assim, dei um passo para trás.
 
 Jennifer notou. E o rosto dela endureceu.
 
@@ -438,7 +472,7 @@ Filipo baixou a cabeça.
 
 Jennifer olhou pra mim.
 
-Eu queria dizer “não”. Queria gritar “não faz isso”. Mas eu também vi uma coisa no rosto do Mike que eu reconheci: desespero de gente que perdeu alguém. Eu vi isso em muita gente em Vila Velha. E eu odiei sentir pena dele.
+Eu queria dizer “não”. Queria gritar “não faz isso”. Mas eu também vi uma coisa no rosto do Mike que eu reconheci: desespero de gente que perdeu alguém. Eu vi isso em muita gente em Vila Velha. Contra a minha vontade, acabei sentindo pena dele.
 
 — Eu não quero que ninguém morra aqui — Jennifer disse, baixa.
 
@@ -460,7 +494,7 @@ Filipo abriu o caderno com cuidado. As folhas pareciam mais velhas do que deviam
 
 Jennifer passou os olhos. Engoliu seco. E começou.
 
-A voz dela não saiu como voz normal. Saiu mais baixa, mais firme, como se alguém tivesse ajustado a frequência por dentro.
+A voz dela saiu mais baixa e firme do que de costume.
 
 Eu não vou fingir que entendi o latim. Eu só entendi o efeito.
 
@@ -558,7 +592,7 @@ E quando ele se mexeu, eu entendi uma coisa que não dava pra explicar: ele não
 
 Mike estava olhando para a porta do corredor com um sorriso que eu nunca vou esquecer. Estendeu a mão, a palma voltada para cima, como quem chama uma criança que acabou de chegar em casa.
 
-— Manu? — disse.
+— Filha? — disse.
 
 Eu olhei para a mesma porta. Não havia ninguém. Mike acariciou o ar na altura da cabeça de uma menina, sem tirar os olhos do corredor.
 
@@ -638,7 +672,7 @@ A lateral ferida ardia a cada respiração. O ar sumiu do meu peito. Pensei na b
 
 Jennifer me puxou para o corredor.
 
-Filipo ficou com o pai. Parecia disposto a ficar ali até morrer também.
+Filipo ficou com o pai. Vi quando soltou a fivela do relógio dele e guardou o relógio no bolso. Continuou segurando o braço do Mike.
 
 Jennifer olhou pro Filipo só uma vez, e eu vi a decisão atravessar o rosto dela como um corte.
 
@@ -680,7 +714,7 @@ Jennifer apontou, mas o dedo dela tremia, e apontar pra nada parecia ainda pior 
 
 — Ali — ela insistiu, a voz falhando. — Eles não tão… normal. Eles tão… como se tivessem vindo de muito longe.
 
-Eu olhei de novo. Nada. Só a chuva lá fora batendo na janela e a casa rangendo.
+Olhei novamente, mas só ouvi a chuva batendo na janela e a casa rangendo.
 
 — Jen… — eu comecei, tentando trazer ela pra “realidade”, mas eu nem sabia mais qual era a realidade ali.
 
@@ -766,7 +800,7 @@ A visão escureceu pelas bordas. Eu puxava ar e o ar não chegava. O mundo ficou
 
 A última coisa que eu pensei, antes de apagar, foi uma frase idiota e perfeita: “Eu sou muito burro.”
 
-E a última coisa que eu ouvi foi a voz da Jennifer, quase um grito, quase uma promessa:
+E a última coisa que eu ouvi foi a voz da Jennifer, alta como um grito:
 
 — Eu vou dar um jeito. Eu vou dar um jeito, tá me ouvindo?
 

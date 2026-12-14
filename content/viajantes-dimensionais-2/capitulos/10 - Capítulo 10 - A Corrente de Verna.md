@@ -121,7 +121,7 @@ Ele ergueu a esfera. Era do tamanho de um punho fechado, de um gelo tão claro q
 
 Beatriz precisou tapar a boca para não rir.
 
-— E o Grimaldus? — continuou Denis. — "O seu jantar ganhou sete pontos, mas perdeu dois porque o arroz chegou atrasado."
+— E o Grimaldus? — continuou Denis. — "O senhor vai ter que treinar mais. Esse arroz ainda não aprendeu a chegar na hora."
 
 — Senhor Denis — chamou Grimaldus, sem sequer se virar. — O senhor prefere aquecer-se correndo até o topo antes dos outros?
 
@@ -171,7 +171,7 @@ Yuri recebeu a brasa de Temi no segundo patamar e começou a subir. Bruno viu Yu
 
 — Segurar sem apertar — repetiu Bruno, recebendo a esfera. — Isso parece coisa que o Banjo diria.
 
-O gelo gelou a ponta de seus dedos mesmo através das luvas. Ele pensou no treino da gota, quando Velho-Sábio o fizera recomeçar por congelar três de uma vez.
+O frio alcançou seus dedos mesmo através das luvas. Lembrou do treino em que precisava congelar uma única gota entre dezenas que caíam ao mesmo tempo.
 
 — Foi o que o Banjo me falou ontem à noite. Eu roubei.
 

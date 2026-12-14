@@ -18,9 +18,9 @@ O avental estava grudado nas minhas costas. Eu tinha passado um ano naquele luga
 
 — Charles, corta os pães! Depois faz o suco. Manuela, atende o salão!
 
-A cozinha voltou a funcionar. Eu virei as carnes, uma por uma. Tinha aprendido a fazer aquilo sem queimar os dedos. Outra habilidade que jamais imaginei colocar no currículo.
+A cozinha voltou a funcionar. Separei os pedidos por mesa, avisei o Charles de que faltavam dois pães e virei as carnes. Pelo menos já conseguia fazer aquilo sem queimar os dedos.
 
-Na noite anterior, ficara estudando para a prova de Hotelaria e Turismo. Tinha sido cancelada por causa de uma manifestação em São Paulo. Quando recebi a notícia, quase atirei a apostila pela janela. Era só o que me faltava: um dia de trabalho perdido, horas de estudo e uma prova que resolveram empurrar para a semana seguinte.
+Na noite anterior, ficara estudando para a prova de Hotelaria e Turismo. Tinha sido cancelada por causa de uma manifestação em São Paulo. Quando recebi a notícia, quase atirei a apostila pela janela. Era só o que me faltava: um dia de trabalho perdido, horas de estudo e uma prova que resolveram empurrar para a semana seguinte. Desde pequena eu adorava viajar e ficar reparando nos hotéis. Tinha até considerado trabalhar com turismo antes de sair de casa. Agora, se conseguisse entrar no curso, talvez pudesse deixar aquela chapa de vez.
 
 A hamburgueria ficava em Pirituba. Antes de vir para cá, se alguém me dissesse que eu passaria o dia atrás de uma chapa e voltaria para um quarto alugado com cheiro de gordura no cabelo, eu teria rido na cara da pessoa. Hoje a única coisa que me fazia rir era lembrar que ainda tinha aluguel para pagar.
 
@@ -28,7 +28,7 @@ A hamburgueria ficava em Pirituba. Antes de vir para cá, se alguém me dissesse
 
 — Estão prontos.
 
-Ele olhou os pratos avaliando a moral da humanidade.
+Ele conferiu os pratos.
 
 — Ótimo. Vai atender os clientes que chegaram agora. Manuela tá limpando a mesa oito. Charles, agiliza os lanches!
 
@@ -42,7 +42,7 @@ Limpei uma mancha de molho na blusa e saí ensaiando o sorriso que eu usava quan
 
 Eu nem terminei.
 
-O corpo me traiu. Foi ridículo. Um travamento mínimo, uma pausa que não era para existir. E eu odiei aquilo na hora, porque eu odeio coisas que me denunciam antes da minha cabeça decidir o que fazer.
+Travei quando reconheci o Jason. Que vergonha. Logo na frente de todos eles.
 
 — Priscila? Caramba… você trabalha aqui? — Jason falou com leveza.
 
@@ -108,7 +108,7 @@ Passei pelo senhor Estevan.
 
 Só isso. Uma palavra. Porque discutir com ele fora do meu horário era dar combustível de graça.
 
-Fui ao armazém, tirei o avental, soltei o cabelo e borrifei perfume. Se alguém dissesse que eu fazia aquilo “por um menino”, eu negaria na cara dura. Mas fazia.
+Fui ao armazém, tirei o avental, soltei o cabelo e borrifei perfume. Fazia meses que não via Jason. A última vez que nos abraçamos foi no enterro da Kelly. Não queria que aquela fosse a única lembrança que ele tivesse de mim.
 
 Voltei pro salão e fui até a mesa.
 
@@ -134,13 +134,13 @@ Eu sentei e o barulho do salão continuou normal, talheres, gente rindo, cadeira
 
 Eu assenti. Era estranho como “irmão” sempre virava uma palavra pesada pra mim.
 
-— É bom ver um rosto conhecido — eu disse. Aquela verdade era também perigosa, porque tudo o que era “conhecido” puxava Vila Velha como anzol.
+— É bom ver um rosto conhecido — eu disse. Por sorte, ele ainda não tinha perguntado pela Kelly.
 
 Jason me olhou com cuidado.
 
 — E seus pais? Vocês sumiram… eu não soube mais nada depois do que aconteceu em Vila Velha.
 
-Eu podia mentir. Mentir era fácil. Era automático. Eu mentia desde criança: para não pegar, para não ser julgada, para não dar o gostinho de me ver fraca. Mas naquela mesa, com Jason me olhando daquele jeito, a verdade escorregou antes da estratégia.
+Eu podia mentir, como tantas vezes fizera antes. Eu mentia desde criança: para não pegar, para não ser julgada, para não dar o gostinho de me ver fraca. Mas naquela mesa, com Jason me olhando daquele jeito, a verdade escorregou antes da estratégia.
 
 — Eu não vejo meus pais faz quase um ano.
 
@@ -148,7 +148,7 @@ Eu podia mentir. Mentir era fácil. Era automático. Eu mentia desde criança: p
 
 — Saí de casa. Aluguei um lugar aqui perto. É melhor assim.
 
-Diego inclinou a cabeça, como quem guarda um comentário no bolso.
+Diego apoiou os cotovelos na mesa.
 
 — Às vezes é melhor mesmo — ele disse. — Filhos começam a ter opinião, e opiniões divergem.
 
@@ -158,7 +158,7 @@ Diego inclinou a cabeça, como quem guarda um comentário no bolso.
 
 Jason riu meio sem graça e começou a falar das inscrições que tinha feito, das provas que ainda ia prestar, do sítio onde morara com a mãe. Eu escutei mais do que esperava. Era bom ouvir alguém falando de um futuro que ainda parecia possível. 
 
-Até que a prima me olhou com uma calma que parecia treinada e falou:
+Até que Glenda perguntou:
 
 — Desculpa perguntar… mas o que aconteceu em Vila Velha que trouxe você pra cá?
 
@@ -168,21 +168,21 @@ Eu devia ter mentido mais uma vez. Devia. Mas não queria dar esse gostinho a es
 
 — Minha irmã caçula morreu.
 
-Os olhos de Glenda se arregalaram numa fração perfeita, como se arrependimento tivesse sido acionado no tempo certo.
+Glenda arregalou os olhos e baixou a cabeça.
 
 — Nossa… sinto muito. Me desculpa tocar no assunto.
 
 — Tanto faz.
 
-Mas ela não parou aí. Com a suavidade de quem sabe exatamente onde está a ferida, ela perguntou:
+Achei que ela fosse mudar de assunto, mas perguntou:
 
 — Como ela morreu?
 
 — Você não sabe o que aconteceu naquela casa — respondi, mais baixo do que pretendia. — E não vai ser aqui que eu vou contar.
 
-— Glenda — Diego falou baixo, numa voz que mais avisava do que repreendia. — Chega.
+— Glenda — Diego falou baixo. — Chega.
 
-Jason ficou rígido, como se aquela pergunta tivesse aberto uma gaveta que todo mundo finge trancada. Manuela apareceu com os pedidos e o mundo tentou disfarçar que estava acontecendo alguma coisa.
+Jason ficou quieto. Manuela apareceu com os pedidos antes que alguém dissesse mais alguma coisa.
 
 — Me traz um suco de laranja, por favor — eu pedi.
 
@@ -194,7 +194,7 @@ Quando Manuela saiu, terminei o que tinha começado, porque já estava feito.
 
 — Ela foi assassinada.
 
-Glenda inclinou o rosto com interesse demais para ser só educação.
+Glenda largou o garfo.
 
 — Caramba! Mas pegaram o desgraçado, né?
 
@@ -202,7 +202,7 @@ Jason respondeu por mim, para me impedir de mastigar isso de novo.
 
 — Sim. Ele foi preso, e vai ficar lá até virar osso.
 
-As lembranças vieram do jeito que sempre vinha: primeiro como calor, depois como peso. Eu não chorava. Eu não era “dessas”. Mas eu ficava… lenta. Tonta por dentro, como se o mundo escorregasse. Jason então olhou pra mim.
+Fiquei olhando para a mesa. Tive medo de começar a chorar ali, na frente de todo mundo. Jason olhou pra mim.
 
 — Pri…
 
@@ -232,7 +232,7 @@ Eu encarei.
 
 — É claro que eu não quero suas batatas.
 
-Diego pegou as batatas como se estivesse mediando duas crianças, e a cena quase pareceu familiar. Quase.
+Diego pegou as batatas. Por um instante, aquilo me lembrou dos almoços em família.
 
 No fundo, ouvi um prato quebrar e o senhor Estevan gritar. Pelo menos uma coisa no mundo continuava coerente.
 
@@ -252,7 +252,7 @@ Diego deu um sorriso e eu retribuí.
 
 — Não se preocupe, ela está vindo. A sua, então, virá deliciosa — respondi. Tomara que ela tenha entendido o recado. 
 
-Quando meu almoço acabou, voltei pra cozinha com a cabeça cheia. Fingi que estava ocupada com a louça enquanto observava de longe Jason conversando com o pai e a prima. Ele era lindo. E eu odiei isso também, porque beleza é um tipo de problema quando a sua vida está desmoronando e você prometeu a si mesma que não ia cair em mais nada.
+Quando meu almoço acabou, voltei pra cozinha com a cabeça cheia. Fingi que estava ocupada com a louça enquanto observava de longe Jason conversando com o pai e a prima. Tentei me convencer de que não adiantava nada ele ser lindo. Depois de tudo o que tinha acontecido, a última coisa de que eu precisava era me interessar por outro garoto.
 
 Quando os três se levantaram para ir embora, eu engoli o resto rápido demais e fui até o salão.
 
@@ -272,7 +272,7 @@ Eu soltei uma risada curta, involuntária, porque era tão absurdo que dava vont
 
 — Você vai saber? É sério, garota? 
 
-Glenda não mudou a expressão. Só me olhou com aqueles olhos diferentes como se tivesse uma faca guardada no bolso. Ah, como eu sentia vontade de esmurrar aqueles olhos coloridos.
+Glenda continuou me olhando. Ah, como eu sentia vontade de esmurrar aqueles olhos coloridos.
 
 Ela foi embora. Eu fiquei olhando para as costas dela, irritada por ter dado àquela metida a satisfação de me ver perder a paciência. 
 
@@ -284,7 +284,7 @@ Quando meu expediente acabou, guardei minhas coisas e fui até o senhor Estevan,
 
 — Agora não.
 
-— O senhor disse que ia acertar meu salário na sexta. Hoje já é segunda.
+— O senhor disse que ia acertar meu salário na sexta. Hoje já é domingo.
 
 Ele virou devagar, como se eu tivesse cometido um crime. Manuela percebeu que a conversa era particular, e se retirou. 
 
@@ -300,7 +300,7 @@ Ele virou devagar, como se eu tivesse cometido um crime. Manuela percebeu que a 
 
 — Não… mas mês passado…
 
-— Então fica tranquila. Pede mais cinco dias. Até a próxima sexta o dinheiro cai.
+— Então fica tranquila. Pede mais uns dias. Até a próxima sexta o dinheiro cai.
 
 Eu senti o cansaço subir pelo peito como vontade de quebrar alguma coisa.
 
@@ -328,9 +328,9 @@ Foi quando meus olhos caíram no álbum de fotos.
 
 Eu tinha arrancado ele da casa dos meus pais antes de ir embora. Não por nostalgia. Por raiva, talvez. Por necessidade de provar para mim mesma que certas coisas tinham acontecido, que eu não estava inventando a própria história. Estiquei a mão e abri.
 
-A primeira foto era Kelly com a cara suja de sorvete, boca aberta num susto combinado, riso de verdade. Nove anos. No Beto Carrero. Eu lembrava daquele dia com um ódio que parecia saudade, e eu odiava ainda mais isso, essa mistura ridícula que ninguém ensina a controlar.
+A primeira foto era Kelly com a cara suja de sorvete, boca aberta num susto combinado, riso de verdade. Nove anos. No Beto Carrero. Lembrava daquele dia com tanta saudade que cheguei a esquecer por que tinha passado boa parte dele emburrada.
 
-Kelly queria ir em todos os brinquedos. Eu estava emburrada, como sempre. Ela pediu tantas vezes pra eu ir na montanha-russa que eu aceitei só pra ela calar a boca. E, claro, eu gostei. Gostei como se tivesse descoberto um segredo que não era para mim. Saí do carrinho querendo mais: algodão-doce, fotos, barulho, aquela sensação de existir sem dever nada.
+Kelly queria ir em todos os brinquedos. Eu estava emburrada, como sempre. Ela pediu tantas vezes pra eu ir na montanha-russa que eu aceitei só pra ela calar a boca. Acabei gostando muito mais do que queria admitir. Saí do carrinho querendo mais: algodão-doce, fotos, barulho, aquela sensação de existir sem dever nada.
 
 Eu sujei a cara dela com sorvete e ela riu como se o mundo não tivesse maldade. Como se nada pudesse alcançar a gente.
 
@@ -370,7 +370,7 @@ E eu puxei a cabeça do urso com toda a força que eu tinha.
 
 O tecido rasgou e o estofamento explodiu como neve suja, caindo no chão, no meu cabelo, na blusa da minha mãe. Meus pais correram, mas já era tarde.
 
-Kelly gritou. Depois chorou. Chorou de um jeito que, na hora, me irritou mais do que doeu.
+Kelly gritou e começou a chorar. Na hora, o choro dela me irritou mais do que me doeu.
 
 Minha mãe me agarrou pelo braço com força demais.
 

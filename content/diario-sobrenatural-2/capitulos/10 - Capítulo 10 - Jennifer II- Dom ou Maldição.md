@@ -1,6 +1,6 @@
-“I have nothing, nothing, nothing”, cantava Whitney Houston na televisão, e eu lembro disso com uma nitidez que me irrita. Tem memórias que deviam desbotar, mas algumas parecem ter sido gravadas a faca dentro da gente, como se o cérebro guardasse certos sons para depois usá-los como aviso.
+“I have nothing, nothing, nothing”, cantava Whitney Houston na televisão. Ainda hoje lembro da música que tocava naquele dia.
 
-Eu estava de joelhos no chão da sala, brincando com o Ernesto. Ele era o nosso gato. Ou foi. Meu pai assistia à televisão como se o mundo fosse simples o bastante para caber numa tela, enquanto a minha mãe chorava no banheiro, de novo. No começo meu pai dava de ombros, aquele gesto de quem diz “vai passar”, mas um ano depois o ombro já não subia com a mesma facilidade.
+Eu estava de joelhos no chão da sala, brincando com o Ernesto. Ele era o nosso gato. Ou foi. Meu pai assistia à televisão e minha mãe chorava no banheiro. Ele nem aumentava mais o volume.
 
 Eu fazia carinho no Ernesto, e ele pulou do sofá e subiu as escadas. Eu corri atrás dele, chamando pelo nome com aquela urgência infantil de quem não suporta perder uma coisa de vista nem por cinco segundos.
 
@@ -12,7 +12,7 @@ Girei a maçaneta e entrei.
 
 O meu quarto estava como sempre: o meu antigo berço no canto, cheio de tralhas, o lugar onde o Ernesto costumava deitar quando queria fingir que era dono da casa. Mas o berço estava vazio. Procurei com os olhos, como se o Ernesto fosse aparecer do nada e me olhar com aquele ar ofendido de gato que acha que a culpa é sempre sua.
 
-O silêncio ficou ali, pesado, por minutos longos demais para uma criança. Até que ouvi um som perto do berço. Um ruído pequeno, não de gato. Um ruído de presença.
+Fiquei esperando. Ouvi um ruído perto do berço, mas não era o Ernesto.
 
 Eu me aproximei de fininho, e o vi. Encostado à parede, agachado no chão, havia um garoto com mais ou menos a minha idade. Era um menino, não o Ernesto, e estivera ali o tempo todo.
 
@@ -32,7 +32,7 @@ O Matheus levantou a cabeça e acenou, olhando para trás de mim, para quem quer
 
 Quando eu me virei, vi um homem e uma mulher parados na entrada do meu quarto.
 
-Eles pareciam gravemente feridos. O homem tinha um buraco no pescoço, como se faltasse um pedaço dele, e a mulher tinha metade do rosto desfigurado, a pele aberta num ângulo que não deveria existir num rosto vivo. Eu recuei alguns passos, sentindo o coração acelerar com aquela falta de ar que não parece física, parece instinto.
+O homem tinha uma ferida aberta no pescoço. A mulher tinha metade do rosto desfigurado. Recuei até encostar na cama. Eu nunca tinha visto um morto tão de perto.
 
 — Não precisa ter medo. Eles não vão te machucar — disse o Matheus, como se estivesse falando de vizinhos.
 
@@ -40,11 +40,11 @@ Eles pareciam gravemente feridos. O homem tinha um buraco no pescoço, como se f
 
 Eu recuava e tropecei, caindo, batendo as costas na cama. Os pais dele caminharam até mim lentamente, e o meu corpo entrou num estado de choque, um medo tão puro que nem tinha pensamento: era só “não”, só “não”, só “não”.
 
-O homem se abaixou na minha frente e aproximou o rosto do meu, tão perto que eu sentia o peso da presença, mesmo sem encostar. Eu fechei os olhos e virei o rosto.
+O homem se abaixou. Fechei os olhos e virei o rosto quando ele se aproximou.
 
 Quando eu abri os olhos, ele já não estava lá.
 
-Eu levantei devagar, como se qualquer movimento pudesse chamar de volta alguma coisa, e corri o mais rápido que pude para o andar de baixo. Ouvi os meus pais discutindo mais uma vez, o mesmo tom de sempre, a mesma tristeza com raiva por cima. No sofá, Ernesto estava encolhido, olhando para mim.
+Levantei devagar e corri para o andar de baixo. Meus pais discutiam outra vez. Ernesto estava encolhido no sofá.
 
 — Ernesto? — indaguei, porque havia algo estranho no rosto dele.
 
@@ -74,7 +74,7 @@ Aquilo me assustou de um jeito que eu não sabia nomear. Desde esse dia eu nunca
 
 É difícil conviver com algo que só você vê, sente ou ouve. Parece que o mundo inteiro decidiu que você é a louca.
 
-Na manhã de quarta-feira, a primeira aula do dia era de física. O professor Caetano explicava sobre supernovas, um conceito até bonito: nada é eterno, nem mesmo as estrelas.
+Na manhã de terça-feira, a primeira aula do dia era de física. O professor Caetano explicava sobre supernovas, um conceito até bonito: nada é eterno, nem mesmo as estrelas.
 
 — … e quando não há mais fusão nuclear no núcleo estelar, a gravidade vence e ocorre a supernova. Alguém sabe o que acontece depois?
 
@@ -88,11 +88,11 @@ Na manhã de quarta-feira, a primeira aula do dia era de física. O professor Ca
 
 — É claro que existe. Temos nosso espírito — insistiu ela.
 
-— Espírito? — o professor indagou, forçando um sorriso. — Não vamos entrar em assuntos religiosos por aqui, mas vou explicar o que a ciência diz. Por milhares de anos, os maiores cientistas procuraram esse espírito, ou alma, o que nos dá a consciência, e chegaram a uma conclusão: ela simplesmente não existe. A sua consciência não passa de um aglomerado de sentidos trabalhando em conjunto, e você não passa de um animal como qualquer outro, só com o cérebro mais desenvolvido.
+— Espírito? — O professor forçou um sorriso. — Célia, aqui estamos falando de ciência. Não há evidência de que uma alma sobreviva ao corpo. O que você chama de consciência depende do funcionamento do cérebro.
 
-— Está dizendo que espíritos não existem? — Junior perguntou, com um sorrisinho que eu reconheci: o sorrisinho de quem cutuca o mundo para ver se o mundo morde.
+— Está dizendo que espíritos não existem? — Junior perguntou. Reconheci aquele sorriso.
 
-— Cientificamente, não é necessário um espírito para a vida acontecer. A própria vida, Junior, é um erro do universo, um acontecimento raro. O padrão geral é o vazio, o silêncio, a não vida.
+— Eu, pelo menos, nunca vi motivo para acreditar nisso, Junior. Nem precisamos de espíritos para explicar a existência da vida.
 
 — Isso é ridículo! — Célia disparou. — Não é isso que a bíblia ensina.
 
@@ -136,7 +136,7 @@ A sala inteira virou para mim. O professor Caetano fechou a cara no mesmo instan
 
 — Jennifer, já chega! Por favor, se retire da minha aula — ele apontou para a porta.
 
-Eu encarei por alguns segundos e peguei minha mochila. Quando me virei para sair, olhei para o professor Caetano, e o mundo, como sempre, resolveu mostrar a sua segunda camada.
+Peguei a mochila. Antes de sair, olhei mais uma vez para o professor Caetano.
 
 Ao lado dele estava o casal. O mesmo homem e a mesma mulher que eu tinha visto na minha infância, dentro do meu quarto. Eles seguravam facas. Duas facas, cada uma apontada exatamente para o pescoço do professor.
 
@@ -158,45 +158,45 @@ Meu pai foi chamado na escola por causa do meu “comportamento fora do normal�
 
 — Não, pai. Ele só é uma pessoa horrível.
 
-Meu pai pegou no meu ombro e sorriu, um sorriso cansado de quem já entendeu certas coisas cedo demais.
+Meu pai pousou a mão no meu ombro.
 
-Depois de ele assinar a reclamação na diretoria, saímos e seguimos para casa. Na rua, meu pai retomou o assunto com a naturalidade de quem tenta ensinar sem ferir.
+Depois de assinar a reclamação na diretoria, ele me levou para casa.
 
-— Jennifer… você disse que as pessoas são horríveis. Me diga uma novidade. Todo mundo sabe disso. As pessoas são egocêntricas, não estão nem aí para os outros. Se seu professor for tão horrível como você diz, eu te aconselho a não ouvi-lo mais. Apenas cerque-se dos melhores. São poucos os empáticos… os que estendem a mão quando você precisa. Aquele amigo seu lá da nossa rua, ele foi pra aula hoje?
+— Você não precisa gostar do professor. Mas precisa terminar os estudos. — Ele fez uma pausa. — Aquele seu amigo lá da rua, foi pra aula hoje?
 
 — O Junior? Sim. Mas ele também é como todos os outros. Só pensa em si.
 
 Meu pai sorriu e apertou a mão no meu ombro.
 
-— Filha, talvez você devesse abaixar um pouco suas expectativas. Não existe justiça se não fecharmos os olhos para algumas coisas. Ponha na balança. Meça as ações dessa pessoa. Veja se ela realmente é tão ruim quanto você diz.
+— Aconteceu alguma coisa entre vocês? Você sempre gostou daquele menino. Tenta pensar no que ele tá passando também.
 
 — Eu sei… o Junior não é uma pessoa ruim. Mas… pai, por que o mundo é tão injusto?
 
-Ele calou, e eu senti a memória da minha mãe dentro do silêncio dele.
+Ele demorou a responder.
 
-— Eu me pergunto isso há anos. Por que sua mãe teve de ir enquanto milhares de pessoas ruins ainda estão por aí? Mas eu parei de me perguntar isso quando passei a entender o propósito da vida.
+— Eu também me pergunto isso. Por que sua mãe? — Ele olhou para a calçada. — Não achei resposta até hoje. Só não quero passar o resto da vida pensando no que deu errado.
 
-— E ela tem um? Achei que a gente só estava aqui para bagunçar este planeta.
+— E como é que você consegue?
 
-— O propósito da vida é não se preocupar com o fim. Afinal, todos acabaremos no mesmo lugar. É a nossa jornada que importa. Eu e sua mãe infelizmente tivemos péssimos últimos dias juntos… mas tenho orgulho de tudo o que passamos antes. A jornada dela por aqui, embora não tenha sido fácil, foi fantástica. Ainda mais tendo uma linda mulher como você ao lado dela.
+— Tem dia que não consigo. Mas às vezes lembro de antes das brigas. De quando você nasceu, de como sua mãe ficava feliz com você. A gente teve dias muito bons, filha. Não quero esquecer deles.
 
-As palavras bagunçaram mais a minha mente. Meus olhos lacrimejaram, e ele continuou, com aquela honestidade que só machuca porque é verdadeira.
+Meus olhos se encheram de lágrimas.
 
-— Jennifer… ela te amava muito. E mesmo num mundo cheio de pessoas horríveis — sendo eu talvez uma delas — ela ainda tinha motivos para sorrir quando estava contigo.
+— Ela te amava muito. Eu sei que nós dois erramos com você. Mas disso eu tenho certeza.
 
 — Para, pai… por favor — eu pedi, começando a chorar sem controle.
 
 — E pode apostar que eu te amo tanto quanto ela te amou, filha. O que eu puder para te ver bem, eu farei.
 
-O que eu queria, ele não podia me dar. Minha mãe não voltaria. Kelly não voltaria. Nenhum trauma da adolescência seria apagado. Eu não respondi. Só assenti, e continuamos a andar.
+Não respondi. Queria minha mãe de volta. Mas apertei a mão dele enquanto andávamos.
 
-No banho, eu fiquei um tempo debaixo da água gelada, tentando esfriar a cabeça. O meu pai tinha dito para eu dosar o que espero das pessoas, e talvez eu tivesse sido grossa com o Junior. Eu exigi que ele publicasse o livro para o Vinícius ser solto, e aquilo ia contra o que o meu amigo sentia. Se todo mundo soubesse que foi ele que puxou o gatilho… o peso seria insuportável. Ele amou a Kelly. E o mundo não costuma ter misericórdia com quem já foi quebrado.
+No banho, lembrei da cara do Junior na porta de casa. Ele tinha me dito que não estava pronto, e eu nem deixei que terminasse. Durante anos, bastava eu tentar explicar alguma coisa para um adulto me dizer que eu estava exagerando. Ontem tinha feito a mesma coisa com ele. Vinícius continuava preso, e eu ainda queria encontrar um jeito de ajudá-lo. Mas não precisava fazer o Junior sofrer mais para isso.
 
 Eu tinha certeza, porém, de uma coisa: Junior também viu o casal na sala. Eu vi nos punhos dele. Eu vi no jeito como ele não me olhou.
 
 No final da tarde, fui até a casa dele.
 
-Esperei. Nada. Bati de novo. Eu ia embora quando, por instinto, girei a maçaneta. A porta abriu. Estranho. Eles não sairiam e deixariam a porta aberta.
+Esperei um pouco e bati novamente, sem resposta. Eu ia embora quando girei a maçaneta. A porta abriu. Por que teriam saído sem trancá-la?
 
 — Junior? — chamei, entrando.
 
@@ -224,7 +224,7 @@ Eu assenti, e saímos. A praça ficava ao lado da casa do Junior. Era uma daquel
 
 Sentamos no banco, debaixo da grande árvore.
 
-— Junior… primeiramente eu queria me desculpar. Eu fui extremamente insensível ontem. E eu entendo os motivos de você não querer publicar o livro.
+— Junior… desculpa pelo que eu disse ontem. Você falou que não estava pronto e eu nem quis te ouvir. Fui grossa com você.
 
 — Eu não estou chateado com você, Jennifer — ele disse, e aquilo me surpreendeu.
 
@@ -276,7 +276,7 @@ Ele tinha razão. Ultimamente eu vinha tendo experiências mais intensas do que 
 
 — Venha cá — eu disse. — Feche os olhos.
 
-Ele obedeceu. Eu peguei levemente no braço dele com as duas mãos e fechei os meus olhos também. Eu não fazia ideia do que estava fazendo. Era uma tentativa de conversar com o invisível como quem tenta sintonizar um rádio antigo, rodando o botão entre chiado e silêncio.
+Ele obedeceu. Segurei o braço dele com as duas mãos e fechei os olhos. Não sabia o que deveria procurar.
 
 Ficamos assim quase dez minutos. Pedi, mais de uma vez, que se houvesse alguém perto dele, se revelasse. Sempre que eu abria os olhos, não havia ninguém.
 
@@ -298,11 +298,21 @@ Eu peguei na mão dele, e sorri.
 
 — Não sinta saudade, amigo. Sinta alegria por ter vivido ao lado dela.
 
-Ele me olhou e, instintivamente, nos abraçamos. Eu não tinha o hábito de abraçar as pessoas. Mas Junior era meu amigo. Ele eu abraçava.
+Ele me olhou e, instintivamente, nos abraçamos. Eu não costumava abraçar as pessoas, mas com Junior era diferente.
 
-À noite meu pai foi até o meu quarto e disse que precisava passar alguns dias fora por trabalho. Ele tinha finalmente saído do supermercado e agora era coordenador de uma loja de móveis no centro da cidade, e às vezes a empresa o mandava para outras unidades para “ajeitar” o resto. Ele não gostava de me deixar sozinha. E ligava pelo menos três vezes por dia quando estava fora.
+À noite meu pai foi até o meu quarto e disse que precisava passar alguns dias fora por trabalho. Ele tinha finalmente saído do supermercado e agora era coordenador de uma loja de móveis no centro da cidade, e às vezes a empresa o mandava para outras unidades para “ajeitar” o resto. Ele não gostava de me deixar sozinha.
 
-Quando ele saiu, fiquei um tempo na janela vendo o carro desaparecer na esquina. Papai ligava várias vezes por dia quando viajava, e eu vivia reclamando. Da última vez, perguntou três vezes se eu tinha comido. Achei irritante na hora. Depois me peguei esperando a próxima ligação.
+Antes de fechar a mala, apontou para o celular em cima da minha escrivaninha. Tinha me dado aquele aparelho no começo do ano, quando começara a viajar mais. Era simples, de visor pequeno, sem câmera. Ele tinha o número anotado na agenda do trabalho, no bolso da carteira e provavelmente em mais três lugares.
+
+— Leva com você quando sair, tá? E me liga se precisar de qualquer coisa.
+
+— Você também me liga, pai.
+
+— Você não vai reclamar?
+
+— Vou. Mas pode ligar mesmo assim.
+
+Quando ele saiu, fiquei um tempo na janela vendo o carro desaparecer na esquina. Da última vez que viajara, perguntou três vezes se eu tinha comido. Achei irritante na hora. Depois me peguei esperando a próxima ligação.
 
 Liguei o computador para estudar um pouco. Quando peguei o mouse, encontrei um papel debaixo dele: o telefone da Glenda, a menina que conheci no dia anterior na visita ao Vinícius na prisão.
 
@@ -310,7 +320,7 @@ Glenda tinha sido uma completa idiota… mas podia ajudar. Ela disse que tinha u
 
 Não. Eu não faria isso. Mentir faria a morte da Kelly ser em vão. Eles teriam a verdade. Eu não precisava dizer que Junior puxou o gatilho… mas todo o resto, sim. Chega de esconder.
 
-Peguei o celular que meu pai tinha me dado no começo do ano e liguei.
+Peguei o celular e liguei.
 
 — Alô! — disse a voz de Glenda.
 
@@ -342,17 +352,15 @@ Peguei o celular que meu pai tinha me dado no começo do ano e liguei.
 
 Aquilo me irritou, e eu ia gritar, mas ela foi mais rápida:
 
-— A verdade é que… eu não sou jornalista. Eu dependo dessa matéria para ser contratada. E preciso que ela seja impecável, que atraia a atenção das pessoas.
+— A verdade é que… eu ainda não sou jornalista. Tô concorrendo a uma bolsa de formação na Paper. Dependo dessa matéria pra passar na seleção.
 
 — Você o quê? Quer usar a nossa história para “atrair a atenção”?
 
-— Jennifer, a matéria terá um propósito para nós duas, mas eu preciso que você faça sua parte. Crie uma história mais convincente.
-
-— Jennifer… as pessoas não estão prontas para a verdade total. Você precisa esconder algumas coisas para alcançar seus objetivos, sabe.
+— Jennifer, se a matéria sair, talvez alguém volte a prestar atenção no caso do Vinícius. Mas, se a gente não conseguir provar a parte do demônio, vai ser difícil convencer a redação. Podemos começar pelo que temos condições de demonstrar.
 
 — Glenda, não. Eu não vou mentir.
 
-— Então sinto dizer que a Paper não vai publicar sua história. Eu preciso levar algo que seja crível pra eles. Eu tenho mais quatro dias para entregar a matéria. Esse é o prazo pra ajudar seu… irmão.
+— Então não sei se a Paper vai aceitar a matéria. Preciso levar alguma coisa que eles possam verificar. Tenho mais quatro dias para entregar o texto. Queria conseguir ajudar seu… irmão até lá.
 
 Glenda hesitou, e então disse:
 
@@ -370,7 +378,7 @@ Mas algo no reflexo do monitor me chamou.
 
 Eu me virei.
 
-O casal estava ali outra vez, a poucos passos, o rosto cadavérico deles me encarando como se eu fosse a peça central de um jogo que eu nunca pedi para jogar.
+O casal estava ali outra vez, a poucos passos, olhando para mim.
 
 Eu me levantei e recuei. O movimento que eu fiz… eles fizeram também. Eu ergui a mão alguns centímetros. Eles ergueram. Eu dei um “tchau” com a mão. Eles imitaram.
 

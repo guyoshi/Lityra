@@ -2,7 +2,7 @@ Chovia tanto que eu já estava pensando em pedir emprestado um barco. A água en
 
 — É aqui — Jennifer disse, parando diante de uma casa de muros vermelhos. — Exatamente como no meu sonho.
 
-Tínhamos passado duas horas na estrada. O táxi nos largara no começo da rua, e desde então vínhamos correndo. Eu não sabia o que era pior: confiar num sonho para encontrar um endereço ou descobrir que o sonho estava certo.
+Tínhamos passado mais de duas horas no ônibus até São Paulo. Depois de quase uma hora num táxi, o motorista nos largara no começo da rua, e desde então vínhamos correndo. Eu não sabia o que era pior: confiar num sonho para encontrar um endereço ou descobrir que o sonho estava certo.
 
 — Tá. E agora? — perguntei, torcendo para que a resposta incluísse um sofá, uma toalha e alguma coisa para comer.
 
@@ -18,7 +18,7 @@ Claro. Porque encontrar uma pessoa normal àquela hora seria exigir demais do un
 
 — Como me acharam? — perguntou Priscila.
 
-— Foi a galinha gigante que nos contou — respondi.
+— A Jennifer explica. Posso entrar?
 
 Priscila recuou e abriu espaço, mas parou quando viu Filipo.
 
@@ -140,11 +140,11 @@ Peguei a nota e sorri.
 
 Jennifer abriu a porta e saímos os três debaixo do guarda-chuva. Olhei para trás, ainda sorrindo pela gentileza inesperada, e vi o rosto pesado de Priscila, como quem está prestes a chorar. Antes que eu dissesse qualquer coisa, ela fechou a porta.
 
-Seguimos até a avenida e pegamos um táxi para o endereço que Priscila nos passou. Jennifer digitava uma mensagem no celular. Em meia hora chegamos, mas consegui adormecer no caminho, de tão exausto. Tínhamos comido algo no hospital e, mesmo assim, estávamos famintos.
+Seguimos até a avenida e pegamos um táxi para o endereço que Priscila nos passou. Jennifer digitava uma mensagem no celular. Em meia hora chegamos, mas consegui adormecer no caminho, de tão exausto. Tínhamos comido algo no hospital, horas antes, e estávamos famintos.
 
 O táxi nos deixou em frente a dois portões de ferro enferrujados, diante de um caminho de cascalho que subia entre as árvores até uma casa de pedras, antiga, mais alta do que larga. Tudo completamente escuro, só víamos graças aos faróis do carro, e quando eles viraram e foram embora, levaram junto a última coisa conhecida do mundo. A chuva tinha se dissipado, para nossa sorte. Só uma garoa fina perdurava, caindo sem barulho nas folhas. Não havia um poste, um fio, um único ponto de luz elétrica até onde a vista alcançava. Só o mato, alto, respirando.
 
-Quando o táxi foi embora, ficamos no escuro. A lua cheia era nossa única luz, mesmo oculta por algumas nuvens de chuva. Presos nos galhos, ao lado do portão, balançavam vidrinhos azuis e pedaços de osso amarrados em barbante, batendo uns nos outros com um tilintar que eu preferi achar que era o vento.
+Quando o táxi foi embora, ficamos no escuro. A claridade fraca do céu era nossa única luz. Presos nos galhos, ao lado do portão, balançavam vidrinhos azuis e pedaços de osso amarrados em barbante, batendo uns nos outros com um tilintar que eu preferi achar que era o vento.
 
 — Ela vive aqui no meio do nada — perguntei — como ela faz pra ir no mercado, ou no médico?
 
@@ -152,7 +152,7 @@ Quando o táxi foi embora, ficamos no escuro. A lua cheia era nossa única luz, 
 
 — E o médico vai de vassoura — completei, e ela riu mais. Entramos pelos portões e começamos a seguir o caminho até a velha casa.
 
-— Vi você falando com alguém no celular — falei para ela — posso saber quem era?
+— Vi você mandando mensagem no táxi. Quem era?
 
 — Ahm... era uma amiga — respondeu Jennifer, de forma evasiva.
 
@@ -166,7 +166,7 @@ Quando o táxi foi embora, ficamos no escuro. A lua cheia era nossa única luz, 
 
 — Entendi — respondi, com os lábios apertados. Priscila sendo simpática? Jennifer interagindo com alguém? O que estava acontecendo com o mundo?
 
-— E o que vamos fazer? — perguntei — Chegar na porta dela a essas horas da madrugada, bater e perguntar: o dona, poderia fazer a gentileza de nos ajudar a destruir um monstro de larva?
+— E o que vamos fazer? — perguntei — Chegar na porta dela a essa hora da noite, bater e perguntar: o dona, poderia fazer a gentileza de nos ajudar a destruir um monstro de larva?
 
 — Deixe isso comigo — falou Jennifer.
 
@@ -296,7 +296,7 @@ Jennifer olhou em volta. Eu olhei também, por via das dúvidas. Só vi velas, g
 
 Olívia se levantou, pegou uma lamparina e nos pediu que a seguíssemos até a porta dos fundos. Pensei em protestar. Já estava começando a secar e não queria voltar para a chuva, mas a senhora nos levou por uma passagem coberta que terminava num estábulo.
 
-O lugar tinha cheiro de palha úmida e ração. Uma égua branca ergueu a cabeça quando entramos. Era grande. Grande mesmo. Eu nunca tinha ficado tão perto de um cavalo e preferia que ela não descobrisse que eu tinha medo.
+O lugar tinha cheiro de palha úmida e ração. Uma égua branca ergueu a cabeça quando entramos. Era bem maior do que eu imaginava. Eu nunca tinha ficado tão perto de um cavalo e preferia que ela não descobrisse que eu tinha medo.
 
 — Esta é a Leila — disse Olívia. — Não puxa a orelha dela, garoto.
 
@@ -376,11 +376,11 @@ Jennifer olhou para Filipo e assentiu.
 
 — Ele contou pra mim — falei — quando eu ainda achava que era só uma história.
 
-— Meu avô leu em voz alta, e a coisa levou a vida dele na nossa frente. Os órgãos foram parando. Desde então eu e meu pai tentamos descobrir o que era aquilo, e nessa luta minha irmã ficou presa na cidade. Nunca mais conseguimos entrar.
+— Meu avô estava lendo em voz alta quando a coisa apareceu. Tentei interrompê-lo. Quando acordei, ele estava morto e minha irmã tinha desaparecido. Meu pai e eu tentamos voltar para lá muitas vezes. Nunca conseguimos.
 
 — Foi por isso que você foi parar na minha escola? — perguntei.
 
-— Eu li o seu blog antes de me apresentar. Tinha ouvido falar do incidente em Vila Velha e achei que podia ter ligação.
+— Eu li o seu blog antes de me apresentar. Tinha ouvido falar do incidente em Vila Velha e achei que podia ter ligação. Encontrei você pelo fórum de jogos.
 
 — Seu avô não era médium — disse a senhora.
 
@@ -452,7 +452,7 @@ A chama da vela mais próxima encolheu, e a voz dela desceu junto.
 
 Ela deixou o silêncio crescer. No canto, o pêndulo marcou três tiques e pareceu esperar.
 
-— Senti tanta dor que gritei. Gritei para vê-la viva de novo. O mato inteiro ficou quieto, e do quieto ele surgiu. Disse que podia me ajudar, mas que em troca eu teria de dar o meu sangue. Aceitei, e a Sara voltou à vida.
+— Naquela dor, gritei que queria vê-la viva de novo. O mato inteiro ficou quieto, e do quieto ele surgiu. Disse que podia me ajudar, mas que em troca eu teria de dar o meu sangue. Aceitei, e a Sara voltou à vida.
 
 Os passarinhos se mexeram nas gaiolas, todos de uma vez, e voltaram a dormir.
 
@@ -466,7 +466,7 @@ Olívia não respondeu. Olhou para o espelho coberto mais próximo e demorou a d
 
 — A Kelly sempre achou que era culpa dela — disse Jennifer. — Deixou isso quase explícito no diário.
 
-— Não era culpa dela. Era minha.
+— A culpa era minha, não dela.
 
 — E por que a senhora nunca contou? — perguntei. — A Kelly está morta porque tentou pedir desculpas ao irmão que achou que tinha morrido por culpa dela. E agora descobrimos que foi tudo em vão?
 
@@ -474,7 +474,7 @@ Olívia não respondeu. Olhou para o espelho coberto mais próximo e demorou a d
 
 — Eu sinto muito — Jennifer disse. Estendeu a mão por cima da mesa, mas Olívia continuou olhando para o espelho coberto.
 
-— Depois que perdi a Sara para sempre, descobri que não havia só um demônio na cidade. Havia outros. E havia uma força que eu sentia todo dia, muito diferente de um demônio. Não sei se é esse devorador de almas, mas, assim que fiz dezoito anos, abandonei a cidade. Fugi da casa dos meus pais e fui para longe.
+— Depois que perdi a Sara para sempre, descobri que aquele não era o único demônio na cidade. E havia uma força que eu sentia todo dia, muito diferente de um demônio. Não sei se é esse devorador de almas, mas, assim que fiz dezoito anos, abandonei a cidade. Fugi da casa dos meus pais e fui para longe.
 
 — E os seus pais? — perguntei. — Ficaram lá?
 
@@ -486,7 +486,31 @@ Ela respirou fundo antes de continuar.
 
 — Mas como? — perguntou Filipo. — Como derrotar uma coisa que nem sabemos o que é?
 
-— Eu não sei derrotar essa coisa — disse Olívia. — E não vou fingir que sei. Há maneiras de reconhecer quando alguma coisa se aproxima. Posso mostrar à Jennifer o que aprendi, mas seria melhor que os amigos dela fossem embora.
+— Esse livro que seu avô leu — disse Olívia. — O que aconteceu com ele?
+
+— Ficou em Alvorada. Só conseguimos sair com o caderno que ele tinha me dado. O caderno queimou na casa da Jennifer.
+
+— Você se lembra do nome do livro?
+
+— Liber Damnatorum. O Livro dos Condenados.
+
+A senhora repetiu o nome baixinho.
+
+— Vocês disseram que o Cara-de-Larva apareceu quando seu avô leu. E o que aconteceu quando o caderno queimou?
+
+— Nada — falei. — Ele continuou lá.
+
+— Então não era a cópia que importava. — Olívia olhou para Filipo. — Se o espírito foi condenado por um ritual, pode estar ligado ao objeto usado naquele ritual. O livro original.
+
+— Havia um selo de contenção no livro — disse Filipo. — E uma inscrição na capa: O fogo liberta.
+
+— Talvez o fogo rompa a ligação — respondeu ela. — Mas não conheço esse ritual. Não posso garantir o que aconteceria.
+
+— Se o livro for o Elo dele, a gente pode fazer o que fez em Vila Velha — falei.
+
+— Queimar o livro — disse Filipo. — O meu pai e eu queríamos mandar a criatura para a Colina antes de voltar para buscá-lo. Se a gente conseguir chegar ao livro, talvez nem precise invocá-la de novo.
+
+— E como pretendem chegar lá com ela perseguindo vocês? — perguntou Olívia. — Primeiro precisam sobreviver. Posso mostrar à Jennifer o que aprendi, mas seria melhor que os amigos dela fossem embora.
 
 — O quê? Como assim? — perguntei.
 
@@ -535,7 +559,11 @@ Jennifer assentiu e arrumamos as camas. O quarto era frio, mas pelo menos havia 
 
 No ano anterior, quando eu, Junior e Kelly ficamos perdidos na floresta, meus pais já tinham chamado a polícia. E naquela época eles sabiam que eu estava com meus amigos. Agora eu tinha sumido da escola, aparecido noutra cidade e nem sabia explicar quando voltaria. Minha mãe devia estar arrancando os cabelos. Meu pai, tentando acalmá-la, devia estar quase tão desesperado quanto ela.
 
-Quis ligar. De verdade. Mas, se descobrissem onde estávamos, viriam me buscar. Já bastava o Cara-de-Larva atrás de mim. Não queria que também fosse atrás dos dois. Decidi que procuraria uma maneira de avisar que estava vivo, sem dar o endereço. Era o mínimo que eles mereciam.
+Tive muita vontade de ligar, mas, se descobrissem onde estávamos, viriam me buscar. Já bastava o Cara-de-Larva atrás de mim. Não queria que também fosse atrás dos dois. Decidi que procuraria uma maneira de avisar que estava vivo, sem dar o endereço. Era o mínimo que eles mereciam.
+
+— Amanhã posso pedir o telefone da Jennifer emprestado para você — o Filipo disse, quando comentei que precisava avisar meus pais. — Se não tiver crédito, a gente dá um jeito. Seu pai e sua mãe devem estar preocupados.
+
+Olhei para ele. Não esperava ouvir aquilo do cara que me fizera mentir para os dois.
 
 — Posso perguntar uma coisa? — falei para o teto. — Na casa do Mike, quando aquela coisa entrou, eu estava vendo a quadra da escola. A turma inteira rindo de mim. Foi tão de verdade que eu senti o chão embaixo do tênis.
 
@@ -557,7 +585,7 @@ Filipo assentiu na escuridão.
 
 — Então a gente não estava vendo as mesmas coisas — Jennifer murmurou.
 
-— O meu pai viu a Manu na sala — Filipo falou. — Ela não estava lá, mas ele foi até ela.
+— O meu pai viu minha irmã na sala — Filipo falou. — Ela não estava lá, mas ele foi até ela.
 
 — Você acha que aquela coisa faz a gente enxergar o que ela quer? — perguntei.
 
@@ -573,13 +601,13 @@ Não soube responder. Meu corte não tinha desaparecido quando a quadra desapare
 
 — Não sei se consigo. Disse que eles conseguem nos achar pelos sonhos, não é? — perguntou minha amiga.
 
-— Não sei o que entra no sonho dos outros — respondeu Filipo. — Só sei que ele usa a Manu nos meus. Às vezes acordo ouvindo a voz dela no corredor, e não sei dizer quando parou o sonho.
+— Não sei o que entra no sonho dos outros — respondeu Filipo. — Só sei que ele usa minha irmã nos meus. Às vezes acordo ouvindo a voz dela no corredor, e não sei dizer quando parou o sonho.
 
 — E o que você faz quando acorda? — perguntou Jennifer.
 
 — Acendo a luz. Espero ter certeza de que estou sozinho. Às vezes demora — respondeu Filipo.
 
-Jennifer não respondeu. Eu lutei para dormir. A imagem do Cara-de-Larva, as larvas espalhadas pelo chão, todas aquelas coisas assustadoras me apavoravam. O peito começou a chiar, e tomei uma dose da bombinha debaixo do cobertor, para ninguém ouvir. O tempo todo eu abria os olhos procurando algo ou alguém. A casa não dormia. O vento passava as unhas pelas telhas, devagar, de uma ponta à outra do telhado, e parava. Em algum lugar acima do forro, alguma coisa rolou e foi encontrar a parede. Uma vez, uma tábua do corredor gemeu sob um peso, um passo e meio, um passo e meio, e eu pensei na Olívia, e tive vergonha de ter pensado. Do lado de fora, o tilintar dos vidrinhos do portão veio subindo o caminho até a janela e foi embora de novo. Casa velha fala, eu disse a mim mesmo, três vezes, como se a casa precisasse ouvir. Foi então que notei uma luz no quarto. Vinha de um pequeno ponto luminoso na cama de Jennifer. Levantei, ajoelhei ao lado da cama e vi que era o celular que tínhamos roubado. Roubar é uma palavra forte, cara... nós pegamos emprestado.
+Jennifer não respondeu. Eu lutei para dormir. A imagem do Cara-de-Larva, as larvas espalhadas pelo chão, todas aquelas coisas assustadoras me apavoravam. O peito começou a chiar, e tomei uma dose da bombinha debaixo do cobertor, para ninguém ouvir. O tempo todo eu abria os olhos procurando algo ou alguém. A casa não dormia. O vento passava as unhas pelas telhas, devagar, de uma ponta à outra do telhado, e parava. Em algum lugar acima do forro, alguma coisa rolou e foi encontrar a parede. Uma vez, uma tábua do corredor gemeu sob um peso, um passo e meio, um passo e meio, e eu pensei na Olívia, e tive vergonha de ter pensado. Do lado de fora, o tilintar dos vidrinhos do portão veio subindo o caminho até a janela e foi embora de novo. Casa velha fala, eu disse a mim mesmo, três vezes, como se a casa precisasse ouvir. Foi então que notei uma luz no quarto. Vinha de um pequeno ponto luminoso na cama de Jennifer. Levantei, ajoelhei ao lado da cama e vi que era o celular da Jennifer. Era o único que a gente tinha. Eu ainda precisava avisar meus pais de que estava vivo. Queria saber se a Jennifer tinha recebido alguma notícia de casa.
 
 A luz tinha se acendido, pois havia uma mensagem nova. De alguém não salvo nos contatos. Quando abri a mensagem vi escrito:
 
@@ -595,9 +623,11 @@ Quem estará onde? Ao terminar de ler a mensagem, voltei e vi que havia outras d
 
 “Isso se chama ironia, querida, é o que usamos para tornar o mundo mais feliz.”
 
-“Eu sei, tenho um amigo que não importa o que aconteça, ele sempre está animado. Ele usa a ironia, e a graça como força. E eu admiro muito isso nele.”, espera, Jennifer estava falando de mim?
+“Tenho um amigo assim. Até quando eu estou mal, ele dá um jeito de me fazer rir. Gosto disso nele.”
 
-“Seu amigo está certíssimo no que faz. O mundo já é preto e branco o suficiente, precisamos dar uma cor a ele.”
+Peraí. Será que ela tava falando de mim?
+
+“Quero conhecer esse seu amigo. Deve ser divertido.”
 
 “Olha… sobre o que aconteceu em Vila Velha. Há um diário. Um registro de tudo o que houve lá. Acho que ele pode ser útil para sua reportagem”
 
@@ -629,4 +659,4 @@ Então senti o celular vibrar. Havia mais uma mensagem. Quando abri, me veio um 
 
 “Oi Pedro. Estou sentindo falta de conversar com você. Como você está? Espero vê-lo logo, MJ”
 
-MJ? Mel Jones? Como ela achou este número? Espere... ela estava morta, não é? Foi o que ela tinha me dito. Então... como ela tinha me achado? Você pode pensar o que quiser... mas aquela mensagem me deixou mais feliz do que tudo. Eu estava realmente gostando de conversar com a Mel.
+MJ? Mel Jones? Como ela achou este número? Espere... ela estava morta, não é? Foi o que ela tinha me dito. Então... como ela tinha me achado? Você pode pensar o que quiser... mas aquela mensagem me deixou mais feliz do que tudo. Eu estava realmente gostando de conversar com a Mel. E agora tinha um jeito de falar com ela sem precisar do computador.

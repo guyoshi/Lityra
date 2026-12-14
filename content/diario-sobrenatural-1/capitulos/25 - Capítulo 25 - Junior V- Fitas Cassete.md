@@ -276,17 +276,17 @@ A diretora abriu a porta e me fez sinal pra sair. Desci as escadas pro estaciona
 
 — Já falei pra não me chamar assim.
 
-— Junior — corrigiu. — Eu sei o que você pensa sobre mim. Eu errei, estive ausente, não fui um pai, mas só estive ausente nos últimos anos porque a sua mãe não permitiu.
+— Junior — corrigiu. — Eu sei o que você pensa sobre mim. Sei que estive ausente e que você precisava de um pai. Mas a sua mãe não permitiu que eu te visse nesses últimos anos.
 
 Ri, sem humor.
 
 — E por que ela deixaria o homem que batia nela te ver? Ela não quer que eu vire um abusador igual a você.
 
-— Eu não sou mais esse homem, Junior. Hoje eu tenho uma família, você tem um meio-irmão…
+— Você não sabe tudo sobre aquela época, Junior. Hoje eu tenho uma família, você tem um meio-irmão…
 
 — Eu não tenho nada a ver com a sua família.
 
-— Você tem que aprender a perdoar. As pessoas cometem erros, e, enquanto estão fazendo errado, acham que estão certas. Lá na frente elas percebem que erraram e mudam.
+— Eu só queria que você me escutasse antes de decidir que não quer mais saber de mim.
 
 Ele tirou a mochila das costas, pegou uma fita cassete e esticou na minha direção. A fita parecia mais pesada do que realmente era.
 
@@ -296,11 +296,11 @@ Ele tirou a mochila das costas, pegou uma fita cassete e esticou na minha direç
 
 Peguei a fita e guardei na mochila, onde ela pareceu queimar.
 
-— Mudou? Que ótimo pra você. E a minha mãe? Ela passou anos com medo de qualquer homem que chegasse perto, quase morreu de tanta tristeza. Isso você conserta como? E onde você tava esse tempo todo?
+— E a minha mãe? Ela passou anos com medo de qualquer homem que chegasse perto, quase morreu de tanta tristeza. Isso você conserta como? E onde você tava esse tempo todo?
 
-— Eu sinto muito. Eu amei demais tua mãe, mas eu era um cara diferente antes…
+— Eu sinto muito que vocês tenham sofrido. Eu amei demais tua mãe, mas naquela época as coisas…
 
-— Não tem essa de “cara diferente”. Você é um cretino. Não merece ela, nunca mereceu. Minha mãe, sim, merece tudo. Ela é guerreira, tá sempre correndo atrás pra me dar uma vida melhor. E tenho certeza de que, se alguém impedisse ela de me ver, ela ia até o inferno atrás de mim. Você só não veio porque tinha vergonha. Sabia que eu já entendia o que tava vendo. E, pelo jeito que você se faz de vítima, aposto que falou pra todo mundo que eu tenho ódio de você porque minha mãe “envenenou a minha mente”.
+— Não vem com desculpa. Você é um cretino. Não merece ela, nunca mereceu. Minha mãe, sim, merece tudo. Ela é guerreira, tá sempre correndo atrás pra me dar uma vida melhor. E tenho certeza de que, se alguém impedisse ela de me ver, ela ia até o inferno atrás de mim. Você só não veio porque tinha vergonha. Sabia que eu já tinha idade pra entender o que a minha mãe me contava. E, pelo jeito que você se faz de vítima, aposto que falou pra todo mundo que eu tenho ódio de você porque minha mãe “envenenou a minha mente”.
 
 — Não é isso…
 
@@ -410,7 +410,7 @@ Travei. Como ela sabia? E o que eu queria dizer sobre isso?
 
 Ela tinha que falar do meu pai justo agora. Respirei fundo. Aquele olhar parecia puxar as palavras de dentro de mim.
 
-— Ele era um desgraçado. Bebia e batia na minha mãe. Quando eu nasci, brigou feio com ela e tentou expulsá-la da casa dos pais dele, onde a gente morava. Por sorte, ela tinha amigos advogados, e ele foi preso. Depois que saiu, tentou voltar. Minha mãe não quis. Aí ele disse que ela não era nada sem ele, que ia morrer sem ter onde cair morta. Nessa época ela ficou desempregada e a gente vivia de ajuda de parente. Chegou a pensar em vender a casa, mas uma amiga indicou um trabalho de faxina, e as coisas começaram a melhorar. Ficamos anos sem ouvir falar dele, até saber que tinha casado de novo, tido um filho. Ele ligou uma vez, pedindo desculpas, dizendo que não ia disputar a casa com ela, que se arrependeu e blábláblá. Minha mãe só se afastou.
+— Ele era um desgraçado. Minha mãe me contou que ele bebia e batia nela. Quando eu nasci, brigou feio com ela e tentou expulsá-la da casa dos pais dele, onde a gente morava. Por sorte, ela tinha amigos advogados, e ele foi preso. Depois que saiu, tentou voltar. Minha mãe não quis. Aí ele disse que ela não era nada sem ele, que ia morrer sem ter onde cair morta. Nessa época ela ficou desempregada e a gente vivia de ajuda de parente. Chegou a pensar em vender a casa, mas uma amiga indicou um trabalho de faxina, e as coisas começaram a melhorar. Ficamos anos sem ouvir falar dele, até saber que tinha casado de novo, tido um filho. Ele ligou uma vez, pedindo desculpas, dizendo que não ia disputar a casa com ela, que se arrependeu e blábláblá. Minha mãe só se afastou.
 
 — E ele nunca foi atrás de você?
 

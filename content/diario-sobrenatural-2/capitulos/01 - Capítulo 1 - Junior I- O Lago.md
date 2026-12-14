@@ -1,14 +1,14 @@
-Abri o caderno em que vinha tentando escrever uma história nova. Na primeira página, tinha desenhado uma nave e escrito “Capítulo 1”. Na segunda, nada. Fiquei um tempão olhando para o papel, até fechar tudo e empurrar o caderno para o outro lado da mesa.
+O Diário Sobrenatural estava terminado havia meses, guardado na gaveta. Abri outro caderno, em que vinha tentando escrever uma história nova. Na primeira página, tinha desenhado uma nave e escrito “Capítulo 1”. Na segunda, nada. Fiquei um tempão olhando para o papel, até fechar tudo e empurrar o caderno para o outro lado da mesa.
 
 Antes eu inventava finais felizes para os meus personagens. Agora não conseguia pensar num final nem para a minha própria história.
 
-Já fazia quase um ano desde a casa dos Marques. Vila Velha continuava a mesma: os ônibus passavam, a padaria abria cedo, os professores cobravam trabalhos como se a maior tragédia possível fosse esquecer um exercício de Matemática. Eu tentava acompanhar. Às vezes até conseguia. Aí via uma menina de cabelos parecidos com os da Kelly e perdia o resto do dia.
+Já fazia pouco mais de um ano desde a casa dos Marques. Vila Velha continuava a mesma: os ônibus passavam, a padaria abria cedo, os professores cobravam trabalhos como se a maior tragédia possível fosse esquecer um exercício de Matemática. Eu tentava acompanhar. Às vezes até conseguia. Aí via uma menina de cabelos parecidos com os da Kelly e perdia o resto do dia.
 
 Não adiantava fingir que ela tinha simplesmente ido embora. Eu tinha atirado nela. Lembrava da arma, da voz do Agouro e do momento em que acreditei que podia salvar a minha mãe daquela maneira. Podia repetir mil vezes que ele me enganara. Quem apertou o gatilho fui eu.
 
 O Pedro já não morava perto para me distrair com alguma idiotice. Sentia falta até das piadas que eu fingia odiar. A Jennifer continuava em Vila Velha, mas falar com ela significava acabar falando da Kelly, do Agouro ou daquela casa. Eu fugia dos três assuntos. Não era muito difícil perceber que isso não estava funcionando.
 
-E tinha a raiva. Antes eu ficava nervoso, discutia e depois me arrependia, como qualquer garoto. Agora às vezes vinha uma vontade repentina de quebrar alguma coisa, de gritar com alguém por um motivo idiota. Durava pouco, mas me assustava. Não sabia se o Agouro tinha deixado aquilo em mim ou se eu estava procurando um culpado para mais uma coisa que fazia.
+E tinha a raiva. Antes eu ficava nervoso, discutia e depois me arrependia, como qualquer garoto. Agora às vezes vinha uma vontade repentina de quebrar alguma coisa, de gritar com alguém por um motivo idiota. Durava pouco, mas me assustava. Não sabia por que estava ficando daquele jeito.
 
 A minha mãe tentava me manter ocupado. Comprou um carro novo e começou a me ensinar a dirigir. Eu gostava. Segurar o volante, trocar de marcha, lembrar do retrovisor: durante alguns minutos a cabeça tinha serviço suficiente para não pensar no passado.
 
@@ -22,25 +22,25 @@ Os pneus cantaram, o carro parou com um soluço, e o meu estômago fez aquele mo
 
 Ela olhou para mim com uma mistura de susto e cuidado.
 
-— Meu menino… de novo com a cabeça longe?
+— Meu menino… de novo com a cabeça longe? Ontem você ficou um tempão na cozinha conversando comigo e hoje nem lembrava que eu tinha pedido pra comprar pão.
 
 Apertei o volante. Por um segundo me deu raiva de ouvir aquela pergunta, embora a minha mãe não tivesse culpa de nada. Engoli a resposta grosseira que quase saiu.
 
 Tentei falar normalmente.
 
+Não lembrava daquela conversa.
+
 — Desculpa, mãe. Vamos tentar de novo.
 
-Os meus olhos encheram sem autorização. Eu odeio quando o corpo faz isso.
+Tentei segurar o choro, mas os meus olhos já estavam cheios de lágrimas.
 
 A minha mãe hesitou. Depois soltou o cinto e se inclinou para me abraçar. O abraço dela tinha esse poder antigo de reorganizar o mundo.
 
-— Já te disse que ficar assim não traz ela de volta — ela falou baixo, sem dureza, como quem repete uma verdade sem querer usá-la como arma. — A vida continua, filho. Somos só nós dois. Quando eu estive fraca, você me fortaleceu. Agora é a minha vez de ficar com você. E eu vou estar onde você estiver, sabe por quê?
+— Filho, eu sei que você sente falta dela. Não sei mais o que fazer pra te ajudar. Mas você esteve do meu lado quando eu precisei. Deixa eu ficar do seu lado agora, tá?
 
-Eu olhei para ela, o rosto já humilhado pelas lágrimas.
+Olhei para ela e tentei enxugar o rosto. Minha mãe segurou minhas mãos.
 
-Ela segurou o meu rosto com as mãos e me encarou, como se quisesse atravessar a minha culpa.
-
-— Porque eu te amo. E você é a coisa mais importante do mundo para mim. E eu vou até o inferno se for preciso para te ver feliz.
+— Eu te amo, filho. Você sabe disso, né? Eu vou até o inferno se for preciso pra te ver feliz.
 
 O modo como ela disse “inferno” devia ser apenas uma figura de linguagem. Devia ser. Mesmo assim, a palavra ficou no ar como um objeto pesado.
 
@@ -48,13 +48,13 @@ Eu fechei os olhos e chorei no peito dela, com uma raiva infantil de ainda preci
 
 — Eu também te amo, mãe. Desculpa. Você já passou por tanta coisa… não merece ter que se preocupar comigo assim.
 
-— Ei, não. Não pede desculpa. Eu sou sua mãe. Meu dever é te fazer bem… até você virar homem e formar a sua família. Aí sim eu posso descansar e envelhecer com a consciência tranquila.
+— Ei, não. Não pede desculpa por isso. Eu sou sua mãe. Quero te ver crescer, ter a sua família… quero que você seja feliz.
 
 — Eu nunca vou te abandonar.
 
 Ela riu, e o riso dela era uma das poucas coisas que ainda parecia intacta em Vila Velha.
 
-— Está me dizendo que se um dia você casar vai trazer a sogra da sua esposa pra dentro de casa? Isso não costuma dar certo, meu bebê.
+— Quero ver você explicar isso pra sua esposa quando quiser levar a mãe pra morar com vocês.
 
 Eu ri também, apesar de me sentir culpado até por rir.
 
@@ -90,7 +90,7 @@ Ao lado da cama, o meu walkman descansava com os fones enrolados. Eu coloquei a 
 
 Eu deitei e, pela primeira vez em dias, o cansaço venceu.
 
-No meio da noite, acordei com um pesadelo que não parecia sonho. Parecia repetição.
+No meio da noite, acordei com um pesadelo que mais parecia uma lembrança se repetindo.
 
 Eu segurava a arma. Só que, desta vez, Kelly não era a vítima. Ela estava ao meu lado, sussurrando palavras que eu não conseguia entender, e apontando para a minha mãe, como se aquilo fosse lógico. Eu tentava recuar e o meu dedo, por alguma razão, obedecia mais ao pânico do que a mim.
 
@@ -130,9 +130,9 @@ Eu me virei e vi Jennifer parada na margem, com um sorriso curto no rosto, desse
 
 — Como é que você sabe? — eu respondi, tentando soar com raiva para não soar com desespero. — Eu estou aqui, não estou? Vou acabar logo com tudo.
 
-— Eu já estive no seu lugar — ela disse, sem levantar a voz. — Eu sei como se sente. É por isso que eu sei que você não vai.
+— Junior, por favor. Eu já quis morrer também. Não faz isso.
 
-A frase dela acertou como um insulto.
+Me deu raiva ouvir aquilo.
 
 — Você não faz ideia de como eu me sinto. Você não vê o revólver na sua mão todos os dias. Você não ouve o som. Você não vê os olhos dela… mudando. Você não sabe de nada.
 
@@ -150,21 +150,21 @@ Só se ouvia a água batendo no meu corpo.
 
 Jennifer demorou a responder, escolhendo as palavras.
 
-— Você é muito chato quando não deixa os outros falarem — ela disse, e havia humor ali, mas era um humor cansado. — Junior… teve uma época em que eu quis desistir de tudo. Nada mais me importava. Mas você sabe o que me manteve viva?
+— Me escuta, por favor. — Ela se aproximou mais da água. — Teve uma época em que eu também não queria continuar. Sabe por que ainda estou aqui?
 
 Eu parei. A água já estava quase tocando o meu queixo trêmulo.
 
 — O quê?
 
-— Vocês — ela respondeu, simples. — Vocês me fizeram perceber que viver não é só existir. É rir, é fazer os outros rirem, é sentir, é chorar… é amar. Eu gostava da Kelly, Junior. Talvez não como você, mas ela foi importante pra mim também. Eu a perdi como você.
+— Vocês. Eu comecei a querer sair de casa, conversar… coisas que antes não tinha vontade de fazer. E a Kelly fazia parte disso. Eu sinto falta dela também, Junior.
 
 A palavra “perdi” doeu de um jeito diferente quando saiu da boca de outra pessoa.
 
-— Mas eu entendi uma coisa — ela continuou. — Pessoas vão embora. Isso acontece o tempo todo. E a gente que fica tem que continuar. A gente continua respirando, vivendo… e ferindo também.
+— Eu não sei como vai ser daqui a um ano. Mas não quero perder você hoje.
 
 Ela deu um passo na margem. Tremia de frio, mesmo fora da água.
 
-— E você tem a sua mãe, Junior. Então, por favor… põe a sua consciência acima das emoções por um minuto e pensa no que seria dela se ela te perdesse. Pensa mesmo.
+— Eu sei que tá doendo. Mas vem comigo, Junior. A gente pode falar com a sua mãe. Não precisa resolver tudo agora.
 
 O rosto da minha mãe surgiu na minha cabeça com uma nitidez cruel: ela me procurando pela casa, chamando o meu nome, abrindo a porta, correndo pela rua, gritando, envelhecendo num tempo acelerado de dor.
 
@@ -174,7 +174,7 @@ Aquela imagem me abriu por dentro. Eu comecei a chorar ali, sem me mexer. As lá
 
 A água se agitou e, segundos depois, a mão dela segurou a minha. A mão estava gelada. Ela entrou no lago sem hesitar, como se o frio fosse um preço aceitável.
 
-— Se eu ficar resfriada, a culpa é sua — ela falou, e eu quase sorri, quase.
+— Se eu ficar resfriada, a culpa é sua — ela falou. Por pouco não sorri.
 
 Eu me virei para ela. Jennifer tremia, mas o olhar estava firme.
 
@@ -214,25 +214,25 @@ Ela pensou e acrescentou:
 
 Eu engoli seco.
 
-— Às vezes eu fico esperançoso — eu admiti, e me odiei por admitir. — Depois de tudo… e se fosse possível trazer ela de volta? A avó dela… no diário, ela disse que a avó também era médium. Talvez ela saiba uma forma de…
+— Às vezes eu ainda tenho esperança — admiti, sem olhar para ela. — Depois de tudo… e se fosse possível trazer ela de volta? A avó dela… no diário, ela disse que a avó também era médium. Talvez ela saiba uma forma de…
 
 — Chega, Junior.
 
-A palavra veio dura, mas não cruel. Veio como quem corta a própria mão para evitar uma infecção.
+Parei de falar.
 
-— Ela se foi. Nada traz ela de volta. Desculpa. Essa dor não vai desaparecer — Jennifer tocou o próprio peito com os dedos. — Você vai ter que aprender a conviver com ela. Ou ela vai te engolir. Faz ela te deixar mais forte.
+— Eu também queria que ela voltasse. Mas a gente não sabe fazer isso, Junior. E olha o que aconteceu da última vez que alguém tentou trazer uma pessoa de volta.
 
 — Eu não quero ser forte. Eu só quero…
 
-— Você tá cometendo o mesmo erro de antes — ela disse, sem levantar a voz, mas com uma seriedade que me acertou como um soco. — O medo de perder sua mãe te fez ser controlado. E se você continuar assim, pode ser controlado de novo. E não são só demônios que manipulam. Pessoas também manipulam. Pessoas são horríveis, Junior. 
+— Lembra do que o Agouro fez quando ameaçou a sua mãe? Se alguém aparecer prometendo trazer a Kelly de volta, você vai acreditar? É disso que eu tenho medo.
 
-Pela primeira vez, aquilo não me pareceu cinismo gratuito.
+Não consegui responder.
 
 — Como você me achou? — eu perguntei.
 
 — Não é só você que não dorme. Às vezes eu saio e fico andando na rua, pensando. E hoje eu te vi sair sozinho.
 
-— Eu sei o quanto você sofreu — eu disse, e não era gentileza. Era verdade. — Eu escrevi sobre você no meu diário. Mas só consegui contar o que vi. Sei que não chega perto de tudo que você passou.
+— Eu escrevi sobre você no meu diário — falei. — Mas… tem tanta coisa que eu não sei, Jenni. Nem sei como você consegue.
 
 Jennifer me olhou com um cansaço que parecia antigo.
 
@@ -254,7 +254,7 @@ Eu sorri, e então olhei para a janela ao fundo.
 
 Por um segundo, eu não vi a rua. Eu vi uma forma escura, recortada contra o vidro, com olhos vermelhos fixos em mim. Sombra de árvore e reflexo eu teria reconhecido. Aquilo tinha presença.
 
-O ar saiu de mim como se alguém tivesse apertado o meu peito por dentro. Eu pisquei. Pisquei de novo. A coisa continuava ali, imóvel, olhando, esperando que eu reconhecesse.
+O ar saiu de mim como se alguém tivesse apertado o meu peito por dentro. Pisquei várias vezes. A coisa continuava ali, imóvel, olhando, esperando que eu reconhecesse.
 
 E eu reconheci. A mesma sensação de quando o Agouro nos cercava. A mesma certeza fria.
 

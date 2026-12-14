@@ -8,7 +8,7 @@ O problema era quando alguém precisava usar o banheiro de madrugada. O Kord dei
 
 Hardman guardava as ferramentas numa caixa junto à mesa dobrável. Kord tinha o hábito de pegar alguma coisa e não devolver ao lugar. Na última vez que o engenheiro reclamou, encontrei a chave inglesa que procurava debaixo do travesseiro do Eric. Preferi deixar os dois discutindo até o café. Na Princesa, a gente se revezava pra fazer comida. O Kord tinha deixado uma panela no aquecedor enquanto ensaiava uma música e conseguiu queimar até o fundo. O Buni comeu o que deu pra raspar das bordas. Eric abriu uma embalagem de pão pra dividir com os outros.
 
-— Não deixa o careca fazer o jantar também, Jasmey.
+— Não deixa o careca fazer o jantar também, Jasmey — disse Eric.
 
 — Ou a gente vai ter que comer a porra da panela.
 

@@ -494,7 +494,7 @@ O sujeito ficou quieto um pouquinho.
 
 Buni ficou olhando pras mãos.
 
-— Eu não.
+— Eu não — murmurou Buni.
 
 — Mataram meu irmão. Eu nem tentei ajudar. Fiquei parado. Fui um covarde.
 

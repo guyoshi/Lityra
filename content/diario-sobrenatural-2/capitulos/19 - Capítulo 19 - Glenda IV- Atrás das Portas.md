@@ -2,7 +2,7 @@ A casa estava silenciosa. O relógio fazia barulho suficiente para me irritar. A
 
 O colar no meu pescoço não brilhava, mas eu já tinha aprendido que ele não era um semáforo confiável.
 
-Jason apareceu na sala com um sorriso de quem não estava entendendo absolutamente nada do que eu estava fazendo, o que, para ser justa, era uma das raras qualidades dele. A ignorância como alívio. Ele girou as chaves do carro no dedo e ergueu as sobrancelhas.
+Jason apareceu na sala e girou as chaves do carro no dedo. Diego o mandava buscar parentes na rodoviária, levar D. Tereza ao mercado, fazer as coisas que preferia não fazer pessoalmente. Naquele dia, pelo jeito, meu primo queria sair por conta própria.
 
 — Bora dar um rolê rapidinho? Sorvete. Só pra… sei lá. Sair.
 
@@ -20,7 +20,7 @@ Jason soltou um riso curto, sem graça.
 
 Eu levantei. Não porque quisesse sorvete. Mas porque queria saber o que meu primo queria ao me convidar assim de repente.
 
-— Gentileza tá sempre no sangue dos mais idiotas. Por isso não sou nada gentil.
+— Nossa, que gentileza. Tá doente?
 
 No carro, São Paulo desfilava pela janela como um filme que eu não escolhi ver. Placas, buzinas, gente atravessando a rua com a confiança de quem acredita que o pior que pode acontecer é um atraso. Jason falava qualquer coisa sobre sabores, sobre uma nova hamburgueria que ele tinha visto, sobre um colega que implicava com ele. Eu o deixei falar.
 
@@ -52,7 +52,7 @@ A cara dele caiu num misto de ofensa e arrependimento por ter tocado no assunto.
 
 — Você é uma idiota, sabia?
 
-Eu sorri de lado. O sorriso saiu torto, daqueles de quem sobrevive.
+Sorri de lado.
 
 — Eu sei. Continua.
 
@@ -86,7 +86,7 @@ Eu inclinei a cabeça, quase curiosa.
 
 Eu dei mais uma colherada no sorvete de limão.
 
-— Plano é só o nome elegante que a gente dá quando tá com medo de admitir que tá perdido.
+— Pelo menos eu tento saber o que vou fazer amanhã.
 
 Jason ficou quieto. O silêncio dele era de quem não sabe pra onde a conversa está indo e mesmo assim fica, porque confia. Eu reparei nisso e senti ternura por ele.
 
@@ -98,7 +98,7 @@ Eu ergui uma sobrancelha.
 
 — Eu o quê?
 
-— Você vai fazer o quê? Tipo… você fala tanto da Paper, do jornal, da matéria, da sua vaga… mas, sei lá, às vezes parece que você… — ele fez um gesto com a mão, procurando o formato — … tipo, você nunca fala sobre como tá sendo o processo. Me pergunto se seu plano ainda faz sentido. Se ainda quer ficar aqui.
+— E a Paper? Você ainda quer trabalhar lá? Quase não me conta mais nada da entrevista, da matéria…
 
 Olhei para Jason. Ele parecia realmente preocupado comigo, uma novidade que me deixou sem resposta por um instante.
 
@@ -108,15 +108,15 @@ Ele arregalou os olhos.
 
 — Como assim?
 
-— O que eu quero, Jason… é impacto. Eu quero algo que provasse quem eu realmente sou. Eu queria… — eu parei, porque a verdade era feia e eu não tinha vontade de embelezar — …ser vista.
+— Eu queria escrever uma matéria que as pessoas fossem lembrar. Não só conseguir a vaga.
 
-Jason ficou quieto, respeitando o espaço da frase. Eu continuei, a voz mais baixa, como se eu estivesse falando comigo e ele tivesse o azar de estar ali.
+Jason esperou que eu continuasse. Baixei a voz.
 
-— Só que cada vez mais eu não sei o que eu quero de verdade. E eu odeio isso. Eu odeio não ter um plano. Eu odeio me sentir… — procurei uma palavra que não fosse fraca — …desalinhada. Eu preciso me encontrar antes que eu comece a inventar uma versão de mim só pra caber num lugar.
+— Só não sei se ainda quero ficar na Paper depois disso. E me irrita não saber.
 
 Jason olhou pra mim com uma seriedade estranha, como se tivesse esquecido que me chamava de idiota cinco minutos antes.
 
-— Tá. Então… se encontra.
+— Então termina a matéria. Depois você decide.
 
 Eu dei uma risada curta.
 
@@ -140,11 +140,11 @@ Que maravilha! Era o que me faltava.
 
 — Qualé — disse Jason — você é a rainha das histórias, das ideias. Preciso de uma ideia, de algo que a faça se sentir especial.
 
-— Algo que a faça se sentir especial? Que tal quebrar as pernas dela?
+— Pede num estádio. Com o locutor anunciando o nome dela.
 
 — Deixa de ser imbecil…
 
-— Talvez até possa escrever no gesso dela, “Quer namorar comigo?”. Olha, anota aí Jason. Acho que ninguém nunca fez isso.
+— Pensa bem. Se ela disser não, pelo menos você ganha uma história pra contar.
 
 Jason olhou para mim, sério, e soube que tinha passado dos limites.
 
@@ -152,13 +152,13 @@ Jason olhou para mim, sério, e soube que tinha passado dos limites.
 
 — Eu não sei. Ela… sempre foi bem reservada. Nunca falamos sobre isso.
 
-— Meu Deus, vocês homens são todos iguais. Como querem conquistar uma mulher se nem sabem o que a conquista? Vamos lá, primo, quando vocês estão juntos, o que a faz se sentir bem?
+— Meu Deus, vocês homens são todos iguais. Você quer namorar a garota e nem sabe do que ela gosta? Pensa um pouco. O que faz ela sorrir?
 
 Jason pensou.
 
 — Ela gosta de… se sentir especial. Quero dizer, uma vez ela me disse que os pais dela não davam valor para ela quanto davam à irmã.
 
-— Ah sim, a história da irmã renegada. Ok, já saquei. Você tem dinheiro Jason, é fácil fazer ela se sentir especial. Alugue um iate, leve ela pra passear nos Alpes, compre um helicóptero…
+— Ah, entendi. Você tem dinheiro, Jason. Aluga um iate, leva ela pra passear nos Alpes, compra um helicóptero…
 
 À menção do que eu disse, Jason ergueu a cabeça.
 
@@ -166,27 +166,35 @@ Jason pensou.
 
 Jason me contou seu plano, e admito que era bobo, mas bonito. Não sei se a idiota da futura namorada dele merecia isso, mas que se dane. Ele sabia com o que estava se metendo.
 
-Voltamos pra casa depois do sorvete, e no caminho eu gravei um diário em vídeo rápido com a filmadora, no banco do passageiro, com o rosto bem enquadrado e a voz cuidadosamente imperfeita. A filmadora, que eu tinha recuperado ao pé da escada, estava com a lente trincada, mas ainda gravava.
+Voltamos pra casa depois do sorvete, e no caminho eu gravei um diário em vídeo rápido com a filmadora, no banco do passageiro, com a câmera apoiada no colo. A filmadora, que eu tinha recuperado ao pé da escada, estava com a lente trincada, mas ainda gravava.
 
-— Tô perdida… mas vou conseguir a matéria. — Eu forcei um sorriso. — A gente sempre consegue, né?
+— Tô perdida… mas vou conseguir a matéria. Pelo menos ainda tenho uns dias.
 
-Desliguei antes que a minha cara me denunciasse.
+Desliguei a filmadora.
 
-Quando entramos na mansão, o cheiro de limpeza voltou a me agredir. Aquilo não cheirava a casa: cheirava a lugar onde alguém tenta apagar presença. Jason subiu as escadas, falando qualquer coisa sobre jogar videogame, e eu fiquei na sala quando vi a tela do celular acender. Olhei a notificação: Mensagem de Jennifer.
+Quando entramos na mansão, senti o cheiro forte dos produtos de limpeza. Jason subiu as escadas, falando qualquer coisa sobre jogar videogame, e eu fiquei na sala quando vi a tela do celular acender. Olhei a notificação: Mensagem de Jennifer.
 
 Jennifer escreveu dizendo que estava em São Paulo. Perguntei se precisava de carona. Ela preferia se encontrar comigo num lugar movimentado, e eu até gostei da cautela. Respondi que conhecia um lugar bom para conversar. Só depois de guardar o celular me lembrei de perguntar se ainda estava tudo bem com ela.
 
 Estava prestes a perguntar mais uma coisa, mas ouvi passos no corredor. Bloqueei o aparelho e o deixei sobre a mesa.
 
-Diego apareceu no hall, arrumado e sorridente, recebendo toda a atenção sem precisar pedir. Camisa alinhada, cheiro bom, o sorriso fácil que fazia qualquer pessoa achar que estava segura por estar sob o teto dele.
+Diego apareceu no hall, já de camisa passada, com as chaves na mão. Olhou para o celular sobre a mesa.
 
-— Glenda, vou sair. Volto mais tarde — ele falou com uma doçura calibrada. — Não fique acordada até tarde.
+— Com quem você tava falando?
 
-A frase não me parecia apenas uma preocupação por parte dele.
+— Uma amiga.
 
-— Claro, Diego. — respondi com a voz neutra o suficiente pra não chamar atenção. — Bom passeio.
+— Que amiga? Não conheço nenhuma das suas amigas daqui.
 
-Ele se aproximou, tocou de leve no meu ombro. Um toque mínimo. Seu polegar acariciou de leve meus cabelos, e então ele seguiu até a porta.
+Peguei o celular e guardei no bolso.
+
+— Você viu o Jason? Ele tá pensando em fazer Educação Física. Acho que devia conversar com ele sobre isso.
+
+— Depois eu converso. — Diego se aproximou e pousou a mão no meu ombro. — Vou sair. Não fique acordada até tarde.
+
+— Tá bom. Bom passeio.
+
+Ele demorou um instante para tirar a mão do meu ombro. Depois seguiu até a porta.
 
 — D. Tereza, qualquer coisa… me ligue.
 
@@ -196,7 +204,7 @@ Do fundo da casa, ouvi o arrastar leve de chinelos. D. Tereza apareceu com um pa
 
 Diego saiu. A porta fechou com um clique seco, e a casa voltou a ser cenário.
 
-Eu fui pra cozinha porque era ali que a casa fingia ser humana. Panelas penduradas, cheiro de café antigo, a luz amarela tentando suavizar o que não tinha suavidade. D. Tereza estava lavando uma travessa como se aquilo fosse um ritual de purificação.
+Fui pra cozinha. Gostava do cheiro de café que ficava ali depois do almoço. D. Tereza estava lavando uma travessa.
 
 — Você vai fazer café? — ela perguntou, sem olhar pra mim.
 
@@ -214,107 +222,81 @@ Ela me olhou e sorriu.
 
 Ela fez uma pausa, sacudiu a água da travessa e mudou de assunto sem aviso, como fazem as pessoas que carregam coisas demais para a própria língua.
 
-— E a Gisele, então? Ontem eu encontrei a bichona fora do quarto, enrolada em cima da secadora, quentinha, dormindo como um gato. Quase tive um treco. O patrão riu. Disse que ela só sai atrás de calor e de comida, e que não faz mal a ninguém que não esteja no caminho.
+— E a Gisele, então? Só de lembrar daquela bichona já me dá um arrepio. O patrão diz que ela é tranquila. Eu prefiro não pagar pra ver.
 
 Eu encostei no balcão, cruzando os braços.
 
-— O Diego é sempre assim… perfeito?
+— Deve dar trabalho cuidar dessa casa inteira sozinha, né?
 
-D. Tereza me olhou de forma desconfiada. Como se não fosse uma pergunta normal pra uma sobrinha fazer sobre um tio.
+D. Tereza soltou um suspiro.
 
-— O Sr. Henrique é um homem bonito. Tem sorriso bonito — ela disse devagar, como quem escolhe o que vai revelar. — Mas tem uma personalidade muito… forte.
-
-Eu senti o meu coração acelerar.
+— A casa nem é o pior. O Sr. Henrique tem uma personalidade muito forte.
 
 — Forte como?
 
-— Forte como quem gosta de mandar e de ver o outro obedecer sem perceber. — Ela esfregou a travessa com mais força. — Ele fala baixo, mas faz a gente se sentir pequena. E tem gente que confunde isso com charme.
+— Ele gosta que as coisas sejam feitas do jeito dele. — Ela esfregou a travessa. — Tem dias em que é melhor nem discutir.
 
-Eu inclinei a cabeça, fingindo curiosidade leve.
+Puxei uma cadeira e me sentei.
 
 — Você conhece ele há quanto tempo, D. Tereza?
 
 — Tempo suficiente.
 
-— E você nunca teve medo dele?
+— Ele já se irritou com a senhora?
 
-D. Tereza parou. Me olhou de novo, e dessa vez havia um aviso claro ali.
+D. Tereza parou de lavar a travessa e me olhou.
 
-— Não tenho medo do meu patrão, Glenda. Porque eu sei bem os meus limites aqui dentro. — Ela pronunciou meu nome como se fosse um puxão de orelha e um carinho ao mesmo tempo. — E aconselho você também tomar bastante cuidado sobre o que faz nessa casa. Não queira deixar o patrão irritado.
+— Não gosto de falar da vida do meu patrão. — Ela baixou os olhos para a travessa. — E você também devia tomar cuidado com o que diz a ele, menina.
 
 Eu deixei a frase pousar. Depois mudei de assunto e perguntei outra coisa.
 
-— Ele trocou a senha do quarto dele esses dias?
+— E aqueles troféus todos no corredor? A senhora tem que limpar um por um?
 
-D. Tereza ergueu uma sobrancelha.
+D. Tereza riu.
 
-— Por que quer saber disso?
+— Nem me fale. Já decorei até as datas das competições de tanto ouvir o homem contar as histórias dele.
 
-— Porque eu ouvi ele reclamando com alguém ao telefone, falando que “gente curiosa” não respeita privacidade — eu dei de ombros. — Vai saber se ele tá falando de mim.
+Peguei um pano e comecei a secar a louça que ela tinha deixado no escorredor.
 
-D. Tereza bufou.
+— Pode deixar que eu termino aqui. A senhora já fez bastante coisa hoje.
 
-— O Sr. Henrique reclama de tudo. Privacidade… — ela murmurou, e o jeito como falou mostrou desprezo. — Ele muda senha quando quer se sentir importante. Só que ele é preguiçoso. Muda, mas não muda de verdade.
+— Obrigada, querida.
 
-Eu sorri por dentro. Preguiça. Homens assim sempre acham que o risco está nos outros, nunca neles.
+Ela guardou o troco da feira num pote de farinha e ajeitou o pano no ombro. Perguntou se eu tinha almoçado direito. Disse que podia deixar alguma coisa preparada caso eu chegasse tarde. Pela primeira vez desde que conhecera Tereza, ficamos conversando sem pressa sobre o que gostávamos de comer.
 
-— Preguiçoso como? — perguntei, mantendo a voz casual.
+— Acho que mudei de ideia. Vou fazer um café.
 
-— Usa as mesmas coisas de sempre. — Ela voltou a lavar, como se isso fosse um detalhe inútil. — Sempre as mesmas datas.
+D. Tereza me olhou de forma estranha e saiu da cozinha para estender roupa. Comecei a preparar um café. Enquanto esperava, lembrei do que tinha acontecido no meu quarto. Desde aquele dia, fiquei com vontade de saber mais sobre a vida que Diego levava quando Jason não estava por perto.
 
-Eu fingi desinteresse.
+Terminei o café, peguei meu notebook e subi ao segundo andar. De um lado ficavam o salão de jogos e o banheiro; do outro, a suíte de Diego. Os troféus ocupavam uma vitrine no corredor. Lembrei do aviso de Jason no dia em que cheguei.
 
-— Pois é, meus pais também costumam colocar as datas do aniversário deles na porta do quarto deles. Eles não se tocam que é uma senha fácil demais pra qualquer ladrão entrar.
-
-D. Tereza deu uma risadinha curta, sem humor.
-
-— É o que eu penso também. Mas não opino nas decisões do patrão.
-
-Ela puxou uma toalha e secou as mãos, olhando pra porta do corredor como se esperasse que Diego voltasse só por ter sido mencionado.
-
-— E você não esquece da senha, quando vai limpar o quarto dele? — perguntei.
-
-— Como eu disse, Glenda, já memorizei todas elas. Por isso, se não é uma, é outra.
-
-— Certo. Acho que mudei de ideia. Vou fazer um café.
-
-D. Tereza me olhou de forma estranha e saiu da cozinha para estender roupa. Eu fiquei imóvel por alguns segundos, ouvindo o som dos passos dela afastarem e calculando a janela de tempo. Comecei a preparar um café e ao terminar, retirei uma xícara.
-
-Peguei meu notebook e subi as escadas com cuidado, pisando onde o chão rangia menos. O corredor do segundo andar parecia mais frio do que o resto da casa, e a porta do quarto de Diego, o único quarto no segundo andar, estava lá, discreta demais, como se fosse apenas mais uma, a poucos passos da escada que subia para o último andar, onde ficavam o salão de jogos e o quarto escuro de Gisele.
-
-Mas não foi nela que parei. Segui direto para o final do corredor, onde havia troféus. Abaixo dos troféus. Todos de Diego, do clube de artilharia. E abaixo deles, estavam as datas dos prêmios. Eu ajoelhei diante delas e comecei a anotar em meu notebook todas.
-
-Assim que terminei, voltei para a porta e parei ao lado do teclado numérico embutido na maçaneta.
-
-Testei a primeira data. 2506. Vermelho. 1208. Vermelho. 2107. CLICK. Verde.
-
-O clique da fechadura foi quase um sussurro. A porta cedeu.
+Parei diante dos troféus de Diego. As histórias que Tereza ouvira e a reclamação sobre as datas me deram uma ideia. Anotei o que vi. Na primeira tentativa, não consegui entrar no quarto. Cheguei a voltar para o corredor dos troféus, irritada comigo mesma. Quando finalmente a porta cedeu, hesitei. Ainda podia voltar para o meu quarto.
 
 Fiquei parada no vão, com o sangue acelerado de ansiedade, e nem era medo.
 
-O quarto era limpo demais. D. Tereza provavelmente fazia a faxina ali três ou quatro vezes por dia para manter aquele lugar daquele jeito. Não havia roupa jogada, não havia copo esquecido, não havia nada fora do lugar. Era como um cenário montado para uma foto de catálogo: cama perfeitamente esticada, cortinas alinhadas, cheiros neutros, nenhum objeto pessoal à vista. O ar-condicionado soprava forte, um frio de câmara. A única exceção era uma garrafa de uísque de rótulo preto, pela metade, no lugar de honra sobre a cômoda, entre dois copos de cristal: a única coisa naquele quarto que parecia ter sido tocada com carinho.
+O quarto era limpo demais. D. Tereza devia ter acabado de fazer a faxina. Tudo estava tão arrumado que o quarto parecia uma foto de catálogo: cama perfeitamente esticada, cortinas alinhadas, cheiros neutros, nenhum objeto pessoal à vista. O ar-condicionado soprava forte, um frio de câmara. A única exceção era uma garrafa de uísque de rótulo preto, pela metade, no lugar de honra sobre a cômoda, entre dois copos de cristal: a única coisa naquele quarto que parecia ter sido tocada com carinho.
 
 Eu fechei a porta atrás de mim sem fazer barulho, e fui direto ao guarda-roupa. Abri com cuidado. Cabides alinhados por cor, camisas dobradas como se fossem dobradas por uma pessoa que tinha raiva de vincos. Eu passei os dedos pelas prateleiras, senti as texturas, empurrei roupas sem bagunçar. Procurei falsos fundos, procurei diferença de cheiro, procurei qualquer coisa que denunciasse vida.
 
 Nada.
 
-Eu fui até a cômoda e abri a primeira gaveta. Meias, cuecas, tudo dobrado, tudo igual. A segunda gaveta: camisetas. A terceira: vazia. Vazia demais.
+Eu fui até a cômoda e abri a primeira gaveta. Meias, cuecas, tudo dobrado, tudo igual. A segunda gaveta: camisetas. A terceira estava completamente vazia.
 
 Vazia é sempre interessante.
 
 Eu deslizei a mão pelo fundo da gaveta e senti uma pequena resistência. Madeira ligeiramente irregular. Uma placa. Eu puxei com cuidado e, por baixo, uma coisa fria e metálica tocou minha pele antes mesmo de eu ver. Um revólver. Prateado, bem cuidado, como se fosse parte da decoração de um homem que gosta de ter opções.
 
-Eu não peguei. Só observei. Arma é extensão de personalidade. E aquela arma era um aviso silencioso: ele não só se sentia no direito de fazer o que fazia como se sentia protegido para isso.
+Deixei a arma onde estava.
 
 Eu coloquei a placa de volta no lugar e continuei.
 
-Revirei a escrivaninha com a delicadeza de quem não quer deixar impressão digital. Nada além de papéis sem importância e um relógio caro. Abri o banheiro anexo: tudo organizado, produtos masculinos alinhados, toalhas dobradas como em hotel. Nada fora do padrão. Tudo limpo. Tudo correto.
+Revirei a escrivaninha com a delicadeza de quem não quer deixar impressão digital. Nada além de papéis sem importância e um relógio caro. Abri o banheiro anexo: tudo organizado, produtos masculinos alinhados, toalhas dobradas como em hotel. Nada fora do padrão. Havia ainda outra porta na suíte, que imaginei ser a da sala de Gisele. Não a abri.
 
 Voltei ao guarda-roupa e levantei as roupas dobradas do canto inferior. Camadas e camadas de tecido alinhado. Eu afundei a mão até o fundo e senti algo duro, pequeno, irregular, como um monte de objetos pressionados juntos. Puxei.
 
 Frascos de perfume feminino, alguns antigos, com vidro pesado, batons usados, presilhas de cabelo, diferentes cores, diferentes estilos.
 
-E junto, um caderno pequeno, capa preta, fechado com um elástico. Eu abri com cuidado e vi uma lista de letras, uma por linha, todas riscadas com força, como se quem riscou quisesse apagar mais do que uma simples letra. A última linha era a única que tinha uma letra intacta: O.
+E junto, um caderno pequeno, capa preta, fechado com um elástico. Eu abri com cuidado e vi uma lista de letras, uma por linha, todas riscadas com força, como se quem riscou quisesse apagar mais do que uma simples letra. A última linha era a única que tinha uma letra intacta: O. Pensei em uma lista de compras, depois em nomes. Não consegui fazer sentido daquilo.
 
 Então ouvi a porta do corredor bater. Meu corpo entrou em pânico. Eu enfiei o caderno de volta no lugar, empurrei os objetos, baixei as roupas como estavam, fechei o guarda-roupa com a mesma precisão de antes e me agachei.
 
@@ -336,23 +318,23 @@ Diego caminhou devagar pelo quarto enquanto falava, e eu via os pés dele circul
 
 — Eu achei que você não ia ligar… — ele disse, e deu uma risadinha suave. — Não, eu não tô reclamando. É só que… eu fico imaginando aquilo que me disse. Que acha que incomoda. Eu queria dizer que… você não me incomoda, Olga. Você me acalma.
 
-Eu cerrei os dentes. Não por raiva. Por foco. Quem era Olga?
+Quem era Olga?
 
 — Eu sei que você tá cansada. Eu sei que você tem medo de parecer “dramática” — ele continuou, com uma paciência que parecia carinho. — Mas comigo você não precisa medir nada. Eu gosto de você inteira. Até quando você tá confusa.
 
-A pausa dele foi perfeita, como se estivesse ouvindo uma confissão.
+Ele ficou um tempo ouvindo a resposta.
 
 — Não… claro que eu entendo. A cidade assusta, é imensa. Mas eu prometo: comigo é diferente. Eu não sou como esses caras que te olham como se você tivesse que provar alguma coisa. Eu te vejo.
 
 Diego parou perto da janela. Pelo ângulo, eu só via o pé esquerdo dele e parte da perna da calça. Ainda assim, eu conseguia imaginar o sorriso.
 
-— Sexta — ele disse, e a palavra saiu lenta, quase íntima. — Sexta a gente se vê. Eu vou te buscar num lugar tranquilo.
+— Sábado — ele disse. — Sábado a gente se vê. Eu vou te buscar num lugar tranquilo.
 
 Ele riu baixo.
 
 — Eu sugiro o Parque Alfredo Volpi… você conhece? Morumbi. Tem um trecho mais vazio, numa rua de serviço do lado, lateral. A gente entra por ali, fica só nós dois um pouco, conversa… e eu te faço esquecer esse mundo.
 
-Outra pausa. Ele escutava ela respirar, concordar, se render. Sabia quanto silêncio pôr para parecer respeitoso, e o silêncio era só mais uma forma de conduzir.
+Ele ficou em silêncio por alguns instantes.
 
 — Isso — ele murmurou. — Confia em mim, você vai adorar. Se cuide!
 
@@ -364,27 +346,25 @@ E então caminhou até a porta e saiu do quarto, fechando atrás de si com a mes
 
 Eu esperei. Quando eu finalmente me arrastei pra fora debaixo da cama, soltei a respiração que tinha prendido e comecei a pensar.
 
-Olga. Ele iria encontrá-la na sexta, no parque.
+Olga. Ele iria encontrá-la no sábado, no parque.
 
 Eu fechei a porta do quarto de Diego com a mesma delicadeza com que tinha aberto.
 
-Então caminhei como se estivesse apenas voltando para o meu quarto depois de procurar um carregador, uma escova, qualquer banalidade que a casa engolisse sem suspeitar.
+Voltei para o meu quarto sem encontrar ninguém no corredor.
 
-Só quando virei a esquina do corredor e a porta dele ficou fora do meu campo de visão é que eu deixei o ar entrar de verdade. Eu desci as escadas sem correr, segurando o corrimão com uma calma treinada, embora por dentro a minha cabeça estivesse fazendo uma lista que não acabava: o revólver, os batons, o caderno, a voz dele dizendo “Olga” como quem puxa uma coleira invisível, o local do encontro, a rua de serviço lateral do Parque Alfredo Volpi. Um mapa inteiro montado com uma conversa de menos de dois minutos. Diego era bom no que fazia. Eu precisava ser melhor no que eu fazia.
+Só quando virei a esquina do corredor e a porta dele ficou fora do meu campo de visão é que eu deixei o ar entrar de verdade. Eu desci as escadas sem correr, segurando o corrimão. Não conseguia parar de pensar nos batons, no caderno e naquela conversa com Olga. Será que os objetos pertenciam às mulheres que ele recebia em casa? E por que guardava aquele caderno escondido? O nome Olga começava justamente com a letra que eu vira por último, mas podia ser coincidência.
 
 No último degrau, o piso da sala rangeu, e eu congelei por meio segundo. Ninguém apareceu. Eu segui.
 
-Entrei no meu quarto e tranquei a porta com o clique mais baixo possível, como se isso mudasse alguma coisa. Tinha menos de segurança que de território. Eu queria um lugar onde eu pudesse pensar sem a máscara colada no rosto.
+Entrei no meu quarto e tranquei a porta com o clique mais baixo possível, como se isso mudasse alguma coisa. Tinha menos de segurança que de território. Sentei na cama e esfreguei as mãos. Ainda estavam geladas. Puxei o notebook e abri.
 
-Sentei na cama, puxei o notebook e abri com pressa controlada, dedos rápidos, respiração baixa.
-
-Pesquisei no nome do parque, procurei notícias relacionadas, procurei boletins de ocorrência, fóruns, qualquer coisa que mencionasse “rua de serviço”, “desaparecimento em Morumbi”, “rua Alfredo Volpi”. As palavras iam se repetindo e se misturando na minha cabeça. Não havia relato algum.
+Pesquisei no nome do parque, procurei notícias relacionadas, procurei boletins de ocorrência, fóruns, qualquer coisa que mencionasse “rua de serviço”, “desaparecimento em Morumbi”, “rua Alfredo Volpi”. As palavras iam se repetindo e se misturando na minha cabeça. Não encontrei relato algum que ligasse o parque aos casos que estava pesquisando. Nem sabia o sobrenome de Olga. Anotei o dia do encontro, sábado, e fechei as páginas.
 
 O celular vibrou em cima da cama. Eu nem olhei, já sabia que era a ansiedade do meu corpo tentando inventar urgência. Ignorei. Continuei a pesquisa. E foi aí que o calendário na parede, do lado da escrivaninha, me acertou como um soco silencioso. Eu tinha esquecido dele de propósito.
 
-Levantei e me aproximei. O sábado estava circulado em vermelho, com a minha letra apertada e irritada: Paper — apresentação.
+Levantei e me aproximei. O domingo estava circulado em vermelho: Paper, entrega do texto.
 
-A minha matéria. A minha chance de expor a verdade.
+Ainda precisava terminar a matéria até domingo.
 
 Passei o dedo sobre o círculo vermelho. A caneta tinha marcado o papel com tanta força que a tinta atravessara a folha.
 
@@ -396,12 +376,12 @@ Abri a conversa e fiquei uns segundos tentando pensar num lugar para encontrá-l
 
 Escrevi, apaguei, escrevi de novo. Por fim, mandei:
 
-“Rua Fidalga 531. Amanhã ao fim da tarde estarei por lá. Por volta das seis. Beijos”
+“Rua Fidalga 531. Amanhã ao fim da tarde estarei por lá. Por volta das seis. Beijinhos”
 
-Enviei e fiquei olhando a tela, depois larguei o celular e voltei pro notebook. Ainda tinha que terminar a investigação de Olga. E Jennifer talvez pudesse ajudar com Vila Velha. Não queria transformar o nosso encontro numa entrevista, mas também não sabia quando teria outra oportunidade.
+Enviei e fiquei olhando a tela, depois larguei o celular e voltei pro notebook. Queria descobrir quem era Olga. Jennifer talvez pudesse ajudar com Vila Velha. Não queria transformar o nosso encontro numa entrevista, mas também não sabia quando teria outra oportunidade.
 
 Peguei a filmadora e gravei um trecho curto para o diário em vídeo. Tive que repetir a primeira frase porque a voz saiu cansada.
 
-— No sábado eu apresento a matéria na Paper. — Tentei continuar, mas o resto não saiu.
+— Tenho até domingo para entregar a matéria à Paper. — Tentei continuar, mas o resto não saiu.
 
 Eu parei a gravação antes que outra palavra aparecesse e me deitei na cama pensando no que iria fazer.

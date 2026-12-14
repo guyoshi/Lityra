@@ -1,4 +1,4 @@
-Saí da igreja e parei na calçada. Alvorada Alegre parecia uma cidade normal outra vez. O sol iluminava os telhados, as janelas estavam abertas, havia pessoas andando com sacolas de compras. Se alguém me deixasse ali sem explicar nada, eu até poderia acreditar que era um sábado tranquilo.
+Saí da igreja e parei na calçada. Já não tinha certeza de quanto tempo havia passado desde que chegara à cidade. Alvorada Alegre parecia uma cidade normal outra vez. O sol iluminava os telhados, as janelas estavam abertas, havia pessoas andando com sacolas de compras. Se alguém me deixasse ali sem explicar nada, eu até poderia acreditar que era um domingo tranquilo.
 
 Até olhar direito para as pessoas.
 
@@ -38,7 +38,7 @@ Quando cheguei ao sexto andar, as pernas doíam. O corredor era estreito e cheir
 
 Eu ouvi uma voz.
 
-Não era sussurro. Não era ameaça. Era a voz comum de alguém ensinando, com a calma repetitiva de quem já deu a mesma aula mil vezes e não espera surpresa nenhuma do mundo. 
+A voz lembrava a de um professor que já dera a mesma aula inúmeras vezes. 
 
 Segui o som com passos menores, evitando fazer barulho, embora uma parte de mim soubesse que eu já fazia barulho só por existir. No corredor, encontrei uma porta entreaberta. A madeira tinha marcas de unhas antigas, e a placa acima dizia “62”. E na porta, em letras gastas, “6º A”. 
 
@@ -90,7 +90,7 @@ E então os pescoços viraram para mim.
 
 Todos coordenados.
 
-Crianças demais para um só olhar, rostos vazios demais para ser humano, olhos atentos demais para ser inocente. Não havia curiosidade, não havia surpresa, não havia medo. Havia uma espera. Como se eu devesse responder uma coisa que eles já sabiam.
+Crianças demais para um só olhar, rostos vazios demais para ser humano, olhos atentos demais para ser inocente. Todos pareciam esperar que eu respondesse a uma pergunta cuja resposta já conheciam.
 
 Eu não consegui dizer nada. Minha garganta era um nó.
 
@@ -120,7 +120,7 @@ Minha mão pairou a centímetros da maçaneta, e pensei, com uma clareza que nã
 
 Mesmo assim, abri a porta da sala 66 com a cautela de quem abre uma gaveta onde guarda algo que não quer recordar. O rangido não foi alto, mas atravessou o corredor como um aviso. Do lado de dentro não havia carteira, nem quadro, nem sinais de aula: só um depósito improvisado, abafado, de cheiro de papel velho, mofo controlado e um azedo adocicado.
 
-— Manu… — chamei, baixo, como se o nome dela pudesse manter a realidade no lugar.
+— Manu… — chamei, baixo.
 
 A minha mão encontrou o interruptor na parede e eu acendi a luz.
 
@@ -134,7 +134,7 @@ A temperatura caiu de repente. Senti o rosto gelar. No segundo seguinte, quando 
 
 Manu estava encostada num canto onde segundos antes não havia ninguém. O meu corpo reagiu antes de mim; eu dei um salto curto para trás, e o coração deu um soco seco no peito. Ela não se mexeu. Só me olhou, o mesmo olhar vazio que eu já tinha visto em Suéten ou Ingrid, no ano anterior.
 
-— O que… — a minha voz falhou por falta de ar e eu recomecei, tentando não dar a ela o luxo de me ver quebrar. — O que é que você tá fazendo aqui?
+— O que… — Tive que respirar antes de continuar. — O que você tá fazendo aqui?
 
 Manu não respondeu. Em vez disso, moveu o queixo numa direção mínima, quase imperceptível, apontando para o móvel antigo no canto. 
 
@@ -146,7 +146,7 @@ A gaveta abriu com dificuldade e um cheiro horrível saiu lá de dentro. Lá den
 
 Quando virei de novo, Manu estava ao meu lado, próxima demais, inclinada sobre a gaveta, olhando para dentro com uma atenção quase reverente.
 
-— Eu tenho que… — a frase ficou presa na garganta, porque eu não queria nomear aquilo. — Eu tenho que enfiar a mão aí?
+— Eu tenho que… enfiar a mão aí?
 
 Ela assentiu, devagar, sem expressão. 
 
@@ -154,9 +154,7 @@ Engoli seco e me aproximei. Fixei o olhar num ponto da parede como âncora e enf
 
 Meus dedos tocaram um canto duro. Agarrei e puxei.
 
-Retirei um livro.
-
-Veio envolto em gosma, larvas grudadas na capa, o tecido antigo empapado, escuro, com um brilho de lesma, como se tivesse sido guardado ali para apodrecer sem morrer. Afastei o livro de mim, o braço tremendo de asco e adrenalina.
+Retirei um livro. Larvas se desprendiam do tecido escuro da capa. Afastei o volume do meu corpo e distingui, entre as manchas, duas palavras gravadas: Liber Damnatorum.
 
 Manu olhava fixamente para o livro… e para mim, como se eu tivesse acabado de cumprir um ritual.
 
@@ -200,9 +198,11 @@ Manu assentiu.
 
 O ar pareceu ficar mais pesado, como se a sala tivesse se aproximado do meu rosto.
 
-— Então… se o fogo liberta… — eu estava pensando em voz alta sem querer, encaixando peças que talvez nem fossem peças minhas. — Se eu queimar isso… a cidade fica livre? O monstro é destruído? 
+— Então… se o fogo liberta… — pensei em voz alta. — Se eu queimar isso, a cidade fica livre? O monstro é destruído? 
 
-Ela assentiu de novo, mais firme, como alguém que finalmente consegue conduzir a marionete à marca certa no palco.
+Ela assentiu.
+
+— A gente precisa levar o livro pra igreja, Junior. Lá vai dar certo.
 
 — Uma alma por uma vida, Junior. — A voz saiu baixa, normal, humana demais. — Você já sabe como funciona.
 
@@ -210,37 +210,41 @@ Eu devia ter sentido alívio. Em vez disso, senti uma pontada fria de lucidez, n
 
 Eu baixei o olhar para Manu e, por um segundo, vi algo que não combinava com aquela menina suja, perdida, pedindo ajuda desde o início. Um brilho vermelho, rápido, como reflexo de brasa no escuro, acendeu no olho dela e apagou quase no mesmo instante, mas foi suficiente para o meu corpo inteiro entender o que estava se passando. 
 
-Eu agarrei a barra próximo a mim e olhei para Manu com uma calma que eu não sabia que tinha.
+Pousei o livro na mesa e abri a mochila. Folheei o Diário até encontrar o relato daquela noite na casa dos Marques. “Uma alma por outra”. Até o jeito de me pedir aquilo era parecido. Guardei o Diário na mochila e peguei o livro de novo.
 
-— Eu já vivi essa história. — A minha voz saiu baixa, mas com um peso que eu senti nos ossos. — Não vou cair nessa de novo. 
+— Não vou levar isso pra igreja.
+
+Manu me segurou pelo braço. Tentei me afastar, mas ela apertou com uma força que não esperava de uma criança. A boca dela se abriu e ouvi a voz que conhecia desde Vila Velha. Dei um passo para trás e agarrei a barra que estava ao meu lado.
+
+— Eu já vivi essa história. Não vou cair nessa de novo. 
 
 Manu não piscou.
 
-Eu avancei e acertei a barra no rosto dela com toda a força que eu tinha guardado por um ano inteiro de culpa e silêncio.
+Quando ela avançou de novo, ergui a barra para me defender.
 
-O impacto foi seco. Manu caiu no chão, e o corpo dela se contorceu de um jeito que não era humano, como se as articulações tivessem sido montadas com pressa. O rosto, antes de menina, pareceu se reorganizar em algo faminto. Eu vi a pele esticar e o contorno da boca abrir num ângulo errado, e tive certeza de que aquilo nunca foi só uma garota perdida.
+Manu caiu no chão. O corpo dela se contorceu de um jeito que não era humano. O rosto, antes de menina, pareceu se reorganizar em algo faminto. Eu vi a pele esticar e o contorno da boca abrir num ângulo errado, e tive certeza de que aquilo nunca foi só uma garota perdida.
 
 Eu fechei o livro com força e corri para a porta.
 
 Atrás de mim, a voz de Manu voltou ao normal, e isso foi mais assustador do que o monstro.
 
-— Por favor, Junior… não faz isso. — A voz dela parecia suplicar, e por um instante quase me enganou, porque eu ainda era humano. — Ele tá me controlando. Meu irmão, o Filipo, vai me buscar, e só consegue se você destruir o livro. Você precisa destruir o livro. Não sai dessa porta com ele na mão… ou ele vem até você.
+— Por favor, Junior… não faz isso. — Ela parecia prestes a chorar. Por um instante, hesitei. — Ele tá me controlando. Meu irmão vai me buscar. Ele precisa do livro na igreja. Por favor, me espera. Se você sair sozinho, ele vem até você.
 
 Eu não parei.
 
-— Ele tá com seus amigos! — ela insistiu, agora com urgência real demais, como se a verdade fosse um último recurso. — Tá com todos eles. Ele quer trocar… ele quer trocar eles pelo livro. Você precisa destruir! Senão todos vão morrer.
+— Ele tá com seus amigos! — ela gritou. — Tá com todos eles. Você precisa levar o livro! Senão todos vão morrer.
 
 Eu passei pela soleira. Todas as luzes se apagaram, deixando o corredor inteiro no escuro. E então eu ouvi.
 
 Duas batidas graves, secas e consecutivas.
 
-Não era som no ouvido. Era som dentro da cabeça, como se alguém tivesse batido com um martelo no lado de dentro do meu crânio.
+O som ressoou dentro da minha cabeça, como uma martelada no crânio.
 
 Tum. Tum.
 
 Pelas janelas altas, vi o céu escurecer numa velocidade impossível. Em segundos já era noite.
 
-Manu falou atrás de mim, mas não era mais a voz dela. Era uma voz carregada de desapontamento, quase irritada, como se eu tivesse estragado uma cena que deveria sair perfeita.
+Quando Manu falou atrás de mim, mal reconheci sua voz, carregada de desapontamento e quase irritada.
 
 — Ele tá aqui.
 
@@ -332,13 +336,17 @@ Eu não respondi. Eu olhei para ela como eu olhava para as placas da cidade: ten
 
 Lídia pareceu entender o meu silêncio do jeito errado. Ela engoliu seco, como se tivesse decidido algo.
 
-— Eu preciso te contar a verdade.
+— Eu preciso te mostrar uma coisa.
 
 Os olhos dela desceram para o livro na minha mão.
 
 Ela se afastou um passo inteiro, como se o livro fosse uma cobra viva.
 
-— Você… você trouxe isso pra fora… — sussurrou. — Ele tá atrás disso.
+— O Liber… — sussurrou. — Você conseguiu tirar aquilo da escola?
+
+— Conhece esse livro?
+
+— Encontraram na rua no dia da tragédia. Levaram pra escola, onde estávamos abrigados. Quando aquela criatura apareceu, abandonamos tudo.
 
 Do lado de fora, as duas batidas voltaram, distantes, como um animal marcando território.
 
@@ -346,7 +354,11 @@ Tum. Tum.
 
 — Ele quem? — perguntei, mas eu sabia. A pergunta era só para ouvir alguém dizer.
 
-— O Cara-de-Larva. — Lídia pronunciou o nome como quem tira uma lasca da língua. — É assim que chamam lá fora. A lenda mente. O nome dele era Charlie, e os mais velhos da igreja diziam Charlie Manso, porque ele era grande, devagar, e nunca levantou a mão pra ninguém.
+— O Cara-de-Larva. — Lídia tirou do bolso uma folha dobrada, arrancada de um registro antigo da paróquia. — Eu ajudava a organizar os arquivos da igreja antes de tudo isso. Veja aqui.
+
+No papel havia um nome, Charlie Manso, e um desenho de um homem junto a um sino. Abaixo, alguém havia escrito que ele aceitara ficar de guarda.
+
+— O nome dele era Charlie. Os mais velhos diziam que era grande, devagar, e nunca levantava a mão contra ninguém.
 
 Eu pensei na barriga aberta, na chuva de larvas, nos dentes. "Manso" não era a palavra que me ocorria.
 
@@ -360,7 +372,13 @@ Vila Velha. Não olhei para ela.
 
 — Ele tá protegendo a cidade? — perguntei.
 
-— Tá guardando. É diferente. O livro é o que segura ele ali. Quem mexe no livro mexe no que ele guarda.
+— Tá guardando. É diferente. O livro prende ele e tudo que ficou preso aqui naquela manhã.
+
+Lembrei da frase na página.
+
+— E se alguém queimasse o livro?
+
+— Tentaram, quando estávamos na escola. A capa não pegava fogo. — Ela olhou para mim. — Todos nós ficamos presos. Não sei se seria igual com alguém que chegou depois.
 
 Lídia falou rápido, como se o tempo finalmente tivesse começado a cobrar.
 
@@ -370,4 +388,30 @@ Tum. Tum.
 
 Ela se aproximou um pouco, mas manteve distância do livro.
 
-— Só que não é. A Mãe é… uma força maligna. — A frase saiu como se ela tivesse medo de ser ouvida até pelas paredes. — A cidade não tá fechada pra ninguém entrar, garoto… tá fechada pra que nada saia.
+— No começo eu acreditava na Lucinda também. Depois que tiraram aquela mulher da igreja, voltei aos registros. Quando saí atrás de você, Lucinda mandou todos ficarem pra uma última oração. Pedi ao Elias que viesse comigo. Ele não quis.
+
+Ela olhou para a rua.
+
+— A Lucinda sumiu pouco antes da tragédia. Chegaram a dizer que tinha morrido na ferrovia, mas ela voltou. Eu mesma a vi na igreja antes de perder os olhos. Foi ela quem me ensinou a ler esses registros. Depois passou a dizer que Charlie era o demônio que devíamos destruir.
+
+Olhei de novo para o registro e para o livro na minha mão.
+
+— Mas se ele fica de guarda…
+
+— A cidade não tá fechada pra ninguém entrar, garoto. Tá fechada pra que nada saia.
+
+Lembrei do homem com cabeça de bode. Se Lídia estivesse certa, queimar o livro não era a solução que Manu prometera.
+
+— Temos que avisar o pessoal da igreja — falei.
+
+Saímos da mercearia. Tentei enxergar o caminho entre as casas. Na esquina, o homem do sobretudo apareceu novamente. Lídia gritou, e alguma coisa me puxou pelo ombro. Caí contra a parede. Quando consegui me levantar, o livro já não estava na minha mão.
+
+Vi a criatura correr em direção à igreja, com o volume apertado contra o peito.
+
+— O livro! — gritei.
+
+Lídia me puxou para longe dela. Demos a volta pela praça e alcançamos uma porta lateral da igreja. Lá dentro, vi as pessoas sentadas nos bancos. Chamei pelo Elias. Ninguém respondeu. No altar estava o Liber.
+
+Lídia levou a mão à boca. Só então reparei que ninguém respirava.
+
+Ouvi o sino e vi uma sombra se mover entre nós e o altar. Recuei com Lídia para a rua. Precisávamos encontrar outro jeito de entrar antes que alguém chegasse àquele livro.

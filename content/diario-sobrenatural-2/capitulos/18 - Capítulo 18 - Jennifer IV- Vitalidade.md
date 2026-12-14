@@ -1,4 +1,4 @@
-A manhã chegou limpa. Nada de pesadelos, nada de visões. Raios de sol atravessavam as frestas das cortinas pesadas da janela em fios finos, e o resto do quarto continuava em penumbra, como se a casa não tivesse combinado com o dia. Levantei devagar. Minha mochila secava no espaldar da cadeira, o casaco ainda úmido embrulhando o que levava dentro. Pedro ainda dormia no colchão do chão, de boca aberta, com a bombinha embaixo do queixo. Filipo, na cama ao lado, estava de olhos abertos, fixos no teto.
+Acordei sem pesadelos. O sol entrava pelas frestas das cortinas e iluminava a minha mochila, que secava junto à cadeira. Pedro dormia no colchão, de boca aberta, com a bombinha embaixo do queixo. Filipo olhava para o teto.
 
 — Acordou faz tempo? — perguntei, baixo.
 
@@ -10,7 +10,7 @@ A manhã chegou limpa. Nada de pesadelos, nada de visões. Raios de sol atravess
 
 Nenhum dos dois acrescentou nada. Do lado de fora, nas gaiolas do salão, os passarinhos continuavam calados.
 
-Havia sombras fundas sob os olhos de Filipo, e um jeito de segurar os próprios ombros, como quem teme que se soltem. Eu tinha dó dele, mesmo depois de tudo. Entendia que, como Junior e Kelly, ele tinha sido manipulado pelos demônios. Sentei na beira da cama.
+Filipo tinha olheiras e os braços apertados contra o peito. Sentei na beira da cama.
 
 — Se a alma do seu pai realmente foi devorada pelo Cara-de-Larva — falei —, então, quando a gente o derrotar, talvez consiga tirá-lo de lá. Certo?
 
@@ -20,15 +20,15 @@ Havia sombras fundas sob os olhos de Filipo, e um jeito de segurar os próprios 
 
 — E ficar aqui, entre os mortos, para sempre? Que alma escolheria isso?
 
-— A de um pai que ama o filho. — Dei de ombros. — E se a Olívia estiver certa e eu for uma selifa, ninguém sabe até onde isso vai. Pode ser que eu consiga trazê-lo de volta para você, de alguma forma.
+— A de um pai que ama o filho. — Dei de ombros. — E se a Olívia estiver certa e eu for uma selifa, ninguém sabe até onde isso vai. Pode ser que a gente consiga ajudá-lo a encontrar descanso. Não sei se é possível fazer mais do que isso.
 
-Filipo não respondeu. Passou a mão pelos cabelos, devagar.
+Filipo não respondeu. O relógio de Mike estava no pulso dele. A pulseira ficava larga. Ele deu uma volta no relógio para que o mostrador voltasse para cima.
 
 — Sei a imagem que ele deixou para vocês — disse por fim. — Mas ele seria capaz de qualquer coisa por nós dois.
 
 — Inclusive atirar num adolescente? — perguntou a voz de Pedro, rouca de sono. Eu não tinha reparado que ele tinha acordado.
 
-— Ele nunca quis te matar — Filipo falou. — As pessoas fazem coisas ruins quando estão desesperadas. Isso não faz delas pessoas ruins.
+— Ele não queria te matar, Pedro. — Filipo ficou olhando para as próprias mãos. — Eu sei que isso não muda o que ele fez.
 
 A frase atingiu Pedro com mais força do que ele deixou transparecer. Vi o reflexo de alguma coisa antiga passar pelos olhos dele e sumir. Levantei e saí do quarto, para largar aquele clima pesado lá dentro.
 
@@ -56,7 +56,7 @@ Cheguei até a porta e olhei o quintal. Os olhos que eu não tinha notado estava
 
 A Sra. Olívia finalmente se virou. Baixou a voz até onde a gente é obrigada a se inclinar para ouvir.
 
-— Já lhe disse: uma médium do seu tipo é um elo entre os mundos. Você não é viva nem morta como eles entendem. É uma fresta. E com fresta, menina, a gente aprende a ter respeito: é por ela que entra o frio.
+— Já lhe disse: uma médium do seu tipo é um elo entre os mundos. Você não é viva nem morta como eles entendem. É por isso que eles não sabem direito o que esperar de você.
 
 — E isso quer dizer o quê?
 
@@ -104,7 +104,7 @@ O pêndulo bateu um tique. Ela esperou o próximo antes de continuar.
 
 — Então, se eu morrer, posso renascer como árvore? — Pedro disse.
 
-— Ou águia. Ou golfinho. Ou alguma coisa daqui a centenas de milhares de anos. — A boca dela se curvou de leve. — Toda vida importa. Por isso a gente divide o mundo.
+— Ou águia. Ou golfinho. — Ela sorriu. — Vai saber, menina.
 
 Ela se levantou, fez sinal com a mão e foi até a porta dos fundos. Terminei o chá e a segui.
 
@@ -112,7 +112,7 @@ O terreno era plano, e de dia pude ver melhor o entorno: o muro baixo de pedra, 
 
 De dia o pelo de Leila parecia ainda mais branco. Ela ergueu o focinho quando me aproximei, e lembrei da sensação da noite anterior, do calor que tinha alcançado a minha mão sem que eu soubesse explicar.
 
-— Ontem você sentiu a Leila pela primeira vez — disse a Sra. Olívia, tocando o pescoço da égua. — Hoje vamos tentar entender o que percebeu. Eu tinha a sua idade quando descobri que conseguia sentir vitalidade junto dos espíritos. Vá, aproxime a mão.
+— Quando vocês chegaram, você sentiu a Leila pela primeira vez — disse a Sra. Olívia, tocando o pescoço da égua. — Hoje vamos tentar entender o que percebeu. Eu tinha a sua idade quando descobri que conseguia sentir vitalidade junto dos espíritos. Vá, aproxime a mão.
 
 Aproximei a mão do pescoço de Leila. Na noite anterior, tinha sido tão bom sentir a vida nela que quase me esquecera do medo. Agora os olhos da égua estavam voltados para o mato, e ela não parava de mexer uma das orelhas.
 
@@ -120,7 +120,7 @@ Aproximei a mão do pescoço de Leila. Na noite anterior, tinha sido tão bom se
 
 Obedeci. Ouvi a respiração larga, senti o pulso nas pontas dos dedos. Em poucos segundos, voltou aquela brisa a que eu era tão acostumada e que nunca imaginei ser algo assim.
 
-— Consigo sentir — respondi de olhos fechados. — Ontem parecia só calor. Agora tem outra coisa. Ela está inquieta.
+— Consigo sentir — respondi de olhos fechados. — Na primeira vez parecia só calor. Agora tem outra coisa. Ela está inquieta.
 
 — Está percebendo o medo dela — explicou Olívia. — A vitalidade é a força que toda alma possui. Para um demônio, é alimento. Eles podem esgotar alguém e até usar um corpo que já não consegue resistir. Quando se aproximam, você sente a energia do lugar mudar. Os bichos percebem antes de nós.
 
@@ -134,7 +134,7 @@ A Sra. Olívia olhou dentro dos meus olhos.
 
 — Ao tomar a vitalidade de um espírito, o demônio projeta nela os medos, os desejos, as memórias, tudo o que aquela vida viveu, em força maligna. Talvez essa menina tenha sofrido com bichos. Ou os amava demais. Algum sentimento forte estava lá. — Ela inclinou a cabeça. — E por isso você precisa fortalecer a sua alma, Jennifer. Para nenhum demônio usar o que você sente contra os que estão perto de você, como fizeram comigo, e com tantos outros.
 
-— Então eles vão encontrar muita coisa para usar contra mim — respondi. — Tenho medo de perder meu pai. E agora também tenho o Pedro, o Junior, a Priscila. Antes eu não entendia como alguém podia ter tanto medo por outras pessoas. Agora entendo.
+— Então eles podem usar meu pai contra mim? Ou os meus amigos? — perguntei. A ideia me assustou mais do que eu esperava.
 
 — Nossa memória é traiçoeira. Se você buscar fundo, vai achar uma alegria ou um trauma que sirva de isca. Me diga.
 
@@ -142,15 +142,15 @@ Pensei. Então a lembrança da minha mãe chegou antes que eu a chamasse.
 
 — Tem — falei. — Minha mãe. Morreu no ano passado, num acidente de carro.
 
-A dor veio inteira, como se esperasse a porta aberta.
+Baixei os olhos.
 
-— Sinto muito, menina — disse a Sra. Olívia, mais baixo. — Um dia você vai ter a chance de rever sua mãe. Mas não será ela. Eles vão tentar usar isso contra você. Fuja de qualquer sentimento forte. Isso a enfraquece.
+— Sinto muito, menina — disse a Sra. Olívia. — Se uma entidade lhe mostrar sua mãe, não confie só porque reconhece o rosto. Ela pode usar a saudade que você sente. Não precisa deixar de sentir. Precisa conseguir distinguir o que é seu e o que está vindo dela.
 
 Leila mexeu a cabeça e relinchou, inquieta, virando o corpo para o outro lado.
 
 — Fiz algo errado?
 
-— Não. Leila está assim desde que vocês chegaram. Há muita presença ao nosso redor, e ela sente. — A senhora pousou a mão na égua e fechou os olhos. — Tudo no mundo busca o equilíbrio. Equilíbrio é anular o oposto: o medo com a coragem, o ódio com o amor, o desespero com a calma.
+— Não. Ela está inquieta desde que vocês chegaram. Sente as presenças aqui fora. — Olívia pousou a mão na égua e fechou os olhos. — Tenta se acalmar. Se ela sente medo, você precisa oferecer a ela o contrário.
 
 A égua se acalmou. A Sra. Olívia abriu os olhos.
 
@@ -180,7 +180,7 @@ Pedro assentiu, distraído. Então, como se estivesse prestes a explodir, pergun
 
 — Como?
 
-— No telefone. Eu vi as suas mensagens. Não queria ter visto, mas achei que meus pais podiam estar tentando falar comigo, então peguei para olhar.
+— No telefone. Eu vi as suas mensagens. Achei que podia ser alguma notícia de casa, então peguei para olhar.
 
 — É uma conhecida — respondi, cortando. — Uma garota que encontrei há alguns dias, quando fui visitar o Vini na prisão.
 
@@ -208,25 +208,27 @@ Pedro continuou me olhando, esperando uma resposta melhor.
 
 — Ok. — Ele me olhou desconfiado. — E você viu essa Glenda quantas vezes mesmo?
 
-— Uma. Mas a gente já se falou por telefone.
+— Uma. Mas já nos falamos por telefone e por mensagem.
+
+Na noite anterior ao ataque, Glenda me ligara para perguntar se eu tinha conseguido alguma coisa sobre o caso do Vini. Acabamos discutindo se as músicas da Liz Vitali eram melhores ao vivo ou no disco. Eu nem sabia que ela gostava da cantora. Desde então, às vezes chegava uma mensagem perguntando o que eu estava ouvindo ou reclamando da música que Jason colocava no carro. Eu gostava quando o nome dela aparecia no visor.
 
 — Uma? E acha certo sair para encontrar uma pessoa que viu uma vez, quando tem uma criatura atrás da gente? Você contou do diário do Junior? Quem garante que essa Glenda não tem um demônio dentro dela, ou pior, que o Cara-de-Larva não está lá fora só esperando você sair para roubar sua alma?
 
 Desviei o olhar.
 
-— Tudo bem. Você tem razão. Fui irresponsável. Eu só... Estou cansada de tudo isso. Queria viver, ter amigos...
+— Tudo bem. Você tem razão. Fui irresponsável. É que eu queria conhecer alguém sem precisar explicar por que a gente está fugindo de um morto, Pedro. Queria sair, conversar, sei lá.
 
 — Você tem amigos. O que eu sou? — Pedro disse.
 
-— Você é meu amigo. Mas é que...
+— Você é meu amigo. Você sabe que eu gosto de você, Pedro. Não é isso.
 
-Aquele “mas é que” devia ter ficado de fora. Vi a decepção no rosto dele antes de terminar a frase.
+Ele não pareceu convencido.
 
 — Tudo bem. Entendi. Cansada desse gordo chato.
 
 Não sei se ele falava sério ou zoava. Deixei que fosse para a sala. Filipo apertou os lábios, sem saber o que dizer.
 
-A Sra. Olívia demorou a entrar. Quando chegou, fez mais chá e preparou o almoço. À tarde tentamos de novo trabalhar nossas energias, sentadas na sala, de mãos dadas, cada vela com uma sombra torta atrás. Ela mandou anular qualquer sentimento que me atingisse. Era estranho senti-los de repente, e difícil anular. Perto das cinco, minha concentração tinha ido embora. Eu ansiava pelas seis, e meus olhos se abriam a cada minuto para olhar o pêndulo.
+A Sra. Olívia demorou a entrar. Quando chegou, fez mais chá e preparou o almoço. À tarde praticamos na sala. Sentadas de mãos dadas, eu tentava reconhecer os sentimentos que vinham dela sem me deixar levar por eles. Errei várias vezes. Perto das cinco, eu já estava mais interessada no relógio do que no exercício.
 
 Pouco antes das seis, disse que queria descansar. Foram quase três horas de prática, eu estava exausta, mas acima de tudo ansiosa. Voltei ao quarto e encontrei Pedro e Filipo, um em cada ponta, distantes, sem se falar.
 
@@ -246,7 +248,35 @@ Ele continuou me olhando. Ignorei. Desci até a cozinha para beber água e olhei
 
 Na casa da Sra. Olívia não havia tomada nenhuma. O único fio da propriedade ficava no estábulo, ligado a uma bateria velha de caminhão, e ela fazia questão de que ele ficasse longe da casa. Eu tinha levado o meu celular até lá depois do almoço, para carregar, e agora fui buscá-lo com uma lanterna de querosene na mão. Leila, no fundo do estábulo, estava parada, de olhos abertos.
 
-O aparelho era o que meu pai tinha me dado no começo do ano, e eu o usava o tempo todo. Fiquei pensando nele. Provavelmente estava esperando notícias minhas, sem saber sequer onde eu dormira. Queria ouvir a sua voz, mas tinha medo de acabar revelando onde estávamos. Uma ligação ele rastrearia, uma mensagem curta talvez não. Escrevi: “Pai, sou eu, Jennifer. Estou bem, com amigos. Te ligo assim que puder. Te amo”. Fiquei olhando para o visor até aparecer a confirmação de envio.
+Havia tantas chamadas perdidas do meu pai que o nome dele ocupava quase toda a lista. Abri uma das mensagens. “Filha, voltei. Encontrei um homem morto aqui em casa. A polícia está aqui. Pelo amor de Deus, me liga.”
+
+Sentei num caixote. Papai tinha voltado da viagem e eu não estava lá para explicar nada. Lembrei de Mike caído na sala. Meu pai devia ter imaginado que eu também estava morta.
+
+Escrevi: “Pai, sou eu, Jennifer. Estou bem, com amigos. Não estou ferida. Te amo”. Fiquei olhando para o visor até aparecer a confirmação de envio.
+
+O telefone tocou pouco depois. Pai. Atendi.
+
+— Jennifer? Minha filha! Onde você tá?
+
+— Pai, eu tô bem.
+
+— Tem um homem morto dentro da nossa casa! Eu falei com os pais do Pedro, ninguém sabe onde vocês estão. Onde você tá? Me fala que eu vou te buscar.
+
+— O Pedro está comigo. Nós estamos bem.
+
+— Tem mais alguém aí? Você pode falar? Ninguém tá te obrigando a dizer isso?
+
+— Não, pai. Eu preciso ajudar meus amigos.
+
+— Filha, deixa que a gente resolve isso. A polícia tá procurando vocês. Você não precisa resolver nada sozinha.
+
+Tive vontade de contar tudo. Mas ele viria me buscar, e eu sabia do que o Cara-de-Larva era capaz. Já tinha visto um pai morrer por causa daquela criatura.
+
+— Eu prometo que vou voltar. Eu te amo, pai.
+
+— Jennifer, não desliga! Por favor, filha...
+
+Desliguei antes que começasse a chorar. Ele ligou de novo. E de novo. Escrevi que não estava sendo obrigada a ficar ali e que mandaria notícias. Ele não parou de ligar. Coloquei o aparelho no silencioso. Não suportava mais ouvir aquele toque sabendo que não tinha coragem de atender.
 
 Peguei o celular e saí sem olhar para trás.
 
@@ -264,7 +294,7 @@ Não respondi. Larguei o celular e me deitei. Pedro, escovando os dentes, me obs
 
 — Uma amiga?
 
-— A Mel Jones. Conheci pela internet. Peguei o número dela e a gente tem conversado até hoje.
+— A Mel Jones. Conheci pela internet. A gente tem conversado bastante.
 
 — E sobre o que vocês conversam? — perguntei, com um sorriso.
 
@@ -284,9 +314,17 @@ A expressão dele mudou. Vi um sorriso que nunca tinha visto naquele rosto.
 
 — De... São Roque — disse Pedro, devagar, sem me olhar.
 
-— Não é longe. Se a gente sair vivo dessa, vou com você até lá conhecer a sua Mel Jones — falei, rindo, e entreguei o celular.
+— Não é longe. Se a gente sair vivo dessa, vou com você até lá conhecer a sua Mel Jones — falei, rindo, e entreguei o celular. — Só não gasta todos os meus créditos. Preciso falar com meu pai.
 
 — Combinado.
+
+Ele digitou uma mensagem e ficou esperando. Quando o aparelho vibrou, sorriu de novo.
+
+— Ela quer saber se eu já almocei. Parece minha mãe.
+
+— Então responde que sim e me devolve o celular.
+
+Ele riu, terminou de escrever e me entregou o aparelho. A conversa tinha sido curta, mas foi a primeira vez naquele dia que o vi relaxar.
 
 Olhei para a cama do fundo e vi Filipo deitado de costas para nós, sozinho. Levantei e fui até ele.
 
@@ -304,17 +342,19 @@ Demorou. Depois ele se virou na cama e olhou para mim.
 
 — Que legal. Deve ser uma graça. — Ele deu um sorriso forçado. — Ela deve estar bem. Criança é esperta, ligeira.
 
-— É esperta, sim. Esperta até demais.
+— É esperta, sim. Esperta até demais. Eu tinha um mapa das constelações no quarto. Uma vez mostrei a ela as Três Marias. No dia seguinte descobri que tinha desenhado uma quarta estrela do lado. Disse que as três precisavam de mais uma amiga.
+
+Ele sorriu por um instante. Depois ficou olhando para o próprio pulso.
 
 — O que aconteceu de verdade na cidade? Como vocês se separaram?
 
 Filipo ficou com o olhar perdido.
 
-— Foi numa manhã comum. Meu pai no trabalho, a Manu na escola, eu em casa com meu avô. Então o céu escureceu e uma névoa desceu na rua. A Manu chegou em casa machucada, com medo, sem conseguir dizer o que tinha visto.
+— Foi numa manhã comum. Meu pai no trabalho, minha irmã na escola, eu em casa com meu avô. Então o céu escureceu e uma névoa desceu na rua. Ela chegou em casa machucada, com medo, sem conseguir dizer o que tinha visto.
 
 Ele fez uma pausa. Os olhos fixos em algum ponto distante, a memória arrastando.
 
-— Meu pai voltou correndo. Foi aí que a coisa apareceu dentro da sala. O Cara-de-Larva. Pegou a Manu pelo pescoço e levou.
+— Meu pai voltou correndo. Foi aí que a coisa apareceu dentro da sala. O Cara-de-Larva. Pegou minha irmã pelo pescoço e levou.
 
 — E o seu avô? Ontem você disse que a coisa o matou.
 
@@ -324,7 +364,7 @@ Ele demorou a responder. Quando o fez, falou olhando as próprias mãos.
 
 Não perguntei mais. Alguma coisa nele me avisou que era uma porta que só abria por dentro.
 
-— Meu pai e eu fugimos para a igreja, com os outros, e depois pela névoa, sem a Manu. Quando acordamos, estávamos na estrada, diante do arco da cidade. Nunca mais conseguimos entrar. Todas as vezes a gente encontrava ele. Ele não quer que ninguém entre nem saia de lá.
+— Meu pai e eu fugimos para a igreja, com os outros, e depois pela névoa, sem ela. Quando acordamos, estávamos na estrada, diante do arco da cidade. Nunca mais conseguimos entrar. Todas as vezes a gente encontrava ele. Ele não quer que ninguém entre nem saia de lá.
 
 Os olhos dele voltaram para mim, cheios de uma determinação cansada.
 

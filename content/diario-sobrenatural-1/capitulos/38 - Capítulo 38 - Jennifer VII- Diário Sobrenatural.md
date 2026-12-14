@@ -78,33 +78,13 @@ Foi como apertar um botão de choque nele. Vi a dor subir no rosto, mas vi tamb�
 
 Passei a semana afastada da escola. No domingo, arrumando o quarto, olhei para o banheiro de porta aberta e tive a impressão de um vulto no espelho. Fui até lá e parei diante do meu reflexo. A garota que me encarava parecia diferente da que quase se cortou de vez. O olhar ainda tinha sombra, mas havia algo novo, uma luz tímida. Menos apagada. Como se o buraco tivesse diminuído alguns centímetros.
 
-Sorri de leve para ela. E então, pelo reflexo, vi algo se mexer atrás de mim.
+Sorri de leve para ela. E então, pelo reflexo, vi minha mãe atrás de mim, como eu a lembrava dos dias bons: cabelo arrumado, roupa simples, sorriso triste.
 
-Virei rápido e a vi ao lado da cama. Minha mãe.
+Virei rápido. Não havia ninguém. Só a cama, a cortina parada e o silêncio do quarto. Meus olhos se encheram e as pernas ficaram bambas.
 
-Estava como eu lembrava dos dias bons: cabelo arrumado, roupa simples, sorriso triste. Meus olhos se encheram e as pernas ficaram bambas.
+— Sinto sua falta, mãe — sussurrei para o quarto vazio.
 
-— Achei que não ia mais ver vocês — falei, engolindo o choro.
-
-— Você tem um dom, filha — disse ela, a voz suave. — Sem ele, talvez vocês não tivessem conseguido.
-
-Ela falava do que a Luiza chamara de Selifa, que para mim sempre fora só um incômodo permanente: ver o que os outros fingem que não existe.
-
-— Sinto sua falta — falei.
-
-— Eu também, minha menina. Te devo desculpas por não ter sido a mãe que você esperava. Acho que hoje você entende um pouco mais.
-
-— Entendo, sim, mãe — respondi, com uma sinceridade que doeu.
-
-— Cuida do seu pai.
-
-— Tá bom. Prometo.
-
-Ela tocou meu rosto com a ponta dos dedos, secando as lágrimas de um jeito que eu nunca mais pensei sentir. Não houve frio nem toque de verdade, mas o coração reagiu como se houvesse.
-
-— Agora vai. Tem alguém te esperando na porta.
-
-Num piscar de olhos ela não estava mais ali. Ficou um silêncio diferente, de despedida, que não rasga, só aperta. Sequei o rosto com um pano da gaveta e desci correndo. Quando abri a porta, o Pedro estava lá, com a mão levantada, prestes a bater.
+Fiquei ali até o silêncio deixar de apertar. Quando ouvi passos no portão, sequei o rosto com um pano da gaveta e desci correndo. Quando abri a porta, o Pedro estava lá, com a mão levantada, prestes a bater.
 
 Os olhos dele estavam vermelhos, o rosto inchado, como se tivesse chorado mais do que dormido.
 
@@ -212,7 +192,7 @@ Ele demorou a responder.
 
 Assenti, embora a conclusão ainda me desse frio na barriga.
 
-— Acho que a Kelly passou esse tempo todo tentando entregar a pessoa que ele procurava.
+— A Kelly achava que tinha escolhido você. Mas e se ele preparou tudo para isso? A casa vazia do seu lado, vocês se encontrando... talvez ela nem soubesse que estava levando justamente quem ele queria.
 
 Junior olhou para a praça vazia.
 
@@ -260,7 +240,7 @@ Eu queria ter te conhecido sem nenhum desses segredos. Queria que a gente tivess
 
 Não sei o que vai acontecer quando tudo isso terminar. Talvez eu ainda consiga te dizer essas coisas olhando nos seus olhos. Se não conseguir, queria que soubesse: você me fez acreditar que eu ainda podia amar alguém.
 
-Te amo, meu Pavãozinho.
+Te amo, meu Cacatua.
 
 Kelly.”
 
@@ -277,19 +257,3 @@ Ele não respondeu. Ficou abraçado ao diário, chorando em silêncio. Pela prim
 Sorri de leve, me levantei e saí da pracinha. Junior ficou no banco, com o diário da Kelly apertado contra o peito e o próprio caderno no colo.
 
 Quando olhei para trás, ele ainda estava ali, de cabeça baixa. Um brilho avermelhado atravessou por um instante a lente dos seus óculos. Pisquei, e o reflexo já tinha sumido. Continuei andando.
-
-**Junior**
-
-Nos dias seguintes, voltei àquele caderno todas as noites. Não era como escrever meus romances. Neles, eu sabia o que os personagens precisavam fazer para chegar ao final. Naquele, eu sabia o que tinha acontecido e ainda assim não entendia como deixei chegar tão longe.
-
-Escrevi sobre a casa, sobre os Elos, sobre o medo de perder minha mãe. Escrevi o nome do Pedro e demorei antes de continuar. Tinha tanta coisa que eu queria dizer a ele e nenhuma que me parecesse suficiente. Quando cheguei à Kelly, a caneta parou mais vezes do que andou.
-
-Às vezes eu me lembrava de alguma coisa que alguém me contara. Anotava também, deixando claro o que eu tinha ouvido e o que tinha visto com meus próprios olhos. Não sabia todos os segredos de ninguém. E já tinha mentido o bastante pra mim mesmo para fingir que sabia.
-
-Na última página, escrevi o que aconteceu naquela noite. Não tirei meu nome de nenhuma parte. Depois fiquei olhando para a folha, esperando sentir que alguma coisa tinha terminado.
-
-Não senti. Eu sabia o que Agouro tinha feito comigo, mas ainda não entendia por que me escolhera. Por que eu?
-
-Fechei o caderno. Passei os dedos pelas duas palavras que havia escrito na capa: *Diário Sobrenatural*.
-
-Apaguei a luz da escrivaninha, mas deixei a do quarto acesa.

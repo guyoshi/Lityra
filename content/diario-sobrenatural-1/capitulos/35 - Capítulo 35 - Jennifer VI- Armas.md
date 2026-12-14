@@ -196,11 +196,11 @@ A raiva que eu escondia da Kelly encontrou outro alvo.
 
 — O que tinha de fazer? Condenar seis adolescentes para se livrar de um fardo em que o senhor mesmo se meteu? Fez o pacto. Matou a menina e o pai dela. Deixou seu filho espalhar Elos nas nossas casas. Foi o senhor que meteu a nós e à minha mãe nessa história.
 
-— Sua mãe morreu por descuido seu — ele cuspiu. — Já vocês tiraram a vida do meu Alex.
+— Sua mãe morreu num acidente, menina. Você mesma disse — ele cuspiu. — Já vocês tiraram a vida do meu Alex.
 
 — Calma, cara — Vinicius ergueu as mãos.
 
-Olhei para o velho e algo dentro de mim encaixou. Eu passara o tempo todo procurando culpados: meus pais, eu mesma, a Kelly, o Agouro. Francis estava ali, com uma arma na mão, confessando aos poucos tudo o que sabíamos. Era fácil apontar e dizer “é ele”. E mesmo assim, algo em mim cansou. De nada adianta escolher um culpado quando o sangue já foi derramado.
+Olhei para o velho e algo dentro de mim encaixou. Eu passara o tempo todo procurando culpados: meus pais, eu mesma, a Kelly, o Agouro. Francis estava ali, com uma arma na mão, fazendo o mesmo: procurando alguém que pagasse pela dor dele. Era fácil apontar e dizer “é ele”. E mesmo assim, algo em mim cansou. De nada adianta escolher um culpado quando o sangue já foi derramado.
 
 — Francis, escuta — falei, firme. — Não somos seus inimigos. O inimigo é o Agouro. O senhor, sua esposa, a minha mãe, todos somos vítimas dele.
 

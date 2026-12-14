@@ -6,27 +6,27 @@ Lembrei dela no palco, errando o início da música e depois cantando mais alto 
 
 Peguei o celular para mandar uma mensagem. Escrevi «Acordou, cantora?» e apaguei. Ficou infantil. Escrevi outra coisa. Apaguei também. Acabei ligando. Chamou até cair na caixa postal.
 
-Olhei para o notebook aberto na mesa. O artigo para a Paper continuava inacabado. Eu me aproximara de Jennifer por causa de Vila Velha, e na noite anterior sequer lembrara de lhe perguntar sobre aquilo. Não era um problema pequeno. O prazo terminava no sábado e eu ainda não tinha a matéria que prometera.
+Olhei para o notebook aberto na mesa. O artigo para a Paper continuava inacabado. Eu me aproximara de Jennifer por causa de Vila Velha, e na noite anterior sequer lembrara de lhe perguntar sobre aquilo. Não era um problema pequeno. O prazo terminava no domingo e eu ainda não tinha a matéria que prometera.
 
 Tentei ligar outra vez. Nenhuma resposta.
 
-Se ela decidisse nunca mais falar comigo depois daquela noite, eu sentiria falta da garota, não apenas da história. E isso me assustou mais do que eu queria admitir.
+Se ela decidisse nunca mais falar comigo depois daquela noite, eu sentiria falta dela. Não seria só pela matéria. Eu não esperava me importar tanto.
 
 Levantei para beber água e, ao passar diante da porta espelhada de um armário do corredor, desviei o olhar antes de me ver, como sempre. Não foi suficiente. No canto do vidro, por um segundo, dois pontos claros, altos demais. Eu não parei. Contei até dez com os olhos no chão e, quando voltei a olhar, havia só o corredor escuro e a minha sombra comprida. Ele nunca vinha de dia. Vinha quando eu cansava.
 
 Queria falar com ela sobre Vila Velha, sim. Também queria saber se tinha chegado em segurança, se estava bem e se ainda se lembrava do que dissera debaixo da ponte. Talvez fosse melhor começar por essa parte. 
 
-Levantei, lavei o rosto, prendi o cabelo com mais força do que o necessário e desci com o notebook debaixo do braço. A manhã passou num ritmo que eu gosto: tela, anotações, pesquisa, rascunho. Escrevi títulos possíveis, subtítulos, ganchos. “O massacre que a cidade esqueceu.” “A verdade que ninguém contou sobre Vila Velha.” “O diário de Vila Velha.” Montei versões como quem monta uma armadilha elegante, não para ferir, mas para capturar atenção.
+Levantei, lavei o rosto, prendi o cabelo com mais força do que o necessário e desci com o notebook debaixo do braço. A manhã passou num ritmo que eu gosto: tela, anotações, pesquisa, rascunho. Escrevi títulos possíveis, subtítulos, ganchos. “O massacre que a cidade esqueceu.” “A verdade que ninguém contou sobre Vila Velha.” “O diário de Vila Velha.” Nenhum dos títulos me agradou por inteiro.
 
 Ao meio-dia, o cheiro de comida me puxou para a cozinha. Jason já estava lá, sentado como se a casa fosse dele, com livros e apostilas espalhados na mesa. Tinha feito dois vestibulares, esperava os resultados e continuava se preparando para uma terceira prova. Uma das listas, a da FMU, devia sair a qualquer momento. Se eu perguntasse de novo, ele provavelmente começaria a roer a mesa.
 
 A Sra. Tereza polia a mesa de jantar com movimentos circulares, lentos, respeitosos. Ela fazia isso com tudo, como se o brilho pudesse segurar as coisas no lugar. Jason reclamou de uma questão de biologia, disse que tinha estudado aquilo a semana inteira e agora não conseguia lembrar nem o nome do assunto. Eu disse que, se o examinador visse a cara dele, daria pontos por esforço. Ele riu. Era bom ouvir aquela risada naquela casa.
 
-Com ele eu não precisava calcular, e isso me incomodava mais do que eu admitia.
+Ao passar pelo calendário na parede, lembrei que era sábado. Diego tinha aquele encontro com Olga. Pensei em perguntar a Jason se conhecia alguém com esse nome, mas ele estava tão preocupado com as provas que deixei para depois.
 
 Após comer, subi com a promessa de continuar trabalhando, mas o corredor do andar de cima parecia mais frio do que de manhã, como se o sol não alcançasse aquela parte. Foi ali que ouvi o celular tocar.
 
-Eu atendi antes do terceiro toque, já com a voz preparada — firme, levemente impaciente, a voz de quem é importante e tem pressa.
+Atendi antes do terceiro toque.
 
 — Alô?
 
@@ -158,7 +158,7 @@ Pausei no quadro da porta aberta e olhei até os olhos doerem. Passei um ano tre
 
 — Eu sei — Jennifer respondeu. — Por isso nunca mostrei pra ninguém.
 
-Devolvi o aparelho com mais cuidado do que pretendia. Era a matéria com risco que o entrevistador tinha pedido, e eu a tinha na mão. Também era a prova que podia salvar ou enterrar um garoto, e eu ainda não sabia qual dos dois eu seria capaz de fazer com ela.
+Devolvi o aparelho com mais cuidado do que pretendia. Ali estava parte do material de que eu precisava para a seleção da Paper. Também era a prova que podia salvar ou enterrar um garoto, e eu ainda não sabia qual dos dois eu seria capaz de fazer com ela.
 
 Eu não precisei pensar no que dizer.
 
@@ -204,7 +204,7 @@ Quando ela terminou de se vestir, saiu para o quarto. Alguns minutos depois, est
 
 Ela parou no meio do tapete e ficou imóvel.
 
-— Alguma coisa errada, bebê? — perguntei, usando o tom que costuma acalmar pessoas nervosas e distrair pessoas perigosas.
+— O que foi, bebê? — perguntei.
 
 — Tem alguma coisa errada — ela disse, num fio de voz. — Um tipo de… energia… ruim aqui.
 
@@ -212,16 +212,16 @@ Eu ia responder, mas não tive tempo. Lá em baixo, uma porta bateu com força s
 
 Diego.
 
-Eu senti antes de ouvir a voz dele. A casa inteira pareceu alinhar os ombros, como se o dono tivesse chegado e tudo precisasse voltar a ser impecável.
+Reconheci os passos dele no saguão.
 
 Levei o dedo aos lábios e falei baixo, firme, sem espaço para discussão:
-— Silêncio. Qualquer som. Qualquer som mesmo. Ele não pode saber que vocês estão aqui.
+— Não façam barulho. Ele não pode saber que vocês estão aqui.
 
 Desci antes que alguém pudesse me seguir. No saguão, Diego já estava tirando o casaco, movimentos largos e confiantes. O sorriso dele surgiu quando me viu. 
 
 — Glenda — disse, arrastando meu nome como se fosse um elogio. — Sempre tão elegante. Achei que estaria trabalhando em seu quarto. 
 
-— Boa noite — respondi, neutra. Nem fria, nem doce. O meio exato. — Vim apenas ver se tinha algo para comer. 
+— Boa noite — respondi. — Vim apenas ver se tinha algo para comer. 
 
 Ele se aproximou um pouco mais do que o necessário. Eu não recuei. 
 
@@ -243,65 +243,71 @@ O silêncio que veio depois foi denso, como um copo pousado com força numa mesa
 
 O puxão veio sem aviso. A mão dele agarrou meu cabelo perto da nuca, força suficiente para me obrigar a inclinar a cabeça. A dor foi aguda, limpa, mas eu não gritei. 
 
-— Ei… Não gosto deste tom de voz — ele rosnou, perto do meu ouvido. — E não gosto de quem fala neste tom comigo. Ainda mais… uma menina. 
+— Não fale comigo nesse tom, Glenda — disse ele, quase no mesmo volume de antes. — Não vou pedir outra vez. 
 
-Meus olhos caíram na bancada da cozinha aberta ao lado do saguão. A faca estava ali, lâmina refletindo a luz amarela do lustre. Um movimento simples. Um gesto rápido. Eu calculei o ângulo, a distância, o tempo. Eu podia. Mas não fiz.
+Olhei para a escada. Jennifer estava lá em cima.
 
-Ele soltou meu cabelo com um empurrão leve, como se estivesse devolvendo algo que era dele. Se endireitou, ajeitou a camisa, recuperando a máscara.
+Ele soltou meu cabelo. Olhou para a própria camisa e ajeitou a gola como se nada tivesse acontecido.
 
-Eu respirei uma vez, inteira, e então fiz o movimento que ele não esperava. Puxei-o pela camisa e o beijei.
+Ainda doía onde ele tinha puxado meu cabelo.
 
-Foi rápido, calculado, sem entrega. Um beijo que não pedia, afirmava. Ele hesitou por meio segundo, o tempo exato em que o controle troca de mãos, e então correspondeu, seguro de si, como quem acredita ter vencido.
+— Desculpa, tio. Não precisava ter falado daquele jeito.
 
-Quando me afastei, ele sorriu com triunfo.
+Segurei o braço dele. Ele ergueu meu rosto e me beijou. Quando me soltou, dei um passo para trás. Ele sorriu.
 
 — Não quero que meu filho saiba disso, ok? — disse. — É o nosso segredo. 
 
-Eu sorri e assenti de volta. 
+Assenti.
 
-— Eu só… tive um dia difícil — falei. 
+— Eu só… tive um dia difícil — falei.
 
 Ele pareceu gostar disso. Gostou demais. Passou por mim, caminhando em direção ao corredor, e antes de subir parou, como se se lembrasse de algo importante.
 
-— Hoje à noite eu vou trabalhar lá em cima — disse, sem olhar. — Vou precisar de silêncio absoluto. Não quero você fora do seu quarto. 
+— Hoje à noite vou trabalhar no meu quarto — disse, sem olhar. — Não quero ninguém no último andar. 
 
 — Claro — respondi.
 
-Esperei. Contei o tempo pelos batimentos do pulso até ter certeza de que ele estava instalado onde quer que fosse o “trabalho” dele. Só então voltei para o quarto, fechando a porta com o cuidado de quem não quer acordar um predador.
+Esperei até não ouvir mais os passos dele e voltei para o quarto.
 
 Jennifer e Pedro dormiam. Pedro respirava pesado, exausto, e Jennifer se mexia de vez em quando, como se fugisse de algo mesmo dormindo. Filipo estava deitado de olhos abertos. Me sentei na cadeira, sem acender luz.
 
-— Quantos dias até ela estar pronta? — ele perguntou baixo, sem se virar. — A Jennifer. Quantos?
+— Ela voltou a respirar normalmente? — ele perguntou, olhando para Jennifer.
 
-— Não sei.
+— Voltou. Mas precisa dormir.
 
-— Meu pai também achava que dava para esperar o momento certo. — A voz dele era medida, quase de planilha. — Toda vez que eu durmo, eu a vejo. Cada noite a mais é uma noite dela lá dentro.
+Filipo sentou na beira da cama.
 
-Não respondi. Ele ficou um tempo calado, e depois:
+— Posso usar um telefone amanhã? Quero descobrir quais ônibus vão até perto de Alvorada. Se eu esperar mais, nem sei se vou encontrá-la viva.
 
-— Obrigado por abrir a porta, Glenda. Mas não me peça pra gostar de esperar.
+— A Jennifer quase morreu hoje. Não vai sair daqui amanhã de manhã.
+
+— Eu sei. Não quero que isso aconteça de novo. Vou procurar outro jeito de chegar lá.
+
+— Tudo bem.
+
+— Obrigado por receber a gente.
 
 Ele virou de costas. Não demorou a adormecer.
 
-E eu continuei ali. O ruído veio depois da meia-noite. Não foi alto. Foi específico: um arrastar curto, seguido de um estalo seco, como madeira antiga sendo forçada.
+E eu continuei ali. Pouco depois da meia-noite, ouvi um ruído baixo, algo se arrastando por um instante, seguido de um estalo seco, como o de madeira antiga sendo forçada.
 
 Levantei sem pensar e destranquei a porta. O corredor estava escuro, iluminado apenas pelo brilho distante de um abajur no andar de baixo. Saí de fininho. Outro ruído, vindo do andar de cima.
 
-Subi as escadas com passos contidos, contando cada degrau. O som vinha de uma das portas ao lado do salão de jogos. A porta que eu nunca tinha visto aberta. Parei a alguns metros, coração acelerado, e então a maçaneta girou lentamente.
+Subi as escadas com passos contidos, contando cada degrau. O som parecia vir da suíte de Diego. Parei no corredor, perto da entrada do salão de jogos. Quando a maçaneta do quarto dele se moveu, senti um frio no estômago.
 
-Não esperei ver o que havia do outro lado. Diego me mandara ficar no quarto, e eu não pretendia ser encontrada naquele corredor.
+Não esperei ver o que havia do outro lado. Ainda me doía a nuca. Não queria que ele me encontrasse ali.
 
-Virei e corri de volta para o quarto, fechando a porta com cuidado demais para quem estava fugindo. Me apoiei nela, o peito arfando.
+Virei e corri de volta para o quarto. Fechei a porta. Me apoiei nela, o peito arfando.
 
 Quando levantei os olhos, Jennifer estava sentada na cama, me observando no escuro.
 
 — O que houve? — perguntou. 
 
-Eu me aproximei e deixei a mão pousar no braço dela, firme, como quem ancora.
+Sentei ao lado dela e segurei seu braço.
 
-— Achei que tinha ouvido alguma coisa lá fora — menti, com a naturalidade de quem já treinou essa frase. — Não era nada.
+— Achei que tinha ouvido alguma coisa lá fora. Não vi ninguém.
 
-Ela me olhou por um segundo longo demais para uma mentira simples. Eu retribuí com um gesto pequeno, cuidadoso, passando os dedos pelos cabelos dela.
+Jennifer continuou me olhando. Passei os dedos pelos cabelos dela.
 
 — Volte a dormir — disse. — Descanse.
 
@@ -315,6 +321,6 @@ Jennifer não respondeu. Os olhos encararam o teto e tentei imaginar o que ela p
 
 — Eu vi mais uma coisa — ela continuou, a voz baixa, mas firme. — Você.
 
-Meu corpo não reagiu. Minha mente, sim.
+Olhei para ela.
 
 — Você estava deitada, com medo — disse ela, sem rodeios, apenas descrevendo. — E não estava sozinha. Tinha um homem com você. Um homem mais velho. 

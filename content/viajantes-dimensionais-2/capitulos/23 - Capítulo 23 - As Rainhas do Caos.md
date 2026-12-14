@@ -346,7 +346,7 @@ Beatriz estava tão cansada que a boca saiu mole. Levantou a palma aberta, devag
 
 — Toca aqui.
 
-Bruno olhou a mão dela. Era o gesto dele, aquele que fazia com Velho-Sábio todas as vezes e que ninguém nunca tinha pedido de volta. A respiração dele saiu dividida entre um riso e um soluço, e ele bateu a palma na dela, de leve, como quem toca em vidro.
+Bruno olhou a mão dela. Era o gesto dele, aquele que costumava fazer com Velho-Sábio e que ninguém nunca tinha pedido de volta. A respiração dele saiu dividida entre um riso e um soluço, e ele bateu a palma na dela, de leve, como quem toca em vidro.
 
 — Você me assustou — disse.
 

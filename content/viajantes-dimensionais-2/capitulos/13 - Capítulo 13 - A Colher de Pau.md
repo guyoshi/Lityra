@@ -182,9 +182,9 @@ Grimaldus abriu outro papel. O selo cinza tinha sido marcado com uma linha verme
 
 — Duas crianças desapareceram! — Bruno deu um tapa no papel. — O que mais eles precisam?
 
-— Um destino verificável, segundo Lucan — respondeu Grimaldus. — Eu já contestei essa exigência numa situação com menores desaparecidos. Tenho a cópia do pedido e o nome do funcionário que recebeu. Beker bloqueou os registros completos; sem esses registros, o gabinete de Lucan diz que não há destino suficiente para liberar uma expedição.
+— Um destino verificável, segundo Lucan — respondeu Grimaldus. — Eu já contestei essa exigência numa situação com menores desaparecidos. Tenho a cópia do pedido e o nome do funcionário que recebeu. O acesso aos registros completos está restrito durante a investigação; sem eles, o gabinete de Lucan diz que não há destino suficiente para liberar uma expedição.
 
-— Então um impede vocês de descobrir e o outro exige que descubram primeiro — disse Banjo.
+— Então vocês precisam descobrir pra onde eles foram, mas não podem olhar os registros que ajudariam a descobrir? — perguntou Banjo.
 
 Grimaldus parou de escrever.
 
@@ -268,7 +268,7 @@ Estava escuro. Farol se enrolara em volta da bola amarela, esquecida no banco, e
 
 — Às cinco da manhã? — perguntou Bruno.
 
-— Às cinco. Vocês ficaram um ano na Terra sem praticar. Não dá pra recuperar tudo em poucos dias, mas precisamos começar. Sei que não vão gostar do horário.
+— Às cinco. Vocês já sabem o que fazer com a magia. Agora precisam estar preparados para usar o que aprenderam numa travessia de verdade. Sei que não vão gostar do horário.
 
 — Pô, às cinco eu ainda tô sonhando — reclamou Bruno, sem conseguir sorrir.
 
@@ -310,9 +310,9 @@ Apoiou duas tábuas numa pedra baixa e fez uma terceira ficar suspensa na ponta 
 
 Bruno estendeu as mãos sem discutir. O gelo apareceu como uma lâmina fina, branca, sob a madeira. Banjo ergueu a tábua, e a corda afrouxou. A princípio conseguiram mantê-la imóvel.
 
-Velho-Sábio pousou um saco de areia em cima.
+Velho-Sábio pousou um saco de areia em cima e puxou a corda de lado, simulando um apoio que cedesse durante uma travessia.
 
-O peso fez a tábua inclinar. Banjo tentou segurá-la com mais força; o gelo de Bruno engrossou de repente e partiu-se. O saco caiu. Eshley esticou os braços e conseguiu amortecer a queda antes que ele batesse nas lajotas.
+Banjo compensou o movimento no ar, mas a base de gelo de Bruno engrossou de repente e partiu-se. O saco caiu. Eshley esticou os braços e conseguiu amortecer a queda antes que ele batesse nas lajotas.
 
 — Se fosse a Bia, eu tinha deixado ela cair — disse Banjo, olhando para o saco.
 
@@ -322,7 +322,7 @@ Velho-Sábio tirou a corda do chão e a entregou a Bruno.
 
 — Vocês estavam tentando fazer tudo sozinhos. Em uma passagem estreita, isso pode ser o que derruba o grupo inteiro.
 
-Recomeçaram. Desta vez Denis avisou que a madeira estava cedendo antes que Banjo sentisse a vibração; Amadou manteve uma faixa de luz fixa sobre o vão, para os outros enxergarem a borda. Bruno não engrossou o gelo quando o peso aumentou. Banjo soltou um pouco da força em vez de apertar mais.
+Recomeçaram. Desta vez Denis avisou que a madeira estava cedendo antes que Banjo sentisse a vibração; Amadou manteve uma faixa de luz fixa sobre o vão, para os outros enxergarem a borda. Bruno não engrossou o gelo quando o peso aumentou. Banjo acompanhou o movimento da tábua para mantê-la nivelada.
 
 O saco atravessou o vão sem cair.
 

@@ -186,7 +186,7 @@ Meus olhos se encheram de lágrimas. Sentei, peguei os óculos com as mãos trê
 
 Virei-me para Ingrid.
 
-— Eu trouxe o Junior, como você pediu. Agora diga ao seu senhor que eu quero ver o meu irmão. E, por favor, não faça mal a ele.
+— Eu trouxe alguém, como você pediu. É o Junior. Agora diga ao seu senhor que eu quero ver o meu irmão. E, por favor, não faça mal a ele.
 
 — Eu não preciso chamá-lo — respondeu Ingrid, com voz de vento em folhas secas. — Ele já está aqui.
 

@@ -1,4 +1,4 @@
-Eu não dormi de domingo para segunda. Fiquei a noite inteira virando na cama, ouvindo passos na casa e pensando no que tinha acontecido com Kelly.
+No ano anterior, depois do enterro da Kelly, não dormi de domingo para segunda. Fiquei a noite inteira virando na cama, ouvindo passos na casa e pensando no que tinha acontecido com Kelly.
 
 Também pensei em minha mãe. Fiquei inventando respostas para discussões que já tinham terminado, porque sou ótima nisso: encontro a frase perfeita horas depois, quando não serve mais para nada.
 
@@ -8,7 +8,7 @@ Depois voltei ao meu quarto e comecei a arrumar a mala. Se continuasse ali, acab
 
 Ainda estava escuro quando comecei a escolher o que levar. Não podia carregar o quarto inteiro, nem queria deixar a minha mãe pensar que eu voltaria no dia seguinte para buscar o resto.
 
-Coloquei na mala um livro, O Vermelho e o Negro. Nem sei por que peguei. Não sou do tipo que guarda lembrancinha pra chorar depois, mas aquele livro, naquela hora, era o único pedaço dela: um objeto com peso, capa, cheiro, marca de dedo no canto da página.
+Coloquei na mala o diário da Kelly. O livro de que ela tanto gostava eu tinha deixado no túmulo. O diário ainda estava comigo, com as páginas que eu não tivera coragem de terminar de ler.
 
 Guardei as notas que peguei na gaveta da minha mãe, e fechei a mala com força. Se a minha mãe ouvisse, ótimo.
 
@@ -24,11 +24,11 @@ Olhei pra ela e avaliei quanta energia eu teria que gastar naquela conversa.
 
 — Quem sou eu pra te impedir? Você tem sua própria opinião, sabe o que quer fazer da vida.
 
-Aquilo saiu com um tom tão ensaiado que me deu vontade de aplaudir. Quase.
+Tive vontade de aplaudir aquele discurso, mas me contive.
 
 — Que ótimo que você sabe disso — eu respondi, só pra ver se ela sustentava a pose.
 
-Ela sustentou. Porque ela sempre sustenta. Mesmo quando está errada.
+Minha mãe manteve a pose. Nunca admitia que estava errada.
 
 — Você não tem pra onde ir, Priscila — ela disse, cruzando os braços.
 
@@ -40,7 +40,7 @@ Ela tomou aquele jeito de quem vai puxar uma arma antiga que adora usar porque j
 
 Ah, não. Eu juro que quase revirei os olhos com tanta força que senti o crânio reclamar.
 
-Minha mãe apoiou a mão no batente como quem prepara o palco. A voz ficou mais lenta, mais “maternal”, daquele jeito ensaiado que ela usa quando quer que eu me sinta culpada por existir.
+Minha mãe apoiou a mão no batente. Conhecia aquele tom de voz. Lá vinha alguma história de quando eu era pequena.
 
 — Você tinha dois anos, Priscila. Dois. Seu pai te levou ao parque num domingo de manhã, porque você estava… impossível em casa. E você não queria ir. Você queria ir numa loja de brinquedos, lembra? Você era obcecada por aquelas casinhas de boneca.
 
@@ -50,7 +50,7 @@ Minha mãe apoiou a mão no batente como quem prepara o palco. A voz ficou mais 
 
 Ela começou como quem conta uma tragédia histórica.
 
-— Seu pai tentou conversar com os pais da menina, mas ninguém sabia de quem ela era. E eu… eu fiquei preocupada, porque naquela época a gente não deixava você se aproximar de qualquer criança. A gente não sabia quem eram os pais, não sabia que tipo de gente era, se era seguro. Eu disse pro seu pai: “não deixa, a gente não conhece”. E você… você ficou com raiva. Raiva mesmo.
+— Seu pai tentou conversar com os pais da menina, mas ninguém sabia de quem ela era. E eu… eu fiquei preocupada, porque naquela época a gente não deixava você se aproximar de qualquer criança. A gente não sabia quem eram os pais, não sabia que tipo de gente era, se era seguro. Eu disse pro seu pai: “não deixa, a gente não conhece”. E você… você ficou furiosa.
 
 Eu fiquei ali parada, com a mão na mala, olhando pra ela. Era tão absurdo que nem consegui responder.
 
@@ -64,7 +64,7 @@ Ela olhou pra mim: aquela lembrança era o certificado de origem do meu caráter
 
 — Nossa, que novidade. Eu era uma criança — eu respondi. — Criança faz birra. Eu não sabia que era crime.
 
-— Você não era só birra. Você tinha um jeito… Desde pequena, quando você não tinha o que queria, você fazia birra ou quebrava alguma coisa pra conseguir — ela respondeu, com aquela certeza irritante de quem acha que está fazendo um diagnóstico. — Foi ali que eu entendi que se a gente não fosse duro com você, você ia crescer achando que o mundo existe pra te obedecer. Se tornaria uma garota mimada.
+— Não foi só daquela vez, Priscila. Você quebrava as coisas quando não conseguia o que queria. Seu pai e eu ficávamos sem saber o que fazer. Achávamos que, se não fôssemos firmes, você ia crescer mimada.
 
 Ela fez uma pausa antes de “mimada” como quem carimba uma caixa.
 
@@ -80,7 +80,7 @@ Eu senti o estômago embrulhar, não de tristeza, de ódio.
 
 — A sua irmã… — ela rebateu, subindo o tom. — Ela te amava!
 
-— Sim, ela me amava, e eu a amava. A questão aqui é que você nunca me amou igual — eu devolvi, sem pensar. E odiei ter dito, porque eu odeio entregar esse tipo de frase.
+— Sim, ela me amava, e eu a amava. A questão aqui é que você nunca me amou igual — eu devolvi, sem pensar. Assim que terminei, quis retirar o que tinha dito. Não queria que ela soubesse o quanto aquilo ainda me machucava.
 
 Minha mãe ficou um segundo em silêncio. E, quando falou, foi com aquela voz de quem se acha superior até chorando.
 
@@ -98,9 +98,9 @@ Eu sabia quem tinha disparado contra a Kelly. Minha mãe não. E tinha sido eu q
 
 — Você tá indo embora porque é egoísta — ela falou, e a palavra veio com gosto. — Porque só pensa em você. Porque não consegue olhar pra ninguém além do próprio umbigo. E agora… agora, no momento em que mais precisamos uma da outra… você tá me abandonando.
 
-Eu ri. Não foi riso feliz: foi o riso de quando alguém fala algo tão fora da realidade que o corpo precisa aliviar a tensão pra não quebrar um prato.
+Dei uma risada. Tive vontade de jogar a mala no chão.
 
-— Você me abandonou a vida inteira, Karen. E agora, porque percebeu que tá perdendo mais uma filha, decidiu inventar historinha, diagnóstico, “padrão”, qualquer coisa, pra justificar que não teve escolha.
+— Agora você tá preocupada comigo, Karen? Engraçado. Quando a Kelly tava aqui, parecia que eu só servia pra dar trabalho.
 
 Ela abriu a boca pra rebater, mas eu continuei, porque eu não ia deixar ela comandar o ritmo daquela conversa também.
 
@@ -180,7 +180,7 @@ E, mesmo assim, eu comecei a girar em torno de uma pessoa só.
 
 — Tô indo — eu respondi, indo pro salão.
 
-E quando eu vi o cliente na última cadeira, o susto foi automático, idiota, e eu odiei ter sentido aquilo.
+E quando eu vi o cliente na última cadeira, levei um susto que preferia não ter demonstrado.
 
 — Jason? — eu perguntei, porque não tinha como não perguntar.
 
@@ -190,23 +190,23 @@ Claro que ele estava do mesmo jeito: postura arrumada, olhar firme, sorriso cert
 
 Isso, em vez de me acalmar, me deixava mais desconfiada.
 
-— É claro que você voltou pra me ver. Você me ama — eu disse rindo, porque sarcasmo é a minha melhor defesa contra qualquer coisa que pareça sentimento.
+— É claro que você voltou pra me ver. Você me ama — brinquei.
 
 — O que você tem aí pra vegetarianos?
 
 — O quê? Você é vegetariano?
 
-— É claro que não. Só perguntei porque, com tanta carne na minha frente, achei que só sobrariam as opções vegetarianas.
+— Não. Tô tentando impressionar a garçonete, mas acho que ela prefere um cara que coma hambúrguer.
 
-Eu levei a mão ao rosto e ri. Ri de verdade, porque a piada era idiota o suficiente pra ser boa. E ele ficou ali, sorrindo, como se tivesse o direito de me desarmar daquele jeito.
+Levei a mão ao rosto e ri. Que cantada ridícula.
 
 — Pri… fica anotando aí, vai. Não quero que seu chefe brigue com você — ele falou baixo, rápido. — Me traz qualquer hambúrguer e qualquer bebida pra viagem. Que horas você sai?
 
-— Às dezoito… — eu respondi e detestei a minha hesitação. — Por quê?
+— Às dezoito… — respondi, tentando recuperar a firmeza. — Por quê?
 
 — Tava pensando… a gente podia sair, dar uma volta pelo bairro.
 
-Eu senti alguma coisa subir no peito e tratei imediatamente como irritação, porque irritação é segura. Irritação eu sei controlar.
+Baixei os olhos para o bloquinho. Não ia dar a ele o prazer de me ver sorrir.
 
 Meu Deus. Jason me chamando pra sair.
 
@@ -216,7 +216,7 @@ Então, com uma cara que eu sei que estava ridícula, porque eu tenho consciênc
 
 — Não vai rolar.
 
-E o rosto dele mudou por meio segundo. Um micro-desapontamento, um detalhe. E eu odiei perceber.
+O sorriso dele diminuiu. Preferia não ter reparado.
 
 Eu mudei de assunto rápido, antes que eu mesma me traísse.
 
@@ -250,7 +250,7 @@ Ouvi o motor acelerar. O carro me alcançou, os vidros baixaram, e quando eu vi 
 
 — Você me assustou. Você ficou me seguindo. Ficou maluco?
 
-— Entra, Pri.
+— Desculpa. Quer uma carona?
 
 Revirei os olhos, mas entrei. Eu morava na rua de trás, sim. Isso não impedia um carro preto de parecer ameaça num país onde ameaça é rotina.
 
@@ -268,17 +268,17 @@ Só então olhei direito para o carro. Bancos de couro, painel cheio de botões,
 
 — Seu pai tem bom gosto. E bastante dinheiro, pelo visto.
 
-— Ele gosta de carros — Jason disse, como se isso explicasse tudo.
+— Ele gosta de carros — Jason disse. — E vive me pedindo pra buscar gente. Pelo menos não preciso ficar pedindo as chaves toda vez que quero sair.
 
 Olhei de novo para o painel. Eu conhecera o Jason de uniforme, mochila e conversa de corredor. Nunca tinha pensado em perguntar quanto custava a vida dele fora da escola. Agora estava começando a desconfiar.
 
 — Pra casa.
 
-— Não vai, não. — Ele disse isso com tanta naturalidade que pareceu que o “não” era dele. — Vou te levar pra um lugar melhor.
+— Eu queria te mostrar um lugar, mas, se você preferir ir pra casa, eu te deixo lá.
 
 — Jason…
 
-— Tá tudo bem?
+— É sério. Você que sabe.
 
 Olhei pra ele de lado e avaliei os prós e contras de deixar um garoto bonito desmontar minhas regras numa segunda-feira.
 
@@ -337,11 +337,11 @@ Eu segui. Naquela noite eu permitia coisas que nem a mim mesma eu permitia.
 
 Lá dentro era aconchegante, música ao vivo, mesas espalhadas, gente em pé bebendo e rindo alto como se o mundo não tivesse enterrado ninguém um ano atrás. Tinha enfeite de cantor no balcão, um grupo de rosto pintado como Kiss, e uma figura do Freddie Mercury que parecia me olhar com julgamento pessoal.
 
-Uma banda cover tocava e a galera cantava junto, como se fosse obrigatório. Eu nunca tinha ido num lugar daqueles. Nem idade eu tinha, tecnicamente.
+Uma banda cover tocava e a galera cantava junto. Eu nunca tinha ido num lugar daqueles.
 
-— Boa noite, querem uma mesa? — o garçom perguntou, com bloquinho na mão, porque 2003 ainda fingia que papel resolvia o mundo.
+— Boa noite, querem uma mesa? — perguntou o garçom, tirando um bloquinho do bolso.
 
-— Não. A gente fica em pé — Jason respondeu. — Traz duas taças de Bloody Mary.
+— Acho que vamos ficar em pé. Você quer experimentar um Bloody Mary, Pri?
 
 Eu olhei pra ele como se ele tivesse acabado de cometer um crime.
 
@@ -351,11 +351,11 @@ Eu olhei pra ele como se ele tivesse acabado de cometer um crime.
 
 — Não sou habituada com bebida alcoólica, Jason.
 
-— Então vai esquentar um pouco.
+— Se não gostar, eu bebo. Pode pedir outra coisa.
 
 Ele sorriu. Aquele sorriso que parece que já conhece a sua fraqueza e só espera você admitir. A gente ficou. Bebeu. Dançou. E eu, que passei um ano inteiro controlando cada coisa que eu dizia e fazia, comecei a me soltar. Comecei a rir de verdade. Comecei a cantar junto quando tocou Don’t Stop Me Now. Comecei a rodar no meio da multidão como se eu fosse uma pessoa normal.
 
-Isso deveria ser bom. E era. E eu odiei por isso.
+Estava me divertindo, embora uma parte de mim preferisse não ter gostado tanto daquela noite.
 
 Porque eu sabia exatamente de onde vinha aquela necessidade. Vinha de um vazio que eu fingia que não existia. Vinha de noites em que eu sentava na minha casa silenciosa e ficava olhando pra parede, esperando o sono me salvar, e o sono não salvava.
 
@@ -379,13 +379,21 @@ Ele entrou primeiro. Lá dentro era escuro, sujo, com aquele cheiro de coisa par
 
 — Jason… vamos embora.
 
-— Shh — ele pediu, como se a polícia ouvisse nossos pensamentos.
-
-Eu puxei o braço dele.
+Ele parou quando puxei o braço dele.
 
 — Eu não gosto de lugar abandonado.
 
-Ele fingiu que não ouviu e foi até uma porta nos fundos. Abriu. Era uma escadaria, tipo saída de emergência. Escada subindo até o nada, porta em cada andar.
+— Tá. Se quiser voltar, a gente volta. Eu só queria te mostrar a vista lá de cima.
+
+Olhei para a escada ao fundo.
+
+— A vista é tão boa assim?
+
+— Acho que sim.
+
+— Espero que valha a pena.
+
+Ele foi até a porta nos fundos e abriu. Era uma escadaria, tipo saída de emergência. Escada subindo até o nada, porta em cada andar.
 
 Jason começou a subir, puxando minha mão.
 
@@ -399,15 +407,15 @@ Ele subiu como se isso fosse divertido.
 
 Eu subi porque, por algum motivo, eu não queria ser a única a dizer “não” naquela noite. Eu estava cansada de dizer não pra tudo. Eu estava cansada de ser a pessoa que se protege o tempo inteiro.
 
-Quando eu olhava pra baixo, meu estômago embrulhava, o enjoo subindo quente. E fiquei com raiva de estar fraca, porque eu odeio depender do meu corpo pra me impedir de fazer alguma coisa.
+Quando eu olhava pra baixo, meu estômago embrulhava, o enjoo subindo quente. Fiquei irritada por não conseguir aproveitar a vista sem passar mal.
 
 — Jason… é sério. Eu tô enjoada.
 
-— Só mais um pouco. A gente tá chegando.
+— Quer parar um pouco? Falta só um lance.
 
 — Chegando onde? A gente tá dentro de um prédio abandonado, no escuro, subindo sem parar…
 
-— Você vai ver. Só confia em mim.
+— O terraço. É ali em cima.
 
 Eu quase ri de nervoso, mas não ri. Eu só continuei.
 
@@ -425,7 +433,7 @@ E soltou no meio do caminho, indo até o beiral como se fosse invencível.
 
 Ele subiu de costas na mureta e abriu os braços. E gritou. Um grito de alegria tão idiota e tão livre que eu soltei um risinho apesar de mim.
 
-— A vida é curta demais pra viver sem emoção — ele disse.
+— Vai, Pri! Olha a vista daqui!
 
 — E vai ser mais curta ainda se você cair. Desce daí.
 
@@ -433,9 +441,7 @@ Eu fui até ele pra puxar. Puxei forte demais. Ele veio parar na minha frente.
 
 Perto demais.
 
-O corpo dele e o meu ficaram colados num espaço pequeno demais pra caber pensamento. Ele se aproximou e eu recuei milímetros, tentando voltar a ser a Priscila que manda. Mas ele encostou os lábios nos meus como se minha mente não tivesse valor.
-
-E por um segundo, um segundo ridículo, eu deixei.
+Ele ficou tão perto que consegui sentir o cheiro do perfume dele. Quando me aproximei, Jason ficou quieto, esperando. Fui eu quem encostou os lábios nos dele. Tinha vontade de fazer aquilo desde que o vira na hamburgueria, embora até aquele momento estivesse fazendo de tudo para não admitir.
 
 O beijo foi contido, mas foi real. O vento frio misturado com o calor dele, o som distante dos carros lá embaixo, o centro de São Paulo brilhando como um monte de vidro… e eu ali, sentindo uma coisa boa demais pra ser segura.
 
@@ -459,9 +465,9 @@ Ele olhou ao redor, confuso, como se esperasse ver alguém saindo de trás da po
 
 Passei a mão no meu próprio braço como se estivesse irritada com a pele.
 
-— Eu… eu não tô bem — eu falei, e odiei ter dito isso.
+— Eu… eu não tô bem — falei, contrariada.
 
-Ele ficou parado, misturando preocupação e insegurança, com medo de ter estragado tudo, de eu não querer ele ali. Isso me irritou ainda mais, porque eu não queria ser o motivo do medo de ninguém.
+Ele ficou parado, sem saber se devia se aproximar. Eu não queria vê-lo daquele jeito.
 
 Ele deu um passo pequeno, mas não me tocou. Foi perfeito. Se tivesse tentado me abraçar, eu teria explodido. Ficou perto o suficiente pra eu não me sentir abandonada, longe o suficiente pra eu não me sentir presa.
 
@@ -481,6 +487,14 @@ Forcei uma risada curta, amarga, do tipo que eu uso quando preciso fingir que te
 
 Sentei mais perto da porta por onde tínhamos entrado. Ele sentou ao meu lado, sem invadir, e passou o braço por cima de mim devagar, como quem pede permissão com o movimento. Eu deixei. Faltava energia pra lutar contra tudo ao mesmo tempo. Ficamos ali, olhando pro céu.
 
+— Lembra daquele trabalho de Biologia? — Jason perguntou.
+
+— Dos crustáceos? Você não decorou nem o nome do tatu-de-jardim.
+
+— E você resolveu desistir da apresentação na frente da sala inteira. A Vitória quase nos matou depois.
+
+Ri. Por um instante, foi bom lembrar da escola sem pensar só nas coisas ruins.
+
 — O céu daqui nem se compara ao de Vila Velha, né? — ele disse.
 
 — O céu daqui é uma droga — eu respondi, honesta. — São Paulo não tem céu. Tem fumaça.
@@ -499,7 +513,7 @@ Eu fechei a cara na hora.
 
 — Não.
 
-Ele assentiu, aceitando sem insistir. De novo: perfeito. E isso era irritante, porque perfeição é sempre suspeita.
+Ele assentiu e não insistiu. Comecei a desconfiar de tanta gentileza.
 
 Eu deitei a cabeça no peito dele por alguns segundos, só pra descansar do meu próprio corpo. E porque, por mais que eu deteste admitir, eu estava cansada de ficar sozinha.
 

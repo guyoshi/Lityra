@@ -124,7 +124,7 @@ Priscila olhou em volta, juntando as peças sozinha, e o rosto dela endureceu.
 
 Ela me ignorou.
 
-— Por que vocês trouxeram a minha irmã? Vocês sabiam que ela faria isso por mim! Vocês não pensam?
+— Por que vocês trouxeram a minha irmã? Não pensaram que ela podia fazer uma loucura dessas pra me salvar?
 
 — Opa, peraí — retrucou Jennifer. — Ninguém trouxe a Kelly. Ela veio sozinha, a gente é que foi atrás.
 
@@ -168,7 +168,7 @@ Vinicius se levantou devagar, ainda protegendo o baixo-ventre.
 
 — Você tá dizendo que a gente chega ao porão pelos esgotos? — perguntou Priscila. — Porque eu não tô muito afim de me sujar toda à toa.
 
-— É a melhor opção. Ou isso, ou a Priscila continua nas mãos do Agouro.
+— É a melhor opção. Ou isso, ou a Kelly continua nas mãos do Agouro.
 
 — Ainda vai faltar o Elo do Pai — lembrei. — A gente não faz ideia do que seja.
 
@@ -188,9 +188,11 @@ Vinicius se levantou devagar, ainda protegendo o baixo-ventre.
 
 — É importante, não vou demorar. Priscila, pode vir comigo?
 
-Todo mundo fez a mesma cara de “esse maluco não aprende mesmo”. Ele cutucava a onça com vara e ainda chamava a onça de “ursinha”.
+Todo mundo fez a mesma cara de “esse maluco não aprende mesmo”.
 
 — Eu te juro que vai valer a pena, Ursinha.
+
+O cara cutucava a onça com vara e ainda chamava a onça de “ursinha”.
 
 Por incrível que pareça, Priscila aceitou e parou ao lado dele.
 
@@ -244,23 +246,19 @@ Respirei fundo.
 
 — O Vinicius também não.
 
-— O Vinicius é complicado — disse Jennifer. — Todos nós somos. A Ingrid morreu querendo mais um dia com a família. Eu passei anos querendo que os meus dias acabassem. E você, Junior… nunca fala do seu pai.
+— O Vinicius é complicado — disse Jennifer. — Todos nós somos. A Ingrid morreu querendo mais um dia com a família. Eu passei anos querendo que os meus dias acabassem. Sua mãe parece ser uma pessoa legal, Junior. Aquele dia ela nem me conhecia e cuidou do meu braço.
 
-— Não quero falar dele.
+— Ela é. Sempre cuidou de mim sozinha.
 
-— Por que ele é um problema pra você?
+— E seu pai?
 
-— Porque ele é um homem horrível — respondeu Junior, com a voz presa.
+— Não quero falar daquele homem.
 
-Eu já tinha ouvido o Junior reclamar do pai, mas nunca daquele jeito. Olhei para ele, esperando que mandasse a Jennifer mudar de assunto.
+— Desculpa.
 
-— Você não entende. É difícil falar sobre isso — respondeu Junior.
+Eu já tinha ouvido o Junior reclamar do pai, mas nunca naquele tom. Ele ficou olhando pra água por alguns segundos.
 
-— Por quê? — perguntou Jennifer.
-
-Ele respirou fundo, como se engolisse vidro.
-
-— Ele estuprou a minha mãe — disse Junior, alto o bastante para não deixar dúvidas. — Mais de uma vez. Batia nela, fazia ela sofrer. Até hoje ela carrega um trauma tão forte que mal consegue se aproximar de outro homem.
+— Minha mãe me contou que ele abusava dela — disse Junior, com a voz presa. — Batia nela, fazia ela sofrer. Até hoje ela mal consegue se aproximar de outro homem.
 
 Olhei para a entrada do túnel. Nenhum sinal dos dois. Quando me virei para o Junior, ele ainda estava com a cabeça baixa.
 
@@ -270,7 +268,7 @@ Olhei para a entrada do túnel. Nenhum sinal dos dois. Quando me virei para o Ju
 
 — O Junior já é especialista nisso — comentei.
 
-— Eu não vou ficar espalhando o que aconteceu com a minha mãe. Ele dopou ela algumas vezes, quando ela se recusava a aceitar. Ela nunca contou pra ninguém, só me contou pra tentar me convencer a ficar longe daquele desgraçado.
+— Eu não vou ficar espalhando isso. Minha mãe me contou que ele chegou a dopar ela. Ela disse que nunca tinha contado pra ninguém. Só me contou pra tentar me convencer a ficar longe daquele desgraçado.
 
 — E você ficou longe, né?
 
@@ -284,7 +282,7 @@ Junior chorava, mas continuou falando.
 
 Juntei as peças no mesmo segundo.
 
-— Espera, esse cara é o seu pai, né? Você tem um irmão, Junior. Um meio-irmão. Ele teve outro filho.
+— Espera, esse cara é o seu pai, né? Mas e aquele meio-irmão que você me contou?
 
 — Ele disse na escola que eu tinha. Na fita, diz que nunca teve outro filho. Não sei em qual versão acreditar.
 
@@ -296,11 +294,11 @@ Junior fechou os olhos, apertando o maxilar até quase ranger.
 
 — Eu não sei conviver com esse conflito. Odeio esse homem, passei a vida inteira odiando.
 
-— Isso não apaga o que ele fez — respondeu Jennifer. — Mas agora você sabe mais sobre ele. Não precisa decidir o que sente hoje.
+— Você não precisa decidir o que sente por ele hoje — respondeu Jennifer.
 
-— Ele estuprou a minha mãe. Sempre vai ser um monstro na minha cabeça, Jennifer.
+— Ele abusou da minha mãe. Sempre vai ser um monstro na minha cabeça, Jennifer.
 
-— Eu sei que nada justifica. Também passei anos vendo meus pais brigarem, achando que era por minha causa. Queria que tivessem se separado antes de tudo ficar daquele jeito.
+— Eu entendo. Também passei anos vendo meus pais brigarem, achando que era por minha causa. Queria que tivessem se separado antes de tudo ficar daquele jeito.
 
 Olhei para os dois. Eu tinha passado tanto tempo me achando o azarado da turma que não fazia ideia do que dizer.
 

@@ -67,7 +67,7 @@
       "title": "A Lenda da Aurora",
       "subtitle": "Spacetheft — Livro 1",
       "manifest": "data/spacetheft-1.json",
-      "cover": "assets/covers/spacetheft-1.webp?v=180dcf2c29dab2e3",
+      "cover": "assets/covers/spacetheft-1.webp?v=53ec29250983e903",
       "series": "Spacetheft",
       "order": 1,
       "artBase": "https://guyoshi.github.io/dimensoesinfinitassite/assets/books/spacetheft/a-lenda-da-aurora/"
@@ -243,7 +243,7 @@
       "series": "Spacetheft",
       "order": 3,
       "artBase": "https://guyoshi.github.io/dimensoesinfinitassite/assets/books/spacetheft/o-imperio-prateado/",
-      "cover": "assets/covers/spacetheft-3.webp?v=ebf5831dd34328a2"
+      "cover": "assets/covers/spacetheft-3.webp?v=b37648bfc8e9fe26"
     },
     {
       "id": "spacetheft-4",

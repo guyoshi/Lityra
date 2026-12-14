@@ -2,9 +2,9 @@
 
 Fiquei olhando para o monitor. Li de novo. “Eu já estou morta.”
 
-A minha primeira reação foi procurar a câmera escondida. Não tinha. A segunda foi pensar que algum moleque da escola tinha descoberto meu blog e resolvera brincar comigo. Só podia ser isso. Fantasma com MSN? O próximo passo era o Drácula pedir para adicionar minha mãe aos contatos.
+A minha primeira reação foi procurar a câmera escondida. Não tinha. A segunda foi pensar que algum moleque da escola tinha descoberto meu blog e resolvera brincar comigo. Só podia ser isso. Fantasma com MSN? Será que tinha computador no céu?
 
-Só que eu conhecia fantasmas. Esse era o pequeno detalhe que estragava todas as explicações normais. E a TV resolveu chiar bem naquela hora, porque até os eletrodomésticos queriam participar da conversa.
+Só que eu conhecia fantasmas. Esse era o pequeno detalhe que estragava todas as explicações normais. A TV começou a chiar bem naquela hora. Olhei para ela.
 
 Fiquei com a mão parada no teclado. Eu gostava de conversar com a Mel. Muito mais do que tinha coragem de admitir. E, se ela estivesse falando a verdade, não fazia ideia do que responder.
 
@@ -12,7 +12,7 @@ Fiquei com a mão parada no teclado. Eu gostava de conversar com a Mel. Muito ma
 
 “Naum. Eh estranho, naum eh.”
 
-Pensei em responder “estranho pra caramba”. Apaguei. Não queria parecer um idiota logo na primeira conversa séria com a garota. O problema é que eu era um idiota, então a margem de manobra era pequena.
+Pensei em responder “estranho pra caramba”. Apaguei. Não queria que ela achasse que eu tava tirando sarro.
 
 “Nem tanto”, eu menti.
 
@@ -30,7 +30,7 @@ Fiquei esperando a resposta. O “digitando...” apareceu, sumiu e apareceu out
 
 “Td bem, manda ai.”
 
-A foto chegou. Eu abri. Família em churrasco. Um homem moreno sorridente segurava uma lata de cerveja. Crianças ao lado de uma mesa. E lá no fundo, quase escondida, uma menina de rosa. Era ela, supostamente. O problema é que eu não conseguia ver o rosto. A imagem parecia feita pra te dar prova e negar prova ao mesmo tempo.
+A foto chegou. Eu abri. Família em churrasco. Um homem moreno sorridente segurava uma lata de cerveja. Crianças ao lado de uma mesa. E lá no fundo, quase escondida, uma menina de rosa. Dei zoom, mas a imagem ficou toda quadriculada. Não consegui ver direito o rosto dela.
 
 “Essa eh sua familia?”, eu perguntei.
 
@@ -54,13 +54,13 @@ Eu ri sozinho, mas só um sopro pelo nariz, porque eu ainda estava com aquela pa
 
 “A exceção? O q quer dizer com isso?”
 
-Hesitei. Fazer piada era fácil. Contar para uma garota o que eu sentia era tão simples quanto escalar o Everest de chinelo. Ainda bem que ela não podia ver a minha cara.
+Hesitei. Não sabia como dizer que estava gostando dela sem parecer um bobo. Ainda bem que ela não podia ver a minha cara.
 
 “Naum costumo conversar mto com as pessoas. Mas com vce, Mel Jones, a cvsa eh mto boa.”
 
 “Gracinha. Eu tbm sinto isso com vce. Ninguem me entende nesse mundo. Ninguem me ouve. A não ser vce.”
 
-Ela escreveu isso como quem coloca a mão no ombro da gente, e eu senti uma coisa estranha: era bom… mas era bom do jeito perigoso. Bom do tipo não sai mais daqui.
+Gostei de saber que ela esperava pelas nossas conversas tanto quanto eu.
 
 “Naum te ouvem pq vce eh um fantasma?”, eu brinquei, tentando aliviar.
 
@@ -92,7 +92,7 @@ Eu hesitei. Vila Velha era uma palavra que puxava coisa demais atrás. Era como 
 
 “E você ainda fala com eles? Tipo, eles tem MSN? Podiamos criar um grupo pra tcl”
 
-Eu fiquei olhando para a tela. Aquela pergunta parecia inocente… mas parecia também uma mão procurando o lugar certo pra apertar.
+Fiquei olhando para a tela, sem saber como responder. Até aquele momento a conversa estava tão boa.
 
 “Ah, acho q naum vai rolar. Naum falo mais com um deles, uma naum eh mto de cvs, e a outra… naum estah mais aqui.”
 
@@ -100,7 +100,7 @@ Eu demorei para enviar. Quando enviei, fui ao banheiro. A água do lavatório es
 
 Eram quase cinco da manhã. Eu tinha passado praticamente a noite inteira ali, e só então lembrei da conta, do computador, da comida, de tudo. Pelo menos, depois da meia-noite, a internet era “grátis”, e isso virava desculpa pra muita coisa. A conexão discada fazia aquele barulho de fax possuído, e eu sempre tinha medo de acordar meus pais. O medo do sobrenatural era um tipo de medo, o de decepcionar os meus pais era outro.
 
-Quando voltei pro quarto, Mel ainda não tinha respondido. Eu cliquei no botão de chamar atenção, aquele que fazia a janela vibrar, como se eu estivesse dando um leve sacode no ombro dela.
+Quando voltei pro quarto, Mel ainda não tinha respondido. Mandei um “ta ai?” e esperei.
 
 Ela apareceu um minuto depois.
 
@@ -141,27 +141,27 @@ Eu ia responder, mas a verdade era grande demais pra caber na sala de aula.
 
 — Filipo com Junior? — ele repetiu. — Quer que eu escreva o nome num crachá? Posso cobrar barato.
 
-— Se vier com manual de instruções, eu aceito — respondi. Filipo riu. Foi a primeira vez que o vi fazer uma piada sem parecer que alguém tinha obrigado.
+— Bota na conta da aula de Química. — Filipo riu.
 
-Quando descemos pro intervalo, ele me puxou de canto.
+Quando descemos pro intervalo, fomos conversar num canto do pátio.
 
 — Fiquei pensando no seu blog.
 
-Pronto. Era agora. Agora ele ia dizer que eu era um esquisito e que meu texto era ridículo.
+Já me preparei para ouvi-lo dizer que eu era um esquisito e que meu texto era ridículo.
 
 — E então?
 
-— Você é um cara muito engraçado. Mas parece esconder alguma coisa. Sei lá… algo que não quer falar pra ninguém.
+— Você escreve umas coisas engraçadas, cara. Mas a história da casa me deixou pensando. Como foi que você teve aquela ideia?
 
 Meu peito apertou. Eu fiquei dividido entre a vontade de despejar tudo e a vontade de fingir que eu era só um personagem. Starman era isso: uma máscara que eu podia vestir.
 
 — No ano passado eu morava em Vila Velha — comecei. — Tinha um amigo, Junior, que era praticamente meu irmão. Aí conhecemos a Kelly e a Jennifer. Antes disso, minha maior preocupação era tirar nota boa. Mentira, era tirar nota suficiente para não apanhar da minha mãe.
 
-— E as criaturas? — Filipo perguntou.
+— E como vocês descobriram aquelas criaturas? — Filipo perguntou.
 
-— Você não quer começar pela parte normal? Uma aula de Matemática, talvez?
+— Calma, que tem história pra encher umas três aulas de Matemática.
 
-— A parte normal eu já li no blog.
+— Melhor que Matemática, com certeza.
 
 Contei do cachorro negro, da senhora para quem não podíamos olhar e da casa dos Marques. Quando cheguei aos Elos, objetos ligados aos mortos que prendiam os demônios ali, Filipo se inclinou para me ouvir melhor.
 
@@ -175,13 +175,13 @@ A pergunta me pegou desprevenido. Olhei para o pátio. Um grupo de garotos estav
 
 — Aconteceu uma coisa com ele. E com a Kelly. Não quero falar disso.
 
-— Tudo bem. — Filipo esperou um pouco. — Mas a Jennifer, a que você disse que via espíritos... ela conseguia vê-los o tempo todo? Mesmo quando ninguém mais percebia nada?
+— Tudo bem, cara. Não precisa contar. — Ficamos quietos um pouco. — E a Jennifer? Era ela que ajudava vocês com os espíritos?
 
 — Conseguia. No ônibus, na escola, em casa. Uma vez achei que ela ia me cobrar por fazer amizade com tanta gente morta.
 
-Ele quase sorriu. Depois ficou sério outra vez.
+Ele riu.
 
-— Isso não é comum — murmurou.
+— Deve ser um negócio muito estranho, ver gente que mais ninguém vê.
 
 — Bem-vindo ao clube dos problemas incomuns.
 
@@ -195,7 +195,7 @@ Olhei pro chão. A verdade dava vergonha, porque parece loucura até quando é r
 
 — De verdade, Filipo. Sei que parece loucura e eu queria que tivesse sido tudo invenção minha.
 
-Ele ficou pensativo. Foi aí que eu senti o pânico de novo: o pânico de ser visto.
+Ele ficou pensativo. Foi aí que me dei conta de quanta coisa eu tinha contado a alguém que acabara de conhecer.
 
 — É muita viagem, né? — eu tentei escapar.
 
@@ -205,7 +205,7 @@ Eu senti meu instinto de sobrevivência social assumir o volante.
 
 — Claro que não. É apenas uma boa história. Você realmente acreditou? Acha que eu conseguiria entrar pro clube de escritores? Só não me roube a ideia, senão te processo.
 
-Eu ri. Alto demais. Forçado demais. Filipo riu também, mas foi um riso esquisito, como se ele não soubesse onde colocar as mãos.
+Eu ri. Alto demais. Forçado demais. Filipo riu também.
 
 — Pode ficar tranquilo. Se eu roubar, vou corrigir os erros de português antes de publicar — ele respondeu, com a cara mais séria do mundo.
 
@@ -219,13 +219,13 @@ E aí ele soltou uma frase que eu não esperava, dessas que a gente cresce ouvin
 
 Alvorada.
 
-A palavra ficou presa na minha cabeça. Eu já tinha ouvido em algum lugar. Talvez no blog, talvez em fórum, talvez naquela sensação estranha de que eu estava sendo puxado por algo que eu ainda não via.
+Já tinha ouvido aquele nome. Onde?
 
 — Eu também tenho uma história pra te contar — Filipo continuou. — Não é minha, na verdade. Meu pai disse que meu avô foi vítima de uma entidade. E que essa coisa foi o gatilho da morte dele.
 
 — Isso é sério? Ou é história?
 
-— Sei o que meu pai contou. Meu avô morreu depois de lidar com uma entidade. Não vi tudo, e meu pai detesta falar daquela manhã. Às vezes eu acho que tem medo de que eu faça as mesmas perguntas.
+— Meu avô morreu depois de lidar com uma entidade. Eu estava em casa, mas não sei ao certo o que aconteceu. Meu pai detesta falar daquela manhã. Às vezes eu acho que tem medo de que eu faça as mesmas perguntas.
 
 — Alvorada Alegre? — eu repeti, e o nome encaixou numa peça invisível dentro de mim. — Eu já ouvi isso.
 
@@ -233,7 +233,7 @@ A palavra ficou presa na minha cabeça. Eu já tinha ouvido em algum lugar. Talv
 
 — Como poderia? — eu tentei fugir. — Eu acabei de inventar.
 
-Filipo sorriu, mas o sorriso dele não fechou. Ele desfocou o olhar por um tempo, como se visse uma lembrança antiga.
+Filipo ficou olhando para o pátio. Pensei no avô dele e fiquei sem saber o que dizer.
 
 — Preciso ir ao banheiro — ele disse, e saiu no meio da multidão.
 
@@ -255,7 +255,7 @@ Abri o Messenger. E ali estava, como se ela tivesse ficado acordada só pra isso
 
 Eu congelei.
 
-Eu não tinha falado de Kelly. Não tinha dito o nome. Não tinha dito nada.
+Eu não tinha dito que a amiga que mencionara era a garota do blog.
 
 “Boa noite”, eu digitei, devagar. “Por que sente muito?”
 
@@ -265,7 +265,7 @@ Então apareceu: “Mel Jones está escrevendo uma mensagem”.
 
 “Boa noite, meu principe. Sua amiga morreu, não foi? A história do seu blog… é a sua história.”
 
-O estômago caiu. Foi aí que percebi: ela não tinha chutado. Ela estava acertando demais.
+Era estranho ler aquilo escrito por alguém com quem eu nunca havia falado sobre a morte da Kelly.
 
 “Você… daria uma boa detetive”, eu respondi, tentando transformar pânico em piada.
 
@@ -277,7 +277,7 @@ Quando era pequena. Outra frase com gosto de algo que terminou.
 
 Eu fiquei sem resposta. Eu podia ouvir o som do meu próprio dedo batendo na mesa, ansioso, e a luz do gabinete piscando como se contasse segundos.
 
-E, como se ela soubesse que eu estava entrando num buraco, ela mudou o assunto com uma delicadeza calculada.
+Por sorte, ela mudou de assunto antes que eu precisasse responder.
 
 “Como foi seu dia, principe?”
 
@@ -299,7 +299,7 @@ Antes que eu pudesse responder, o link chegou.
 
 David Bowie — Starman.
 
-Aquilo me atingiu. “Starman” era a minha tentativa de ser outra coisa, alguém que não tinha culpa, alguém que podia contar a história sem ter sido esmagado por ela. E agora uma garota estranha, de uma cidade estranha, que dizia estar morta, estava enfiando o dedo exatamente nessa máscara.
+Nem tinha pensado que existia uma música com o mesmo nome que eu usava no blog. Abri um sorriso.
 
 “Feche os olhos, relaxe, ouca e se desligue do mundo. Qdo a musica terminar, volte aqui para continuarmos.”
 
@@ -321,7 +321,7 @@ Quando a música terminou, eu voltei pro Messenger com um vazio bom, quase confo
 
 “Qdo naum estiver se sentindo bem, ou qdo algo horrivel acontecer com vc, coloque o fone e ouca uma boa musica. Algo que t conforte e te tire daquela realidade.”
 
-Ela tinha dito “algo horrível” como se conhecesse o meu conceito de horrível.
+Eu queria ter conhecido aquela música no ano anterior.
 
 “Vou ouvir todos os dias, pensando em vce.”
 
@@ -329,11 +329,11 @@ Ela tinha dito “algo horrível” como se conhecesse o meu conceito de horrív
 
 Um álbum pra lembrar de mim.
 
-Aquilo parecia romântico. Mas tinha uma sombra, porque lembrar dela era lembrar de alguém que dizia estar morta e, ainda assim, me puxava como se estivesse viva demais.
+Já imaginei a capa do CD que ia gravar. Só faltava arranjar um título que não fizesse meus pais morrerem de rir.
 
 A conversa durou mais três horas. Quando ela disse que estava com sono e que ia dormir, veio uma tristeza boba, quase infantil, como se eu estivesse perdendo o único lugar onde eu cabia.
 
-Quando ela ficou offline, eu me deitei. Fiquei imaginando o rosto que eu não tinha visto. A menina de rosa ao fundo da foto. O jeito como ela falava comigo como se já soubesse tudo. Minha cabeça não me deixou dormir. E eu fiz aquilo que ela mandou, como se fosse um feitiço moderno.
+Quando ela ficou offline, eu me deitei. Fiquei imaginando o rosto que eu não tinha visto. A menina de rosa ao fundo da foto. O jeito como ela falava comigo como se já soubesse tudo. Minha cabeça não me deixou dormir. Resolvi ouvir a música mais uma vez.
 
 Levantei, encostei a cama na mesa do computador, liguei o fone no gabinete, e coloquei Starman no modo repetição. A música começou de novo, e eu pensei que talvez fosse isso: talvez o “Starman” fosse só uma desculpa bonita para fugir do que a gente não consegue encarar.
 
@@ -349,13 +349,13 @@ Levantei de um salto e olhei de novo.
 
 O vaso estava cheio. Não de sujeira. De larvas. Centenas. Cobriam a água inteira, se esgueiravam umas por cima das outras, algumas tentando subir pela porcelana.
 
-— Mas que droga… o que foi que minha mãe jogou dessa vez no vaso? — eu resmunguei, com raiva nervosa, porque raiva é a forma adulta do pânico.
+— Mas que droga… o que foi que minha mãe jogou dessa vez no vaso? — resmunguei.
 
-Da última vez ela tinha jogado sopa estragada no vaso e esquecido a descarga, e eu dei bronca, porque precisava descontar em alguma coisa que não fosse demônio, fantasma ou culpa.
+Da última vez ela tinha jogado sopa estragada no vaso e esquecido a descarga. Eu tinha reclamado com ela.
 
-Minha mãe era esquecida, vivia no mundo da lua. Eu também. Herdar isso virou a nossa piada privada: eu não herdei os olhos dela nem o físico do meu pai: herdei a distração e a altura. A loteria da vida não paga prêmio pra todo mundo.
+Minha mãe era esquecida. Eu também. Uma vez ela passou meia hora procurando os óculos que estavam na cabeça dela. No mesmo dia esqueci a mochila na escola.
 
-Dei descarga, vendo as larvas descerem num redemoinho nojento, e quase pensei: pronto, resolvido, porque a minha cabeça ainda insistia em fingir que existe botão de “consertar” pra tudo. Mijei, enfim, e fui lavar as mãos.
+Dei descarga e esperei até ter certeza de que não sobrara nenhuma larva. Mijei, enfim, e fui lavar as mãos.
 
 Foi quando senti uma coisa gosmenta cair na minha pele.
 
@@ -369,7 +369,7 @@ Olhei para o chão. Uma delas se dobrava em si mesma, lenta, insistente. Depois 
 
 A pia estava inundada.
 
-A torneira aberta, mas sem água. Só larva. Larva em cima, larva embaixo, larva escorrendo pelo ralo como se o encanamento tivesse virado uma garganta entupida.
+A torneira estava aberta, mas não saía água. Havia larvas por toda a pia, algumas escorrendo pelo ralo.
 
 E aí a lembrança veio:
 

@@ -362,17 +362,15 @@ Banjo olhou para Velho-Sábio.
 
 Ele estava um pouco afastado, de chapéu torto e bengala, com Átila sentado em cima do pé dele, com a bola amarela entre os dentes, como um cachorro que não ia largar uma ordem de serviço. Tinha uma xícara de chá na mão, e Banjo não sabia de onde tinha tirado, a chuva caindo ao redor dele pelos fios da lona sem molhar a xícara.
 
-Velho-Sábio deu três passos. Parou na frente de Bruno.
+Velho-Sábio deu três passos e parou na frente de Bruno. Colocou a xícara no chão, ao lado de Átila, e ergueu a palma na altura do ombro.
 
-Bruno olhou para ele, e olhou para a própria mão. Subiu a palma aberta, devagar, na altura do ombro, com a cara de quem fazia aquilo por teimosia e não por esperança.
+— Bate aqui, Bruno!
 
-— Velho — disse. — Toca aqui?
-
-Velho-Sábio olhou a mão dele por um segundo. Colocou a xícara no chão, sem pressa, ao lado de Átila. Endireitou os ombros. E, com toda a seriedade do mundo, deu um passo curto, ergueu a mão e bateu na palma de Bruno.
+Bruno arregalou os olhos. Ergueu a mão num instante, e Velho-Sábio bateu na palma dele.
 
 PLAC.
 
-Foi um estalo seco, bonito e perfeito, que subiu pelo salão inteiro e fez três pombos levantarem voo entre as vigas. Os guardas se viraram. Mereditha parou de chorar. Eshley deu um pulo. Bruno ficou parado com a mão no ar, com a boca aberta, olhando a palma vermelha.
+Bruno ficou parado com a mão no ar, de boca aberta.
 
 — Eu... — disse. — O senhor...
 

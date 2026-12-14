@@ -4,7 +4,7 @@ No começo achei que estava ficando maluco. Depois comecei a desconfiar de que s
 
 O facão era um deles. Depois daquela noite, enrolei numa toalha e escondi no fundo do armário, e mesmo assim eu sabia exatamente onde ele estava.
 
-Naquela manhã acordei com barulho de mudança. Um caminhão estava parado na casa ao lado, a antiga casa da família da Kelly. Ouvi gente carregando móveis, discutindo onde pôr o sofá, batendo portas. Fiquei com raiva. Eu sei que não fazia sentido. A casa estava vazia havia quase um ano, não podia ficar assim para sempre. Mas ouvir desconhecidos conversando naquele quintal me deu vontade de fechar a janela com força.
+Naquela manhã acordei com barulho de mudança. Um caminhão estava parado na casa ao lado, a antiga casa da família da Kelly. Ouvi gente carregando móveis, discutindo onde pôr o sofá, batendo portas. Fiquei com raiva. Eu sei que não fazia sentido. A casa estava vazia havia cerca de um ano, não podia ficar assim para sempre. Mas ouvir desconhecidos conversando naquele quintal me deu vontade de fechar a janela com força.
 
 Desci para tomar café. Minha mãe já tinha deixado tudo preparado, mas não estava na cozinha. Em geral eu a ouvia cantando junto com o rádio ou reclamando que eu tinha largado algum livro na mesa. Naquele dia só havia silêncio.
 
@@ -110,9 +110,9 @@ Levantei a cabeça e vi uma senhora baixa e curvada, com o mesmo olhar carrancud
 
 Engoli a resposta fácil.
 
-— Depois que caí da escada, meus filhos resolveram que eu não podia continuar aqui sozinha. Fui morar perto da minha filha — ela disse. — Ela jura que eu escorreguei. Meu filho perguntou umas três vezes no que eu tinha tropeçado, porque não havia nada nos degraus. Eu não lembro. Só lembro de estar lá em cima e depois no chão. Achei que ia ser bom morar com a família. Companhia. Mas eu sentia que tava atrapalhando mais que ajudando. Tem lugar que a gente ocupa sem querer… e mesmo assim ocupa.
+— Depois que caí da escada, meus filhos resolveram que eu não podia continuar aqui sozinha. Fui morar perto da minha filha — ela disse. — Ela jura que eu escorreguei. Meu filho perguntou umas três vezes no que eu tinha tropeçado, porque não havia nada nos degraus. Eu não lembro. Só lembro de estar lá em cima e depois no chão. Achei que ia ser bom morar com a família. Companhia. Mas eu sentia que tava atrapalhando mais que ajudando. Preferi voltar pra minha casa.
 
-— Às vezes é melhor termos nosso espaço mesmo. Escuta, D. Esther… posso conversar com a senhora… em particular?
+— Entendi. Escuta, D. Esther… posso conversar com a senhora? É meio pessoal.
 
 Ela me avaliou por um instante. Depois soltou um suspiro que parecia antigo.
 
@@ -142,9 +142,9 @@ O portão tinha ficado fechado atrás de nós, e ninguém sabia que eu estava al
 
 Procurei uma forma de dizer sem dizer.
 
-— Eu perdi alguém — disse, e a frase saiu pequena demais para o peso que carregava. — E eu… eu não consigo seguir. E eu sei que… a senhora já perdeu pessoas… já me contou antes que conseguiu seguir, que superou… mas eu não sei como.
+— É sobre a Kelly… — comecei. — Eu não consigo parar de pensar nela. A senhora perdeu gente também, né? Como é que conseguiu continuar?
 
-Dona Esther ficou um instante olhando para o nada, como se a palavra “perda” abrisse uma gaveta que ela tentava manter fechada.
+Dona Esther pousou as mãos no colo.
 
 — O que aconteceu com aquela menina foi horrível… — ela disse. — Lá fora ninguém fica sabendo de nada. Eu só soube quando descobri semanas atrás que a casa daqui estava à venda mais uma vez. Comprei do mesmo casal que vendi… 
 
@@ -154,13 +154,13 @@ Engoli seco e falei:
 
 Dona Esther me olhou com a paciência áspera de quem não gosta de gente, mas entende dor.
 
-— E o que tem a ver o tempo? — ela disse. — Experiência não se mede por tempo. Se mede por intensidade. Há minutos que marcam mais do que anos.
+— E daí que foram duas semanas? Você gostava dela, não gostava?
 
-— Não é só isso… eu errei… e sinto tanta culpa… e eu não sei o que fazer pra melhorar isso — perguntei, meus olhos marejando.
+— Não é só isso… — Minha vista ficou embaçada. — Eu fiz uma coisa errada, D. Esther. Não sei como continuar vivendo com isso.
 
 Dona Esther inclinou o corpo na cadeira, como se fosse falar algo que ela mesma detestava ouvir.
 
-— Garoto. Você tem que parar de tentar apagar. Apagar não liberta. — Ela bateu o dedo na lateral do braço da cadeira, num ritmo contido. — O que você precisa é parar de viver refém do passado. Porque quando você fica preso nele, você toma decisão olhando pra trás. E aí… você erra de novo.
+— Garoto, eu também já passei noites pensando no que devia ter feito. Não mudou o que aconteceu. — Ela bateu de leve no braço da cadeira. — E ainda deixei de fazer muita coisa por causa disso.
 
 Ela se levantou e foi até uma cômoda. Abriu uma gaveta com cuidado, como se o som de dentro fosse sagrado.
 
@@ -174,7 +174,7 @@ Engoli seco.
 
 Dona Esther voltou a se sentar. Antes, encostou a mão na cabeça do Petrão, que veio se esfregar na perna dela.
 
-— Você para de procurar um ponto em que poderia ter sido diferente — disse. — Porque não vai achar. E começa a procurar um ponto a partir do qual você vai ser diferente. Entendeu? Você começa a se responsabilizar pelo que faz agora, não pelo que não consegue mudar.
+— Começa pelo que ainda pode fazer. Amanhã, quando levantar da cama, vai ter alguma coisa pra fazer, alguém com quem conversar. Não fica tentando resolver tudo de uma vez.
 
 Levantei devagar.
 
@@ -182,9 +182,9 @@ Levantei devagar.
 
 Ela me olhou com um cansaço que, de algum jeito, parecia digno.
 
-— Não me agradece ainda — respondeu. — Você vai continuar sofrendo. Só vai sofrer andando, em vez de sofrer parado.
+— Se quiser conversar de novo, pode vir aqui, viu? — respondeu. — Nem precisa avisar.
 
-Eu saí da casa dela sentindo que alguma coisa em mim tinha se mexido. Não tinha consertado nada. Mas tinha deslocado, como quando uma dor muda de lugar e, por um segundo, você consegue respirar.
+Saí da casa dela um pouco mais aliviado, embora nada do que tinha acontecido pudesse ser desfeito.
 
 Peguei a mochila, uma garrafa de água e fui até o ponto de ônibus mais próximo. Desci no cemitério. O portão estava encostado. Quando puxei, senti o peso do ferro, como se o lugar exigisse esforço para deixar alguém entrar.
 
@@ -201,7 +201,7 @@ Só de pensar que o corpo dela estava ali, senti o peito doer.
 
 Eu tentei não dizer a palavra. Tentei não reconstruir a cena de novo. Mas ela vinha.
 
-— Você me disse uma vez que, se estivesse no céu, não haveria estrela para competir com você. Acho que você estava certa. Você nasceu para brilhar. Em vida e… onde quer que esteja agora. Mas eu estou aqui para dizer, de uma vez por todas, que eu preciso parar de te usar para me destruir. Eu preciso seguir. Eu preciso viver sem ser refém disso.
+— Você me disse uma vez que, se estivesse no céu, não haveria estrela para competir com você. Acho que você estava certa. Você nasceu para brilhar. Em vida e… onde quer que esteja agora. Eu queria conseguir voltar a escrever, Kelly. Voltar a fazer as coisas que eu fazia antes. Só que, toda vez que tento, parece que eu tô fazendo alguma coisa errada.
 
 Funguei e limpei as lágrimas com o punho, sentindo vergonha de chorar em voz alta num lugar em que a morte não se importa.
 
@@ -211,7 +211,7 @@ Fiquei ali com o sol nas costas, escutando um pássaro insistir na mesma nota em
 
 Quando voltei a abri-los, não havia mais sol. Uma luz amarela vinha do caminho principal, e eu estava deitado de lado, com a bochecha encostada na terra fria.
 
-Levantei depressa. A última coisa de que me lembrava era ter dito que precisava seguir em frente. A tarde inteira tinha desaparecido. Olhei para o relógio e depois para a lápide. Tinha dormido? Desmaiado? Não sentia a moleza de quem acabara de acordar.
+Levantei depressa. A última coisa de que me lembrava era de estar falando com Kelly. A tarde inteira tinha desaparecido. Olhei para o relógio e depois para a lápide. Tinha dormido? Desmaiado? Não sentia a moleza de quem acabara de acordar.
 
 Peguei a mochila. Meu caderno estava fora dela, aberto no chão, algumas páginas amassadas pelo peso de uma pedra pequena. Na folha de cima havia a data daquele dia escrita três vezes. A letra era minha. A pressão da caneta tinha quase rasgado o papel. Procurei a caneta e a encontrei no bolso da calça, com a tampa encaixada.
 

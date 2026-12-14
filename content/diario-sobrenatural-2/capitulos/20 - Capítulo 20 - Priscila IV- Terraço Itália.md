@@ -68,15 +68,45 @@ O silêncio agora foi mais longo.
 
 Eu não queria ouvir, mas ela continuava. 
 
-— Você não faz ideia do buraco que ficamos ao perder Kelly e você ao mesmo tempo. Já tínhamos enterrado o Enzo. Agora passo dias sem saber se a minha outra filha está viva. 
+— Você não faz ideia de como foi perder a Kelly e não saber onde você estava. A gente já tinha enterrado o Enzo, filha. Eu ficava esperando o telefone tocar. 
 
 — Eu não vou ouvir isso — falei. 
 
 — Priscila…
 
-Desliguei antes que ela terminasse. O telefone tocou mais uma vez. Arranquei o fio da tomada com mais força do que o necessário e joguei o aparelho em cima da mesa. O aparelho era inocente, infelizmente.
+Ouvi meu pai dizer alguma coisa ao fundo.
 
-Sentei na cama logo depois, a toalha escorregando pelos ombros, o peito apertado. Os olhos arderam, mas não deixei cair nada. Chorar nunca resolvia. Só dava munição.
+— Karen, deixa eu falar com ela um pouco.
+
+Houve um barulho no telefone.
+
+— Oi, filha.
+
+Não respondi.
+
+— Você precisa de alguma coisa? Sua mãe disse que você perdeu o emprego.
+
+— Não quero dinheiro, pai.
+
+— Tá bom. Eu só perguntei. — Ele ficou calado um pouco. — Ontem sua mãe ficou um tempão no telefone tentando resolver uma consulta da sua avó. Quando fui pro quarto, ela tava chorando. Hoje saiu cedo pra delegacia. Não falou nada comigo.
+
+Apertei o fone contra a orelha.
+
+— E o que você quer que eu faça?
+
+— Nada, filha. Eu também não sei mais o que fazer. Às vezes chego do trabalho e ainda tenho vontade de chamar vocês pra jantar. — A voz dele falhou. — Eu queria ter feito tanta coisa diferente, Pri. Inclusive naquele dia em que eu bati em você. Não devia ter feito aquilo.
+
+Passei a mão no rosto. Tinha começado a chorar sem perceber.
+
+— Pai, por favor.
+
+— Desculpa. Eu sinto falta de você, filha. Só isso.
+
+— Eu preciso desligar.
+
+— Tá bom. Mas liga quando quiser, viu?
+
+Desliguei. O telefone tocou de novo, e eu arranquei o fio da tomada. Sentei na cama com a toalha escorregando pelos ombros. Demorei a conseguir parar de chorar.
 
 Vesti uma roupa leve e, quando ia prender o cabelo, ouvi baterem na porta.
 
@@ -90,7 +120,7 @@ Era o Dudu, o motoboy da hamburgueria, com o capacete debaixo do braço e a jaqu
 
 — Ele ficou assustado, Pri. Nunca vi o velho assustado. — Dudu soltou uma risada sem graça. — O que você fez com a menina?
 
-— Nada que ela não tenha pedido.
+— Eu fiz uma besteira, tá? Não tô a fim de falar disso.
 
 Contei as notas ali mesmo, na soleira. Dava para uns dez dias de aluguel, se eu comesse pouco. Amassei o envelope na mão e esperei que ele fosse embora.
 
@@ -108,11 +138,11 @@ Ele não foi. Ficou balançando o capacete, olhando para o chão, com cara de qu
 
 Ele pôs o papel na minha mão por cima do envelope, com o cuidado de quem passa um bilhete na escola, e desceu a escada de dois em dois degraus. Ouvi a moto pegar na rua. Fiquei na porta mais tempo do que precisava.
 
-Devolver seria correr atrás dele. Jogar fora seria ter que decidir quando. Fechei a porta e sentei na beira da cama com o papelzinho no joelho, olhando para ele como uma conta que eu sabia que não ia conseguir pagar. A voz da minha mãe ainda estava na sala. Ela viva e eu morta. Eu sabia o que estava dobrado ali dentro. Só isso já me dizia coisa demais sobre mim.
+Devolver seria correr atrás dele. Jogar fora seria ter que decidir quando. Fechei a porta e sentei na beira da cama com o papelzinho no joelho, olhando para ele como uma conta que eu sabia que não ia conseguir pagar. Ainda ouvia a voz do meu pai pedindo desculpas. E a minha, perguntando se eles preferiam que eu tivesse morrido no lugar da Kelly. Eu sabia o que estava dobrado ali dentro. Só isso já me dizia coisa demais sobre mim.
 
 Quinze minutos depois, eu estava no banheiro, com a porta fechada, sem olhar direito para o espelho.
 
-Não vou contar como. Foi rápido e sem graça, e a primeira coisa que senti foi vergonha, o que me aliviou um pouco: pelo menos isso ainda funcionava. O resto veio devagar. O peito foi se esvaziando de peso, a voz da minha mãe virou rádio fora de estação, a unha do pé que ainda doía ficou do lado de lá de uma parede. Eu não fiquei feliz. Fiquei com as arestas lixadas. E o que eu mais odiei foi que funcionasse.
+Não vou contar como. Foi rápido e sem graça, e a primeira coisa que senti foi vergonha, o que me aliviou um pouco: pelo menos isso ainda funcionava. O resto veio devagar. O peito foi se esvaziando de peso, a voz da minha mãe virou rádio fora de estação, a unha do pé que ainda doía ficou do lado de lá de uma parede. O que senti foi um alívio passageiro, bem diferente de felicidade. Teria preferido que não tivesse funcionado tão bem.
 
 Dobrei o que sobrou e enfiei dentro da apostila de Hotelaria, na página das regras de etiqueta à mesa. Para devolver. Para jogar fora. Para depois.
 
@@ -136,6 +166,8 @@ Cruzei os braços, instintivamente.
 
 Contei tudo depressa, sem conseguir olhar para Jason. A discussão, a faca, o susto do Sr. Estevan, a demissão. Jason ouviu em silêncio, o sorriso desaparecendo aos poucos.
 
+— Eu sei que não devia ter pegado a faca — acrescentei. — O velho me deixou dormir no depósito quando eu não tinha onde ficar. E olha como eu agradeci.
+
 — Eu não acredito… eu vou falar com ela — disse por fim, claramente sem saber por onde começar.
 
 — Esquece — respondi, antes que ele se empolgasse com a ideia de resolver alguma coisa. — Não vai adiantar.
@@ -150,7 +182,7 @@ Jason se aproximou devagar, tomando cuidado para não me assustar.
 
 — Desculpe Jason… Mas não tô muito no clima.
 
-— Vamos lá! Confia em mim — ele disse, num tom tão sincero que me pegou desprevenida. — Seis horas eu passo aqui. 
+— Posso passar aqui às seis? Se você ainda não estiver a fim, eu vou embora. 
 
 Assenti, mesmo sem saber por quê.
 
@@ -180,11 +212,11 @@ Ela começou a andar. As pernas se moviam depressa demais para a velocidade do c
 
 Deixei o cesto no primeiro balcão que encontrei. O funcionário perguntou se eu ia levar as compras. Não consegui responder. Saí de mãos vazias. Na rua, ainda ouvi o carrinho de supermercado atrás de mim, rodando sobre o piso liso. Virei. Havia só um menino com um saco de pão.
 
-Pensei em telefonar para Jason. Ele tinha perguntado tantas vezes se eu estava bem. Talvez acreditasse em mim. Mas como contar que eu vira o rosto apodrecido da minha irmã no meio dos pacotes de açúcar? Guardei o celular. Eu estava começando a gostar dele de verdade. Não queria que ele olhasse para mim e visse apenas alguém que precisava de ajuda.
+Pensei em telefonar para Jason. Ele tinha perguntado tantas vezes se eu estava bem. Talvez acreditasse em mim. Mas como contar que eu vira o rosto apodrecido da minha irmã no meio dos pacotes de açúcar? Tinha um orelhão na esquina, mas passei direto. Eu estava começando a gostar dele de verdade. Não queria que ele olhasse para mim e visse apenas alguém que precisava de ajuda.
 
 Voltei para casa com as mãos vazias, ainda sentindo o peso do cesto.
 
-Enquanto destrancava a porta, pensei, sem querer: será que o Pedro e a Jennifer tinham conseguido encontrar a minha avó? Eu os imaginava correndo atrás de respostas, insistindo em verdades que ninguém queria ouvir, e uma parte de mim, a parte que eu odeio admitir que existe, queria estar com eles.
+Enquanto destrancava a porta, pensei, sem querer: será que o Pedro e a Jennifer tinham conseguido encontrar a minha avó? Eu os imaginava correndo atrás de respostas, insistindo em verdades que ninguém queria ouvir, e por mais que me custasse admitir, eu queria estar com eles.
 
 Porque, no fim, era isso. Aqueles pirralhos irritantes eram os únicos que sabiam a verdade inteira sobre a Kelly. Não a versão de velório, não a de mãe em luto, não a de gente que precisava de um culpado para conseguir dormir. E, por mais que eu quisesse fingir que já tinha superado, eu era a única em São Paulo carregando o diário dela dentro da bolsa como se fosse um órgão do meu corpo.
 
@@ -204,9 +236,9 @@ Eu juro que ele estava ainda mais bonito do que de manhã, como se tivesse ido a
 
 Ele ficou ali, educado, sem espiar o apartamento. Não precisava ver uma garota tentando segurar a vida com fita adesiva.
 
-Desliguei a TV, empurrei umas roupas para dentro de uma cadeira, escondi uma sacola atrás do sofá, peguei a bolsa e voltei.
+Desliguei o rádio, empurrei umas roupas para dentro de uma cadeira, escondi uma sacola atrás do sofá, peguei a bolsa e voltei.
 
-— E aí… — ele começou, andando ao meu lado no corredor. — Como você está mesmo? De verdade.
+— E aí… — ele começou, andando ao meu lado no corredor. — E você, como tá se sentindo?
 
 Eu fiz uma careta.
 
@@ -216,7 +248,7 @@ Jason deu uma risadinha curta, sem debochar.
 
 — Isso eu já vi. Mas… você parece cansada.
 
-— Nossa, sério? — respondi, automática, sarcástica, do jeito que eu sempre respondia quando alguém chegava perto demais.
+— Nossa, sério? — respondi.
 
 Ele não recuou. Só continuou com calma.
 
@@ -268,7 +300,7 @@ Olhei para ele, desconfiada na hora.
 
 Jason olhou para mim como se eu tivesse perguntado que dia era.
 
-— Você não precisa saber.
+— É surpresa. Mas, se quiser pedir outra coisa, a gente pede.
 
 — Como assim eu não preciso saber? — eu me inclinei um pouco, irritada. — Como você sabe que eu como o que tem no menu principal?
 
@@ -280,15 +312,23 @@ Jason levantou os olhos, calmo.
 
 — Não. É claro que não. O que eu estaria escondendo? 
 
-— Por que eu sinto que isso é exatamente o tipo de frase que antecede uma coisa péssima?
+— Sei. E eu vou ficar aqui sem saber onde você vai me levar?
 
 Ele riu, baixinho, e balançou a cabeça.
 
-— Porque você passou tempo demais tendo que se defender de tudo. Eu não quero que você se defenda de mim hoje. 
+— É uma surpresa, Pri. Juro que você vai gostar. 
 
 Eu não sabia o que responder. O silêncio ficou estranho.
 
-A conversa seguiu. Ele me perguntava coisas e eu respondia como quem pisa em vidro. A comida demorou mais do que devia, e comecei a olhar ao redor, impaciente.
+A conversa seguiu. Ele perguntou da prova de Hotelaria. Contei que tinha estudado pouco desde a demissão.
+
+— Quer que eu te faça umas perguntas da apostila qualquer dia? — ofereceu.
+
+— Você mal conseguiu apresentar um trabalho de crustáceos.
+
+— Então você vai ter que me ensinar. Melhor jeito de estudar.
+
+Ri. A comida demorou mais do que devia, e comecei a olhar ao redor, impaciente.
 
 Foi quando um homem parou ao lado da nossa mesa.
 
@@ -462,7 +502,7 @@ Eu congelei por dentro, mas por fora eu mantive a cara neutra, porque admitir o 
 
 — Sim. Você não precisa passar por isso sozinha.
 
-Meu peito apertou. Eu fiquei sem jeito, sem saber onde colocar as mãos, e odiei isso. Odiei estar feliz. Odiei estar querendo acreditar.
+Meu peito apertou. Fiquei sem saber onde colocar as mãos. A ideia de morar com ele me deixou feliz, embora eu ainda tivesse medo de confiar tanto em alguém.
 
 — Digo já que meu pai tem um gosto pessoal por coisas exóticas.
 
@@ -520,15 +560,19 @@ Jason sorriu, olhos brilhando.
 
 O celular dele vibrou.
 
-Eu vi o momento em que a notificação acendeu a tela e o sorriso dele sofreu um pequeno corte. Quase imperceptível. Mas eu vi. Um olhar triste, rápido, como se alguém tivesse puxado ele de volta para um lugar que eu não conhecia.
+A tela colorida acendeu. Antes que ele pegasse o aparelho, consegui ler o nome no visor: PAI. O sorriso dele desapareceu por um instante.
 
 Ele suspirou.
 
-— Droga… meu pai precisa de mim. Ele precisa que eu leve um dos carros pro lava-rápido.
+— Droga… meu pai precisa de mim. Quer que eu leve um dos carros pro lava-rápido.
+
+— Hoje? A essa hora?
+
+— Ele quer o carro limpo antes de amanhã. — Jason apertou o botão e guardou o aparelho.
 
 Eu pisquei, confusa.
 
-— Agora? Jason, você pode fazer isso depois.
+— Jason, você pode fazer isso depois.
 
 Ele apertou os lábios, sem gostar.
 
@@ -544,9 +588,9 @@ Antes de ele sair, eu puxei a mão dele. Jason virou. E eu agradeci.
 
 A frase saiu baixa, quase irreconhecível na minha boca.
 
-— Obrigada por me fazer sentir… que eu importo.
+— Obrigada por hoje, Jason.
 
-Ele ficou parado um segundo, como se aquela frase tivesse peso.
+Ele apertou minha mão.
 
 Então ele sorriu, aquele sorriso que fazia parecer que o mundo podia ser gentil.
 
@@ -556,4 +600,4 @@ Jason foi embora.
 
 Fiquei sozinha, com uma rosa na mesa, um anel no dedo e o gosto da sangria ainda na boca.
 
-Voltei de táxi. No meu quarto apertado, a rosa parecia ainda mais bonita. Procurei um vaso. Não tinha. Pus a flor num copo de água e fiquei olhando para ela durante alguns minutos, sem sequer ligar a televisão. 
+Voltei de táxi. No meu quarto apertado, a rosa parecia ainda mais bonita. Procurei um vaso. Não tinha. Pus a flor num copo de água e fiquei olhando para ela durante alguns minutos, sem sequer ligar o rádio. 

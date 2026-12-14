@@ -1,4 +1,4 @@
-A primeira coisa que senti foi frio. Não o frio da madrugada na estrada. Era uma sensação diferente, que começava na ponta dos dedos e subia pelos braços, mesmo quando eu os esfregava. Desde criança, o inverno nunca me incomodara muito. Meu pai dizia que eu devia ter sangue de urso. Naquela noite, diante da penitenciária D. Edileno, eu estava tremendo.
+A primeira coisa que senti foi frio. Não o frio da madrugada na estrada. Era uma sensação diferente, que começava na ponta dos dedos e subia pelos braços, mesmo quando eu os esfregava. Desde criança, o inverno nunca me incomodara muito. Meu pai dizia que eu devia ter sangue de urso. Naquela madrugada de segunda-feira, diante da penitenciária D. Edileno, eu estava tremendo.
 
 — Você tá bem? — Priscila perguntou.
 
@@ -12,7 +12,9 @@ Olhei para trás uma última vez. Os faróis do carro já não iluminavam a estr
 
 Pedro estava com meu celular, e eu ficara só com a mochila nas costas. Lembrei de como me abraçara antes de sair, apertando os braços à minha volta por tanto tempo que achei que não ia me soltar. Eu queria ter dito a ele que ficasse tranquilo. Queria acreditar nisso para poder dizer.
 
-Pensei também em meu pai. Quando eu voltasse, ele ia me dar uma bronca que seria ouvida do outro lado da rua. Eu queria muito aquela bronca.
+Pensei no meu pai. Quando voltasse, ele ia me dar uma bronca que seria ouvida do outro lado da rua. Eu queria muito aquela bronca. Queria também levar Pedro e Junior lá em casa, os dois juntos, nem que fosse para discutir sobre qual jogo era melhor enquanto eu lavava a louça.
+
+A fotografia que Priscila nos mostrara no apartamento não saía da minha cabeça. A figura atrás dos quatro jovens me trouxera à lembrança o crânio de bode que vira no espelho da casa de sua avó. Queria ter tido tempo de perguntar a Olívia sobre aquilo.
 
 — Jennifer — Priscila me chamou. — Se a gente ficar aqui parada, vou acabar desistindo.
 
@@ -40,7 +42,7 @@ A primeira sala aberta era a de visitas. Havia umas quinze pessoas sentadas em c
 
 — Espera aqui — pedi.
 
-Entrei antes que Priscila pudesse me impedir. Toquei o pescoço de um homem de camiseta cinza, depois o pulso. Nada. A pele estava fria, e o braço cedeu sem resistência quando o movi. A senhora do terço tinha os olhos abertos. Não piscava. O estranho era o que havia atrás deles.
+Entrei antes que Priscila pudesse me impedir. Toquei o pescoço de um homem de camiseta cinza e depois procurei seu pulso, sem sentir nada. A pele estava fria, e o braço cedeu sem resistência quando o movi. A senhora do terço tinha os olhos abertos. Não piscava. O estranho era o que havia atrás deles.
 
 Eu conseguia perceber contornos humanos muito fracos, quase sobrepostos aos corpos, mas não como os espíritos que costumava ver. Era difícil distinguir onde terminavam as pessoas e onde começava aquela sombra. Estendi a mão e senti uma descarga curta nos dedos. Afastei-me.
 
@@ -52,7 +54,7 @@ Ouvi a respiração dela mudar.
 
 — Há quanto tempo estão assim? — Priscila perguntou.
 
-— Algumas horas, pelo frio da pele. Mas não sei como foram colocados nessas cadeiras.
+— Não sei. A pele está gelada. Também não sei como foram colocados nessas cadeiras.
 
 — Então não pergunta por que eu estou com vontade de correr. Parece que ainda estão esperando a visita acabar.
 
@@ -68,7 +70,7 @@ Voltamos ao corredor. Mais adiante havia corpos no chão. Um deles estava de bru
 
 Pensei na visão que tivera. Vinícius ferido, a escuridão atrás dele, dezenas de pessoas espalhadas à volta. Estávamos perto.
 
-O ar começou a ficar ainda mais frio. Senti aquela presença outra vez, agora mais forte. Não parecia um único espírito. Havia muita gente ali, mas nenhuma das vozes conseguia chegar inteira a mim. Eram pedaços de medo, de nomes, de pensamentos que se interrompiam. Priscila me viu parar junto a uma janela de grades largas.
+O ar começou a ficar ainda mais frio. Senti aquela presença outra vez, agora mais forte. Senti a presença de muitas pessoas ali, mas só conseguia captar fragmentos de vozes, nomes e pensamentos interrompidos pelo medo. Priscila me viu parar junto a uma janela de grades largas.
 
 — Você ouviu alguma coisa?
 
@@ -112,9 +114,9 @@ Seguimos por duas passagens e uma escada curta até uma cela no fim de um pavilh
 
 Vini passou a mão pelo rosto.
 
-— Começou faz uma semana, mais ou menos. Primeiro foi o Seu Joel. Parou de conversar, de comer com os outros. Dois dias depois, um guarda ficou parado na minha porta a ronda inteira, sem falar nada. No dia seguinte eram dois. Ontem, já tinha gente andando pelo corredor com os olhos abertos, mas não respondia nem quando a gente empurrava. Parecia que aquilo passava de um para outro. Ninguém aqui prestou atenção até ser tarde demais.
+— Começou faz uma semana, mais ou menos. Primeiro foi o Seu Joel. Parou de conversar, de comer com os outros. Dois dias depois, um guarda ficou parado na minha porta a ronda inteira, sem falar nada. No dia seguinte eram dois. No sábado, já tinha gente andando pelo corredor com os olhos abertos, mas não respondia nem quando a gente empurrava. Parecia que aquilo passava de um para outro. Ninguém aqui prestou atenção até ser tarde demais.
 
-— E hoje?
+— E ontem?
 
 Ele olhou para Nati.
 
@@ -140,7 +142,7 @@ Nati encostou o rosto no braço dele.
 
 Olhei para a menina e tive uma sensação de reconhecimento.
 
-— Você veio visitar o seu pai há umas semanas, não foi? Eu te vi na fila da revista.
+— Você veio visitar o seu pai na semana passada, não foi? Eu te vi na fila da revista.
 
 Ela assentiu.
 
@@ -174,15 +176,21 @@ Vini tentou endireitar o corpo. Fez uma careta e levou a mão ao lado da camisa.
 
 Ele obedeceu. Havia um corte fundo junto às costelas. Priscila rasgou uma tira da barra do vestido do jantar, lavou a ferida com o resto da água e improvisou uma faixa. Vini apertou os dentes, mas não reclamou.
 
-— Você assumiu a culpa da minha irmã — ouvi Priscila dizer, enquanto dava o nó. — Ficou preso por uma coisa que não fez. Quase um ano aqui dentro.
+— Mais de um ano aqui dentro, Vini — ouvi Priscila dizer, enquanto dava o nó. — Você podia ter contado a verdade.
+
+— Você sabe por que eu não contei, Pri.
+
+Ela parou de mexer na faixa.
+
+— Sei. Eu podia ter contado também.
 
 Vini olhou para ela.
 
 — Pri...
 
-— Eu te devo essa — ela concluiu.
+— Ainda tenho muita raiva de você, tá? Não pensa que esqueci de tudo. — Ela terminou o nó. — Mas você não devia estar aqui por causa da Kelly. Eu devia ter falado a verdade.
 
-Não vi o que ele respondeu. Virei o rosto para Nati, que começara a soluçar mais baixo. Foi quando a lâmpada do corredor piscou. Uma batida veio da porta. Depois outra. O ferrolho tremeu.
+Ele abriu a boca, mas Nati começou a soluçar outra vez. Foi quando a lâmpada do corredor piscou. Uma batida veio da porta. Depois outra. O ferrolho tremeu.
 
 Vinícius fez sinal para ficarmos quietas. As batidas continuaram, multiplicando-se até parecer que havia uma fila inteira do outro lado. Eu não precisava olhar pela grade para saber que havia.
 
@@ -236,9 +244,33 @@ Havia mesas compridas de metal, bancos presos ao chão e uma panela de arroz esq
 
 Ele se colocou contra a porta. As mãos cinzentas surgiram pelo vão e ele as empurrou com o ombro, gritando de dor quando a ferida voltou a abrir.
 
-Priscila pegou Nati no colo e correu entre as mesas. Eu fui atrás. Então vi uma mulher de cabeça raspada à minha direita.
+Priscila segurou Nati pela mão e correu entre as mesas. Eu fui atrás. Perto da cozinha, ela parou tão de repente que Nati bateu contra seu braço.
 
-Ela tinha os olhos vermelhos, mas havia outro rosto por trás do dela. Não era o rosto da mulher. Era uma menina assustada, com uma fita amarela no cabelo. A boca daquela menina se movia sem parar. Parei.
+— Kelly? — ouvi Priscila chamar.
+
+Olhei para a entrada da cozinha. Não consegui ver ninguém ali.
+
+— Pri, vem! — gritei.
+
+Ela recuou, olhando fixamente para a porta.
+
+— Não. Não fala isso. Cala a boca!
+
+Nati apertou a mão dela.
+
+— Moça, não me deixa aqui.
+
+Priscila olhou para Nati. Quando voltou a encarar a porta, estava chorando.
+
+— VOCÊ NÃO É MINHA IRMÃ!
+
+Ela passou a mão pelo rosto e apertou os dedos de Nati.
+
+— Vem cá, querida. Eu não vou te deixar.
+
+Seguiu com a menina até a entrada da cozinha, sem olhar para trás. Então vi uma mulher de cabeça raspada à minha direita.
+
+Ela tinha os olhos vermelhos, mas havia outro rosto por trás do dela. Vi ali o rosto de uma menina assustada, com uma fita amarela no cabelo. A boca daquela menina se movia sem parar. Parei.
 
 Outro dos corpos virou o rosto para mim. Um homem de uniforme cinza. Dentro dele havia algo que tentava se levantar e não conseguia.
 
@@ -268,7 +300,7 @@ Era um espaço enorme, com bancadas de madeira, uma serra coberta por lona e lat
 
 Priscila correu para ajudá-lo. Nati ficou agarrada ao vestido dela. Eu olhei para trás.
 
-Os mortos entraram pela porta, em fila, sem correr. Os pés arrastavam o cimento. Pareciam obedecer a uma ordem muito simples: chegar até nós. E então ouvi algo acima da minha cabeça. Não era um ruído do telhado. Era uma voz.
+Os mortos entraram pela porta, em fila, sem correr. Os pés arrastavam o cimento. Pareciam obedecer a uma ordem muito simples: chegar até nós. E então ouvi algo acima da minha cabeça. Distingui uma voz acima de mim.
 
 Na primeira vez, não entendi. Parecia uma palavra dita por muitas pessoas ao mesmo tempo, cada uma num ritmo diferente. Na segunda, senti o significado antes de conseguir ouvir qualquer sílaba. Jennifer. Levantei os olhos.
 
@@ -314,7 +346,7 @@ Atravessamos a porta e entramos num corredor estreito, com uma lâmpada nua no t
 
 Eu também tentei. A porta não se moveu. Vini escorregou dos nossos braços e ficou encostado na parede, os olhos fechados. Do outro lado, os mortos avançavam.
 
-Senti a pressão da entidade aumentar. As vozes misturaram-se de novo e, desta vez, consegui distinguir palavras, nomes, pedidos. Não eram ordens. Eram pessoas pedindo para sair. Alguém disparou uma arma.
+Senti a pressão da entidade aumentar. As vozes misturaram-se de novo e, desta vez, consegui distinguir palavras, nomes, pedidos. As pessoas estavam pedindo para sair, e não dando ordens. Alguém disparou uma arma.
 
 O barulho fez os meus ouvidos zunirem. O primeiro morto caiu. Outro tiro, outra queda. Uma mulher surgiu do fundo do corredor, de mochila nas costas e revólver prateado nas mãos. Glenda.
 
@@ -356,9 +388,9 @@ Dois braços negros atravessaram a parede. Um deles agarrou Glenda pela cintura,
 
 Um braço passou diante do meu rosto e acertou o concreto. A parede rachou. Não houve tempo de correr. A entidade estava em toda parte. E os mortos ainda se aproximavam.
 
-Fechei os olhos e ouvi um ruído que não vinha do galpão: muitas pessoas tentando dizer alguma coisa ao mesmo tempo. Abri-os depressa. Não eram ordens da entidade. Eram nomes, pedidos, vozes de gente que tinha morrido sem entender o que lhe acontecera.
+Fechei os olhos e ouvi um ruído que não vinha do galpão: muitas pessoas tentando dizer alguma coisa ao mesmo tempo. Abri-os depressa. Reconheci nomes e pedidos de gente que tinha morrido sem entender o que lhe acontecera, em vez das ordens da entidade.
 
-Lembrei da casa dos Marques. Aqueles mortos também tinham sido mantidos à força, presos aos Elos e usados pelo Agouro. Só conseguiram partir quando aquilo que os prendia foi destruído. Mas ali não havia seis objetos que eu pudesse encontrar e queimar. Havia corpos caminhando na minha direção e alguma coisa faminta acima de nós.
+Lembrei da casa dos Marques. Aqueles mortos também tinham sido mantidos à força, presos aos Elos e usados pelo Agouro. Só conseguiram partir quando aquilo que os prendia foi destruído. Dessa vez, em vez de seis objetos que eu pudesse encontrar e queimar, havia corpos caminhando na minha direção e alguma coisa faminta acima de nós.
 
 A mulher que vinha na frente parou por um segundo. Atrás dos olhos vermelhos, vi um rosto diferente do rosto do cadáver. Não soube dizer o que era mais terrível: que ela ainda existisse ali dentro ou que a criatura soubesse e não se importasse.
 
@@ -376,7 +408,7 @@ Um braço da entidade bateu na parede. O galpão tremeu. Priscila gritou quando 
 
 Eu queria fazer. Não sabia o quê.
 
-Toquei de leve o peito de Seu Joel. O frio atravessou meu braço. Ouvi um som que parecia uma respiração presa havia muito tempo, e o homem se dobrou, caindo de joelhos. O vermelho dos olhos perdeu força. Por um instante vi o espírito dele ao lado do próprio corpo, assustado, olhando para as mãos que não precisava mais levantar.
+Toquei o peito de Seu Joel. O frio atravessou meu braço. Lembrei de Leila e procurei separar o medo dele do meu. Concentrei-me no pouco calor que ainda sentia na mão. O homem caiu de joelhos. O vermelho dos olhos perdeu força e vi o espírito dele ao lado do próprio corpo, olhando para as mãos.
 
 Uma mulher parou atrás dele. Ouvi um nome curto, Bahia, e o barulho de uma porta sendo fechada por alguém que não voltaria. Ela também tentou me alcançar. Não fui eu quem a puxou para fora. Sua mão encontrou a de Seu Joel, e os dois se afastaram dos corpos vazios.
 
@@ -388,7 +420,7 @@ A entidade pareceu contrair-se acima do corredor. Era a mesma fome que eu sentir
 
 Havia homens, mulheres, pessoas que viveram coisas horríveis e pessoas que só estavam ali para visitar alguém. Algumas tinham sido cruéis em vida. Outras haviam tentado salvar quem amavam. Mortas, todas queriam a mesma coisa. Sair. No meio delas reconheci Matias.
 
-A princípio não quis me aproximar. Eu sabia o que ele fizera com Vini, e por que tantos presos o temiam. Mas a lembrança que veio dele não foi uma briga. Foi uma menina com uma mochila azul, parada junto a um portão, esperando que o pai a chamasse. Nati.
+A princípio não quis me aproximar. Eu sabia o que ele fizera com Vini, e por que tantos presos o temiam. Mas o que vi na lembrança dele foi Nati, com uma mochila azul, parada junto a um portão e esperando que o pai a chamasse.
 
 Olhei para ela. Estava encostada na parede, chorando, com as mãos junto ao rosto. Não via Matias. Só via o espaço vazio onde eu estava olhando. Ele tentou dar um passo até a filha. Não conseguiu. Pousei a mão no ombro dele.
 
@@ -399,6 +431,10 @@ O rosto do espírito se contraiu. Não sabia se era tristeza ou gratidão.
 — Pode ir também.
 
 Os olhos vermelhos do corpo que o prendia se apagaram. Matias olhou para a filha uma última vez, mas Nati não podia vê-lo. O espírito se afastou quando quis, e não quando eu mandei.
+
+— Nati! Seu pai viu que você está segura. Ele conseguiu ir embora.
+
+A menina levantou os olhos, chorando. Priscila a abraçou junto à parede.
 
 Eu tinha passado a vida inteira pedindo que os mortos me deixassem em paz. Agora era eu quem precisava que ficassem mais um pouco.
 
@@ -426,7 +462,7 @@ Consegui soltar uma das mãos. Estendi-a para os mortos. Não havia nada que eu 
 
 A entidade me sacudiu, tentando calar a frase. Ouvi Priscila bater contra o braço escuro com alguma coisa de metal. Glenda puxou minha perna, mas eu continuava suspensa.
 
-— MAS AINDA TEM UMA COISA QUE ELE NÃO CONSEGUIU TOMAR! — gritei, usando o pouco ar que restava. — VOCÊS PODEM ESCOLHER! NÃO PRECISAM DEIXAR ELE FICAR COM O RESTO!
+— OLHEM PRA ELE! — gritei, com o pouco ar que me restava. — VOCÊS NÃO PRECISAM OBEDECER A ELE!
 
 Seu Joel se moveu primeiro. Não avançou. Apenas virou a cabeça na direção do teto. O corpo que o mantivera preso continuava de frente para mim, caído sobre os joelhos, mas o rosto do espírito girou até encarar os olhos vermelhos.
 
@@ -486,181 +522,59 @@ Glenda pegou a lâmina que Vini tinha deixado cair e passou pela fita. Ela se ab
 
 Tentei ficar de pé. O fio se esticou, e a coisa no galpão avançou junto comigo. Quando dei outro passo, os espíritos que a seguravam se afastaram. Senti os seus gritos. Parei. A massa negra também parou. Foi assim que entendi.
 
-Enquanto eu estivesse ali, os mortos conseguiam alcançar a criatura. Eu não os controlava, mas aquela fita me mantinha junto dela, como se tivesse aberto um caminho que só existia enquanto eu não saísse. Se me afastasse, a entidade puxaria consigo o que ainda segurava e alcançaria o corredor antes de nós. Olhei para a porta, tão longe e tão perto ao mesmo tempo.
+Enquanto eu estivesse ali, os mortos conseguiam alcançar a criatura. Ao tentar me afastar, eu também a trazia comigo. Segurei a fita e tentei fazer o mesmo que tinha feito com Seu Joel. Por um segundo senti o frio diminuir. Puxei a mão, mas a ligação voltou a apertar. O demônio avançou, e um dos espíritos foi arrastado para dentro da sombra. Parei de puxar. O espírito se soltou de novo.
+
+— Droga! — gritei. — Eu não consigo!
 
 — Se eu for com vocês, ele vem atrás — falei. — Não vamos conseguir chegar lá fora.
 
-— A gente corre — Priscila respondeu imediatamente.
+— A gente corre — Priscila respondeu.
 
-— Ele é mais rápido.
+— Ele vem junto! Olha!
 
-— Então a gente encontra outro jeito — Glenda disse. — Você sempre encontra outro jeito!
+A sombra atravessou parte da parede. Os mortos a seguraram. Uma viga estalou acima de nós.
 
-Tentei sorrir.
+— Levem o Vini e a Nati. Quando estiverem fora, eu tento sair.
 
-— Nem sempre.
+— Eu não vou te deixar aqui — Glenda disse.
 
-O fogo começou a alcançar o teto acima da nossa cabeça. Uma viga estalou. Glenda olhou para o corredor. Depois para Vini. Para Nati. Para mim.
+— Eu também quero sair, Glenda! Quero ir pra casa. Mas vocês precisam sair primeiro.
 
-— Quanto tempo você consegue segurar? — perguntou.
+Ela olhou para a fita, depois para mim.
 
-— Não sei.
+— Jen, sobre o Diego... eu tinha quinze anos quando aconteceu uma coisa com ele. Nem eu consigo lembrar direito. Não foi o que você pensou. Eu tenho muito pra te explicar. E me desculpa pelo que eu te disse.
 
-— Um minuto? Dois?
+Segurei a mão dela.
 
-— Glenda...
+— Então você vai ter que me contar quando eu sair daqui.
 
-— Responde, Jennifer.
+Glenda encostou a testa na minha por um segundo. Uma pancada no teto nos fez afastar.
 
-— O suficiente para vocês tentarem.
+— Não acaba aqui — disse ela.
 
-Vi a expressão dela mudar. Não foi uma conclusão fria. Ela pareceu assustar-se com o que tinha acabado de ouvir e, imediatamente, recusou a ideia.
+Tirei a mochila e a empurrei para Priscila.
 
-— Não.
+— A filmadora e a fita estão aí. Leva.
 
-— Você precisa ir.
+— Eu volto pra te buscar, sua teimosa!
 
-— Eu não vou deixar você aqui.
+— Se encontrar o meu pai, diz que eu amo ele.
 
-Priscila estava em silêncio. Tinha um braço em volta de Nati, e com a outra mão segurava Vini para que não escorregasse.
-
-Olhei para Vini, apoiado em Glenda, e para Nati agarrada ao vestido de Priscila. A menina tremia, e a porta ainda estava longe.
-
-— Eu não quero ficar — falei. A voz saiu mais alta do que eu esperava. — Eu quero ir com vocês. Quero voltar para casa. Quero ver meu pai. Quero comer o café da manhã horrível que ele prepara, ouvir Pedro contar piadas e reclamar da vida com Junior.
-
-Priscila começou a chorar. Tentou esconder, mas eu a conhecia bem demais.
-
-— Então vem, sua idiota! — gritou.
-
-Olhei para a fita no meu pulso. Ela continuava ligada à escuridão.
-
-— Se eu for agora, ninguém sai.
-
-Glenda passou a mão pelo rosto.
-
-— Eu vou arranjar um jeito.
-
-— Glenda, olha para mim.
-
-Ela olhou. Ainda queria perguntar sobre Diego, sobre o que escondera de mim e sobre o beijo debaixo da ponte. Agora estava ali, com Vini nos braços e a saída a poucos passos. Mas a criatura continuava atrás de nós.
-
-— Você voltou — falei.
-
-— Claro que voltei.
-
-A voz dela falhou. Glenda olhou para a minha mão presa, depois para a porta.
-
-— Eu estava com tanta raiva de você — ela confessou, quase num sussurro. — E eu sei que te magoei. Não precisava ter dito aquelas coisas na casa do Diego.
-
-— Eu queria que você tivesse confiado em mim — respondi. — Ainda quero saber o que vi naquela noite.
-
-Glenda passou os dedos pelo meu rosto. A mão tremia.
-
-— Você merece a verdade, Jen. Só não tenho como contar tudo aqui, agora.
-
-— Eu sei. — Segurei a mão dela por um instante. — Queria que a gente tivesse mais tempo.
-
-Um estrondo veio do galpão. A massa negra avançou, e eu senti os espíritos se agitarem.
-
-— Vai — pedi.
-
-Glenda não se moveu.
-
-— Por favor.
-
-Ela encostou a testa na minha. Ficamos assim por um instante, as duas tentando respirar sem chorar.
-
-— Não acaba aqui — ela sussurrou.
-
-Não respondi. Eu não tinha direito de prometer uma coisa que não sabia cumprir. Passei a mão pelo cabelo dela, devagar.
-
-— Leva eles.
-
-Glenda se afastou. Pegou Vinícius pelo braço e passou o peso dele sobre os ombros. Priscila segurou Nati pela mão. A menina olhava para mim, muito séria. Agachei até a altura dela, apesar da dor no pulso.
-
-— Seu pai estava aqui — falei.
-
-Os olhos de Nati se encheram de lágrimas.
-
-— Você viu ele?
-
-— Vi. Ele tentou chegar até você, mas aquela coisa não deixava. Só parou de lutar quando soube que estava segura com o Vini.
-
-Ela engoliu em seco.
-
-— Ele foi embora?
-
-Olhei para os espíritos acima da minha cabeça. Não via mais Matias entre eles.
-
-— Acho que agora ele conseguiu descansar.
-
-Nati me abraçou com tanta força que senti a dor do pulso aumentar. Não me importei.
-
-— Fica com a Priscila, tá? Ela vai cuidar de você.
-
-A menina assentiu. Priscila a puxou delicadamente para perto. Fiquei de pé e me virei para minha amiga.
-
-Lembrei da Kelly. Da primeira vez que conheci aquela família. Das discussões, do sofrimento e de todas as coisas que Priscila tinha dito quando queria magoar alguém antes que a magoassem.
-
-Ela estava com o rosto sujo, os olhos vermelhos e o vestido rasgado. Quis dizer que Kelly teria orgulho dela. Não sabia se era verdade, e eu não queria usar a memória da irmã para lhe dar uma frase bonita.
-
-— Você veio buscar o Vini mesmo depois de tudo — falei, olhando para o rapaz apoiado nos ombros de Glenda. — Não deixa ele sozinho de novo.
-
-— Eu vou tirar o Vini daqui e depois volto pra te buscar, sua teimosa — respondeu Priscila. Olhou para ele, inconsciente nos braços de Glenda, e depois para mim. — Não pense que vou deixar você mandar em tudo só porque está salvando a nossa pele.
-
-Apertei o ombro dela.
-
-— Agora não, Pri. Vai.
-
-— Espera — falei.
-
-Tirei a mochila com o braço que ainda obedecia e a empurrei contra o peito dela.
-
-— A filmadora está aí dentro, com a fita. Faz com ela o que achar melhor.
-
-Priscila olhou para a mochila e depois para mim.
-
-— Você ficou com ela esse tempo todo?
-
-— Era sua.
-
-— Nunca foi. — Passou a alça pelo ombro livre, como quem pega uma coisa que pode quebrar. — Eu roubei da Karina. Foi só um favor idiota pro Vini.
-
-O queixo dela tremeu.
-
-— Obrigada, Jen.
-
-Priscila tentou dizer mais alguma coisa, mas não conseguiu. Beijou minha testa rapidamente e pegou a mão de Nati.
-
-Olhei para Glenda uma última vez. Ela estava perto da saída, esperando as duas, com Vinícius apoiado contra o corpo. Levantei a mão direita.
-
-— Se encontrar o Pedro antes de mim, diz que ainda quero ouvir as piadas idiotas dele — falei. — E que é pra ele parar de se culpar por tudo.
-
-— Fala você quando sair daqui! — Priscila gritou.
-
-— E meu pai...
-
-A frase parou na garganta. Eu não queria que ele soubesse daquela maneira. Não queria que passasse a noite inteira à minha espera, ligando para um celular que ninguém atendia. Muito menos que descobrisse o que aconteceu por um telefonema de um desconhecido. Queria viver para lhe contar. Respirei fundo e olhei para Priscila.
-
-— Diz a ele que eu queria voltar.
-
-Priscila fechou os olhos.
-
-— Eu digo.
+Priscila apertou meu braço. Glenda pegou Vini pelos ombros e Priscila puxou Nati pela mão. A menina ainda chorava. Gritei para que corressem.
 
 Virei-me novamente para o galpão. A fita escura se esticou no meu pulso, e ouvi os outros começarem a correr pelo corredor. Um passo. Outro. O peso de Vini arrastando nos sapatos de Glenda, a voz de Priscila chamando Nati para não soltar sua mão. Quis olhar para trás. Não olhei.
 
 A massa escura estava menor, mas ainda tinha dois olhos vermelhos acesos entre as vigas. Tentou passar pela parede à minha direita. Os espíritos foram atrás dela e agarraram os braços que surgiam do outro lado. Um deles perdeu a forma por um instante e voltou a aparecer, insistindo. Eles continuavam lutando sem esperar que eu dissesse nada.
 
-Dei um passo na direção da criatura. A fita cedeu um pouco. Os olhos se voltaram para mim. Ela precisava de mim ali, e eu precisava que continuasse me olhando em vez de procurar os outros. Avancei mais um passo, puxando a ligação escura comigo. Os mortos se aproximaram outra vez, sem pressa de fugir. Vi Seu Joel entre eles, e Dona Lourdes ainda apertando o terço. Não pareciam mais tão assustados.
+Avancei o suficiente para manter a criatura longe do corredor. Os mortos continuavam segurando os braços dela. Esperei até deixar de ouvir os passos dos meus amigos e comecei a procurar outra saída. Havia uma porta lateral atrás de uma bancada, mas uma viga já havia caído sobre ela.
 
-Uma viga caiu junto à porta de saída e arrancou faíscas do chão. Ouvi alguém gritar do outro lado, muito longe. O calor do verniz ardendo me fez cobrir o rosto com o braço livre. O fogo comum subia pelas paredes, enquanto, mais acima, a luz azul aparecia nos pontos em que os mortos continuavam arrancando pedaços da escuridão. Um dos olhos vermelhos se apagou. O outro recuou para o fundo do galpão.
+Outra viga caiu perto da porta de saída. O fogo subia pelas paredes. A luz azul ainda aparecia entre os espíritos. Um dos olhos vermelhos se apagou. A fita afrouxou um pouco, e tentei puxar o braço de novo.
 
-Eu ainda podia ouvir passos do outro lado do corredor. Depois deixei de ouvi-los.
+A passagem por onde os outros tinham corrido ainda estava aberta. Tentei levantar e caminhar até lá.
 
 Pensei em meu pai à mesa da cozinha, deixando a segunda xícara de chá à minha espera. Queria tanto chegar em casa e encontrá-la ali, sobre a toalha, já quase fria.
 
-O telhado começou a ceder. O primeiro estrondo veio à minha esquerda, levantando poeira e brasas. O segundo partiu uma das vigas centrais. Dei mais um passo na direção da sombra para não ser arrastada quando a fita se contraiu. O chão tremeu sob os meus pés, e um pedaço de ferro caiu entre mim e a passagem por onde meus amigos tinham saído.
+O telhado começou a ceder. Uma viga central se partiu, e um pedaço de ferro caiu entre mim e a passagem. Recuei, cobrindo o rosto. A fita se contraiu. Procurei outro caminho.
 
 Foi então que a vi.
 
@@ -668,7 +582,7 @@ Havia uma mulher parada além da fumaça, num trecho do corredor que o fogo aind
 
 Minha mãe.
 
-Os olhos se encheram de lágrimas. Eu havia procurado aquele rosto entre tantos outros durante tanto tempo. Ele estava ali, diante de mim, e eu não sabia se conseguiria dar um único passo.
+Meus olhos se encheram de lágrimas. Queria chegar perto dela, mas o ferro acima de mim começou a ranger. Tentei me afastar da viga.
 
 — Mãe.
 

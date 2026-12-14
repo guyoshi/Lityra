@@ -4,11 +4,11 @@ Corri até a esquina e parei atrás de uma banca fechada. Um ônibus passou tão
 
 — Não. Não, não, não...
 
-Era uma mulher. Eu podia ver os azulejos sob o corpo, a pele pálida, o cabelo espalhado. Havia mais duas imagens. Não me obriguei a olhar até o fim. O número que mandara aquilo era o do pai de Jason. Diego.
+Era uma mulher. Eu podia ver os azulejos sob o corpo, a pele pálida, o cabelo espalhado. Havia mais duas imagens. Não me obriguei a olhar até o fim. O remetente continuava sendo PAI. Diego.
 
 Lembrei da mão de Diego no meu rosto durante o jantar. Jason estava ao lado, achando tudo normal. Senti o estômago virar.
 
-Talvez alguém tivesse roubado o telefone de Diego. Talvez as fotos fossem falsas. Talvez eu estivesse fazendo uma confusão monumental, e daqui a dez minutos Jason me ligasse para explicar tudo, e a gente acabasse rindo. Rindo. Claro.
+“Reconhece alguma delas?” Aquelas palavras não me saíam da cabeça. Pensei no que teria acontecido se eu tivesse aceitado morar com Jason. Tirei o anel do dedo e enfiei na bolsa. Não queria que ele me tocasse outra vez.
 
 Guardei o celular na bolsa e chamei um táxi com o braço erguido. Quando entrei, pedi que me levasse para Pirituba. O motorista perguntou se eu estava bem.
 
@@ -30,11 +30,11 @@ Abri na página das regras de etiqueta à mesa e encontrei o papel dobrado em qu
 
 Fechei a apostila e fui até a cozinha. Abri o papel, olhei o que restava e senti vergonha de mim mesma. Joguei no lixo, por cima das cascas de legumes e do pão velho. Depois despejei água por cima. Pronto. Pelo menos uma besteira eu ainda podia evitar. O telefone de casa começou a tocar.
 
-Eu tinha esquecido que havia recolocado o fio depois da última discussão com minha mãe. Esperei o toque terminar. Era quase certo que fosse ela. Talvez Jason tivesse encontrado o número. Talvez fosse o proprietário a perguntar pelo aluguel antes da hora, o que seria uma crueldade até para ele. Quando parou, o apartamento ficou quieto demais.
+Eu tinha recolocado o fio na sexta à noite, só porque esperava uma ligação do Jason. Esperei o toque terminar. Era quase certo que fosse ele. Talvez Jason tivesse encontrado o número. Talvez fosse o proprietário a perguntar pelo aluguel antes da hora, o que seria uma crueldade até para ele. Quando parou, o apartamento ficou quieto demais.
 
 O telefone tocou outra vez mais tarde. E mais uma. Eu não atendi. Fiquei sentada no chão, perto da cama, com as fotografias ainda presas na cabeça. Em algum momento tirei os sapatos. Meu dedão continuava sensível onde a unha encravara. Nem conseguia ter um pé decente.
 
-Quando o telefone voltou a tocar, já era noite fechada. Levantei devagar e tirei o aparelho do gancho. Não consegui dizer alô.
+Quando o telefone voltou a tocar, já passava da meia-noite. Levantei devagar e tirei o aparelho do gancho. Não consegui dizer alô.
 
 — Priscila? — ouvi a voz da Jennifer.
 
@@ -72,13 +72,13 @@ Tirei o celular do Jason da bolsa e mostrei a primeira foto. Pedro inclinou a ca
 
 Passei para as outras imagens. Nenhum deles falou nada.
 
-— Veio do número do pai do Jason — expliquei. — Enquanto ele estava no banheiro. Diego. Aquele nojento. O homem que estava sentado à mesa com a gente.
+— Veio do número do pai do Jason — expliquei. — Enquanto ele estava no banheiro. Olha o que o desgraçado escreveu. “Reconhece alguma delas?”. E ainda tinha mensagem sobre levar um carro pra lavar.
 
 Jennifer levou a mão à boca. Filipo olhou para a porta. Pedro continuava pálido.
 
 — Isso não quer dizer que ele... — Pedro começou.
 
-— Eu sei o que não quer dizer, Pedro! — gritei. — Também sei que não vou voltar àquela casa para descobrir.
+— Não começa, Pedro! — gritei. — Ele me seguiu na rua, me levou pra casa daquele homem. Era pra eu ser a próxima? Eu não vou voltar lá pra descobrir.
 
 Ele levantou as mãos.
 
@@ -132,7 +132,7 @@ Jennifer esfregou o rosto.
 
 — Pri, escuta. Depois que saímos da casa do Diego, fomos para a rodoviária. O plano era o Filipo voltar para Alvorada. Eu não podia deixar o Vini sozinho depois do que vi, mas não estava em condições de enfrentar a penitenciária sem ajuda.
 
-— E eu disse que o Filipo não ia sozinho — Pedro completou. — Porque o rapaz tem a tendência muito saudável de achar que consegue enfrentar demônio sem ninguém.
+— E eu disse que o Filipo não ia sozinho — Pedro completou. — Ele queria voltar pra lá sem ajuda.
 
 Filipo nem se deu ao trabalho de responder.
 
@@ -144,13 +144,13 @@ Filipo nem se deu ao trabalho de responder.
 
 Pedro se sentou na ponta do meu sofá, olhou para a almofada que cobria as chamadas perdidas no celular e depois para mim.
 
-— A gente ficou horas esperando no terminal. Eu comprei pastel. A Jennifer dormiu no meu ombro e o Filipo perdeu dois ônibus, o que, para ele, deve ter sido mais traumático que tudo o que aconteceu no último ano.
+— A gente ficou horas esperando no terminal. Eu comprei pastel. A Jennifer dormiu no meu ombro e o Filipo deixou passar dois ônibus.
 
 — Eu não perdi — Filipo respondeu. — Decidi não embarcar.
 
 — Tá vendo? É esse tipo de coisa que me faz querer bater nele.
 
-Dei uma risada sem vontade. A primeira naquela noite. Jennifer contou do corredor que tinha visto: luzes frias, Junior acorrentado, uma garota chorando, uma porta com o número 66 e um livro. Filipo completou os detalhes sobre a irmã, Manu, que desaparecera em Alvorada Alegre. Pedro falou da criatura feita de larvas e dos mortos na cidade. Por um momento todos falaram ao mesmo tempo.
+Dei uma risada sem vontade. A primeira naquela noite. Jennifer contou do corredor que tinha visto: luzes frias, Junior acorrentado, uma garota chorando, uma porta com o número 66 e um livro. Filipo completou os detalhes sobre a irmã que desaparecera em Alvorada Alegre, e explicou que pretendia encontrar e queimar o livro que o avô havia usado. Segundo a minha avó, poderia ser a ligação do Cara-de-Larva com aquele lugar. Pedro falou da criatura feita de larvas e dos mortos na cidade. Por um momento todos falaram ao mesmo tempo.
 
 — CHEGA! — interrompi.
 
@@ -182,7 +182,25 @@ Jennifer me observou por alguns segundos. Não disse que era alucinação. Tamb�
 
 — Eu não sei o que está fazendo isso — ela disse. — Mas acredito em você.
 
-Pensei em Vinícius. Preso havia quase um ano por um crime que não cometera. Pensei na Kelly, na maneira como ele assumira a culpa para proteger a memória dela e o Junior. Pensei também nas coisas horríveis que eu dissera a ele antes de tudo acabar. Eu tinha fugido de Vila Velha para não ver mais nada daquilo. Agora nem fazer compras eu conseguia. Ficar escondida no apartamento não estava salvando a minha cabeça. Talvez, se eu fosse com Jennifer, ao menos pudesse fazer alguma coisa por alguém de verdade.
+Lembrei da fotografia. Fui até a mesa, peguei o álbum e tirei a foto de dentro.
+
+— E olha isso. Achei entre as fotos da minha família.
+
+Jennifer examinou a fotografia e aproximou-a da luz.
+
+— Olha aqui, Pedro.
+
+Ele olhou por cima do ombro dela.
+
+— Que negócio esquisito.
+
+Jennifer demorou a devolver a foto.
+
+— Guarda isso, Pri. Depois a gente conversa.
+
+Enfiei a fotografia na bolsa.
+
+Pensei em Vinícius. Preso havia pouco mais de um ano por um crime que não cometera. Pensei na Kelly, na maneira como ele assumira a culpa para proteger a memória dela e o Junior. Pensei também nas coisas horríveis que eu dissera a ele antes de tudo acabar. Eu tinha fugido de Vila Velha para não ver mais nada daquilo. Agora nem fazer compras eu conseguia. Ficar escondida no apartamento não estava salvando a minha cabeça. Talvez, se eu fosse com Jennifer, ao menos pudesse fazer alguma coisa por alguém de verdade.
 
 — Ele estava vivo? — perguntei.
 
@@ -208,15 +226,15 @@ Jason chamou outra vez.
 
 — Pri! Eu só quero o celular! Meu pai não atende! Ninguém atende lá em casa! Por favor!
 
-Fiquei com o aparelho na mão, olhando a tela apagada. Quase senti pena. Quase.
+Fiquei olhando a tela apagada do aparelho. Por um instante, tive vontade de acreditar nele.
 
-Então me lembrei do rosto de Diego, da mão dele junto ao meu pescoço no jantar, do sorriso de quem pergunta coisas íntimas porque sabe que ninguém vai mandá-lo parar. Peguei a faca de pão na gaveta. Pedro levantou do sofá tão depressa que bateu o joelho na mesa.
+Então me lembrei do rosto de Diego, da mão dele no meu rosto durante o jantar, do sorriso de quem pergunta coisas íntimas porque sabe que ninguém vai mandá-lo parar. Peguei a faca de pão na gaveta. Pedro levantou do sofá tão depressa que bateu o joelho na mesa.
 
 — Não. Não, não. Pri, não faz isso.
 
 — Eu não vou matar ninguém, idiota. Só quero que ele me deixe em paz.
 
-— Frases famosas ditas antes de um assassinato — resmungou Pedro.
+— Então deixa essa faca aqui, Pri — pediu Pedro.
 
 Desci as escadas. Ouvi os três virem atrás. Jason ergueu as mãos quando viu a faca.
 
@@ -236,7 +254,7 @@ Por um segundo ele pareceu mesmo o garoto que eu conhecera anos antes. Não tinh
 
 Pedro se colocou entre nós, as mãos para o alto.
 
-— Cara, vamos conversar sem ninguém fazer besteira. É só um celular. Todo mundo respira, por favor.
+— Jason, fica aí. Pri, abaixa a faca, por favor. Ninguém precisa se machucar.
 
 — Você está com eles? — Jason perguntou, olhando para Pedro. — Você apareceu na minha casa hoje e agora está aqui? O que está acontecendo?
 
@@ -320,9 +338,11 @@ Uma voz feminina respondeu. Não reconheci de imediato.
 
 Glenda. Apertei o telefone contra a orelha.
 
-— Ah. É você.
+— Por que você tá com o telefone do Diego?
 
-Ela não perguntou pelo Jason. Não perguntou pelo aparelho. Queria saber de Jennifer.
+— Depois eu explico. A Jennifer tá com você?
+
+Ela nem perguntou pelo Jason. Outra coisa que aquela família não queria me explicar.
 
 — Está comigo — respondi.
 
@@ -332,9 +352,11 @@ Ouvi uma respiração do outro lado.
 
 — Estamos indo buscar o Vini.
 
-Ela ficou calada por um momento. Depois fez outra pergunta, e eu não gostei nem um pouco do tom.
+Ela ficou calada por um momento.
 
-— Você precisa saber para onde a gente vai?
+— Pra onde vocês estão indo? — perguntou.
+
+— Você precisa saber?
 
 Não obtive uma resposta que me convencesse. Desliguei. Pedro se virou no banco.
 
@@ -356,9 +378,9 @@ Jennifer olhou pela janela. Eu não sabia se aquilo a deixava feliz ou triste. T
 
 — Não sei — respondeu Jennifer. — Mas a gente não vai esperar.
 
-Mais adiante, a estrada ficou quase deserta. Filipo conferia as placas e o combustível. Eu continuava com o telefone de Jason no colo. Pensei em desligá-lo para sempre.
+Depois de mais de duas horas na estrada, o trânsito já tinha diminuído havia bastante tempo. Filipo conferia as placas e o combustível. Eu continuava com o telefone de Jason no colo. Pensei em desligá-lo para sempre.
 
-— O presídio fica antes de Alvorada — Filipo disse. — Deixo vocês na entrada e sigo para a cidade.
+— O presídio fica antes de Alvorada — Filipo disse. — Deixo vocês na entrada e sigo para a cidade. Já sei onde vou procurar o livro.
 
 — Eu vou com a Jennifer — Pedro respondeu imediatamente.
 
@@ -382,7 +404,7 @@ Ninguém falou por alguns segundos. Pedro apertou o celular de Jennifer na mão.
 
 — Não vou estar sozinha — ela respondeu. — Vou estar com a Priscila. E você sabe como ela é casca grossa.
 
-— Casca grossa com recheio cremoso — Pedro murmurou.
+— Eu sei. Ela tá me olhando desse jeito agora mesmo — Pedro murmurou.
 
 — Cala a boca, Pedro.
 
@@ -412,7 +434,7 @@ Ela sorriu, triste.
 
 — Eu sei. Como amigo.
 
-Fingi prestar atenção à estrada. Aquilo não era da minha conta. A entrada para o presídio apareceu pouco depois: uma estrada de terra, com árvores altas dos dois lados. O carro começou a sacudir nos buracos, e eu segurei a porta para não bater a cabeça no vidro.
+Fingi prestar atenção à estrada. Aquilo não era da minha conta. Pouco antes das cinco da manhã, apareceu a entrada para o presídio: uma estrada de terra, com árvores altas dos dois lados. O carro começou a sacudir nos buracos, e eu segurei a porta para não bater a cabeça no vidro.
 
 Não havia holofote aceso. Quando chegamos mais perto, vimos o portão grande escancarado e a entrada menor igualmente aberta. Nenhum guarda. Nenhuma viatura. Nenhum cachorro latindo.
 
@@ -429,6 +451,10 @@ Eu guardava a faca de pão dentro da bolsa. Tirei-a, olhei para ela e voltei a g
 — Você acha que eu vim até aqui para ficar trancada num carro roubado? — respondi. — Desce logo antes que eu me arrependa.
 
 Ela soltou uma risada curta. Estava cansada, muito cansada. Mesmo assim, desceu. Pedro saiu do carro também. Jennifer deu a volta e o abraçou. Ficaram assim durante um tempo. Eu olhei para o portão, para a guarita escura, para qualquer lugar que não fosse os dois. Quando se separaram, Jennifer entregou o celular dela a Pedro.
+
+— Se meu pai ligar, diz que eu tô bem. Que vou ligar quando sair daqui. Não fala do presídio.
+
+Pedro assentiu. Ela segurou a mão dele mais um instante.
 
 — Cuida de você — disse.
 

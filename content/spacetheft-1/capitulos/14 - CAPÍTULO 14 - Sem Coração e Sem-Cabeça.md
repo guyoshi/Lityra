@@ -1,4 +1,4 @@
-— Acorde, beberrão.
+— Acorde, Jasmey.
 
 Abri os olhos e fechei de novo. O sol laranja batia direto na minha cara. Me sentei devagar, sentindo a cabeça latejar a cada movimento. Tava no meio do matagal, com Hardman em pé do meu lado. Tinha terra grudada no rosto dele e um rasgo na manga.
 

@@ -1,14 +1,14 @@
 Eu estava na prisão.
 
-Não como visitante, mas como se o lugar tivesse me engolido e decidido que eu pertencia ali. O cheiro era o primeiro golpe: suor velho, ferrugem, desinfetante barato tentando vencer algo que já tinha vencido há anos. As paredes tinham uma umidade pegajosa, e a pele grudava na roupa. Eu sabia onde estava pelo som. A prisão tem um eco que não existe em lugar nenhum: vozes demais num corredor estreito, metal batendo metal, e a sensação de que cada ruído está sendo ouvido por alguém que não deveria.
+Não estava ali como visitante. O uniforme grudava nas costas. Cheirava a ferrugem, suor e desinfetante. Reconheci o som das grades.
 
-Eu andava pelo corredor tentando manter o rosto neutro, a máscara de quem aprendeu que qualquer expressão pode ser lida como fraqueza, e mesmo assim sentia os olhos em mim, avaliadores, como os de quem olha um animal novo num território que já tem dono.
+Andava pelo corredor de cabeça baixa. Conhecia os homens que me olhavam. Não queria dar motivo para mais uma briga.
 
-Quando eles apareceram, eu nem precisei virar o rosto para saber que eram três. Um deles parou à minha frente e os outros dois ficaram ligeiramente atrás, um de cada lado, fechando qualquer possibilidade de eu passar. Eu não estava assustado; conhecia aquele teatro: o tipo de abordagem que não começa com um murro, começa com uma frase.
+Três homens fecharam a passagem. Um deles parou na minha frente. Os outros ficaram atrás.
 
 — Olha o nosso… corajoso. Tem feito sucesso por aqui, hã?
 
-A palavra “corajoso” veio carregada, suja, com o sarcasmo de quem gosta de cuspir enquanto fala. Eu tentei seguir andando, manter o ombro firme, não dar o prazer de parar. Mas um deles encostou a mão no meu peito e empurrou, só o suficiente para me fazer recuar um passo. Os nós dos dedos dele eram de pele endurecida, de mão que já quebrou gente.
+Tentei passar. Um deles me empurrou pelo peito.
 
 — Você não faz ideia da merda que fez, vacilão — disse outro, sorrindo sem mostrar os dentes. — Tu eliminou o Mandioca, meu parceiro. Não faz ideia do quanto tá valendo teu pescoço lá fora. 
 
@@ -16,49 +16,49 @@ O primeiro homem inclinou a cabeça, satisfeito.
 
 — Ah, e não é só o crime que quer você. O povão também tá louco pra te ver morto. — O tom dele ficou mais baixo, mais sério — Teve uma garotinha também, não é? 
 
-Tentei cuspir uma negação, qualquer coisa. Mas a boca não se movia no tempo certo.
+Tentei responder.
 
 — Eu não… — eu consegui dizer, e a voz saiu rouca, estranha, como se eu tivesse engolido vidro.
 
-A resposta veio em forma de impacto. O primeiro soco me acertou na costela e roubou o ar. Um dos outros me pegou pelo colarinho e me puxou para perto com força, e eu senti o cheiro do hálito dele, um cheiro ácido de cigarro e raiva. Eu me defendi por instinto, um cotovelo, um ombro, um soco que acertou o queixo de um deles e fez os dentes estalarem, mas a vitória durou um segundo. Eles eram três. O corredor estava cheio de testemunhas invisíveis, e ninguém fez nada porque naquele lugar fazer nada era sobrevivência.
+O primeiro soco me acertou na costela. Tentei me defender, acertei o queixo de um deles e logo me agarraram de novo. Havia gente olhando no corredor. Ninguém se aproximou.
 
-Eu senti outro soco, desta vez no rosto, e o mundo ficou brilhante por um instante. Gosto metálico de sangue na boca. Um joelho na coxa, a perna falhando. Caí no chão e os chutes começaram. Não era uma briga, era uma execução simbólica. 
+Outro soco me acertou no rosto. Senti gosto de sangue. Caí e tentei proteger a cabeça.
 
-Ouvi gritos no fundo, alguém chamando um guarda, e o apito cortou o corredor. Mãos agarraram braços, separaram corpos, e eu fui puxado pelo uniforme. Um dos homens cuspiu no chão, ainda sorrindo, e disse, num sussurro, como um bilhete entregue sem papel:
+Ouvi um guarda apitar. Separaram os três de mim. Um deles cuspiu no chão.
 
 — Seus dias estão contados. 
 
 Eu fui arrastado até uma cela.
 
-A porta bateu com um som final, e o metal me pareceu mais definitivo do que qualquer sentença. Desabei num choro que não era bonito nem catártico, o choro de quem percebe que perdeu o direito de ser visto como humano. Sentei no chão com as costas na parede e a dor se espalhou pelo corpo como uma onda lenta. O rosto latejava. A costela parecia quebrada. E a pior dor era estar sozinho com as próprias escolhas.
+A porta fechou. Sentei no chão e chorei. O rosto latejava. Doía respirar.
 
-A noite chegou sem aviso; ali era só outro tipo de escuridão. Os sons da prisão mudaram, o coro abafado de conversas que não queriam ser ouvidas, passos longos, chaves, e depois um silêncio que não era paz, era expectativa. Fiquei deitado olhando o teto e juro que tentei dormir.
+Mais tarde, as vozes dos outros presos diminuíram. Fiquei olhando para o teto da cela.
 
-Por alguma razão meus olhos desviaram quando, no canto da cela, num ponto onde a luz não alcançava direito, havia algo que parecia mais escuro do que o próprio escuro. No início pensei que fosse um truque da vista, mas aquilo não estava parado como uma sombra comum. Aquilo parecia respirar. Parecia se juntar e se desfazer, como fumaça contida num corpo que não devia existir.
+No canto havia uma sombra que eu não lembrava de ter visto. Ela se movia devagar, embora nada estivesse passando perto da lâmpada.
 
 Eu me levantei devagar.
 
-Não por coragem, mas por aquela curiosidade estúpida que às vezes vence o instinto de sobrevivência. A sombra não se moveu. O canto continuou igual. Eu dei um passo, e outro, sentindo o chão frio sob os pés. 
+Dei dois passos na direção do canto.
 
 E então, dentro daquele buraco, dois olhos abriram. Vermelhos.
 
-Não eram olhos humanos. Não tinham brilho de vida. Tinham o vermelho de uma brasa que não aquece.
+Não eram olhos humanos.
 
 O ar me faltou.
 
-Meu corpo inteiro congelou. Tentei recuar, mas as pernas não obedeceram; tentei gritar, mas a garganta fechou. Aquelas pupilas não estavam apenas me olhando; estavam me reconhecendo. O vermelho cresceu, ocupou tudo, e senti que aquele olhar sabia mais do que eu, sabia do que eu tinha feito, do que não tinha feito, e de tudo o que ainda faria se a vida me deixasse.
+Tentei recuar, mas minhas pernas não obedeceram. Os olhos continuaram fixos em mim.
 
-Quando o rosto invisível se inclinou ligeiramente, como se estivesse se aproximando sem se mexer, eu finalmente consegui reagir.
+A sombra se inclinou na minha direção.
 
-Despertei com um solavanco, o coração batendo tão forte que a dor subiu para a garganta. Não soube onde estava. O quarto era escuro e ainda havia aquela sensação de metal no ar, a impressão de que a porta tinha sido fechada para sempre. Precisei respirar devagar para entender que não era uma cela; era o quarto de Glenda, que cheirava a perfume caro e a lençol limpo demais para ser seguro. A pele continuava arrepiada.
+Acordei com o coração disparado. Demorei a reconhecer o quarto de Glenda. O lençol cheirava a sabão e perfume.
 
-Minhas costelas ainda doíam, uma dor fantasma, e a boca guardava o gosto de sangue que não era meu. Não era um pesadelo qualquer. Eu tinha sido o Vinícius. Durante aquelas horas, eu tinha sido ele, e o que quer que estivesse acontecendo com ele estava acontecendo de verdade.
+Minhas costelas ainda doíam. Passei a língua nos dentes, mas não havia sangue. Eu tinha visto pelos olhos do Vinícius. Precisava saber se ele estava bem.
 
-Ouvi um rangido baixo, alguém se mexendo do outro lado do quarto. Pedro e Filipo dormiam num amontoado de lençóis no chão. O peito de Pedro subia e descia rápido demais até dormindo. Filipo parecia mais quieto, mas a quietude dele era de animal em alerta: mesmo dormindo, uma das mãos ficava fechada sobre o relógio de homem que ele usava grande demais no pulso. Do pai, eu soube sem perguntar. Quando me mexi na cama, foi ele quem abriu os olhos primeiro, não com susto, com a prontidão fria de quem nunca descansa de verdade.
+Pedro e Filipo dormiam no chão. O peito de Pedro subia e descia depressa. Filipo segurava o relógio do pai. Quando me mexi, ele abriu os olhos.
 
 A porta abriu com cuidado.
 
-Glenda entrou sem fazer barulho de propósito. Os olhos dela varreram o quarto registrando tudo, nós, a janela, a posição das coisas, as respirações, para só depois ela falar:
+Glenda entrou e olhou para os três.
 
 — Acordaram? Tenho uma novidade.
 
@@ -84,9 +84,9 @@ Eu hesitei um instante, e então eu disse.
 
 Glenda não soltou um “meu Deus” nem fez drama. Ficou pensativa, e o músculo pequeno da mandíbula dela contraiu.
 
-— Pelo que sei, ela não quer mais nada com ele — disse Glenda, e deu de ombros. — E não a culpo. Garoto que cresce achando que é o mais forte da sala acha que o resto do mundo existe pra concordar. Chama de amor o que pensa com o corpo. 
+— Pelo que sei, ela não quer mais nada com ele — disse Glenda, dando de ombros. — Também, do jeito que o garoto se comporta… 
 
-— Não é sobre o relacionamento dela. É sobre o que passamos juntos. Vinícius foi preso por algo que não fez. Todos nós temos responsabilidade pelo que aconteceu. Se ele está correndo perigo, é nossa responsabilidade ir ajudá-lo. 
+— Não tô pedindo que ela volte com ele, Glenda. O Vini tá preso por uma coisa que não fez. Se ele estiver em perigo, eu vou tentar ajudar. 
 
 A frase mal terminou e Filipo mudou de posição no chão.
 
@@ -104,11 +104,11 @@ Pedro entrou, quase como um amortecedor humano.
 
 Filipo olhou para Pedro, quis responder com dureza, mas se segurou.
 
-— Eu não aguento ficar aqui… — ele disse, e dessa vez olhou pra mim. — Você já está forte. Aquilo que fez na clareira, quando o Cara-de-Larva recuou… pode fazer de novo. Pode derrotar ele.
+— Eu não aguento ficar aqui. Olívia disse que talvez a gente só precise do livro. Eu quero voltar para Alvorada. Ontem comecei a procurar uma maneira de chegar perto da cidade.
 
 Esperei.
 
-— Aquilo quase me matou, Filipo — eu respondi. — Não podemos agir sem pensar. Mas eu prometi que iria te ajudar.
+— Eu sei. Mas você viu o que aconteceu na clareira, Filipo. Não podemos agir sem pensar. Prometi que iria te ajudar.
 
 Filipo hesitou. Estava claramente nervoso. Olhei pra Glenda e então o silêncio dela abriu espaço para eu notar uma coisa:
 
@@ -118,7 +118,7 @@ Ela piscou devagar e assentiu.
 
 — É.
 
-Glenda ajeitou a manga da blusa como se aquele gesto ajudasse a ajeitar o próprio destino.
+Glenda ajeitou a manga da blusa.
 
 — Não se preocupe quanto a isso — ela disse. — Tenho outras opções.
 
@@ -130,7 +130,7 @@ Glenda deu um sorriso curto, sem calor, quase divertido.
 
 — Eu sou ambiciosa, Jennifer. Quando aparece algo mais interessante, eu mudo meus planos.
 
-Aquilo era Glenda em uma frase: escolher o melhor caminho e chamar isso de destino.
+Ainda achei estranho ela não parecer preocupada com o prazo.
 
 Eu queria perguntar o que era “mais interessante” agora, mas não perguntei.
 
@@ -144,7 +144,7 @@ Filipo passou pela janela duas vezes, mas não olhava o jardim como eu olhava. E
 
 Às vezes alguém passava pelo corredor, e eu sentia a coisa piorar antes de ouvir os passos, um zumbido que eu escutava com a pele.
 
-Pedro percebeu a minha tensão antes de eu dizer qualquer coisa, porque Pedro sempre percebe. Ele é um radar emocional com defeito: apita alto mesmo quando é para ficar quieto.
+Pedro notou antes que eu dissesse alguma coisa.
 
 — O que foi? — ele perguntou, se aproximando da cama no meio da tarde — Tu tá com cara de… sei lá. Cara de que viu coisa.
 
@@ -160,21 +160,19 @@ Filipo, que até então estava mentalmente ausente, prestou atenção. Eu me ajo
 
 — O quê?
 
-Pedro respirou como quem vai mergulhar em água gelada.
+Pedro respirou fundo.
 
-— Eu… eu estive conversando pelo seu celular com uma garota.
+— Sabe a Mel Jones? A garota com quem eu converso… eu não te contei tudo sobre ela.
 
 Pedro estava com cara de alguém que quase matou uma pessoa sem querer. 
 
-— Pelo meu celular? — eu repeti, devagar.
+— A de São Roque? — eu repeti, devagar.
 
-Ele assentiu, apressado.
+Ele baixou os olhos.
 
-— Legal! — ironizou Filipo.
+— Eu apagava as mensagens do seu celular. Não queria que você visse certas coisas que ela me dizia. Eu sei que é errado. Eu sei. Só que… eu fiz isso porque… porque eu gosto dela. 
 
-— Eu apago tudo. Todas as mensagens. Pra ninguém ver, pra ninguém descobrir. Eu sei que é errado. Eu sei. Só que… eu fiz isso porque… porque eu gosto dela. O nome dela é Mel Jones. 
-
-— Tá… isso não é nada demais, Pedro. É normal as pessoas gostarem de alguém. O seu pai um dia precisou gostar da sua mãe pra você existir.
+— Pedro, eu já sei que você gosta dela. O que foi que você apagou?
 
 — Você não entende, Jen… — ele continuou, e a voz quebrou. — Acontece… que ela me disse algo… ela me disse que era de Alvorada Alegre… e me disse… que está morta. 
 
@@ -184,59 +182,61 @@ Um arrepio na espinha. Filipo abriu a boca pra falar algo, mas nada saiu.
 
 — Eu não sei como… mas ela tem falado comigo. 
 
-Pedro secou o rosto com as costas da mão e, sem conseguir segurar, começou a chorar de verdade. Não o choro dramático. O choro silencioso e feio de alguém que não quer atrapalhar, mas não consegue impedir.
+Pedro secou o rosto com as costas da mão. Tentou continuar, mas começou a chorar.
 
 — Foi ela que… que falou pra eu desenterrar o artefato na casa da Sra. Olívia — ele disse, soluçando. — Foi ela que me fez desfazer a proteção. Eu nem… eu nem percebi na hora. 
 
 Filipo passou as mãos nos cabelos. 
 
-Eu puxei a cabeça dele para o meu ombro e deixei ele chorar ali, porque naquele momento o que ele precisava não era sermão, era base. Ele respirava com dificuldade, e o corpo dele tremia como se ainda estivesse fugindo.
+Puxei a cabeça dele para o meu ombro. Ele tremia e respirava depressa.
 
 — Eu achei que tu ia morrer por minha culpa — ele disse, com a voz abafada na minha roupa. — Eu achei que… se tu tivesse morrido… eu não sei o que eu faria comigo.
 
-Eu alisei o cabelo dele devagar, como quem tenta acalmar um animal assustado, e fiquei em silêncio por alguns segundos antes de perguntar: 
+Passei a mão no cabelo dele e esperei que se acalmasse.
 
 — Por que você confiou nela, Pedro?
 
 Ele levantou o rosto, olhos vermelhos. 
 
-— Porque… — ele engoliu em seco. — Porque eu pensei que talvez ela fosse a Kelly. De algum jeito. Eu sei que é idiota. Mas… por que razão algum espírito ia se interessar por mim? E aí vem essa garota… falando comigo… me entendendo… e eu só… eu só quis acreditar.
+— Porque eu gostava dela, Jen. Depois da Kelly, achei que nunca mais ia sentir aquilo por ninguém. E a Mel… ela queria falar comigo. Não era porque eu tinha alguma coisa pra contar ou porque precisava de um favor. Pelo menos eu achava que não. — Ele enxugou o nariz na manga. — Eu queria muito conhecer ela.
 
-Eu fiquei olhando para ele por um instante. Na escada da casa da Sra. Olívia eu já tinha dito o que tinha pra dizer sobre a Kelly, e ele tinha escutado do jeito dele: respondendo que sabia, sem saber. Repetir não ia adiantar.
+— Pedro, você não precisava descer sozinho até aquele porão. Podia ter falado comigo.
 
-— A Kelly já disse o que tinha pra dizer, Pedro — falei, baixo. — Quem ficou te mandando mensagem pedindo pra abrir o que a Sra. Olívia tinha fechado não era ela.
+— Eu sei.
+
+— E não sabemos o que ela é. Nem por que consegue falar com você. Não vou fingir que está tudo bem só porque ela diz que gosta de você.
 
 Ele não respondeu. Mas também não discutiu, e com o Pedro isso já era quase uma concordância.
 
-Filipo voltou a se deitar. Glenda trouxe o almoço numa bandeja e sumiu de novo, sem perguntar nada. O dia seguiu com aquela normalidade falsa que a mansão insistia em oferecer: luz entrando pelas janelas, cheiro de café, passos distantes que não eram nossos. Quando Filipo abria a boca, era para perguntar se tínhamos algum plano. Eu queria ter… mas não fazia ideia de como poderíamos entrar em Alvorada e derrotar o Cara-de-Larva.
+Filipo pegou um papel e desenhou as ruas de Alvorada de que se lembrava. Marcou a igreja, a escola e o arco. Glenda trouxe o almoço. Ele continuou desenhando enquanto comíamos. Eu não sabia se encontraríamos aquelas ruas no lugar em que ele as havia deixado.
 
-Pedro ficou mais calado do que o habitual, e eu sabia que a confissão dele não tinha terminado ali; certas culpas não se esgotam numa frase, elas ficam voltando como refluxo.
+Pedro ficou mais calado do que o habitual. Filipo empurrou o último sanduíche para perto dele. Pedro comeu sem dizer nada.
 
 O fim da tarde trouxe consigo aquilo que o dia apenas disfarçava.
 
-Eu tinha me deitado só para fechar os olhos um minuto. Quando abri, a luz da janela já estava alaranjada, e tive a sensação de que havia gente no quarto além de nós. Por um momento achei que o Cara-de-Larva tinha nos encontrado de novo. Não era isso. Era mais sutil, porque não vinha com forma, vinha com som. Vinham vozes.
+Eu tinha me deitado só para fechar os olhos um minuto. Quando abri, a luz da janela já estava alaranjada, e tive a sensação de que havia gente no quarto além de nós. Por um momento achei que o Cara-de-Larva tinha nos encontrado de novo. Dessa vez, porém, não conseguia ver nada. Ouvia apenas vozes.
 
 Vozes de mulheres.
 
-Vozes pedindo ajuda de um jeito tão quebrado que não parecia pedido; parecia o resto de um pedido que ninguém ouviu a tempo. Ouvi choro, gritos engolidos, nomes que não chegaram a formar palavras, e o ar da casa engrossou como se a parede sangrasse som. Fiquei deitada com os olhos abertos, o coração preso, e a primeira reação foi querer levantar e procurar.
+Ouvi pedidos de ajuda, choro e nomes que não consegui distinguir. Virei para a parede. Quis levantar para procurar de onde vinham.
 
 Mas eu sabia. Eu sabia que eu não podia.
 
-Eu fechei os olhos e me concentrei na única coisa que a Sra. Olívia tinha conseguido me ensinar de verdade: a vitalidade não é uma arma de ataque, é um limite. Eu imaginei uma linha, um contorno invisível ao redor de mim, e respirei devagar até sentir o meu corpo lembrar que ele ainda era meu. As vozes tentaram entrar, tentaram se colar na minha cabeça, tentaram transformar a minha mente num corredor, mas eu empurrei para fora com uma firmeza silenciosa. Não como quem expulsa algo com ódio. Como quem fecha uma janela durante uma tempestade.
+Fechei os olhos e tentei fazer o que Olívia me ensinara no estábulo. Reconheci meu medo e tentei separá-lo do que vinha das vozes. Senti o colchão nas costas, o ar entrando pelo nariz. Aos poucos consegui impedir que elas entrassem na minha cabeça.
 
 As vozes diminuíram.
 
-E, quando sumiram, o silêncio que ficou foi pior do que o barulho, porque parecia cheio de coisa escondida.
+Quando as vozes sumiram, abri os olhos. Eu ainda estava no quarto.
 
-Glenda apareceu pouco depois, com um prato de sanduíches, como se aquilo fosse um apartamento normal e nós não estivéssemos vivendo no dente de uma engrenagem. Trouxe uma calma que me incomodava, eficiente demais. Disse que me ajudaria a falar com a Priscila, e explicou o plano com a precisão de quem já fez coisas ilegais com metodologia.
+Glenda apareceu com sanduíches. Disse que me ajudaria a falar com Priscila e explicou o plano.
 
 Sairíamos escondidos antes de a Priscila chegar e esperaríamos nos fundos da propriedade. Quando Glenda desse o sinal, piscando duas vezes a luz da varanda dos fundos, tocaríamos a campainha como visitas atrasadas e entraríamos pela frente, apresentados como “amigos”. Tudo isso para que eu pudesse falar com a Priscila em segurança.
 
-Quando chegou a hora, o céu tinha aquela cor cansada de fim de tarde em São Paulo, um azul que se mistura com laranja e poluição. Esperamos nos fundos, escondidos entre sombras e plantas bem cuidadas demais. A mansão parecia feita para fotografia: muros altos, vidro, luzes quentes, e aquela sensação de riqueza que tenta convencer o mundo de que ali dentro só existe conforto.
+No fim da tarde, esperamos nos fundos da propriedade, junto às plantas. As luzes da mansão já estavam acesas.
 
 A luz da varanda dos fundos piscou duas vezes. Era o sinal.
 
-Caminhamos até a frente como se fôssemos apenas três adolescentes atrasados para um jantar. Pedro tentou ajeitar a postura, mas o corpo dele sempre entregava. Filipo ficou quieto, olhos atentos. Toquei a campainha com a mão que ainda estava um pouco trêmula.
+Caminhamos até a entrada. Pedro ajeitou a roupa e Filipo olhou para a janela. Toquei a campainha.
 
 A porta abriu.
 
@@ -250,13 +250,13 @@ O jantar não correu nada bem. Eu vi a tensão crescer, vi a Priscila ficar irri
 
 O ápice foi quando o Diego tocou no rosto da Priscila e perguntou qual era o perfume dela. Eu vi a mancha escura na manga dele, perto do punho, e vi que ela também tinha visto. Priscila derrubou um copo, mandou que ele não a tocasse e se retirou, furiosa. Jason foi atrás, murmurando algo que eu não ouvi direito, e por um instante ficamos só nós, Glenda, a mesa, os pratos e o Diego, com aquela calma confortável de quem não se sente contrariado por contrariedade nenhuma.
 
-Glenda, como se tivesse ensaiado o momento, abriu um sorriso e decidiu que era hora de “consertar” o clima.
+Glenda ergueu a taça.
 
 — Já que a gente tá aqui… um brinde — ela disse, leve. 
 
-Diego pegou a garrafa com naturalidade e começou a servir, como se álcool fosse o ritual que transformava qualquer noite numa noite “normal”. Pedro, fiel ao próprio nervosismo, levantou a mão num gesto apressado.
+Diego começou a servir o vinho. Pedro levantou a mão.
 
-— Eu não bebo nada alcoólico — ele falou, rápido, quase pedindo desculpas por existir.
+— Eu não bebo — respondeu depressa.
 
 Diego riu, e a risada dele não foi agressiva, foi indulgente, daquele tipo que coloca o outro numa posição infantil sem precisar dizer isso em voz alta.
 
@@ -282,11 +282,11 @@ Diego bebeu um gole de vinho sem desviar a atenção dele. Então por fim, se vi
 
 — Voltando a você… — ele perguntou, se servindo com calma. — então quer dizer que você consegue ver coisas? O que isso significa exatamente? 
 
-A mesa ficou maior de repente. O silêncio entre uma palavra e outra parecia medir distância.
+Ninguém respondeu.
 
 — Quer dizer que eu tenho um dom — eu respondi, mantendo a voz estável, sem oferecer mais do que o necessário.
 
-Diego inclinou a cabeça, interessado como quem analisa uma peça rara numa vitrine.
+Diego inclinou a cabeça.
 
 — Dom… de quê? — ele insistiu. — Você vê o futuro? Vê mentira? Vê… pessoas?
 
@@ -298,9 +298,9 @@ Diego ficou em silêncio. O sorriso dele reapareceu, mas veio mais fino.
 
 Eu não gostei do “acredita”. Como se fosse religião, como se fosse escolha.
 
-— Não é questão de acreditar — eu respondi. — É questão de acontecer.
+— Acontece comigo desde criança. Não depende do que eu acredito.
 
-Diego colocou o copo na mesa com cuidado, mas aquele cuidado não era gentileza. Era controle.
+Diego colocou o copo na mesa devagar, sem tirar os olhos de mim.
 
 — E eles aparecem pra você… onde? — ele perguntou. 
 
@@ -314,23 +314,23 @@ Diego soltou uma risada curta.
 
 — Eu não preciso ver pra sentir quando um lugar tá carregado — eu disse, escolhendo o caminho mais seguro. — E essa casa… tá carregada.
 
-O sorriso de Diego falhou por meio segundo. Foi rápido, quase imperceptível, mas o meu corpo inteiro registrou como se fosse um alarme. Eu vi a irritação surgir, não como explosão, mas como uma tensão nos olhos, um endurecer na mandíbula.
+O sorriso de Diego desapareceu. Ele apertou o maxilar.
 
 — “Carregada” de quê? — ele perguntou, e agora o tom era o mesmo de antes, só que com um fundo de ferro. — O que você quer dizer com isso?
 
-Pedro se mexeu na cadeira como quem tenta preparar uma piada para aliviar, mas desistiu antes de começar. Filipo continuou imóvel. Glenda se levantou e deu a volta na mesa.
+Pedro abriu a boca, mas não falou. Glenda se levantou e deu a volta na mesa.
 
 Ela foi até Diego e colocou as mãos nos ombros dele, começando a massageá-lo. Os dedos dela se encaixaram ali como se soubessem o caminho de cor. Ela encostou o rosto perto do ouvido dele e sussurrou algo que eu não ouvi, mas eu vi a respiração dele mudar. Diego relaxou um pouco, mas não perdeu o brilho irritado nos olhos.
 
-E foi naquele gesto, nas mãos de Glenda nos ombros dele, na naturalidade do toque, na forma como ele aceitou, que as pontas dentro de mim começaram a se juntar. Não foi um “clique” cinematográfico. Foi a sensação horrível de encontrar a peça de quebra-cabeça que você queria que não existisse.
+E foi naquele gesto, nas mãos de Glenda nos ombros dele, na naturalidade do toque, na forma como ele aceitou, que as pontas dentro de mim começaram a se juntar. Comecei a suspeitar de algo que preferia não acreditar.
 
 Eu senti a garganta fechar.
 
-Eu me levantei tão rápido que a cadeira fez um barulho seco no chão e todos me olharam. Pedro levantou junto por reflexo, sem entender o que estava acontecendo. 
+Levantei de uma vez. A cadeira arrastou no piso. Pedro se levantou junto.
 
 — Com licença — eu disse, e a palavra saiu mais rígida do que educada.
 
-Eu caminhei até a porta da sala com passos que tentavam parecer normais. Por dentro, eu estava tentando segurar o estômago no lugar. Pedro e Filipo vieram atrás, falando baixo quando já estávamos perto do corredor.
+Fui até a porta. Pedro e Filipo me alcançaram no corredor.
 
 — O que foi? — Filipo perguntou.
 
@@ -340,13 +340,13 @@ Depois veio Pedro:
 
 Não respondi de imediato. A porta parecia longe demais, e cada segundo naquele corredor me fazia sentir que a casa inteira estava ouvindo.
 
-Glenda apareceu atrás de nós, vindo rápida, mas com aquela calma ensaiada.
+Glenda apareceu atrás de nós.
 
 — Jennifer? — ela chamou, já perto demais, com aquele tom doce que sempre chegava um segundo atrasado em relação ao perigo. — Tá tudo bem? O que houve?
 
 Eu já estava com a mão na maçaneta quando ouvi a voz dela. Eu não queria virar. Não queria cruzar o olhar. Porque eu sabia que, se olhasse para a Glenda naquele momento, eu não estaria perguntando nada. Eu estaria confirmando.
 
-— Nada — eu respondi, rápido demais, e odiei a forma como a palavra saiu fina, fraca, quase implorando para ser acreditada.
+— Nada — respondi depressa, com a voz mais fina do que gostaria.
 
 Puxei a maçaneta um pouco mais, pronta para desaparecer daquele espaço antes que a sensação no meu estômago ganhasse nome. Mas Glenda não recuou. Deu mais um passo, invadindo o limite invisível que eu tinha tentado erguer.
 
@@ -362,13 +362,13 @@ Fechei os olhos. Não para pensar. Para tentar impedir.
 
 Quando abri os olhos, Glenda já tinha me alcançado no gramado e parado a poucos passos. Me virei devagar. Não encarei o rosto dela de imediato. Meu olhar ficou preso em algum ponto entre o ombro e o chão. As palavras emperraram na garganta como algo que não quer nascer.
 
-Respirei uma, duas vezes, com o impulso infantil de pedir desculpa por algo que eu não tinha feito.
+Respirei fundo.
 
 — Eu… — comecei, e parei.
 
-O silêncio se alongou. Não era um silêncio vazio. Era denso, pesado, como se o jardim inteiro estivesse inclinado para a frente, esperando.
+O silêncio se prolongou, e comecei a me sentir cada vez mais desconfortável.
 
-As palavras finalmente saíram, baixas.
+Falei baixo.
 
 — O homem do meu sonho é o Diego.
 
@@ -386,31 +386,33 @@ Eu levantei o olhar pela primeira vez e encarei a Glenda de verdade. Foi isso qu
 
 — Eu vi — eu disse, e a minha voz saiu firme apesar do tremor no corpo. — Era o Diego no sonho. Ao seu lado. 
 
-Glenda soltou uma risada curta, amarga.
+Glenda soltou uma risada curta.
 
-— Sonho. Claro. — Ela olhou para Filipo e Pedro como se procurasse aliados. — Tá vendo? Ela tá delirando.
+— Foi um sonho, Jennifer. — Ela olhou para Filipo e Pedro. — Tá vendo? Ela tá delirando.
 
-Pedro ficou dividido. Eu vi a lealdade dele lutar contra a confusão. Vi também a culpa dele, que sempre faz querer acreditar na versão mais confortável.
+Por um instante me lembrei da minha mãe, no consultório, explicando ao médico o que eu via enquanto eu estava sentada ao lado dela. Glenda também estava falando de mim para os outros, não comigo.
 
-Continuei, porque agora a porta já tinha sido aberta dentro de mim e eu não conseguia mais fingir que estava tudo certo.
+Pedro olhou de mim para Glenda, sem saber o que dizer.
+
+Continuei antes que ela pudesse mudar de assunto.
 
 — E você tá usando a gente — eu disse, e senti as palavras arranharem. — Você só queria me usar pra conseguir terminar sua matéria. Você nunca quis ajudar.
 
-Glenda ficou séria de vez. O sorriso desapareceu como se tivesse sido desligado. Ela se aproximou, e pela primeira vez a máscara dela falhou o suficiente para mostrar irritação real.
+Glenda parou de sorrir e deu um passo na minha direção.
 
 — Você tá paranoica. Eu nunca fiz nada com ele — ela disse, e a voz veio baixa, cortante. — Nunca fiz.
 
-— Eu vi, Glenda — insisti, sem recuar. — Eu vejo gente morta todo dia, e ontem você me disse que acreditava em mim. Ou só acreditava enquanto era conveniente?
+— Eu vi, Glenda — insisti, sem recuar. — Eu vejo gente morta todo dia, e ontem, quando me trouxe pra cá, você me disse que acreditava em mim. Ou só acreditava enquanto era conveniente?
 
-A frase bateu em algum lugar. Eu vi quando bateu. A irritação continuou ali, mas por baixo dela alguma coisa parou, e por um segundo o rosto de Glenda ficou parecido com o de alguém que escuta uma frase e a guarda para conferir depois o peso que ela tem. Os olhos dela foram para as janelas do andar de cima da casa, e voltaram para mim.
+Glenda ficou calada. Olhou para as janelas do andar de cima da casa e depois para mim.
 
 — Onde? — ela perguntou, num fio de voz, tão baixo que só eu ouvi. — Onde era esse quarto?
 
-— Eu não sei. Eu não vi o quarto. Só vi vocês dois. — Baixei os olhos. — Eu pareço ser bobinha, Glenda, mas sei mais do que realmente aparento saber.
+— Eu não sei. Só vi vocês dois. — Baixei os olhos. — Eu queria que você me explicasse, Glenda.
 
-Glenda não respondeu. Ficou me olhando como se eu tivesse lhe entregado, sem querer, uma coisa que ela não tinha pedido e que não podia mais devolver.
+Glenda não respondeu.
 
-A garganta queimou; eu estava à beira de chorar, não de tristeza simples, mas daquela dor feia de ter sido enganada quando você já estava quebrada.
+Minha garganta começou a doer.
 
 — Eu não quero mais saber de você — eu falei, e a frase saiu como se eu estivesse arrancando um pedaço de mim. — Eu não quero sua ajuda.
 
@@ -418,7 +420,7 @@ Glenda me encarou por um instante longo, e então o rosto dela endureceu complet
 
 — Então vai — ela disse. — Vai embora. Se afunda no poço de novo, sua… depressiva… mal-caráter.
 
-Aquilo me acertou um lugar específico dentro de mim, porque ela sabia. Ela sabia o que eu tinha passado, e escolheu aquilo como faca.
+Eu tinha contado a ela sobre os remédios, sobre o que acontecia em casa. Ela sabia muito bem o que estava dizendo.
 
 Pedro deu um passo à frente, o rosto vermelho de raiva.
 
@@ -440,7 +442,7 @@ Ela enfiou a mão no bolso, tirou algumas notas dobradas e as empurrou contra o 
 
 Olhei para Glenda. A voz dela falhou no final da frase. Conhecia aquele jeito orgulhoso de erguer o queixo, mas também me lembrava da garota que rira comigo debaixo da ponte. Por um instante tive vontade de perguntar qual das duas era a verdadeira. Não perguntei. 
 
-Eu me virei para frente e caminhei rápido, com Pedro e Filipo atrás, ainda olhando para trás como se esperassem Glenda mudar de ideia e pedir desculpas, mas Glenda não era esse tipo de pessoa.
+Caminhei até o portão. Pedro e Filipo vieram atrás.
 
 Nos afastamos dos portões e alcançamos a rua. Quando ouvi o ferro fechar atrás de nós, minhas pernas falharam. Apoiei as mãos num muro e chorei. Estava com raiva de Glenda, mas sentia falta dela ao mesmo tempo. Aquilo me deixou ainda mais furiosa. E, apesar de tudo, não me arrependia de ter saído de casa para conhecê-la.
 
@@ -462,21 +464,39 @@ Foi então que Pedro se afastou um pouco, limpou o rosto com a manga e colocou a
 
 Ele mostrou a tela, e eu li a mensagem com o coração apertando de um jeito ruim.
 
-*“Tu sumiu, Pedro. Eu fiquei com medo de nunca mais te achar. Vem pra Alvorada, que eu te mostro como acabar com isso. Eu te amo.”*
+*“me desculpa pelo porão, meu principe. eu achava q ia conseguir te ver e ajudar. naum sabia q ia acontecer aquilo.”*
 
-Pedro engoliu em seco. A segunda mensagem veio logo em seguida.
+Pedro passou para a mensagem seguinte.
 
-*“Diz pra tua amiga que eu tenho uma coisa pra ela também. Ela precisa ver. Não fecha os olhos agora, Selifa.”*
+*“o livro do vô do filipo tá em Alvorada. se vcs queimarem ele, o cara de larva vai embora. posso ajudar vcs a encontrar. eu te amo.”*
 
-Eu senti a nuca queimar. O ar ao redor pareceu engrossar, e o mundo ficou com aquele silêncio de quando o vento segura a respiração antes da tempestade. Eu levantei o olhar e vi, no fundo da rua, uma movimentação que não era de gente viva. Não vinha com passos, vinha com presença. Formas se aproximando devagar.
+— Tá vendo, Jen? Ela não sabia da proteção.
+
+— Pedro, foi ela quem pediu que você desenterrasse o amuleto.
+
+— Mas ela tá pedindo desculpa. E a gente já sabia do livro antes de ela dizer qualquer coisa.
+
+Filipo se aproximou para ler.
+
+— Foi esse mesmo livro que deixei lá.
+
+O celular vibrou mais uma vez.
+
+*“diz pra jennifer q os amigos dela precisam de ajuda. tem gente tentando mostrar onde eles estão. espero q ela consiga ver.”*
+
+— Ela tá tentando ajudar — Pedro insistiu.
+
+Eu não respondi. Não gostava de como aquela garota sabia tanta coisa a nosso respeito, mas queria saber se havia alguém precisando de nós.
+
+Senti a nuca esquentar. No fundo da rua, várias figuras se aproximavam sem tocar o chão.
 
 Almas.
 
 Muitas.
 
-Mulheres, principalmente, com os rostos desfocados pelo sofrimento, com bocas abertas em pedido silencioso, com mãos estendidas como quem tenta agarrar o ar. Eu senti o impulso de recuar, mas não recuei. 
+Eram principalmente mulheres. Algumas estendiam as mãos e moviam a boca sem emitir som. Permaneci onde estava.
 
-Quando a primeira delas chegou perto o suficiente, eu estendi a mão com cuidado, como quem toca numa ferida que não é sua, e os dedos atravessaram uma pele que não era pele. A sensação não foi fria. Foi elétrica. A rua sumiu.
+Estendi a mão quando a primeira chegou perto. Meus dedos atravessaram os dela. Senti uma descarga e deixei de ver a rua.
 
 Eu vi Junior dentro de uma escola, num corredor comprido, iluminado por luz fluorescente, com a mesma sensação de lugar abandonado que ainda finge estar em funcionamento. Ele estava preso por correntes de metal. Ao lado dele havia uma garota, com o rosto molhado de lágrimas e os pulsos marcados. À frente deles, uma sombra ocupava o espaço como se fosse maior do que o próprio corredor. 
 
@@ -498,4 +518,4 @@ Filipo me olhava, assustado.
 
 Eu tentei respirar, mas parecia que eu tinha engolido as imagens e elas estavam presas no meu peito.
 
-— Eu vi o Junior — consegui dizer, com a voz quebrada. Olhei para Filipo. — Estava preso com a sua irmã. E eu vi o Vinícius… todos estão em perigo. 
+— Eu vi o Junior — consegui dizer, com a voz quebrada. Olhei para Filipo. — Estava preso com uma menina. E eu vi o Vinícius… todos estão em perigo. 

@@ -62,13 +62,13 @@ Aquela palavra carregava o peso de todas as minhas noites mal dormidas.
 
 — E o que o seu Senhor quer em troca?
 
-— Que você ajude um garoto a confiar nele. Meu Senhor precisa que o garoto aceite um acordo por vontade própria. Vai usar o corpo dele por pouco tempo, só para conseguir chegar até onde seu irmão está.
+— Que você encontre um garoto disposto a confiar em você. Meu Senhor precisa que ele aceite um acordo por vontade própria. Vai usar o corpo dele por pouco tempo, só para conseguir chegar até onde seu irmão está.
 
 A ideia entrou em mim devagar, veneno doce. Ela falava de trocar uma vida por outra, de entregar alguém.
 
 — Você quer que eu condene alguém para ter o meu irmão de volta? — a palavra “condenar” me saiu antes que eu pudesse suavizá-la.
 
-— Ninguém será condenado. O meu Senhor só precisa que ele concorde, e vai usar o corpo dele por um momento — disse, com uma segurança que eu queria acreditar. — Em breve vai ficar uma casa livre para a sua família. Convença os seus pais a comprarem. Depois, aproxime-se do garoto que vai aparecer no seu caminho. O meu Senhor lhe dirá a hora de trazê-lo.
+— Ninguém será condenado. O meu Senhor só precisa que ele concorde, e vai usar o corpo dele por um momento — disse, com uma segurança que eu queria acreditar. — Sua irmã quer ir para Vila Velha, não quer? Vá com ela. Você vai conhecer gente nova. Escolha um garoto que confie em você. Quando chegar a hora, eu aviso.
 
 Eu sabia como convencer os meus pais, e isso era o pior. Hesitei. Aquilo me assustava mais que qualquer história de terror, mas a visão do Enzo não era normal, e a possibilidade de tê-lo de volta, por mais absurda…
 
@@ -122,7 +122,7 @@ Fagulha. Incêndio. As palavras dela se misturaram às da menina do beco, como s
 
 Assenti, com um sorriso torto. Ela se levantou e saiu, me deixando com um nome na cabeça, uma decisão no peito e um peso na consciência. Priscila já procurava um jeito de morar perto do Vini. Quando começou a mostrar casas, uma delas tinha acabado de ser desocupada, e o preço era bom demais. Falei bem da vizinhança, da escola, do espaço. Priscila achou que tinha convencido todo mundo sozinha. Não me ocorreu perguntar por que aquela casa tinha ficado vaga justo quando precisávamos dela.
 
-A partir dali eu sabia o que ia fazer e, pior, sabia que ia fazer mesmo assim.
+A partir dali eu sabia o que ia fazer e, pior, sabia que ia fazer mesmo assim. Conheci o Junior nos primeiros dias. Ele era gentil, meio desajeitado, e gostava de conversar comigo. Ingrid não tinha me dado nome nenhum. Fui eu que escolhi o Junior. Achei que seria fácil fazê-lo confiar em mim, e logo percebi que também gostava da companhia dele. Eu podia ter parado ali, antes de misturar uma coisa com a outra.
 
 Vocês podem me julgar à vontade, chamar de egoísmo, loucura, maldade. Mas tudo o que fiz foi para tentar ter o meu irmão de volta e, talvez, conseguir me perdoar pela culpa da morte dele. Agora posso perder a minha irmã, por minha culpa. De novo.
 
