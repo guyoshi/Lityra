@@ -179,7 +179,46 @@ function showView(name){
   window.BetaAnalytics?.setView?.(name);
   window.BetaPresence?.setView?.(name);
   window.scrollTo(0,0);
+  navSync(name);
 }
+
+// ---------------- histórico: botão Voltar do celular / app instalado ----------------
+// Cada tela mais profunda (livro, leitura) entra no histórico; o Voltar do sistema
+// recua uma tela de cada vez e só sai do app na biblioteca.
+const NAV_LEVEL={library:0,book:1,reader:2};
+let navCurrent="library";
+let navIgnorePops=0;
+function navSync(name){
+  const from=NAV_LEVEL[navCurrent]??0, to=NAV_LEVEL[name]??0;
+  navCurrent=name;
+  try{
+    if(to>from){
+      for(let l=from+1;l<=to;l++)history.pushState({lityraView:l===1?"book":"reader"},"");
+    }else if(to<from){
+      const histLevel=NAV_LEVEL[history.state?.lityraView]??-1;
+      if(histLevel>to){navIgnorePops++;history.go(-(histLevel-to));}
+    }
+  }catch(_){/* Sem History API o app continua a funcionar, só sem o Voltar. */}
+}
+function leaveReaderToBook(){
+  window.LityraTTS?.stop?.();
+  ttsMode=false;
+  audioEl().pause();
+  exitFocus();
+  renderBookView();
+  showView("book");
+}
+window.addEventListener("popstate",e=>{
+  const t=e.state?.lityraView;
+  if(!t)return; // visualizador de capa e outros estados tratam do seu próprio Voltar
+  if(navIgnorePops>0){navIgnorePops--;return;}
+  const target=NAV_LEVEL[t]??0, cur=NAV_LEVEL[navCurrent]??0;
+  if(target>=cur)return;
+  navCurrent=t;
+  if(cur===2)leaveReaderToBook();
+  if(target===0)showView("library");
+});
+try{history.replaceState({lityraView:"library"},"");}catch(_){}
 
 // ---------------- Biblioteca ----------------
 let allBooksCache = null;
@@ -875,7 +914,10 @@ function setChapterMediaTrackActions(){
   // Fones Bluetooth, controlos da tela bloqueada e teclas multimédia.
   for(const [action,dir] of [["previoustrack",-1],["nexttrack",1]]){
     try{
-      navigator.mediaSession.setActionHandler(action,()=>changeChapter(dir,{resumePlayback:true}));
+      navigator.mediaSession.setActionHandler(action,()=>{
+        try{localStorage.setItem("lityra:lastMediaKey",action+" "+new Date().toISOString());}catch(_){}
+        return changeChapter(dir,{resumePlayback:true});
+      });
     }catch(_){/* Nem todos os navegadores suportam estas ações. */}
   }
 }
@@ -900,6 +942,12 @@ function setMediaSession(book, ch){
   syncMediaSessionPlayback(chapterAudioHandoff || (ttsMode
     ?!!window.LityraTTS?.status?.().playing:!audioEl().paused));
 }
+// Alguns Androids descartam os handlers ao trocar de faixa ou ao voltar do segundo plano.
+function reassertMediaSession(){
+  const book=state.currentBook, ch=book?.chapters?.[state.currentChapterIdx];
+  if(book&&ch)setMediaSession(book,ch);
+}
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)reassertMediaSession();});
 function skip(sec){
   const a = audioEl();
   a.currentTime = Math.max(0, Math.min((a.duration||0), a.currentTime + sec));
@@ -1124,6 +1172,7 @@ function initPlayerControls(){
     chapterAudioHandoff=false;
     a.autoplay=false;
     syncMediaSessionPlayback(true);
+    reassertMediaSession();
   });
   a.addEventListener("pause", ()=>{
     if(ttsMode||chapterAudioHandoff)return;
@@ -1546,14 +1595,7 @@ function initNav(){
     btn.addEventListener("click", ()=>{
       const to = btn.dataset.back;
       if(to==="library") showView("library");
-      if(to==="book"){
-        window.LityraTTS?.stop?.();
-        ttsMode=false;
-        audioEl().pause();
-        exitFocus();
-        renderBookView();
-        showView("book");
-      }
+      if(to==="book") leaveReaderToBook();
     });
   });
   $("#btnFocus")?.addEventListener("click", enterFocus);
