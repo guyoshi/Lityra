@@ -8,7 +8,9 @@ Tive vontade de segurar o braço daquela senhora e perguntar o que estava aconte
 
 Precisava chegar à escola. Sala 66, sexto andar. Repeti o endereço mentalmente para não me esquecer. As ruas pareciam todas iguais, mas havia placas a cada esquina apontando para a ESCOLA MUNICIPAL. Placas novas demais. Parecia até que alguém as tinha colocado ali só para mim.
 
-Isso me irritou. Eu estava cansado de seguir pistas deixadas por monstros, de correr quando mandavam e de nunca saber quem estava no comando. Por um segundo tive vontade de chutar uma daquelas placas. Respirei fundo e continuei. Se o Agouro ainda tinha alguma influência sobre a minha cabeça, perder o controle ali seria exatamente o que ele queria.
+Parei diante de uma das placas. Lembrei da escada da Dona Esther, da casa que ficou à venda, do caminhão que eu tinha visto pela janela. Na época, o Agouro nem precisou me tirar de casa para fazer a Kelly chegar até mim. Aqui, alguém tinha até se dado ao trabalho de colocar placas pelo caminho.
+
+Olhei para as ruas dos dois lados. Ainda precisava encontrar Manu, mas não ia confiar em ninguém só porque me indicava a direção certa. Respirei fundo e continuei.
 
 No fim da rua encontrei a escola. O muro alto e o portão de ferro estavam enferrujados de verdade, bem diferentes das fachadas impecáveis da cidade. Pelo menos aquele prédio parecia velho como deveria.
 
@@ -354,11 +356,11 @@ Tum. Tum.
 
 — Ele quem? — perguntei, mas eu sabia. A pergunta era só para ouvir alguém dizer.
 
-— O Cara-de-Larva. — Lídia tirou do bolso uma folha dobrada, arrancada de um registro antigo da paróquia. — Eu ajudava a organizar os arquivos da igreja antes de tudo isso. Veja aqui.
+— O Cara-de-Larva. — Lídia tirou do bolso uma folha dobrada, arrancada de um registro antigo da paróquia. Tentou abri-la em cima do balcão, mas as mãos tremiam. — Eu ajudava a organizar os arquivos da igreja antes de tudo isso. Arranquei essa folha hoje. Não gosto de fazer isso com os registros, mas não podia trazer tudo.
 
 No papel havia um nome, Charlie Manso, e um desenho de um homem junto a um sino. Abaixo, alguém havia escrito que ele aceitara ficar de guarda.
 
-— O nome dele era Charlie. Os mais velhos diziam que era grande, devagar, e nunca levantava a mão contra ninguém.
+— O nome dele era Charlie. Aqui, olha. Charlie Manso. Os mais velhos diziam que era grande, devagar, e nunca levantava a mão contra ninguém.
 
 Eu pensei na barriga aberta, na chuva de larvas, nos dentes. "Manso" não era a palavra que me ocorria.
 
@@ -382,17 +384,17 @@ Lembrei da frase na página.
 
 Lídia falou rápido, como se o tempo finalmente tivesse começado a cobrar.
 
-— Na igreja, todo mundo acredita na Lucinda — ela disse. — Porque ela tem dons. Eles acham que ela é uma representante de Deus, e que a Mãe… que a Mãe é a mulher de Deus. Acham que a Mãe protege, que decide quem entra, quem vive, quem merece. Ultimamente, ela não deixa ninguém dormir fora da igreja. Pergunta por quem falta, diz que todos precisam estar lá quando a Mãe chamar. Nunca explica o que vai acontecer.
+— Na igreja, todo mundo acredita na Lucinda — ela disse. — Porque ela tem dons. A gente achava que ela era uma representante de Deus e que a Mãe… que a Mãe era a mulher de Deus. Que ela nos protegia, que decidia quem podia entrar. Ultimamente a Lucinda não deixa ninguém dormir fora da igreja. Pergunta por quem falta, diz que todos precisam estar lá quando a Mãe chamar. Eu perguntei duas vezes o que ia acontecer. Ela não me respondeu.
 
 Tum. Tum.
 
 Ela se aproximou um pouco, mas manteve distância do livro.
 
-— No começo eu acreditava na Lucinda também. Depois que tiraram aquela mulher da igreja, voltei aos registros. Quando saí atrás de você, Lucinda mandou todos ficarem pra uma última oração. Pedi ao Elias que viesse comigo. Ele não quis.
+— Eu mesma ajudei a convencer gente a ficar na igreja, sabe? Tinha gente com medo, querendo voltar pra casa. Eu dizia que era mais seguro ficar lá. — Ela dobrou a folha, depois a abriu de novo. — Depois que tiraram aquela mulher da igreja, voltei aos registros. Quando saí atrás de você, Lucinda mandou todos ficarem pra uma última oração. Pedi ao Elias que viesse comigo. Ele não quis.
 
 Ela olhou para a rua.
 
-— A Lucinda sumiu pouco antes da tragédia. Chegaram a dizer que tinha morrido na ferrovia, mas ela voltou. Eu mesma a vi na igreja antes de perder os olhos. Foi ela quem me ensinou a ler esses registros. Depois passou a dizer que Charlie era o demônio que devíamos destruir.
+— A Lucinda sumiu pouco antes da tragédia. Chegaram a dizer que tinha morrido na ferrovia, mas ninguém confirmou. Ela voltou. Eu mesma a vi na igreja antes de perder os olhos. Foi ela quem me ensinou a ler esses registros. Quando passou a dizer que Charlie era o demônio que devíamos destruir, achei que eu tinha entendido os papéis errado. Fui conferir. Mais de uma vez.
 
 Olhei de novo para o registro e para o livro na minha mão.
 
@@ -412,6 +414,10 @@ Vi a criatura correr em direção à igreja, com o volume apertado contra o peit
 
 Lídia me puxou para longe dela. Demos a volta pela praça e alcançamos uma porta lateral da igreja. Lá dentro, vi as pessoas sentadas nos bancos. Chamei pelo Elias. Ninguém respondeu. No altar estava o Liber.
 
-Lídia levou a mão à boca. Só então reparei que ninguém respirava.
+Lídia levou a mão à boca.
+
+— Elias? — chamou, tão baixo que mal a ouvi. Deu um passo para dentro e parou. — Meu Deus, o menino…
+
+Olhei para os bancos. Só então reparei que ninguém respirava.
 
 Ouvi o sino e vi uma sombra se mover entre nós e o altar. Recuei com Lídia para a rua. Precisávamos encontrar outro jeito de entrar antes que alguém chegasse àquele livro.

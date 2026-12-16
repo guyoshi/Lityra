@@ -568,13 +568,17 @@ Depois de alguns minutos, ele abriu a porta. Estava de pijama, com o cabelo bagu
 
 — Agora? — Ele bocejou.
 
-— É sobre o Diário. O livro com as nossas histórias.
+— É sobre o Diário Sobrenatural. O que você escreveu.
 
 Os olhos dele abriram um pouco mais, a defesa já armada.
 
 — O que tem?
 
 — A gente precisa publicar. A gente precisa expor a verdade.
+
+— Tem coisas ali que eu tirei do diário da Kelly, Jennifer. Ela não escreveu aquilo pra todo mundo ler.
+
+— Então a gente tira essas partes. Não tô pedindo pra publicar o diário dela.
 
 Ele recuou um passo.
 

@@ -250,6 +250,20 @@ Ele desviou o olhar. Eu senti o nervosismo, não no que ele dizia, mas no que el
 
 — Não sei se dormi ou desmaiei. Só sei que era a minha letra — ele respondeu.
 
+— O que você estava escrevendo?
+
+— Queria anotar uma coisa que a Dona Esther me contou. Ela voltou a morar na casa da Kelly. Disse que não se lembrava nem de ter começado a descer a escada no dia em que caiu. Foi por causa daquela queda que ela vendeu a casa, Jennifer.
+
+Demorei um pouco para entender por que ele estava me contando aquilo.
+
+— Você acha que a queda teve a ver com o Agouro?
+
+— A Kelly nem morava aqui ainda. E se ele já estivesse preparando tudo desde aquela época?
+
+Olhei para o Junior. Uma coisa era saber que Agouro nos tinha usado. Outra era imaginar até onde aquilo tinha começado.
+
+— Pode ser. Mas não dá pra saber só por isso.
+
 — Isso é sério? — perguntei, e ele assentiu.
 
 — Junior… isso não é normal. As visões já são assustadoras. Mas perder horas assim, sem lembrar do que fez... você precisa levar isso a sério.
@@ -288,17 +302,53 @@ Ficamos assim quase dez minutos. Pedi, mais de uma vez, que se houvesse alguém 
 
 — Não. Eu jamais apareceria por lá. Eu matei a neta dela.
 
-— Para de falar assim, cara. Eu sei que você puxou o gatilho. Também sei quem te levou até aquele ponto. Já conversamos sobre isso. Junior, me escute: vá atrás de alguém que consiga te ajudar. Porque coisa boa não é.
+— Eu sei que você puxou o gatilho, Junior. Também sei quem te levou até aquele ponto. Mas ficar sozinho com essas coisas não vai ajudar você a descobrir o que tá acontecendo. Procura alguém que consiga te ajudar. Porque coisa boa não é.
 
 Ele assentiu e olhou para cima, para a árvore.
 
 — Foi aqui que eu a vi pela primeira vez — ele disse. — Kelly. Debaixo dessa mesma árvore, lendo.
 
-Eu peguei na mão dele, e sorri.
+Eu peguei na mão dele.
 
-— Não sinta saudade, amigo. Sinta alegria por ter vivido ao lado dela.
+— Eu também sinto falta dela.
 
-Ele me olhou e, instintivamente, nos abraçamos. Eu não costumava abraçar as pessoas, mas com Junior era diferente.
+Ele me olhou e nos abraçamos. Eu não costumava abraçar as pessoas, mas com Junior era diferente.
+
+Quando voltamos até a casa dele, lembrei de uma coisa.
+
+— Junior, preciso pegar o diário da Kelly. Prometi devolver pra Priscila quando você terminasse de escrever.
+
+Ele parou junto ao portão.
+
+— Pra quê? Ela pediu?
+
+— Não. Mas você já terminou faz tempo. E eu queria conferir o que a Kelly escreveu sobre a avó dela antes de tentar achar a Priscila.
+
+— Eu posso te mostrar a parte.
+
+— Não é só isso. Tenho que devolver o caderno.
+
+— Não, Jennifer.
+
+— Junior, eu sei que é importante pra você. Só que é da irmã dela.
+
+— EU SEI DE QUEM É! — gritou ele.
+
+Fiquei parada. Uma mulher que passava na calçada virou a cabeça na nossa direção. Junior percebeu também e entrou em casa, deixando o portão aberto. Pensei que não voltaria. Eu não ia entrar atrás dele outra vez.
+
+Depois de alguns minutos, apareceu com o caderno nas mãos. Tinha os olhos vermelhos.
+
+— Desculpa. Tá aqui. — Estendeu o diário e segurou por mais um instante antes de soltar. — Tirei a carta. A que ela escreveu pra mim.
+
+— Claro. A carta é sua.
+
+— Às vezes eu leio antes de dormir. Não sei por que eu falei daquele jeito.
+
+Eu quase disse que ele podia ficar mais um pouco. Mas já tinha feito isso durante meses. Guardei o diário na bolsa.
+
+— Não tô brava com você. Só… não grita comigo assim de novo, tá?
+
+Ele assentiu. Parecia envergonhado, e eu não sabia o que dizer sem fazê-lo se sentir pior. Me despedi e fui embora.
 
 À noite meu pai foi até o meu quarto e disse que precisava passar alguns dias fora por trabalho. Ele tinha finalmente saído do supermercado e agora era coordenador de uma loja de móveis no centro da cidade, e às vezes a empresa o mandava para outras unidades para “ajeitar” o resto. Ele não gostava de me deixar sozinha.
 
@@ -313,6 +363,8 @@ Antes de fechar a mala, apontou para o celular em cima da minha escrivaninha. Ti
 — Vou. Mas pode ligar mesmo assim.
 
 Quando ele saiu, fiquei um tempo na janela vendo o carro desaparecer na esquina. Da última vez que viajara, perguntou três vezes se eu tinha comido. Achei irritante na hora. Depois me peguei esperando a próxima ligação.
+
+Antes de ligar o computador, abri o diário da Kelly. Procurei a passagem em que ela contava ter perguntado à avó sobre Vila Velha. A avó não conhecia bem a cidade, mas falou de uma pesquisadora, Luiza Salomandra. Kelly tinha procurado os artigos dela por causa daquela conversa. Lembrei de Luiza e do que ela me ensinara sobre os Elos. Se eu conseguisse encontrar a avó de Kelly, talvez ela soubesse mais sobre o que fazer com as coisas que eu e Junior víamos. Não fazia ideia de onde a Priscila estava morando, mas ia ter que descobrir uma forma de devolver o diário. Guardei-o na mochila, junto da filmadora embrulhada no casaco.
 
 Liguei o computador para estudar um pouco. Quando peguei o mouse, encontrei um papel debaixo dele: o telefone da Glenda, a menina que conheci no dia anterior na visita ao Vinícius na prisão.
 

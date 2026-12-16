@@ -1,223 +1,403 @@
 No começo achei que estava ficando maluco. Depois comecei a desconfiar de que seria até melhor se fosse isso.
 
-Às vezes eu fechava os olhos e via a Kelly no chão da casa dos Marques. Outras vezes nem precisava fechar. A imagem aparecia enquanto eu fazia um exercício, escovava os dentes ou tentava escrever. Era a mesma cena, sempre, mas cada vez eu lembrava de um detalhe que preferia esquecer.
+Às vezes eu fechava os olhos e via a Kelly no chão da casa dos Marques. Outras vezes nem precisava fechar. A imagem aparecia enquanto eu fazia um exercício, escovava os dentes ou tentava escrever. No fundo do armário ainda estava o facão que eu tinha enrolado numa toalha. Não precisava abrir a porta para me lembrar de que ele estava lá.
 
-O facão era um deles. Depois daquela noite, enrolei numa toalha e escondi no fundo do armário, e mesmo assim eu sabia exatamente onde ele estava.
+Naquela manhã acordei com o barulho de um caminhão de mudança. Dois homens discutiam na calçada da casa ao lado sobre a melhor maneira de fazer um sofá passar pelo portão.
 
-Naquela manhã acordei com barulho de mudança. Um caminhão estava parado na casa ao lado, a antiga casa da família da Kelly. Ouvi gente carregando móveis, discutindo onde pôr o sofá, batendo portas. Fiquei com raiva. Eu sei que não fazia sentido. A casa estava vazia havia cerca de um ano, não podia ficar assim para sempre. Mas ouvir desconhecidos conversando naquele quintal me deu vontade de fechar a janela com força.
+Fiquei de joelhos na cama para olhar pela janela. Tinham deixado a porta da frente aberta. Fazia meses que eu não a via daquele jeito. Um dos homens entrou com o sofá e o outro ficou lá fora, segurando a ponta.
 
-Desci para tomar café. Minha mãe já tinha deixado tudo preparado, mas não estava na cozinha. Em geral eu a ouvia cantando junto com o rádio ou reclamando que eu tinha largado algum livro na mesa. Naquele dia só havia silêncio.
+Fechei a cortina. Era segunda-feira e eu já estava atrasado.
 
-Sentei, peguei o pão e tentei pensar na história que vinha escrevendo. Estava preso num capítulo havia dias. Na ficção, quando um personagem fazia uma escolha errada, eu podia voltar algumas páginas e mudar tudo. Cheguei a rir sozinho da ideia. Seria ótimo se a vida tivesse borracha.
+Desci para tomar café. Minha mãe tinha deixado tudo preparado, mas não estava na cozinha. Peguei um pão e fiquei pensando no caderno da nave, na segunda página que eu ainda não tinha conseguido preencher. Na semana anterior cheguei a escrever um parágrafo. Apaguei tudo quando percebi que estava me divertindo.
 
-Foi quando uma mosca pousou em cima do meu pão.
+Uma mosca pousou no meu pão. Espantei-a e ela voou para o corredor. A porta do banheiro estava entreaberta, e a luz, acesa.
 
-Sacudi com impaciência, mais irritado do que deveria, e ela voou em direção ao corredor, até a porta do banheiro, que estava entreaberta. A luz lá dentro estava acesa.
+— Mãe?
 
-Fiquei olhando para a porta. Minha mãe podia estar lá dentro, claro. Mas, depois do que aconteceu na casa dos Marques, uma luz acesa num quarto vazio já era motivo suficiente para eu ficar nervoso. Larguei o pão e fui conferir.
+Não obtive resposta. Levantei da mesa.
 
-— Mãe? — chamei, já me aproximando.
+A mosca zumbia lá dentro. Empurrei a porta e senti o pé escorregar.
 
-Empurrei a porta do banheiro e virei o rosto para dentro.
+O chão estava coberto de sangue.
 
-Queria não ter aberto aquela porta.
+Minha mãe estava deitada entre a pia e a parede, com os olhos abertos e a boca entreaberta. Vi uma mosca sair de dentro da boca dela. Tentei gritar, mas tropecei para trás e caí sentado no corredor. Bati a mão no batente da porta.
 
-Caí de costas no chão como se alguém tivesse me empurrado, e o primeiro pensamento que eu tive foi ridículo: eu não vou conseguir gritar. Quis tanto que achei que ia estourar, mas o meu corpo falhou. O chão estava coberto de sangue e, no meio daquele vermelho impossível, estava o corpo da minha mãe. Os olhos abertos, a boca aberta, uma expressão de pavor tão absoluta que parecia ter sido congelada ali.
+Pisquei.
 
-Tentei puxar o ar. Não veio. E, antes de qualquer som existir, ela desapareceu.
+A luz estava apagada. O piso estava seco. Minha mãe não estava mais lá.
 
-A luz também não estava mais acesa. O banheiro estava normal. A porta continuava na mesma posição.
+Fiquei sentado por alguns segundos, olhando para a minha mão. Não havia sangue nela. Levantei e corri para as escadas.
 
-Me arrastei para trás até encostar na parede. Fiquei olhando para o banheiro vazio. Segundos antes ela estava morta ali, eu tinha certeza. Agora nem sangue havia no chão.
+— Mãe! Mãe!
 
-A raiva veio tão depressa quanto o medo. Dei um murro na parede e me arrependi na hora. Doeu. Pelo menos aquela dor era real.
+— Junior? — ouvi lá de cima.
 
-Corri para as escadas e gritei o nome dela, como se volume pudesse desfazer imagem.
+Subi os degraus correndo, empurrei a porta do quarto dela e parei diante do banheiro fechado.
 
-— Mãe! Mãe! Você tá aí? — eu gritei, subindo correndo.
+— Abre a porta, mãe!
 
-— Junior? — a voz dela veio de cima.
+— Tô aqui, filho. Que foi?
 
-Aquilo me puxou de volta para dentro do meu próprio corpo.
+— Abre, por favor.
 
-— Onde a senhora está? — perguntei, a garganta travada.
+Ouvi a fechadura. Minha mãe apareceu com a escova de dentes na mão, assustada. Abracei-a antes que ela pudesse perguntar qualquer coisa.
 
-— Tô aqui em cima, no banheiro do quarto… por quê? Tá tudo bem, filho? — ela perguntou, num tom que misturava preocupação e estranheza.
+— Que aconteceu, meu amor?
 
-Abri devagar a porta do quarto dela. A porta do banheiro estava fechada.
+— Nada. Eu tive um pesadelo.
 
-— Não… eu achei que a senhora tinha saído — respondi, tentando fazer a frase caber num mundo normal.
+— De novo?
 
-— Não, filho, eu tô aqui — ela disse, e riu em seguida, como se tivesse sido um susto bobo.
+Assenti. Ela tentou me olhar de frente, mas eu ainda estava agarrado nela.
 
-— Tá bom então. Eu vou pra escola.
+— Quer ficar em casa hoje?
 
-— Vai lá, meu amor. Boa aula. Te amo.
+— Não. Tô bem. Já vou.
 
-— Também te amo, mãe.
+Demorei um pouco para soltá-la. Quando desci, joguei o pão fora sem conseguir terminar o café.
 
-Escovei os dentes com as mãos tremendo só o suficiente para eu perceber. Peguei a mochila e fui. Tentei agir como se aquilo tivesse sido um vazamento de pesadelo para o dia. Mas a imagem do sangue não saía. Por que agora? Por que hoje? O passado não respeita calendário.
+Eu saía da escola às 12:30 nas segundas-feiras e, como morava perto, às 12:45 já costumava estar em casa. Naquele dia fiz um caminho mais longo. Queria ver a casa dos Marques.
 
-Eu saía da escola às 12:30 nas segundas-feiras e, como morava perto, às 12:45 já estava quase na porta de casa. Naquele dia, porém, eu mudei o caminho, como se trocar rota pudesse trocar pensamento. Segui por algumas ruas até alcançar a Rua dos Afogados. O nome sempre me pareceu uma piada de mau gosto para uma cidade que insistia em fingir que era tranquila.
+Durante a aula fiquei lembrando de uma coisa que preferia não lembrar. O Agouro tinha me feito acreditar que minha mãe corria perigo. Agora, um ano depois, eu tinha acabado de vê-la morta no banheiro.
 
-Caminhei mais, passei reto pela minha rua e continuei. Quando parei, eu estava de frente para a casa onde tudo tinha acontecido.
+O mato da Rua dos Afogados tinha sido cortado. A casa estava exposta, e daqui de fora eu conseguia enxergar parte da escada pela porta. Parei na calçada. Não pretendia entrar. Só queria ter certeza de que nada tinha mudado.
 
-O mato tinha sido cortado. A casa estava ali, exposta, sem o disfarce verde que antes deixava tudo mais distante e mais fácil de negar. Parei a poucos metros da porta, bem no lugar onde a história tinha virado sentença.
+— Ei, garoto!
 
-Havia um silêncio naquele pedaço da rua, silêncio de coisa enterrada.
-
-— Ei, garoto! — gritou alguém.
-
-Virei e vi um policial numa motocicleta. Ele parou perto de mim e falou num tom que misturava aviso e autoridade.
+Um policial numa motocicleta parou perto de mim.
 
 — Melhor sair de perto dessa casa. Ela corre risco de desabar.
 
-Levantou os óculos escuros e apertou os olhos, como se meu rosto lhe lembrasse alguma coisa.
+Ele levantou os óculos escuros.
 
-— Espera… você é um dos garotos do escândalo do ano passado. Você tava aqui no dia em que aquela menina foi assassinada.
+— Espera aí. Você não é um dos moleques do escândalo do ano passado? Você tava aqui no dia em que aquela menina foi assassinada.
 
-A palavra “assassinada” me atingiu pior do que qualquer acusação. Por um segundo tive vontade de mandar aquele policial calar a boca. Fechei as mãos, respirei e respondi antes que a raiva decidisse falar por mim.
+— Tava.
 
-— Tava — respondi.
+— Não pega bem você ficar rondando isso aqui, não. Ainda mais com a menina sendo filha de policial.
 
-Ele me analisou, ergueu uma sobrancelha.
+Eu sabia que o Vinícius estava preso. Sabia também que aquele homem não fazia ideia do que eu tinha feito. Mesmo assim, enquanto ele me encarava, achei que ia pedir para eu pôr as mãos na parede.
 
-— Não pega bem você andar por aqui depois do que houve.
+Voltei para casa.
 
-Eu não respondi. Minha cara fechou sozinha. Virei para ir embora.
+Quando cheguei à minha rua, vi um pug enfiando o focinho entre as grades do portão ao lado do meu.
 
-— Ainda mais com a garota sendo filha de policial — ele disse, já ao fundo, como se fosse detalhe.
+— Petrão?
 
-Voltei para casa e, ao chegar na calçada, não virei para o meu portão. Segui reto, puxado por um impulso que eu nem tentei explicar. Parei em frente ao antigo lar da Kelly.
+O cachorro começou a latir.
 
-Do lado de dentro do portão vi um pug familiar demais.
+— PETRÃO! Para com essa barulheira!
 
-— Petrão? — eu disse, me aproximando.
+Reconheci a voz antes de ver a dona.
 
-O cachorro veio na minha direção com aquela dificuldade clássica de respirar, cada passo uma pequena luta. Era ele. E se era ele…
+Dona Esther saiu de dentro da casa com um pano de prato no ombro. Não podia ser verdade.
 
-— Junior? — chamou uma voz.
+— Junior?
 
-Levantei a cabeça e vi uma senhora baixa e curvada, com o mesmo olhar carrancudo da última vez que a tinha visto.
+— Oi, Dona Esther.
 
-— Dona Esther? — perguntei. O nome saiu com estranhamento. Aquela casa tinha sido dela antes de tudo, antes da Kelly, antes de Agouro virar uma palavra que eu não queria ouvir nem dentro da minha cabeça.
+— É assim que se cumprimenta uma pessoa agora? Nem boa tarde?
 
-— Surpreso em me ver de novo, garoto? — perguntou ela, antes mesmo de eu fazer a minha pergunta. — E não faz essa cara de tacho. Eu não vim pedir permissão para adolescente nenhum.
+— Boa tarde.
 
-— Eu achei que… eu ouvi caminhão… pensei que fossem vizinhos novos. Quer dizer… novos no sentido de…
+— Tá vendo? Não doeu.
 
-— No sentido de que eu sou velha — completou, com uma impaciência que parecia vir de muito antes de mim. — Sim. Eu sou. E você continua sem jeito, do mesmo jeito que era. Você e aquele seu amigo gordinho. Essa geração fala demais e pensa de menos.
+De todas as pessoas que podiam ter comprado aquela casa, tinha que ser ela. A última vez que a minha bola caiu no quintal da Dona Esther, ela furou a bola e telefonou pra minha mãe dizendo que o cachorro tinha estourado. O Petrão mal conseguia respirar, quanto mais estourar uma bola de futebol.
 
-Engoli a resposta fácil.
+— A senhora voltou?
 
-— Depois que caí da escada, meus filhos resolveram que eu não podia continuar aqui sozinha. Fui morar perto da minha filha — ela disse. — Ela jura que eu escorreguei. Meu filho perguntou umas três vezes no que eu tinha tropeçado, porque não havia nada nos degraus. Eu não lembro. Só lembro de estar lá em cima e depois no chão. Achei que ia ser bom morar com a família. Companhia. Mas eu sentia que tava atrapalhando mais que ajudando. Preferi voltar pra minha casa.
+— Não, menino. Tô aqui fazendo de conta. Que pergunta!
 
-— Entendi. Escuta, D. Esther… posso conversar com a senhora? É meio pessoal.
+Petrão continuava latindo e ela deu uma palmada no portão para fazê-lo parar.
 
-Ela me avaliou por um instante. Depois soltou um suspiro que parecia antigo.
+— E aquele seu amigo gordinho? Sumiu? Pelo menos parei de ouvir os dois berrando na rua.
 
-— A cidade anda estranha — disse por fim, desviando o olhar para dentro da casa, como se conferisse se não havia mais ninguém ouvindo. — E você anda com cara de quem não dorme há um ano.
+— O Pedro se mudou.
 
-A garganta apertou sozinha, reconhecendo a frase.
+— Ótimo. Um a menos.
 
-— Andam falando muito de você, sabia? — disse.
+Peguei a chave de casa no bolso.
 
-Hesitei. A última vez que me meti com a Dona Esther, ela estourou a minha bola e ainda ligou pra minha mãe fingindo que sentia muito. Era a vizinha mais insuportável da rua, e o Petrão, o motivo de toda a confusão. Mas ninguém conhecia aquela casa melhor do que ela. Talvez ela pudesse me ajudar.
+— Bom, até mais, Dona Esther.
 
-— Eu preciso conversar com a senhora — falei. — Eu não quero tomar seu tempo. Mas… eu preciso de ajuda. Ou de… sei lá. De uma resposta.
+— Espera. Vem cá.
 
-— Resposta eu não tenho — disse, seca. — Mas entra. O Petrão está latindo e eu não estou com paciência.
+Fingi não ter ouvido de primeira.
 
-Ela abriu o portão e eu entrei.
+— Junior! Tô falando com você!
 
-— Limpa o pé no tapete. E não encosta em nada — ordenou, já se virando para dentro.
+Ela abriu o portão.
 
-A casa estava diferente da época em que Kelly morava ali. Era o jeito como Dona Esther ocupava o espaço: tudo tinha uma estética antiga, como se o tempo dela tivesse ficado preso nos objetos. Eu tive a sensação de que aquela casa era, ao mesmo tempo, abrigo e mausoléu.
+— Entra um pouquinho. Quero te perguntar uma coisa. Anda, antes que esse cachorro fuja.
 
-Ela se sentou numa cadeira de balanço em frente ao sofá, e eu me senti chamado para depor.
+Eu não tinha a menor vontade de entrar ali. Ainda mais com ela. Olhei para o portão da minha casa, a poucos passos de mim.
 
-O portão tinha ficado fechado atrás de nós, e ninguém sabia que eu estava ali. Fiquei olhando as minhas mãos.
+— É rapidinho — insistiu. — Ou agora a gente precisa marcar hora pra conversar com os vizinhos?
 
-— Fala, menino. O que você veio fazer aqui?
+Entrei.
 
-Procurei uma forma de dizer sem dizer.
+— Limpa o pé no tapete! Passei pano nessa sala hoje de manhã.
 
-— É sobre a Kelly… — comecei. — Eu não consigo parar de pensar nela. A senhora perdeu gente também, né? Como é que conseguiu continuar?
+Não havia mais o sofá da família da Kelly, nem a estante que eu lembrava. No lugar da mesa em que tinha visto a Kelly estudando, havia caixas de papelão empilhadas. As cortinas eram diferentes. Até o cheiro da casa tinha mudado. Petrão veio cheirar meus tênis.
 
-Dona Esther pousou as mãos no colo.
+— Não deixa ele subir no sofá — ela avisou.
 
-— O que aconteceu com aquela menina foi horrível… — ela disse. — Lá fora ninguém fica sabendo de nada. Eu só soube quando descobri semanas atrás que a casa daqui estava à venda mais uma vez. Comprei do mesmo casal que vendi… 
+Eu ainda estava de pé.
 
-Engoli seco e falei:
+— Pode sentar, menino. Não vou te cobrar aluguel.
 
-— A garota… Eu a conheci ano passado, no dia em que veio morar aqui… e fiquei pouco tempo com ela — admiti. — Duas semanas. E mesmo assim… pareceu uma vida inteira. Eu não entendo por que eu não consigo esquecer.
+Sentei na ponta do sofá. Ela ficou em pé, abrindo uma caixa em cima da mesa.
 
-Dona Esther me olhou com a paciência áspera de quem não gosta de gente, mas entende dor.
+— Comprei a casa dos mesmos dois pra quem tinha vendido. Quase me enfiam um armário velho no preço. Imagina, pagar por uma porcaria que eu ainda teria de mandar jogar fora.
 
-— E daí que foram duas semanas? Você gostava dela, não gostava?
+Tirou dois copos embrulhados em jornal e os examinou. Levou um deles para a cozinha e voltou com água.
 
-— Não é só isso… — Minha vista ficou embaçada. — Eu fiz uma coisa errada, D. Esther. Não sei como continuar vivendo com isso.
+— Bebe. Você tá com uma cara péssima. E põe o copo em cima desse jornal, que eu não quero marca na mesa.
 
-Dona Esther inclinou o corpo na cadeira, como se fosse falar algo que ela mesma detestava ouvir.
+Peguei o copo. Não me lembrava de ela ter me oferecido nem água quando eu era criança.
 
-— Garoto, eu também já passei noites pensando no que devia ter feito. Não mudou o que aconteceu. — Ela bateu de leve no braço da cadeira. — E ainda deixei de fazer muita coisa por causa disso.
+— Mas me conta uma coisa. A menina que morava aqui era sua namorada, não era?
 
-Ela se levantou e foi até uma cômoda. Abriu uma gaveta com cuidado, como se o som de dentro fosse sagrado.
+Demorei para responder.
 
-Voltou com um porta-retrato virado para baixo e o apoiou no colo, sem me mostrar a foto.
+— Era.
 
-— Eu trouxe isso quando voltei — disse. — Achei que ia jogar fora. E não consegui. Está vendo? Eu sou a pessoa errada para dar lição de desapego.
+— A mulher da esquina me disse que tinha um outro garoto metido na história. Que foi preso. E que as duas irmãs viviam brigando por causa de namorado. É verdade isso?
 
-Engoli seco.
+— Não sei o que ela contou pra senhora.
 
-— E como eu faço isso? — perguntei. Era a pergunta mais honesta que eu tinha feito em meses.
+— Ué, eu tô perguntando justamente porque ela fala pelos cotovelos. Você conhecia a menina ou não?
 
-Dona Esther voltou a se sentar. Antes, encostou a mão na cabeça do Petrão, que veio se esfregar na perna dela.
+— Conhecia.
 
-— Começa pelo que ainda pode fazer. Amanhã, quando levantar da cama, vai ter alguma coisa pra fazer, alguém com quem conversar. Não fica tentando resolver tudo de uma vez.
+— Então. Vocês estavam juntos naquela casa velha?
 
-Levantei devagar.
+— Tinha um monte de gente lá.
 
-— Obrigado, Dona Esther — disse, e minha voz saiu estranha.
+— Mas por que foram se enfiar num lugar daqueles? Já era uma tranqueira quando eu morava aqui. Se eu sou mãe de vocês, ninguém sai de casa por um mês.
 
-Ela me olhou com um cansaço que, de algum jeito, parecia digno.
+Olhei para o chão. Eu queria estar em qualquer outro lugar.
 
-— Se quiser conversar de novo, pode vir aqui, viu? — respondeu. — Nem precisa avisar.
+— A Kelly não foi pra lá por causa de namorado, se é isso que a senhora quer saber.
 
-Saí da casa dela um pouco mais aliviado, embora nada do que tinha acontecido pudesse ser desfeito.
+— Foi o que me disseram. Que o rapaz que prenderam tinha ciúme dela.
 
-Peguei a mochila, uma garrafa de água e fui até o ponto de ônibus mais próximo. Desci no cemitério. O portão estava encostado. Quando puxei, senti o peso do ferro, como se o lugar exigisse esforço para deixar alguém entrar.
+— Não foi ele.
 
-Passei pelo vão e caminhei por entre túmulos, varrendo as lápides com os olhos até encontrar.
+Ela parou de desembrulhar um prato.
+
+— Como é?
+
+— Eu disse que não foi por ciúme.
+
+Tive vontade de me dar um tapa. Ela ficou olhando para mim, à espera de mais alguma coisa.
+
+— A senhora não precisa ficar espalhando isso, tá?
+
+— Espalhando o quê? Você nem me disse nada! — Ela voltou ao prato. — E não venha me chamar de fofoqueira dentro da minha casa.
+
+— É que ninguém pensa na família da Kelly quando fica falando essas coisas.
+
+— Pois é. Quando meu marido morreu, teve gente que veio bater aqui só pra saber o que tinha acontecido. Nem perguntava como eu tava.
+
+— Mas a senhora tá fazendo a mesma coisa.
+
+Ela me encarou.
+
+— Eu conheço você desde pequeno, Junior. É diferente.
+
+Não achei que fosse tão diferente assim. Bebi o resto da água e deixei o copo em cima do jornal.
+
+Levantei do sofá.
+
+— Preciso ir.
+
+— Senta aí. Ainda nem terminei de guardar essas coisas.
+
+Eu não sentei.
+
+Olhei para o corredor. Lá no fundo ficava a escada que levava aos quartos. Lembrei da Kelly descendo por ela, no dia em que tinha ido buscá-la. Não consegui evitar.
+
+Dona Esther acompanhou meu olhar.
+
+— Que foi? Tá procurando alguma coisa?
+
+— Não.
+
+— Os carregadores perguntaram se era pra deixar umas caixas lá em cima. Mandei tirar tudo do quarto que dá pra sua casa. Vou usar de costura. Antes eu tinha um monte de tralha naquele quarto.
+
+O quarto da Kelly.
+
+— Vai fazer o quê lá? — perguntei, sem pensar.
+
+— Costurar, Junior. O que foi que eu acabei de dizer?
+
+— É que aquele era o quarto dela.
+
+— Eu sei. A mãe dela deixou umas marcas na parede. Vou ter de pintar.
+
+Não falei nada.
+
+— Eu vi você espiando pela janela hoje cedo. Por um instante achei até que ia descer pra ajudar.
+
+— Eu tinha aula.
+
+— Sei. E agora tá aí com essa cara porque eu vou pintar um quarto da minha casa.
+
+Fiquei com tanta raiva que por um instante pensei em mandar a Dona Esther à merda. Petrão começou a lamber minha mão, e eu o afastei.
+
+— A senhora não entende. Parece errado outra pessoa morar aqui.
+
+Ela me olhou, indignada.
+
+— E eu vou morar onde?
+
+— Não quis dizer isso.
+
+— Venderam a casa, eu comprei. Você queria que ficasse fechada até quando? Dez anos? Até você resolver sair do quarto? Tenho minhas coisas pra fazer, Junior.
+
+Eu sabia que a casa era dela. Não adiantava discutir. Mas, se nem aquele quarto ia continuar igual, o que sobrava? As fotografias? A fita que a Kelly tinha me dado? O diário dela, que nem era meu? O túmulo?
+
+— A senhora não ia entender — murmurei.
+
+— Ah, só você perdeu alguém nessa rua? Pelo amor de Deus. Eu ainda tenho as coisas do meu marido guardadas. Se eu fosse deixar cada coisa dele onde ele largou, nem na minha própria cama eu podia deitar.
+
+Ela tirou de dentro da caixa uma caneca branca com a alça lascada. Havia duas iniciais pintadas à mão de um lado. Limpou a caneca com a ponta do pano de prato e a colocou na estante.
+
+— Essa aí nem presta mais — comentou, antes que eu dissesse qualquer coisa.
+
+Deixou a caneca na estante mesmo assim.
+
+Ela empurrou uma caixa vazia para o lado.
+
+— E tira esse cachorro de perto da escada!
+
+Petrão tinha escapado pelo corredor. Fui atrás e o peguei no colo antes que começasse a subir. Ele resmungou, mexendo as patas.
+
+— Agora pronto. Depois sou eu que tenho de carregar esse gordo lá de cima — reclamou.
+
+Devolvi Petrão ao chão, perto do sofá.
+
+— A senhora não dorme mais lá em cima?
+
+— Ainda durmo. Meus filhos queriam que eu arrumasse um quarto aqui embaixo. Como se mandassem em mim. Ficaram desse jeito depois daquele tombo. Até hoje acham que não posso fazer nada sozinha.
+
+— Pensei que a senhora gostasse de morar perto deles.
+
+— Eu gosto dos meus filhos, menino. Só não gosto de ter que pedir pra minha filha abrir um vidro de azeitona. Lá, se eu pegava uma vassoura, aparecia alguém pra tirar da minha mão. Depois todo mundo ia trabalhar e eu ficava o dia inteiro sem ter o que fazer. Aqui pelo menos sei quem passa na rua.
+
+Ela apontou para as caixas.
+
+— Minha filha já ligou duas vezes hoje pra saber se eu almocei. Tá vendo? Nem terminei de arrumar a cozinha.
+
+Ela fez menção de voltar à mesa, mas ficou olhando para os degraus.
+
+— Meu filho veio aqui no dia seguinte, tirou tudo do lugar, ficou passando a mão nas tábuas. Achava que ia achar alguma coisa.
+
+— Alguma coisa quebrada?
+
+— Não. O que ele queria saber era no que eu tinha tropeçado. Perguntou até se o Petrão tinha passado na minha frente. O cachorro tava no quintal. A escada tava limpa. Eu tinha acabado de varrer.
+
+Ela voltou a desembrulhar o prato.
+
+— A minha filha inventou que eu devia ter escorregado. Mais fácil botar a culpa na mãe, né?
+
+— E a senhora escorregou?
+
+— Não sei. Eu me lembro de estar lá em cima. Tava fechando a porta do quarto. A próxima coisa que lembro é de estar caída aqui embaixo.
+
+Olhei de novo para o corredor.
+
+— Não lembra de começar a descer?
+
+— Não lembro nem de ter posto o pé na escada, menino. Você não tá me ouvindo?
+
+— E quando isso aconteceu? Antes de vender a casa?
+
+— Claro. Foi por isso que eles me fizeram vender. Eu não tinha a menor intenção de sair daqui.
+
+Ela começou a empilhar os pratos. Continuei olhando para a escada.
+
+Dona Esther nunca quis sair daquela casa.
+
+Eu tinha visto o caminhão dos Fontenelle da janela do meu quarto. Conheci a Kelly porque aquela casa estava à venda. Ela foi morar ao meu lado, e eu a encontrei, e me apaixonei por ela. Durante todo aquele tempo, eu achei que pelo menos o lugar onde nos conhecemos tinha sido um acaso.
+
+Lembrei da Ingrid. Lembrei dos objetos que tinham aparecido nas nossas casas e das coisas que só entendi quando já era tarde.
+
+Até a Dona Esther?
+
+— Junior, tá passando mal?
+
+Virei para ela.
+
+— Não. Preciso ir pra casa.
+
+— Então vai. E vê se come alguma coisa. Não vai desmaiar na calçada e dar trabalho pra sua mãe.
+
+Já estava no corredor quando ela gritou:
+
+— E fecha o portão direito! Não quero esse cachorro na rua.
+
+Saí sem olhar para a escada outra vez. Na calçada, olhei para a janela do meu quarto e depois para a do quarto da Kelly. Nunca tinha reparado em como eram próximas.
+
+Por um instante senti alívio. Eu nem conhecia a Kelly quando tudo começou. Se eu estava certo, o Agouro já tinha preparado o nosso encontro antes que eu pudesse fazer qualquer coisa.
+
+Eu ainda tinha apertado o gatilho.
+
+Mas já não conseguia olhar para aquele portão e pensar que tudo havia começado por acaso.
+
+Entrei em casa. Minha mãe não estava. Deixei os livros da escola, peguei a mochila com uma garrafa de água e o meu caderno de anotações e fui ao ponto de ônibus.
+
+Queria ver a Kelly. Queria tentar contar a ela o que acabara de descobrir, ainda que só conseguisse falar com uma lápide.
+
+Desci no cemitério. Caminhei por entre os túmulos até encontrar o dela.
 
 “Kelly Lorraine Fontenelle
 1986 — 16/03/2002”
 
-Eu me ajoelhei diante do túmulo e fechei os olhos.
+Me ajoelhei.
 
-Só de pensar que o corpo dela estava ali, senti o peito doer.
+— Oi.
 
-— Me desculpa — eu disse, ainda de olhos fechados. — Eu sei… eu sei que você sabe que não foi por… não foi por vontade.
+Limpei umas folhas secas que tinham caído perto da lápide.
 
-Eu tentei não dizer a palavra. Tentei não reconstruir a cena de novo. Mas ela vinha.
+— A Dona Esther voltou. É, aquela velha que eu te falei. Vai pintar seu quarto. Acho que você ia rir da minha cara se estivesse aqui. Eu fiquei discutindo com ela por causa da casa.
 
-— Você me disse uma vez que, se estivesse no céu, não haveria estrela para competir com você. Acho que você estava certa. Você nasceu para brilhar. Em vida e… onde quer que esteja agora. Eu queria conseguir voltar a escrever, Kelly. Voltar a fazer as coisas que eu fazia antes. Só que, toda vez que tento, parece que eu tô fazendo alguma coisa errada.
+Fiquei um tempo olhando para o nome da Kelly.
 
-Funguei e limpei as lágrimas com o punho, sentindo vergonha de chorar em voz alta num lugar em que a morte não se importa.
+— Acho que ele sabia. Antes de você chegar. Acho que ele já sabia onde eu morava.
 
-— Eu sinto muito. Eu sinto muito mesmo.
+Era estranho falar aquilo em voz alta. Durante um ano eu tinha voltado à mesma noite na cabeça, procurando o instante em que devia ter feito alguma coisa diferente. Agora teria de voltar muito mais longe.
 
-Fiquei ali com o sol nas costas, escutando um pássaro insistir na mesma nota em algum lugar acima dos túmulos. Em algum momento fechei os olhos.
+— Me desculpa. Eu queria tanto poder voltar a escrever, Kelly. Outro dia eu consegui escrever um pouquinho e até achei graça de uma coisa que inventei. Aí pensei em você.
 
-Quando voltei a abri-los, não havia mais sol. Uma luz amarela vinha do caminho principal, e eu estava deitado de lado, com a bochecha encostada na terra fria.
+Tirei o caderno de anotações da mochila. Queria registrar o que Dona Esther tinha dito enquanto ainda lembrava. Escrevi a data no alto da folha.
 
-Levantei depressa. A última coisa de que me lembrava era de estar falando com Kelly. A tarde inteira tinha desaparecido. Olhei para o relógio e depois para a lápide. Tinha dormido? Desmaiado? Não sentia a moleza de quem acabara de acordar.
+— Você me disse uma vez que, se estivesse no céu, não haveria estrela pra competir com você. Acho que você estava certa. Você nasceu pra brilhar.
 
-Peguei a mochila. Meu caderno estava fora dela, aberto no chão, algumas páginas amassadas pelo peso de uma pedra pequena. Na folha de cima havia a data daquele dia escrita três vezes. A letra era minha. A pressão da caneta tinha quase rasgado o papel. Procurei a caneta e a encontrei no bolso da calça, com a tampa encaixada.
+Um pássaro cantava em alguma árvore atrás de mim. Eu tinha a caneta na mão e comecei a escrever sobre a escada.
 
-Não lembrava de ter tirado o caderno. Nem de escrever. Fechei-o sem terminar de olhar. Eu morria de medo do escuro; ficar sozinho num cemitério depois que as visitas iam embora já era tortura suficiente sem precisar saber o que fizera durante aquelas horas.
+Quando dei por mim, estava com a bochecha encostada na terra.
 
-O portão rangeu enquanto eu saía. Parei na calçada, ouvi outra vez o mesmo ruído, mas o ferro estava imóvel. Fui embora antes que meu cérebro inventasse um motivo para voltar.
+Ergui a cabeça. Não havia mais sol. Uma luz amarela vinha do caminho principal. O pássaro tinha parado de cantar, e eu ouvia moscas bem perto do meu ouvido.
+
+Sentei depressa. Olhei para o relógio. Tinha perdido a tarde inteira.
+
+O caderno estava aberto no chão, preso por uma pedra. Na folha havia a data daquele dia escrita três vezes. A última quase rasgava o papel. Não havia uma palavra sobre a Dona Esther.
+
+Procurei a caneta. Estava no bolso, tampada.
+
+A última coisa de que me lembrava era de ter começado a escrever. Agora estava no chão e não sabia como tinha ido parar ali.
+
+Lembrei de Dona Esther dizendo que estava no andar de cima e, de repente, no pé da escada.
+
+Olhei para a lápide. Havia alguma coisa raspando na pedra do túmulo ao lado. Pensei que fosse um gato, mas, quando me levantei para enxergar melhor, o barulho parou.
+
+Peguei o caderno e a mochila. Fui andando depressa em direção ao portão. Antes de chegar ao caminho principal, ouvi uma pedrinha cair atrás de mim. Não virei. Comecei a correr.
+
+O portão rangeu quando passei por ele. Já na calçada, ouvi o mesmo rangido outra vez. O portão estava imóvel.
+
+Fui embora.
 
 Quando cheguei à minha rua, havia uma garota parada em frente à minha porta.
 

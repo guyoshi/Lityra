@@ -32,7 +32,7 @@ Mas o que me fez travar o mouse de vez foi o frame exato em que Kátia abria a p
 
 A luz do letreiro do McDonald’s refletiu no vidro traseiro do SUV ao lado, revelando um detalhe: um adesivo cromado de um clube de tiro exclusivo. Pequeno, mas brilhante o suficiente para existir mesmo num vídeo pobre, como uma assinatura.
 
-Anotei a parte da placa que consegui ler e desenhei o adesivo no caderno. Lembrei da jaqueta de Diego no shopping, mas o símbolo da filmagem estava borrado demais para afirmar que era o mesmo. Procurei outras imagens do clube. Encontrei fotografias de vários associados e nenhum dado que permitisse identificar o motorista. Guardei a anotação entre as páginas do caderno.
+Anotei a parte da placa que consegui ler e desenhei o adesivo no caderno. Já tinha visto um emblema parecido numa jaqueta, mas o símbolo da filmagem estava borrado demais para afirmar qualquer coisa. Procurei outras imagens do clube. Encontrei fotografias de vários associados e nenhum dado que permitisse identificar o motorista. Guardei a anotação entre as páginas do caderno.
 
 Jason sempre dizia que eu tinha curiosidade demais. Guardei as anotações e voltei às pesquisas sobre Vila Velha.
 
@@ -40,7 +40,7 @@ Encontrei algumas notícias de enchentes de três anos atrás, uma página conte
 
 Médium. Palavra que as pessoas usam quando não têm linguagem melhor para o que não conseguem explicar.
 
-Abri e comecei a ler. O blog se chamava Postagem Diária, com aquele visual típico de internet de começo de década: fundo simples, fonte padrão, imagens pequenas e carregamento lento. A introdução dizia:
+Abri e comecei a ler. O blog se chamava Postagem Diária, com aquele visual de blog caseiro: fundo simples, fonte padrão, imagens pequenas e carregamento lento. A introdução dizia:
 
 “Hoje, o Postagem Diária trará mais um relato sobrenatural para vocês. Eu e a Amélia recebemos uma carta de Luiza Salomandra. Ela queria nos contar sobre fenômenos paranormais que ela tinha presenciado em sua cidade. Então resolvemos convidar para uma entrevista, e abaixo segue a transcrição de seus relatos:”
 
@@ -94,7 +94,7 @@ Eu digitei os nomes dos dois na busca, com a paciência de quem já sabe que vai
 
 Abri um site e li a matéria. Os corpos estavam com a pele ressecada e queimada devido à exposição ao sol. Já estavam em decomposição quando foram encontrados numa via proveniente da Rodovia Raposo Tavares, há mais de cem quilômetros de suas casas.
 
-Aquilo me deu um desconforto imediato, não exatamente choque. Eu só senti o mundo ficar mais estreito. A morte deles era um mistério. Havia suspeita de assassinato, mas nada nos corpos indicava isso, segundo os textos. Em um dos sites, vi a foto deles, embaçada, pequena, carregada daquele jeito lento que a internet fazia de propósito só para irritar.
+Aquilo me deu um desconforto imediato, não exatamente choque. Eu só senti o mundo ficar mais estreito. A morte deles era um mistério. Havia suspeita de assassinato, mas nada nos corpos indicava isso, segundo os textos. Em um dos sites, vi a foto deles, embaçada, pequena, carregada daquele jeito lento que a internet faz de propósito só para irritar.
 
 E eu vi.
 

@@ -2,7 +2,9 @@ Anotei no caderno de anotações a hora em que vi minha mãe morta no banheiro. 
 
 Naquela manhã, antes de sair para a escola, encontrei o toca-fitas que Kelly me dera no ano anterior. A etiqueta ainda dizia: “As melhores por Kelly Lorraine”.
 
-Coloquei os fones. Ouvi alguns segundos e tirei. Não aguentava mais. Mesmo assim apertei o play outra vez. Era quase uma mania: fazia aquilo, ficava mal e depois me odiava por ter feito. Eu sabia que era estupidez, mas não conseguia parar.
+Coloquei os fones. Ouvi alguns segundos e tirei. A música me trouxe uma lembrança boa da Kelly. Por um instante tive vontade de cantar junto. Depois comecei a pensar no que tinha feito e apertei o play outra vez, voltando ao início da faixa.
+
+Lembrei da Dona Esther falando das coisas do marido. Eu não queria jogar fora o que tinha sido da Kelly. Só queria conseguir ouvir aquela fita inteira sem acabar pensando na casa dos Marques.
 
 A tristeza deu lugar a uma raiva repentina. Queria arrebentar tudo que havia no quarto.
 
@@ -22,9 +24,9 @@ Não fazia sentido. O pai dela era superprotetor, e a Jennifer mal saía de casa
 
 Pensei em ir lá. Pensei de verdade. Mas preferi me afastar daquela normalidade quebrada e ir direto para casa, decidido a não me meter em mais um problema.
 
-Cheguei e fiz o que eu fazia para não enlouquecer: escrevi.
+Cheguei em casa, subi ao quarto e encontrei o caderno da nave sobre a mesa. Abri na segunda página. Escrevi duas frases, risquei uma e deixei a outra. Não consegui continuar.
 
-Eu estava terminando o terceiro livro dos Viajantes Dimensionais. Sempre gostei de inventar mundos. Ultimamente tinha começado a colocar nos meus personagens alguns medos que não sabia explicar nem para a minha mãe. Era mais fácil escrever sobre um herói enfrentando um monstro do que admitir que eu tinha medo de ficar sozinho no meu quarto.
+Peguei então o manuscrito do terceiro livro dos Viajantes Dimensionais, que eu tinha deixado pela metade. Era mais fácil voltar a um mundo que já conhecia. Por algum tempo consegui me concentrar nos meus personagens e até resolver um problema que vinha me incomodando fazia meses.
 
 Enquanto eu escrevia, uma mosca enorme pousou na ponta da minha caneta. Sacudi a mão e a afugentei. Voltei à página, tentando decidir como finalizaria aquele arco. O “Senhor da Morte” precisava de um sentido. Ergui os olhos e ouvi o voo de mais duas moscas, grandes, pesadas, daquelas que fazem som, como se o ar fosse mais denso à volta delas.
 
@@ -36,7 +38,7 @@ Batidas.
 
 Nós não tínhamos costume de receber visitas. A minha mãe trabalhava demais, eu passava o tempo na escola ou escrevendo, e a nossa casa tinha o silêncio de duas pessoas que vivem juntas mas estão cada vez mais longe uma da outra. Por isso estranhei as batidas na porta.
 
-Caminhei até a porta e abri. A menina que eu tinha visto na segunda, enquanto voltava do cemitério, estava ali, parada, como se tivesse sido deixada por alguém.
+Caminhei até a porta e abri. A menina que eu tinha visto na segunda, enquanto voltava do cemitério, estava ali. Naquele dia, depois de me contar sobre a sombra, ela saiu correndo quando insisti em chamar a polícia. Procurei por ela nas ruas vizinhas, mas não a encontrei.
 
 — Manu — eu disse, e foi estranho reconhecer o nome com tanta facilidade.
 
@@ -128,7 +130,9 @@ Fiquei olhando para ela, procurando mentira na postura, no olhar, nas pausas. N�
 
 Com a Kelly.
 
-Pensei se a Kelly teria “trazido” a Manu até mim, como se quisesse me puxar para mais um capítulo. A ideia me deu náusea.
+Pensei se a Kelly teria trazido a Manu até mim. Depois lembrei da escada da Dona Esther. Uma menina perdida aparecia justo na porta da minha casa, dizia que uma sombra a tinha seguido e agora sabia da Kelly. Eu já devia ter aprendido a desconfiar dessas coincidências.
+
+Mas e se fosse a Kelly? E se aquela fosse a única chance de falar com ela outra vez?
 
 Olhei para o mapa, depois para os pés descalços dela, e fiz as contas com raiva. Caminhar quase 80 quilômetros era insano. Eu podia levá-la no carro da minha mãe, algumas horas para ir e voltar. 
 
@@ -152,7 +156,7 @@ Manu olhou para os chinelos e sorriu, agradecida. Aquilo me fez lembrar da Kelly
 
 Ela assentiu e calçou. Eu corri até a cozinha e peguei a chave do carro da minha mãe, que ficava pendurada ao lado da geladeira como se a casa fosse segura.
 
-Antes de sair, subi ao quarto e peguei uma mochila pequena. Enfiei nela o diário que tinha começado depois da morte da Kelly. Fazia tempo que eu terminara de contar aqueles dias, mas ainda abria o caderno quando precisava lembrar exatamente do que tinha acontecido. Não sei por que decidi levá-lo para uma viagem que, em teoria, acabaria naquela mesma tarde. Talvez porque a Manu tivesse dito o nome dela.
+Antes de sair, subi ao quarto e peguei uma mochila pequena. Enfiei nela o Diário Sobrenatural, que tinha começado depois da morte da Kelly. A gaveta onde eu guardava o diário da Kelly estava vazia. A carta dela ainda estava comigo, dobrada dentro do caderno da nave. Deixei ali. Fazia tempo que eu terminara de contar aqueles dias, mas ainda abria o meu caderno quando precisava lembrar exatamente do que tinha acontecido. Não sei por que decidi levá-lo para uma viagem que, em teoria, acabaria naquela mesma tarde. Talvez porque a Manu tivesse dito o nome dela.
 
 Saímos. Parei na porta por um instante, com a chave da minha mãe na mão. Ela chegaria do trabalho, veria o carro desaparecido e encontraria a casa vazia. Ia telefonar para todo mundo. Depois do que acontecera com a Kelly, não suportava nem que eu demorasse a atender quando ligava.
 
@@ -310,7 +314,7 @@ Ele tirou um molho de chaves do bolso, destrancou a porta com urgência e abriu.
 
 Um ano atrás eu tinha vivido uma experiência horrível ao ser convidado por um estranho para entrar em sua casa, e o instinto gritou para eu não repetir o erro. Mas quando olhei para trás e vi as sombras agitando as árvores como cortinas, entrei atrás da Manu. O velho entrou por último e trancou.
 
-Havia uma lareira acesa, e a casa parecia presa num tempo antigo: móveis de madeira, pinturas curiosas, uma estante cheia de discos de vinil, uma vitrola sobre a mesa ao lado de pães caseiros. As janelas estavam bloqueadas com madeiras. Era um lugar feito para se esconder, não para viver.
+Havia uma lareira acesa, móveis de madeira, algumas pinturas nas paredes e uma estante cheia de discos de vinil. Na mesa, ao lado da vitrola, havia pães caseiros cobertos por um pano. As janelas estavam fechadas com tábuas. O velho pendurou o molho de chaves num prego e tornou a conferir a fechadura.
 
 Pouco depois de entrarmos, um tremor intenso fez a casa vibrar como se atingida por um vento impossível. Me agachei, assustado, poeira caindo do teto, até cessar.
 
@@ -356,7 +360,7 @@ Ele assentiu.
 
 — E o que é? — a Manu perguntou.
 
-— Eu não faço ideia. Mas agora tudo faz sentido. O Varkhel estar de volta explica as sombras surgirem.
+— Eu não faço ideia. Mas, se o Varkhel voltou, talvez tenha alguma coisa a ver com o aparecimento das sombras.
 
 — Varkhel? — perguntei.
 
@@ -366,7 +370,7 @@ Ele assentiu.
 
 O velho balançou a cabeça, e havia luto no gesto.
 
-— Não, vocês não o fizeram. Essas sombras vieram de algum lugar, e se o que diz for verdade, o Varkhel é muito mais poderoso do que essas criaturas que rondam a cidade. Poucos teriam força para atraí-las até aqui.
+— Nós também achamos que tínhamos acabado com ele. — O velho esfregou a testa. — Essas sombras vieram de algum lugar. O Varkhel é muito mais poderoso do que as criaturas que rondam a cidade. Poucos teriam força para atraí-las até aqui. Não sei se foi ele, mas eu não contaria com a morte dele.
 
 E o som veio. Um grito forte, distante, se aproximando. Ele cresceu rápido até chegar perto da porta e fazê-la tremer, como se algo estivesse tentando arrombá-la.
 
@@ -378,7 +382,7 @@ Eu olhei para a porta e depois para as paredes, tentando encontrar um ponto segu
 
 — Quem é você? — eu perguntei, voltando ao velho.
 
-— Apenas um velho que já deveria estar morto. Me chamo Pollux. Eu lutei contra esses demônios no passado. Há muito tempo. E sobrevivi.
+— Pollux. Já enfrentei algumas dessas coisas, há muito tempo. Na época eu tinha mais ou menos a sua idade.
 
 — Há muito tempo? Como assim? Não disse que os demônios saíram pelo portal que o Agouro abriu?
 
@@ -388,9 +392,9 @@ Eu olhei para a porta e depois para as paredes, tentando encontrar um ponto segu
 
 A Manu olhou para o pão na mesa, e abriu a boca para perguntar, mas o Pollux se antecipou.
 
-— Fique à vontade.
+— Pode comer. Espera, pega um prato. Não quero farelo na vitrola.
 
-Ela assentiu e cortou um pedaço, comendo como quem precisa de qualquer coisa concreta para se agarrar.
+Ele tirou um prato do armário e o entregou à Manu. Ela cortou um pedaço de pão. Quando ele tornou a falar comigo, puxou a cesta um pouco mais para perto dela.
 
 — De onde acha que os demônios vêm? — Pollux perguntou.
 
@@ -414,19 +418,31 @@ Em Alvorada.
 
 — Foi você — eu disse, mais como constatação do que acusação. — Você foi um dos jovens que o soltou.
 
-— Eu era um dos jovens presentes. Tudo aconteceu muito rápido. Em um momento éramos nove. Em uma semana, passamos a ser três.
+— Eu estava lá, sim. — Ele se ajeitou na poltrona. — Éramos nove. Uma semana depois, sobraram três de nós.
 
 — Ele matou seus amigos? — a Manu perguntou.
 
-— Não, garota. Ele devorou a alma deles — Pollux disse, cabeça baixa. — Quando finalmente nos livramos daquela criatura, tivemos paz, mesmo com consequências que nos perseguiriam pelo resto da vida. Mas parte de mim sabia que ele ainda estaria por aí de alguma forma. Que aquele pesadelo voltaria.
+— Não foi só isso. Ele devorou a alma deles. — Pollux olhou para a Manu e pareceu se arrepender de ter respondido daquela maneira. — Desculpe. Não precisava ter dito assim.
+
+Ele ficou um tempo olhando para a lareira.
+
+— Quando nos livramos daquela criatura, achei que teríamos paz. Passei muito tempo sem notícia dela. Mas de vez em quando alguém contava uma história e eu voltava a pensar nisso.
 
 Eu juntei as peças do que ele dizia com as minhas.
 
 — Ele voltou há trinta anos — eu disse. — Em Vila Velha. Ele usou uma família para se fortalecer, junto a outros demônios menores. E depois de trinta anos se fortalecendo, ele agiu no ano passado. Eu perdi minha amiga enquanto lutávamos contra ele.
 
-O Pollux me olhou com um sentimento pesado, humano.
+— E os outros? — perguntou Pollux.
 
-— Sinto muito que tenha tido de passar por isso. Sugiro que amanhã cedo saiam daqui e fujam para o mais longe que puderem dessa cidade. Porque talvez não tenham mais tanto tempo assim para aproveitar.
+— Como assim?
+
+— Seus amigos. Você ainda fala com eles?
+
+— Com alguns.
+
+Ele assentiu e ficou olhando para as próprias mãos. Achei que fosse perguntar mais alguma coisa.
+
+— Sinto muito pela menina, rapaz. Amanhã cedo vocês precisam ir embora. Se eu soubesse o que ia acontecer naquela época, tinha tirado todo mundo de lá enquanto ainda dava.
 
 Ele se levantou, estralou o pescoço e foi até o fundo da casa, onde havia uma cama encostada à parede.
 

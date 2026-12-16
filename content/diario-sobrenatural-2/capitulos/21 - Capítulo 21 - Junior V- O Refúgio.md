@@ -34,7 +34,11 @@ Comecei a me aproximar da mulher. Apertei os olhos para ver melhor seu rosto e m
 
 Eu sentei na ponta do banco mais próximo. Por alguma razão, minhas pernas tremiam. 
 
-Lídia trouxe um copo de água e se sentou um banco atrás do meu. Um menino que estava com a mãe lhe ofereceu metade de um pão.
+Lídia trouxe um copo de água. Quando estendi a mão, ela reparou na sujeira dos meus dedos e me entregou também um pedaço de pano.
+
+— Não é muito limpo, mas pode usar. Depois me devolve, tá?
+
+Sentou-se um banco atrás do meu. Um menino que estava com a mãe lhe ofereceu metade de um pão.
 
 — Pode comer — disse a mãe. — Ele sempre guarda um pedaço pra quem chega.
 
@@ -74,7 +78,7 @@ Contei, sem ter decidido contar, as pessoas entre mim e a porta. Onze. Duas eram
 
 O banco atrás rangeu e me virei. Lídia ficou rígida; o nome da garota parecia ter algum peso.
 
-— Tem certeza de que ela entrou com você? — ela perguntou, tranquila.
+— Tem certeza de que era a Manu? Quer dizer, você viu a menina entrar com você? — perguntou Lídia.
 
 Eu ia dizer sim. Mas a verdade é que eu só lembrava dela correndo, do portão, da rua abrindo como armadilha. A minha memória parecia um filme com partes cortadas. Eu senti raiva disso.
 
@@ -280,11 +284,11 @@ Na entrada, vi Lídia. O rosto dela estava tenso, mas não surpreso. Ela parecia
 
 Lídia esperou os dois passarem antes de me responder. Vi que era o mesmo menino do pão que se escondia atrás da saia da mãe.
 
-— É o que a Lucinda diz. Que ela carregava más intenções. — Lídia engoliu seco. — Era a dona da mercearia. Conheço aquela mulher há anos. 
+— A Lucinda diz que ela carregava más intenções. Deve ter percebido alguma coisa que a gente não percebeu. — Lídia olhou para a porta. — Era a dona da mercearia. Conheço aquela mulher há anos. 
 
 — O que “más intenções” significa? — perguntei. 
 
-— Significa que ela tentou quebrar nossa proteção e nos expor — explicou Lídia. — O estranho é que isso nunca aconteceu antes dentro da igreja. Qualquer um que tentasse romper nossa proteção, pereceria à entrada. Nunca conseguiria entrar. 
+— Que ela tentou quebrar nossa proteção. Pelo menos foi isso que nos disseram. — Lídia hesitou. — Só que nunca aconteceu antes dentro da igreja. Quem tentava romper nossa proteção nem conseguia entrar. Não entendo como ela passou pela porta. 
 
 Quis perguntar como e por quê, mas Lucinda chamou o meu nome antes que eu conseguisse. 
 
@@ -360,7 +364,15 @@ Lucinda inclinou a cabeça ouvindo algo ao longe.
 
 — Se não acredita em mim, rapaz, procure a menina e pergunte a ela. 
 
-Olhei para Lídia. Ela parecia querer me dizer alguma coisa, mas baixou a cabeça quando Elias se aproximou.
+Olhei para Lídia.
+
+— A senhora acha que eu devo ir?
+
+— A Lucinda costuma saber dessas coisas. Se ela disse que a menina está lá…
+
+Lídia olhou para Elias, que se aproximava, e baixou a voz.
+
+— Só não fica lá mais tempo do que precisa.
 
 — Vai antes do sino — disse Lucinda, como se já tivesse decidido. — Encontre a garota. E traga a chave de volta.
 

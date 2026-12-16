@@ -288,7 +288,11 @@ Falou baixo, para a altura de uma menina de catorze anos. Eu nunca o tinha visto
 
 Ficou calado um tempo. Pelo jeito do queixo, a resposta que ele ouvia não era boa.
 
-— Eu fui no seu túmulo. Disse que queria voltar a escrever. Só que toda vez que pegava o caderno… eu pensava em você.
+— Eu fui no seu túmulo. Disse que queria voltar a escrever. Outro dia eu consegui. Foi só um pouquinho. Eu até ri de uma coisa que inventei e depois fiquei mal.
+
+Ele baixou a cabeça.
+
+— Não quero esquecer você. Só queria conseguir lembrar de você sem acabar sempre naquele dia.
 
 Eu tinha a bombinha na mão e não lembrava de ter pegado.
 
@@ -440,7 +444,7 @@ Acho que ele agradeceu. A luz era ruim, o fogo mexia com a cara de todo mundo, e
 
 Depois ele se desfez para cima. Não explodiu, não gritou. Virou cinza clara, levíssima, que subiu em fios para o teto, e entre os fios eu juro que vi uma coisa parecida com sinos, sinos pequenos, de capela de roça. O chão debaixo do altar soltou um suspiro frio, longo, como de quem expira depois de segurar o ar por muito tempo. Todas as igrejas se fecharam numa só, como um leque dobrado: a pedra, os mortos, o fogo. Pela primeira vez desde que entramos, o que eu via era o que estava ali.
 
-No fundo da nave, junto à porta principal, vi a mulher que nos acenara da praça. Estava de pé entre dois mortos, as mãos coladas na boca. Os olhos dela iam do altar ao Junior e de volta.
+No fundo da nave, junto à porta principal, vi a mulher que nos acenara da praça. Estava de pé entre dois mortos, as mãos coladas na boca. Passou os olhos pelos bancos, demorou um pouco olhando para a mulher de véu negro e depois procurou o Junior.
 
 — Lídia — o Junior sussurrou. Era um nome de casa.
 
@@ -502,7 +506,13 @@ Primeiro um cinza sujo no horizonte, depois um azul pálido, de gelatina de uva,
 
 Atrás do arco caído, Alvorada Alegre apareceu como estava de verdade: uma cidade largada havia um ano, com o mato já subindo pelas lajes, janelas sem vidro, portas abertas, cal descascada e roupa seca nos varais, e no lugar da igreja uma cratera funda com o sino de lado no fundo. Longe, nos campos, vultos pequenos e dispersos se afastavam em todas as direções, diminuindo contra a luz, e nenhum deles olhou para trás.
 
-— É isso que um ano sem ninguém faz — a Lídia disse, de pé ao lado do Pollux, que se sentara encostado na roda da caminhonete, a mão apertada na gaze, no lado. — A cidade só deixou de mentir.
+— A mercearia ficava ali — disse a Lídia, apontando para um prédio sem janelas. — Eu estive lá ontem. Ou hoje… nem sei mais. Não estava daquele jeito.
+
+Ela ficou olhando para a cratera onde antes havia a igreja. O Pollux se sentara encostado na roda da caminhonete, a mão apertada na gaze, no lado. Lídia se abaixou para olhar o ferimento, e ele tentou afastar a mão dela.
+
+— Para com isso, homem. Deixa eu ver.
+
+Ele resmungou alguma coisa, mas acabou deixando.
 
 O velho olhava o céu clarear com a cara de quem confere uma conta. Ninguém lhe perguntou nada. Ele também não ofereceu.
 

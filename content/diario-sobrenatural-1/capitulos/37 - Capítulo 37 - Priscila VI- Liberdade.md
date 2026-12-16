@@ -160,11 +160,17 @@ Na saída do cemitério, alguém tocou meu ombro. Era a Vitória.
 
 Tem coisas que a gente não lembra exatamente como começam. Para mim foi assim: num segundo eu ouvia, no outro meu punho já estava no rosto dela. Só percebi quando duas pessoas nos separaram, segurando meus braços. A Vitória levou a mão ao nariz, sangrando, assustada, e eu tremia dos pés à cabeça, mais de raiva do que de esforço. Pelo jeito, eu tinha gritado “vagabunda” na frente de todo mundo.
 
-No carro, a caminho da nossa nova casa, me estiquei no banco de trás, o mesmo onde, na mudança para Vila Velha, eu e a Kelly estávamos sentadas reclamando de cidade, de escola. Abri o diário de novo e fui lendo, página por página, como se conhecesse minha irmã de verdade pela primeira vez. Descobri o que ela sentiu no dia em que me conheceu de novo, o que pensou do Junior, do Pedro, das histórias sobre a cidade assombrada. Havia ali coisas que me davam mais raiva dela e coisas que me faziam sentir só orgulho. Nem vi a estrada, até a voz da minha mãe me interromper, muito tempo depois.
+Voltei para o carro e me estiquei no banco de trás, o mesmo onde, na mudança para Vila Velha, eu e a Kelly estávamos sentadas reclamando de cidade, de escola. Abri o diário de novo e fui lendo, página por página, como se conhecesse minha irmã de verdade pela primeira vez. Descobri o que ela sentiu no dia em que me conheceu de novo, o que pensou do Junior, do Pedro, das histórias sobre a cidade assombrada. Havia ali coisas que me davam mais raiva dela e coisas que me faziam sentir só orgulho.
+
+O Pedro veio até o carro com o celular do pai. A Jennifer estava no hospital e queria falar comigo. Tive vontade de mandar os dois à merda. Acabei atendendo. Quando desliguei, demorei um pouco para entregar o diário ao Pedro.
+
+— É emprestado. Fala pra ela não perder.
+
+Entrei no carro de novo e, a caminho da nossa nova casa, fiquei olhando a estrada sem conseguir tirar da cabeça o que tinha lido. A voz da minha mãe me interrompeu muito tempo depois.
 
 — Filha?
 
-— Oi — respondi, sem fechar o diário.
+— Oi — respondi, sem olhar pra ela.
 
 — Me desculpa — disse, a voz falhando — por ter sido tão bruta contigo esse tempo todo. Te devo desculpas por ter ficado tão longe de você. Mas eu te amo muito. E, do que você precisar, sua mãe tá aqui. Seu pai também te ama demais.
 
@@ -192,4 +198,4 @@ Vi a mão da minha mãe subir, pronta para me dar um tapa, como tantas outras ve
 
 — Toca em mim de novo e você nunca mais vai desejar ter nascido — falei, olhando direto nos olhos dela.
 
-Ela ficou alguns segundos com o rosto virado para mim, depois olhou para a estrada. No banco de trás, apertei o diário da Kelly contra as pernas. Não tinha dinheiro nem sabia onde ia morar. Tinha decidido sair da casa dos meus pais, e ela não viria comigo.
+Ela ficou alguns segundos com o rosto virado para mim, depois olhou para a estrada. No banco de trás, apertei a bolsa contra as pernas. Senti falta do peso do diário. Não tinha dinheiro nem sabia onde ia morar. Tinha decidido sair da casa dos meus pais, e ela não viria comigo.

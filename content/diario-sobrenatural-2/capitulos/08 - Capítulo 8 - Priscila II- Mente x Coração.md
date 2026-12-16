@@ -8,7 +8,41 @@ Depois voltei ao meu quarto e comecei a arrumar a mala. Se continuasse ali, acab
 
 Ainda estava escuro quando comecei a escolher o que levar. Não podia carregar o quarto inteiro, nem queria deixar a minha mãe pensar que eu voltaria no dia seguinte para buscar o resto.
 
-Coloquei na mala o diário da Kelly. O livro de que ela tanto gostava eu tinha deixado no túmulo. O diário ainda estava comigo, com as páginas que eu não tivera coragem de terminar de ler.
+Coloquei o álbum de fotografias na mala. O livro de que a Kelly tanto gostava eu tinha deixado no túmulo. O diário estava com o Pedro, que ia entregá-lo à Jennifer. Ainda não sabia se tinha feito bem.
+
+No cemitério, quando o Pedro apareceu com o celular do pai dizendo que a Jennifer queria falar comigo, minha primeira reação foi virar a cara. Não queria ouvir pedido de desculpa de ninguém, nem ficar explicando como estava. Ele insistiu que ela só queria me perguntar uma coisa. Peguei o aparelho.
+
+— O que foi?
+
+— O Pedro me disse que você encontrou o diário da Kelly.
+
+— E daí?
+
+— Ela escreveu alguma coisa sobre o Enzo? Sobre como tudo começou, antes de vir pra Vila Velha?
+
+— Não quero conversar sobre a minha irmã, Jennifer.
+
+— Tá. É que eu conversei com alguns dos mortos naquela casa. Talvez eu consiga entender algumas coisas que a Kelly não conseguiu. Eu queria saber como fizeram ela acreditar que podia trazer o Enzo de volta.
+
+Eu tinha lido aquela parte na delegacia. A Kelly tinha escrito sobre uma menina que apareceu num beco. Eu me lembrava de tê-la encontrado naquele lugar, mas ela nunca tinha me contado o que viu lá.
+
+— Você acha que aquilo era mesmo meu irmão?
+
+— Não sei. Mas quero tentar entender. Me empresta o diário? Eu queria registrar o que aconteceu. O Junior sabe de algumas coisas que eu não sei, talvez ele também possa escrever sobre isso.
+
+— Não quero falar com ele.
+
+— Não precisa falar com ninguém. Eu me encarrego disso e te devolvo.
+
+Olhei para o diário aberto no meu colo. Tinha vontade de saber se a minha irmã havia mesmo visto o Enzo ou se aquela desgraça só tinha usado a imagem dele pra enganá-la. E eu não queria contar tudo aquilo outra vez pra ninguém.
+
+— Tem uma carta pro Junior na última capa. Pode dar pra ele. Ele pode ler o diário, mas não deixa ele ficar com o caderno. Quero de volta, entendeu?
+
+— Entendi.
+
+— E não mostra pra minha mãe.
+
+Desliguei antes que a Jennifer dissesse mais alguma coisa. Fiquei um tempão com o diário na mão antes de entregar ao Pedro. Agora, arrumando a mala, pensei em ligar e pedir que esquecessem o assunto. Não liguei.
 
 Guardei as notas que peguei na gaveta da minha mãe, e fechei a mala com força. Se a minha mãe ouvisse, ótimo.
 

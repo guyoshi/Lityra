@@ -234,6 +234,10 @@ A porta se abriu lentamente. O interior da igreja parecia um mausoléu. Velas es
 
 — As sombras desceram pra terra — disse uma voz mais ao fundo. Quase engolida pelas sombras, havia uma mulher com o rosto coberto de sangue seco, um dos olhos completamente destruído, deixando apenas uma cavidade escura no lugar. Mesmo ferida, ela mantinha o corpo ereto e a voz firme diante dos outros. Era Lucinda. Lídia, que ajudava nos arquivos da igreja e conhecia minha família, estava ajoelhada ao lado dela, tentando cuidar do ferimento.
 
+— Lucinda, deixa eu terminar isso. Por favor.
+
+Lucinda afastou a mão dela. Lídia não insistiu. Quando nos reconheceu, levantou-se e ofereceu ao meu pai um lugar no banco, mas ele não quis sentar.
+
 — O que está acontecendo? — perguntei.
 
 — O apocalipse — disse a mulher — o último capítulo de nossas histórias.

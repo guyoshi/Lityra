@@ -30,6 +30,14 @@ A casa tinha um cômodo só e um banheiro ao fundo. Roupas empilhadas, objetos e
 
 — Agora me respondam, como me acharam aqui e o que estão fazendo em minha casa?
 
+Jennifer abriu a mochila e tirou um caderno grosso de dentro. Reconheci a pasta transparente em que eu o tinha levado até a casa dela no ano anterior.
+
+— Antes de qualquer coisa, toma. Desculpa ter demorado tanto pra devolver.
+
+Priscila pegou o diário da Kelly. Olhou a capa, abriu na primeira página e tornou a fechar.
+
+— Achei que nunca mais fosse ver isso. — Pôs o caderno sobre a mesa. — Agora me responde.
+
 — Pra ser sincera, eu não sei como te achamos — falou Jennifer — eu tive um sonho, onde vi o muro de sua casa. E este sonho nos trouxe até aqui. Tem acontecido coisas estranhas Priscila, e eu te encontrei aqui por alguma razão.
 
 — Não, eu não quero nada de vocês, quero distância de tudo e todos daquela merda de cidade.
@@ -76,7 +84,7 @@ Ficou um silêncio. Só a chuva batendo na telha.
 
 — O Filipo acredita que o Cara-de-Larva mantém almas presas numa cidade chamada Alvorada Alegre. Uma delas é a irmã dele — Jennifer fez uma pausa. — Eu sei que não é problema seu… mas se você pudesse salvar alguém, tenho certeza de que faria de tudo por ela.
 
-— Eu faria. Mas não teria impedido o que houve — disse Priscila. — A Kelly era determinada, inteligente, persuasiva e inconsequente. Tive tempo de sobra pra pensar nisso enquanto vocês me faziam escrever tudo no maldito livro. Desde que minha avó falou com ela, colocou na cabeça o que ia fazer, custasse o que custasse. Usou minha avó porque era médium, me usou por causa do meu namorado em Vila Velha, usou o Junior, usou você, usou todo mundo.
+— Eu faria. Mas não teria impedido o que houve — disse Priscila. — A Kelly era determinada, inteligente, persuasiva e inconsequente. Tive tempo de sobra pra pensar nisso enquanto lia o diário dela, antes de ir embora. Desde que minha avó falou com ela, colocou na cabeça o que ia fazer, custasse o que custasse. Usou minha avó porque era médium, me usou por causa do meu namorado em Vila Velha, usou o Junior, usou você, usou todo mundo.
 
 — A gente fez muita besteira naquele dia — falei, pensando no Junior e na Kelly. — Coisas que nenhum de nós teria imaginado fazer.
 
@@ -410,7 +418,7 @@ Ela não conseguiu terminar.
 
 — Isso não é verdade...
 
-— Ela conversou com a senhora antes de se mudar para Vila Velha. Perguntou algumas coisas. Depois que tudo acabou, um colega nosso escreveu um livro registrando o que aconteceu. De alguma forma, a Kelly me usou para terminar o diário dela, e estava tudo lá. Ela planejou a viagem dos pais para Vila Velha porque queria pedir desculpas ao irmão.
+— Ela conversou com a senhora antes de se mudar para Vila Velha. Eu li isso no diário dela. Ela perguntou sobre a cidade, e a senhora indicou os artigos da Luiza Salomandra. A Kelly já tinha visto uma menina que prometeu trazer o Enzo de volta. Foi por isso que ela quis vir pra Vila Velha. Queria pedir desculpas ao irmão.
 
 Os olhos da avó de Priscila se encheram de lágrimas. Ela puxou o ar com força para se recompor.
 

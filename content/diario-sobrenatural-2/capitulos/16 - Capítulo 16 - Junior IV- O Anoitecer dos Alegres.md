@@ -30,15 +30,19 @@ A pergunta foi direta, mas tinha algo por trás dela: Pollux perguntava como alg
 
 — Eu não sei. Eu acordei e ela não estava na cama. Quando vim até aqui encontrei a porta aberta.
 
-Pollux assentiu. Entrou no quarto e voltou com um rifle, conferindo a arma enquanto caminhava. Nem parecia nervoso. Eu tinha acabado de quase morrer e ele se comportava como o meu pai quando pegava as chaves para sair.
+— Eu tinha trancado a porta. — Pollux olhou para a fechadura. — Você abriu?
+
+— Não. Já estava assim.
+
+Ele murmurou um palavrão e entrou no quarto. Voltou com um rifle, conferindo a arma enquanto caminhava.
 
 — E o que foi aquilo que você usou contra o espectro? — perguntei, seguindo a linha de raciocínio que eu usava para não me perder: nomear as coisas. — É um amuleto?
 
 — Pyralis Sacra. Serve para imobilizar, causar dor, atrasar algumas criaturas. Em espectros… é mais destrutivo.
 
-Ele correu até a porta e espiou pela janela antes de sair.
+Ele correu até a porta e espiou pela janela.
 
-— Vem comigo?
+— Melhor você ficar aqui. — Olhou de novo para a fechadura. — Não, espera. Vem comigo. Não vou deixar você sozinho também.
 
 Eu queria dizer que não, que já tinha tido monstros suficientes por uma noite. Mas a Manu estava lá fora.
 
@@ -138,7 +142,13 @@ Pollux se agachou e olhou para o horizonte. Não tirava os olhos da estrada.
 
 Pollux ergueu a lanterna e apontou para o fim da estrada.
 
-— Eles nos atraíram para perto da cidade. Era o objetivo o tempo todo. Sua amiga foi parte do plano.
+— Acho que nos atraíram pra perto da cidade. — Ele olhou para Manu. — Usaram sua amiga pra isso.
+
+A Manu começou a negar com a cabeça.
+
+— Eu não fiz nada.
+
+— Não disse que você fez de propósito. — Ele voltou a olhar para a estrada. — Depois conversamos.
 
 Eu apertei os olhos tentando enxergar. A figura no fim da estrada estava parada, imóvel, e mesmo assim parecia dominar o espaço ao redor. Quando a luz alcançou, eu entendi por que meu corpo gelou.
 

@@ -94,9 +94,9 @@ Os olhos dele estavam vermelhos, o rosto inchado, como se tivesse chorado mais d
 
 Ele me estendeu um caderno grosso, envolto numa pasta transparente.
 
-— O que é isso?
+— O diário?
 
-— Depois você lê. Vai saber o que fazer com isso.
+— É. A Priscila me entregou no enterro. Ela pediu que você devolvesse depois.
 
 Peguei, sentindo o peso literal e o outro, o invisível.
 
@@ -128,15 +128,11 @@ Ele me olhou por alguns segundos. Havia nos olhos dele algo que eu nunca vira: �
 
 Virou as costas, cada passo um ponto final.
 
-Subi de novo e tirei o caderno da pasta. Era o diário da Kelly. Reconheci o nome escrito na primeira página e parei um momento antes de continuar. Havia um bilhete curto dobrado na capa, dirigido a mim. A letra era da Priscila:
+Subi de novo e tirei o caderno da pasta. Reconheci o nome da Kelly na primeira página e parei um momento antes de continuar. Eu tinha pedido o diário à Priscila ainda no hospital. Prometera devolvê-lo quando terminássemos de registrar o que havia acontecido.
 
-“Jennifer,
+A Kelly tinha escrito sobre o encontro com uma menina num beco, muito antes de se mudar para Vila Velha. A menina dissera que o senhor dela podia trazer Enzo de volta. Kelly descrevia o irmão aparecendo no chão, sorrindo, e depois desaparecendo. Quando li aquilo, lembrei da Ingrid e de tudo que ela nos contara. A Kelly não tinha inventado sozinha aquela ideia de trazer o irmão de volta. Alguém sabia exatamente o que oferecer a ela.
 
-Eu não consigo ficar com o diário da Kelly agora. Pedi ao Pedro que levasse pra você antes de ir embora. Guarda por um tempo, por favor. Não quero perder mais nada dela.
-
-Priscila.”
-
-Abri o diário. A Kelly tinha registrado os últimos dias antes da mudança e boa parte do que vivera em Vila Velha. Algumas páginas me faziam querer discutir com ela, como se pudesse ouvir a resposta. Outras mostravam uma menina bem diferente daquela que eu achava conhecer.
+Continuei lendo. Algumas páginas me faziam querer discutir com Kelly, como se pudesse ouvir a resposta. Outras mostravam uma menina bem diferente daquela que eu achava conhecer.
 
 Na contracapa havia uma folha dobrada. Do lado de fora, o nome do Junior. Eu não a abri. A Priscila também não devia ter conseguido.
 
@@ -250,7 +246,7 @@ As lágrimas dele caíram na página e borraram algumas letras. Ele apertou o di
 
 Respirei fundo. Ali eu não podia mentir.
 
-— Porque você precisava ler o que ela mesma escreveu. E porque só você pode contar o que viveu naquela casa.
+— Porque você precisava ler o que ela mesma escreveu. E porque só você pode contar o que viveu naquela casa. Mas o diário é da Priscila. Ela emprestou pra gente poder escrever sobre o que aconteceu. Quando terminar, me devolve, tá?
 
 Ele não respondeu. Ficou abraçado ao diário, chorando em silêncio. Pela primeira vez o choro dele não me irritou nem me deixou desconfortável. Era necessário.
 

@@ -198,7 +198,7 @@ Jennifer demorou a devolver a foto.
 
 — Guarda isso, Pri. Depois a gente conversa.
 
-Enfiei a fotografia na bolsa.
+Enfiei a fotografia na bolsa. O diário da Kelly estava ao lado do álbum. Desde que a Jennifer tinha me devolvido o caderno, eu voltava àquela passagem sobre o Enzo. Minha irmã tinha visto o rosto dele e aceitado um monte de coisas por causa daquilo. Eu vinha vendo o rosto dela por toda parte e já não queria tomar nenhuma decisão por causa do que aquela coisa me mostrava. Guardei o diário na gaveta da mesa.
 
 Pensei em Vinícius. Preso havia pouco mais de um ano por um crime que não cometera. Pensei na Kelly, na maneira como ele assumira a culpa para proteger a memória dela e o Junior. Pensei também nas coisas horríveis que eu dissera a ele antes de tudo acabar. Eu tinha fugido de Vila Velha para não ver mais nada daquilo. Agora nem fazer compras eu conseguia. Ficar escondida no apartamento não estava salvando a minha cabeça. Talvez, se eu fosse com Jennifer, ao menos pudesse fazer alguma coisa por alguém de verdade.
 

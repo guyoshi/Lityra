@@ -218,9 +218,11 @@ Voltei para casa com as mãos vazias, ainda sentindo o peso do cesto.
 
 Enquanto destrancava a porta, pensei, sem querer: será que o Pedro e a Jennifer tinham conseguido encontrar a minha avó? Eu os imaginava correndo atrás de respostas, insistindo em verdades que ninguém queria ouvir, e por mais que me custasse admitir, eu queria estar com eles.
 
-Porque, no fim, era isso. Aqueles pirralhos irritantes eram os únicos que sabiam a verdade inteira sobre a Kelly. Não a versão de velório, não a de mãe em luto, não a de gente que precisava de um culpado para conseguir dormir. E, por mais que eu quisesse fingir que já tinha superado, eu era a única em São Paulo carregando o diário dela dentro da bolsa como se fosse um órgão do meu corpo.
+Porque, no fim, era isso. Aqueles pirralhos irritantes eram os únicos que sabiam a verdade inteira sobre a Kelly. Não a versão de velório, não a de mãe em luto, não a de gente que precisava de um culpado para conseguir dormir. E agora que a Jennifer tinha me devolvido o diário da Kelly, eu não parava de olhar para o caderno em cima da mesa.
 
-Comi no sofá ouvindo a televisão da vizinha atravessar a parede. A minha continuava quebrada, encostada num canto desde aquela noite. Não funcionou como distração. A fome sumiu no meio do prato e larguei o resto. Arrumei duas coisas, desarrumei três. Abri o diário da Kelly e fechei de novo sem ler. Palavras eram perigosas, porque lembravam que minha irmã tinha sido uma pessoa inteira, com pensamentos, sonhos, culpa, e que eu tinha sido só o lado escuro da história, por muito tempo.
+Comi no sofá ouvindo a televisão da vizinha atravessar a parede. A minha continuava quebrada, encostada num canto desde aquela noite. Não funcionou como distração. A fome sumiu no meio do prato e larguei o resto. Arrumei duas coisas, desarrumei três. Peguei o diário. Fui folheando até encontrar a parte em que a Kelly contava sobre aquela noite no canavial. Ela tinha escrito que, quando nos separamos, quis voltar pra me procurar. E que, depois de tudo, ficou pensando se eu não precisava mais de alguém do meu lado do que de alguém me dizendo o que fazer. Reli o trecho. Naquela noite eu tinha dito na cara dela que, assim que tudo acabasse, ela nunca mais ia precisar me ver.
+
+Fechei o diário. Ontem tinha mandado aqueles três embora e só voltei atrás quando já estavam saindo pela porta. A vontade de ligar pra minha avó e saber se tinham chegado bem veio de novo. Ainda estava com raiva de todos eles. Deixei o diário na mesa e liguei pra minha avó. Ninguém atendeu. Fiquei um instante com o telefone na mão, depois desliguei.
 
 Perto do fim da tarde decidi me arrumar. Não porque estivesse animada, mas porque ficar em casa me fazia sentir pequena, e eu detestava me sentir pequena.
 

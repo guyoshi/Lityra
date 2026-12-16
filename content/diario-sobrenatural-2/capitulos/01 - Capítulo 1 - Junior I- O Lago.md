@@ -1,4 +1,8 @@
-O Diário Sobrenatural estava terminado havia meses, guardado na gaveta. Abri outro caderno, em que vinha tentando escrever uma história nova. Na primeira página, tinha desenhado uma nave e escrito “Capítulo 1”. Na segunda, nada. Fiquei um tempão olhando para o papel, até fechar tudo e empurrar o caderno para o outro lado da mesa.
+O Diário Sobrenatural estava terminado havia meses, guardado na gaveta. Debaixo dele estava o diário da Kelly. Eu devia ter devolvido aquele caderno à Jennifer fazia meses.
+
+Eu o abria de vez em quando. Outro dia encontrei uma página em que a Kelly falava de mim e do Pedro, de quando ainda éramos só dois garotos que ela tinha conhecido na escola. Ela me chamava de magrinho. Ri sozinho, li aquilo de novo e acabei chorando. A carta que ela tinha deixado pra mim continuava dobrada na contracapa.
+
+Fechei a gaveta e abri outro caderno, em que vinha tentando escrever uma história nova. Na primeira página, tinha desenhado uma nave e escrito “Capítulo 1”. Na segunda, nada. Fiquei um tempão olhando para o papel, até fechar tudo e empurrar o caderno para o outro lado da mesa.
 
 Antes eu inventava finais felizes para os meus personagens. Agora não conseguia pensar num final nem para a minha própria história.
 
@@ -214,7 +218,7 @@ Ela pensou e acrescentou:
 
 Eu engoli seco.
 
-— Às vezes eu ainda tenho esperança — admiti, sem olhar para ela. — Depois de tudo… e se fosse possível trazer ela de volta? A avó dela… no diário, ela disse que a avó também era médium. Talvez ela saiba uma forma de…
+— Às vezes eu ainda tenho esperança — admiti, sem olhar para ela. — Depois de tudo… e se fosse possível trazer ela de volta? A avó dela… no diário dela, a Kelly escreveu que a avó também era médium. Talvez ela saiba uma forma de…
 
 — Chega, Junior.
 
