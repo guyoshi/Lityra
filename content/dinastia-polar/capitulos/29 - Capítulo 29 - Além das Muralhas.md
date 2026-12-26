@@ -70,13 +70,13 @@ Ela fez um gesto para que esperasse. A carroça não seguia para os depósitos p
 
 Elis seguiu mesmo assim, só o bastante para manter a carga à vista. Karesis ficou atrás dela por um instante. Depois a acompanhou sem demonstrar aprovação.
 
-Os homens pararam diante de uma construção antiga, talvez uma oficina fechada havia anos. Descarregaram objetos compridos embrulhados em tecido grosso e caixas pequenas demais para o peso que exigiam de quem as carregava.
+Os homens pararam diante de uma construção antiga, talvez uma oficina fechada havia ciclos. Descarregaram objetos compridos embrulhados em tecido grosso e caixas pequenas demais para o peso que exigiam de quem as carregava.
 
 — Essa carga não era pra ir pro outro depósito? — perguntou um dos homens.
 
 — No registro, tá — respondeu outro.
 
-O primeiro pareceu satisfeito. Elis olhou da carga para a porta da oficina: no registro, aquelas caixas estavam em outro lugar.
+O primeiro pareceu satisfeito. Elis olhou da carga para a porta da oficina.
 
 Perto da soleira havia uma pequena marca gravada na pedra, algumas linhas simples que davam a sensação irritante de já terem cruzado o caminho dela. Elis deu um passo para enxergar melhor. Karesis segurou seu ombro antes que avançasse demais. Um dos trabalhadores voltou à rua.
 
@@ -240,9 +240,7 @@ Elis hesitou. Nunca tinha montado sozinha num tarrak. Karesis a ajudou e subiu a
 
 Contornaram Kaeliran pelo exterior, primeiro para o sul, depois virando para leste.
 
-Elis via a cidade de ângulos que nunca conhecera: as muralhas inteiras, os níveis se sobrepondo, as torres, Kaendar coroando tudo lá no alto. Tentou localizar Maruva no aglomerado de telhados e não conseguiu, e aquilo, de um jeito estranho, a impressionou mais do que qualquer outra coisa até ali.
-
-Por dentro, Kaeliran sempre parecera o mundo inteiro. De fora, ocupava uma fatia do horizonte, com bordas que Elis podia ver.
+Elis via a cidade de outros ângulos: as muralhas inteiras, os níveis se sobrepondo, as torres, Kaendar coroando tudo lá no alto. Tentou localizar Maruva no aglomerado de telhados e não conseguiu, e aquilo, de um jeito estranho, a impressionou mais do que qualquer outra coisa até ali.
 
 O tarrak seguia devagar o bastante para que o silêncio entre Elis e Karesis durasse sem parecer vazio. Foi olhando Kaeliran diminuir que Elis pensou em Ladira.
 
@@ -606,7 +604,7 @@ Elis demorou um segundo processando a pergunta. Depois arregalou os olhos.
 
 Karesis continuou olhando as ruínas, sem confirmar nem negar.
 
-— Não — Elis repetiu, andando até outra pedra, tocando-a como se aquilo pudesse desmentir a própria ideia. — Karesis.
+— Não — Elis repetiu, andando até outra pedra, tocando-a para desmentir a própria ideia. — Karesis.
 
 Ele olhou para ela.
 
@@ -784,4 +782,4 @@ Ele não ofereceu nenhuma.
 
 À noite, Elis deitou no mesmo lugar da véspera. Quando fechava os olhos, continuava vendo o que acontecera naquela madrugada.
 
-Os homens da Balança. A carga estranha. A frase que ouvira: "No registro, está." A marca gravada na pedra da soleira.
+Os homens da Balança. A carga estranha. A frase que ouvira: "No registro, tá." A marca gravada na pedra da soleira.

@@ -1,8 +1,6 @@
-# Capítulo 33: O Torneio Escurece
-
 O acampamento acordou diferente.
 
-Ainda havia vendedores gritando preços desde antes do sol nascer de verdade, e crianças imitando golpes de Karev com gravetos, discutindo quem tinha direito de ser Quatro-Dedos naquela brincadeira. Mas o braço de Talira tinha entrado em toda conversa que Selina cruzava pelo caminho, mencionado em tom baixo por uns, repetido com entusiasmo mórbido por outros. Algumas pessoas continuavam achando aquilo emocionante, como se o Torneio tivesse provado que valia ainda mais a viagem. Outras já não achavam graça.
+Ainda havia vendedores gritando preços desde antes do sol nascer de verdade, e crianças imitando golpes de Karev com gravetos, discutindo quem tinha direito de ser Quatro-Dedos naquela brincadeira. Mas o braço de Talira tinha entrado em toda conversa que Selina cruzava pelo caminho, mencionado em tom baixo por uns, repetido com entusiasmo mórbido por outros. Algumas pessoas continuavam achando aquilo emocionante, achando que a viagem agora valia ainda mais. Outras já não achavam graça.
 
 Selina passou por um grupo de Leidar junto a uma fogueira apagada, um deles com a manga ainda manchada do dia anterior.
 
@@ -36,7 +34,7 @@ Yamara revirou os olhos, sem irritação nenhuma por trás. Karev sorriu, mastig
 
 — Depois de vencer aquele bravão do Barek, eu acho que mereço uns dias sem trabalhar antes de encarar aquela cerca.
 
-— Omu não criou campeão para ficar deitado — ela respondeu, quase imediatamente, como se já tivesse essa frase pronta havia anos. — Vai consertar a cerca, vai ver o filhote da tarrak baia, e só depois disso alguém te deixa descansar.
+— Omu não criou campeão para ficar deitado — ela respondeu, quase imediatamente, com a frase pronta havia ciclos. — Vai consertar a cerca, vai ver o filhote da tarrak baia, e só depois disso alguém te deixa descansar.
 
 — Você já decidiu tudo sem me perguntar?
 
@@ -166,8 +164,6 @@ Averna Braedar conduziu pessoalmente parte das conversas com os representantes Q
 
 O Torneio precisava continuar. A regra existia justamente para impedir que a morte de um único campeão virasse motivo de guerra entre dinastias. A areia foi limpa. O corpo de Karev foi retirado com uma cerimônia mínima, apressada, que não fazia justiça a nada do que ele tinha sido. Os Quendrar permaneceram em polvorosa, presos entre o luto e a raiva.
 
-A decisão da última chave tinha acontecido de qualquer jeito, e por mais que a Administração tentasse suavizá-la com procedimentos, foi desconfortável para qualquer um que prestasse atenção.
-
 A final estava definida: o Confronto dos Três Estandartes reuniria Dareth Polar, Khalir Buldar e Orven Vendrar.
 
 Dareth não celebrou, nem tentou. A vaga dele estava garantida desde o dia anterior, e Karev tinha morrido poucas horas antes, com Yamara ainda em algum lugar do acampamento, incapaz de processar o próprio dia. Ninguém, nem os Polar mais entusiasmados, parecia disposto a fingir triunfo.
@@ -228,7 +224,7 @@ Depois voltou.
 
 O homem. Antes da luta. Entregando o odre, o copo de madeira, recolhendo de volta. Nada de estranho na hora. Karev bebendo, como qualquer campeão bebia antes de entrar na arena. Lembrou-se de um dos auxiliares recolhendo o copo de Karev. Tinha o cabelo cortado de forma desigual. Não sabia o nome dele, mas talvez conseguisse reconhecê-lo.
 
-Não porque tivesse parecido suspeito. Porque ela passava anos treinando a própria cabeça para reparar em gente circulando onde não deveria, mesmo quando nada indicava perigo.
+Não porque tivesse parecido suspeito. Porque ela passava ciclos treinando a própria cabeça para reparar em gente circulando onde não deveria, mesmo quando nada indicava perigo.
 
 Não tinha indício de que a água estivesse adulterada, só a lembrança do homem com o odre. Precisava encontrá-lo antes que o rosto se perdesse entre os trabalhadores.
 
@@ -254,7 +250,7 @@ Selina ainda estava longe de ter provas. Havia a piora inexplicável de Karev, a
 
 Não conseguia mais ignorar aquilo.
 
-O local onde o homem descartara o invólucro não parecia ser o fim de nada. O corredor pelo qual ele desaparecera continuava além do depósito, até uma área de serviço que Selina nunca vira sendo usada. Notou marcas recentes no chão, como se caixas tivessem sido arrastadas ali havia pouco. Uma porta mal fechada deixava escapar uma fresta de luz que não deveria estar acesa àquela hora.
+O local onde o homem descartara o invólucro não parecia ser o fim de nada. O corredor pelo qual ele desaparecera continuava além do depósito, até uma área de serviço que Selina nunca vira sendo usada. Notou marcas recentes no chão, riscos de caixas arrastadas havia pouco. Uma porta mal fechada deixava escapar uma fresta de luz que não deveria estar acesa àquela hora.
 
 Seguiu adiante, o coração mais rápido do que gostaria de admitir. Não havia ninguém por perto, nenhum funcionário, nenhum guarda de rotina, só o eco dos próprios passos contra a pedra.
 
@@ -318,8 +314,6 @@ Saelira demorou um instante antes de responder.
 
 — O mesmo vale para você — Alveris respondeu, sem hostilidade, quase como quem reconhecia uma regra de jogo combinada havia muito tempo.
 
-Selina ouviu sem se mover, tentando entender o suficiente sem perder palavra.
-
 — Então cuide do que é seu — Saelira respondeu. — Os Quendrar estão criando um problema que não precisávamos.
 
 — A arena já forneceu explicação suficiente para o público. Isso passa.
@@ -338,8 +332,6 @@ Nenhuma das duas falas mencionava veneno ou Caule-de-Sono. Selina não poderia c
 
 — Não vai querer perder o que recebeu. Se mudar de ideia, as dívidas continuam no lugar.
 
-Saelira não respondeu de imediato. Selina imaginou, sem poder confirmar, algum gesto silencioso ali no escuro, um aceno, talvez, ou só a pausa que duas pessoas experientes usam para deixar uma frase assentar.
-
 Selina sentiu o corpo esfriar. Os dois falavam de acessos, pessoas posicionadas e da reação de Vetarius. Ainda não sabia quem participava do plano.
 
 — E os meus? — Saelira perguntou. — Vão entrar como quê, exatamente, nessa Kaeliran renovada sua?
@@ -350,17 +342,7 @@ Selina sentiu o corpo esfriar. Os dois falavam de acessos, pessoas posicionadas 
 
 — Gradual — Alveris confirmou. — Eu não quero Kaeliran destruída, Saelira. Quero que a cidade continue de pé e precise de mim para isso.
 
-— Você confia demais nos homens que colocou nos acessos.
-
-— Confio no que eles têm a perder. E no fato de que nenhum de nós sustenta a cidade sozinho depois de uma mudança dessas.
-
-— Não é a mesma coisa que controlar o que vão fazer.
-
-Alveris demorou a responder.
-
-— É por isso que estabelecemos limites.
-
-— As famílias que me seguem não vão esperar anos por uma mudança que ninguém vê. O que você pretende fazer primeiro?
+— As famílias que me seguem não vão esperar ciclos por uma mudança que ninguém vê. O que você pretende fazer primeiro?
 
 — O que ninguém nota. Não soldados, não bandeiras novas. Papel.
 
@@ -368,15 +350,9 @@ Alveris demorou a responder.
 
 — Espadas resolvem uma disputa. Registros decidem quem tem direito ao que sobrou. É assim que se controla uma cidade por muito tempo.
 
-Houve uma pausa, curta, mas perceptível mesmo através da distância e da pouca luz.
-
 — Você fala de Kaeliran como se ela fosse sua propriedade.
 
-— Ela é o motivo de tudo isso. Mercado, infraestrutura, poder, a sede da minha própria Companhia. Não incendeio a fonte da própria riqueza.
-
-— Nem todo mundo compartilha essa preocupação.
-
-Alveris não respondeu de imediato. Quando respondeu, a voz tinha um cuidado novo, como quem media cada palavra.
+— Ela é o motivo de tudo isso. Mercado, infraestrutura, a sede da minha própria Companhia. Não incendeio a fonte da própria riqueza.
 
 — O que você quer, Saelira, além de posição?
 

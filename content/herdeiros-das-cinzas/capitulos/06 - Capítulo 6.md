@@ -24,7 +24,7 @@ A casca vinha úmida nas bordas. Nefestra arrancou as partes mais secas, uma tir
 
 — Me deixa chegar até a pedra pelo menos.
 
-Klafres se sentou antes de terminar de falar. A pedra tinha uma saliência baixa, boa para apoiar as costas, e ele encostou nela como quem finalmente alcança um banco depois de um dia inteiro de trabalho. Nefestra se ajoelhou junto dele e pousou as tiras de casca ao seu lado.
+Klafres se sentou antes de terminar de falar. A pedra tinha uma saliência baixa, boa para apoiar as costas, e ele encostou nela com um suspiro. Nefestra se ajoelhou junto dele e pousou as tiras de casca ao seu lado.
 
 — Pai, tem sangue na sua bota.
 
@@ -36,7 +36,7 @@ Ele olhou para baixo, devagar. O couro, antes castanho, estava quase preto do la
 
 — Então lava quando a gente achar água. Depois endurece e não sai mais.
 
-Nefestra não gostou da resposta. A mãe costumava responder assim quando o pai fazia uma pergunta séria e ela estava ocupada demais para discutir. Pegou a beirada do casaco dele.
+A mãe costumava responder assim quando o pai fazia uma pergunta séria e ela estava ocupada demais para discutir. Nefestra pegou a beirada do casaco dele.
 
 — Deixa eu ver.
 
@@ -222,11 +222,19 @@ Nefestra assentiu, ainda com a mão na bochecha dele. Pensou na mãe sentada dia
 
 — Pai, você tá com muito frio?
 
-Ele não respondeu. Os dedos tinham se fechado de leve no punho do casaco dela, e Nefestra ficou esperando que soltassem.
+— A panela, Mentesra — disse ele, de olhos fechados, com a voz de todo dia, um pouco irritada. — Tira do fogo antes que pegue no fundo. Depois você vai dizer que fui eu.
 
-Kedran se aproximou quando ouviu a respiração mudar. Pôs dois dedos junto do pescoço de Klafres, no mesmo lugar onde Mentesra tocara Jelatira, e manteve a mão ali. Nefestra olhava para os dedos dele e para o rosto do pai. Ainda tentou falar, mas não sabia que palavra usar para fazê-lo abrir os olhos.
+Nefestra esperou que ele abrisse os olhos e risse de ter se enganado. Ele ficou resmungando.
 
-O fogo baixou mais um pouco. Os dedos de Kedran se afastaram.
+— Já tirei — disse ela.
+
+— Tirou nada, mulher. Tô sentindo o cheiro. Quinze ciclos com essa panela e você ainda deixa na brasa... e o homem do sal jurou...
+
+Ela encostou a cabeça no ombro dele, do lado sem ferida, sem tirar a mão do seu rosto, para ouvir o que o homem do sal tinha jurado. O pai passou do preço para a medida e da medida para uma conta que não saía, e a barba subia e descia debaixo dos dedos dela. Estava quente ali, de um lado só.
+
+Acordou com a claridade cinzenta entre as pedras. A mão continuava onde a tinha deixado. A barba estava dura, a bochecha fria debaixo dela, e o ombro onde apoiara a cabeça não subia. Nefestra não se mexeu. Tentou achar a última coisa que ele tinha dito e não sabia se fora a medida ou a conta. Da vovó ela contara as respirações até a sétima. Do pai não tinha contado nenhuma.
+
+Kedran olhou para trás, do seu posto na passagem, viu a cara dela e veio. Pôs dois dedos no pescoço do tio, esperou e os tirou.
 
 Nefestra não tirou a mão do rosto do pai.
 
@@ -238,7 +246,7 @@ Nefestra ouviu a pequena chamar pela vovó e depois pela tia Mentesra. Kedran pe
 
 Kedran concordou.
 
-O amanhecer encontrou os quatro acordados. Kedran tinha ido duas vezes à borda do pinhal para procurar marcas. Voltou sem ver ninguém, mas anunciou que precisavam partir antes de o sol alcançar a encosta. Sefter tentou apoiar a perna ferida no chão e quase caiu. Kedran o segurou pelo braço, e Nefestra foi buscar a tira de couro para firmar a atadura que se soltara durante a noite.
+Kedran tinha ido duas vezes à borda do pinhal para procurar marcas. Voltou sem ver ninguém, mas anunciou que precisavam partir antes de o sol alcançar a encosta. Sefter tentou apoiar a perna ferida no chão e quase caiu. Kedran o segurou pelo braço, e Nefestra foi buscar a tira de couro para firmar a atadura que se soltara durante a noite.
 
 Enterraram Klafres num vão entre as pedras, onde a terra sob a neve estava menos dura. Kedran cavou com a faca de caça e um galho grosso, tirando raízes pela força e batendo no chão congelado até abrir um espaço raso. Sefter se arrastou para junto da cova e, sentado, empurrou para a borda as pedras que Nefestra conseguia carregar. Ela pôs a maior sobre a pele do pai, perto dos pés, e depois levou outras menores, uma de cada vez. Não havia pedra bastante para fazer um monte tão alto quanto o de Jelatira.
 

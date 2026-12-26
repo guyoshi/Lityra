@@ -1,5 +1,3 @@
-# Capítulo 35: O Confronto dos Três Estandartes
-
 Dareth acordou antes de Selina aparecer, e não estranhou. Ela sempre tinha algo para resolver antes dele: um documento pendente na Administração, um detalhe do relatório médico, uma pergunta que Nareva deixara no ar na véspera. Vestiu-se devagar, testando o corpo peça por peça, como fazia havia dias. O corte de Serka continuava ali, fechado, mas raso o bastante para lembrar da própria existência a cada respiração funda. O ombro ainda respondia um instante atrasado. As pernas, ao menos, obedeciam. Esperou. Selina não veio.
 
 Não se preocupou de imediato. Havia coisas demais acontecendo naquela manhã para qualquer atraso parecer estranho: a crise Quendrar pesando sobre o acampamento, documentação que só ela sabia resolver, talvez uma última conversa com Nareva antes do grande evento. Continuou se preparando sozinho.
@@ -58,7 +56,7 @@ Saren, o braço ainda tratado depois da luta contra Orven, apareceu por perto. O
 
 Curadores Lusdar levavam material extra para a arena. Trabalhadores Braedar reforçavam as amarras das arquibancadas superiores. Um Grastar vendia réplicas dos três estandartes, quase esgotadas.
 
-A final começaria no fim da tarde. Braseiros já estavam montados para iluminar a arena quando o sol baixasse. Braseiros e estruturas de iluminação esperavam montados ao redor de todo o perímetro, prontos para quando a luz do dia não bastasse.
+A final começaria no fim da tarde. Braseiros e estruturas de iluminação esperavam montados ao redor de todo o perímetro, prontos para quando a luz do dia não bastasse.
 
 Dareth reparou naquilo a caminho da área de preparação e não deu importância. Só mais um detalhe que a Administração resolvera de antemão.
 
@@ -102,7 +100,7 @@ Orven fazia o oposto. Trocava de método sem parar: besta, fio, espada, uma nuve
 
 Dareth não competia com nenhum dos dois no jogo deles. Não tinha força para disputar espaço com Khalir, nem velocidade para acompanhar a variedade de Orven. Fazia o que sempre soubera fazer melhor: lia quem estava prestes a atacar quem, e usava um adversário para bloquear o outro. Deixava Khalir interromper um avanço de Orven. Forçava Orven a obrigar Khalir a girar o corpo pesado numa direção inconveniente. Lutava como comandante, mesmo sem comandar ninguém além de si.
 
-Numa dessas trocas, Orven ergueu a besta quando Khalir avançava com o escudo para encurralar Dareth. O veterano viu a ponta do virote e, em vez de tentar fugir para trás, aproximou-se do braço protegido de Khalir. O disparo atingiu o metal. Khalir girou o escudo para afastá-lo, e a borda pegou de raspão em Orven, que também avançava pelo lado. Dareth acertou o ombro do Vendrar com o punho da espada antes de precisar se abaixar para escapar da lança de Khalir. Por um instante os três ficaram perto demais para usar as próprias armas direito. Quando enfim se separaram, a arquibancada reagiu com um atraso furioso, como se só então tivesse compreendido a troca.
+Numa dessas trocas, Orven ergueu a besta quando Khalir avançava com o escudo para encurralar Dareth. O veterano viu a ponta do virote e, em vez de tentar fugir para trás, aproximou-se do braço protegido de Khalir. O disparo atingiu o metal. Khalir girou o escudo para afastá-lo, e a borda pegou de raspão em Orven, que também avançava pelo lado. Dareth acertou o ombro do Vendrar com o punho da espada antes de precisar se abaixar para escapar da lança de Khalir. Por um instante os três ficaram perto demais para usar as próprias armas direito. Quando enfim se separaram, a arquibancada reagiu com um atraso furioso, só então compreendendo a troca.
 
 Orven e Dareth às vezes pressionavam Khalir ao mesmo tempo. Khalir reagia empurrando Orven para o alcance da espada de Dareth e obrigando ambos a recuar. Um golpe de Khalir errava Orven por pouco e passava perto demais de Dareth para ser ignorado. Um disparo de besta destinado a Khalir obrigava Dareth a se jogar de lado, quebrando a própria linha de ataque. Cada avanço criava duas ameaças, e nenhum dos três podia se dar ao luxo de escolher um único adversário.
 
@@ -128,7 +126,7 @@ A mudança não veio como discurso. Veio no corpo.
 
 Um golpe que antes teria desviado no último instante foi até o fim. Uma abertura que Orven usaria só para deslocar Dareth virou, sem aviso, uma tentativa clara de perfuração. A intensidade cresceu sem explicação óbvia.
 
-Dareth já trocara golpes com Orven e reconhecia a mudança. A espada vinha com força para atravessar, não só para afastar. Reconhecia o jeito como ele procurava vantagem, dias antes, na luta em que os dois quase se mataram no meio do grupo. Agora Orven não procurava vantagem. Procurava morte.
+Dareth vinha medindo Orven desde o primeiro golpe e reconhecia a mudança. A espada vinha com força para atravessar, não só para afastar. Nas chaves e no começo da final, Orven trocava de arma, testava distância, esperava o erro dos outros. Agora Orven não procurava vantagem. Procurava morte.
 
 Khalir também percebeu.
 
@@ -138,7 +136,7 @@ Dareth aproveitou as aberturas que Khalir criava. Não tinha fôlego para pergun
 
 Foi perto dali, na arquibancada, que Maerys parou de rir.
 
-Parou de comentar, aproximou-se da grade e firmou as mãos na madeira. Quando Orven quase alcançou Dareth num movimento mais violento do que qualquer coisa vista até então, ela não comemorou. Saelira, de pé, seguia tudo com a atenção calculada de sempre. Nareva estava inclinada para frente, como se isso ajudasse a enxergar melhor.
+Parou de comentar, aproximou-se da grade e firmou as mãos na madeira. Quando Orven quase alcançou Dareth num movimento mais violento do que qualquer coisa vista até então, ela não comemorou. Saelira, de pé, seguia tudo com a atenção calculada de sempre. Nareva estava inclinada para frente, o pescoço esticado.
 
 A arena continuava gritando ao redor deles. Nada daquilo precisava de explicação para ser sentido como errado.
 
@@ -154,13 +152,13 @@ Não era a primeira vez naquele Torneio. Já vira o mesmo clarão dias antes, se
 
 Algo encaixou.
 
-Foi rápido, curto demais para interromper a luta: a propriedade, os fundos da casa, madeira queimada, o corpo da esposa, a filha de nove ciclos, um cheiro que ele nunca conseguira identificar em vinte anos e que ali, diante de milhares de pessoas, pareceu finalmente ter nome. Não veio como resposta. Veio como possibilidade.
+Foi rápido, curto demais para interromper a luta: a propriedade, os fundos da casa, madeira queimada, o corpo da esposa, a filha de nove ciclos, um cheiro que ele nunca conseguira identificar em vinte ciclos e que ali, diante de milhares de pessoas, pareceu finalmente ter nome. Não veio como resposta. Veio como possibilidade.
 
-O cheiro puxou Dareth de volta vinte anos. Tecnologia Vendrar. Combustível. Algum recurso parecido com o que ardia diante dele. Isso não dizia quem incendiara sua casa, nem ligava Orven àquela noite. Armas e mecanismos Vendrar circulavam por Jesed havia séculos. Mas a semelhança estava ali.
+O cheiro puxou Dareth de volta vinte ciclos. Tecnologia Vendrar. Combustível. Algum recurso parecido com o que ardia diante dele. Isso não dizia quem incendiara sua casa, nem ligava Orven àquela noite. Armas e mecanismos Vendrar circulavam por Jesed havia centenas de ciclos. Mas a semelhança estava ali.
 
 Orven viu Dareth perder a concentração e aproveitou.
 
-O golpe veio rápido, e Dareth reagiu tarde. Recebeu o bastante para o corpo voltar ao presente com violência, a dor cortando qualquer resquício de memória. Não havia tempo para processar vinte anos de passado numa luta pela própria vida.
+O golpe veio rápido, e Dareth reagiu tarde. Recebeu o bastante para o corpo voltar ao presente com violência, a dor cortando qualquer resquício de memória. Não havia tempo para processar vinte ciclos de passado numa luta pela própria vida.
 Khalir continuava interferindo, e Orven entendeu que precisaria removê-lo primeiro se quisesse vencer. Fazia sentido puramente esportivo: Khalir era o adversário mais difícil de tirar do caminho.
 
 A pressão de Orven contra ele aumentou. Khalir respondeu, absorvendo, empurrando, recusando ceder terreno como sempre. Dareth continuou participando o quanto conseguiu, sem se permitir virar espectador da própria final, ainda que cada movimento custasse mais que o anterior.
@@ -181,11 +179,11 @@ Não havia mais razão para esconder nada. Atacou com uma intenção que Dareth 
 
 Num afastamento breve, os dois recuperando o fôlego, Dareth perguntou, sem fôlego de sobra para mais palavras:
 
-— Na primeira luta, você não quis me matar.
+— No começo, você não queria me matar.
 
 — Não — Orven respondeu.
 
-— Por quê?
+— E por que agora?
 
 Orven evitou a pergunta.
 
@@ -213,7 +211,7 @@ Orven se aproximou para terminar aquilo. Também estava ferido e exausto, mas ve
 
 Muito atrás deles, quase esquecido pela arena, Khalir ainda estava vivo. Primeiro moveu uma mão, depois apoiou um cotovelo na areia e tentou erguer o tronco. O rosto virou para Orven, depois para Dareth. Para quem assistia, não havia ali nada além do combate: um adversário de costas, outro praticamente derrotado, e uma última chance de continuar na luta.
 
-A lança não fora tão longe quanto Orven imaginara. Estava a poucos passos de Khalir, com parte da haste apoiada na areia. O Buldar arrastou o corpo até alcançá-la, apoiou um joelho com dificuldade e reuniu o que restava de força num único arremesso. A ponta entrou pelas costas de Orven e atravessou o tórax antes que ele completasse o golpe. Orven parou, olhou para o próprio peito como se precisasse confirmar o que acontecera e caiu ao lado de Dareth. Khalir desabou de volta na areia, consumido pelo esforço. Ainda respirava, mas pouco.
+A lança não fora tão longe quanto Orven imaginara. Estava a poucos passos de Khalir, com parte da haste apoiada na areia. O Buldar arrastou o corpo até alcançá-la, apoiou um joelho com dificuldade e reuniu o que restava de força num único arremesso. A ponta entrou pelas costas de Orven e atravessou o tórax antes que ele completasse o golpe. Orven parou, olhou para o próprio peito, sem acreditar, e caiu ao lado de Dareth. Khalir desabou de volta na areia, consumido pelo esforço. Ainda respirava, mas pouco.
 
 Orven não morreu na hora. Estava perto o bastante de Dareth para os dois se ouvirem, a respiração já cheia de sangue, o corpo em espasmos curtos que não controlava mais. A luta ainda não fora formalmente encerrada.
 
@@ -247,7 +245,7 @@ Morreu ali, ao lado dele, sem entregar mais nada.
 
 Dareth olhou para Khalir.
 
-As peças começaram a se mexer na cabeça dele sem encaixar em lugar nenhum: Karev, deteriorando aos poucos numa luta que não deveria ter perdido daquele jeito. Serka, recuando quando tinha vantagem clara. Orven, nas primeiras lutas, deixando escapar uma oportunidade que podia ter decidido o combate. Rhevara, afrouxando a pressão num instante em que não precisava afrouxar. Selina, desaparecida na noite antes da final. E agora Khalir, atacando Orven no instante exato em que Orven decidira matá-lo de verdade.
+As peças começaram a se mexer na cabeça dele sem encaixar em lugar nenhum: Karev, deteriorando aos poucos numa luta que não deveria ter perdido daquele jeito. Serka, recuando quando tinha vantagem clara. Orven, no começo daquela final, deixando escapar uma oportunidade que podia ter decidido o combate. Rhevara, afrouxando a pressão num instante em que não precisava afrouxar. Selina, desaparecida na noite antes da final. E agora Khalir, atacando Orven no instante exato em que Orven decidira matá-lo de verdade.
 
 Deitado na areia, Dareth não conseguia ligar aqueles episódios. A ausência de Selina tampouco tinha explicação.
 

@@ -1,20 +1,20 @@
-“I have nothing, nothing, nothing”, cantava Whitney Houston na televisão. Ainda hoje lembro da música que tocava naquele dia.
+“I have nothing, nothing, nothing”, cantava Whitney Houston na televisão.
 
 Eu estava de joelhos no chão da sala, brincando com o Ernesto. Ele era o nosso gato. Ou foi. Meu pai assistia à televisão e minha mãe chorava no banheiro. Ele nem aumentava mais o volume.
 
-Eu fazia carinho no Ernesto, e ele pulou do sofá e subiu as escadas. Eu corri atrás dele, chamando pelo nome com aquela urgência infantil de quem não suporta perder uma coisa de vista nem por cinco segundos.
+Fazia carinho no Ernesto quando ele pulou do sofá e subiu as escadas. Corri atrás dele, chamando pelo nome.
 
 Quando cheguei ao andar de cima, vi o Ernesto subindo mais um lance de escadas na direção do meu quarto. Eu segui, ainda chamando por ele, e ao chegar lá, a porta estava fechada. E ele já não estava.
 
-Não havia outra direção por onde ele pudesse ter ido. Naquela altura, eu ainda acreditava que o mundo tinha regras fixas e que qualquer coisa fora da regra tinha uma explicação simples, escondida num canto.
+Não havia outro lugar por onde pudesse ter saído.
 
 Girei a maçaneta e entrei.
 
-O meu quarto estava como sempre: o meu antigo berço no canto, cheio de tralhas, o lugar onde o Ernesto costumava deitar quando queria fingir que era dono da casa. Mas o berço estava vazio. Procurei com os olhos, como se o Ernesto fosse aparecer do nada e me olhar com aquele ar ofendido de gato que acha que a culpa é sempre sua.
+Meu quarto estava como sempre, com o berço antigo cheio de tralhas no canto. Ernesto costumava dormir ali, mas o berço estava vazio.
 
-Fiquei esperando. Ouvi um ruído perto do berço, mas não era o Ernesto.
+Ouvi um ruído perto do berço.
 
-Eu me aproximei de fininho, e o vi. Encostado à parede, agachado no chão, havia um garoto com mais ou menos a minha idade. Era um menino, não o Ernesto, e estivera ali o tempo todo.
+Me aproximei. Havia um menino da minha idade agachado no chão, encostado à parede.
 
 — Quem é você? — perguntei, e a minha voz saiu menor do que eu queria.
 
@@ -22,7 +22,7 @@ Eu me aproximei de fininho, e o vi. Encostado à parede, agachado no chão, havi
 
 — Oi, Matheus… o que está fazendo no meu quarto? — eu perguntei, tentando manter aquela educação automática que os adultos ensinavam.
 
-— Eu… não sei. Estou só perdido — ele falou, como se “perdido” fosse um lugar onde a gente mora.
+— Eu… não sei. Estou só perdido.
 
 — Meus pais não me deixam sair daqui.
 
@@ -34,11 +34,11 @@ Quando eu me virei, vi um homem e uma mulher parados na entrada do meu quarto.
 
 O homem tinha uma ferida aberta no pescoço. A mulher tinha metade do rosto desfigurado. Recuei até encostar na cama. Eu nunca tinha visto um morto tão de perto.
 
-— Não precisa ter medo. Eles não vão te machucar — disse o Matheus, como se estivesse falando de vizinhos.
+— Não precisa ter medo. Eles não vão te machucar — disse Matheus.
 
 — Saiam daqui! — eu falei, e o som saiu mais alto do que o meu corpo conseguia sustentar.
 
-Eu recuava e tropecei, caindo, batendo as costas na cama. Os pais dele caminharam até mim lentamente, e o meu corpo entrou num estado de choque, um medo tão puro que nem tinha pensamento: era só “não”, só “não”, só “não”.
+Recuei, tropecei e bati as costas na cama. Os pais dele começaram a se aproximar de mim.
 
 O homem se abaixou. Fechei os olhos e virei o rosto quando ele se aproximou.
 
@@ -48,33 +48,31 @@ Levantei devagar e corri para o andar de baixo. Meus pais discutiam outra vez. E
 
 — Ernesto? — indaguei, porque havia algo estranho no rosto dele.
 
-Cheguei perto e apertei os olhos. Tinha uma “pelezinha” esquisita perto do olho. Eu subi no sofá e puxei aquela pele com cuidado, e a sensação foi a pior possível: o rosto dele descolando.
+Cheguei perto e vi uma pelinha estranha perto do olho. Subi no sofá e a puxei com cuidado.
 
-Eu recuei a mão, arregalando os olhos, e tentei de novo.
+Arregalei os olhos e tentei de novo.
 
 Quando puxei… o rosto descolou.
 
 — Querida? Tudo bem? — perguntou minha mãe, surgindo à porta. — Desculpe, não notei que estava aí.
 
-Os olhos dela estavam cheios de lágrimas. Ela veio até mim e me abraçou por trás, num gesto automático, cansado.
+Minha mãe estava com os olhos cheios de lágrimas. Veio até mim e me abraçou por trás.
 
 — Mãe, olha o Ernesto — eu falei, apontando para o gato.
 
-Ela me virou para ela e olhou nos meus olhos, confusa de verdade.
+Ela me virou para olhá-la.
 
 — Ernesto, querida? Quem é Ernesto?
 
 — Como assim quem é Ernesto? É o nosso gato.
 
-— Que gato, Jennifer? Não temos gato — falou meu pai, sem levantar da cadeira como se aquilo fosse o detalhe mais óbvio do mundo.
+— Que gato, Jennifer? Não temos gato — falou meu pai, sem levantar da cadeira.
 
 O sofá estava vazio.
 
-Aquilo me assustou de um jeito que eu não sabia nomear. Desde esse dia eu nunca mais vi o Ernesto. Mas foi a partir dali que eu comecei a vê-los. Em todo lugar. Indo para a escola, andando pela cidade, ou dentro da minha própria casa. Eu comentei com minha mãe algumas vezes, e ela sempre dizia que era coisa da minha cabeça, e me obrigou a contar para um psiquiatra com quem eu passei quase um ano. Ele me receitava remédios, dizia que ia melhorar. Não melhorou. Depois de um tempo eu parei de sentir medo, não porque ficou menos horrível, mas porque o medo cansa. E eu aprendi a não olhar demais, a não interagir, a não dar espaço.
+Nunca mais vi o Ernesto. Depois daquele dia comecei a vê-los em todo lugar: na escola, na rua ou dentro de casa. Minha mãe dizia que era coisa da minha cabeça. Me levou a um psiquiatra, com quem passei quase um ano. Ele me receitava remédios, mas continuei vendo os mortos. Acabei aprendendo a não olhar demais e a não conversar com eles.
 
-É difícil conviver com algo que só você vê, sente ou ouve. Parece que o mundo inteiro decidiu que você é a louca.
-
-Na manhã de terça-feira, a primeira aula do dia era de física. O professor Caetano explicava sobre supernovas, um conceito até bonito: nada é eterno, nem mesmo as estrelas.
+Na manhã de terça-feira, a primeira aula era de Física. O professor Caetano explicava o que acontecia com uma estrela no fim de sua vida.
 
 — … e quando não há mais fusão nuclear no núcleo estelar, a gravidade vence e ocorre a supernova. Alguém sabe o que acontece depois?
 
@@ -114,11 +112,11 @@ A sala ficou em silêncio. O professor forçou um sorriso.
 
 — Não estou envolvendo religião alguma, professor. Estou dizendo que você não pode achar que as pessoas são loucas apenas porque a sua física não explica algo que elas presenciaram. Nem tudo neste mundo tem uma explicação.
 
-Ele sorriu de novo, aquele sorriso de quem encerra debate porque tem autoridade para isso.
+Ele sorriu de novo.
 
 — Estamos fugindo da aula, Jennifer. Vamos voltar à nossa conversa sobre nebulosas, ok?
 
-E eu senti anos a mais a pesar dentro de mim: o consultório, os remédios, o olhar da minha mãe tentando me corrigir.
+Lembrei do consultório, dos remédios e de quantas vezes minha mãe insistira que eu imaginava aquelas coisas.
 
 — Você foi trouxa — eu falei.
 
@@ -142,17 +140,17 @@ Ao lado dele estava o casal. O mesmo homem e a mesma mulher que eu tinha visto n
 
 A turma toda me encarava, menos Junior. Junior olhava fixo para a frente, mas os olhos não estavam no professor. Estavam nas figuras ao lado dele. Os punhos dele estavam cerrados.
 
-Eu saí da sala. Enquanto eu saía, o casal virou a cabeça, me acompanhando até a porta fechar. Curiosidade seria pouco. Eles esperavam.
+Saí da sala. O casal virou a cabeça na minha direção até a porta fechar.
 
 Meu pai foi chamado na escola por causa do meu “comportamento fora do normal”. Saiu do trabalho para vir me buscar. Chegou com a camisa amarrotada, preocupado, e me abraçou ali mesmo, na frente da diretora. Fiquei com vergonha, mas não soltei.
 
 — Filha, o que houve? Por que disse aquilo para o professor? — ele perguntou.
 
-— Me desculpe… eu só… eu passei muito tempo com a boca fechada. Foram anos só vendo as coisas acontecerem, a vida passar, e eu sem fazer nada.
+— Me desculpe… eu só me cansei de ouvir essas coisas e ficar calada.
 
 — E por isso se sentiu no direito de chamar seu professor de trouxa? O que está acontecendo com você, filha? Você nunca teve esse tipo de comportamento.
 
-— O mundo não é justo, pai. As pessoas são horríveis. E só agora que eu vejo isso.
+— Não é justo, pai. Por que as pessoas tratam a gente assim?
 
 — Ele fez algo com você? Esse professor? Algo pessoal?
 
@@ -170,7 +168,7 @@ Meu pai sorriu e apertou a mão no meu ombro.
 
 — Aconteceu alguma coisa entre vocês? Você sempre gostou daquele menino. Tenta pensar no que ele tá passando também.
 
-— Eu sei… o Junior não é uma pessoa ruim. Mas… pai, por que o mundo é tão injusto?
+— Eu sei… O Junior não é uma pessoa ruim. Mas, pai, por que tanta coisa ruim acontece com a gente?
 
 Ele demorou a responder.
 
@@ -190,9 +188,9 @@ Meus olhos se encheram de lágrimas.
 
 Não respondi. Queria minha mãe de volta. Mas apertei a mão dele enquanto andávamos.
 
-No banho, lembrei da cara do Junior na porta de casa. Ele tinha me dito que não estava pronto, e eu nem deixei que terminasse. Durante anos, bastava eu tentar explicar alguma coisa para um adulto me dizer que eu estava exagerando. Ontem tinha feito a mesma coisa com ele. Vinícius continuava preso, e eu ainda queria encontrar um jeito de ajudá-lo. Mas não precisava fazer o Junior sofrer mais para isso.
+No banho, lembrei do Junior na porta de casa. Ele tinha me dito que não estava pronto e eu nem deixei que terminasse. Durante anos reclamei dos adultos que faziam isso comigo. Queria ajudar Vinícius, mas não devia ter tratado Junior daquela forma.
 
-Eu tinha certeza, porém, de uma coisa: Junior também viu o casal na sala. Eu vi nos punhos dele. Eu vi no jeito como ele não me olhou.
+E ele também tinha visto o casal na sala, ou pelo menos era o que parecia pelo ponto que encarava.
 
 No final da tarde, fui até a casa dele.
 
@@ -200,9 +198,9 @@ Esperei um pouco e bati novamente, sem resposta. Eu ia embora quando girei a ma�
 
 — Junior? — chamei, entrando.
 
-As luzes estavam apagadas e a casa em silêncio. Mas o que me atingiu primeiro foi o cheiro. Um cheiro horrível, como comida estragada ou algo esquecido de propósito.
+As luzes estavam apagadas. Senti um cheiro horrível de comida estragada.
 
-Antes de eu dar o primeiro passo, uma mão pegou no meu ombro e me travou.
+Uma mão segurou meu ombro antes que eu entrasse.
 
 Eu virei assustada e vi Junior atrás de mim.
 
@@ -220,7 +218,7 @@ Eu virei assustada e vi Junior atrás de mim.
 
 — Vamos até a pracinha — ele decidiu.
 
-Eu assenti, e saímos. A praça ficava ao lado da casa do Junior. Era uma daquelas praças de cidade pequena que em 2003 ainda pareciam um lugar “seguro” por falta de opção: banco, árvore grande, gente passando devagar, e ao longe um rádio tocando alguma coisa numa casa qualquer.
+Assenti e fomos até a praça ao lado da casa dele.
 
 Sentamos no banco, debaixo da grande árvore.
 
@@ -236,7 +234,7 @@ Sentamos no banco, debaixo da grande árvore.
 
 — Eu não me importo com o que ele disse. A questão é… eu vi você olhando para uma direção no final da aula. Algo parecia te assustar.
 
-Ele desviou o olhar. Eu senti o nervosismo, não no que ele dizia, mas no que ele tentava não dizer.
+Ele desviou o olhar.
 
 — Ultimamente eu tenho visto coisas estranhas, Jennifer. Coisas que realmente me assustam.
 
@@ -260,7 +258,7 @@ Demorei um pouco para entender por que ele estava me contando aquilo.
 
 — A Kelly nem morava aqui ainda. E se ele já estivesse preparando tudo desde aquela época?
 
-Olhei para o Junior. Uma coisa era saber que Agouro nos tinha usado. Outra era imaginar até onde aquilo tinha começado.
+Se o que Dona Esther dizia era verdade, a chegada de Kelly àquela casa podia não ter sido por acaso.
 
 — Pode ser. Mas não dá pra saber só por isso.
 
@@ -286,7 +284,7 @@ Olhei para o Junior. Uma coisa era saber que Agouro nos tinha usado. Outra era i
 
 — Você conseguiu ir até o mundo dos espíritos, Jennifer. Seu dom com certeza está além de vê-los ou ouvi-los.
 
-Ele tinha razão. Ultimamente eu vinha tendo experiências mais intensas do que qualquer coisa que vivi a vida inteira. Eu só não sabia como nomear.
+Ultimamente vinha tendo experiências que não sabia explicar.
 
 — Venha cá — eu disse. — Feche os olhos.
 
@@ -312,7 +310,7 @@ Eu peguei na mão dele.
 
 — Eu também sinto falta dela.
 
-Ele me olhou e nos abraçamos. Eu não costumava abraçar as pessoas, mas com Junior era diferente.
+Ele me olhou e nos abraçamos.
 
 Quando voltamos até a casa dele, lembrei de uma coisa.
 
@@ -344,13 +342,13 @@ Depois de alguns minutos, apareceu com o caderno nas mãos. Tinha os olhos verme
 
 — Às vezes eu leio antes de dormir. Não sei por que eu falei daquele jeito.
 
-Eu quase disse que ele podia ficar mais um pouco. Mas já tinha feito isso durante meses. Guardei o diário na bolsa.
+Quase disse que ele podia ficar mais um pouco. Guardei o diário na bolsa.
 
 — Não tô brava com você. Só… não grita comigo assim de novo, tá?
 
-Ele assentiu. Parecia envergonhado, e eu não sabia o que dizer sem fazê-lo se sentir pior. Me despedi e fui embora.
+Ele assentiu. Me despedi e fui embora.
 
-À noite meu pai foi até o meu quarto e disse que precisava passar alguns dias fora por trabalho. Ele tinha finalmente saído do supermercado e agora era coordenador de uma loja de móveis no centro da cidade, e às vezes a empresa o mandava para outras unidades para “ajeitar” o resto. Ele não gostava de me deixar sozinha.
+À noite, meu pai disse que precisava passar alguns dias fora a trabalho. Tinha saído do supermercado e agora coordenava uma loja de móveis no centro. Às vezes a empresa o mandava para outras unidades. Não gostava de me deixar sozinha.
 
 Antes de fechar a mala, apontou para o celular em cima da minha escrivaninha. Tinha me dado aquele aparelho no começo do ano, quando começara a viajar mais. Era simples, de visor pequeno, sem câmera. Ele tinha o número anotado na agenda do trabalho, no bolso da carteira e provavelmente em mais três lugares.
 
@@ -362,15 +360,15 @@ Antes de fechar a mala, apontou para o celular em cima da minha escrivaninha. Ti
 
 — Vou. Mas pode ligar mesmo assim.
 
-Quando ele saiu, fiquei um tempo na janela vendo o carro desaparecer na esquina. Da última vez que viajara, perguntou três vezes se eu tinha comido. Achei irritante na hora. Depois me peguei esperando a próxima ligação.
+Quando ele saiu, fiquei na janela até o carro desaparecer na esquina. Da última vez que viajou, perguntou três vezes se eu tinha comido. Desta vez fiquei esperando a ligação.
 
 Antes de ligar o computador, abri o diário da Kelly. Procurei a passagem em que ela contava ter perguntado à avó sobre Vila Velha. A avó não conhecia bem a cidade, mas falou de uma pesquisadora, Luiza Salomandra. Kelly tinha procurado os artigos dela por causa daquela conversa. Lembrei de Luiza e do que ela me ensinara sobre os Elos. Se eu conseguisse encontrar a avó de Kelly, talvez ela soubesse mais sobre o que fazer com as coisas que eu e Junior víamos. Não fazia ideia de onde a Priscila estava morando, mas ia ter que descobrir uma forma de devolver o diário. Guardei-o na mochila, junto da filmadora embrulhada no casaco.
 
 Liguei o computador para estudar um pouco. Quando peguei o mouse, encontrei um papel debaixo dele: o telefone da Glenda, a menina que conheci no dia anterior na visita ao Vinícius na prisão.
 
-Glenda tinha sido uma completa idiota… mas podia ajudar. Ela disse que tinha uma semana para ter a matéria. Será que eu conseguia contar uma história convincente a ponto de uma publicação surtir efeito na condenação do Vinícius?
+Glenda tinha sido uma completa idiota, mas talvez pudesse ajudar. Tinha uma semana para entregar a matéria.
 
-Não. Eu não faria isso. Mentir faria a morte da Kelly ser em vão. Eles teriam a verdade. Eu não precisava dizer que Junior puxou o gatilho… mas todo o resto, sim. Chega de esconder.
+Não inventaria uma história. Contaria o que aconteceu, sem dizer que Junior puxou o gatilho.
 
 Peguei o celular e liguei.
 
@@ -402,7 +400,7 @@ Peguei o celular e liguei.
 
 — Desculpe, Jennifer, mas não vai rolar.
 
-Aquilo me irritou, e eu ia gritar, mas ela foi mais rápida:
+Ela continuou antes que eu pudesse responder.
 
 — A verdade é que… eu ainda não sou jornalista. Tô concorrendo a uma bolsa de formação na Paper. Dependo dessa matéria pra passar na seleção.
 
@@ -418,20 +416,20 @@ Glenda hesitou, e então disse:
 
 — Vai mudar.
 
-Ela desligou. Eu fiquei com o telefone na mão, parada, pensando no que fazer.
+Ela desligou.
 
 Por um segundo, vi um sino enorme caído de lado entre ervas daninhas, e senti cheiro de cinza e de mato molhado. Depois a sala voltou ao lugar.
 
-E foi aí que a caixa de som do computador explodiu com uma voz alta: “Don’t make me close one more door, I don’t wanna hurt anymore”.
+A caixa de som do computador começou a tocar bem alto: “Don’t make me close one more door, I don’t wanna hurt anymore”.
 
-Estranho. Eu nem tinha aberto música alguma. O player tinha aberto sozinho. Eu fechei rápido e abri o navegador para começar pesquisas, qualquer coisa para ocupar a mente.
+O player tinha aberto sozinho. Fechei e abri o navegador.
 
-Mas algo no reflexo do monitor me chamou.
+Vi algo no reflexo do monitor.
 
-Eu me virei.
+Me virei.
 
 O casal estava ali outra vez, a poucos passos, olhando para mim.
 
-Eu me levantei e recuei. O movimento que eu fiz… eles fizeram também. Eu ergui a mão alguns centímetros. Eles ergueram. Eu dei um “tchau” com a mão. Eles imitaram.
+Levantei e recuei. Os dois imitaram meu movimento. Ergui a mão e fiz um sinal de despedida. Fizeram o mesmo.
 
-Baixei a mão. Eles baixaram também. Pensei no que Junior havia dito, mas não consegui me sentir aliviada. Levantei a mão mais uma vez. Os dois mortos repetiram o gesto sem desviar os olhos de mim. Não sabia se esperavam alguma coisa ou se tentavam me avisar de algo.
+Baixei a mão. Eles também. Levantei-a mais uma vez e os dois repetiram o gesto. Lembrei do que Junior havia dito. O que aqueles mortos queriam comigo?

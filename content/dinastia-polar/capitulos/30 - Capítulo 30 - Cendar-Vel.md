@@ -6,7 +6,7 @@ Um dos nobres Polar se irritou quando um jovem fiscal Cendar mandou dividir a co
 
 — O senhor sabe quem está nesta comitiva? — perguntou o nobre, indignado.
 
-O rapaz olhou de relance para a mulher mais velha ao seu lado, que conferia uma prancheta sem prestar atenção à discussão. Ela não disse uma palavra. Ele voltou os olhos para o nobre, como se a resposta já estivesse decidida.
+O rapaz olhou de relance para a mulher mais velha ao seu lado, que conferia uma prancheta sem prestar atenção à discussão. Ela não disse uma palavra. Ele voltou os olhos para o nobre, a resposta já decidida.
 
 — A capacidade da ponte é a mesma, senhor — respondeu o fiscal. — Nem a presença do soberano altera o peso que ela suporta.
 
@@ -72,13 +72,11 @@ Quando tudo terminou, ninguém tinha morrido. Houve feridos leves, carga perdida
 
 Selina observou os Cendar já em movimento antes de a poeira baixar. Ninguém lamentava a ponte perdida. Marcavam a área da falha, registravam quem construíra aquele trecho, anotavam o peso que causara o colapso, separavam as peças reutilizáveis, discutindo em voz alta a rota alternativa mais rápida. Um trabalhador passou tinta grossa sobre a madeira comprometida, marcando que ninguém deveria pisar ali. Outro já começava a medir o dano.
 
-Enquanto uns isolavam o trecho danificado, outros já desviavam o fluxo pela rota seguinte.
-
 Depois de deixarem a plataforma danificada para trás, chegaram à capital.
 
 Cendar-Vel era a cidade mais impressionante que Selina já vira, embora não a maior: Kaeliran continuava sendo maior em extensão. Mas Cendar-Vel impressionava de outro jeito: parecia impossível.
 
-Cendar-Vel se erguia entre pedra, altura e água. Dois pilares enormes dominavam a paisagem, rochas naturais que gerações de construtores ampliaram para sustentar a cidade. Casas e oficinas se agarravam às paredes rochosas em ângulos que desafiavam qualquer lógica de construção que Selina conhecesse. Plataformas apareciam em alturas diferentes, ligadas por pontes estreitas sobre vazios enormes, algumas recolhíveis, outras terminando em contrapesos que Selina não conseguia entender de imediato. Água descia por canais escavados na pedra, sumia dentro da montanha e voltava a surgir dezenas de metros abaixo, como se a cidade inteira respirasse através dela.
+Cendar-Vel se erguia entre pedra, altura e água. Dois pilares enormes dominavam a paisagem, rochas naturais que gerações de construtores ampliaram para sustentar a cidade. Casas e oficinas se agarravam às paredes rochosas em ângulos que desafiavam qualquer lógica de construção que Selina conhecesse. Plataformas apareciam em alturas diferentes, ligadas por pontes estreitas sobre vazios enormes, algumas recolhíveis, outras terminando em contrapesos que Selina não conseguia entender de imediato. Água descia por canais escavados na pedra, sumia dentro da montanha e voltava a surgir dezenas de metros abaixo, a respiração da cidade inteira.
 
 Enquanto Selina olhava, Cendar-Vel se movia.
 
@@ -88,7 +86,7 @@ Uma passarela que existia quando chegaram já não estava no mesmo lugar horas d
 
 Tudo dependia de peso, água, corda, madeira, metal e de quem operava cada peça.
 
-Uma criança atravessava correndo uma das pontes estreitas e parou de repente, no meio. Recuou dois passos, abaixou-se, encostou a mão na madeira como se escutasse alguma coisa através dela. Chamou um adulto. A passagem foi fechada na hora para que alguém verificasse o alerta. Selina imaginou a mesma criança interrompendo o trânsito de Kaeliran. Ali, ninguém questionou o aviso.
+Uma criança atravessava correndo uma das pontes estreitas e parou de repente, no meio. Recuou dois passos, abaixou-se, encostou a mão na madeira e ficou escutando. Chamou um adulto. A passagem foi fechada na hora para que alguém verificasse o alerta. Selina imaginou a mesma criança interrompendo o trânsito de Kaeliran. Ali, ninguém questionou o aviso.
 
 Perto dali, uma mulher de meia-idade guiava a mão de uma menina sobre uma alavanca de contrapeso, corrigindo a força do gesto sem soltar a supervisão nem por um instante, e um homem mais velho, provavelmente pai da menina, esperava alguns passos atrás, segurando as ferramentas de ambas até ser chamado.
 
@@ -114,7 +112,7 @@ Isso levou Selina a comentar, quase de passagem, que os Polar também mantinham 
 
 — A administração Polar pagou pela obra — corrigiu o guia. — Os construtores eram Cendar.
 
-A diferença pesou mais do que ela esperava. O homem explicou que muitas das antigas marcas de oficina, colocadas pelos próprios construtores Cendar, tinham sido removidas ao longo dos séculos, substituídas por outras inscrições ou raspadas das pedras em reformas posteriores. A equipe que trabalhara para Nerya usara vários sinais, entre eles o quadrado aberto sustentado por três traços, comum em peças de água e drenagem daquele período.
+A diferença pesou mais do que ela esperava. O homem explicou que muitas das antigas marcas de oficina, colocadas pelos próprios construtores Cendar, tinham sido removidas ao longo de centenas de ciclos, substituídas por outras inscrições ou raspadas das pedras em reformas posteriores. A equipe que trabalhara para Nerya usara vários sinais, entre eles o quadrado aberto sustentado por três traços, comum em peças de água e drenagem daquele período.
 
 Para muitos Cendar aquilo continuava sendo uma ofensa histórica, não por quererem uma placa bonita com o próprio nome, mas porque apagar a autoria rompia a cadeia de responsabilidade por manter aquilo funcionando.
 
@@ -127,8 +125,6 @@ Um homem de meia-idade a acompanhava a um passo de distância, carregando os reg
 Vetarius comentou, em algum momento da recepção formal, sobre como Cendar-Vel tinha crescido desde a última vez que ouvira falar dela.
 
 — Crescer, Vossa Soberania, é a parte fácil — respondeu Mavira. — O trabalho é manter de pé o que foi construído.
-
-Selina observou Mavira conduzir a recepção enquanto o homem conferia os registros ao fundo.
 
 Foi durante uma das conversas técnicas mais longas, ainda perto de Mavira, que Selina sentiu o corpo virar sozinho.
 
@@ -144,9 +140,9 @@ Continuou andando devagar, e ouviu algo mais específico: uma menção a uma com
 
 Seguiu em frente.
 
-Foi um pouco depois, ouvindo outro trabalhador comentar uma alteração específica, que ela parou de vez. Não era algo ancestral, era uma modificação que Selina sabia, com certeza absoluta, ter sido feita durante sua própria vida administrativa: uma trava adicionada depois de uma enchente recente, uma galeria fechada havia poucos anos.
+Foi um pouco depois, ouvindo outro trabalhador comentar uma alteração específica, que ela parou de vez. Não era algo ancestral, era uma modificação que Selina sabia, com certeza absoluta, ter sido feita durante sua própria vida administrativa: uma trava adicionada depois de uma enchente recente, uma galeria fechada havia poucos ciclos.
 
-— A sua equipa executou alguma obra em Kaeliran recentemente? — perguntou Selina, mantendo o tom casual.
+— A sua equipe executou alguma obra em Kaeliran recentemente? — perguntou Selina, mantendo o tom casual.
 
 — Não — o homem respondeu.
 
@@ -192,7 +188,7 @@ A discussão terminou sem acordo.
 
 Antes da partida, Serka procurou Dareth mais uma vez, sozinha.
 
-Serka o observou por um instante enquanto ele ajustava o equipamento sobre uma das plataformas.
+Ela o observou por um instante enquanto ele ajustava o equipamento sobre uma das plataformas.
 
 — Você transfere o peso pra perna direita antes de firmar a esquerda — observou Serka.
 

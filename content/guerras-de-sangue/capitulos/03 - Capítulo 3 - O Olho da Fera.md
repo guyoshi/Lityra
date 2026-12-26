@@ -16,7 +16,7 @@ Rendar passou pelo primeiro portão.
 
 O segundo apareceu alguns passos depois, escondido por fumaça e sombra. Entre os dois havia um corredor estreito, seco demais para um lugar tão úmido. Boca Seca, chamavam. Ali ninguém oferecia água, nem palavra que não fosse necessária. O Caldo da Boca Seca só aparecia depois de uma negociação, quando o estrangeiro já não era amigo, mas também deixara de ser tratado como presa.
 
-A sede também fazia parte da negociação: ali, o estrangeiro esperava pela água até que os Tondrar decidissem o que fazer com ele. Um guarda encostou dois dedos no embrulho às costas de Rendar.
+Um guarda encostou dois dedos no embrulho às costas de Rendar.
 
 — Carne.
 
@@ -46,7 +46,7 @@ Um dos olhos era quase negro. Uma mancha clara ocupava metade da íris do outro.
 
 A pintura negra no rosto era complexa, mas não era a Marca da Voz. Faixas de bordas duras desciam da testa raspada até o queixo, cruzadas por pequenos pontos negros nas maçãs do rosto. Uma faixa escura atravessava a boca. Do pescoço ao peito nu, cortes retos imitavam rachaduras.
 
-Ele mastigava alguma coisa dura. Não era carne, nem raiz de pedra. Rendar ouviu o estalo seco entre os dentes. O homem parou quando o viu.
+Ele mastigava alguma coisa dura. Rendar ouviu o estalo seco entre os dentes, duro demais para carne ou raiz de pedra. O homem parou quando o viu.
 
 — No chão.
 
@@ -114,9 +114,9 @@ Sua montaria o esperava presa a uma estaca de raiz seca, inquieta com o cheiro d
 
 O animal bufou, incomodado. Rendar montou, puxou a capa para proteger o rosto da umidade e seguiu para a floresta. A viagem durou quase um dia.
 
-O caminho de volta nunca parecia o mesmo que o de ida. Garraventos faziam isso com trilhas: um se mostrava adiante enquanto o outro aguardava atrás, e viajante distraído acabava perseguindo o perigo errado. Na ida, a carga pesava mais. Na volta, era o pensamento. Rendar atravessou ravinas com musgo escorregadio e árvores de tronco torcido, atento aos arranhões das grivarras nos troncos baixos, à lama revolvida pelos dorvek e aos keldravos imóveis que podiam ser confundidos com madeira caída. Parou apenas uma vez para deixar o tsavor beber água.
+O caminho de volta nunca parecia o mesmo que o de ida. Garraventos faziam isso com trilhas: um se mostrava adiante enquanto o outro aguardava atrás, e viajante distraído acabava perseguindo o perigo errado. Na ida, a carga pesava mais. Na volta, era o pensamento. Rendar atravessou ravinas com musgo escorregadio e árvores de tronco torcido, atento aos arranhões das grivarras nos troncos baixos e à lama revolvida pelos dorvek. Parou apenas uma vez para deixar o tsavor beber água.
 
-Comeu pouco. Não por falta de fome. Por raiva. Ao cair da tarde, a luz mal atravessava as copas. Rendar deixou o tsavor seguir mais devagar e procurou os sinais que ninguém de fora reconheceria.
+Comeu pouco. A fome ele tinha. A raiva era maior. Ao cair da tarde, a luz mal atravessava as copas. Rendar deixou o tsavor seguir mais devagar e procurou os sinais que ninguém de fora reconheceria.
 
 Um corte minúsculo numa raiz alta. Uma folha virada ao contrário. Três pedras pequenas dispostas junto a um tronco oco.
 
@@ -124,7 +124,7 @@ Uma vessara noturna passou entre as copas sem bater as asas. Depois ele ouviu o 
 
 A aldeia Fendelar não apareceu de uma vez. Primeiro, Rendar viu sombra onde sombra não deveria estar. Depois uma corda recolhida entre folhas e tufos de barba-de-tronco presos de propósito aos nós. Depois a ponta de uma plataforma escondida no alto, coberta por casca e musgo. Por fim, olhos. Sempre olhos.
 
-Um rapaz magro surgiu entre duas copas, arco na mão. Ao reconhecer Rendar, fez o gesto do Olho da Fera com dois dedos: uma curva diante do rosto, depois um corte vertical no ar. Rendar respondeu do mesmo modo. Só então a escada baixou.
+Um rapaz magro surgiu entre duas copas, arco na mão. Ao reconhecer Rendar, fez o gesto do Olho da Fera. Rendar respondeu do mesmo modo. Só então a escada baixou.
 
 Velarim ficava suspensa entre veyras antigas, alta o bastante para escapar das feras do chão e baixa o bastante para não se desenhar contra o céu. Casas pequenas, camufladas por folhas, fibra escura e ramos de sombra-de-Velarim, agarravam-se aos galhos. Passagens estreitas ligavam as plataformas, e algumas eram falsas e terminavam em queda.
 
@@ -240,7 +240,7 @@ Ela riu contra o pescoço dele. Esse som, depois de Khar-Tondr, pareceu água li
 
 Vita era alta para uma Fendelar, tinha braços de caçadora, cabelo preso numa trança curta e uma cicatriz fina atravessando a sobrancelha esquerda.
 
-— Está inteiro, As-sun — disse ela fazendo o sinal com a mão de agradecimento, fechando os olhos, com uma das palmas cobrindo um deles.
+— Está inteiro, As-sun — disse ela, fazendo o sinal com a mão de agradecimento, fechando os olhos, com uma das palmas cobrindo um deles.
 
 — Foi apenas comércio. Como sempre.
 
@@ -388,7 +388,7 @@ Rendar cobriu as mãos dela com as suas.
 
 — Então eu tapo a boca dele.
 
-Ele quase sorriu e Vita apertou-o mais. Foi quando o grito veio da mata. Não alto o bastante para alcançar as crianças adormecidas, nem próximo o bastante para pertencer a Velarim. Os dois ficaram imóveis. Outro veio, mais fraco, arranhado pela distância. Não era de bicho. Rendar se soltou devagar do abraço dela.
+Ele quase sorriu e Vita apertou-o mais. Foi quando o grito veio da mata. Não alto o bastante para alcançar as crianças adormecidas, nem próximo o bastante para pertencer a Velarim. Os dois ficaram imóveis. Outro veio, mais fraco, arranhado pela distância. Aquilo nenhum bicho fazia. Rendar se soltou devagar do abraço dela.
 
 — Fique com eles.
 
@@ -468,11 +468,11 @@ O som de folhas distantes pareceu alto demais. Avara afastou-se meio passo.
 
 Veyr assentiu uma vez, e então virou-se para partir.
 
-— Não tente seguir essa trilha reta — disse Avara.
+— Não siga a trilha baixa depois da árvore partida — disse Avara.
 
-Ele parou e virou-se pra ela.
+Ele parou e virou-se para ela.
 
-— Porque ela vai dar direto no ninho de um Sarus.
+— Tem um silêncio errado ali.
 
 Veyr olhou para a mata à frente, ignorou o aviso e seguiu. Nenhum Fendelar o seguiu à vista, mas mesmo quando o som das botas sumiu, ninguém guardou as armas. Avara permaneceu olhando para a escuridão por onde ele partira.
 

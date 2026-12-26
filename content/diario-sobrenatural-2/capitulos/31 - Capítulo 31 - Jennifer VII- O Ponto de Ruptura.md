@@ -1,4 +1,4 @@
-A primeira coisa que senti foi frio. Não o frio da madrugada na estrada. Era uma sensação diferente, que começava na ponta dos dedos e subia pelos braços, mesmo quando eu os esfregava. Desde criança, o inverno nunca me incomodara muito. Meu pai dizia que eu devia ter sangue de urso. Naquela madrugada de segunda-feira, diante da penitenciária D. Edileno, eu estava tremendo.
+Eu estava com frio. Esfreguei os braços, mas não adiantou. Desde criança, o inverno nunca me incomodara muito. Meu pai dizia que eu devia ter sangue de urso. Naquela madrugada de quarta-feira, diante da penitenciária D. Edileno, eu estava tremendo.
 
 — Você tá bem? — Priscila perguntou.
 
@@ -6,7 +6,7 @@ Ela segurava o celular de Jason, com a luz acesa, e a bolsa pendurada no ombro. 
 
 — Tô — menti. — Vamos.
 
-A porta menor estava aberta. A grande também. Nenhuma viatura, nenhum guarda na entrada, nenhuma voz chamando para verificar documentos. Aquilo me assustava mais do que se tivéssemos encontrado um portão trancado. Uma penitenciária cheia de gente não devia ficar vazia daquela maneira.
+A porta menor estava aberta. A grande também. Nenhuma viatura, nenhum guarda na entrada. Aquilo me assustava. Onde estavam todos?
 
 Olhei para trás uma última vez. Os faróis do carro já não iluminavam a estrada. Pedro e Filipo tinham partido.
 
@@ -28,11 +28,11 @@ Priscila alcançou uma lanterna presa num gancho. Apertou o botão. Não funcion
 
 — A menos que você tenha olhos de gato, é melhor eu continuar com a lanterna — respondeu Priscila, apontando para o corredor. — Vai na frente que eu cuido da luz.
 
-Ela tinha razão. Seguimos com a lanterna. A porta dos fundos da guarita dava para um corredor de piso verde e paredes descascadas. O ar cheirava a desinfetante, ferro e comida requentada. Havia lâmpadas acesas em intervalos tão grandes que os espaços entre elas pareciam cômodos sem parede. Uma coisa passou por mim quando demos os primeiros passos. Parei. Priscila quase bateu nas minhas costas.
+Ela tinha razão. Seguimos com a lanterna. A porta dos fundos da guarita dava para um corredor de piso verde e paredes descascadas. O ar cheirava a desinfetante, ferro e comida requentada. As lâmpadas acesas ficavam distantes umas das outras. Uma coisa passou por mim quando demos os primeiros passos. Parei. Priscila quase bateu nas minhas costas.
 
 — Que foi?
 
-Olhei para a esquerda. Uma mulher de uniforme azul estava junto à parede. Não tinha os pés no chão. O rosto parecia desbotado, e havia uma linha escura atravessando a testa. Ela abriu a boca, mas não ouvi nada. Só uma pressão na cabeça, o tipo de sensação que eu tinha quando um espírito queria chamar a minha atenção e não conseguia.
+Olhei para a esquerda. Uma mulher de uniforme azul estava junto à parede, com os pés acima do chão. O rosto estava desbotado, e havia uma linha escura atravessando a testa. Ela abriu a boca, mas não ouvi nada. Senti uma pressão na cabeça. Já tinha sentido aquilo quando algum espírito tentava falar comigo.
 
 — Nada — respondi.
 
@@ -70,7 +70,7 @@ Voltamos ao corredor. Mais adiante havia corpos no chão. Um deles estava de bru
 
 Pensei na visão que tivera. Vinícius ferido, a escuridão atrás dele, dezenas de pessoas espalhadas à volta. Estávamos perto.
 
-O ar começou a ficar ainda mais frio. Senti aquela presença outra vez, agora mais forte. Senti a presença de muitas pessoas ali, mas só conseguia captar fragmentos de vozes, nomes e pensamentos interrompidos pelo medo. Priscila me viu parar junto a uma janela de grades largas.
+O ar ficou mais frio. Senti aquela presença outra vez, mais forte. Havia muitas pessoas ali. Captei fragmentos de vozes, nomes e medo. Priscila me viu parar junto a uma janela de grades largas.
 
 — Você ouviu alguma coisa?
 
@@ -114,7 +114,7 @@ Seguimos por duas passagens e uma escada curta até uma cela no fim de um pavilh
 
 Vini passou a mão pelo rosto.
 
-— Começou faz uma semana, mais ou menos. Primeiro foi o Seu Joel. Parou de conversar, de comer com os outros. Dois dias depois, um guarda ficou parado na minha porta a ronda inteira, sem falar nada. No dia seguinte eram dois. No sábado, já tinha gente andando pelo corredor com os olhos abertos, mas não respondia nem quando a gente empurrava. Parecia que aquilo passava de um para outro. Ninguém aqui prestou atenção até ser tarde demais.
+— Começou faz uma semana, mais ou menos. Primeiro foi o Seu Joel. Parou de conversar, de comer com os outros. Dois dias depois, um guarda ficou parado na minha porta a ronda inteira, sem falar nada. No dia seguinte eram dois. Na segunda, já tinha gente andando pelo corredor com os olhos abertos, mas não respondia nem quando a gente empurrava. Parecia que aquilo passava de um para outro. Ninguém aqui prestou atenção até ser tarde demais.
 
 — E ontem?
 
@@ -140,7 +140,7 @@ Nati encostou o rosto no braço dele.
 
 — Meu pai mandou eu ficar com o Vini — disse, baixinho.
 
-Olhei para a menina e tive uma sensação de reconhecimento.
+Eu conhecia aquela menina de algum lugar.
 
 — Você veio visitar o seu pai na semana passada, não foi? Eu te vi na fila da revista.
 
@@ -232,7 +232,7 @@ Priscila puxou a menina para trás. Por um segundo ficou imóvel, encarando o ro
 
 — Já tentei umas três vezes hoje.
 
-Passamos por cima dele. Eu estava perto o bastante para ver que, por trás dos olhos vermelhos, alguma coisa se debatia. Um rosto que não correspondia ao rosto do corpo. Uma voz que não chegava a ser voz.
+Passamos por cima dele. Por trás dos olhos vermelhos, vi outro rosto se debatendo. Não era o daquele corpo. Ouvi um som abafado.
 
 Comecei a suspeitar que aquelas pessoas não estavam apenas sendo movidas por uma entidade. Havia gente presa ali.
 
@@ -300,17 +300,17 @@ Era um espaço enorme, com bancadas de madeira, uma serra coberta por lona e lat
 
 Priscila correu para ajudá-lo. Nati ficou agarrada ao vestido dela. Eu olhei para trás.
 
-Os mortos entraram pela porta, em fila, sem correr. Os pés arrastavam o cimento. Pareciam obedecer a uma ordem muito simples: chegar até nós. E então ouvi algo acima da minha cabeça. Distingui uma voz acima de mim.
+Os mortos entraram pela porta, em fila, arrastando os pés pelo cimento. Vinham na nossa direção. Ouvi uma voz acima da minha cabeça.
 
 Na primeira vez, não entendi. Parecia uma palavra dita por muitas pessoas ao mesmo tempo, cada uma num ritmo diferente. Na segunda, senti o significado antes de conseguir ouvir qualquer sílaba. Jennifer. Levantei os olhos.
 
 A escuridão entre as vigas estava se juntando. Primeiro pareceu fumaça. Depois tomou a forma de uma massa grossa e negra, da qual pendiam braços compridos, sem articulações, movendo-se devagar na nossa direção.
 
-Dois olhos vermelhos se acenderam no centro. Outros surgiram à volta. Um, dois, dez, mais do que eu conseguia contar. Conhecia aquela sensação. Conhecia a fome que vinha junto dela.
+Dois olhos vermelhos se acenderam no centro. Outros surgiram à volta. Perdi a conta. Senti a mesma fome que havia sentido na presença de Agouro.
 
 — Não — falei.
 
-A voz respondeu. Não como os mortos costumavam falar. Aquela coisa não precisava formar palavras. Encostava pensamentos na minha cabeça, e os pensamentos chegavam acompanhados de lembranças que não eram minhas. A escola. Uma porta fechada. Alguém chamando um nome que eu não reconheci. Então ouvi claramente: “Eu sabia que você enxergava os mortos. Não esperava que fosse uma Selifa.” Lembrei da coleira que Alex deixara entre as coisas da minha mãe. Agouro tinha mandado os Elos até nós para nos manter ao alcance de seus servos. E eu tinha aprendido a destruí-los.
+A voz respondeu. Os pensamentos chegavam à minha cabeça acompanhados de lembranças que não eram minhas. A escola. Uma porta fechada. Alguém chamando um nome que não reconheci. Então ouvi claramente: “Eu sabia que você enxergava os mortos. Não esperava que fosse uma Selifa.” Lembrei da coleira que Alex deixara entre as coisas da minha mãe. Agouro tinha mandado os Elos até nós para nos manter ao alcance de seus servos. E eu tinha aprendido a destruí-los.
 
 — Não vou — respondi.
 
@@ -346,11 +346,11 @@ Atravessamos a porta e entramos num corredor estreito, com uma lâmpada nua no t
 
 Eu também tentei. A porta não se moveu. Vini escorregou dos nossos braços e ficou encostado na parede, os olhos fechados. Do outro lado, os mortos avançavam.
 
-Senti a pressão da entidade aumentar. As vozes misturaram-se de novo e, desta vez, consegui distinguir palavras, nomes, pedidos. As pessoas estavam pedindo para sair, e não dando ordens. Alguém disparou uma arma.
+A pressão aumentou. Desta vez consegui distinguir palavras e nomes entre as vozes. As pessoas pediam para sair. Alguém disparou uma arma.
 
 O barulho fez os meus ouvidos zunirem. O primeiro morto caiu. Outro tiro, outra queda. Uma mulher surgiu do fundo do corredor, de mochila nas costas e revólver prateado nas mãos. Glenda.
 
-O cabelo estava preso de qualquer jeito. Tinha uma mancha escura junto à barra da blusa, e as mãos estavam avermelhadas, como se as tivesse esfregado demais. Fiquei olhando sem conseguir me mexer. Ela também parou quando me viu.
+O cabelo estava preso de qualquer jeito. Tinha uma mancha escura junto à barra da blusa, e as mãos estavam avermelhadas. Fiquei parada. Ela também parou quando me viu.
 
 — Jennifer?
 
@@ -416,7 +416,7 @@ Outros mortos começaram a hesitar. Alguns caíam de joelhos, outros ficavam par
 
 — Eu consigo ouvir vocês — falei, alto o suficiente para que os meus amigos me escutassem. — Não sei se todos me ouvem. Estou tentando.
 
-A entidade pareceu contrair-se acima do corredor. Era a mesma fome que eu sentira quando Agouro ainda caminhava entre nós. Dessa vez, porém, o medo não vinha só de mim. Os espíritos começavam a perceber uns aos outros.
+A entidade se contraiu acima do corredor. Senti a mesma fome de Agouro. Os espíritos começavam a perceber uns aos outros.
 
 Havia homens, mulheres, pessoas que viveram coisas horríveis e pessoas que só estavam ali para visitar alguém. Algumas tinham sido cruéis em vida. Outras haviam tentado salvar quem amavam. Mortas, todas queriam a mesma coisa. Sair. No meio delas reconheci Matias.
 
@@ -438,7 +438,7 @@ A menina levantou os olhos, chorando. Priscila a abraçou junto à parede.
 
 Eu tinha passado a vida inteira pedindo que os mortos me deixassem em paz. Agora era eu quem precisava que ficassem mais um pouco.
 
-Uma corrente fria atravessou o corredor. Os mortos que haviam conseguido sair dos corpos começaram a subir, não para fugir, mas para olhar a massa escura que cobria o teto. A entidade contraiu os braços. Um deles desceu na minha direção, rápido demais para que eu recuasse.
+Uma corrente fria atravessou o corredor. Os mortos que haviam conseguido sair dos corpos começaram a subir em direção à massa escura no teto. A entidade contraiu os braços. Um deles desceu na minha direção, rápido demais para que eu recuasse.
 
 A coisa me agarrou pelo pescoço e me arrancou do chão. Fui erguida até perder contato com os dedos de Priscila. O ar desapareceu. Tentei arrancar aquele braço com as mãos, mas meus dedos atravessavam parte dele e encontravam outra parte dura, que queimava de frio.
 
@@ -454,9 +454,9 @@ Meu pai chegava do trabalho, deixava cair uma das chaves antes de acertar a fech
 
 A força no meu pescoço diminuiu por uma fração de segundo. Os espíritos tinham começado a se aproximar. Seu Joel vinha na frente, com a expressão assustada de quem também não sabia como chegara ali. Atrás dele estavam Bahia, Dona Lourdes e outros rostos que eu vira nos corredores. Entre eles, um homem com uma ferida no pescoço e uma mulher com o rosto rasgado. Eu os conhecia. Tinham aparecido para mim muito antes daquela noite.
 
-A entidade abriu mais dois olhos vermelhos. Um dos braços disparou contra os espíritos. Eles recuaram. Eu senti o medo deles, tão nítido quanto o meu. A coisa pareceu satisfeita. Apertou meu pescoço outra vez.
+A entidade abriu mais dois olhos vermelhos. Um dos braços disparou contra os espíritos, que recuaram. Senti o medo deles. A coisa apertou meu pescoço outra vez.
 
-Consegui soltar uma das mãos. Estendi-a para os mortos. Não havia nada que eu soubesse fazer com aquela mão, nenhum gesto que Olívia tivesse ensinado. Só havia pessoas diante de mim, pessoas que ainda tinham medo de quem as matara.
+Consegui soltar uma das mãos. Estendi-a para os mortos. Olívia não tinha me ensinado o que fazer naquele momento. Eles ainda tinham medo da criatura.
 
 — Vocês estão me ouvindo? — Minha voz saiu rasgada. — Ele tirou tudo de vocês. Até a morte ele tirou!
 
@@ -466,15 +466,15 @@ A entidade me sacudiu, tentando calar a frase. Ouvi Priscila bater contra o bra�
 
 Seu Joel se moveu primeiro. Não avançou. Apenas virou a cabeça na direção do teto. O corpo que o mantivera preso continuava de frente para mim, caído sobre os joelhos, mas o rosto do espírito girou até encarar os olhos vermelhos.
 
-Depois Bahia fez o mesmo. Um homem próximo à parede virou o pescoço além do que um pescoço humano suportaria, enquanto os ombros permaneceram voltados para o corredor. Ouvi estalos secos, como madeira se partindo. Os outros mortos começaram a olhar para cima. Dezenas de rostos mudaram de direção, alguns depressa, outros resistindo ao último puxão invisível que os mantinha curvados.
+Depois Bahia fez o mesmo. Um homem próximo à parede virou o pescoço, mas os ombros permaneceram voltados para o corredor. Ouvi estalos secos. Os outros mortos começaram a olhar para cima. Dezenas de rostos mudaram de direção, alguns com dificuldade.
 
 Agouro pareceu perceber tarde demais.
 
-A primeira mão de um espírito agarrou um dos braços negros. Outra segurou um dos olhos que se abriam na massa de fumaça. Os mortos avançaram juntos. Não pareciam um exército; tropeçavam uns nos outros, arrastavam lembranças de corpos que já não tinham, mas continuavam indo. Onde suas mãos tocavam a escuridão, alguma coisa se rasgava. A entidade tentou recolhê-los e encontrou resistência.
+A primeira mão de um espírito agarrou um dos braços negros. Outra segurou um dos olhos que se abriam na fumaça. Os mortos avançaram juntos, tropeçando uns nos outros. Onde suas mãos tocavam a escuridão, ela se rasgava. A entidade tentou puxá-los de volta, mas não conseguiu.
 
 Um grito atravessou o galpão. Não soube se vinha dela ou de todas as pessoas presas dentro dela. Os olhos vermelhos começaram a se apagar, um após o outro. A massa escura encolheu, comprimida por braços que não conseguiam mais segurar. Os espíritos tinham recuperado alguma coisa que não lhe pertencia.
 
-O primeiro fogo azul apareceu onde as mãos de Dona Lourdes apertavam a sombra. Correu entre os outros espíritos, iluminando os rostos por dentro, e alcançou o braço que me prendia. Senti o aperto ceder. A entidade não morreu; vi dois olhos vermelhos permanecerem acesos, recuando para o fundo do galpão, enquanto o resto da forma se desfazia.
+O primeiro fogo azul apareceu onde as mãos de Dona Lourdes apertavam a sombra. Correu entre os outros espíritos, iluminando os rostos por dentro, e alcançou o braço que me prendia. Senti o aperto ceder. A entidade não morreu. Vi dois olhos vermelhos permanecerem acesos, recuando para o fundo do galpão, enquanto o resto da forma se desfazia.
 
 Caí de joelhos no cimento.
 
@@ -502,7 +502,7 @@ Olhei para trás. No galpão, dentro do fogo, a massa escura estava se formando 
 
 — Ele está voltando.
 
-Olhei para as paredes da penitenciária e tive a mesma sensação que me atingira quando entramos: havia alguma coisa que queria me manter ali, afastada do que acontecia na cidade. Eu não sabia o motivo. O único perigo que conseguia enfrentar era o que tinha diante de mim. Glenda olhou para o fogo.
+Desde que entramos, eu tinha a impressão de que alguma coisa queria me manter ali, longe da cidade. Não sabia por quê. Glenda olhou para o fogo.
 
 — Eu vi aquela coisa queimar!
 
@@ -520,9 +520,11 @@ Glenda pegou a lâmina que Vini tinha deixado cair e passou pela fita. Ela se ab
 
 — A gente te leva — Glenda disse. — Levanta. Eu te carrego se for preciso.
 
-Tentei ficar de pé. O fio se esticou, e a coisa no galpão avançou junto comigo. Quando dei outro passo, os espíritos que a seguravam se afastaram. Senti os seus gritos. Parei. A massa negra também parou. Foi assim que entendi.
+Tentei ficar de pé. O fio se esticou, e a coisa no galpão avançou junto comigo. Quando dei outro passo, os espíritos que a seguravam se afastaram. Senti os seus gritos. Parei. A massa negra também parou.
 
 Enquanto eu estivesse ali, os mortos conseguiam alcançar a criatura. Ao tentar me afastar, eu também a trazia comigo. Segurei a fita e tentei fazer o mesmo que tinha feito com Seu Joel. Por um segundo senti o frio diminuir. Puxei a mão, mas a ligação voltou a apertar. O demônio avançou, e um dos espíritos foi arrastado para dentro da sombra. Parei de puxar. O espírito se soltou de novo.
+
+Lembrei da xícara do sonho. Os pratos só tinham parado de deslizar quando eu a coloquei de volta na mesa. Olhei para a fita no meu pulso.
 
 — Droga! — gritei. — Eu não consigo!
 
@@ -562,7 +564,7 @@ Tirei a mochila e a empurrei para Priscila.
 
 Priscila apertou meu braço. Glenda pegou Vini pelos ombros e Priscila puxou Nati pela mão. A menina ainda chorava. Gritei para que corressem.
 
-Virei-me novamente para o galpão. A fita escura se esticou no meu pulso, e ouvi os outros começarem a correr pelo corredor. Um passo. Outro. O peso de Vini arrastando nos sapatos de Glenda, a voz de Priscila chamando Nati para não soltar sua mão. Quis olhar para trás. Não olhei.
+Virei-me para o galpão. A fita se esticou no meu pulso. Ouvi os passos dos meus amigos, os sapatos de Vini arrastando e Priscila pedindo a Nati que não soltasse sua mão. Não me virei.
 
 A massa escura estava menor, mas ainda tinha dois olhos vermelhos acesos entre as vigas. Tentou passar pela parede à minha direita. Os espíritos foram atrás dela e agarraram os braços que surgiam do outro lado. Um deles perdeu a forma por um instante e voltou a aparecer, insistindo. Eles continuavam lutando sem esperar que eu dissesse nada.
 

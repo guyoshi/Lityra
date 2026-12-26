@@ -1,6 +1,6 @@
-A neve cobriu as marcas até a pedra com a marca de fogo e foi além, de modo que na hora em que Kedran se levantou da entrada, com as juntas travadas de frio, o chão diante da ravina era uma superfície lisa e cinzenta que não guardava o contorno de uma bota. Ele ficou um tempo olhando aquilo. Não dormira, nem tentara. Sentara com as costas na pele de sarnak que fechava a passagem e o arco atravessado nos joelhos, e vira a noite sair pela boca da ravina em pedaços, primeiro escura, depois branca da neve nova, e por fim de um azul fraco que ainda não era dia e já não era mais noite.
+A neve cobriu as marcas até a pedra com a marca de fogo e foi além, de modo que na hora em que Kedran se levantou da entrada, com as juntas travadas de frio, o chão diante da ravina era uma superfície lisa e cinzenta que não guardava o contorno de uma bota. Ele ficou um tempo ali. Não dormira, nem tentara. Sentara com as costas na pele de sarnak que fechava a passagem e o arco atravessado nos joelhos, e vira a noite sair pela boca da ravina em pedaços, primeiro escura, depois branca da neve nova, e por fim de um azul fraco que ainda não era dia e já não era mais noite.
 
-Lá dentro, Mentesra tinha acendido um toco de vela de gordura e enrolava couro com a pressa seca de quem tem pouco tempo e nenhum direito de reclamar dele. Os colchões de ramos estavam virados contra a parede, as mantas dobradas em quadrados do tamanho de um fardo, o saco de raiz já atado, e no meio de tudo a tia de joelhos diante de uma pilha de panos, escolhendo o que ia e o que ficava. Separou dois panos finos usados por baixo da roupa de Litara e um saquinho de musgo-de-frio seco, que deixou ao alcance de Nefestra, longe dos fardos grandes. Não olhou para Kedran. Estendeu-lhe um fardo de peles de dormir sem dizer palavra, e ele o pôs ao ombro e o levou para fora, onde Bera esperava deitada na neve com o queixo sobre as patas, vigiando a encosta de cima com um olho só.
+Lá dentro, Mentesra tinha acendido um toco de vela de gordura e enrolava couro com a pressa seca de quem tem pouco tempo e nenhum direito de reclamar dele. Os colchões de ramos estavam virados contra a parede, as mantas dobradas em quadrados do tamanho de um fardo, o saco de raiz já atado, e no meio de tudo a tia de joelhos diante de uma pilha de panos, escolhendo o que ia e o que ficava. Separou dois panos finos usados por baixo da roupa de Litara e um saquinho de musgo-de-frio seco, que deixou ao alcance de Nefestra, longe dos fardos grandes. Sem se virar para Kedran, estendeu-lhe um fardo de peles de dormir sem dizer palavra, e ele o pôs ao ombro e o levou para fora, onde Bera esperava deitada na neve com o queixo sobre as patas, vigiando a encosta de cima com um olho só.
 
 Nefestra estava sentada junto do fogo apagado, com a única mão pousada sobre a fileira de fardos, e contava baixo, sem ninguém ter pedido.
 
@@ -40,7 +40,7 @@ Maltaren tinha subido ao amanhecer. Kedran o viu quando saiu para respirar: lá 
 
 — Sem ninguém é o que serve. — Maltaren olhou para dentro do abrigo. — O cordão.
 
-Sefter tinha ouvido. Veio até a entrada devagar, com o saco de peixe no ombro, e parou no meio da fala sem ser chamado.
+Sefter tinha ouvido. Veio até a entrada, com o saco de peixe no ombro, e parou no meio da fala sem ser chamado.
 
 — Eu disse que ia decidir. — Maltaren passou a mão pela cicatriz. — Fica com isso escondido até atravessarmos. No primeiro fogo do outro lado, a gente queima a corda inteira. Não quero deixar rastro dela aqui, nem um pedaço.
 
@@ -48,9 +48,9 @@ Sefter tinha ouvido. Veio até a entrada devagar, com o saco de peixe no ombro, 
 
 — E até lá você não abre a boca com ninguém de fora. Nem se parecer gente boa. Nem se chamar por você.
 
-Sefter confirmou com a cabeça. Quando Maltaren virou as costas, Kedran viu que o irmão apertava o pulso por cima da manga com a outra mão, como quem confere se uma coisa continua onde a deixou.
+Sefter confirmou com a cabeça. Quando Maltaren virou as costas, Kedran viu que o irmão apertava o pulso por cima da manga com a outra mão.
 
-Foi Bera quem avisou. Rosnou baixo, sem sair do lugar, o nariz virado para a encosta de cima, o pelo do pescoço arrepiado numa faixa estreita, e não parou quando Kedran se ajoelhou ao lado dela. Ele olhou para onde ela olhava. Havia neve. A crista tinha o mesmo cinza do céu e o pinhal ralo da encosta carregava as almofadas de sempre, e nada se mexia em lugar nenhum, nem fumaça, nem linha de neve subindo contra o vento.
+Foi Bera quem avisou. Rosnou baixo, sem sair do lugar, o nariz virado para a encosta de cima, o pelo do pescoço arrepiado numa faixa estreita, e não parou quando Kedran se ajoelhou ao lado dela. Seguiu o focinho dela. Havia neve. A crista tinha o mesmo cinza do céu e o pinhal ralo da encosta carregava as almofadas de sempre, e nada se mexia em lugar nenhum, nem fumaça, nem linha de neve subindo contra o vento.
 
 — O que ela viu? — perguntou Maltaren, que viera ver.
 
@@ -88,9 +88,9 @@ Kedran sentiu o olhar do pai sobre ele. Foi um olhar de um instante, de quem per
 
 — Aquece o bastante — disse a mulher, e entrou no círculo.
 
-Ela fez um sinal curto com a mão, e os doze se levantaram da neve e vieram, mas não todos ao fogo. Sentaram-se cinco, no lado de baixo, de pernas cruzadas e mãos nos joelhos, com a boa educação de quem está de visita. Os outros ficaram de pé, mais afastados, cada um num ponto, apoiados em lanças curtas ou em arcos pendurados ao ombro, com a atitude folgada de quem descansa depois de uma caminhada. Kedran os olhou um por um sem virar a cabeça, como olhava um terreno. Estavam bem distribuídos. Havia um espaço quase igual entre cada um, como entre as estacas que se cravam na margem para armar um covo. Dois dos doze nem tinham chegado ao círculo. Tinham subido a encosta, devagar, com um ar de quem procura lenha, e nenhum deles voltara com lenha.
+Ela fez um sinal curto com a mão, e os doze se levantaram da neve e vieram, mas não todos ao fogo. Sentaram-se cinco, no lado de baixo, de pernas cruzadas e mãos nos joelhos, com a boa educação de quem está de visita. Os outros ficaram de pé, mais afastados, cada um num ponto, apoiados em lanças curtas ou em arcos pendurados ao ombro, com a atitude folgada de quem descansa depois de uma caminhada. Kedran os contou um por um sem virar a cabeça, do jeito que estudava um terreno. Estavam bem distribuídos. Havia um espaço quase igual entre cada um, como entre as estacas que se cravam na margem para armar um covo. Dois dos doze nem tinham chegado ao círculo. Tinham subido a encosta, sem pressa, com um ar de quem procura lenha, e nenhum deles voltara com lenha.
 
-Maltaren também os olhava. Kedran percebeu pela mão do pai, que continuava no antebraço, passando sobre a cicatriz, e que de repente parou e desceu pela cintura, até o cabo da faca, e ali ficou.
+Maltaren também os vigiava. Kedran viu pela mão do pai, que continuava no antebraço, passando sobre a cicatriz, e que de repente parou e desceu pela cintura, até o cabo da faca, e ali ficou.
 
 — O senhor está com a mão na faca — disse a Mais Velha, sem olhar para ela, enquanto aceitava de Klafres uma caneca de água morna que ele tirara da panela. — Faz bem, em casa de gente que já viu muita coisa. Mas é uma faca de caça. Sei reconhecer.
 
@@ -112,6 +112,10 @@ Litara chegou pouco depois. Kedran nem soubera que tinha acordado. Veio no colo 
 
 — A gente tem que ir antes que o tempo feche — disse Mentesra.
 
+— A gente quase passou pela ravina sem ver — continuou ela, soprando o vapor, no tom de quem comenta o tempo. — Aí demos com o caminho. Do remanso até aqui a neve tá lisa feito couro esticado, pai de casa, e neve não se alisa sozinha. Vocês varrem com muito capricho.
+
+Kedran olhou para a encosta por onde tinham vindo. Desde a noite do cordão, quem saía voltava arrastando um galho atrás de si, e ele mais do que todos.
+
 — Estou vendo. — A Mais Velha bebeu um gole, e o pomo de Adão do rapaz atrás dela subiu e desceu, num gesto de quem espera. — Antes de beber, a gente diz umas palavras. É costume nosso. Espero que não se importem.
 
 Ela ergueu a caneca à altura do rosto. Os cinco sentados ergueram as suas, e os que estavam de pé baixaram as lanças, uma a uma, até a ponta tocar a neve.
@@ -120,7 +124,7 @@ Ela ergueu a caneca à altura do rosto. Os cinco sentados ergueram as suas, e os
 
 — Quem recolhe responde pelo rio — disseram os outros, juntos, num murmúrio baixo e uniforme que tirou o vento da boca da ravina.
 
-Kedran não conhecia a reza. Conhecia o que ela fazia à pessoa ao lado dele, porque Sefter deu meio passo para trás com a cabeça baixa, e a luz do fogo mostrou o rosto dele tão branco que a pele pareceu feita de outra coisa. A boca do irmão formou uma palavra que Kedran não leu, e a mão que apertava o pulso por cima da manga apertou mais. A Mais Velha, bebendo, olhou para ele por cima da caneca. Não demorou. Foi o olhar de quem encontra um objeto que procurava num lugar onde não pensava achar, e desviou para Klafres antes que ele pudesse fingir que não o recebera.
+Kedran não conhecia a reza. Conhecia o que ela fazia à pessoa ao lado dele, porque Sefter deu meio passo para trás com a cabeça baixa, e a luz do fogo mostrou o rosto dele tão branco que a pele pareceu feita de outra coisa. A boca do irmão formou uma palavra que Kedran não leu, e a mão que apertava o pulso por cima da manga apertou mais. A Mais Velha, bebendo, achou-o por cima da caneca. Não demorou. Foi o olhar de quem encontra um objeto que procurava num lugar onde não pensava achar, e desviou para Klafres antes que ele pudesse fingir que não o recebera.
 
 — O rapaz do peixe deixou cair o saco — disse ela, numa voz amável. — É moço novo. Os moços novos soltam o que carregam.
 
@@ -132,13 +136,13 @@ Kedran pôs a mão no ombro de Sefter. Foi um gesto feito para parecer ocioso, d
 
 Cansada de ficar quieta no colo, Litara esticou a mão para o pescoço da prima. Nefestra tentou afastar o rosto da menina, mas precisava da única mão para sustentá-la. Litara puxou o cordão que aparecera junto à gola. A pequena lamparina saiu do casaco, bateu no botão de osso e ficou balançando à luz do fogo: o anel, a barriga achatada, o bico curto, o vidro fosco, o fio de esmalte azul. Nefestra se abaixou sobre a menina e empurrou a lamparina de volta com o pulso. Quando Kedran levantou os olhos, a Mais Velha tinha deixado de olhar para a panela.
 
-Ela olhava a gola de Nefestra. Olhou por um tempo, sem esconder, com a expressão de quem confere a conta de uma dívida e encontra o número que esperava. Depois baixou a caneca ao chão, devagar, virou-a de boca para baixo na neve, e a água que restava foi se perder entre as marcas.
+Ela olhava a gola de Nefestra, sem esconder, com a expressão de quem confere a conta de uma dívida e encontra o número que esperava. Depois baixou a caneca ao chão, virou-a de boca para baixo na neve, e a água que restava foi se perder entre as marcas.
 
 — Aí está — disse.
 
 — O que a senhora tá olhando? — perguntou Maltaren.
 
-— Que a gente sabia, pai de casa. Sabíamos o nome de vocês antes de pedir o fogo. Quis ver o resto com meus olhos, e agora vi. — Ela se levantou. Era mais alta do que Kedran tinha calculado, e a voz, quando falou outra vez, tinha a mesma cadência calma de antes e nada de novo dentro. — Antes de lançar, dizemos.
+— Uma coisa que a gente veio conferir, pai de casa. Quis ver com meus olhos, e agora vi. — Ela se levantou. Era mais alta do que Kedran tinha calculado, e a voz, quando falou outra vez, tinha a mesma cadência calma de antes e nada de novo dentro. — Antes de lançar, dizemos.
 
 — Dizemos — responderam os doze.
 

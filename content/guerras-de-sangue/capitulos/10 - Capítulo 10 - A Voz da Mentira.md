@@ -322,7 +322,7 @@ Kaelina deu mais um passo.
 
 — Ele serviu nosso pai.
 
-— Nosso pai que está morto há mais de dois ciclos.
+— Nosso pai que está morto há três ciclos.
 
 A frase caiu com peso bruto entre elas. Cal Kadrir permaneceu de joelhos. Kaelina apertou as mãos.
 
@@ -436,7 +436,7 @@ A mão de Alyra fechou-se.
 
 — Cuidado.
 
-— Cuidado, você, irmã. Porque se continuar tentando calar as pessoas com humilhação, um dia vai descobrir que a cidade inteira sabe ajoelhar… mas que ninguém se levantará por você.
+— Cuidado você, irmã. Porque se continuar tentando calar as pessoas com humilhação, um dia vai descobrir que a cidade inteira sabe ajoelhar… mas que ninguém se levantará por você.
 
 O rosto de Alyra mudou. Por um instante, algo verdadeiro passou por ele. Dor, ódio, talvez as duas coisas.
 
@@ -674,7 +674,7 @@ Marken sorriu sem alegria.
 
 Marken riu baixo. Não havia alegria no som.
 
-— Então por que segue tão fielmente às leis dos seus antepassados?
+— Então por que segue tão fielmente as leis dos seus antepassados?
 
 — Eu sou soberana de Kaendar. Devo cuidar do que me foi herdado.
 
@@ -701,8 +701,6 @@ Marken baixou os olhos.
 Ele não acrescentou nada. Kaelina esperou. Marken mudou de assunto.
 
 — Nem toda certeza vem de uma confissão. Veja os Tondrar. Vocês acreditam que envenenaram Yvenn porque foi o que pareceu acontecer. Mas há partes dessa história que não viram.
-
-Kaelina percebeu que Marken sabia do envenenamento de Yvenn e questionava a versão aceita em Kaendar.
 
 — Está dizendo que Yvenn foi envenenado por um dos nossos? — Kaelina baixou a voz.
 

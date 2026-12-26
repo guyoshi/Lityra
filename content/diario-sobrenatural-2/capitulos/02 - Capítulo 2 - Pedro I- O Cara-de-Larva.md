@@ -4,113 +4,75 @@ Ano passado, eu e o meu melhor amigo, Skyboy, descobrimos que o sobrenatural exi
 
 Tinha uma casa velha, tinha uma família morta que não conseguia ir embora, tinha barulho onde não tinha ninguém, e tinha uma coisa… uma criatura… com um nome demoníaco que começava com A. Não vou escrever esse nome, porque eu aprendi do pior jeito que palavras são perigosas.
 
-A gente também conheceu duas meninas novas que chegaram juntas: uma parecia a lua, linda e fria (Lunaris), a outra era sol e lâmina ao mesmo tempo (Solaris). E tinha também a Nebula, a garota que vê espíritos o tempo todo, como se o mundo tivesse duas camadas e ela enxergasse as duas sem piscar. Ela via eles de dia, de noite, em casa, na rua. Como se fosse normal.
+A gente também conheceu duas meninas novas que chegaram juntas: Lunaris, que me lembrava a lua, e Solaris, que tinha um temperamento dos infernos. E tinha a Nebula, a garota que vê espíritos o tempo todo. De dia, de noite, em casa, na rua. Pra ela era normal.
 
 Coisas ruins começaram a acontecer. Todos nós perdemos algo. Lunaris… teve de voltar ao céu… tudo por culpa do Skyboy.”
 
 Reli o post e fiz uma careta. “Starman”. Pelo amor de Deus. Imagina a professora fazendo a chamada: “Starman Souza, presente?” Eu ia virar piada até me formar. Já tiravam sarro de mim sem saber do blog.
 
-Nos textos do blog eu não precisava ser o Pedro, o gordinho que chegava por último na corrida da Educação Física. Podia ser um herói espacial. Sem uniforme, porque lycra em mim devia ser proibida pelo governo.
+No blog, eu era um herói espacial, não o gordinho que chegava por último na corrida da Educação Física. Sem uniforme, porque lycra em mim devia ser proibida pelo governo.
 
 O meu último texto tinha recebido um monte de comentários. Tinha gente perguntando se a história era verdadeira, uns mandando eu procurar um padre e um sujeito chamado AnjoSombrio_666 que escreveu “isso é coisa do capeta”. Obrigado, Anjo Sombrio. Sem você eu jamais teria pensado nessa possibilidade.
 
-Escolhi os codinomes porque pareciam nomes de super-heróis e porque não conseguia escrever “Kelly” sem ficar olhando para a palavra durante um tempão. Nem “Junior”. Eu ainda estava bravo com ele. Muito. Às vezes começava a digitar um insulto, apagava e voltava à história. Transformar tudo numa aventura era bem mais fácil do que contar a verdade.
+Escolhi os codinomes porque pareciam nomes de super-heróis. E não tinha a menor vontade de escrever o nome do Junior. Da Kelly eu sentia falta.
 
 Jaguariúna era uma cidade nova, com uma escola nova e um monte de gente que não sabia nada de Vila Velha. Só os caras do fórum de videogame sabiam que eu tinha me mudado. Eu usava o mesmo apelido lá e tinha até colocado o endereço do blog na assinatura. Isso tinha suas vantagens. Ninguém me olhava com pena. Em compensação, demorei dois dias pra achar a cantina. Dois dias!
 
-E os comentários faziam bem. Um completo desconhecido escrevia “continua, cara!”, e por alguns minutos eu tinha vontade de continuar mesmo. Não só a história. O resto também.
+Eu fechei o blog e fui ao banheiro escovar os dentes. Minha mãe gritou da cozinha que eu ia perder a hora.
 
-Eu fechei o blog, peguei a mochila e fui ao banheiro escovar os dentes. Ao lado da lata de lixo, no chão, avistei uma dúzia de larvas, se mexendo, brilhando na luz fraca do corredor como se alguém tivesse derramado nojo vivo.
-
-— Mãe! — eu gritei, com a escova na boca. — Tem larva no lixo!
-
-Minha mãe apareceu com aquela cara de “Pedro, pelo amor de Deus, é cedo”, abriu a tampa do lixo e fez uma careta.
-
-— Deve ter ficado resto de comida aí. Depois eu limpo, filho. Vai se arrumar que você vai perder a hora.
-
-— Não vou perder a hora…
+— Não vou perder a hora!
 
 — Igual a semana passada, ou a anterior, ou aquela vez que a diretora me ligou dizendo que você estava tentando entrar pelos fundos porque já tinham fechado o portão.
 
-— Você tem que agradecer que eu queria entrar. A maioria quer fugir — falei, a boca cheia de pasta.
+— Você tem que agradecer que eu queria entrar. A maioria quer fugir — falei, com a boca cheia de pasta.
 
 Quando terminei, fui pro quarto, vesti o uniforme do colégio Joana Andrade, enfiei o caderno na mochila e desci.
 
 Passei pelo orelhão da esquina e conferi se o cartão telefônico estava no bolso. Fazia isso quase todo dia desde Vila Velha. Se acontecesse alguma coisa, pelo menos eu podia ligar pra casa.
 
-Na escola, tudo parecia normal: o pessoal reclamando das aulas, discutindo Dragon Ball e quase saindo no soco para decidir se GTA Vice City era melhor que o III. Entrei na discussão, claro. Não existe tristeza no mundo que me faça aceitar uma opinião absurda sobre videogame.
+Na escola, o pessoal reclamava das aulas, discutia Dragon Ball e quase saía no soco pra decidir se GTA Vice City era melhor que o III. Entrei na discussão, claro. Tinha um idiota defendendo o III.
 
-Consegui até rir. Só que, quando o sinal tocou e todo mundo correu para a sala, me lembrei de como eu e o Junior disputávamos para ver quem chegava primeiro. A vontade de rir passou.
+O sinal tocou. Na minha antiga escola, eu e o Junior apostávamos corrida até a sala. Perdi a conta das vezes que cheguei depois dele.
 
-Na aula de História, o professor Rui estava no modo palestra. Ele era um cara até ok, mas tinha aquela mania de falar de religião como se estivesse dando opinião no bar.
+Na aula de História, o professor Rui distribuiu umas folhas com textos sobre o que diferentes povos acreditavam que acontecia depois da morte. Tínhamos de ler e responder às perguntas em grupos de quatro.
 
-Eu estava meio disperso, fingindo que anotava, até ele entrar no tema que me puxou pelo colarinho.
+— Podem juntar as carteiras. E nada de copiar as respostas do outro grupo — avisou.
 
-— …e é curioso como várias culturas antigas construíram uma ideia de continuidade depois da morte — ele dizia, andando de um lado para o outro, o giz como se fosse microfone. — Os egípcios mumificavam porque acreditavam num tipo de retorno, numa preservação. A morte não era um fim, era uma fase.
+O meu grupo tinha dois caras que não paravam de conversar sobre futebol e o garoto novo, que tinha chegado na semana anterior. A primeira coisa que fiz foi conferir se o texto tinha mais de uma página. Tinha duas. Que beleza.
 
-Ele fez uma pausa curta, medindo se a turma acompanhava.
+Cada um ficou com uma pergunta. A minha era sobre o que acontecia com as almas que não conseguiam chegar ao lugar dos mortos.
 
-— Em outras tradições, você encontra variações da mesma ansiedade humana. Mas o que nos interessa aqui é quando o cristianismo europeu, especialmente em certos períodos, organiza isso num sistema que serve também para controlar comportamento.
+Li o trecho duas vezes. Lembrei da Kelly.
 
-A turma prestava atenção. Ou pelo menos fingia prestar.
+— Ô, cara — falei pro garoto novo. — Tu acha que essas coisas acontecem mesmo?
 
-— A noção de “alma inquieta”, “alma perdida”, “assombração”… tudo isso vai sendo moldado com o tempo. E, na Idade Média, muitas aparições eram interpretadas como demônios. Porque é uma explicação conveniente: qualquer coisa que te tire do caminho “certo” vira inimigo espiritual.
+— Que coisas?
 
-Quando ele disse “alma perdida”, alguma coisa em mim gelou. Medo de filme é outra coisa: aquilo foi uma sensação física, humilhante, de garganta fechando e o corpo decidindo antes da cabeça.
+— Tipo... uma pessoa morre. Tem como saber se ela tá bem? Se conseguiu ir embora, sei lá.
 
-Eu quase nunca levantava a mão. Nas minhas aulas, o truque era não chamar a atenção do professor, especialmente quando ele parecia disposto a falar até o próximo século. Só que aquela palavra me incomodou de verdade. Levantei a mão. No mesmo segundo, arrependi. A sala tem um radar para detectar quando alguém vai falar sério, e adolescente adora esmagar seriedade como se fosse formiga.
+Ele largou a caneta.
 
-— Professor… — eu comecei, tentando dar um tom despreocupado, como se eu estivesse perguntando por curiosidade qualquer. — Tipo… existe como saber se um espírito… foi embora? Seguiu adiante. Hipoteticamente.
+— Meu avô dizia que algumas almas ficam aqui porque não conseguiram se despedir. Às vezes demoram a encontrar o caminho pela Colina.
 
-Acrescentei “hipoteticamente” para parecer uma pergunta inteligente. Foi a primeira vez na vida que usei essa palavra sem precisar de um dicionário. Eu só não queria que ninguém percebesse em quem estava pensando.
+— Pela onde?
 
-Prof. Rui sorriu daquele jeito de quem adora quando um aluno dá a deixa certa.
+— Colina.
 
-— De acordo com a Igreja Católica, Pedro, todas as almas devem seguir adiante. A morte leva ao juízo particular e depois ao destino: céu, inferno ou purgatório. Repare no detalhe: purgatório não é “ficar por aí aparecendo em casa”, é um estado de purificação.
+O moleque da carteira ao lado ouviu a conversa e soltou uma risada.
 
-— O que acontece é que, historicamente, a mentalidade religiosa misturava muito as coisas. Aparições? Podiam ser “almas”, podiam ser “demônios”, podiam ser aviso divino… mas, na prática, a interpretação mais útil era: se você está vendo algo, cuidado, sua fé está fraca, sua mente está vulnerável.
+— Ih, o cara vê fantasma.
 
-Alguns alunos riram baixinho, não porque era engraçado, mas porque o Prof. Rui tinha esse prazer de humilhar a ideia antes de humilhar a pessoa. E ele ainda nem tinha chegado em mim de verdade.
+— E tu vê o jogo do teu time e ainda torce pra ele — respondi.
 
-— Então não tem como saber? — eu insisti, e a minha voz saiu mais tensa do que eu queria. — Tipo… se alguém… se um ente querido ainda está por aqui.
+O professor passou entre as carteiras.
 
-Eu não olhei para ninguém. Eu não dei o gosto de alguém ver no meu rosto o motivo.
+— Já terminaram?
 
-O professor fez um barulhinho com a língua, como quem decide ser paciente com uma criança.
+— Quase — disse o garoto novo.
 
-— Não há um “padrão”, Pedro. Existe narrativa, existe tradição oral, existe gente atribuindo significado ao acaso. E, do ponto de vista da própria Igreja, se algo fica “aqui” sem ser humano, geralmente aparece associado ao demônio. Porque, na lógica deles, Deus tem um plano: as almas seguem. Se algo quebra o plano, a culpa é do desvio. Entende?
+Olhei pra folha dele. No alto estava escrito Filipo Brandolini. Ele já tinha respondido duas perguntas, e eu não tinha escrito nem o meu nome.
 
-Ele desenhou no ar uma linha imaginária, explicando um gráfico invisível.
-
-— Além disso, em outras crenças fala-se em espíritos apegados por culpa ou amor. Mas tudo isso são interpretações culturais do mesmo fenômeno: medo do desconhecido e luto. E eu sei que vocês adoram o desconhecido.
-
-A palavra “luto” passou rápido demais para ser só coincidência, e rápido demais para eu ter certeza se ele percebeu que estava acertando onde doía.
-
-Eu engoli seco.
-
-— Tá. Hipoteticamente, então… não tem como saber — eu disse, tentando recuar com dignidade.
-
-— Bom… Na verdade, se quiser tentar falar com espírito, começa com um copo virado numa mesa — ele soltou, como quem entrega um truque de mágica. — Ou um tabuleiro com letras.
-
-A turma caiu na gargalhada. Normalmente eu faria uma piada pra rirem comigo, não de mim. Dessa vez não consegui pensar em nenhuma. Fiquei quieto, com o rosto quente.
-
-— Eu acho que o Pedro nem tá tão errado, professor.
-
-A sala deu aquela pequena virada de cabeça em conjunto.
-
-O garoto novo, que tinha chegado na semana anterior, duas fileiras atrás, falou sem medo de virar o centro. Ele continuou sem pressa, como quem já falou disso antes e não está tentando provar nada para ninguém:
-
-— Às vezes tem alma que não segue porque… não teve tempo de se despedir. Fica presa. Até encontrar o caminho pela Colina.
-
-O Prof. Rui cortou na hora, rápido demais para alguém que não liga.
-
-— Filipo Brandolini. Aqui é História — ele disse, seco, sem o sorriso. — Nós não estamos discutindo crenças pessoais, nem folclore, nem “caminho”. Estamos discutindo como a Igreja, em certos períodos, moldava narrativas para manipular a sociedade. Voltemos ao conteúdo.
-
-“Voltemos” saiu como ordem. Como uma porta fechando.
-
-Então o nome dele era Filipo. A aula continuou como se nada tivesse acontecido: datas, termos, o Prof. Rui falando da Idade Média com aquela raiva fria de quem acha que está libertando o mundo. Os alunos voltaram a rabiscar e a bocejar. Eu voltei a fingir normalidade.
-
-Quando o sinal tocou, todo mundo levantou numa pressa automática. Eu vi o Filipo sair com a mochila nas costas, sem olhar para trás. Pensei em ir atrás. Perguntar. Fazer piada para disfarçar e, no meio da piada, arrancar a resposta que eu queria.
+Copiei o trecho que precisava pra responder à minha. O professor recolheu as folhas quando o sinal tocou. Eu queria perguntar mais sobre aquela história da Colina, mas o Filipo já estava saindo da sala. Peguei a mochila pra ir atrás dele.
 
 Mas eu dei dois passos no corredor e ouvi:
 
@@ -118,37 +80,37 @@ Mas eu dei dois passos no corredor e ouvi:
 
 Eu parei.
 
-Juro que tentei ignorar. Continuei andando.
+Continuei andando.
 
 — Balofo! — o moleque repetiu, rindo com dois amigos.
 
 Eu virei devagar.
 
-— Fala de novo — eu disse, tentando soar “frio”. Soei foi irritado.
+— Fala de novo — resmunguei.
 
-— Balofo — ele falou, e deu um passo, achando que estava arrasando.
+— Balofo — ele repetiu.
 
-Em situações normais, eu ironizaria e iria embora. Mas eu já estava exausto. Era sempre a mesma coisa. Trocava de escola, mas pareciam ser sempre os mesmos idiotas.
+Putz, até naquela escola?
 
 — Anda vendo muitos fantasmas, bolinha?
 
 — Talvez, mas nenhum deles é tão assustador quanto sua mãe — eu cuspi, e antes dele responder, eu dei um empurrão.
 
-Ele veio pra cima. Eu aguentei o primeiro soco meio de lado. O segundo pegou no nariz e ardeu tanto que eu senti o olho lacrimejar. E o que fez eu explodir foi isso: eu não queria chorar. Eu não queria dar esse gosto.
+Ele veio pra cima. Eu aguentei o primeiro soco meio de lado. O segundo pegou no nariz e meus olhos lacrimejaram. Merda! Logo na frente daqueles idiotas!
 
-Eu acertei um murro. Depois outro. Eu ouvi a galera gritar “porrada!” como se fosse entretenimento de intervalo. Eu derrubei ele, ele me puxou pela camisa, eu chutei o estômago dele e ele ficou enrolado, tentando respirar.
+Acertei um murro. Depois outro. A galera começou a gritar “porrada!”. Derrubei o cara, ele me puxou pela camisa, eu chutei o estômago dele e ele ficou enrolado, tentando respirar.
 
 Só então apareceu o inspetor. Bela hora pra chegar.
 
-A multidão abriu, e eu saí no meio do povo, com o nariz ardendo e uma vontade absurda de desaparecer.
+Meu nariz ardia pra caramba. Saí dali.
 
-Na aula de Química eu sentei de cabeça baixa, limpando o nariz com a toalhinha de pano que eu carregava na mochila. A toalhinha tremia na minha mão. Torci para que ninguém reparasse.
+Na aula de Química eu sentei de cabeça baixa, limpando o nariz com a toalhinha de pano que eu carregava na mochila. Minha mão ainda tremia.
 
-O professor Roberto começou a falar de tabela e período e coluna, e eu só queria que alguém desligasse a minha cabeça por cinco minutos.
+O professor Roberto começou a falar de tabela, período e coluna. Não prestei atenção em nada.
 
 No fim, ele passou atividade em dupla. E o garoto com quem eu geralmente fazia faltou. Eu já estava aceitando meu destino de fazer sozinho quando uma carteira raspou do meu lado.
 
-Filipo sentou como se fosse a coisa mais normal do mundo.
+Filipo sentou ao meu lado.
 
 — E aí — ele disse, sorrindo de leve. — Pedro, né?
 
@@ -160,15 +122,15 @@ Olhei para a folha de exercícios. Se ele soubesse a diferença entre uma coluna
 
 — Pode ser.
 
-— Valeu — ele disse, como se eu tivesse feito um favor pessoal.
+— Valeu — ele disse.
 
 Ele escreveu o nome no topo da folha, letra inclinada, sem pressa: Filipo Brandolini. Eu escrevi o meu embaixo.
 
-A questão era uma daquelas que parecem escrita por alguém que odeia adolescentes:
+A questão era uma daquelas que parecem escritas por alguém que odeia adolescentes:
 
 “Supondo que um elemento esteja localizado na coluna 15 e no 3º período…”
 
-Eu nem tive tempo de reclamar. Filipo já estava escrevendo a resposta com uma facilidade irritante, como se tivesse um mapa dentro da cabeça. Ele não hesitou, não apagou, não pediu. Quando terminou, ele me passou a folha.
+Eu nem tive tempo de reclamar. Filipo respondeu sem precisar consultar a tabela nem uma vez. Depois me passou a folha.
 
 — Você tem certeza? — eu perguntei, conferindo a tabela.
 
@@ -180,17 +142,17 @@ Ele riu.
 
 — Eu sou curioso, só isso.
 
-Aquilo me bateu num lugar meio ruim, porque me lembrou alguém. E eu tratei de empurrar a memória pra baixo de novo.
+O Junior também adorava descobrir essas coisas. Droga, por que eu tinha de lembrar dele justo agora?
 
-A gente ficou conversando enquanto a sala fazia barulho. Filipo falava de videogame como se tivesse passado a infância inteira em locadora. Falou de Star Wars com um entusiasmo que automaticamente colocava ele no meu grupo mental de “pessoa decente”.
+A gente ficou conversando sobre videogame. O cara também gostava de Star Wars. Isso já valia uns pontos comigo.
 
-— E você… arrebentou a cara daquele cara no corredor — ele comentou, como se estivesse falando do tempo.
+— E você… arrebentou a cara daquele cara no corredor — ele comentou.
 
-Eu dei de ombros, fingindo que era normal.
+Eu dei de ombros.
 
 — Foi nada. Eu sou pacífico. Só tenho mão pesada às vezes.
 
-— Aham — ele disse, divertido. — Pacífico.
+— Aham. Pacífico.
 
 — Mas não espalha. Minha mãe ainda acha que eu sou um anjinho.
 
@@ -198,15 +160,13 @@ Filipo abriu um sorriso.
 
 — Pedro — ele falou, baixo. — Eu li seu blog.
 
-Eu travei. Não por medo de “ser descoberto”. Por vergonha. Porque uma coisa é escrever na internet e fingir que ninguém que te vê na vida real vai ler. Outra coisa é alguém olhar na sua cara e dizer “eu li”.
+Putz. Logo um cara da minha sala.
 
-— Leu? — eu disfarcei. — Você frequenta o fórum?
+— Leu? Você frequenta o fórum?
 
 — Já passei por lá.
 
-— Li. E eu sei que você colocou codinome pra tudo. Eu também faria isso.
-
-Eu forcei uma risada.
+— Li. Você colocou codinome pra todo mundo. Eu também faria isso.
 
 — É bobagem, cara. É só história.
 
@@ -220,25 +180,17 @@ Filipo apoiou os braços na carteira.
 
 — Pedro… eu não tô aqui pra te julgar. Nem pra rir de você.
 
-Eu tentei manter a pose.
-
 — Tá. E você tá aqui pra quê?
 
 Ele deu de ombros.
 
-— Eu já vi coisa que não devia existir — ele disse. — Coisa que não dá pra explicar. E quando eu li o seu blog… eu pensei: esse cara tá carregando o mesmo tipo de coisa.
+— Eu já vi coisa que não sei explicar, cara. Foi por isso que gostei do seu blog.
 
-Eu fiquei quieto. Porque senti uma vontade absurda de contar tudo. De tirar do peito. De dizer “você não faz ideia”.
-
-Só que eu não podia. E nem queria.
-
-— Você tá exagerando — eu falei, com ironia. — Cê me conhece faz duas horas.
+— Cê mal me conhece, cara.
 
 — Mas já li um monte de coisa que você escreveu — ele respondeu. — Gostei da história. Principalmente daquela casa.
 
 — Eu vou te contar uma história… — Filipo disse. — A história do Cara-de-Larva.
-
-Eu soltei uma risadinha nervosa.
 
 — Ah não. Agora vai vir lenda urbana.
 
@@ -246,23 +198,17 @@ Eu soltei uma risadinha nervosa.
 
 Pronto, encontrei outro maluco que gostava de história de terror. Pelo menos eu não ia passar o resto da aula discutindo tabela periódica.
 
-— Existe uma história — ele começou, olhando pro chão como se estivesse vendo imagens — sobre um homem que era ruim, por prazer, sabe. Diziam que ele era seguidor… dos demônios mais perigosos que existem. Certo dia, pegaram ele. E não mataram rápido.
+— Conhece aquela história de um homem que era muito ruim? Diziam que ele era seguidor dos demônios mais perigosos que existem. Certo dia, pegaram ele. E não mataram rápido.
 
 Ele levantou o olhar pra mim.
 
 — Encheram o corpo dele de larvas vivas.
 
-Eu senti o estômago subir.
-
 — Cara…
 
 — Costuraram. Jogaram num caixão. E deixaram ele lá… vivo. Agonizando. Com as larvas comendo por dentro e saindo por todos os orifícios. Quando acharam, ninguém sabia mais onde era olho, onde era boca. Só… havia larva.
 
-Eu engoli seco.
-
 — Dizem… que o Cara-de-Larva não morreu. Que seu espírito amaldiçoado continua por aí… e que antes de aparecer… ele deixa um rastro… de larvas.
-
-Lembrei das larvas que tinha visto no banheiro de manhã. Respirei devagar, com a mão em cima do bolso da mochila onde a bombinha ficava. Não precisei dela.
 
 — Valeu, cara. Agora vou olhar duas vezes pro arroz do almoço.
 
@@ -278,8 +224,6 @@ Ele riu.
 
 — Pois é. Mas, falando sério, tem muita gente que acredita nessas coisas. Se a sua história for real, imagino que não tenha sido fácil passar por tudo aquilo.
 
-Respirei fundo.
-
 — Tá. Digamos que… uma parte seja real. E daí?
 
 — E a Nebula? Achei muito legal aquela ideia de ver os mortos. Ela é baseada em alguém?
@@ -289,8 +233,6 @@ Respirei fundo.
 Ele arregalou os olhos.
 
 — Ela mora aqui?
-
-Fazia tempo que eu não falava dela com ninguém.
 
 — Não. Em Vila Velha.
 
@@ -302,23 +244,23 @@ Fazia tempo que eu não falava dela com ninguém.
 
 — Se ele pagar a pipoca, pode sentar no meu colo.
 
-O sinal tocou e cortou a conversa no meio. A sala levantou, barulho, cadeira, caderno.
+O sinal tocou e todo mundo começou a guardar as coisas.
 
 Filipo pegou a mochila.
 
 — Depois me diz se você quer conversar sobre o que aconteceu de verdade, sem codinome. Como te disse, também passei por algumas coisas no passado.
 
-Eu assenti. Fazia tempo que eu não tinha uma conversa tão boa na escola.
+— Beleza, cara.
 
-Eu fui pra casa a pé com a cabeça cheia. Passei pelo orelhão de novo e vi que tinham pichado um nome esquisito nele.
+Fui pra casa a pé. Passei pelo orelhão de novo e vi que tinham pichado um nome esquisito nele.
 
-Em casa, eu cheguei e fui direto pra cozinha, porque em casa pelo menos o mundo tinha cheiro de comida e som de gente.
+Cheguei em casa e fui direto pra cozinha. Tava com fome.
 
-Meu pai estava na mesa com um copo de café, lendo jornal como se ainda existisse tempo pra isso. Minha mãe estava no fogão, mexendo panela e reclamando sozinha.
+Meu pai estava tomando café e lendo o jornal. Minha mãe estava no fogão, mexendo uma panela.
 
 — E aí, filho — meu pai disse. — Como foi?
 
-Eu larguei a mochila com um suspiro dramático.
+Larguei a mochila.
 
 — Eu quase matei um idiota hoje.
 
@@ -328,7 +270,7 @@ Minha mãe virou com a colher na mão.
 
 — Calma, mãe. Ele tá vivo. Infelizmente.
 
-Meu pai levantou a sobrancelha, tentando não rir.
+Meu pai levantou a sobrancelha.
 
 — Escola não é lugar de brigar, filho. É lugar de aprendizagem.
 
@@ -341,8 +283,6 @@ Minha mãe apontou a colher pra mim.
 — Eu também não era de ver uma amiga morrer, mãe. Olha como a vida surpreende.
 
 Ela parou. Meu pai também.
-
-Eu preferia que minha mãe tivesse continuado brigando comigo.
 
 — Eu sei que isso mexeu com você, filho… — meu pai começou.
 
@@ -366,39 +306,57 @@ Minha mãe soltou uma risada.
 
 — Comi. Tava com fome, ué.
 
-Meu pai apoiou o jornal na mesa e me olhou com aquela cara de “eu te conheço desde que você era um pacote de fraldas, não adianta”.
+Meu pai apoiou o jornal na mesa e ficou me olhando.
 
 — Você sente falta do Junior?
 
-Eu ri na hora.
-
 — Sinto. Nossa. Todo dia eu choro no banho — eu disse.
 
-Minha mãe apontou a colher de novo, mas dessa vez como quem avisa “não exagera”.
+Minha mãe apontou a colher pra mim de novo.
 
 — Pedro… para com isso. Sei que não tá fácil pra você. Mas tivemos de deixar a doceria pra trás… e arrumar trabalhos novos pra pagar o aluguel. Se tem algo que não está bem, nos fale. Somos uns pelos outros.
 
 — Mas não tem nada que não está bem. Eu gosto da vida que tenho — menti na cara de pau.
 
-Meu pai cruzou os braços, fingindo paciência. Ele era bom nisso.
+Meu pai cruzou os braços.
 
 — Tá, então você não sente falta. Você só mudou de escola, perdeu uma amiga, perdeu seu melhor amigo, parou de falar de tudo e agora tá distribuindo “cultura física” por aí. Super normal.
 
-— Já disse que tô ótimo — eu respondi, rápido demais. — Eu só… não quero falar disso, tá? Já foi. Acabou.
+— Já disse que tô ótimo. Não quero falar disso, tá? Já foi.
 
-Eu puxei um sorriso torto, porque era o máximo que eu conseguia oferecer sem desmontar.
+— Eu vou pro quarto. Vou… estudar.
 
-— Eu vou pro quarto — eu cortei, antes que a minha voz denunciasse mais do que eu queria. — Vou… estudar.
+— Vai estudar, sim — minha mãe respondeu. — Até altas horas da madrugada.
 
-— Vai estudar, sim — minha mãe respondeu, automática. — Até altas horas da madrugada.
+Subi com um copo de água na mão e fechei a porta do quarto.
 
-Eu subi com um copo de água na mão, fechei a porta do quarto e encostei a testa nela um segundo.
+Abri a mochila pra tirar o caderno. Quando o abri, caiu uma folha dobrada. Não era folha de caderno, não. Era amarelada, com uma das bordas arrancada e a outra manchada de marrom. Tinha um monte de palavras numa língua que eu não entendia. Na margem, alguém tinha escrito umas frases em português, com uma letra bem pequena.
 
-O meu quarto tinha cheiro de poeira e cabo novo. A TV velha ligada sem som, só pra fazer companhia, a imagem tremelicando com aqueles riscos fantasmagóricos como se até o canal aberto estivesse assombrado.
+“Nem toda alma condenada pertence aos mortos.”
 
-O computador novo era um portal. E, naquela época, MSN era portal mesmo: um bip e pronto, você estava falando com alguém do outro lado do mundo sem pagar interurbano.
+“Há os que permanecem presos à carne mesmo depois de ela apodrecer.”
 
-Eu liguei. O barulho do Windows subindo foi quase reconfortante. Cliquei no ícone do MSN e ele abriu com aquela lista de contatos vazia e triste.
+“Somente aquela que ouve os mortos poderá ordenar que o condenado atravesse. Que sua voz não vacile.”
+
+Mais abaixo havia um desenho de uma porta e várias mãos estendidas por baixo dela.
+
+Que porcaria era aquela? Virei a folha. Nada que dissesse de onde tinha vindo. Algum idiota da escola devia ter colocado aquilo ali de brincadeira. Ou era de algum livro de terror. De qualquer jeito, guardei a folha no caderno. Dava pra aproveitar alguma coisa no blog.
+
+Fui ao banheiro lavar o rosto. Ao lado da lata de lixo, no chão, havia umas doze larvas se mexendo.
+
+— Mãe! Tem larva no banheiro!
+
+Minha mãe veio, abriu a tampa do lixo e fez uma careta.
+
+— Deve ter ficado alguma coisa aqui dentro. Vou limpar.
+
+— Credo, mãe.
+
+Pensei em falar da história do Filipo, mas ela ia acabar me mandando lavar a lixeira. Voltei pro quarto.
+
+A TV velha do quarto tava ligada sem som, com a imagem cheia de riscos.
+
+Liguei o computador, esperei o Windows carregar e abri o MSN.
 
 Eu estava lendo qualquer coisa inútil, uma matéria sobre Luigi’s Mansion que eu tinha guardado, quando a janela piscou.
 
@@ -406,7 +364,7 @@ Mensagem de desconhecido.
 
 “oi”
 
-Eu congelei um segundo. Porque meu coração é ridículo.
+Fiquei olhando. Quem era?
 
 Eu respondi.
 
@@ -414,7 +372,7 @@ Eu respondi.
 
 “me chamo Mel Jones. vi seu blog. achei mto foda”
 
-Sorri para o monitor. Fazia tempo que ninguém elogiava alguma coisa que eu tinha feito.
+Sorri para o monitor.
 
 “serio? kkk valeu… sou o pedro”
 
@@ -432,11 +390,11 @@ Sorri para o monitor. Fazia tempo que ninguém elogiava alguma coisa que eu tinh
 
 “quase. qnd da.”
 
-A conversa foi ficando leve do jeito que conversa de MSN ficava. Um monte de “kkk”, umas perguntas idiotas, umas piadas que você faz só pra manter a outra pessoa ali.
+A gente ficou conversando, trocando piadas e um monte de “kkk”.
 
 Ela disse que escrevia poemas. Eu pedi um, brincando.
 
-Ela demorou. Aquele “Mel Jones está digitando…” aparecia e sumia, aparecia e sumia, como se ela estivesse escolhendo cada palavra com uma seriedade que não combinava com a internet.
+Ela demorou. Aparecia “Mel Jones está digitando…” e sumia. Pensei que ela tivesse desistido de mandar.
 
 Aí veio:
 
@@ -456,23 +414,19 @@ Eu mandei o clássico:
 
 “caraca…”
 
-E um “kkkk” pra disfarçar que eu tinha ficado arrepiado.
+Mandei um “kkkk” também.
 
 “vc escreve bem demais”
 
 “obg :)”
 
-Eu senti a coragem subir e perguntei:
+Perguntei:
 
 “posso perguntar uma coisa? tipo… pq vc gostou do meu blog?”
 
 Ela respondeu rápido:
 
 “pq vc escreve como quem viveu.”
-
-Meu estômago apertou.
-
-Eu tentei brincar.
 
 “sou mt dramático”
 
@@ -482,16 +436,12 @@ Aí ela mandou:
 
 “posso te contar um segredo?”
 
-Eu sorri sozinho, porque em 2003 segredo no MSN era quase romance.
+Uma menina querendo me contar um segredo no MSN? Claro que eu queria saber.
 
 “claro”
 
-Ela demorou de novo. O “digitando…” apareceu, sumiu. Apareceu, sumiu.
+Ela demorou de novo.
 
-E então veio a frase.
-
-Não grande. Não poética.
-
-Só uma pancada.
+Então apareceu:
 
 “na vdd… eu já estou morta.”

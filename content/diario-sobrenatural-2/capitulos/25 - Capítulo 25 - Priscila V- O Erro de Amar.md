@@ -1,16 +1,36 @@
 Acordei cedo e, pela primeira vez em muito tempo, não quis voltar a dormir.
 
-Tinha uma rosa num copo em cima da mesa e um anel que eu já havia experimentado umas cinco vezes, só para ver se combinava com as outras joias. Combinava. Obviamente. Eu sabia escolher coisas bonitas, mesmo quando não podia pagar por elas.
+Tinha uma rosa já meio murcha num copo em cima da mesa e um anel que eu já havia experimentado umas cinco vezes, só para ver se combinava com as outras joias. Combinava. Obviamente. Eu sabia escolher coisas bonitas, mesmo quando não podia pagar por elas.
 
 Arrumei a cama, lavei a louça e abri a janela. O sofá continuava torto, o fogão continuava velho e a minha vizinha continuava a ouvir televisão alto demais. Nada naquela casa tinha mudado. Só que, naquela manhã, eu queria deixá-la apresentável.
 
 Eu estava feliz. Pronto, falei. Não porque Jason tinha dinheiro ou me levara para jantar num lugar chique. Bem, o helicóptero ajudava, não sou santa. Mas havia quanto tempo alguém perguntava o que eu queria e depois realmente me escutava?
 
-Fiquei olhando para a pia limpa, lembrando de quando tinha empregada para fazer aquilo tudo. Uma parte de mim ainda achava humilhante passar o domingo esfregando gordura de um fogão usado. A outra sabia que aquela casa era minha, por pior que fosse.
+Fiquei olhando para a pia limpa, lembrando de quando tinha empregada para fazer aquilo tudo. Uma parte de mim ainda achava humilhante esfregar gordura de um fogão usado. A outra sabia que aquela casa era minha, por pior que fosse.
 
 Voltei a ajeitar a rosa, embora já estivesse direita.
 
-Na sexta à noite eu tinha recolocado o fio do telefone na tomada. Jason prometera ligar, e acabamos passando quase meia hora fazendo perguntas das nossas apostilas e rindo dos erros um do outro. Eu tinha me surpreendido com o quanto estava gostando de ouvir aquele idiota.
+Na sexta à noite eu tinha recolocado o fio do telefone na tomada. Jason ligou e combinamos de estudar juntos no sábado.
+
+Quando apareceu no meu apartamento, trouxe as próprias apostilas e uma sacola de pão. Fiquei esperando algum comentário sobre o tamanho da casa ou o sofá, que parecia prestes a desabar. Ele só perguntou onde podia sentar.
+
+Passei uma boa parte da tarde fazendo perguntas de Biologia enquanto ele comia. Depois ele pegou minha apostila de Hotelaria.
+
+— De que lado se serve a comida?
+
+Respondi sem olhar.
+
+— Acertei? — perguntei.
+
+— Peraí, tô procurando a resposta.
+
+— Você tá fazendo as perguntas sem saber as respostas, Jason?
+
+— Ué. Você que tem que saber, não eu.
+
+Joguei uma almofada nele. Ele riu e voltou a procurar. Quando fizemos uma pausa, passei café e dividi o pão com ele. Acabou ficando até o começo da noite. Nem vi a hora passar.
+
+No domingo, me perguntou por telefone se eu tinha conseguido entregar algum currículo. Contei que tinha ido a duas lanchonetes e nenhuma estava contratando. Ele quis saber se eu precisava de dinheiro; mandei que parasse de me oferecer dinheiro. Pelo menos não insistiu.
 
 Eu estava limpando a pia quando o telefone tocou, e atendi antes do segundo toque. Só depois percebi que estava ansiosa.
 
@@ -18,13 +38,13 @@ Eu estava limpando a pia quando o telefone tocou, e atendi antes do segundo toqu
 
 — Bom dia, princesa. Quero que jante lá em casa hoje. Você vai conhecer melhor o meu pai. Passo aí às seis.
 
-Sorri sem querer, e isso me irritou, porque eu não gosto de sorrir por causa de gente. Mas o sorriso veio do mesmo jeito.
+Sorri. Que idiota.
 
 — Às seis, então.
 
 — Espero que te ajude a pensar na proposta que lhe fiz. 
 
-Eu encostei o ombro na geladeira, olhando para o chão, escondendo a vergonha de estar gostando daquilo.
+Encostei o ombro na geladeira.
 
 — Você tá fazendo tanta coisa por mim, Jason… — Não sabia nem como agradecer. — Sério, ninguém faz isso.
 
@@ -38,100 +58,129 @@ Eu encostei o ombro na geladeira, olhando para o chão, escondendo a vergonha de
 
 — Não posso prometer. — ele disse, com sarcasmo. — De qualquer forma, eu passo aí às seis da tarde. Esteja pronta.
 
-Fiz uma pausa. Podia ter brincado, feito sarcasmo, solto uma frase ácida para manter a imagem. Não quis. Só quis aceitar.
-
 — Tá. — eu disse. — Eu vou.
 
-Fiquei com o telefone na mão, sem saber se devia continuar. Queria contar sobre a garota do mercado, sobre a televisão quebrada, sobre aquele rosto que eu continuava vendo toda vez que fechava os olhos. Jason tinha escutado coisas muito menos agradáveis sem ir embora. Talvez escutasse isso também. Mas eu podia imaginar a conversa inteira: ele perguntando se eu tinha dormido bem, sugerindo um médico, oferecendo-se para me acompanhar. Eu gostava dele demais para suportar que começasse a me olhar daquele jeito. Decidi ficar calada. À noite seria um jantar normal. Eu precisava que pelo menos uma coisa fosse normal.
+Jason não sabia de nada do que tinha acontecido no mercado ou com a televisão. E nem ia saber.
 
 — Ótimo. — Ele pareceu satisfeito de verdade. — Eu te ligo mais tarde.
 
-Quando desliguei, fiquei alguns segundos olhando a parede, sem entender por que aquilo parecia tão bom e tão perigoso ao mesmo tempo. Voltei a limpar a pia. Pelo menos ali eu sabia o que estava fazendo. E foi aí que eu errei. Porque voltei a olhar para o telefone.
+Desliguei e abri a carteira. Desde quinta vinha separando o dinheiro que recebera do Seu Estevan. Tirei o suficiente pras passagens de ida e volta e guardei o resto pro aluguel. Táxi, nem pensar.
 
-Era velho, amarelando nas bordas, daqueles que ficam em casa por “precaução” e nunca servem para nada. Fiquei olhando para o telefone. Se ligasse, minha avó ia perguntar por que eu tinha demorado tanto. E antes de me convencer a não fazer, disquei o número da minha avó.
+Peguei dois ônibus. O segundo me deixou na estrada, bem antes da entrada da propriedade. Tive de subir a pé o resto do caminho, tomando cuidado com o dedão. Pelo menos não estava chovendo.
 
-O toque chamou duas vezes, e cada chamada parecia uma pergunta.
+No portão, alguns dos vidrinhos azuis estavam no chão. Havia um barbante novo preso a um dos galhos. Passei por ali e gritei pela minha avó. A Princesa começou a latir antes mesmo de eu chegar na porta.
 
-— Alô?
-A voz dela estava mais cansada do que eu lembrava.
+— Vó!
 
-— Vó… sou eu.
+A porta abriu.
 
-— Priscila. — Ela disse meu nome sem surpresa, apesar de tanto tempo. — Tá tudo bem?
+— Priscila? Sua sem vergonha, onde você esteve esse tempo todo?
 
-Eu podia ter soltado um “tá” rápido, daqueles que encerram assunto. Mas eu já tinha discado. Já tinha quebrado a minha própria regra.
+Ela me abraçou antes que eu respondesse. Estava mais magra. Tive vontade de perguntar se estava comendo direito, mas ela foi mais rápida.
 
-— Tá… quer dizer, eu tô. E a senhora? Como é que tá?
+— Menina, cadê o resto de você? Não tem comida naquela sua casa?
 
-— Tô vivendo, filha. Um dia de cada vez.
+— Claro que tem. A senhora que tá magrinha.
 
-Olhei para a janela, o vidro me impedindo de imaginar o que ninguém gosta de dizer em voz alta.
+— Sempre fui bonita. Entra.
 
-— Minha mãe comentou… — eu comecei, e a frase veio mais baixa do que eu queria. — Eu sinto muito.
+A Princesa veio me cheirar as pernas. Fiz um carinho nela e fui atrás da minha avó. A casa continuava cheirando a incenso. E continuava com aqueles panos pretos horríveis nos espelhos.
 
-— Não sente muito, não. — A bronca veio automática, mas não era dureza, era cuidado disfarçado. — Eu não tô indo embora hoje. E, mesmo se fosse… eu já vivi mais do que muita gente vive de verdade.
+— Meu Deus, vó. A senhora ainda não se livrou dessas coisas?
 
-Eu engoli qualquer resposta. A minha garganta não estava a fim de conversa bonita. Então mudei de assunto.
+— E você ainda se preocupa mais com enfeite do que com o que tem dentro de casa.
 
-— Por acaso a senhora recebeu visita? Uns amigos meus…
+— Tá bom, tá bom. Quer que eu faça alguma coisa?
 
-Houve uma pausa do outro lado. Curta, mas pesada o suficiente para eu endireitar o corpo no meio da sala.
+Ela me deu umas batatas pra descascar enquanto preparava o almoço. Quando terminei a primeira, perguntei:
 
-— Recebi.
+— Minha mãe me contou da doença na quarta. Por que a senhora não me falou nada?
 
-— Quem? — perguntei, deixando escapar a preocupação.
+— Porque você já tinha passado por coisa demais, minha menina. Sua mãe me contava das brigas, e eu não queria que você voltasse só porque achava que devia cuidar de mim.
 
-— O Pedro e a menina… a Jennifer.
+— Eu não vim aqui por pena, vó.
 
-Eles acharam ela. 
+— Eu sei. Só senti sua falta.
 
-— E o que eles queriam?
+Ela tossiu duas vezes e voltou a mexer a panela. Tirei a colher da mão dela.
 
-A minha avó hesitou, escolhendo cada palavra para não chamar desgraça pelo nome.
+— Senta um pouco. Eu termino isso.
 
-— Eles tão sendo seguidos, Priscila.
+— Cuidado com o sal, você sempre põe demais.
 
-— Seguidos por quem?
+— Eu trabalho numa cozinha, vó. Sei fazer um almoço.
 
-— Por uma força diferente — respondeu minha avó, baixando a voz. — Não é só maldade. É… dor junto. Como se a coisa viesse de um lugar muito antigo e muito errado.
+Ou trabalhava. Não contei da demissão.
 
-Eu senti um arrepio no braço e fiz de conta que era frio.
+— Sua mãe ficou bem preocupada com você — disse ela, se sentando. — Por que está fazendo isso com ela?
 
-— A menina Jennifer tem uma sensibilidade forte. Dá pra sentir. — A minha avó soltou o ar devagar — Eu tentei orientar o que dava, mostrar umas coisas… mas não teve tempo. Eles ficaram pouco. Tiveram que sair. 
+— É complicado, vó. Eu preciso viver minha vida e ela a dela.
 
-— Eles disseram pra onde iam?
+— Quando sua mãe tinha a sua idade, me deu bastante trabalho. Namorava um rapaz que já tinha sido preso duas vezes antes dos dezoito. Eu ficava maluca tentando fazer ela enxergar o tipo de sujeito que ele era.
 
-— Não disseram.
+— Mamãe? Não acredito.
 
-Eu apertei o telefone na mão, irritada com a sensação de estar de fora, e mais irritada ainda por me importar.
+— Pois é. Seu pai fez muito bem pra ela quando se conheceram. Mas eu não queria saber de mais ninguém machucando minha pequena Karen. Estipulei até os dias e horários pra se verem. Sua mãe obedecia, ao contrário da sua tia. Aí se casaram, alguns anos depois. Tudo na vida tem seu tempo, Priscila.
 
-— E a senhora deixou eles irem assim?
+— Eu sei, vó. Mas depois de tudo o que aconteceu, a minha vida inteira...
 
-— Eles não tiveram escolhas. Avisei para andarem em lugar com gente. Coisa ruim gosta de canto vazio.
+— Não estou dizendo que sua mãe não errou com você. Errou, sim. Mas queria ver vocês duas bem de novo. Isso me faria feliz.
 
-Eu fiquei em silêncio por um momento, e foi aí que a pergunta que eu estava segurando escapou, torta e amarga.
+Continuei mexendo a panela. Não prometi nada.
 
-— Minha mãe me ligou várias vezes… por que a senhora nunca me ligou? Por que nunca me contou que tem…
+Almoçamos juntas. Quando fui buscar mais água, parei diante de uma fotografia minha com a Kelly no salão. Eu devia ter uns dez anos. Ela estava agarrada ao meu braço e sorria com os dentes da frente faltando.
 
-A minha avó demorou a responder. Não porque não tinha resposta, mas porque sabia que eu não ia gostar.
+— Nesse dia ela insistiu em dormir na sua cama — lembrou minha avó. — Você passou meia hora reclamando.
 
-— Porque você se afastou, menina. Sua mãe me contou das brigas, e eu achei que, se ficasse te procurando, ia acabar ouvindo a mesma coisa que ela.
+— Ela chutava a noite inteira! — respondi. — E ainda roubava o cobertor.
 
-— Quer dizer que eu sou a culpada de tudo, agora?
+Minha avó riu. Sentei ao lado dela de novo.
 
-— Eu não disse isso. Disse que senti sua falta.
+— Sinto falta daquela idiota, vó. Mas às vezes ainda fico com tanta raiva dela...
 
-Olhei para a rosa em cima da mesa. Era mais fácil brigar com a minha mãe do que discutir com aquela voz cansada.
+— Não deixou de ser sua irmã só porque morreu.
 
-— Eu tô me virando, vó.
+— Pois é. Uma desgraçada.
 
-— Estou vendo. Até descobriu o telefone outra vez.
+Minha avó apertou minha mão. Fiquei ali com ela até conseguir perguntar outra coisa.
 
-— Engraçadinha.
+— Por acaso apareceram uns amigos meus aqui?
 
-Ela riu, tossiu duas vezes e voltou a falar como se não tivesse acontecido nada. Aquela tosse me deu uma vontade idiota de pegar um ônibus e aparecer na porta dela.
+— O Pedro, a Jennifer e um rapaz chamado Filipo?
 
-— Os seus amigos vieram aqui molhados até os ossos — contou. — O Pedro quase acabou com o meu bolo. Você sabia que eles estavam vindo?
+— Isso. Eles tão aqui?
+
+— Já foram. Ficaram comigo uns dias.
+
+— Foram pra onde?
+
+— Não sei. Mandei que procurassem um lugar com bastante gente. Estão sendo seguidos, Priscila.
+
+— Por quem?
+
+— Por uma força diferente das coisas que costumo encontrar. Tentei orientar a Jennifer. A menina tem uma sensibilidade forte, mas ainda precisa aprender a lidar com isso. Ontem o Pedro quebrou o amuleto que mantinha a casa protegida.
+
+— Quebrou o quê? Que amuleto?
+
+Ela assentiu.
+
+— Mandei que saíssem antes que aquela coisa chegasse à casa. Não tinha mais como protegê-los.
+
+— E a senhora ficou aqui sozinha?!
+
+— A criatura que os seguia não voltou até agora. Já refiz parte das proteções das portas e janelas, mas não sei quanto tempo vou levar pra recuperar a proteção que tinha.
+
+— Vó, pega umas roupas. A senhora vem comigo.
+
+— Nem pensar. Eu fiz essa casa do meu jeito e é nela que eu quero ficar. Sua mãe vem me trazer os remédios mais tarde. Não se preocupe.
+
+— E se alguma coisa voltar?
+
+— Sei me cuidar, minha menina. Se achar que não posso ficar aqui, vou pra casa da sua mãe.
+
+Não fiquei satisfeita. Minha mãe não tinha conseguido tirá-la dali, não ia ser eu que ia conseguir.
+
+— Os seus amigos chegaram molhados até os ossos — contou minha avó. — O Pedro quase acabou com o meu bolo. Você sabia que eles estavam vindo?
 
 — Fui eu que dei o endereço. E cinquenta reais pro táxi. Era tudo o que eu tinha.
 
@@ -141,25 +190,31 @@ Ela riu, tossiu duas vezes e voltou a falar como se não tivesse acontecido nada
 
 — Pode ser. Mas deu o endereço certo e o dinheiro também.
 
-Eu queria dizer que ela estava entendendo tudo errado. Só que me lembrei da cara do Pedro debaixo daquele guarda-chuva e fiquei mexendo no fio do telefone.
+Fiquei quieta. Aqueles pirralhos já deviam estar arranjando outra encrenca.
 
-— Eles vão se meter em outra encrenca — murmurei.
+— Eles me contaram o que aconteceu com a Kelly — disse ela.
 
-— Provavelmente. Você conhece esses meninos melhor do que eu. Não estou mandando você correr atrás deles, Priscila. Só não precisa fingir que não liga.
+Olhei pra minha avó. Ela passou a mão no retrato.
 
-Fiquei calada. Minha avó arrastou alguma coisa pelo chão, talvez uma cadeira, e a ouvi se sentar.
+— A sua irmã queria muito rever o Enzo. Quando veio me perguntar dele, eu disse que não devia procurar os mortos. A Kelly não quis me escutar.
 
-— Me liga de vez em quando sem precisar acontecer uma tragédia, tá? — pediu. — Nem que seja pra reclamar da vida.
+— Nunca escutava ninguém. Nem eu consegui fazê-la parar.
 
-— Tá bom, vó.
+— Eu também faria muita coisa pra ver o Enzo de novo. Mas não devia ter deixado a Kelly carregar aquela culpa. A menina era tão pequena quando ele morreu.
 
-— E não fica com pena de mim, tá ouvindo? — Ela voltou pro tom de bronca. — Eu tô vivendo bem. Eu vejo o sol, eu como o que eu gosto, eu descanso. O corpo tá doente, mas eu ainda sou eu. E eu ainda tô aqui pra te puxar a orelha quando você fizer bobagem.
+Não consegui responder. Fui recolher os pratos.
 
-Eu quase sorri, e dessa vez deixei.
+— Pri?
 
-— Obrigada.
+Parei ao lado da porta da cozinha. A voz tinha vindo do corredor. Virei. Não vi ninguém.
 
-— Vó, espera. Encontrei uma foto antiga no álbum. Dois garotos e duas garotas na frente de uma floresta. Tem um homem atrás deles. Parece que tem cabeça de bode.
+— Vó, me chamou?
+
+— Não, querida. Fecha a porta da cozinha pra mim, por favor.
+
+Fechei. Não queria ir olhar no corredor. Enxuguei os pratos depressa e voltei pra perto dela.
+
+— Vó, achei uma foto antiga no álbum lá de casa. Dois garotos e duas garotas na frente de uma floresta. Tem um homem atrás deles. Parece que tem cabeça de bode.
 
 Ela ficou calada por alguns segundos.
 
@@ -167,21 +222,29 @@ Ela ficou calada por alguns segundos.
 
 — Tenho. A senhora conhece essa foto?
 
-— Não sei, Priscila. Preciso vê-la. Guarda essa fotografia, menina. Depois a gente conversa com calma.
+— Preciso vê-la. Guarda essa fotografia, menina. Depois a gente conversa com calma.
 
-— Tá bom.
+— Tá bom. Na próxima vez eu trago.
 
-— E vê se estuda pra essa prova. Vai com Deus.
+Olhei o relógio e me despedi. Minha avó me enfiou na bolsa um embrulho com pão e um pedaço de bolo, sem me deixar recusar.
 
-Desliguei devagar e fiquei parada no meio da sala, com o telefone na mão, sem saber onde guardar aquilo que ela disse.
+— E aparece de vez em quando, tá? Nem que seja pra reclamar da vida.
 
-Voltei a passar o aspirador, principalmente para não ficar parada pensando. Depois abri a apostila de Hotelaria. A prova estava chegando, e eu já tinha perdido dias demais naquela história de emprego, dinheiro e namoro. Tentei estudar as regras de etiqueta à mesa, mas encontrei o papelzinho que guardara dobrado entre aquelas páginas. Fiquei com o dedo em cima dele. A minha avó tinha razão em uma coisa: eu precisava estudar. Guardei o papel de novo e fui conferir se a fotografia ainda estava no álbum. Depois voltei à apostila. Tentei ler a lição mais uma vez e deixei o material aberto na mesa.
+— Tá bom, vó. Se cuida.
 
-No fim da tarde, fui ao guarda-roupa e encarei a verdade: eu tinha pouca roupa. Desde que saí de casa, não sobrava dinheiro pra comprar roupa. Camisetas do ano passado, uma calça jeans que tinha perdido a cor certa, duas saias que eu usava quando queria parecer mais arrumada do que me sentia, e um vestido comprado numa promoção e nunca usado. Ainda estava com a etiqueta escondida lá dentro, como se ele também tivesse medo de ser escolhido.
+— E não fica com pena de mim. Eu tô vivendo bem. O corpo tá doente, mas eu ainda tô aqui pra te puxar a orelha quando fizer bobagem. Vai com Deus.
 
-Fiquei olhando para ele e pensei, com uma sinceridade que me irritou: eu quero estar bonita. Eu queria estar bonita para mim mesma, não para Jason. Queria me olhar no espelho sem ver a garota que fugira de Vila Velha depois de um funeral.
+Dei outro abraço nela antes de sair. No caminho até o portão, olhei pra trás. Ela estava na porta, acenando. Acenei de volta. Precisava voltar logo ali.
 
-Tomei banho, lavei o cabelo com calma, passei creme. Coloquei o vestido pela primeira vez. Era simples, mas caía bem. Pela primeira vez em muito tempo, gostei do que vi no espelho. Prendi o cabelo com uma bandana que também não era nova, mas era a que eu gostava, e usei como uma coroa discreta. Passei perfume no pescoço e nos pulsos e, no batom, fiz questão de não economizar, como se a cor fosse um tipo de coragem.
+Cheguei em casa no meio da tarde, cansada, mas ainda tinha tempo antes do jantar.
+
+Abri a apostila de Hotelaria. A prova estava chegando, e eu já tinha perdido dias demais naquela história de emprego, dinheiro e namoro. Tentei estudar as regras de etiqueta à mesa, mas encontrei o papelzinho que guardara dobrado entre aquelas páginas. Fiquei com o dedo em cima dele. Guardei o papel de novo e fui conferir se a fotografia ainda estava no álbum. Depois voltei à apostila. Tentei ler a lição mais uma vez e deixei o material aberto na mesa.
+
+No fim da tarde, olhei pro guarda-roupa. Que miséria. Camisetas do ano passado, uma calça jeans desbotada, duas saias e um vestido comprado numa promoção, ainda com a etiqueta.
+
+Puxei o vestido. Queria me arrumar direito, nem que fosse pra mim mesma.
+
+Tomei banho, lavei o cabelo e passei creme. O vestido era simples, mas caiu muito bem. Gostei do que vi no espelho. Prendi o cabelo com minha bandana favorita, passei perfume no pescoço e nos pulsos e caprichei no batom.
 
 Às dezessete e cinquenta e cinco eu já estava pronta.
 
@@ -191,7 +254,7 @@ Tomei banho, lavei o cabelo com calma, passei creme. Coloquei o vestido pela pri
 
 — Pri… eu vou ter que mudar o plano. — ele disse, e a voz dele estava estranha, apressada. — Não vou conseguir te buscar.
 
-O meu corpo reagiu antes de eu pensar. Aquele velho reflexo de “claro”, de “não dura”, de “eu sabia”.
+Ótimo. Eu sabia que alguma coisa ia dar errado.
 
 — Ah. — eu disse, tentando não deixar escapar a decepção. — Tá.
 
@@ -201,23 +264,23 @@ O meu corpo reagiu antes de eu pensar. Aquele velho reflexo de “claro”, de �
 
 — Pago. Você só entra e vem. Eu te espero aqui. Prometo.
 
-Hesitei. Eu queria aceitar a gentileza dele sem ter a sensação de que ficaria devendo alguma coisa. 
+Hesitei. Não queria ficar devendo favor.
 
 — Tá. Eu vou — disse, e desliguei antes de começar a duvidar.
 
-Esperei do lado de fora do prédio, com o cheiro de asfalto e de comida de algum lugar perto. As pessoas passavam sem olhar. Olhei meu reflexo num vidro qualquer, ajeitei o cabelo, conferi a bandana, passei o dedo no batom para garantir que não estava borrado. Eu queria tudo perfeito. Como se perfeição pudesse me proteger.
+Esperei do lado de fora do prédio. Aproveitei um vidro pra conferir a bandana, ajeitar o cabelo e ver se o batom não tinha borrado.
 
-Quando o táxi chegou, entrei com cuidado para não amarrotar o vestido. Olhei pela janela, vendo as ruas ficarem mais “certinhas” conforme a região mudava, e cada quarteirão parecia mais caro que o anterior. Quanto mais avançávamos, mais nervosa e animada eu ficava.
+Entrei no táxi com cuidado pra não amarrotar o vestido. Olhei pela janela. As ruas foram ficando mais bonitas, e as casas, mais caras. Fiquei nervosa.
 
 Quando o táxi virou a rua, achei que o endereço fosse um condomínio. O portão era enorme, e a casa demorou a aparecer inteira atrás do jardim. Quando apareceu, fiquei olhando sem conseguir disfarçar. Três pisos, mais a cobertura, paredes brancas, sacadas de vidro, uma piscina coberta que parecia ocupar o espaço de várias casas pequenas. O portão se abriu e o carro ainda precisou avançar pelo terreno até chegar à entrada.
 
 — Caramba… — escapou da minha boca.
 
-O motorista me olhou pelo retrovisor. Fingi que estava conferindo o endereço, mas eu estava era tentando calcular quantas vezes o meu apartamento caberia naquela casa. Meus pais tinham vivido bem, eu sabia o que era conforto. Só que aquilo era outra coisa. Eu já tinha visto o carro e o helicóptero. Ainda assim, não imaginara que o pai de Jason morasse num lugar desse tamanho. E Jason tinha me convidado para viver ali, como se estivesse oferecendo uma cama extra no quarto de visitas.
+O motorista me olhou pelo retrovisor. Fingi conferir o endereço, mas estava calculando quantas vezes o meu apartamento caberia naquela casa. Meus pais tinham dinheiro, mas aquilo era outra coisa. Nem depois de ver o carro e o helicóptero imaginei uma mansão daquele tamanho. E Jason tinha me convidado pra morar ali!
 
-O táxi parou diante da entrada. Saí, sentindo o chão do jardim bem cuidado sob os pés, com a grama aparada rente ao chão.
+O táxi parou diante da entrada. Saí.
 
-A porta abriu. Glenda. Ela apareceu com um sorriso que não chegava nos olhos, e eu senti na hora aquela irritação antiga. Aquele tipo de pessoa que parece ter sempre uma resposta pronta e nunca diz a verdade toda.
+A porta abriu. Glenda, com aquela cara de falsa simpática. Já perdi a paciência.
 
 — Priscila — disse ela, prolongando meu nome só para me irritar.
 
@@ -225,7 +288,7 @@ A porta abriu. Glenda. Ela apareceu com um sorriso que não chegava nos olhos, e
 
 — Entra. Eles estão te esperando.
 
-Entrei com o queixo erguido. O saguão era tão grande que minhas passadas pareceram pequenas. Vi uma sala com um projetor no teto, móveis que pareciam escolhidos por alguém que nunca precisou olhar uma etiqueta de preço e vidro por toda parte. Na minha casa, a televisão quebrada ainda estava encostada num canto. Por um segundo, eu quis parar e olhar tudo, subir as escadas, descobrir quantos quartos havia ali. Em vez disso, apertei a alça da bolsa e fiz cara de quem frequentava mansões toda semana. Não daria à Glenda o gosto de perceber que eu estava impressionada.
+Entrei de queixo erguido. O saguão era enorme. Vi uma sala com um projetor no teto, móveis caríssimos e vidro por toda parte. Na minha casa a televisão quebrada ainda estava num canto. Que vontade de subir aquelas escadas e ver quantos quartos havia ali! Mas fiz cara de quem frequentava mansões toda semana. Não ia deixar a Glenda perceber que eu estava impressionada.
 
 Jason surgiu da sala ao lado com uma folha de papel na mão e um sorriso tão grande que fiquei desconfiada.
 
@@ -235,11 +298,11 @@ Jason surgiu da sala ao lado com uma folha de papel na mão e um sorriso tão gr
 
 — No vestibular! Educação Física, na FMU. Saiu a lista hoje. — Ele ergueu a folha, quase amassando tudo. — Eu passei, cara!
 
-Olhei para o papel. O nome dele estava ali, impresso, no meio de outros. Meu cérebro demorou um segundo para entender. Depois entendeu tudo de uma vez.
+Olhei pro papel. O nome dele estava ali, no meio de outros. Demorei um segundo pra entender.
 
 — JASON! — gritei.
 
-Larguei a bolsa no chão e me joguei nos braços dele. Jason me ergueu um pouco do chão e eu comecei a rir, sem conseguir parar. Eu não precisava fingir alegria. Estava contente por ele.
+Larguei a bolsa no chão e me joguei nos braços dele. Jason me ergueu um pouco do chão e eu comecei a rir.
 
 — Parabéns! Eu sabia que você ia conseguir! — apertei o rosto dele entre as mãos, ainda rindo. — Você conseguiu, seu idiota!
 
@@ -247,7 +310,7 @@ Larguei a bolsa no chão e me joguei nos braços dele. Jason me ergueu um pouco 
 
 — E daí? Você passou! — Dei outro abraço nele. — Para de diminuir a tua vitória!
 
-Glenda se aproximou e deu um soco leve no braço do primo, com a intimidade de quem fazia aquilo desde criança.
+Glenda se aproximou e deu um soco leve no braço do primo.
 
 — É isso aí, cara. Eu nunca duvidei de você.
 
@@ -257,11 +320,11 @@ Jason levantou a sobrancelha.
 
 — E continuo dizendo. Agora são braços universitários.
 
-Os dois riram. Glenda bagunçou o cabelo dele e, por um instante, sorriu sem aquela expressão de quem estava sempre se defendendo. Foi a primeira vez que vi os dois como primos, e não como duas pessoas disputando quem mandava naquela casa.
+Os dois riram, e Glenda bagunçou o cabelo dele. Pela primeira vez, ela não parecia aquela chata da hamburgueria.
 
-Eu peguei a bolsa do chão. Ainda estava sorrindo. Nem o luxo da mansão parecia tão irritante naquele instante.
+Peguei a bolsa do chão, ainda sorrindo.
 
-Então vi um homem vindo do corredor. Era alto, magro e musculoso, com o cabelo comprido preso atrás e um sorriso bonito e fácil, desses que dão vontade de confiar antes mesmo de você decidir se deve. Era o pai de Jason. Eu o tinha visto uma única vez, no dia do almoço na hamburgueria, e a lembrança que eu guardava dele era a mesma: gente relaxada demais para ser inocente. 
+Um homem veio do corredor. Alto, magro e musculoso, cabelo comprido preso e aquele sorriso bonito. Era o pai do Jason, que eu tinha conhecido na hamburgueria.
 
 — Priscila — ele disse, sorrindo e estendendo a mão. Ele parecia realmente contente em me receber. — Que bom te ver de novo. Seja bem-vinda. Meu filho falou muito de você.
 
@@ -269,19 +332,19 @@ Então vi um homem vindo do corredor. Era alto, magro e musculoso, com o cabelo 
 
 — Você está ótima. — ele continuou, sem exagero, como quem comenta o tempo. — Fico realmente feliz que tenha vindo.
 
-Eu podia jurar que ele me analisou de cima a baixo num segundo só, mas sem parecer desrespeitoso. Era um tipo de olhar treinado: olhar sem ser pego olhando.
+Tive a impressão de que ele me olhou de cima a baixo.
 
-Jason voltou para o meu lado, e senti um alívio ridículo: ele era a única coisa familiar num lugar perigoso. Apertou minha mão e me guiou até a mesa com a maior naturalidade, sem olhar para ver se alguém aprovava.
+Jason voltou pro meu lado, apertou minha mão e me levou até a mesa. Ainda bem.
 
 — Vem, a mesa já tá pronta.
 
-A mesa estava posta com um cuidado que parecia mais formal do que necessário. Sentei, ajeitei o vestido e cruzei as pernas. Não queria parecer deslocada naquela mesa. Glenda sentou também, observando tudo da plateia.
+A mesa estava impecável. Sentei, ajeitei o vestido e cruzei as pernas. Glenda se sentou também.
 
-Jason me olhou e, com um sorriso que eu ainda não sabia se era sincero ou conveniente, disse:
+Jason sorriu pra mim.
 
 — Pai… como sabe… essa é a Priscila. Minha namorada.
 
-A palavra “namorada” bateu em mim. Por pouco não pedi que ele fosse com calma, mas me contive. A aliança no meu dedo comprovava que estávamos namorando. Gostei de ouvir Jason me chamar assim diante de todos.
+Quase pedi que fosse com calma, mas lembrei do anel no meu dedo. Gostei de ouvir Jason me chamar de namorada na frente dos outros.
 
 Diego abriu um sorriso ainda mais fácil.
 
@@ -299,17 +362,17 @@ Jason riu de leve.
 
 — Foi… necessário. — eu respondi, e senti a palavra prender na garganta.
 
-Diego serviu vinho para si mesmo, e eu reparei que ele não ofereceu para mim antes de perguntar se eu bebia. Ele só assumiu que eu aceitaria. E isso me deixou desconfortável por um motivo que eu não consegui nomear.
+Diego serviu vinho pra si mesmo. Nem perguntou se eu bebia antes de presumir que eu ia aceitar. Que falta de educação.
 
 — Necessário por quê? — ele perguntou, suave. — Família?
 
-Jason mexeu no guardanapo, como quem percebe uma linha perigosa, mas não corta.
+Jason mexeu no guardanapo.
 
-Eu sorri de canto, usando a minha máscara mais velha: a de quem não se abala.
+Sorri de canto.
 
 — Coisa normal. Briga, mudança, essas coisas.
 
-— Hum. — Diego assentiu, como se tivesse entendido tudo, e isso foi o pior. — E você ainda trabalha naquela hamburgueria? Eu me lembro de você atrás do balcão.
+— Hum. — Diego assentiu. — E você ainda trabalha naquela hamburgueria? Eu me lembro de você atrás do balcão.
 
 — Eu… trabalhava. — eu disse, e senti a minha pele esquentar, porque eu não queria parecer pequena naquela mesa.
 
@@ -327,7 +390,7 @@ Diego inclinou a cabeça, interessado demais.
 
 — Confusão como?
 
-Olhei de relance para Glenda. Ela acompanhava a conversa com uma atenção que me fez engolir a resposta que eu estava prestes a dar. Eu sorri, controlada.
+Olhei pra Glenda, atenta à conversa, e engoli a resposta que ia dar.
 
 — Gente chata. — eu disse. — Eu me cansei.
 
@@ -343,7 +406,7 @@ Diego riu baixinho, satisfeito.
 
 — E como você se sustenta agora?
 
-Cada pergunta puxava outra. Eu já estava farta de responder a Diego. Eu olhei para Jason esperando que ele interrompesse, mas Jason parecia confortável. Como se ele não visse o que eu via.
+Eu já estava farta das perguntas de Diego. Olhei pro Jason, esperando que interrompesse a conversa, mas ele estava bem à vontade.
 
 — Eu me viro. — eu respondi, mais fria.
 
@@ -361,7 +424,7 @@ Diego ergueu as mãos num gesto teatral.
 
 A comida esfriava no meu prato.
 
-Eu forcei um sorriso, porque eu não queria estragar aquilo. Eu não queria ser “a difícil”. Eu não queria perder a prioridade que eu tinha conquistado.
+Forcei um sorriso. Não queria estragar o jantar.
 
 — Eu só quero… ficar bem. — eu respondi.
 
@@ -369,37 +432,37 @@ Diego assentiu, satisfeito. Não fez outra pergunta.
 
 — Isso é um bom começo.
 
-E eu, sentada naquela mesa perfeita, com o vestido que eu nunca tinha usado, com o batom certo e a bandana bem posta, tive a sensação incômoda de que eu estava fazendo tudo certo… dentro de um jogo que eu ainda não entendia.
+Eu tinha escolhido o vestido, passado batom, arrumado a bandana. E lá estava eu querendo ir embora.
 
-Jason, aproveitando o silêncio para tirar a mira de cima de mim, se virou para a prima:
+Jason se virou pra prima:
 
 — E você, Glenda? Não era hoje que você ia apresentar aquela matéria na Paper?
 
 Glenda levantou os olhos do prato.
 
-— Pedi mais um dia ao Rodrigo. — Ela cortou um pedaço de carne. — Vou mandar o texto amanhã.
+— Ainda tenho até meia-noite. — Ela cortou um pedaço de carne. — Mando depois do jantar.
 
-— Você não comentou nada.
+— E o texto já tá pronto?
 
 — Você também nunca me pergunta nada, primo. Só quando tem plateia.
 
 Jason riu sem graça. Diego olhou para a sobrinha. Glenda sorriu e pegou o guardanapo.
 
-Então subitamente a campainha tocou. Jason e Diego se olharam. Então Glenda se levantou sem esperar ninguém pedir e foi abrir a porta. Eu ouvi a voz dela do outro lado, um pouco mais alta do que precisava, anunciando a novidade.
+A campainha tocou. Jason e Diego se olharam. Glenda se levantou pra abrir a porta, e ouvi a voz dela do outro lado.
 
 — Ah… chegaram uns amigos.
 
-“Uns amigos.” A expressão veio com um peso estranho, e eu nem precisei ver o rosto do Jason para sentir a mudança no ar. Ele ficou rígido, quase imperceptível, mas eu reparei porque eu sempre reparo quando alguém perde o controle por dentro e tenta manter a cara por fora.
+Estranhei. Jason ficou tenso na cadeira.
 
 Então eles entraram.
 
-Pedro primeiro, com aquela postura de quem tenta parecer normal e falha, porque o corpo dele sempre entrega a tensão antes da boca encontrar uma frase. O menino Filipo atrás, mais quieto, o tipo de pessoa que parece estar em alerta mesmo quando está parado. E Jennifer. 
+Pedro entrou primeiro, todo sem jeito. Atrás dele vieram Filipo, calado, e Jennifer.
 
-Glenda abriu espaço e, com um sorriso que era mais etiqueta do que bondade, fez o convite:
+Glenda abriu espaço e sorriu.
 
 — Já que chegaram agora, sentem-se. Vamos todos jantar.
 
-Eu fiquei olhando para eles com uma mistura de irritação e alívio. Irritação, porque aquilo era exatamente o que eu não queria: passado invadindo o meu presente, a minha noite perfeita, o meu pequeno teatro onde eu finalmente era alguém. E alívio, porque por mais que eu odiasse admitir, ver Jennifer e Pedro ali, naquele luxo de vidro, me trazia uma vaga sensação de família. 
+Era só o que me faltava. Logo aqueles três, naquela noite! E o pior é que fiquei contente de ver Pedro e Jennifer.
 
 Jason tentou sorrir. Olhou para mim e depois para a Glenda.
 
@@ -411,7 +474,7 @@ Pedro devolveu com um sorriso nervoso.
 
 Jennifer não sorriu. Ficou olhando as paredes, o chão, o ar, à procura de alguma coisa que eu não conseguia ver.
 
-Diego, por outro lado, pareceu gostar da interrupção. Endireitou-se na cadeira, pronto para receber os recém-chegados.
+Diego se endireitou na cadeira.
 
 — Ótimo, ótimo. Casa cheia é casa viva. — Ele apontou para as cadeiras. — Sentem-se, por favor. Ninguém sai daqui com fome.
 
@@ -419,49 +482,49 @@ Glenda se sentou de frente para mim. Jason puxou uma cadeira para Pedro. Jennife
 
 — Então vocês são… amigos de escola? — Diego perguntou, servindo-se de mais vinho.
 
-Pedro respondeu primeiro, rápido demais, querendo preencher o silêncio antes que ele virasse outra coisa, enquanto colocava comida no prato.
+Pedro respondeu depressa enquanto colocava comida no prato.
 
 — É… mais ou menos isso. A gente se conhece faz tempo.
 
 — Mais ou menos? — Diego sorriu. — Vocês estudam juntos?
 
-Filipo manteve a postura quieta, mas não parecia descontraído.
+Filipo continuou quieto.
 
 — A gente veio porque precisava falar com a Priscila. — ele disse, simples.
 
-Jason mexeu no garfo, o metal raspando no prato num som pequeno que, naquela casa de vidro, pareceu alto.
+Jason mexeu no garfo, raspando o metal no prato.
 
 — Agora? — ele perguntou, e o “agora” saiu com um incômodo que ele tentou disfarçar. — Tipo… no meio do jantar?
 
-Jennifer falou com aquela voz sem pressa, de quem não estava ali para agradar ninguém.
+Jennifer respondeu, com a maior calma.
 
 — A gente não escolhe hora quando é importante.
 
-Diego soltou uma risada curta, apreciando.
+Diego riu.
 
 — Gosto disso. — ele comentou. — Gosto de gente direta. Tem muito adulto que não tem coragem de falar assim.
 
-Eu olhei para o Jason esperando que ele dissesse algo, que impusesse algum limite, qualquer coisa. Mas ele só sorriu de lado, como quem tenta manter o clima.
+Olhei pro Jason. Ele ia deixar o pai falar daquele jeito? Só sorriu de lado.
 
 — Eles são… inesperados. — ele disse, e a frase ficou no ar como desculpa.
 
-Pedro tentou aliviar, jogando o corpo para a frente, quase como se oferecesse a própria ansiedade em troca de normalidade.
+Pedro se inclinou pra frente.
 
 — Não é nada demais, não. A gente só… — ele me olhou de novo, um pedido silencioso para eu entender. — A gente só ficou preocupado.
 
 — Preocupado com quê? — Jason perguntou, e dessa vez a voz dele ficou mais dura. Não comigo. Com eles. — A Priscila tá bem. Ela tá aqui comigo.
 
-Diego inclinou a cabeça, parecendo interessado naquele pequeno choque.
+Diego inclinou a cabeça.
 
-— Jason, filho… relaxa. — ele disse, leve, como se fosse um conselho de amigo. — Se eles vieram até aqui é porque se importam. Isso é bom.
+— Jason, filho… relaxa — ele disse. — Se eles vieram até aqui é porque se importam. Isso é bom.
 
 Jason assentiu. Glenda continuou comendo.
 
-Diego voltou os olhos para mim com a mesma suavidade polida.
+Diego voltou a olhar pra mim.
 
 — E você, Priscila… tem muitos amigos assim? — ele perguntou. — Que aparecem do nada, sem avisar, só porque “precisam falar”?
 
-Eu senti a irritação querer subir, mas segurei. Eu não queria dar a ele a satisfação de me ver reagir.
+Me segurei pra não responder mal.
 
 — Eu não tenho “amigos assim”. — eu respondi. — Eu tenho pessoas que não sabem a hora certa. 
 
@@ -471,7 +534,7 @@ Diego riu, tranquilo.
 
 — É difícil escolher nossas companhias hoje em dia. Ao menos você tem bons amigos. — ele disse. — Isso é raro.
 
-Jason tentou virar o assunto, demasiado rápido.
+Jason tentou mudar de assunto.
 
 — Pai, fala do teu trabalho pra eles. — ele sugeriu, como quem joga um pano por cima de uma mancha. — Eles gostam dessas coisas.
 
@@ -479,7 +542,7 @@ Diego tomou um gole de vinho.
 
 — Meu trabalho é chato pra jovens. — ele disse. — Prefiro ouvir vocês. O que vocês fazem? Estudam? Trabalham?
 
-Pedro respondeu com aquele orgulho frágil de quem está tentando se manter inteiro.
+Pedro respondeu:
 
 — Eu estudo. E… eu escrevo também.
 
@@ -487,7 +550,7 @@ Pedro respondeu com aquele orgulho frágil de quem está tentando se manter inte
 
 — Blog. — Pedro respondeu, e fez um sorriso que não era sorriso. — Um blog… normal.
 
-Diego assentiu, guardando a informação. Depois virou o rosto para o fim da mesa.
+Diego assentiu e virou o rosto pro fim da mesa.
 
 — E você, rapaz? Não disse uma palavra a noite toda. — Sorriu. — De onde é a sua família?
 
@@ -515,27 +578,27 @@ Eu vi o maxilar do Filipo travar.
 
 — Era — Filipo repetiu, e foi só isso.
 
-Diego esperou mais um segundo, que ninguém preencheu, e sorriu para o vinho.
+Diego esperou um pouco, depois sorriu pro copo de vinho.
 
 — Gente de cidade pequena guarda histórias melhores do que a de cidade grande. Um dia você me conta uma.
 
 — Um dia — o Filipo disse, no tom de quem marca uma data que pretende perder.
 
-Anotei aquilo sem saber por quê. Depois Diego olhou para Jennifer.
+Guardei aquela informação. Diego olhou para Jennifer.
 
 — E você?
 
-Jennifer demorou um segundo, e quando falou, foi como se ela tirasse a resposta de um lugar muito fundo.
+Jennifer demorou um segundo pra responder.
 
 — Eu vejo coisas.
 
-O silêncio caiu, e eu vi Jason endurecer na cadeira. Filipo ficou imóvel. Pedro engoliu a piada.
+Jason ficou tenso na cadeira. Filipo e Pedro ficaram calados.
 
-Diego, no entanto, não perdeu o sorriso. Pelo contrário, pareceu se divertir.
+Diego continuou sorrindo.
 
-— “Vê coisas”. — ele repetiu, como se fosse charmoso. — Tipo… pressentimento?
+— “Vê coisas” — ele repetiu. — Tipo… pressentimento?
 
-Jennifer não confirmou nem negou. Apenas sustentou o olhar.
+Jennifer o encarou, sem responder.
 
 — Tipo isso.
 
@@ -545,7 +608,7 @@ Diego então se levantou da mesa com naturalidade, segurando o copo de vinho.
 
 — Vou pegar uma coisa ali. Já volto.
 
-Ele saiu pelo corredor sem pressa. A ausência dele deveria ter deixado o ambiente mais respirável, mas foi o contrário: a casa parecia maior, mais vazia, e todos ficaram conscientes demais do próprio lugar. Jason aproveitou aquele segundo para me olhar, tentando sorrir com os olhos.
+Ele saiu pelo corredor sem pressa. Jason aproveitou pra olhar pra mim.
 
 — Desculpa por isso… aparecerem assim. — ele disse, baixinho. — Eu não sabia.
 
@@ -557,39 +620,39 @@ Ele saiu pelo corredor sem pressa. A ausência dele deveria ter deixado o ambien
 
 Saiu mais seco do que ele merecia, e eu soube na hora.
 
-Jennifer não insistiu. Ela só ficou me olhando, como se estivesse medindo o meu estado, e isso me irritou.
+Jennifer não insistiu. Continuou me olhando, o que me irritou mais ainda.
 
-Glenda, finalmente, resolveu falar, com aquele tom de falsa casualidade que ela usa quando quer plantar algo sem parecer que plantou.
+Glenda resolveu falar:
 
 — Você tá bonita hoje, Priscila. — ela disse, e eu senti o veneno doce no elogio. — Quase nem parece a mesma pessoa da hamburgueria.
 
 — E você tá igual. — eu respondi, sem olhar para ela. — A mesma cobra venenosa de sempre.
 
-Ela riu como se eu tivesse feito piada.
+Ela riu.
 
 Foi nesse momento que Diego voltou. Passou por trás da minha cadeira e parou ao meu lado.
 
 Eu ia levar o copo à boca quando senti a mão dele no meu rosto. Recuei na hora. Quem aquele homem pensava que era? 
 
-— Esse perfume… — ele disse, e o sorriso bonito dele ficou ainda mais bonito, como se isso fosse o suficiente para tornar qualquer coisa aceitável. — É muito bom. Qual é?
+— Esse perfume… — ele disse, sorrindo. — É muito bom. Qual é?
 
-Fiquei paralisada por um instante. Baixei o copo devagar e olhei para ele, fazendo um esforço para não perder a paciência.
+Baixei o copo devagar e olhei pra ele, indignada.
 
 — Por que você quer saber? — eu perguntei.
 
-Ele deu uma risada leve, de homem inofensivo.
+Ele riu.
 
 — Porque eu adoro aromas femininos. Acho… sofisticado.
 
-Eu ouvi Pedro pigarrear, desconfortável. Vi Jennifer manter os olhos nele sem piscar, como se estivesse testemunhando algo suspeito. Jason riu também, mas foi uma risada vazia, dessas que só existem para concordar sem pensar.
+Ouvi Pedro pigarrear. Jennifer continuava olhando pra Diego, e Jason ainda teve a coragem de rir.
 
 — Pai… — ele disse, num tom de “não exagera”, mas fraco demais para ser um limite.
 
-Eu senti o meu rosto esquentar, não de vergonha, mas de raiva. 
+Meu rosto esquentou de raiva.
 
-E foi nesse exato instante que eu reparei numa mancha vermelha na manga de Diego, perto do punho. Pequena, irregular. Como se tivesse sido esfregada e tentado ser apagada com pressa. Ele percebeu meu olhar e puxou o braço para perto do corpo num reflexo rápido, quase automático.
+Foi então que reparei numa mancha vermelha na manga de Diego, perto do punho. Era pequena e irregular. Parecia ter sido esfregada. Ele percebeu meu olhar e puxou o braço para perto do corpo.
 
-Quando se sentou, Diego percebeu claramente minha expressão de desconforto. Quem não teria percebido? Mas ele não recuou, pelo contrário, avançou com delicadeza.
+Diego se sentou e continuou, mesmo vendo a minha cara.
 
 — Você sempre foi tão quietinha assim? — ele perguntou, enquanto me servia. — Ou tá com vergonha de mim?
 
@@ -613,17 +676,17 @@ Num impulso de raiva, meu braço bateu em um copo e ele derramou em minha roupa.
 
 Jason olhou para mim, chocado. Pedro ficou imóvel. Filipo baixou os olhos. Jennifer continuou olhando para Diego, com uma calma silenciosa. 
 
-Diego manteve o sorriso, mas eu vi um brilho curto de irritação passar por trás. Como se… eu o tivesse ofendido. O tipo de ofensa de quem não está acostumado sendo negado. Diego se levantou com um guardanapo.
+Diego continuou sorrindo, mas pareceu irritado por um segundo. Se levantou com um guardanapo.
 
 — Eu te ajudo…
 
 — Não toca em mim. — eu interrompi, e a frase saiu como um corte.
 
-Eu empurrei a cadeira para trás e me levantei com força, o som das pernas no chão ecoando no vidro, na sala, em tudo. Eu não disse “com licença”. Eu não pedi desculpa. Eu simplesmente saí, porque eu não sabia fazer outra coisa além de fugir quando eu sentia que estavam tentando me prender.
+Empurrei a cadeira pra trás e me levantei. Nem pedi licença.
 
-Atravessei o saguão, a porta grande, o ar da noite batendo no meu rosto como um tapa frio. Parei do lado de fora, tentando controlar o tremor nas mãos. Eu queria chorar de raiva, mas nunca chorava quando as pessoas estavam olhando. Fiquei sozinha por alguns segundos, até ouvir passos atrás de mim.
+Atravessei o saguão e saí. O ar frio bateu no meu rosto. Minhas mãos estavam tremendo, e eu não ia chorar ali na frente de todo mundo. Ouvi passos atrás de mim.
 
-Jason. Ele saiu apressado, e quando parou na porta, olhou para trás uma vez, para a casa, para o pai, como se estivesse medindo as consequências de desobedecer. Depois olhou para mim e o rosto dele amoleceu.
+Jason saiu apressado. Olhou pra casa mais uma vez e depois pra mim.
 
 — Pri… desculpa. — ele disse. — Meu pai costuma ser assim mesmo. Desculpe se ele ultrapassou os limites, ele não percebe…
 
@@ -631,7 +694,7 @@ Eu ri, sem humor.
 
 — Ah, ele percebe sim. — eu respondi, e senti a voz ficar amarga. — Ele tava dando em cima de mim, Jason.
 
-Jason franziu a testa, como se eu tivesse dito algo impróprio.
+Jason franziu a testa.
 
 — Não, não tava. Priscila, ele é meu pai. Nunca faria isso. 
 
@@ -639,9 +702,9 @@ Jason franziu a testa, como se eu tivesse dito algo impróprio.
 
 — Priscila, para. — Jason deu um passo mais perto. — Você interpretou errado. Ele só foi educado.
 
-Veio uma raiva limpa, antiga, bem conhecida: a raiva de quando alguém escolhe não ver para não ter que agir.
+Fiquei possessa.
 
-— Educado? — eu repeti. — Ele tocou no meu rosto. Perguntou meu perfume. Me entrevistou como se eu fosse… como se eu fosse um brinquedo novo na mesa. E você ficou lá, rindo, como se fosse normal.
+— Educado? — eu repeti. — Ele tocou no meu rosto. Perguntou meu perfume. Me entrevistou como se eu fosse um brinquedo novo na mesa. E você ficou lá, rindo, achando tudo normal.
 
 Jason abriu a boca, fechou, respirou.
 
@@ -649,7 +712,7 @@ Jason abriu a boca, fechou, respirou.
 
 — É sempre assim — falei, e sabia que não estava só falando dele. Eu estava falando do mundo inteiro. — Eu tô agradecendo o convite, tá? Foi… legal. Mas eu não aceito viver nesse lugar.
 
-A frase saiu como sentença. E eu vi ele engolir aquilo.
+Vi a cara dele mudar.
 
 — Então… mais tarde — disse ele, apressado. — Umas dez e meia? A gente se encontra num restaurante perto daqui. Eu quero conversar direito. Sem meu pai. Só nós.
 
@@ -659,13 +722,13 @@ Hesitei. Apesar da vontade de dizer não, sair dali e nunca mais olhar para trá
 
 Ele sorriu aliviado e se despediu com um beijo rápido na minha testa. Jason pediu um táxi para mim, e eu fui embora sem olhar para trás.
 
-Mais tarde, quando a noite já tinha tomado a cidade, me preparei para sair com o estômago apertado. A casa parecia menor, como se a escuridão tivesse encolhido as paredes. Sentei na cama, olhando o chão, discutindo comigo mesma. Eu não queria me colocar naquela posição outra vez, esperando que alguém fosse diferente, esperando que o mundo me tratasse como eu merecia. Mas também não queria parecer desesperada ou ressentida. Queria ser a pessoa que vai, segura o olhar, mantém o controle.
+Mais tarde, sentei na cama antes de me arrumar pra sair. Estava com o estômago apertado. E se aquele idiota fosse igual ao Vini? Já tinha me humilhado o suficiente naquela mansão.
 
-No fim, eu fui. Não por ele. Por mim. Para provar que eu podia entrar numa situação e não sair humilhada.
+Acabei indo. Precisava ouvir o que ele tinha pra me dizer.
 
-O restaurante era simples, arrumadinho, iluminado por luzes quentes que tentavam ser românticas e acabavam parecendo só apertadas. Jason já estava lá, sentado, olhando para a porta como se tivesse medo que eu desistisse.
+O restaurante era simples, arrumadinho, com luzes amarelas. Jason já estava sentado, olhando pra porta.
 
-Quando eu me aproximei, ele sorriu de um jeito diferente, nervoso. Então me sentei e olhei para ele, esperando o que ele tinha para mim ali.
+Ele sorriu, meio nervoso, quando me aproximei. Sentei.
 
 — Eu sei que parece… rápido. Mas eu gosto de você. Eu gosto mesmo, Priscila. E eu… não acho justo você viver pagando aluguel… enquanto eu vivo em uma mansão…
 
@@ -681,7 +744,7 @@ Eu toquei a aliança no dedo e senti a vontade absurda de rir e chorar ao mesmo 
 
 — Você se arrependeu, não é? — perguntou ele.
 
-— Não é isso. Eu gosto de você, Jason. Só quero conseguir continuar fazendo as minhas coisas também. Tenho a prova na terça. Preciso achar outro emprego.
+— Não é isso. Eu gosto de você, Jason. Só quero conseguir continuar fazendo as minhas coisas também. Tenho a prova na quinta. Preciso achar outro emprego.
 
 — Tá. Desculpa. Eu tô me adiantando, né? A gente não precisa morar junto agora.
 
@@ -689,13 +752,13 @@ Girei a aliança no dedo, sem conseguir olhar para Jason.
 
 Jason pareceu interpretar o meu silêncio de forma negativa e desviou o olhar.
 
-— Eu não vou exigir nada de você. Só… quero que seja sincera comigo. Porque eu fui com você quando disse que te amava.
+— Eu não vou exigir nada de você. Só… quero que seja sincera comigo. Eu tô sendo sincero quando digo que gosto de você.
 
 Não o respondi. Eu queria responder, mas não consegui.
 
 — Eu vou ao banheiro. — ele disse, se levantando. — Quando eu voltar, a gente conversa, tá? Seja lá o que você decidir, eu vou aceitar.
 
-Ele saiu, e eu fiquei ali, comigo mesma. O celular dele estava sobre a mesa, ao lado do guardanapo. E eu juro que eu não ia pegar. Eu não sou esse tipo de pessoa. Eu não invado. Eu não preciso disso.
+Ele saiu, deixando o celular em cima da mesa, ao lado do guardanapo. Eu não ia pegar. Detesto gente que fuça no celular dos outros.
 
 Só que o aparelho vibrou. No visor apareceu um aviso de mensagem multimídia. Depois outro. E mais um. O remetente era o mesmo do recado que tinha interrompido nosso jantar no Terraço Itália: PAI.
 
@@ -717,10 +780,10 @@ Olhei para o anel no meu dedo. Depois do Vini, eu tinha jurado que nunca mais de
 
 Comecei a tremer. Olhei para a porta do banheiro, tentando não chorar. Se Jason voltasse e me encontrasse ali com o celular, eu não sabia o que ele faria.
 
-Eu levantei num salto tão rápido que a cadeira arranhou o chão e alguém olhou. Eu não pedi desculpa. Eu não expliquei. Eu agarrei o celular com força, como se ele fosse a única prova de que eu não estava louca, e comecei a andar apressadamente para fora.
+Levantei depressa. A cadeira arranhou o chão, e alguém olhou. Peguei o celular e fui até a saída sem dizer nada.
 
-Saí do restaurante com o ar frio batendo no meu rosto, e foi aí que o pânico me pegou de verdade — aquele pânico que só manda fugir. Corri pela calçada como se qualquer segundo parada fosse o segundo em que alguém ia segurar meu braço por trás.
+Saí do restaurante e corri pela calçada, com medo de Jason vir atrás de mim.
 
-Pensei na Kelly. No Junior. Na facilidade com que uma pessoa podia acreditar em alguém e acabar destruída por isso. Apertei o celular até a mão doer.
+Lembrei da Kelly e do Junior. Apertei o celular até a mão doer.
 
 E eu, que tinha passado tanto tempo chamando a minha irmã de ingênua, havia entrado naquela casa de anel no dedo e sorriso no rosto. Que idiota.

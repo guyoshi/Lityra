@@ -1,4 +1,4 @@
-Bera ia na frente, leve o bastante para passar pela crosta de gelo sem quebrá-la. Atrás da cátila, Sefter, Kedran e Klafres afundavam até a canela a cada passo, fazendo um barulho de louça partida que qualquer bicho ouviria de longe. A lua menor ainda estava no céu, pálida e baixa sobre a crista do vale, como se a noite tivesse esquecido de recolhê-la. O ar cheirava a pedra molhada e a resina. Sefter respirava por dentro do capuz e o hálito congelava no pelo da gola, formando uma casca que raspava o queixo toda vez que ele virava a cabeça. Mais à frente, Bera diminuiu o passo e ergueu o focinho para a encosta alta do norte. Sefter examinou a encosta, mas só viu a neve lisa, sem um rastro sequer. Quando olhou de novo para a cátila, ela já farejava a trilha e seguia adiante.
+Bera ia na frente, leve o bastante para passar pela crosta de gelo sem quebrá-la. Atrás da cátila, Sefter, o irmão Kedran e o tio Klafres afundavam até a canela a cada passo, fazendo um barulho de louça partida que qualquer bicho ouviria de longe. A lua menor ainda estava no céu, pálida e baixa sobre a crista do vale. O ar cheirava a pedra molhada e a resina. Sefter respirava por dentro do capuz e o hálito congelava no pelo da gola, formando uma casca que raspava o queixo toda vez que ele virava a cabeça. Mais à frente, Bera diminuiu o passo e ergueu o focinho para a encosta alta do norte. Sefter examinou a encosta, mas só viu a neve lisa, sem um rastro sequer. Quando voltou os olhos, a cátila já farejava a trilha e seguia adiante.
 
 — Se o bicho ainda estiver por aqui, ouviu a gente lá da curva — disse Klafres, baixinho. — Deve estar esperando pra ver qual dos três tem a pior bota.
 
@@ -16,7 +16,7 @@ Dois passos adiante, Kedran levantou a mão sem se virar e os outros pararam. El
 
 — Como você — disse Klafres.
 
-Kedran não respondeu, mas o canto da boca se mexeu, e Sefter sentiu o mesmo orgulho irritado de sempre. Já estava quase na altura do irmão, só que Kedran continuava largo de ombros de um jeito que Sefter duvidava alcançar, e andava naquela neve como se ela tivesse pedido licença. Sefter ajeitou o arco no braço e tentou pisar onde ele pisava. A crosta quebrou do mesmo jeito.
+Kedran não respondeu, mas o canto da boca se mexeu, e Sefter sentiu o mesmo orgulho irritado de sempre. Já estava quase na altura do irmão, só que Kedran continuava largo de ombros de um jeito que Sefter duvidava alcançar, e andava naquela neve sem quebrar a crosta mais do que precisava. Sefter ajeitou o arco no braço e tentou pisar onde ele pisava. A crosta quebrou do mesmo jeito.
 
 Foi nesse trecho, antes da curva, que Bera parou. Parou inteira, com uma pata ainda no ar, e a pelagem do pescoço foi se levantando devagar até formar uma crista escura contra a neve. Não olhava para o riacho nem para o rastro. Olhava para cima e para a esquerda, para a encosta alta do norte, uma extensão lisa e sem uma única marca, branca como pano esticado. O som que saiu dela vinha do peito e quase não chegava aos ouvidos, mais uma vibração que Sefter sentiu nos dentes.
 
@@ -24,7 +24,7 @@ Klafres foi o primeiro a falar, e falou de leve.
 
 — Cátila que rosna pra nada costuma ter razão.
 
-Kedran não respondeu. Já tinha o arco na mão e examinava a encosta da base ao topo, devagar, procurando o que se procura primeiro quando se vive longe de tudo: fumaça, pegadas, a mancha escura de uma pessoa parada contra a neve. Sefter fez o mesmo. Havia a crista, havia o céu cinzento atrás dela, e do meio da encosta uma fina linha de neve se soltou e subiu. Subiu rente ao chão, a passo de gente, desenhando uma curva preguiçosa, e Sefter percebeu que o vento que lhe batia no rosto vinha exatamente do outro lado. A linha durou o tempo de duas respirações e se desfez.
+Kedran não respondeu. Já tinha o arco na mão e examinava a encosta da base ao topo, procurando o que se procura primeiro quando se vive longe de tudo: fumaça, pegadas, a mancha escura de uma pessoa parada contra a neve. Sefter fez o mesmo. Havia a crista, havia o céu cinzento atrás dela, e do meio da encosta uma fina linha de neve se soltou e subiu. Subiu rente ao chão, a passo de gente, desenhando uma curva preguiçosa, e Sefter percebeu que o vento que lhe batia no rosto vinha exatamente do outro lado. A linha durou o tempo de duas respirações e se desfez.
 
 — Vocês viram a neve? — perguntou, baixinho. — Subiu a encosta, bem ali.
 
@@ -42,11 +42,11 @@ Sefter virou o rosto para sentir o vento na outra bochecha e apontou para a enco
 
 — Ela acha que precisa de mim. É outra coisa.
 
-Bera parou de rosnar no meio da frase, sem diminuir aos poucos, como uma porta que se fecha. Baixou o pescoço, cheirou o chão e voltou à trilha do sarnak de focinho baixo, sem mais nada. Kedran ainda ficou um instante olhando a encosta antes de segui-la. Quando andaram de novo, Sefter reparou que o irmão olhava para trás a cada vinte passos, e que Klafres, que não tinha olhado para trás nenhuma vez em toda a manhã, tinha começado a olhar também.
+Bera parou de rosnar no meio da frase, sem diminuir aos poucos, como uma porta que se fecha. Baixou o pescoço, cheirou o chão e voltou à trilha do sarnak de focinho baixo, sem mais nada. Kedran demorou um instante a segui-la. Quando andaram de novo, Sefter reparou que o irmão olhava para trás a cada vinte passos, e que Klafres, que não tinha olhado para trás nenhuma vez em toda a manhã, tinha começado a olhar também.
 
-Desceram por um pinhal ralo onde cada galho carregava uma almofada de neve, e a cada passo uma delas se soltava com uma pancada surda, de modo que a mata parecia se desmanchar aos poucos ao redor deles. O sol não aparecia. Havia só uma claridade leitosa que vinha de todo lado e apagava as sombras, e tudo ficava da mesma cor, o tronco, a pedra, a manga do irmão, de maneira que a única forma de medir a distância era pelo som da água, que crescia à frente, correndo escondida debaixo de uma pele fina de gelo.
+Desceram por um pinhal ralo, onde os galhos largavam neve em pancadas surdas. Sem sol, tudo ficava da mesma cor, o tronco, a pedra, a manga do irmão, e a única forma de medir a distância era pelo som da água, que crescia à frente, debaixo de uma pele fina de gelo.
 
-A curva de baixo era um alargamento do riacho onde a água, correndo mais devagar, tinha criado uma planície de gelo cinzento, rodeada de rochas e de arbustos de baga-do-inverno com os frutos escuros ainda presos nos galhos. O sarnak estava na margem oposta, imóvel, a pelagem grossa quase da cor das pedras molhadas, o grande corpo virado de lado para o vento. Kedran apontou o desenho do terreno com dois dedos. Sefter entendeu antes de ele dizer: o vento vinha de lá, portanto o bicho não sentiria quem estivesse do lado de cá da curva, e quem ficasse na saída do alargamento seria o único a ter o riacho inteiro à frente.
+A curva de baixo era um alargamento do riacho onde a água corria mais devagar, debaixo de um gelo cinzento. O sarnak estava na margem oposta, imóvel, a pelagem grossa quase da cor das pedras molhadas. Kedran apontou o desenho do terreno com dois dedos, e Sefter entendeu antes de ele dizer: o vento vinha de lá, o bicho não sentiria quem estivesse do lado de cá, e quem ficasse na saída teria o riacho inteiro à frente.
 
 — Você fica na saída, Sef.
 
@@ -56,7 +56,7 @@ A curva de baixo era um alargamento do riacho onde a água, correndo mais devaga
 
 — Esse tio aí é melhor em contar vantagem — disse Klafres. — Vai, rapaz, antes que seu irmão mude de ideia.
 
-Sefter foi. Rastejou até a saída entre duas pedras, com o arco embaixo do corpo para que a corda não molhasse, e esperou. A neve entrava pela manga e pelo colarinho e derretia contra a pele. Do esconderijo ele via o gelo do alargamento fendido em placas cinzentas por geadas antigas, e debaixo delas a água passava com um ruído de pano sendo rasgado devagar. Um passarinho de peito cinzento pousou numa baga-do-inverno a três passos, bicou um fruto escuro que se desfez em polpa azul, olhou para o homem deitado entre as pedras sem demonstrar a menor preocupação e voou. Ouviu, do outro lado, Kedran e Klafres abrirem o semicírculo, Bera latindo uma vez, curto, e viu o sarnak levantar a cabeça pesada e depois o corpo inteiro. Ele correu para onde havia mais espaço, que era onde Sefter estava.
+Sefter foi. Rastejou até a saída entre duas pedras, com o arco embaixo do corpo para que a corda não molhasse, e esperou. A neve entrava pela manga e pelo colarinho e derretia contra a pele. Do esconderijo ele via o gelo do alargamento fendido em placas cinzentas por geadas antigas, e debaixo delas a água passava com um ruído de pano sendo rasgado devagar. Um passarinho de peito cinzento pousou numa baga-do-inverno a três passos, bicou um fruto escuro que se desfez em polpa azul, olhou para o rapaz deitado entre as pedras sem demonstrar a menor preocupação e voou. Ouviu, do outro lado, Kedran e Klafres abrirem o semicírculo, Bera latindo uma vez, curto, e viu o sarnak levantar a cabeça pesada e depois o corpo inteiro. Ele correu para onde havia mais espaço, que era onde Sefter estava.
 
 O primeiro tiro pegou no ombro. Sefter viu a flecha atingir o ombro antes de ouvir o grunhido, e o sarnak não caiu nem diminuiu. Veio ainda mais depressa, num galope torto por causa da pata ruim, e Sefter armou o segundo tiro com os dedos duros de frio, atirou, errou por uma palma, e rolou para o lado quando o bicho passou a dois passos dele, com o bafo quente e o cheiro de couro molhado. Atrás vinham Kedran correndo e Bera em disparada. O sarnak mudou de rumo, atravessou o alargamento direto pelo gelo e, no meio, onde uma nascente mantinha a camada fina, o gelo cedeu com um estalo longo e sem pressa.
 
@@ -76,7 +76,7 @@ Kedran chegou à beira um passo depois dele e olhou para um lado e para o outro,
 
 — Sef, espera!
 
-Sefter já tinha largado o arco. Tirou a corda de couro que carregava a tiracolo, amarrou uma ponta na cintura e a outra no tronco de um arbusto de baga-do-inverno, e entrou no gelo de joelhos, de barriga, devagar, com os braços abertos como Kedran tinha ensinado a todos eles quando eram pequenos. O gelo gemia sob o peito. A cada palmo, Bera olhava para ele e tentava um movimento e afundava mais.
+Sefter já tinha largado o arco. Tirou a corda de couro que carregava a tiracolo, amarrou uma ponta na cintura e a outra no tronco de um arbusto de baga-do-inverno, e entrou no gelo de joelhos, de barriga, com os braços abertos como Kedran tinha ensinado a todos eles quando eram pequenos. O gelo gemia sob o peito. A cada palmo, Bera olhava para ele e tentava um movimento e afundava mais.
 
 — Se você quebrar essa camada, eu não vou te tirar — disse Kedran, atrás dele.
 
@@ -108,25 +108,25 @@ Sefter mexeu os dedos. Eles responderam devagar, desajeitados, de longe. Do outr
 
 — Eu vi, Sef. — Kedran tossiu e cuspiu água. — Quando você entra, eu tenho que entrar atrás. Você nunca pensa nisso.
 
-— Fiz. Achei que você viria.
+— Pensei. Achei que você viria.
 
 — É isso que me irrita.
 
-Sefter quis rir e saiu só um tremor. Apertou Bera contra a barriga e esfregou o pelo duro do flanco, devagar, como o irmão tinha mandado.
+Sefter quis rir e saiu só um tremor. Apertou Bera contra a barriga e esfregou o pelo duro do flanco como o irmão tinha mandado.
 
 — Se você não tivesse entrado, eu ia deixar a Bera ali — continuou Kedran. — Aquele sarnak dá carne pra oito até o degelo. Eu já tinha escolhido.
 
-Sefter olhou para ele. O irmão olhava para o céu, onde a lua menor tinha finalmente sumido no cinza. Depois olhou para o casaco de pele de sarnak, o melhor que a família tinha, que Kedran tirara sem pensar e que agora estava encharcado em volta do bicho que ele dizia ter deixado.
+O irmão olhava para o céu, onde a lua menor tinha finalmente sumido no cinza. Depois olhou para o casaco de pele de sarnak, o melhor que a família tinha, que Kedran tirara sem pensar e que agora estava encharcado em volta do bicho que ele dizia ter deixado.
 
-— Você nunca me deixou pegar esse casaco.
+— Faz dois invernos que eu peço esse casaco.
 
-— Você estraga tudo que pega.
+— E faz dois invernos que eu lembro da manga que você queimou no seu.
 
 Sefter sentiu o coração de Bera, rápido e miúdo, batendo contra a barriga.
 
 — E os seus dedos? Você mandou eu falar.
 
-Kedran enfiou as mãos debaixo dos braços, devagar, como quem não quer que se note.
+Kedran enfiou as mãos debaixo dos braços, disfarçando, para que ninguém notasse.
 
 — Tão mexendo. Agora cuida dela.
 
@@ -144,13 +144,9 @@ Kedran virou a cabeça e ficou olhando junto dele.
 
 — Pode ter rasgado a bota. Não sei.
 
-— Cadê a outra marca, então?
+— E ele foi embora voando, Ked? Não tem uma marca antes nem depois, e a crosta tá inteira até a margem.
 
-Kedran olhou ao longo da borda. A crosta nova corria intacta até a margem, sem uma marca à frente nem atrás.
-
-— Deve estar embaixo de nós.
-
-— Mas não tem nada aqui.
+Kedran olhou ao longo da borda, devagar, até onde dava para ver, e não achou o que responder.
 
 — A gente não vai quebrar o rio inteiro pra procurar. Vamos tirar a carne daqui. — Ele se apoiou nos cotovelos. — E nem uma palavra disso lá dentro. A tia já tem com que se preocupar.
 
@@ -166,7 +162,7 @@ Klafres contornou o alargamento pela margem, arrastando a carcaça pelo gancho, 
 
 Kedran, que já se abaixava para pegar Bera no colo, não respondeu.
 
-Amarraram o sarnak sobre o couro que Klafres trazia enrolado nas costas, para servir de trenó, e voltaram devagar, com Klafres e Sefter puxando alternadamente e Kedran de capuz erguido, andando atrás, com Bera nos braços como uma criança de pernas compridas. Quando passaram do alargamento para a mata de pinho-de-resina-clara, Klafres cortou um galho baixo e foi arrastando pelo chão atrás do trenó, apagando o desenho dos patins. Sefter já tinha feito aquilo mais vezes do que podia contar. Ninguém jamais lhe disse a razão, e ele nunca perguntou. Fazia parte do caminho de casa como parte do caminho era a pedra com a marca de fogo, o toco partido, a árvore caída que se atravessava por cima.
+Amarraram o sarnak sobre o couro que Klafres trazia enrolado nas costas, para servir de trenó, e voltaram arrastando as botas, com Klafres e Sefter puxando alternadamente e Kedran de capuz erguido, andando atrás, com Bera nos braços como uma criança de pernas compridas. Na mata de pinho-de-resina-clara, Klafres cortou um galho baixo e foi arrastando atrás do trenó, apagando o desenho dos patins. Sefter já tinha feito aquilo mais vezes do que podia contar, e ninguém nunca lhe dissera a razão. Fazia parte do caminho de casa, como a pedra com a marca de fogo.
 
 Klafres tinha ficado para trás, cortando outro galho para a trilha, e Sefter, na corda do trenó, esperou que a distância crescesse.
 
@@ -190,11 +186,11 @@ Kedran ajeitou Bera no braço esquerdo e pousou a mão direita, pesada e ainda �
 
 Atrás deles, a encosta alta do norte continuava lisa e sem sinal algum.
 
-O cheiro de fumaça de casca-de-fogo chegou antes do abrigo, doce e escuro, e com ele a luz do fim da tarde, que fazia a neve da ravina passar do branco ao azul e escurecer devagar nos cantos. O vento fazia na boca estreita da ravina um som fundo e contínuo, como alguém soprando por cima de um jarro enorme, e a família tinha aprendido a falar por baixo dele.
+O cheiro de fumaça de casca-de-fogo chegou antes do abrigo, doce e escuro, quando a neve da ravina já passava do branco ao azul. O vento fazia na boca estreita um som fundo e contínuo, o de alguém soprando por cima de um jarro enorme, e a família tinha aprendido a falar por baixo dele.
 
-O abrigo ficava ao fundo, onde uma laje de pedra avançava sobre o chão como um telhado, e os lados estavam fechados com troncos de pinho, peles esticadas e blocos de torrão cobertos de musgo-de-frio, que segurava o calor e nunca apodrecia. Era o terceiro inverno que voltavam àquele lugar. Nos galhos baixos, ao lado da entrada, pendiam tiras de carne escura em varais de corda, endurecidas pelo frio e pela fumaça, e sob uma delas um balde de água tinha criado uma pele de gelo que Litara quebrava todas as manhãs com um dedo e muita solenidade. Dentro, o fogo ardia numa cova de pedras e queimava casca-de-fogo, que dá brasa por muito tempo e fumaça fina o bastante para se perder entre os galhos da mata antes de chegar ao céu. Do lado de fora só se via a boca baixa da entrada, com uma pele de sarnak presa em cima.
+Era o terceiro inverno que voltavam àquele lugar. O abrigo ficava ao fundo, debaixo de uma laje que avançava como um telhado, fechado dos lados com troncos, peles e torrões cobertos de musgo-de-frio. Perto da entrada pendiam tiras de carne em varais de corda, e sob uma delas um balde de água criava toda noite uma pele de gelo que Litara quebrava com um dedo e muita solenidade. O fogo de casca-de-fogo ardia dentro, numa cova de pedras, e a fumaça era fina o bastante para se perder entre os galhos antes de chegar ao céu.
 
-Mentesra foi a primeira a aparecer. Alta, magra, o lenço cobrindo parte das tranças, saiu da pele da entrada com uma panela de água quente nas mãos e olhou primeiro para o embrulho nos braços de Kedran, depois para o rosto de Kedran, depois para as mangas encharcadas de Sefter, e apenas então para o trenó.
+A tia Mentesra, mulher de Klafres, foi a primeira a aparecer. Alta, magra, o lenço cobrindo parte das tranças, saiu da pele da entrada com uma panela de água quente nas mãos e examinou primeiro o embrulho nos braços de Kedran, depois o rosto dele, depois as mangas encharcadas de Sefter, e só então o trenó.
 
 — Quem caiu? Foi o gelo da curva? — perguntou, sem tirar os olhos do embrulho.
 
@@ -202,11 +198,11 @@ Mentesra foi a primeira a aparecer. Alta, magra, o lenço cobrindo parte das tra
 
 — Entra com ela. Perto do fogo, mas não em cima, que se esquentar depressa demais ela não aguenta. — Os olhos dela voltaram às mangas de Sefter, e a boca se apertou. — E o seu irmão que tire essa roupa antes que congele nele.
 
-Ela passou a panela e um pano seco a Kedran. Depois voltou para dentro. Sefter reparou nisso como reparava sempre, sem comentar. A mão de Kedran, quando ele pegou o pano, ficou um instante parada no ar, e Kedran o jogou no peito de Sefter com uma expressão que dizia exatamente o que a tia tinha evitado dizer.
+Ela passou a panela e um pano seco a Kedran. Depois voltou para dentro. A mão de Kedran, quando ele pegou o pano, ficou um instante parada no ar, e Kedran o jogou no peito de Sefter com uma expressão que dizia exatamente o que a tia tinha evitado dizer.
 
-Lá dentro cheirava a fumaça, a couro e a gordura quente, e a luz do fogo subia e descia nas peles do teto, de modo que o abrigo parecia respirar. Havia colchões de ramos de pinho forrados com mantas pesadas, um saco de raiz já pela metade, as facas penduradas num cordão pela ordem do tamanho, e em cada canto uma coisa que alguém tinha feito para si: a flauta de osso de Klafres, a bolsa de contas de Nefestra, o par de luvas remendadas que Sefter nunca deixava longe. Maltaren estava sentado do lado do fogo, afiando uma ponta de lança numa pedra, e ergueu os olhos quando entraram. Era um homem de ombros largos, a pele escura vincada pelo frio, o cabelo curto já cinza nas laterais, e as cicatrizes dos braços cruzavam-se por baixo das mangas arregaçadas como os veios numa pedra. Olhou para a cátila, olhou para os rostos dos três, e só depois, devagar, olhou para a carne que Klafres arrastava pela entrada.
+Lá dentro cheirava a couro e gordura quente, e a luz do fogo subia e descia nas peles do teto, de modo que o abrigo parecia respirar. Em cada canto havia uma coisa que alguém tinha feito para si: a flauta de osso de Klafres, a bolsa de contas de Nefestra, o par de luvas remendadas que Sefter nunca deixava longe. O pai estava sentado junto ao fogo, afiando uma ponta de lança, e ergueu os olhos quando entraram. Maltaren era um homem de ombros largos, o cabelo curto já cinza nas laterais, os braços cruzados de cicatrizes. Viu a cátila, os rostos dos três, e só depois a carne que o irmão arrastava pela entrada.
 
-— Por Jesed. Eu pedi carne para o inverno, não um mergulho. — Olhou da cátila embrulhada para as mangas de Sefter. — Quem foi atrás de quem dessa vez?
+— Por Jesed. Eu pedi carne para o inverno, não um mergulho. — Apontou o queixo para as mangas de Sefter. — Quem foi atrás de quem dessa vez?
 
 — A Bera caiu e o Sefter foi buscar — disse Kedran. — Foi o gelo da nascente da curva. O tio tirou o sarnak. É o velho de pata ruim, pai. Dá três semanas.
 
@@ -224,11 +220,7 @@ Maltaren soltou a pedra de afiar.
 
 — Klafres, que negócio é esse da Bera rosnar pra encosta?
 
-— O rapaz viu a neve se mexer. Ela rosnou antes disso.
-
-— Foi o mesmo lugar?
-
-Klafres assentiu, e Maltaren olhou para o filho mais velho.
+— Rosnou antes de o rapaz ver a neve se mexer, e no mesmo lugar. Pergunta pro seu filho, que veio olhando pra trás o caminho inteiro.
 
 Kedran contou da crista, do rosnado que parou sozinho e da linha de neve que Sefter vira subir. Quando acabou, Maltaren ficou mais um tempo olhando para o fogo, a mão passando pela cicatriz do antebraço esquerdo.
 
@@ -236,37 +228,25 @@ Kedran contou da crista, do rosnado que parou sozinho e da linha de neve que Sef
 
 — Eu ouvi. Pode ser vento — disse Maltaren, tirando a mão da cicatriz. — Pode não ser. — Levantou-se, sem pressa. — A primeira vigia é minha. Até eu voltar, nada de fogo alto.
 
-Mentesra parou de mexer a panela por um instante e continuou. Sefter, perto do fogo, olhou para a pele da entrada enquanto tirava as botas. Nefestra apareceu ao lado dele com uma tábua apoiada contra o quadril, presa pela única mão.
+Mentesra parou de mexer a panela por um instante e continuou. A prima, filha de Klafres e Mentesra, apareceu ao lado de Sefter, que ainda tirava as botas, com uma tábua apoiada contra o quadril, presa pela única mão.
 
 — A carne vai esfriar — disse. — A pele precisa ser tirada antes.
 
 Ele largou as botas e foi.
 
-A tábua de esfolar tinha dois ganchos de osso presos em cima que Klafres tinha entalhado para ela no segundo inverno, e Nefestra a usava de um jeito que Sefter nunca conseguira reproduzir, prendendo a pele num gancho e puxando o couro contra o outro, de modo que a única mão que lhe restava fazia o trabalho de duas. Era pálida, magra, com as feições finas de quem já nasceu decidida a notar tudo, e a manga vazia do lado esquerdo estava dobrada e presa por um nó de couro. Ela esfolava em silêncio, com a língua entre os dentes, e só voltou a falar quando Sefter se colocou do outro lado do sarnak com a faca.
+Klafres tinha entalhado dois ganchos de osso na tábua para ela, no segundo inverno, e Nefestra prendia a pele num e puxava o couro contra o outro, de modo que a única mão fazia o trabalho de duas. Era pálida, magra, com as feições finas de quem já nasceu decidida a notar tudo, e a manga vazia do lado esquerdo estava dobrada e presa por um nó de couro. Esfolava em silêncio, com a língua entre os dentes, e só voltou a falar quando Sefter se colocou do outro lado do sarnak com a faca.
 
 — E dessa vez a água chegou até onde? — perguntou Nefestra, olhando as mangas dele.
 
-— Só molhou o braço.
+— Só molhou o braço. E antes que você comece, da outra vez também não foi nada, só deu no joelho.
 
-— Foi o que você disse ontem pro meu pai, que da outra vez a água só deu no joelho.
-
-— Porque deu no joelho.
-
-— Foi até a cintura. Eu tava em cima da pedra.
-
-— Você me viu levantar. Não me viu cair.
-
-— Quando você levantou, a água tava na cintura. E ninguém grita daquele jeito por causa de um joelho.
-
-— Você tá inventando o grito.
-
-— Pergunta pro meu pai.
+— Foi até a cintura. Eu tava em cima da pedra e vi você levantar. Ninguém grita daquele jeito por causa de um joelho, Sef. Se não acredita em mim, pergunta pro meu pai.
 
 Atrás deles, do fogo, a voz de Klafres alcançou a conversa sem esforço.
 
 — Foi até o queixo — disse. — Eu lembro do grito.
 
-— Gritei porque a água estava fria!
+— Gritei porque a água tava fria!
 
 — Gritou uma coisa que a Mentesra não gostaria que eu repetisse.
 
@@ -274,15 +254,11 @@ Atrás deles, do fogo, a voz de Klafres alcançou a conversa sem esforço.
 
 — Essa pele paga o sal até o fim do inverno — disse Klafres, olhando o couro como quem confere moeda. — Se o homem do sal não decidir que sarnak velho vale menos que sarnak novo.
 
-— Vai decidir, sim — disse Sefter. — Cobra o dobro porque a gente é Sem-Nome. Eu ouvi ele falar que quem não tem Casa aceita qualquer preço.
-
-— Não devia cobrar mais só por isso — disse Kedran.
-
-— Mas cobra. E ainda acha que faz favor.
+— Vai decidir, sim — disse Sefter. — Cobra o dobro porque a gente é Sem-Nome, e ainda acha que faz favor. Eu ouvi ele falar que quem não tem Casa aceita qualquer preço.
 
 — Eu odeio o homem do sal — disse Nefestra, e raspou a pele com mais força.
 
-— Na próxima vez, diz que a pele não vale grande coisa, que quase deixou o bicho na neve — disse Klafres. — Deixa o homem do sal querer provar que você tá errado. Vai acabar pagando mais.
+— Na próxima vez, diz que quase deixou o bicho na neve, que a pele não vale grande coisa. Deixa o homem querer provar que você tá errado. Vai acabar pagando mais.
 
 — Klafres — disse Mentesra, do balde, sem se virar. — Não ensina a mentir ao menino.
 
@@ -296,17 +272,13 @@ Sefter esperou que os adultos se ocupassem do fogo e baixou a voz, sem tirar os 
 
 — Do sarnak?
 
-— De gente. Pé descalço, debaixo do gelo. Maior que o meu.
+— De gente. Pé descalço, maior que o meu, debaixo do gelo. Dava pra ver até as rugas da sola, os cinco dedos juntos.
 
 Nefestra não parou o gancho.
 
-— O tio Maltaren tem o pé maior que o seu.
+— Do tio Maltaren não é, porque o tio usa bota até pra dormir. O pé do meu pai é largo, e o seu abre pra fora quando você corre. — Ela puxou o couro com um estalo molhado. — Você viu a sola inteira mesmo?
 
-— Não é dele.
-
-— Eu sei. O tio usa bota até pra dormir. O pé do meu pai é largo e o seu abre pra fora quando corre. — Ela puxou o couro com um estalo molhado. — Você conseguiu ver a sola inteira?
-
-— Vi até as rugas. Os cinco dedos juntos.
+— Inteira.
 
 — E era maior que o pé do Kedran?
 
@@ -324,13 +296,13 @@ Nefestra não parou o gancho.
 
 Voltou a puxar a pele.
 
-Nefestra sempre soube em que ordem as coisas aconteciam à noite, e naquela noite a ordem foi a de sempre: primeiro o caldo, depois a conversa dos adultos, depois Jelatira. O caldo era de sarnak com raiz seca e baga-do-inverno cozida na gordura até virar um molho escuro e azedo, que Litara cuspia toda vez que a colher chegava perto e logo em seguida estendia a mão para pedir mais. No meio da refeição, a menina puxou a roupa da tia Mentesra e avisou "ia, xixi". Mentesra a levou ao potinho de madeira atrás da pele da cama, mas já era tarde para o pano preso por baixo da túnica. Trocou o tecido e o musgo-de-frio seco que guardava dobrado dentro dele, pendurou o pano molhado para lavar e voltou à sopa, enquanto Litara dizia "queio comê" toda vez que a colher se afastava. Quando voltou, Klafres escondeu o rosto atrás da tigela e perguntou para onde a menina tinha ido. Litara deu a volta nele, bateu com a mão na perna do tio e saiu correndo em passinhos curtos, rindo tanto que precisou se segurar na pele da cama. Klafres fingiu procurá-la do lado errado até ela gritar "Io! Aqui!". Mentesra teve de chamá-la duas vezes para que voltasse a comer. O toco do braço doía. Doía sempre no começo do frio, uma dor funda e sem forma, que ela já sabia atravessar sentada, com o corpo um pouco inclinado para o lado onde o fogo batia, e que não contava a ninguém porque a mãe ia querer fazer alguma coisa a respeito.
+Nefestra sempre soube em que ordem as coisas aconteciam à noite, e naquela a ordem foi a de sempre: primeiro o caldo, depois a conversa dos adultos, depois a vovó. Litara cuspia o caldo de baga-do-inverno toda vez que a colher chegava perto e logo estendia a mão pedindo mais. No meio da refeição puxou a roupa da tia e avisou "ia, xixi", já tarde para o pano preso por baixo da túnica, e Mentesra trocou o tecido e o musgo-de-frio seco antes de voltar à sopa. Quando a menina voltou, Klafres escondeu o rosto atrás da tigela e perguntou onde ela tinha ido parar. Litara bateu na perna do tio e saiu em passinhos curtos, rindo tanto que precisou se segurar na pele da cama, e Klafres a procurou do lado errado até ela gritar "Io! Aqui!". O toco do braço doía, como sempre no começo do frio, e Nefestra ficou sentada com o corpo um pouco inclinado para o lado do fogo, sem contar a ninguém, porque a mãe ia querer fazer alguma coisa a respeito.
 
 Do lugar dela, perto da entrada, via o abrigo inteiro: Kedran e o tio Maltaren conversando em voz baixa sobre a vigia, o pai tentando convencer a mãe de que o caldo precisava de mais sal, a mãe respondendo que o sal tinha de durar até o fim do inverno, e Sefter encolhido ao lado do fogo com os braços ainda vermelhos até o cotovelo. Ela os contou, como contava toda noite sem decidir fazê-lo: o pai, a mãe, o tio Maltaren, Kedran, Sefter, a avó, Litara e ela. Oito pessoas e uma cátila, e a conta fechou. Bera dormia embrulhada, a cabeça nos pés de Litara. Pela fresta do telhado de peles entrava a luz da lua maior, inteira e cor de osso, que desenhava uma risca fina sobre os cobertores. Nefestra gostava dessa risca. Todas as noites ela se movia um pouco, e dava para saber a hora pela distância em que ficava da perna de Kedran.
 
 Maltaren comeu de pé, depressa, e saiu para a primeira vigia sem dizer palavra. A pele da entrada balançou com o vento e o frio entrou e saiu. A mãe encheu a tigela de Kedran duas vezes e a de Sefter uma, sem olhar para ele. Nefestra conhecia aquele olhar que a mãe não dava como conhecia as marcas do próprio canto, e já tinha parado de pedir que ela desse. Sefter fingia não ver e fazia mais barulho do que o preciso.
 
-Jelatira só desceu para perto do fogo depois que todos tinham comido. Era uma velha pequena, quase sem corpo debaixo das peles, os cabelos brancos em tranças finas até a cintura, e andava com um bastão de pinho cuja ponta o uso tinha lixado até virar um pequeno espelho de madeira. Nefestra se mexeu para abrir espaço e Jelatira se sentou com um suspiro de quem arruma as juntas uma por uma.
+A vovó Jelatira, mãe do tio Maltaren e do pai, só desceu para perto do fogo depois que todos tinham comido. Era uma velha pequena, quase sem corpo debaixo das peles, os cabelos brancos em tranças finas até a cintura, e andava com um bastão de pinho cuja ponta o uso tinha lixado até virar um pequeno espelho de madeira. Nefestra se mexeu para abrir espaço e Jelatira se sentou com um suspiro de quem arruma as juntas uma por uma.
 
 — Esse sarnak não era tão velho quanto vocês dizem — falou. — Velho de verdade não se deixa apanhar por três homens e uma bola de pelo.
 
@@ -338,11 +310,7 @@ Jelatira só desceu para perto do fogo depois que todos tinham comido. Era uma v
 
 — Estou sendo generosa.
 
-— Vovó — disse Sefter —, conta uma.
-
-— Já contei todas. Até as que inventei no caminho, e vocês acreditaram.
-
-— Conta a dos tarraks.
+— Vovó — disse Sefter —, conta a dos tarraks.
 
 Klafres gemeu, sem convicção.
 
@@ -352,7 +320,7 @@ Klafres gemeu, sem convicção.
 
 — É a que ela mais muda — disse Nefestra. — Da última vez eram nove tarraks e o vento vinha do sul.
 
-Jelatira virou a cabeça devagar.
+Jelatira virou a cabeça.
 
 — Foi assim que eu contei?
 
@@ -372,7 +340,25 @@ Jelatira riu, uma risada baixa e rouca.
 
 — Você.
 
-— Então ensinei certo. A menina foi para baixo. Chamava-se Elis, não era filha de ninguém importante e conhecia a cidade por dentro, por onde corria a água e por onde as pessoas não iam. Levou uma lamparina pequena e, a cada pessoa que encontrava no escuro, passava a luz de mão em mão para que a seguisse. Dizem que quando saíram do outro lado, depois de tanto escuro, estavam em número exato, e do lado de fora esperavam tarraks selados. Um para cada pessoa que saiu. Nem um a mais, nem um a menos. E até hoje ninguém sabe quem os deixou ali.
+— Então ensinei certo. A menina foi para baixo. Chamava-se Elis, não era filha de ninguém importante e conhecia a cidade por dentro, por onde corria a água e por onde as pessoas não iam. Levou uma lamparina pequena e, a cada pessoa que encontrava no escuro, passava a luz de mão em mão para que a seguisse.
+
+Foi aí que Bera começou a bater o queixo. Tremia dentro do embrulho com tanta força que os pés de Litara sacudiam junto, soltou um gemido fino e ficou arquejando, de boca aberta e língua de fora.
+
+— Bê? — disse Litara, e puxou o pé para olhar.
+
+Sefter já estava de joelhos. Pôs a mão no focinho, que de tarde era gelo, e a tirou depressa.
+
+— Tá quente. Ked, o nariz dela tá pegando fogo.
+
+— É a água que ela engoliu — disse Kedran, sem se mexer, e no instante seguinte já estava do outro lado do fogo com a tigela de chá de casca. — Segura a cabeça dela no teu colo. Não aperta a garganta.
+
+— Se essa cátila morrer depois de eu puxar aquele sarnak sozinho, vou achar que foi desaforo — disse Klafres, mas foi buscar mais uma pele.
+
+A tia molhou um pano e o estendeu para Kedran, não para Sefter, e Sefter o pegou assim mesmo, no meio do caminho. Bera lambeu o chá, cuspiu metade e aceitou o resto. Jelatira esperou que a cabeça dela se ajeitasse no colo do rapaz.
+
+— Continua, vovó — pediu ele, sem levantar os olhos. — Se a senhora parar, ela fica escutando o vento.
+
+— Ela fica escutando é você fungar. — A velha puxou as peles sobre os joelhos. — Onde eu tava? Na lamparina. Dizem que quando saíram do outro lado, depois de tanto escuro, estavam em número exato, e do lado de fora esperavam tarraks selados. Um para cada pessoa que saiu. Nem um a mais, nem um a menos. E até hoje ninguém sabe quem os deixou ali.
 
 — O vento — disse Sefter.
 
@@ -386,7 +372,7 @@ Jelatira riu, uma risada baixa e rouca.
 
 — Falo o que me contaram — disse Jelatira, sem se ofender. — Essa parte nunca mudou. O número de tarraks muda, o vento também, mas toda vez que me contavam tinha um pra cada pessoa.
 
-Nefestra ficou com essa frase na cabeça. Ela a tinha ouvido em algum outro lugar, e levou um instante para achar onde. Passou os dedos da mão que tinha pelo cabelo, como fazia para ajudar a memória, e a achou: estava na canção. Na canção da Litara, no terceiro verso. Um pra cada um. Olhou de rosto em rosto, e a conta fechou outra vez. Depois olhou para Jelatira, que ajeitava as peles sobre os joelhos, e pensou em perguntar. Foi Sefter quem falou antes, num tom casual demais, olhando o fogo.
+Nefestra ficou com essa frase na cabeça. Ela a tinha ouvido em algum outro lugar, e levou um instante para achar onde. Passou os dedos da mão que tinha pelo cabelo, como fazia para ajudar a memória, e a achou: estava na canção. Na canção da Litara, no terceiro verso. Um pra cada um. Contou de rosto em rosto, e a conta fechou outra vez. Depois olhou para Jelatira, que ajeitava as peles sobre os joelhos, e pensou em perguntar. Foi Sefter quem falou antes, num tom casual demais, olhando o fogo.
 
 — Vovó, o homem do sal diz que onde passa Polar sobra desgraça. Mas essa menina salvou um monte de gente.
 
@@ -427,7 +413,7 @@ e nenhum fica no chão.
 Dorme, ramalé, dorme,
 que a noite é longa e eu estou.
 
-Ninguém na família sabia o que era ramalé. Jelatira jurava que as mais velhas já cantavam assim, com aquele nome que ninguém sabia a quem se referia, e que a canção sempre acabara naquele fio suspenso, no meio de uma frase. Nefestra, que tinha ouvido a mesma canção em mais de mil noites e conhecia cada uma delas, escutava como quem confere uma conta. Litara, entre dois bocejos, chegou ao eu estou e adormeceu na palavra.
+Ninguém na família sabia o que era ramalé. Jelatira jurava que as mais velhas já cantavam assim, com aquele nome que ninguém sabia a quem se referia, e que a canção sempre acabara naquele fio suspenso, no meio de uma frase. Nefestra, que tinha ouvido a mesma canção em mais de mil noites e conhecia cada uma delas, escutava contando os versos. Litara, entre dois bocejos, chegou ao eu estou e adormeceu na palavra.
 
 — A senhora mudou — sussurrou Nefestra.
 
@@ -449,7 +435,7 @@ Ninguém na família sabia o que era ramalé. Jelatira jurava que as mais velhas
 
 — Até na parte que eu esqueço?
 
-Nefestra apertou a boca. Ficou olhando para a mecha branca de Litara, tão clara contra o cabelo escuro, para o pé da menina em cima do focinho de Bera, para a mão de Jelatira que ainda fazia o carinho, devagar, e agora cantarolava só a melodia. A melodia chegou ao fim da quinta linha e parou no mesmo lugar onde parava sempre. Nefestra esperou. O silêncio durou o tempo de uma respiração.
+Nefestra apertou a boca. Ficou olhando para a mecha branca de Litara, tão clara contra o cabelo escuro, para o pé da menina enfiado debaixo da orelha de Bera, para a mão de Jelatira que ainda fazia o carinho e agora cantarolava só a melodia. A melodia chegou ao fim da quinta linha e parou no mesmo lugar onde parava sempre. Nefestra esperou. O silêncio durou o tempo de uma respiração.
 
 — A senhora sempre para em eu estou.
 
@@ -459,7 +445,7 @@ Jelatira retomou a melodia, sem acrescentar palavra.
 
 — Então termina pra mim, menina.
 
-Do lado de fora, o vento passou pelo teto de peles e fez a risca de lua tremer sobre o cobertor. Muito longe, no riacho, o gelo estalou uma vez, comprido, como uma porta pesada se abrindo numa casa vazia, e o cheiro de carne defumada desceu dos varais com a corrente fria. Aos pés de Litara, Bera abriu os olhos e ergueu as orelhas na direção da entrada. Ficou assim por um instante, sem rosnar. Nefestra olhou o fogo. A avó parava ali todas as noites, e todas as noites a canção ficava pendurada no ar, e ela estava cansada de ver coisa pendurada.
+Do lado de fora, o vento passou pelo teto de peles e fez a risca de lua tremer sobre o cobertor. Muito longe, no riacho, o gelo estalou uma vez, comprido, como uma porta pesada se abrindo numa casa vazia, e o cheiro de carne defumada desceu dos varais com a corrente fria. No colo de Sefter, já sem tremer, Bera abriu os olhos e ergueu as orelhas na direção da entrada. Ficou assim por um instante, sem rosnar. Nefestra olhou o fogo. A avó parava ali todas as noites, e todas as noites a canção ficava pendurada no ar, e ela estava cansada de ver coisa pendurada.
 
 — Aqui — disse.
 

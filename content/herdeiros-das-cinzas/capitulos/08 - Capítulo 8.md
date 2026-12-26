@@ -1,4 +1,4 @@
-Kedran percebeu que a tosse de Litara tinha mudado antes de Nefestra chamá-lo. A menina estava deitada do outro lado do fogo, quase toda escondida sob a pele, e o som vinha em intervalos curtos. Horas antes, ela reclamara quando ele encostara na testa dela. Agora nem se mexia com a mão da prima sobre seu cabelo.
+Kedran percebeu que a tosse de Litara tinha mudado antes de Nefestra chamá-lo. Do outro lado do fogo a menina era só um volume miúdo debaixo da pele, e o som vinha dela em intervalos curtos, raspando, como unha em couro seco. Horas antes reclamara quando ele lhe encostara na testa. Agora nem se mexia com a mão da prima no cabelo.
 
 Lá fora o vento empurrava neve pela fresta entre as tábuas. Kedran continuou de joelhos junto à entrada, esperando ouvir outra vez os passos que talvez tivesse imaginado. Bera levantara a cabeça havia pouco. Ravira também. Mas a cátila voltara a dormir, e a moça permanecia encolhida perto da parede, com a perna ferida dobrada sobre a pele que recebera.
 
@@ -32,11 +32,11 @@ Sefter puxou a própria coberta até a cintura e começou a procurar a bolsa de 
 
 — Casca pra uma fogueira. Talvez duas pequenas — disse Kedran. — Mas a febre não tá passando.
 
-— A mãe usava folha-de-alívio pra febre — disse Nefestra. — Amassava na água e molhava um pano. A gente não trouxe nenhuma.
+— A mãe usava folha-de-alívio pra febre — disse Nefestra. — Amassava na água e molhava um pano. Eu vi ela separar, e ficou lá.
 
 Ravira se mexeu junto à entrada.
 
-— Ouvi tarraks e rodas durante a noite — disse Ravira. — Deve ter uma trilha de carga descendo a encosta. Se tiver posto de caravana por ali, pode ter erva seca.
+— Ouvi tarraks e rodas durante a noite. Deve ter uma trilha de carga descendo a encosta. Se tiver posto de caravana por ali, pode ter erva seca.
 
 Sefter ergueu a cabeça.
 
@@ -66,7 +66,7 @@ Ravira recebeu a frase sem resposta. Kedran pôs a tigela perto do fogo e voltou
 
 — A gente precisa descer mais — disse Sefter. — Pra onde o frio não pega desse jeito.
 
-— Mais pra baixo pode ter menos neve — concordou Nefestra. — Se a Litara conseguir passar uma noite sem esse vento, já ajuda.
+— Lá embaixo tem menos neve, o homem do sal falou — disse Nefestra, e puxou a coberta até o queixo da pequena. — Não quero que ela fique pegando vento. Ela não gosta.
 
 Kedran olhou para os dois.
 
@@ -78,7 +78,7 @@ Kedran olhou para os dois.
 
 Nefestra abriu a boca para defender Sefter, mas Litara tossiu outra vez e ela precisou ajeitar a menina. Esperou a crise passar antes de falar.
 
-— Não tô dizendo pra gente bater na porta de ninguém. Só não quero ficar subindo e descendo essas pedras enquanto ela piora.
+— Eu não falei pra bater na porta de ninguém! Só não quero ficar subindo e descendo pedra com ela assim. Olha a boca dela, Ked.
 
 — E como a gente vai saber se ainda tá indo pro sul com esse céu? — perguntou Sefter.
 
@@ -90,7 +90,7 @@ Kedran lembrava de Maltaren fazendo os dois irmãos se virarem tantas vezes na n
 
 — A trilha de carga vai pro leste primeiro — advertiu Ravira. — Depois dobra entre os morros. Eu conheço esta parte pelo rio. Além dela, não sei. Minha gente não descia até essas terras.
 
-Kedran olhou a irmã adormecida no colo de Nefestra. Não gostava de seguir uma rota porque não tinham outra escolha, mas já não havia alimento suficiente para esperar uma estação mudar.
+Kedran olhou a irmã adormecida no colo de Nefestra, a boca meio aberta e o peito subindo depressa demais. Não gostava de seguir um caminho só porque não havia outro, mas o saco de comida já dobrava vazio sobre si mesmo, e não dava para esperar a estação mudar.
 
 — Assim que clarear, vamos até a trilha e olhamos de longe. Se houver posto, ninguém se apresenta aos guardas. Se não der pra passar sem ser visto, procuramos outro caminho para continuar descendo.
 
@@ -106,7 +106,7 @@ Kedran empurrou uma das tábuas para o lado e olhou a noite. Não havia pegadas 
 
 A menina acordou choramingando quando a chama aumentou. Procurou com a mão a manga da prima e parou ali, cansada demais para terminar o gesto.
 
-Ao amanhecer, Ravira os ajudou a prender as peles nos sacos de viagem. Fê-lo sentada, com o joelho estendido, apertando os nós entre as mãos enquanto Kedran cortava uma tira de couro para reforçar a bolsa de Nefestra. Sefter observou os dois de perto. Queria desconfiar da moça. Também sabia que os nós estavam bem feitos.
+Ao amanhecer, Ravira os ajudou a prender as peles nos sacos de viagem. Fê-lo sentada, com o joelho estendido, apertando os nós entre as mãos enquanto Kedran cortava uma tira de couro para reforçar a bolsa de Nefestra. Sefter vigiava os dedos dela, e os nós saíam apertados e iguais, o que não o ajudava em nada.
 
 Ravira tentou romper uma tira de couro com os dentes, sem conseguir.
 
@@ -126,13 +126,13 @@ Kedran assentiu.
 
 Ela prendeu a faca à bota. Sefter acompanhou o gesto com os olhos.
 
-Saíram quando o céu perdeu o azul da noite. Litara estava enrolada numa pele seca, presa às costas de Kedran por duas faixas cruzadas. A cabeça pendia sobre o ombro dele, e, toda vez que ele ajustava as tiras, a menina soltava um som baixo de protesto. Nefestra caminhava ao seu lado e mantinha a mão sobre a perna da pequena, conferindo se o tecido a cobria. Sefter vinha com o galho de apoio, esforçando-se para não atrasar o grupo. Ravira seguia um pouco atrás, poupando a própria perna.
+Saíram quando o céu perdeu o azul da noite. Litara ia presa às costas de Kedran por duas faixas cruzadas, enrolada numa pele seca, com a cabeça caída sobre o ombro dele, e a cada vez que o irmão ajustava as tiras soltava um protesto baixo, quase só de ar. Nefestra caminhava ao lado com a mão sobre a perna da pequena, conferindo o tecido a cada curva. Atrás vinham Sefter, que se apoiava no galho e se esforçava para não atrasar ninguém, e Ravira, um pouco mais longe, poupando a própria perna.
 
 Bera era a única que parecia disposta a andar mais depressa. Cheirava os arbustos, voltava até Litara, encostava o focinho numa bota e depois disparava por alguns passos. Na primeira vez, Kedran esperou que a irmã risse do jeito apressado da cátila.
 
 A tosse respondeu no lugar dela.
 
-O terreno descia até um curso de água que atravessava o pinhal por baixo do gelo. Kedran passou primeiro, testando cada pedra com a ponta da bota. Depois ajudou Nefestra a cruzar. Sefter recusou a mão do irmão até escorregar no último apoio. Kedran o segurou pelo casaco, e o rapaz se endireitou resmungando.
+O terreno descia até um curso de água que atravessava o pinhal por baixo do gelo, borbulhando num lugar onde ninguém via. Kedran passou primeiro, provando cada pedra com a ponta da bota, e voltou para dar a mão a Nefestra. Sefter a recusou até escorregar no último apoio, e o irmão o pegou pela gola do casaco antes que o joelho batesse na água. O rapaz se endireitou resmungando.
 
 — Não falei nada — disse Kedran.
 
@@ -152,7 +152,7 @@ Ravira olhou para Litara adormecida.
 
 — Eu sei quem você vai carregar.
 
-Seguiram sem conversar. Perto do meio da manhã encontraram cinzas de uma fogueira pequena entre três pedras. O chão ainda estava escurecido, mas não havia calor sob a camada de neve que caíra por cima. Restava um galho carbonizado e uma tira de casca que alguém usara para alimentar o fogo. Kedran se agachou e procurou rastros. O vento passara por ali, apagando a parte do caminho que poderia dizer de onde a pessoa viera.
+Seguiram sem conversar, cada um ouvindo a própria respiração e a da menina. Perto do meio da manhã deram com três pedras pretas de fuligem e, no meio delas, um resto de fogueira. A neve que caíra por cima estava fria até o fundo. Sobravam um galho carbonizado e uma tira de casca, e o vento tinha levado o resto do caminho, de modo que não havia como saber de onde a pessoa viera nem para onde fora.
 
 — Alguém dormiu aqui? — perguntou Nefestra.
 
@@ -166,7 +166,7 @@ Ravira examinou as pedras.
 
 — Só se a fumaça subir. Olha o lado de onde veio o vento.
 
-Kedran se levantou. A observação era boa. Mesmo assim, não gostou de encontrar uma fogueira apagada tão perto do caminho que haviam escolhido.
+Kedran se levantou. A observação era boa, e isso não tornava melhor encontrar uma fogueira apagada tão perto do caminho que haviam escolhido.
 
 — Não vamos ficar.
 
@@ -194,7 +194,7 @@ Sefter olhou de novo para os homens junto ao portão.
 
 — Pra eles, andar sem nome já basta — respondeu Ravira. — Depois encontram um trabalho pra pagar a escolta, a comida e tudo que resolverem cobrar.
 
-O posto estava movimentado. Num dos abrigos, duas pessoas despejavam grãos escuros sobre uma lona e os separavam com pás de madeira. No outro, um homem recebia caixas pequenas e as marcava num livro preso a uma prancheta. Havia ferragens, rolos de fibras claras e, numa das caixas, um desenho de folha sobre um pano encerado.
+O posto fervia de gente e de cheiro. Num abrigo, duas pessoas despejavam grãos escuros sobre uma lona e os separavam com pás de madeira, levantando um pó que fazia uma delas espirrar. No outro, um homem recebia caixas pequenas e as marcava num livro preso a uma prancheta. Havia ferragens, rolos de fibras claras e, num canto, um pano encerado com o desenho de uma folha.
 
 — Podem ter remédio — falou Nefestra.
 
@@ -220,8 +220,6 @@ Sefter engoliu a resposta. Desde a travessia do riacho apoiava cada vez menos pe
 
 — Até a pedra quebrada, pelo lado das árvores. Nem um passo na estrada. Se alguém vier, faz aquele assobio que o pai usava na caça. Se chegar a ver os guardas de perto, já esperou demais.
 
-A lembrança do pai deu à ordem um peso que nenhum dos dois comentou.
-
 Kedran tocou a pequena bolsa de couro que guardava os restos das trocas feitas antes do ataque. Havia uma argola de metal, dois fechos e algumas tiras de couro seco. Valeriam comida em qualquer estrada onde alguém aceitasse negociar. Ali, mostrar a bolsa seria mostrar a mão de um homem sem garantidor. O guarda não precisava de motivo melhor para prendê-lo.
 
 Ravira olhou para a faca que carregava na bota.
@@ -240,23 +238,11 @@ Kedran pensou na testa rachada dela, na marca de corda retirada do pulso. Pensou
 
 — Não fala o nome de ninguém da minha família. E não vamos passar por aquele portão.
 
-Ravira assentiu.
-
-Ravira apontou para uma faixa escura entre as carroças de carga.
+Ravira assentiu. Um momento depois, apontou para uma faixa escura entre as carroças de carga.
 
 — Parece uma vala atrás da cerca. Se der pra passar por ali, chegamos perto das caixas sem entrar pelo portão.
 
-Desceram pelo lado mais escondido da estrada, pisando nas raízes e nas pedras para não deixar rastros na neve fofa. Nefestra os acompanhou com o olhar até perder os dois atrás da primeira carroça. Depois voltou a se sentar, acomodando Litara sobre a própria perna. A menina tentou abrir os olhos.
-
-— Ked? — chamou, quase sem voz.
-
-— Foi buscar uma coisa pra você — respondeu Nefestra. — Eu tô aqui.
-
-Litara tocou a bochecha dela com a mão molhada. O gesto lembrava a brincadeira de bater de leve no rosto dos adultos, mas a força desapareceu antes que chegasse ao segundo toque. Nefestra segurou os dedos pequenos e os encostou nos próprios lábios.
-
-— Quando ele voltar, você vai mostrar pra ele como morde a luva. Lembra? Ele sempre reclama.
-
-A menina não sorriu. Bera se deitou de lado junto às botas dela, oferecendo o pelo quente como se soubesse o que era necessário. Nefestra cobriu as duas com a ponta da pele.
+Desceram pelo lado mais escondido da estrada, pisando nas raízes e nas pedras para não deixar rastro na neve fofa. Kedran olhou para trás uma vez. Nefestra já se sentava com a pequena no colo, e Bera se deitava junto às botas das duas. Depois a primeira carroça as tirou da vista dele.
 
 Kedran e Ravira alcançaram o fundo do posto sem cruzar a estrada principal. Uma vala de escoamento corria entre a mata e a cerca baixa de madeira. Tiveram de avançar agachados, com as mãos na lama, até encontrar duas carroças estacionadas tão perto uma da outra que as rodas escondiam o espaço por onde alguém poderia passar.
 
@@ -268,7 +254,7 @@ Ravira se sentou atrás da primeira roda para aliviar a perna. Kedran estava pre
 
 O escriba fez duas marcas na tábua sem erguer a cabeça. O homem tentou insistir, mas o guarda lhe deu um puxão, obrigando-o a seguir. Passaram em direção aos galpões, onde mais gente transportava fardos sem receber a menor atenção dos encarregados.
 
-Kedran apertou a bolsa de metal sob o casaco. Pensou no pai, que fazia a família atravessar matagais inteiros para não dormir a menos de um dia de uma estrada. Quando era pequeno, achava que Maltaren só não gostava de gente. Agora entendia por que nunca tinham pedido ajuda a um posto de passagem.
+Kedran apertou a bolsa de couro sob o casaco. O pai fazia a família atravessar matagal fechado, com galho batendo na cara, só para não dormir a menos de um dia de uma estrada, e quando pequeno Kedran achava que ele simplesmente não gostava de gente.
 
 — Ali — murmurou Ravira, apontando com o queixo.
 
@@ -348,7 +334,7 @@ O guarda se lançou sobre a carga e chamou outro homem. Kedran levantou a lona, 
 
 — Volta aqui! — gritou o guarda. — Os dois! Cadê a marca de vocês?
 
-Kedran puxou Ravira para debaixo de uma carroça vazia. Só saíram quando o barulho da carga fez outros trabalhadores correrem para o corredor, impedindo o guarda de enxergar a vala. A moça se apoiou no joelho ferido, tentando não gemer. O pano se abriu junto à atadura e uma mancha escura começou a descer pela meia.
+Kedran puxou Ravira para debaixo de uma carroça vazia. Só saíram quando o barulho da carga fez outros trabalhadores correrem para o corredor, impedindo o guarda de enxergar a vala. A moça apoiou o peso na perna ferida, tentando não gemer. O pano se abriu junto à atadura e uma mancha escura começou a descer pela meia.
 
 Seguiram junto às raízes até alcançarem a mata. Não se atreveram a olhar para trás.
 
@@ -360,11 +346,15 @@ Kedran mostrou o pano sem abri-lo.
 
 — Precisamos de água e de um lugar que segure o vento. A Nefe ficou onde?
 
-Sefter apontou para o pinho de raízes altas. Nefestra o esperava de joelhos, com Litara encolhida junto ao corpo e Bera de guarda. A menina mal ergueu a cabeça quando Kedran se aproximou, mas ele conseguiu fazê-la beber um pouco de água morna do odre que aqueceram nas brasas de um fogo pequeno, protegido entre pedras.
+Sefter apontou para o pinho de raízes altas. Nefestra o esperava de joelhos, com Litara encolhida junto ao corpo e Bera de guarda.
+
+— Ela te chamou — disse, antes mesmo que ele se abaixasse. — Perguntou "Ked?" bem fraquinho, e eu falei que você tinha ido buscar uma coisa. Aí ela quis me bater na cara, igual faz, e não conseguiu bater a segunda. Eu falei da luva. Ela nem riu, Ked.
+
+A menina mal ergueu a cabeça quando Kedran se aproximou, mas ele conseguiu fazê-la beber um pouco da água que amornaram num fogo pequeno, escondido entre pedras.
 
 Ravira examinou o conteúdo do pano e separou as folhas pelo cheiro e pela forma. Nefestra reconheceu a folha-de-alívio que a mãe usara. Amassou uma porção com água limpa sobre uma pedra lisa e fez a compressa para Litara. Ravira preparou a erva-de-pulmão na tigela de metal, do jeito que lembrava ter visto a avó fazer, e esperou o líquido amornar antes de oferecê-lo à pequena.
 
-Nenhum deles disse que aquilo resolveria tudo. Tinham conseguido ajudar Litara a beber, e, quando a tosse diminuiu o bastante para ela descansar, os quatro se olharam por cima do fogo baixo sem saber o que fazer com o alívio.
+Quando a tosse enfim deixou Litara dormir, os quatro se olharam por cima do fogo baixo sem saber o que fazer com o alívio.
 
 — Você tem que descansar também — disse Kedran a Ravira. — O corte abriu de novo.
 
@@ -430,7 +420,7 @@ Sefter tentou calcular a distância. Havia um trecho inclinado onde só uma pess
 
 Os irmãos se olharam. Desde pequenos, Sefter ouvia aquela ordem quando Kedran tomava a parte mais difícil de uma travessia e depois ia buscá-lo. Desta vez, com o apito do posto ainda soando, quis ficar perto dele.
 
-Continuaram. As primeiras flechas chegaram quando já estavam perto do corredor. Uma acertou o tronco à esquerda e quebrou na madeira. A outra passou acima deles, longe o bastante para não ferir ninguém, mas perto o bastante para fazer Bera abaixar as orelhas.
+Continuaram. As primeiras flechas chegaram quando já estavam perto do corredor. Uma quebrou no tronco à esquerda, soltando lascas amarelas de resina, e a outra passou alta sobre as cabeças, com um assobio que fez Bera achatar as orelhas contra o crânio.
 
 — Vai! — gritou Kedran.
 
@@ -484,7 +474,7 @@ Kedran pareceu ouvi-lo. Por um instante o rosto se virou na direção do irmão.
 
 — Vai agora, Sef!
 
-A voz não deixava espaço para outra escolha. Sefter recuou um passo, depois outro. O galho escorregou numa pedra lisa, e ele quase caiu. Nefestra reapareceu entre as árvores e o chamou. Litara tossia em seu colo, um som áspero que chegou até ele apesar do vento.
+Sefter recuou um passo, depois outro. O galho escorregou numa pedra lisa, e ele quase caiu. Nefestra reapareceu entre as árvores e o chamou. Litara tossia em seu colo, um som áspero que chegou até ele apesar do vento.
 
 Sefter foi até as duas.
 
@@ -514,13 +504,13 @@ Kedran ergueu o arco. A corda já estava gasta. Mirou o homem da passagem alta, 
 
 Ravira avançou contra o homem com a faca curta. Conseguiu abrir um corte na manga dele, mas recebeu um golpe de cotovelo no rosto e caiu sobre a própria perna ferida. Kedran tentou se levantar. Uma bota acertou-lhe a lateral do corpo, depois outra atingiu a nuca, e a neve subiu diante de seus olhos.
 
-Ouviu Ravira gritar seu nome. Alguém a mandou calar. Uma voz exigia saber quem respondia pelos dois. Kedran conseguiu ver, entre as botas, o pano de sua própria manga rasgada e a faca caída sobre a pedra. Um dos homens segurava a mão de Ravira atrás das costas. O outro puxava uma corda de dentro do casaco.
+Ouviu Ravira gritar seu nome. Alguém a mandou calar. Uma voz exigia saber quem respondia pelos dois. Kedran conseguiu ver, entre as botas, o pano de sua própria manga rasgada e a faca caída sobre a pedra. Um dos homens segurava a mão de Ravira atrás das costas. O outro se agachou diante dele, e Kedran viu primeiro o que lhe atravessava o peito, de um ombro à cintura: voltas e voltas de corda escura, grossas como uma manta enrolada, cheias de nós. Eram tantos que se apertavam uns contra os outros, alguns pretos de tão velhos, outros ainda claros. O homem puxou a ponta solta.
 
 — Cadê os outros? — perguntou o homem que o atingira.
 
 Kedran tentou falar. Só conseguiu cuspir sangue sobre a neve. Um golpe no rosto o fez perder a direção do céu.
 
-Sefter ouviu o primeiro grito do outro lado da garganta. Estava perto de Nefestra quando o som chegou. Voltou-se tão depressa que a perna ferida cedeu de uma vez, e ele precisou se agarrar ao tronco para não cair. Por entre os galhos viu o começo do corredor. Havia homens ali, mais do que antes, e uma figura alta foi puxada do chão pela gola.
+Sefter ouviu o primeiro grito do outro lado da garganta. Estava perto de Nefestra quando o som chegou. Voltou-se tão depressa que a perna ferida cedeu de uma vez, e ele precisou se agarrar ao tronco para não cair. Por entre os galhos viu o começo do corredor. Havia homens ali, mais do que antes, e uma figura alta foi puxada do chão pela gola. Quem puxava tinha o peito atravessado por uma faixa grossa e escura, que de longe parecia um rolo de corda.
 
 — Kedran! — gritou.
 

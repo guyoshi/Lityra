@@ -10,7 +10,7 @@ Um braço a deteve antes que alcançasse a corda, o do guarda, com a expressão 
 
 O portão terminou de fechar.
 
-Elis ficou olhando para a madeira, como se pudesse continuar vendo Kalan do outro lado se olhasse com força suficiente.
+Elis ficou olhando para a madeira, tentando enxergar Kalan do outro lado.
 
 Encontrou Selina ainda perto da mesa alta, guardando os próprios papéis com mãos que pareciam mais lentas do que o normal.
 
@@ -54,17 +54,17 @@ Elis olhou para Dareth montando, para o jeito como ele não olhou para trás nem
 
 Dareth foi buscar Vetarius. Vetarius ia mandar parar aquilo. Bastava isso.
 
-O tempo que se seguiu não tinha forma na cabeça de Elis. Gente conversando baixo. Portas se abrindo e fechando. Selina desaparecendo por um corredor e voltando, desaparecendo de novo. Tair e Orel apareceram em algum momento, Orel com os olhos vermelhos, Tair segurando o próprio braço como se pudesse se manter inteiro daquele jeito.
+O tempo que se seguiu não tinha forma na cabeça de Elis. Gente conversando baixo. Portas se abrindo e fechando. Selina desaparecendo por um corredor e voltando, desaparecendo de novo. Tair e Orel apareceram em algum momento, Orel com os olhos vermelhos, Tair agarrado ao próprio braço para se manter inteiro.
 
 Quando Selina finalmente voltou, não sorriu, não comemorou. Só disse:
 
 — Consegui.
 
-Ninguém perguntou como. Ninguém perguntou por quanto tempo. Seguiram atrás dela pelo corredor de pedra fria, guardas em cada esquina, até uma sala pequena, sem janela, iluminada só por uma lamparina presa alto na parede. Kalan estava sentado num banco baixo, as correntes ainda presas aos pulsos, a cabeça erguendo-se devagar quando a porta se abriu, como se tivesse aprendido, em poucas horas, a não esperar boas notícias de portas que se abriam.
+Ninguém perguntou como. Ninguém perguntou por quanto tempo. Seguiram atrás dela pelo corredor de pedra fria, guardas em cada esquina, até uma sala pequena, sem janela, iluminada só por uma lamparina presa alto na parede. Kalan estava sentado num banco baixo, as correntes ainda presas aos pulsos, a cabeça erguendo-se devagar quando a porta se abriu, já sem esperar boas notícias de portas que se abriam.
 
 Elis correu antes de qualquer um conseguir dizer nada.
 
-Não pediu licença ao próprio corpo. Atravessou a sala e o abraçou com tanta força que ele quase perdeu o equilíbrio no banco, e por um instante, tão curto que Elis quase não notou, Kalan não reagiu, os olhos presos nos pulsos dela, livres, sem corrente, depois no rosto, depois no corpo inteiro, como se precisasse confirmar cada parte antes de acreditar.
+Não pediu licença ao próprio corpo. Atravessou a sala e o abraçou com tanta força que ele quase perdeu o equilíbrio no banco, e por um instante, tão curto que Elis quase não notou, Kalan não reagiu, os olhos presos nos pulsos dela, livres, sem corrente, depois no rosto, depois no corpo inteiro, conferindo cada parte antes de acreditar.
 
 Ela estava viva.
 
@@ -254,7 +254,7 @@ Nenhum dos dois falou. Cairon assentiu, um movimento pequeno, quase nada.
 
 Kalan assentiu de volta.
 
-Depois fechou os olhos por um instante, como se aquilo doesse mais do que qualquer grito teria doído.
+Depois fechou os olhos por um instante, e aquilo doeu mais do que um grito.
 
 A procissão deixou Maruva para trás e começou a subir.
 
@@ -264,7 +264,7 @@ Em Vardeno, o silêncio de Maruva virou outra coisa. Gente que não conhecia Kal
 
 — Ele interferiu numa investigação em curso — dizia agora, para as oficinas, para os ferreiros parados nas portas, para os comerciantes que largavam o balcão para ver passar. — Desafiou a autoridade que mantém esta cidade em ordem. Colocou a própria vontade acima da lei que protege a todos vocês.
 
-Elis percebeu que Hadris já não falava tanto de uma caixa. Falava de toda a cidade, como se Kalan tivesse tentado fazer mal a cada pessoa ali. Era o mesmo irmão que deixava a própria comida para ela, só que ninguém naquela rua o conhecia.
+Elis percebeu que Hadris já não falava tanto de uma caixa. Falava de toda a cidade, e em cada frase Kalan fazia mal a cada pessoa ali. Era o mesmo irmão que deixava a própria comida para ela, só que ninguém naquela rua o conhecia.
 
 Aqui, alguns gritavam.
 
@@ -276,9 +276,9 @@ Um objeto, Elis não viu o quê, passou perto de Kalan e caiu na pedra.
 
 — Raiz-de-barro!
 
-Elis sentiu o próprio corpo se fechar a cada palavra, como se cada uma delas também acertasse nela.
+Elis sentiu o próprio corpo se fechar a cada palavra, e cada uma também a acertava.
 
-Continuaram subindo. As ruas ficavam mais largas, as casas mais altas, as roupas nas portas mais caras. Perto do topo de Vardeno, onde a rua se preparava para a subida final até Kaelyr, gente já esperava nas sacadas, como se soubesse a que horas aquilo passaria ali.
+Continuaram subindo. As ruas ficavam mais largas, as casas mais altas, as roupas nas portas mais caras. Perto do topo de Vardeno, onde a rua se preparava para a subida final até Kaelyr, gente já esperava nas sacadas. Sabiam a hora.
 
 Crianças eram erguidas para ver melhor, pequenas mãos apontando, vozes agudas perguntando qual dos homens era o ladrão. Um vendedor ambulante gritava sobre água fresca para quem esperava havia tempo demais debaixo do sol. Mais adiante, outro oferecia pedaços de fruta, aproveitando a multidão parada como aproveitaria qualquer feira. Alguém riu, um riso alto, de festa, não de lugar onde alguém devesse rir. Duas mulheres comentavam, sem baixar muito a voz, se aquele seria tão rápido quanto a última execução que tinham visto, ou se demoraria mais.
 
@@ -320,7 +320,7 @@ Três homens se posicionaram diante da cadeira, cada um com um arco nas mãos.
 
 Elis olhou para trás mais uma vez. Nada. Selina segurou a mão dela sem dizer nada.
 
-Por um instante insano, Elis pensou em gritar, sobre a caixa, sobre onde ela estava, qualquer coisa que pudesse comprar mais um segundo antes daquilo. Abriu a boca.
+Por um instante insano, Elis pensou em gritar que entregava a caixa, que entregava tudo, qualquer coisa que pudesse comprar mais um segundo antes daquilo. Abriu a boca.
 
 Fechou de novo, sem soltar a palavra.
 
@@ -380,7 +380,7 @@ Olhou para Kalan.
 
 Depois para o papel.
 
-O braço desceu devagar, como se de repente aquilo pesasse mais do que qualquer arma que já tivesse carregado. Abriu a boca, mas nenhum som saiu.
+O braço desceu devagar, de repente mais pesado do que qualquer arma que já tivesse carregado. Abriu a boca, mas nenhum som saiu.
 
 Hadris acompanhou o movimento por um instante. Não perguntou o que havia no papel.
 

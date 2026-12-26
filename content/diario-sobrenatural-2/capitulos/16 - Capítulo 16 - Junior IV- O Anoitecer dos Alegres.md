@@ -1,18 +1,16 @@
-A primeira coisa que senti foi um frio terrível. A criatura estava tão perto que eu conseguia enxergar os olhos brancos por baixo da pele escura. Tentei recuar, mas as pernas não me obedeceram. Ótimo. De todos os momentos para ficar paralisado, meu corpo escolheu justamente aquele.
-
-Não sabia o que era. Só sabia que não parecia ter pressa nenhuma para me atacar.
+Senti um frio terrível. A criatura estava tão perto que eu conseguia enxergar os olhos brancos por baixo da pele escura. Tentei recuar, mas minhas pernas não obedeceram. De todos os momentos em que eu podia ficar paralisado, tinha de ser logo aquele.
 
 Então uma chama verde surgiu bem na frente do meu rosto. A criatura se contorceu e soltou um grito que quase me fez tapar os ouvidos. O fogo se espalhou pelo corpo dela, sem iluminar a estrada, e a coisa começou a desmanchar em fumaça e cinzas.
 
-Foi quando vi Pollux, a poucos passos de mim. Segurava um amuleto preso a uma corrente, de onde vinha aquela luz verde. Parecia saber exatamente o que estava fazendo. Eu, em compensação, estava tentando lembrar como se respirava.
+Vi Pollux a poucos passos de mim, segurando um amuleto preso a uma corrente. Era de onde vinha a luz verde.
 
-A última parte do espectro se desfez. Pollux guardou o amuleto nas vestes, tranquilamente, como quem acaba de espantar um cachorro do quintal.
+A última parte do espectro se desfez. Pollux guardou o amuleto nas vestes.
 
-Fiquei com raiva por um instante. Dele, por agir como se aquilo fosse normal. De mim, por ter ficado parado. Uma raiva que surgiu tão depressa que quase gritei. Apertei as mãos e tentei me acalmar. A Manu ainda estava desaparecida, e eu precisava pensar.
+Me deu uma raiva danada de repente. Apertei as mãos, mas não falei nada. Ainda precisávamos encontrar a Manu.
 
-— Mas o que era aquilo? — perguntei, ainda ofegante. Minha voz saiu tão baixa que precisei repetir.
+— Mas o que era aquilo? — perguntei. A voz saiu tão baixa que precisei repetir.
 
-Pollux olhou ao redor, varrendo o exterior com os olhos, atento demais para o que a casa parecia permitir.
+Pollux olhou ao redor.
 
 — Um espectro.
 
@@ -20,13 +18,9 @@ Pollux olhou ao redor, varrendo o exterior com os olhos, atento demais para o qu
 
 — Criatura do Refúgio das Sombras. Rebelde. Não pensa, só se alimenta.
 
-Eu conhecia monstros nas histórias que escrevia. O problema era descobrir que existiam alguns que podiam me devorar de verdade.
-
 — Aquilo queria… me comer?
 
-— Basicamente. — Ele deu meio passo para o lado, como quem muda de eixo no meio de uma conversa. — Onde está a garota?
-
-A pergunta foi direta, mas tinha algo por trás dela: Pollux perguntava como alguém que já esperava a resposta.
+— Basicamente. Onde está a garota?
 
 — Eu não sei. Eu acordei e ela não estava na cama. Quando vim até aqui encontrei a porta aberta.
 
@@ -36,7 +30,7 @@ A pergunta foi direta, mas tinha algo por trás dela: Pollux perguntava como alg
 
 Ele murmurou um palavrão e entrou no quarto. Voltou com um rifle, conferindo a arma enquanto caminhava.
 
-— E o que foi aquilo que você usou contra o espectro? — perguntei, seguindo a linha de raciocínio que eu usava para não me perder: nomear as coisas. — É um amuleto?
+— E o que foi aquilo que você usou contra o espectro? É um amuleto?
 
 — Pyralis Sacra. Serve para imobilizar, causar dor, atrasar algumas criaturas. Em espectros… é mais destrutivo.
 
@@ -44,89 +38,85 @@ Ele correu até a porta e espiou pela janela.
 
 — Melhor você ficar aqui. — Olhou de novo para a fechadura. — Não, espera. Vem comigo. Não vou deixar você sozinho também.
 
-Eu queria dizer que não, que já tinha tido monstros suficientes por uma noite. Mas a Manu estava lá fora.
+Eu não tinha a menor vontade de sair de novo, mas a Manu estava lá fora.
 
 — É claro.
 
-Pollux fechou a porta e foi até a caminhonete. Entrei no banco do passageiro. Tive vontade de ligar para minha mãe. Ela já devia ter descoberto que eu tinha pegado o carro sem pedir, e provavelmente estava à minha procura. Apalpei o bolso atrás do telefone antes de lembrar que não tinha como fazer uma chamada dali. Eu nem sabia explicar onde estava.
+Pollux fechou a porta e foi até a caminhonete. Entrei no banco do passageiro. Queria ligar pra minha mãe. A essa hora ela já devia estar à minha procura. Nem sabia onde encontrar um telefone, muito menos como explicar onde eu estava.
 
-O motor rugiu, e partimos.
+Partimos.
 
-À noite eu quase não reconhecia a estrada. Os faróis iluminavam um pedaço do caminho e fileiras de árvores que pareciam não acabar nunca. Pollux dirigia devagar, olhando de um lado para o outro. Aquilo me deixava ainda mais nervoso: se ele estava preocupado, era porque havia motivo.
+À noite eu quase não reconhecia a estrada. Os faróis iluminavam um pedaço do caminho e fileiras de árvores. Pollux dirigia devagar, olhando de um lado para o outro.
 
 Abri o porta-luvas atrás de uma lanterna. Caíram papéis no meu colo e, por sorte, encontrei uma. Acendi e comecei a procurar a Manu pela janela. A luz alcançava pouco mais do que a beira da estrada, mas era melhor do que ficar sentado sem fazer nada.
 
-As ruas estavam desertas. O céu, fechado, de nuvens pesadas. O silêncio da cidade atrás de nós parecia uma coisa viva, e quanto mais avançávamos mais eu sentia que atravessávamos uma linha invisível.
+Não havia ninguém na estrada. O céu estava coberto de nuvens.
 
-— Para onde você foi? — perguntei sem perceber que estava falando sozinho. A frase saiu baixa, um sussurro tenso dentro do carro.
+— Pra onde você foi, Manu? — murmurei.
 
-A estrada se estendia como um corredor sem portas. Tentei lembrar o caminho do dia, mas a noite alterava tudo. A mente reconhece lugares por referência, e ali só havia escuro, árvore e a sensação de que a estrada não queria ser percorrida.
+Tentei reconhecer o caminho que tínhamos percorrido de dia. Só via árvores.
 
-O carro fez um barulho estranho. Olhei para Pollux. Antes que pudéssemos reagir, o veículo perdeu força e parou bruscamente. As luzes se apagaram. A noite tomou conta de um jeito mais absoluto, como se a única coisa que sustentava a realidade fosse eletricidade.
-
-Eu olhei para Pollux.
+A caminhonete fez um barulho estranho, perdeu força e parou. Os faróis apagaram.
 
 — O que está acontecendo?
 
-Ele girou a chave duas vezes, mas o motor não pegou. O vento lá fora parecia trazer vozes. Tentei me convencer de que era só o vento.
+Ele girou a chave duas vezes, mas o motor não pegou. Parecia ter gente falando lá fora. Ou era o vento?
 
 O vidro embaçou de repente. Comecei a tremer de frio, apesar de todas as janelas estarem fechadas. Passei a manga no vidro para conseguir enxergar.
 
-Pela janela, comecei a distinguir formas no fundo da estrada. Sombras que se moviam como se tivessem intenção, não origem. Mirei a lanterna para lá e nada vi: a luz era engolida antes de alcançar.
+Vi algumas sombras se mexendo no fundo da estrada. Apontei a lanterna para lá e não consegui enxergar mais nada. A luz nem chegava até elas.
 
-— Pollux… você viu aquilo? — perguntei, e a minha voz falhou num lugar entre medo e vergonha. — Eram espectros?
+— Pollux… viu aquilo? Eram espectros?
 
-Pollux não respondeu de imediato. Estava rígido, os olhos fixos em algum ponto fora da janela. O silêncio dele me assustou mais do que qualquer explicação.
+Pollux ficou olhando pela janela.
 
 — Não são espectros — ele disse, por fim, em sussurro.
 
-Nesse instante, um corpo cadavérico apareceu na janela ao meu lado. Não se aproximou. Num instante não havia nada, no seguinte a cara podre estava colada ao vidro. Eu gritei por reflexo e, imediatamente, Pollux tapou minha boca com a mão.
+Uma cara podre apareceu colada no vidro ao meu lado. Gritei e Pollux tapou minha boca.
 
 — Silêncio.
 
-A palavra foi baixa, mas carregada de comando. A mão dele contra meus lábios tinha força suficiente para me impedir e me lembrar de que o som era uma arma contra nós.
+Olhei de novo. Era um cadáver. Estava de pé, me olhando, sem piscar.
 
-Olhei de novo. O cadáver tinha a pele marcada por decomposição avançada, mas não era um morto comum: havia algo no modo como se sustentava e no brilho vazio dos olhos que parecia uma caricatura de vida. Não piscava. O horror não estava em ver um morto, estava em perceber que ele estava ali por causa de nós.
-
-Outros corpos se juntaram ao redor do carro. Alguns arrastavam os pés, outros tinham braços tortos, e um deles parecia caminhar com o joelho dobrado para trás. A umidade no vidro virou uma camada, e tive a impressão de que a estrada inteira estava se aproximando.
+Outros corpos se juntaram ao redor do carro. Uns arrastavam os pés, outros tinham braços tortos. Um deles caminhava com o joelho dobrado para trás.
 
 — A luz. Apaga isso — Pollux sussurrou.
 
-Apaguei a lanterna de imediato. A escuridão ficou total, e achei que seria pior. Mas Pollux já pensava em outra coisa.
+Apaguei a lanterna.
 
-Ele pegou a lanterna da minha mão e, num movimento lento e calculado, a posicionou apontando para o vidro traseiro do carro. Acendeu. A luz fraca iluminou a área atrás de nós.
+Ele pegou a lanterna da minha mão, apontou para o vidro traseiro e acendeu.
 
-E as criaturas reagiram. Eles se moveram como uma maré atraída por magnetismo, contornos grotescos se deslocando em direção à luz. Ouvi ruídos no teto, no bagageiro, batidas contra o veículo, sem coordenação, só impulso.
+As criaturas foram atrás da luz. Ouvi batidas no teto e na parte de trás da caminhonete.
 
 — Vamos ter que fugir daqui — Pollux sussurrou. — Enquanto eles estão distraídos.
 
 Pollux era velho e mancava. Se alguém tivesse de ficar para trás, a conta era óbvia.
 
-Ele destrancou a porta e abriu devagar. Desligou a lanterna no mesmo momento, e o mundo ficou escuro de novo, mas as criaturas perderam o foco por um segundo. Foi esse segundo que ele usou. Saímos.
+Ele destrancou a porta e abriu devagar. Desligou a lanterna e saímos enquanto as criaturas ainda estavam atrás da caminhonete.
 
-Fomos andando devagar, tentando não fazer barulho. Eu não parava de olhar para trás. Havia criaturas na estrada, mas eu não conseguia prever de onde viria a próxima.
+Fomos andando devagar. Eu olhava pra trás a todo momento, procurando os cadáveres.
 
-Quando nos afastamos, as figuras começaram a desaparecer no escuro, uma a uma. A sensação opressiva diminuiu, mas a ameaça só tinha trocado de forma.
+Quando nos afastamos, já quase não conseguia vê-los.
 
-Vi um corpo deitado na estrada.
+Vi alguém deitado na estrada.
 
-No luar fraco, cabelos longos, forma jovem. Corri até Manu e senti o medo virar desespero prático. Ela estava inconsciente, o rosto sujo, o corpo jogado como resultado de queda, ou de colocação.
+Reconheci o cabelo. Era a Manu! Corri até ela. Estava inconsciente, com o rosto sujo.
 
 — Manu! — chamei, tentando acordá-la. — Manu, acorde!
 
-Pollux se aproximou e, sem delicadeza, a sacudiu.
+Pollux se aproximou e sacudiu o ombro dela.
 
 — Ei, garota.
 
-Manu abriu os olhos devagar e olhou ao redor, sem reconhecer o lugar. Estava confusa, assustada.
+Manu abriu os olhos devagar e olhou ao redor.
 
 — Junior… onde estamos?
 
-— Na floresta — Pollux respondeu, puxando as pálpebras dela para observar os olhos, como se procurasse um sinal. — Consegue se levantar?
+— Na floresta — Pollux respondeu, examinando os olhos dela. — Consegue se levantar?
 
 — Acho que sim…
 
-Ela se ergueu com dificuldade, como alguém que acabou de acordar de um sono pesado demais para ser normal.
+Ela se ergueu com dificuldade.
 
 — O que houve? — perguntei. — Eu acordei e você não estava mais na cama.
 
@@ -134,11 +124,11 @@ Ela se ergueu com dificuldade, como alguém que acabou de acordar de um sono pes
 
 Ela levou a mão à testa, apertando os olhos de dor.
 
-Pollux se agachou e olhou para o horizonte. Não tirava os olhos da estrada.
+Pollux olhou para o fim da estrada.
 
 — Merda — ele murmurou.
 
-— O quê? — perguntei, e senti meu estômago contrair. — Está tudo bem?
+— O quê? Está tudo bem?
 
 Pollux ergueu a lanterna e apontou para o fim da estrada.
 
@@ -150,39 +140,35 @@ A Manu começou a negar com a cabeça.
 
 — Não disse que você fez de propósito. — Ele voltou a olhar para a estrada. — Depois conversamos.
 
-Eu apertei os olhos tentando enxergar. A figura no fim da estrada estava parada, imóvel, e mesmo assim parecia dominar o espaço ao redor. Quando a luz alcançou, eu entendi por que meu corpo gelou.
+Apertei os olhos. Havia uma figura parada no fim da estrada. Quando a luz da lanterna a alcançou, consegui ver o rosto.
 
-Era um homem, ou algo que imitava um homem, cuja cabeça parecia um crânio de bode. Aquilo era osso de verdade. O contorno dos chifres, a ossatura, a ausência de carne onde deveria haver vida. E o pior era o modo como ele estava simplesmente ali, esperando, como se nós tivéssemos chegado no horário marcado.
+Tinha o corpo de um homem e, no lugar da cabeça, um crânio de bode. Dava pra ver os chifres e os ossos. A criatura estava ali, parada de frente pra nós.
 
-— Que merda é aquilo? — Pollux perguntou, e pela primeira vez eu ouvi no tom dele uma rachadura.
+— Que merda é aquilo? — Pollux perguntou.
 
-Manu, ao meu lado, falou baixo, mas com uma estranha certeza.
+Manu respondeu baixinho.
 
 — Aquilo é o mal.
 
-Ela disse como quem dá nome a algo que sempre soube.
-
 — É melhor sairmos daqui.
 
-Antes que eu pudesse processar, uma mão agarrou meu tornozelo. Eu gritei e olhei para baixo: um dos cadáveres se arrastava no chão, dedos ossudos se prendendo a mim como se o contato fosse alimento. Pollux pisou no braço dele com força e o partiu. A mão ainda agarrada parecia ter vontade própria. Eu me livrei e comecei a correr.
+Uma mão agarrou meu tornozelo. Gritei e olhei para baixo: um dos cadáveres se arrastava no chão, agarrado a mim. Pollux pisou no braço dele e o partiu. A mão continuava agarrada. Me livrei dela e comecei a correr.
 
-E então eles vieram.
+Dezenas, talvez centenas de cadáveres saíram do escuro. Uns corriam com as pernas tortas. Ouvi o barulho dos pés e dos ossos estalando.
 
-Dezenas, talvez centenas deles surgiam do escuro, correndo de um jeito errado, como se o corpo estivesse sempre um segundo atrás da intenção. A estrada virou um corredor de carne e sombra. O som era um amontoado de pés, ossos, ruídos molhados.
+Nós três corremos. Ouvi Pollux ofegando atrás de nós e fiquei com medo de que ele não conseguisse acompanhar.
 
-Nós três corremos. Ouvi Pollux atrás de nós, a respiração pesada, a arma na mão, e tentei não olhar para trás, porque olhar para trás sempre foi o início do fim nas histórias que eu escrevia. Só que aquilo não era história.
+Uma criatura saltou sobre mim e me derrubou. Ergui os braços. A boca do cadáver tentou morder meu rosto. Segurei os braços dela e virei a cabeça. Eu não queria morrer sendo mastigado!
 
-Uma criatura saltou sobre mim e me derrubou no chão. O impacto tirou o ar dos meus pulmões. Eu ergui os braços instintivamente, e a boca cadavérica, fedida, tentou morder meu rosto. A baba viscosa escorreu e eu senti o estômago virar. Eu segurava os braços dela com força, desesperado, e naquele momento eu pensei numa coisa idiota: eu não vou morrer sendo mastigado.
-
-O som ensurdecedor do tiro explodiu ao meu lado. A criatura rolou por cima de mim. Pollux estava com o rifle apontado e disparou mais duas vezes para garantir, como se a certeza fosse necessária. Eu tentei levantar e vi, atrás dele, outra figura, dentes expostos num sorriso sem alegria, em cima de uma pedra alta. Ela saltou.
+Ouvi um tiro ao meu lado e a criatura rolou por cima de mim. Pollux disparou mais duas vezes. Tentei levantar e vi outro cadáver em cima de uma pedra alta, atrás dele. Saltou.
 
 Pollux se virou, mas foi derrubado.
 
-A lanterna rolou pelo chão. Eu a peguei e vi Pollux no chão, lutando com a criatura que se agarrava à arma dele tentando abocanhá-lo, como se o objetivo fosse arrancar algo além de carne.
+A lanterna rolou pelo chão. Peguei-a e vi Pollux lutando com a criatura, que se agarrava à arma dele e tentava mordê-lo.
 
 — FUJAM! — Pollux gritou.
 
-Outras criaturas surgiam ao redor. O grito foi uma ordem.
+Outras criaturas saíam da floresta.
 
 Dei um passo na direção dele.
 
@@ -190,13 +176,13 @@ Dei um passo na direção dele.
 
 Ele tornou a gritar para fugirmos. Manu estava atrás de mim, chorando. Olhei para ela e para o velho. Não conseguia chegar até ele.
 
-Segurei o braço de Manu e a puxei pela estrada, o asfalto prestes a virar parede. Criaturas apareciam dos lados, quase nos acertando, e meu corpo reagia com atraso, como se a mente não acompanhasse a velocidade da ameaça.
+Segurei o braço de Manu e corri com ela pela estrada, desviando das criaturas que apareciam dos lados.
 
 Avistei uma placa arqueada adiante, alta, atravessando a estrada. Ergui a lanterna e li.
 
 “Seja bem-vindo à Alvorada Alegre.”
 
-A frase parecia uma piada maldosa. Um convite escrito por alguém que já sabia o final.
+Alvorada! Tinha de ser justamente ali?
 
 Os portões estavam abertos.
 
@@ -204,7 +190,7 @@ Manu parou antes de atravessarmos.
 
 — O que foi? — perguntei, ofegante.
 
-Ela ficou olhando para dentro como se o próprio corpo dela reconhecesse aquele lugar como ferida.
+Manu ficou olhando pra dentro da cidade.
 
 — Eu não sei se eu quero entrar aí.
 
@@ -212,163 +198,151 @@ Ela ficou olhando para dentro como se o próprio corpo dela reconhecesse aquele 
 
 — Junior… este lugar é mal.
 
-Eu senti a frase encostar em mim como o frio do espectro.
-
-— A gente não tem escolha — repeti, mais para me convencer do que para convencê-la.
+— A gente não tem escolha, Manu. — Eu também não queria entrar naquela cidade.
 
 Peguei o braço dela e puxei. Ela deixou de relutar e entrou comigo.
 
-Então o céu clareou de uma vez, rápido demais para ser amanhecer. Pisquei, assustado. Era quase como passar de uma fase escura para outra num videogame. De repente consegui enxergar a rua: casas com cercas baixas, pintura descascada em alguns cantos, carros parados como se os donos tivessem saído para comprar pão e nunca mais voltado.
+O céu clareou de uma vez. Pisquei. Parecia até a mudança de fase num videogame. De repente consegui enxergar a rua: casas com cercas baixas, pintura descascada em alguns cantos e carros estacionados.
 
-Algo na postura da Manu me fez parar. Ela estava imóvel, o rosto inexpressivo, mas com um tipo específico de atenção.
+Manu parou, olhando fixamente pra frente.
 
 — Manu? — chamei, baixo.
 
-Ela virou o rosto devagar demais para alguém que tinha acabado de fugir de cadáveres correndo. Os olhos estavam vidrados num ponto que não era o meu. Quando falou, a voz saiu diferente, como se não tivesse passado pelo mesmo caminho interno de sempre.
+Ela virou o rosto devagar, olhando para um ponto atrás de mim.
 
 — Temos companhia, Junior. Eles estão aqui.
 
 — Eles? De quem está falando? — perguntei, confuso.
 
-Ela não respondeu. Ficou olhando para as próprias mãos, confusa. Houve um segundo estranho, suspenso, em que tudo pareceu quieto demais.
+Ela não respondeu. Ficou olhando para as próprias mãos. Foi quando vi a faca.
 
-Foi nesse segundo que eu vi a faca.
+Estava na mão da Manu. De onde tinha tirado aquilo?
 
-De repente estava na mão da Manu. Não vi de onde tinha saído. Não houve gesto de sacar, nem surpresa da parte dela.
-
-— Onde foi que achou isso? — perguntei, sentindo o estômago contrair.
+— Onde foi que achou isso?
 
 Manu ergueu os olhos para mim e gritou.
 
-Ela soltou um grito estranho e correu na minha direção antes que eu pudesse reagir. Senti a lâmina perfurar minha barriga como uma pressão quente e súbita, e o mundo perdeu eixo.
+Ela correu na minha direção antes que eu pudesse reagir. Senti a lâmina entrar na minha barriga.
 
-Caí de costas, o ar escapando dos pulmões num som que não reconheci como meu. O choque veio atrasado, como se o corpo pedisse confirmação ao cérebro para doer. Vi o rosto da Manu acima de mim por um instante, contorcido em algo que não parecia dela, e então ela parou.
+Caí de costas, sem ar. Vi Manu acima de mim. O rosto dela estava todo contraído. De repente parou.
 
-Olhou para as próprias mãos.
+Olhou pras mãos.
 
-O grito cessou tão abruptamente quanto tinha começado. A faca caiu no chão com um som seco. Manu deu um passo para trás, depois outro, como se estivesse recuando de si mesma.
+A faca caiu no chão. Manu deu dois passos para trás.
 
-O ar voltou para os meus pulmões.
+Puxei a camisa pra cima. Eu tinha sentido a faca entrar, mas, por algum motivo, não sentia dor.
 
-Por um segundo, tudo no meu corpo insistiu que a lâmina tinha entrado, mas a dor não veio com a consistência da dor real: não cresceu, não se espalhou, não ganhou pulsação. Era como um susto muito bem encenado: perfeito no impacto, falho na continuidade.
+Olhei pra minha barriga. Não tinha sangue, corte, nem um rasgo na camisa.
 
-Eu puxei a camisa para cima com mãos trêmulas e encontrei só tecido amarrotado, pele gelada e… nada. Nenhum sangue, nenhum rasgo, nenhuma marca além do vermelho que a minha imaginação tinha pintado por cima.
+Manu estava a dois passos de mim, ofegante e de olhos arregalados.
 
-Manu estava de pé a dois passos, os olhos abertos demais, a respiração curta, como se tivesse acordado dentro do próprio corpo e não gostasse do lugar. A faca no chão parecia comum, doméstica, quase ridícula.
+Recuou mais um pouco e se virou.
 
-Ela recuou mais um passo, depois outro, e então virou de repente como alguém fugindo de um pensamento.
+— Manu!
 
-— Manu! — chamei, alto demais. Queria que ela me olhasse antes de fazer outra coisa.
-
-Ela disparou rua abaixo, leve demais para quem minutos antes mal ficava em pé. Corri atrás, o mundo inclinado num ângulo estranho.
+Ela disparou rua abaixo. Corri atrás dela.
 
 Havia uma névoa forte naquela cidade, que me impedia de ver muitos metros à frente.
 
 Manu dobrou numa esquina e desapareceu. Parei no cruzamento, ofegante, e vi uma calha se partindo, como se houvesse algo em cima dela. Quando me aproximei, a calha cedeu de vez e fiquei coberto de coisas brancas e gosmentas. Olhei para as minhas mãos. Larvas.
 
-Sacudi, enojado, e me afastei enquanto continuavam caindo, formando uma pilha gosmenta de vinte centímetros.
+Sacudi as mãos e me afastei. Continuavam caindo larvas da calha.
 
 Eu continuei a andar, chamando Manu em voz baixa, evitando gritar.
 
-Comecei a notar, em meio à névoa, que havia pessoas ali. Um homem varria a calçada com movimentos lentos e metódicos, sem olhar para o que varria. Duas crianças corriam em volta de um poste, sem riso, como se cumprissem uma tarefa. Uma senhora regava plantas que não precisavam de água. Tudo parecia robótico.
+Comecei a notar pessoas em meio à névoa. Um homem varria a calçada sem olhar pro chão. Duas crianças corriam em volta de um poste, sem dar um pio. Uma senhora regava plantas. Todos repetiam os mesmos movimentos.
 
 O homem que varria parou diante de uma rachadura na calçada. Pela primeira vez olhei para a vassoura. As cerdas estavam molhadas de vermelho, e ele as arrastava sobre o concreto seco, fazendo o mesmo movimento em direção a um balde vazio. Quando ergueu o cabo, ouvi várias batidas dentro do balde, como unhas no metal. O homem não se abaixou para ver. Continuou varrendo.
 
-Nenhum olho se virava enquanto eu passava. Absolutamente ninguém me olhava.
+Nenhuma daquelas pessoas olhou pra mim.
 
-Eu passei por um pequeno mercado, daqueles com letreiro desbotado e geladeira antiga, e optei por entrar.
+Entrei num mercado pequeno, de letreiro desbotado e geladeira antiga.
 
-Um sino preso à porta tilintou. O som ecoou grande demais para o tamanho do lugar. A atendente, uma mulher de cabelo preso e avental limpo, estava atrás do balcão. Ela levantou os olhos para um ponto acima do meu ombro, como se eu fosse uma janela e ela estivesse olhando a rua através de mim.
+Um sino tilintou na porta. A atendente, de cabelo preso e avental limpo, levantou os olhos para um ponto acima do meu ombro.
 
 — Bom dia — eu disse.
 
-Ela demorou meio segundo a mais do que o normal para responder.
-
 — Bom dia.
 
-A voz saiu baixa, educada, sem curiosidade. Olhei o lugar: prateleiras organizadas demais, embalagens alinhadas como se alguém tivesse passado a madrugada arrumando tudo para uma visita. Sobre o balcão, perto de uma caixa registradora velha, um prato com fatias de bolo e uma lata de biscoitos fechada. Tudo quase impecável, se não fossem as pequenas larvas se movendo perto da base da lata, escondidas pela sombra.
+As prateleiras estavam todas em ordem. Ao lado da caixa registradora havia um prato com fatias de bolo e uma lata de biscoitos. Umas larvas se mexiam perto da lata.
 
 — Eu… estou procurando uma menina — falei. — Uns doze anos. Cabelo escuro. Ela se chama Manu.
 
-A atendente ficou imóvel. Por um instante, eu pensei que ela não tinha ouvido. Mas ela respirou, e a respiração dela foi um gesto de decisão.
+A mulher ficou parada. Pensei que não tivesse me ouvido.
 
 — Não há nenhuma Manu aqui.
 
-— Não, ela não é daqui. Na verdade, nem eu sou… como deve perceber…
+— Ela é daqui. Eu é que não sou…
 
-Eu parei. Algo estava errado. A mulher não parecia dar a mínima para o que eu falava. O que eu falava. O que eu falava? O que eu fazia ali. Eu estava num mercado. Havia uma mulher no balcão. Ela se virou para mim e disse:
+Parei. O que eu estava falando mesmo? O que… eu estava fazendo ali? Olhei em volta. Era um mercado. A mulher do balcão me disse:
 
-— Não há nenhuma Manu aqui — sua voz parecia monótona… talvez… decorada.
+— Não há nenhuma Manu aqui.
 
-— Manu? — perguntei. Então me lembrei da garota que procurava. Eu a tinha visto correr do lado de fora. Mas o que eu fazia ali dentro do mercado.
-
-Forcei um sorriso e falei:
+— Manu? — perguntei. Ah, sim! A menina que eu tinha visto correr na rua. Por que entrei no mercado?
 
 — Certo, obrigado e desculpe.
 
-Quando eu me virei para sair, ouvi uma coisa atrás de mim: não um sussurro claro, mas o som de alguém sibilando sons inaudíveis, como se o ar tivesse aprendido palavras e estivesse testando-as.
+Quando me virei para sair, ouvi alguém cochichar atrás de mim. Não entendi o que disse.
 
-Eu parei. Não olhei para trás. Apenas senti o arrepio subir pela nuca.
+Saí sem olhar pra trás.
 
-Do lado de fora, o sol estava alto, encoberto pelas nuvens e pela névoa fina, como um hálito que o lugar não conseguia prender. A névoa não vinha do chão nem do céu, existia entre as coisas, preenchendo os intervalos, e em certos ângulos fazia as casas parecerem deslocadas, como cenários montados um palmo para o lado.
+Do lado de fora, o sol estava alto, mas a névoa ainda cobria a cidade. Em alguns pontos até as casas pareciam fora do lugar.
 
-Caminhei por ruas que pareciam desenhadas para me perder. As larvas continuavam aparecendo num canto ou outro. O que aquilo significava? Por que eu estava ali? Que cheiro era aquele? Algo como carne começando a estragar sob açúcar. Entre um quarteirão e outro, eu ouvia sussurros, não como vozes em coro, mas como vários rádios mal sintonizados.
+Andei por várias ruas. Continuava encontrando larvas. O que aquilo significava? Por que eu estava ali? De vez em quando sentia um cheiro doce de carne estragada e ouvia sussurros, parecidos com o de um rádio mal sintonizado.
 
 Na esquina vi uma mulher recolher uma lata que caíra das mãos de um menino. Ele seguiu sem agradecer. Ela me viu, guardou a lata e entrou numa casa antes que eu pudesse falar. Foi a primeira pessoa que pareceu ter me notado desde que eu chegara ali.
 
-Andei pela cidade atrás do que eu procurava. Olhei nas praças, pontos de ônibus, do lado de fora de uma escola que parecia fechada havia anos, embora tivesse uma amarelinha marcada no chão, como se crianças tivessem acabado de brincar ali. As pessoas pareciam sempre focadas em seu mundo único, lentas e dispersas. E minha mente estava mais confusa que nunca.
+Procurei nas praças, nos pontos de ônibus e do lado de fora de uma escola que parecia abandonada, apesar da amarelinha desenhada no chão. Não conseguia pensar direito.
 
-Aquela névoa me cansava. Dava sono. Me fazia querer descansar ali mesmo. Fechar os olhos. Eu estava parado numa avenida larga, e ao fundo via uma alta igreja. Parecia grande demais para o resto da cidade, como se tivesse sido construída para um número de fiéis que Alvorada Alegre já não tinha. A fachada branca estava impecável, quase agressiva na limpeza. E, mesmo de longe, tive a sensação de estar sendo observado: as janelas altas tinham cortinas por dentro, todas fechadas.
+A névoa me dava sono. Parei numa avenida larga. Ao fundo havia uma igreja enorme, de fachada branca e janelas altas, com cortinas fechadas.
 
-Eu hesitei antes de me aproximar. Uma imagem escura surgia em minha mente. Uma figura de olhos vermelhos. E ao lado dele, vi uma garota de cabelos compridos, parada olhando para mim, como alguém que me odiasse.
+Pensei em me aproximar. Vi uma imagem na minha cabeça: os olhos vermelhos do Agouro e uma garota de cabelos compridos ao lado dele.
 
-“Entra lá, Junior”, disse minha mente.
+Era melhor entrar.
 
-Eu parei, o coração acelerando, e apertei os olhos com força até doer. Quando abri, o mundo estava lá do mesmo jeito. Eu não iria abrir o armário mental onde eu escondia a imagem da Kelly no gramado. Mas o armário, às vezes, abria sozinho.
+Apertei os olhos com força. Quando abri, ainda via a igreja. Droga, já estava lembrando da Kelly caída no gramado de novo.
 
-Eu não iria entrar ali. Me afastei da igreja e continuei a procurar, como se a procura fosse uma penitência. Num beco que cheirava a mofo e pão velho, vi uma sombra no chão, projetada por nada.
+Resolvi continuar a procurar. Num beco que cheirava a mofo e pão velho vi uma sombra no chão.
 
-Era a forma de alguém parado atrás de mim. A sombra estava ali, alongada pela luz do sol, perfeita e humana. Eu virei rápido.
+Era a sombra de alguém parado atrás de mim. Virei depressa.
 
 Não havia ninguém.
 
-Eu olhei para baixo outra vez. A sombra continuava, como se estivesse presa ao chão e eu fosse o elemento errado na equação. Dei dois passos para a frente. A sombra acompanhou. Dei um passo para o lado. Ela também.
+Olhei para baixo. A sombra continuava ali. Dei dois passos pra frente e ela me acompanhou. Pro lado também.
 
-Eu não corri. Apenas continuei andando, com a certeza incômoda de que algo me seguia, mas sem a gentileza de se mostrar.
+Continuei andando.
 
 Não sabia quanto tempo tinha andado, mas o céu parecia estar escurecendo. Então o sino da igreja tocou.
 
-O som se espalhou pela cidade, um dedo se arrastando no vidro. A névoa, discreta durante o dia, começou a engrossar. O sol ainda estava ali, mas parecia menos confiável, como se a luz perdesse autoridade.
+A névoa começou a engrossar assim que ouvi o sino. O sol ainda estava no céu, mas parecia mais fraco.
 
-Eu vi as pessoas mudarem suas rotinas. Por alguma razão, todas seguiam na mesma direção, como formigas respondendo a um comando. Portas abriram. Cortinas mexeram. Quem estava na rua acelerou o passo. Quem estava sentado, se levantou. A cidade inteira, que até então fingia uma vida normal, obedecia o toque do sino, que anunciava o fim do dia.
+As pessoas começaram a andar na mesma direção. Abriram-se portas, mexeram-se cortinas, quem estava sentado levantou. Todos iam pra igreja.
 
 Eu tentei parar alguém. Um homem com camisa social amassada passava por mim com os olhos fixos no chão.
 
 — Ei! — eu chamei. — Eu estou procurando…
 
-O que eu estava procurando mesmo? Mas o homem não parou. Não respondeu. Apenas apertou o passo.
+O que eu estava procurando mesmo? O homem nem parou.
 
-O sino tocou de novo, mais insistente, e eu senti o ar esfriar num intervalo curto demais para ser natural. Um cheiro entrou na rua, no começo discreto, depois impossível de ignorar. Além do cheiro de lixo, havia um fedor azedo de carne estragada que me deixou a boca amarga.
+O sino tocou de novo. Fez um frio danado de repente e o cheiro de carne estragada ficou tão forte que cheguei a sentir o gosto na boca.
 
-Reconheci a mulher da lata atravessando a rua na minha frente, rápida, mas não apressada como os outros. A postura dela era diferente. Não tinha aquele transe obediente. Ela olhava ao redor, desconfiada. E, no instante em que os olhos dela passaram por mim, reconheci que ela era diferente dos demais, então fui atrás.
+Vi a mulher da lata atravessando a rua. Ela olhava de um lado para o outro, ao contrário dos demais. Fui atrás.
 
 — Ei! — chamei, e ela acelerou.
 
-Eu aumentei o passo, tentando alcançá-la antes que ela entrasse em alguma casa. O sino tocou mais uma vez, e agora parecia que o som vinha de dentro da minha cabeça.
+Acelerei o passo antes que ela entrasse numa casa. O sino tocou mais uma vez.
 
 — Moça! Espera!
 
-Ela virou uma esquina e eu virei logo atrás, quase colidindo com ela. A mulher tentou se desviar, e quando eu estendi a mão para tocar no braço dela, ela se soltou com uma força surpreendente, como se o toque fosse uma ameaça.
+Dobrei a esquina atrás dela e quase trombei com a mulher. Tentei tocar no braço dela e ela se afastou de uma vez.
 
-— Não encosta, demônio! — ela disse, e o tom dela tinha pânico, mas era um pânico disciplinado, aprendido.
+— Não encosta, demônio!
 
-Eu levantei as mãos, tentando mostrar que eu não era perigo.
+Levantei as mãos.
 
 — Eu só… eu preciso de ajuda. Eu… não sei o que estou fazendo aqui. Estava à procura de algo, mas… não consigo me lembrar.
 
-Ela me encarou como se estivesse calculando a minha existência. Os olhos dela desceram para a minha mão, para a minha pele, para a forma como eu tremia de frio e de nervos, e chegou mais perto, encostando a ponta dos dedos no meu pulso.
-
-O rosto dela mudou. Não virou alívio. Virou urgência.
+Ela olhou para a minha mão, chegou mais perto e encostou os dedos no meu pulso.
 
 — Você… não é um deles — ela sussurrou.
 
@@ -376,65 +350,57 @@ O rosto dela mudou. Não virou alívio. Virou urgência.
 
 Ela olhou para o céu, onde o sol já tocava a linha das casas.
 
-— Você não pode ficar aqui fora — disse, a voz agora mais rápida. — Tem que entrar. Agora.
+— Você não pode ficar aqui fora. Tem que entrar. Agora.
 
 — Entrar onde?
 
-Ela apontou, sem precisar olhar.
+Ela apontou.
 
 — Na igreja.
 
-Eu segui a direção do gesto dela e vi as pessoas convergindo para o mesmo lugar como se a cidade inteira fosse drenada para aquele ponto. Só que, à medida que o sol descia, o que antes parecia gente começou a parecer… outra coisa.
+Vi todo mundo indo pra igreja. Só que, à medida que o sol baixava, as pessoas começavam a mudar.
 
-Não uma metamorfose súbita, não ainda. Primeiro veio a sensação errada, como quando se reconhece um corpo antes de perceber o que exatamente está errado nele. Um homem caminhava com o maxilar frouxo, pendendo demais, uma senhora tinha a pele acinzentada, esticada sobre os ossos, uma criança arrastava o pé, deixando no chão um som úmido que não combinava com passos vivos.
+Um homem caminhava com o maxilar caído, uma senhora tinha a pele acinzentada e esticada sobre os ossos. Uma criança arrastava o pé, fazendo um barulho estranho no chão.
 
 Pisquei, e os rostos voltaram ao normal. Pisquei de novo, e as deformações surgiram novamente.
 
-Um deles parou. Um homem, a poucos metros de mim. Ele virou o rosto lentamente, como se cada músculo estivesse esquecendo a função. Os olhos encontraram os meus no exato momento em que a pele do rosto dele afundou, se colando ao crânio, e os lábios se retraíram, revelando dentes manchados.
+Um homem a poucos metros de mim parou e me olhou. A pele do rosto afundou e os lábios se retraíram, deixando os dentes à mostra.
 
 — Me ajude — ele disse.
 
-A voz saiu fraca, quebrada, como ar escapando de um pulmão rasgado.
+A voz dele mal saiu.
 
 Eu recuei um passo e a mulher agarrou meu braço com força.
 
 — Vamos!
 
-O sino tocou outra vez, e dessa vez o som veio junto com um estalo no ar, como se o dia estivesse quebrando.
+O sino tocou outra vez. Ouvi um estalo.
 
-O vento trouxe um cheiro ainda mais forte, podre, e a cidade começou a mudar de forma sutil, mas inegável. O que era bonito de dia, as casas pintadas, os jardins, as calçadas limpas, perdeu a cor, como se alguém sugasse a saturação. Folhas secas se acumularam em segundos. Um carro inteiro pela manhã agora tinha o vidro partido. Uma janela de cortina limpa era só um buraco escuro.
+O vento trouxe um fedor de coisa podre. As casas perderam a cor. Vi folhas secas se acumularem na calçada. Um carro que estava inteiro agora tinha o vidro partido, e uma janela que tinha cortinas virou um buraco escuro.
 
-E o som começou.
+Ouvi um barulho vindo das ruas laterais.
 
-Não vinha das pessoas. Vinha de trás delas. De dentro das ruas laterais. De lugares onde a luz não alcançava.
+Passos arrastados, uma respiração forte e um ruído de carne sendo mastigada.
 
-Passos pesados, arrastados, misturados com estalos úmidos. Algo respirava de forma irregular, profunda demais para ser humano. O ruído de carne sendo puxada, rasgada, mastigada com pressa.
+Ouvi também gemidos abafados e estalos de ossos.
 
-Não pude ver nada, apenas ouvir.
+— O que está acontecendo?
 
-Gemidos abafados, como se bocas tentassem gritar sem ar. Um estalo seco, repetido, que lembrava ossos partindo.
+A mulher apertou meu braço.
 
-— O que está acontecendo? — perguntei, sem conseguir esconder o tremor.
-
-A mulher não respondeu. Apertou meu braço ainda mais.
-
-— Já é a hora deles — ela disse, e agora o medo dela era verdadeiro. — Hora dos carniceiros.
-
-“Carniceiros” entrou na minha cabeça com o peso de algo que não precisava de explicação.
+— Já é a hora deles. Hora dos carniceiros.
 
 Continuamos correndo.
 
-O caminho até a igreja, curto de dia, agora parecia um corredor que se esticava. A névoa engrossou de modo que cada poste parecia distante e falso. O frio era tão intenso que a garganta doía só de puxar o ar.
+A igreja parecia cada vez mais longe. A névoa engrossou tanto que eu mal via o próximo poste. Tava tão frio que a garganta doía ao respirar.
 
-Quando chegamos à porta da igreja, a mulher passou na frente e abriu espaço com o corpo, como alguém conhecido ali dentro. Eu entrei atrás.
+Quando chegamos, a mulher passou entre as pessoas na entrada e eu fui atrás.
 
-E quando os meus pés cruzaram a soleira, o som do lado de fora mudou.
-
-Ouvi passos pesados, algo se arrastando pelo chão e um ruído baixo que lembrava uma respiração satisfeita depois de uma refeição.
+Ouvi passos pesados atrás de mim, alguma coisa se arrastando e um ruído de respiração.
 
 A porta começou a fechar.
 
-Atrás de mim, no último intervalo antes da madeira bater, eu ouvi um som que parecia uma risada engasgada… e, misturado a isso, um sussurro baixo, quase íntimo, como se alguém estivesse falando colado ao meu ouvido:
+Antes que fechasse, ouvi uma risada engasgada e um sussurro bem perto do meu ouvido:
 
 “Está seguro.”
 

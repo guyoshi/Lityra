@@ -1,8 +1,8 @@
 O terceiro cesto da fileira tinha ficado preso embaixo do beiço do gelo, e Sefter gastou meia manhã e duas varas de pinho para descobrir que a corda dele se enrolara numa raiz que a última cheia deixara à mostra no barranco. Os dois primeiros tinham vindo vazios, com a isca intacta e uma película de gelo no fundo. Era o sexto dia depois das pedras, e os covos que ele e Kedran tinham armado no remanso onde o riacho entra no rio eram a única tarefa da família que não pedia companhia. Sefter a tomara sem ser mandado. Kedran, que sempre dizia a alguém que alguma coisa precisava ser feita, dessa vez não disse nada e entregou-lhe o saco de isca.
 
-O remanso ficava a meia hora da ravina, descendo pelo pinhal, num trecho em que o riacho largava a pressa e se abria numa bacia rasa antes de se perder no rio. Ali o gelo era de uma espécie mansa, grossa nas bordas e fina no meio, e as barrancas tinham o tamanho de um homem de pé e cheiravam a terra velha. De manhã, antes de o sol esquentar a crosta, tudo estalava baixinho, e Sefter tinha aprendido a ouvir aquele estalo como se ouve uma criança dormindo, sem fazer caso até parar.
+O remanso ficava a meia hora da ravina, descendo pelo pinhal, num trecho em que o riacho largava a pressa e se abria numa bacia rasa antes de se perder no rio. Ali o gelo era de uma espécie mansa, grossa nas bordas e fina no meio, e as barrancas tinham o tamanho de um homem de pé e cheiravam a terra velha. De manhã, antes de o sol esquentar a crosta, tudo estalava baixinho.
 
-Bera veio atrás sem convite, andando um pouco de lado, como quem confere cada pata antes de confiar nela. Na primeira curva do barranco parou para cheirar o ponto onde o gelo cedera sob o sarnak, e Sefter esperou, porque nenhum dos dois falava daquilo.
+Bera veio atrás sem convite, andando um pouco de lado, ainda sem confiar nas patas. Na primeira curva do barranco parou para cheirar o ponto onde o gelo cedera sob o sarnak, e Sefter esperou, porque nenhum dos dois falava daquilo.
 
 A regra estava na boca dele desde a nascente, inteira, do jeito que a vovó a pusera, e ele a repetia sem querer enrolando corda, trocando isca, carregando lenha, e só parava quando alguém lhe dirigia a palavra. Ninguém lhe dirigia muito. Mentesra passava as tigelas por Kedran. O tio Maltaren o olhava e baixava os olhos, e Klafres tinha trocado as piadas por assobios curtos, desafinados, que acabavam antes do fim da frase. Só Litara continuava a pedir coisas a ele, e a pedi-las alto demais para a casa que tinham, o que era um alívio que ninguém dizia em voz alta.
 
@@ -14,13 +14,11 @@ Bera não rosnara. Estava de pé na beira do pinhal, com o rabo baixo e atento, 
 
 — Ravira? Pensei que você não vinha mais por aqui.
 
-— Meu cesto fica no rio, logo depois da foz. Não sabia que essa margem tinha dono. — Olhou para Bera, que cheirava a bota dela com a seriedade de quem confere uma carga. — A cátila lembra de mim.
+— Meu cesto fica no rio, logo depois da foz. Não sabia que essa margem tinha dono. — Apontou o queixo para Bera, que cheirava a bota dela com a seriedade de quem confere uma carga. — A cátila lembra de mim.
 
 — Ela lembra de quem não faz ela rosnar. E não é muita gente.
 
 Ravira quase riu. O fôlego saiu dela em fumaça e ela o seguiu com os olhos, desconfiada do que a própria boca fazia sozinha.
-
-Ela olhou para a manga dele.
 
 — Ainda tá com a corda?
 
@@ -46,9 +44,9 @@ O cordão estava lá, de três tiras, ferrugem, cinza e azul-escura, mais sujo d
 
 — Eu só amarrei uma corda na outra.
 
-— E me tirou da água com o cesto. Lá em casa pedem sal, folga de um dia, favor que ninguém quer fazer. — Ela olhou os covos, do vazio ao cheio. — Nunca encontrei alguém que não quisesse cobrar.
+— E não deixou o meu jantar ir embora. Lá em casa pedem sal, folga de um dia, favor que ninguém quer fazer. — Passou a mão pelos covos, do vazio ao cheio. — Nunca encontrei alguém que não quisesse cobrar.
 
-Sefter pensou no que queria. A coisa veio inteira, sem esforço, e não cabia em preço nenhum, e ele olhou para os zírrios, que tinham parado de bater.
+Sefter pensou no que queria. A coisa veio inteira, sem esforço, e não cabia em preço nenhum, e ele se ocupou dos zírrios, que tinham parado de bater.
 
 — Leva um.
 
@@ -56,7 +54,7 @@ Sefter pensou no que queria. A coisa veio inteira, sem esforço, e não cabia em
 
 — Então leva os dois e fica devendo o cesto.
 
-Ela o encarou um tempo, e a boca se apertou no ponto em que, na laje, quase sorrira. Pegou um dos peixes pela cauda, virou-o, examinou a barriga como quem pesa, e o devolveu ao covo. Depois examinou de perto o cesto vazio ao lado, a boca de varas e a entrada em funil, passando o dedo por dentro.
+Ela o encarou um tempo, e a boca se apertou no ponto em que, na laje, quase sorrira. Pegou um dos peixes pela cauda, virou-o, examinou a barriga, e o devolveu ao covo. Depois examinou de perto o cesto vazio ao lado, a boca de varas e a entrada em funil, passando o dedo por dentro.
 
 — Quem fez esse covo?
 
@@ -90,9 +88,19 @@ Ravira ficou de cócoras ao lado do covo, com a mão parada sobre as varas.
 
 — Não posso dizer.
 
-— Então não conta. — Ela não insistiu e olhou para a mão dele. — Mas você fez aquele gesto de novo. Na testa e no peito. Eu vi lá da árvore.
+— Então não conta. — Ela não insistiu. — Mas você fez aquele gesto de novo. Na testa e no peito. Eu vi lá da árvore.
 
-Sefter olhou para os próprios dedos.
+Sefter demorou a baixar a mão. Ela não tinha perguntado mais nada da regra, e talvez por isso ele continuou ali de joelhos.
+
+— E ela era como, a sua vó? — perguntou Ravira, depois de um tempo, mexendo nas varas do funil.
+
+Em seis dias, ninguém tinha perguntado aquilo. Na ravina todo mundo sabia como ela era, e era justamente por isso que ninguém falava.
+
+— Contava história de noite e mudava o número dos tarraks, e ficava brava com quem percebia. No último dia quis lavar o rosto no riacho, e fui eu que levei, nas costas. Ela não pesava nada. Na volta começou a nevar. — Ele puxou o nó de uma tira de isca que não precisava de nó. — A minha tia acha que foi isso.
+
+— E foi?
+
+— Não sei. Ela quis ir.
 
 — Chegou a descobrir por que vocês fazem isso?
 
@@ -100,17 +108,21 @@ Sefter olhou para os próprios dedos.
 
 Ravira esperou, sem insistir.
 
-Ele olhou para o rio. Desde a nascente, a história dos tarraks lhe vinha à cabeça sempre que levava a mão à testa.
+Desde a nascente, a história dos tarraks lhe vinha à cabeça sempre que levava a mão à testa.
 
 — Acho que agora sei de onde vem.
 
-A regra se levantou inteira na boca dele. Ravira não tinha perguntado de onde vinha a família, só do gesto. E fora ele quem a ajudara, não o contrário. Por um instante, Sefter tomou essa diferença por permissão.
+Ravira jogou uma lasca de gelo na água.
 
-— Porque a gente é Polar.
+— Lá em casa, quem morre sem corda não tem reza. A Mais Velha diz que não tem pra quem rezar. — Falou baixo, sem maldade nenhuma, e era isso o pior. — Deve ser ruim pra vocês. Ela ir embora sem ser de ninguém.
+
+A vovó tinha ido para as pedras embrulhada em duas peles, sem corda, sem Casa, sem uma pessoa de fora que soubesse o nome. O homem do sal ia continuar dizendo o que quisesse, e ela não era ninguém para ele nem para aquela moça, que tinha pena. A regra se levantou inteira na boca dele. Ravira nem tinha perguntado de onde vinha a família. Era uma palavra só, uma vez, para uma pessoa, e alguém fora da ravina ficaria sabendo.
+
+— Ela era de alguém — disse. — A gente é Polar.
 
 Soou menor do que na nascente, e mais pesado.
 
-Ravira não se mexeu. O zírrio que ela segurava deixou de bater. Ela não olhou para ele. Olhou rio acima, rio abaixo, a margem do outro lado e o pinhal, na ordem em que Kedran olhava, e depois a própria mão, que largou o peixe no covo com muito cuidado. Levantou-se. Pegou o gancho, ajeitou o cesto no braço e apertou com a mão direita o pulso esquerdo, por cima da luva, onde a pele era mais clara e onde agora não havia nada.
+Ravira não se mexeu. O zírrio que ela segurava deixou de bater. Sem olhar para ele, procurou rio acima, rio abaixo, a margem do outro lado e o pinhal, na ordem em que Kedran olhava, e depois a própria mão, que largou o peixe no covo com muito cuidado. Levantou-se. Pegou o gancho, ajeitou o cesto no braço e apertou com a mão direita o pulso esquerdo, por cima da luva, onde a pele era mais clara e onde agora não havia nada.
 
 — Ravira — disse Sefter.
 
@@ -126,7 +138,7 @@ Não contou a ninguém. Na pilha de lenha, com Kedran ao lado alinhando as toras
 
 — Ked, se a gente tivesse que sair daqui... pra onde ia?
 
-Kedran parou com a tora no ar e olhou para ele, não para a tora, e Sefter viu o cálculo atravessar a cara do irmão, silencioso e rápido.
+Kedran parou com a tora no ar, e Sefter viu o cálculo atravessar a cara do irmão, silencioso e rápido.
 
 — Para onde o pai disser. — Mediu-o com os olhos. — Por quê?
 
@@ -208,11 +220,11 @@ Maltaren olhou Kedran por um tempo, e depois voltou a Sefter, e ao pulso.
 
 Sefter olhou a neve entre as botas, que guardava o desenho das botas de todos, umas por cima das outras.
 
-— Sefter — disse Mentesra. Fazia muito tempo que não dizia o nome dele, e ele o ouviu como se ouve um objeto cair. — O que você disse a ela?
+— Sefter — disse Mentesra. Fazia muito tempo que não dizia o nome dele. — O que você disse a ela?
 
-— Ela perguntou do gesto. Por que a gente faz. E eu disse... — A boca ficou seca, e ele a molhou. — Disse que a gente é Polar.
+— Ela perguntou do gesto. Depois falou que a vovó morreu sem ser de ninguém. E eu disse... — A boca ficou seca, e ele a molhou. — Disse que a gente é Polar.
 
-O vento passou na boca da ravina. A mão de Maltaren foi à cicatriz do antebraço, passou duas vezes, devagar, e largou.
+O vento passou na boca da ravina. A mão de Maltaren foi à cicatriz do antebraço, passou duas vezes e largou.
 
 — A palavra. Você disse a palavra a ela.
 
@@ -222,11 +234,9 @@ O vento passou na boca da ravina. A mão de Maltaren foi à cicatriz do antebra�
 
 — Não. Perguntou do gesto. Fui eu que falei o nome.
 
-Maltaren assentiu uma vez, devagar, como se aquilo respondesse a outra pergunta, que ele não tinha feito.
+Maltaren assentiu uma vez.
 
-Klafres abriu a boca, talvez para tentar aliviar a discussão, mas olhou para a mãe de Nefestra e desistiu.
-
-Soprou as mãos e ficou calado.
+Klafres abriu a boca, talvez para tentar aliviar a discussão, mas olhou para a mulher, desistiu e soprou as mãos.
 
 — Seis dias — disse Mentesra. — Ela está ali em cima, ainda, e você já...
 
@@ -234,7 +244,7 @@ Soprou as mãos e ficou calado.
 
 — Já foi um braço, Klafres. — Não tinha levantado a voz, e a frase caiu no meio deles como uma pedra. — Agora é a Litara, é a Nefestra, somos todos nós.
 
-Sefter ouviu o resto sem ouvir. Ouviu a palavra braço e viu, sem querer, o nó de couro na manga vazia, e a mão da tia que ainda recusava procurar os olhos dele. Olhou o monte de pedras. Não tinha defesa e não procurou nenhuma.
+Sefter ouviu o resto sem ouvir. Ouviu a palavra braço e viu, sem querer, o nó de couro na manga vazia, e a mão da tia que ainda recusava procurar os olhos dele. Não tinha defesa e não procurou nenhuma.
 
 — Ela não vai contar — disse.
 
@@ -248,7 +258,7 @@ Parou. O que ela dissera era nada. Ela olhara o rio, e o pinhal, e apertara o pu
 
 — Ele não sabe. Nem eu — disse Kedran. — Mas ela já tinha visto o Sefter no rio e voltou sozinha pra pagar uma dívida. Até hoje ninguém apareceu. — Descruzou os braços. — Pai, eu devia ter contado da primeira vez.
 
-— Você devia. Mas quem falou o nome foi ele. — Maltaren olhou para Sefter. — A minha mãe te levou ao riacho pra dizer a regra, e eu sei o que ela disse. A hora de contar não era sua.
+— Você devia. Mas quem falou o nome foi ele. — Virou-se para Sefter. — A minha mãe te levou ao riacho pra dizer a regra, e eu sei o que ela disse. A hora de contar não era sua.
 
 Sefter sentiu a frase entrar e ficar. A vovó dissera aquilo mesmo na nascente, a respeito de Nefestra e de Litara. Ele tinha guardado a regra inteira e deixado esta parte cair.
 
@@ -268,7 +278,7 @@ Ficou olhando as pedras no flanco da ravina durante um tempo que ninguém ali te
 
 — E a moça? — disse Mentesra.
 
-— Ninguém vai atrás dela. Ninguém toca no nome dela. Se perguntarem da moça do cordão, a gente nunca viu. — Olhou o pulso de Sefter. — Tira isso.
+— Ninguém vai atrás dela. Ninguém toca no nome dela. Se perguntarem da moça do cordão, a gente nunca viu. — Apontou o pulso de Sefter. — Tira isso.
 
 Sefter puxou a manga e atacou o nó com as pontas dos dedos, que ainda respondiam devagar desde o gelo da curva. A primeira volta cedeu. A segunda não. O nó de três tempos apertava mais quanto mais ele o puxava, como o de Kedran, e depois de um tempo as unhas escorregaram e ele largou, com os dedos ardendo.
 
@@ -276,8 +286,8 @@ Sefter puxou a manga e atacou o nó com as pontas dos dedos, que ainda respondia
 
 — Não corta aqui. — Maltaren segurou o pulso do filho mais velho. — Não quero pedaço de lã espalhado na ravina. Amanhã a gente dá um fim nisso.
 
-Mentesra foi a primeira a entrar, e a pele da entrada balançou atrás dela. Klafres esperou um instante. Pousou a mão no ombro de Sefter, com um peso sem jeito, de quem queria dizer alguma coisa e perdera a piada, e não disse nada e entrou. Maltaren foi o último. Parou ainda um momento olhando para cima, para as pedras claras, e depois a pele caiu também.
+Mentesra foi a primeira a entrar, e a pele da entrada balançou atrás dela. Klafres esperou um instante. Pousou a mão no ombro de Sefter, com um peso sem jeito, e entrou sem a piada. Maltaren foi o último. Parou ainda um momento olhando para cima, para as pedras claras, e depois a pele caiu também.
 
 Ficaram os dois. A neve começava de novo, fina, e pousava nas lajes sem derreter. Kedran guardou a faca, e andou até o fim da pilha de lenha, onde havia um pinheiro novo de galhos baixos, e quebrou um galho. Voltou e estendeu a ponta mais grossa a Sefter.
 
-Foram de costas, os dois, desde a entrada da ravina, apagando devagar as marcas de todas as botas da noite, até a pedra com a marca de fogo, onde a neve fez o resto.
+Foram de costas, os dois, desde a entrada da ravina, apagando as marcas de todas as botas da noite, até a pedra com a marca de fogo, onde a neve fez o resto.

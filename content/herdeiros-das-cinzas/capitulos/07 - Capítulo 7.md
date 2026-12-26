@@ -42,7 +42,7 @@ Kedran sentiu um frio diferente daquele que vinha do chão.
 
 — Foi você que deu o cordão pro Sefter?
 
-Ela olhou para a própria mão esquerda e fechou os dedos.
+Ela fechou os dedos da mão esquerda.
 
 — Sou.
 
@@ -64,7 +64,7 @@ Kedran avançou um passo. Ravira recuou até bater a perna na pedra, e o rosto s
 
 — Você viu os homens que foram pra nossa casa?
 
-Ela olhou para o arco, para a faca na cintura dele e depois para Bera, que se aproximara dois passos. Kedran percebeu que Ravira procurava uma saída. Ele também teria procurado, no lugar dela.
+Ela olhou para o arco, para a faca na cintura dele e depois para Bera, que se aproximara dois passos. Ele também teria procurado uma saída, no lugar dela.
 
 — Vi os casacos saindo do acampamento — disse. — Não tava com eles.
 
@@ -84,19 +84,19 @@ Kedran acompanhou a direção do olhar dela. A correção fazia sentido. Ele hav
 
 — Você sabe caçar. Só fez esse laço correndo.
 
-A resposta o irritou. Era o tipo de coisa que Sefter diria ao vê-lo errar um nó, para depois tentar consertá-lo. Kedran olhou para o ferimento na testa dela.
+A resposta o irritou. Era o tipo de coisa que Sefter diria ao vê-lo errar um nó, para depois tentar consertá-lo.
 
 — Se não tava com os outros, como acabou desse jeito?
 
 Ravira se apoiou na pedra. Os dedos da mão direita tremiam, e ela os escondeu sob a barra do casaco.
 
-— Me mandaram dizer quem era o garoto do rio. Eu não quis levar ninguém até ele. A Mais Velha perguntou de novo e eu disse que não ia. — Ela parou para engolir em seco. — Tiraram minha corda. Se eu aparecer perto da minha gente agora, vão me matar.
+— Me perguntaram quem era o garoto do rio. — Ela parou para engolir em seco. — A Mais Velha perguntou duas vezes. Depois tirou minha corda. Se eu aparecer perto da minha gente agora, vão me matar.
 
 — Por quê?
 
-— Desobedeci à Mais Velha. E disse na cara dela que não tinha direito de fazer aquilo.
+— Porque lá, sem corda, ninguém responde por mim.
 
-Kedran olhou a marca no pulso. Não podia saber quem havia tirado a corda, nem se a ferida na testa vinha de um ataque ou de uma queda. O casaco continuava sendo o mesmo que os outros usavam. A palavra dela era tudo o que tinha.
+A marca no pulso não dizia nada. Não podia saber quem havia tirado a corda, nem se a ferida na testa vinha de um ataque ou de uma queda. O casaco continuava sendo o mesmo que os outros usavam. A palavra dela era tudo o que tinha.
 
 — Sefter contou a você que a gente é Polar.
 
@@ -106,19 +106,15 @@ Ravira deixou a cabeça pender por um instante.
 
 — Depois, sua gente apareceu sabendo disso.
 
-— Eu não contei.
+Ela olhou para o riacho e depois para os dedos dele na corda do arco.
 
-Kedran esperou. Ela também esperou, e o que havia no rosto dela era cansaço e uma atenção desesperada ao espaço entre o arco e o peito.
+— Se eu disser que não fui eu, você baixa isso?
 
-— Então como souberam?
+— Não.
 
-— Eu não sei. Ninguém me disse.
+— Então deixa eu guardar o fôlego. Vou precisar dele na subida. — Ficou um tempo calada. — Seu irmão me ajudou no rio. Eu devia uma a ele, e é só o que eu vou dizer com uma flecha apontada.
 
-— E depois que eles saíram do acampamento? Ninguém veio falar com você?
-
-— Não me disseram onde tinham ido, nem o que tinham achado. Só queriam saber do seu irmão. — Ravira apertou os olhos. — Ele me ajudou no rio. Eu devia uma a ele.
-
-Kedran olhou de novo para a marca vazia do pulso. Sefter carregava o cordão sob a manga, e Maltaren dissera que deveriam queimá-lo longe dali. O pai não conseguira cumprir a ordem. Agora a moça estava sem corda nenhuma, e o irmão dele continuava com uma que não lhe pertencia.
+A marca vazia continuava ali. Sefter carregava o cordão sob a manga, e Maltaren dissera que deveriam queimá-lo longe dali. O pai não conseguira cumprir a ordem. Agora a moça estava sem corda nenhuma, e o irmão dele continuava com uma que não lhe pertencia.
 
 — Quantos vieram atrás de você?
 
@@ -147,6 +143,18 @@ Ravira obedeceu. Havia um pequeno gancho de osso preso à cintura, igual ao que 
 — Se fosse pra amarrar você, já tinha amarrado aqui. Vem. Anda na frente.
 
 Ravira passou por ele e seguiu a trilha, arrastando uma bota de vez em quando. Bera farejou sua perna, soltou um som curto e foi à frente, mas voltava para conferir a moça. Kedran sabia que a cátila a conhecia. Isso não bastava para confiar nela.
+
+Uns vinte passos adiante, Kedran quebrou um galho de pinheiro para varrer as marcas dos dois.
+
+— Não passa isso — disse ela, sem se virar. — Neve varrida é a primeira coisa que os batedores da Mais Velha procuram. Anda pela pedra e pela beira da água, onde não fica nada pra alisar.
+
+Kedran ficou com o galho na mão. A mulher de lenço tinha dito quase aquilo na ravina, soprando o vapor da caneca.
+
+— Como você sabe o que eles procuram?
+
+— Fui criada procurando.
+
+Ele largou o galho. Não perguntou há quanto tempo ela sabia que a família varria o caminho, e ela não ofereceu.
 
 Na primeira subida Ravira precisou se segurar num tronco. Kedran esperou, sem ajudá-la. Ela limpou o sangue que recomeçara a escorrer da sobrancelha e apontou com o queixo para a direção das árvores.
 
@@ -178,8 +186,6 @@ Ravira tentou se endireitar.
 
 — Eu vim pelo caminho de baixo. Achei as armadilhas. Não sabia que eram de vocês.
 
-Sefter olhou para Kedran.
-
 — O que ela tá fazendo aqui?
 
 — Encontrei no riacho. Diz que o povo dela tá caçando ela também.
@@ -188,7 +194,7 @@ Sefter olhou para Kedran.
 
 Ravira fechou a boca. A mão esquerda continuava apertada contra o ventre, mas a direita saiu debaixo do casaco e ficou aberta ao lado do corpo.
 
-— Eu não contei pra ninguém, Sefter. Nem pra Mais Velha. Quando souberam que eu tinha falado com você, vieram me perguntar. Não ajudei.
+— Vieram me perguntar de você, Sefter. Não levei ninguém.
 
 Sefter deu um passo, arrastando o galho.
 
@@ -198,25 +204,21 @@ Sefter deu um passo, arrastando o galho.
 
 — Não fala da minha perna! — Sefter apontou o galho para a entrada. — Eu devia ter cortado essa corda quando ela me deu. O pai falou pra tirar e eu fiquei andando com ela feito besta.
 
-— Eu não sabia que iam atrás de você por causa de uma dívida, Sefter.
+— Eu não pensei que iam atrás de você por causa de uma corda, Sefter.
 
 — Então por que os seus sabiam? Como acharam a nossa casa?
 
-A pergunta ficou entre os dois. Ravira passou a língua nos lábios rachados, olhou para a saída e depois para Sefter.
+A pergunta ficou entre os dois. Ravira passou a língua nos lábios rachados, olhou para o galho em que ele se apoiava e depois para a saída.
 
-— Não sei.
+— Senta, Sefter. Essa perna tá abrindo.
 
 Ele soltou uma risada curta, que fez Nefestra se encolher.
 
-— Minha tia morreu! Meu pai ficou lá com aqueles homens! E você não sabe nada?
+— Minha tia morreu! Meu pai ficou lá com aqueles homens! E você vem falar da minha perna?
 
 Ravira demorou a responder. A voz saiu mais baixa.
 
 — Se eu soubesse onde iam, tinha tentado impedir.
-
-— Você nem sabia que eles tavam indo pra nossa casa?
-
-— Não. Vi eles saírem, mas não sabia onde ficava a casa de vocês.
 
 Sefter tentou dar outro passo, mas Kedran ficou entre os dois. O irmão olhou para ele com tanta surpresa que a raiva pareceu recuar um instante.
 
@@ -228,7 +230,7 @@ Sefter tentou dar outro passo, mas Kedran ficou entre os dois. O irmão olhou pa
 
 — Ouvi. Também tô vendo que ela mal fica de pé. Vou fechar esse corte antes que piore. Não quer dizer que eu acreditei nela.
 
-Sefter ficou olhando o rosto do irmão. Kedran conhecia aquela cara. Era a mesma de quando tinham brigado na neve e Sefter ficara por cima dele, certo de que ganhara, até perceber que Litara tinha sumido. O irmão ainda achava que, se dissesse a coisa certa com força suficiente, tudo poderia voltar ao lugar.
+Sefter ficou olhando o rosto do irmão. Kedran conhecia aquela cara. Era a mesma de quando tinham brigado na neve e Sefter ficara por cima dele, certo de que ganhara, até perceber que Litara tinha sumido.
 
 — Se ela dormir aqui, eu fico de olho — disse Sefter.
 
@@ -340,7 +342,7 @@ Ravira abaixou a cabeça. Kedran pensou que talvez tivesse sido cruel demais, ma
 
 — Mas falou de você, não dele.
 
-Kedran se sentou na outra ponta do tronco, deixando espaço entre os dois. Tinha visto o irmão fazer coisas que ele próprio não teria coragem de fazer. Voltara pelo gelo por Bera, carregara Litara quando os outros estavam ocupados e guardara sozinho o nome Polar até não conseguir mais. Também revelara esse nome à mulher sentada ao seu lado. O pior era que Kedran conhecia as duas partes do irmão, e nenhuma delas apagava a outra.
+Kedran se sentou na outra ponta do tronco, deixando espaço entre os dois. O irmão que entrara no gelo por Bera era o mesmo que tinha dado o nome da família à mulher sentada ao seu lado.
 
 — Você devia ter ido embora depois que ele ajudou no rio — disse.
 

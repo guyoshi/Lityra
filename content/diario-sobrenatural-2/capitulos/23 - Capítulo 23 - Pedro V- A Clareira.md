@@ -1,60 +1,52 @@
-Eu queria dormir mais umas três horas. Não era pedir muito, depois de tudo o que a gente tinha passado. Mas naquela casa até o silêncio parecia ter despertador.
+Queria dormir mais umas três horas. Não era pedir muito depois de tudo que a gente tinha passado.
 
-Abri os olhos e vi Jennifer dormindo na outra cama. Estava com uma cara de cansada que me deu pena. Se a Sra. Olívia cobrasse diária pelos pesadelos, nós três já teríamos falido.
+Abri os olhos e vi Jennifer dormindo na outra cama. A coitada devia estar tão cansada quanto eu.
 
-Foi quando percebi que a cama do Filipo estava vazia.
+A cama do Filipo estava vazia.
 
 Pensei que ele tivesse ido ao banheiro. Aí ouvi um barulho na entrada e fui conferir. Encontrei o sujeito de pé junto à porta, olhando para fora. Tinha aquela cara séria de sempre. Eu já estava começando a achar que ele dormia de testa franzida.
 
-Cheguei mais perto, ainda meio sonolento.
+— Ei, tá tudo bem?
 
-— Ei — eu disse, ainda com a voz amassada de sono. — Tá tudo bem?
-
-Ele não olhou de imediato. Continuou encarando o jardim e as árvores para além do portão.
+Ele continuou olhando pro jardim.
 
 — Quanto mais tempo a gente fica aqui… — ele começou, com a voz baixa, seca — menos chances eu tenho de encontrar minha irmã viva.
 
-Pensei em dizer que tudo ficaria bem. Desisti. Eu mesmo não acreditaria numa frase dessas.
-
 — Filipo… a Jennifer tá se esforçando. Ela tá treinando. Ela só precisa ficar mais forte, aí sim a gente vai atrás da tua irmã do jeito certo, sem fazer cagada.
 
-Ele virou tão depressa que achei que ia me empurrar. Estava com os olhos vermelhos, de quem não dormia direito havia dias. Mesmo assim, a maneira como falou me irritou.
+Ele se virou. Tava com os olhos vermelhos.
 
-— “Se esforçando”. — Ele riu sem humor. — Cara, faz dois dias que estamos aqui. Ela já conseguiu alguma coisa que nos permita entrar na cidade? A minha irmã tá presa numa cidade cheia de demônios. Tu acha que eu posso ficar esperando alguém “pegar o jeito”?
+— “Se esforçando”. — Ele riu sem humor. — Cara, faz quatro dias que estamos aqui. Ela já conseguiu alguma coisa que nos permita entrar na cidade? A minha irmã tá presa numa cidade cheia de demônios. Tu acha que eu posso ficar esperando alguém “pegar o jeito”?
 
 — Tu não faz ideia do que ela tá passando.
 
-— Eu faço ideia do que eu tô passando — ele rebateu, se aproximando um passo. — Eu estive preso naquela merda de cidade, e lá dentro o tempo anda errado, dura mais do que devia. Eu vi o que tem lá. Eu passei por cima de gente que já não tava mais… gente. E eu tô aqui, parado, porque ela “ainda não tá pronta”.
+— Eu faço ideia do que eu tô passando — ele rebateu, se aproximando um passo. — Eu estive preso naquela merda de cidade. Lá dentro nem dá pra saber quanto tempo passou. Eu vi o que tem lá. Eu passei por cima de gente que já não tava mais… gente. E eu tô aqui, parado, porque ela “ainda não tá pronta”.
 
 — E não vem com papo de “do jeito certo”. Do jeito certo meu pai não tinha morrido.
 
-Aquilo me pegou num lugar que não era justo, mas que doeu do mesmo jeito.
-
-— Seu pai morreu… — eu comecei, tentando manter a calma, mas já sentindo o coração acelerar. — Seu pai morreu porque… foi idiota. E agora você aqui acha que gritar com a Jennifer vai ressuscitar ele ou abrir um portal direto pra tua irmã?
+— Seu pai morreu porque foi idiota, cara! Tu acha que gritar com a Jennifer vai trazer ele de volta? Vai ajudar a tua irmã?
 
 Ele apertou o maxilar.
 
 — Cale a boca, Pedro. Não ouse xingar meu pai. Sua amiga não está tendo progresso. Como uma selifa, já deveria estar muito melhor. 
 
-— E tu é o quê? — escapou de mim, mais alto do que eu queria. — Instrutor de Selifa agora? Tu decorou tabela periódica e acha que isso dá certificado pra julgar o trauma dos outros?
+— E tu virou professor de selifa, agora? Vai lá ensinar ela então!
 
-Ele ficou me encarando. Eu tinha ido longe demais, mas estava tão irritado que não consegui pedir desculpa. Sempre fui bom em falar besteira. Infelizmente, algumas delas machucam de verdade.
+Ele ficou me encarando. Putz, por que eu fui falar do pai dele?
 
-— Não vou esperar mais muito tempo — ele insistiu, mas a voz dele falhou um pouco. — Você viu o que o Cara-de-Larva é capaz de fazer. Não vou esperar enquanto ele mata minha irmã. 
+— Não vou esperar mais muito tempo. Você viu o que o Cara-de-Larva é capaz de fazer. Não vou esperar enquanto ele mata minha irmã.
 
-— Então por que não vai atrás dele? — eu falei, com a irritação puxando o freio da paciência. — Por que ao invés de vir armado atrás de nós, não foram sozinhos até a cidade resgatá-la? Ah, desculpe, você não é páreo pra esse monstro. E adivinha, no momento nenhum de nós é. E a menos que queiramos morrer junto à sua irmã em Alvorada, nossa única opção é aguardar o treinamento da Jennifer.
+— Então vai atrás dele, pô! — falei. — Foi você que enfiou aquela folha no meu caderno. Agora a Jennifer tá aqui se matando de treinar pra tirar a gente dessa merda e você ainda reclama? Nenhum de nós consegue enfrentar aquele bicho sozinho. Tem que esperar.
 
-E aí uma voz apareceu atrás de mim, suave, mas alerta:
+Ouvi Jennifer atrás de mim.
 
 — Tá tudo bem?
 
-Jennifer estava na escada, com o cabelo bagunçado e o rosto meio pálido, e ainda assim parecia mais acordada do que eu. 
-
-Filipo olhou para ela só um instante, mas não era um olhar de ódio.
+Ela estava na escada, com o cabelo bagunçado.
 
 Ele soltou a mão da tranca, passou por nós sem dizer nada e saiu pela porta, subindo os degraus do alpendre.
 
-Jennifer desceu até mim, devagar, e encostou a mão no corrimão.
+Jennifer desceu a escada.
 
 — Pedro… pega leve com ele.
 
@@ -62,115 +54,75 @@ Jennifer desceu até mim, devagar, e encostou a mão no corrimão.
 
 — Ele tá desesperado — Jennifer me interrompeu. 
 
-— E eu não tô? — eu falei rápido demais. — Eu só não fico ameaçando ir embora toda hora.
-
-Jennifer escolheu as palavras antes de falar.
+— E eu não tô? Eu só não fico ameaçando ir embora toda hora.
 
 — Se fosse alguém que se importa lá dentro, você estaria do mesmo jeito.
 
-Isso me desmontou um pouco, porque era verdade.
+Olhei pro pescoço dela.
 
-Eu ia falar mais alguma coisa, mas meus olhos foram pro pescoço dela.
+Tinha uma mancha roxa embaixo da orelha, meio escondida pelo cabelo.
 
-Havia uma mancha roxa, meio irregular, logo abaixo da orelha, escondida parcialmente pelo cabelo. Não era picada de mosquito. 
+Opa! Conhecia aquela marca.
 
-Eu arregalei os olhos, e o meu instinto foi irônico porque, quando eu fico sem saber lidar, eu viro palhaço.
+— Ah, tá — apontei pro pescoço dela. — Foi isso aí que tu foi investigar ontem à noite?
 
-— Ah, tá — eu apontei com o queixo, fingindo casualidade. — Então era isso. A senhora Selifa aí tá saindo à noite agora? Virou morcego?
+Jennifer levou a mão ao pescoço.
 
-Jennifer travou. Um segundo só. Foi o suficiente pra eu saber que tinha acertado em cheio.
+— Pedro!
 
-Ela hesitou e, baixinho, como se fosse a coisa mais absurda de admitir, disse:
+— Tu falou que voltava antes da meia-noite. Liguei duas vezes. Pensei que aquele troço tinha te pegado.
 
-— Eu saí.
+— Me desculpa. A gente conversou sobre o Vini e depois ficou ouvindo a banda. Perdi a hora.
 
-Eu senti meu estômago afundar.
+— Banda? Pô, Jen. Tu podia pelo menos ter atendido o celular.
 
-— Jennifer… — eu olhei em volta, como se o Cara-de-Larva fosse sair de trás do vaso de planta. — Tu fez o quê?
+— Não ouvi tocar. Quando vi as chamadas, te mandei mensagem.
 
-— Eu só… fui.
+— Eu sei! Mas até lá eu tava quase pedindo pra dona Olívia me levar pra te procurar. 
 
-— Tu é maluca? — a palavra veio mais alta do que eu queria. — Tu tá treinando com a Olívia porque tem coisa te caçando, tu sabe disso, e tu vai passear de noite?
+Ela sentou no primeiro degrau da escada.
 
-Ela fechou os olhos respirando pra não reagir com a mesma agressividade.
+— Eu devia ter avisado antes de ficar mais tempo. Desculpa, Pedro.
 
-— Não foi passeio.
+Sentei ao lado dela.
 
-— Então foi o quê? — eu perguntei, já sentindo o meu peito apertar. — Jennifer, tu quer morrer? Porque assim… desse jeito tu tá facilitando.
+— E aí, a Glenda descobriu alguma coisa?
 
-Ela me encarou, e a calma dela era quase irritante.
+— Ainda não o suficiente pra ajudar o Vini. Ela vai tentar falar com ele de novo.
 
-— Eu precisei ver a Glenda.
+— E tu agora tá apaixonada pela jornalista?
 
-Eu soltei uma risada curta, sem humor.
+Jennifer ficou vermelha.
 
-— Claro. A Glenda. Porque a Glenda sabe como derrotar o Cara-de-Larva, não é? 
+— Não sei. Eu me diverti, Pedro. Fazia muito tempo que eu não conseguia me divertir daquele jeito.
 
-— Não, pera — eu levantei as mãos, tentando organizar a indignação. — Me responde só uma coisa, Jennifer. Por que correr este risco? E se a tua resposta for “porque eu quis”, eu juro que eu vou…
+— Ah, valeu. Eu sou chato pra caramba, né?
 
-— Porque eu quis sentir alguma coisa — ela interrompeu, e a frase caiu entre nós como uma pedra.
+— Não é isso. Você sabe que eu adoro sair com você.
 
-Eu parei.
+— Sei não.
 
-Jennifer respirou de novo. Falar aquilo, pra ela, era arrancar um pedaço da própria garganta.
+Ela encostou o ombro no meu.
 
-— Eu passei um ano inteiro — ela continuou, mais baixo — vivendo como se estivesse numa sala de espera. Esperando o próximo espírito aparecer. Esperando o próximo grito. E aí… alguém me olhou como se eu não fosse só um… instrumento.
-
-Eu engoli a resposta automática que eu ia soltar. Porque tinha verdade ali, mesmo que fosse perigoso.
-
-— Jennifer… — eu tentei, mais calmo, mas ainda com raiva do risco. — Tu não pode ficar se expondo assim. A gente tá lidando com coisa que usa… ponto fraco. Usa desejo. Usa distração. Usa tudo.
-
-— Eu sei — ela disse, e isso doeu porque ela não estava se defendendo. Ela estava concordando.
-
-— Então por que tu fez? — eu insisti.
-
-Ela olhou para o chão, e depois voltou a me encarar com um peso nos olhos.
-
-— Porque eu quis sentir vontade de viver, Pedro. Foi isso que a Sra. Olívia disse que eu tinha que fazer. 
-
-Eu passei a mão no rosto e sentei no primeiro degrau da escada, derrotado.
-
-— Tá… tá bom. Eu entendo. Eu só… eu fiquei com medo.
-
-Jennifer sentou ao meu lado, deixando uma distância pequena entre nós, do jeito que ela sempre fazia. Nem longe demais, nem perto demais.
-
-— Eu também fiquei — ela admitiu.
-
-— E mesmo assim você foi.
-
-— Mesmo assim eu fui. E nada aconteceu. Fui e voltei de táxi. Estava rodeada de pessoas… nada aconteceu. 
-
-— E se tivesse acontecido alguma coisa no caminho?
-
-— Pedro, eu já voltei. Tá tudo bem.
+— Eu teria te procurado se fosse você que tivesse se atrasado. Eu sei que te deixei preocupado.
 
 Eu ia continuar reclamando, mas ela perguntou:
 
 — Você ainda ama a Kelly?
 
-A pergunta me pegou desprevenido.
+Droga. Lembrei do baile. Do Junior correndo com ela e, depois, do tiro.
 
-Olhei para o jardim para não encarar Jennifer. Kelly. Bastou ouvir o nome e me lembrei do baile, de Junior correndo com ela e, depois, do tiro. Eu ainda não conseguia pensar naqueles momentos sem misturar saudade e raiva.
-
-— Eu amei — eu disse, por fim. A voz saiu mais rouca do que eu queria. — Eu amei pra caramba.
-
-Jennifer não fez aquele “sinto muito” que todo mundo fala. Ela só respirou, e depois disse:
+— Eu amei. Amei pra caramba.
 
 — Ela não te amava.
 
-Eu virei o rosto, rápido, como se fosse uma afronta.
-
 — Como tu sabe?
 
-— Porque eu via — Jennifer respondeu, simples, e isso era pior do que qualquer argumento. — E porque a Kelly era… complexa.
+— Porque eu via como ela agia com você e com o Junior — respondeu Jennifer. — E a Kelly era… complicada.
 
-Eu ri sem vontade.
+— Complicada? Ela me fez de idiota, Jen.
 
-— Complexa é um jeito bonito de dizer que ela fez eu me sentir um idiota.
-
-— Não. Complexa é dizer que ela tinha amor, mas tinha fome. E tinha culpa. E tinha medo. E tinha um buraco dentro dela que ela achou que podia preencher com o Enzo.
-
-Ela olhou para mim com firmeza.
+— Ela queria tanto rever o Enzo que acabou fazendo coisas que machucaram vocês dois. Ela se culpava pela morte dele, Pedro.
 
 — Você fica com raiva do Junior como se ele tivesse escolhido aquilo por vontade. Mas ele foi manipulado tanto quanto ela.
 
@@ -178,69 +130,55 @@ Ela olhou para mim com firmeza.
 
 — Pedro, pensa comigo — ela continuou, sem subir o tom. — Da mesma forma que Junior atirou, Kelly poderia tê-lo matado ao entregá-lo ao Agouro.
 
-Eu fechei os olhos, porque odiava admitir, mas a imagem existia: Kelly contando como levou o Junior pro lago, a voz dela tremendo, arrependida.
+Eu lembrava da Kelly contando o que tinha feito com o Junior no lago.
 
-Jennifer tocou meu braço, leve.
+Jennifer tocou meu braço.
 
 — Vocês não são inimigos. O inimigo é isso. Essas coisas. Elas fazem a gente se odiar porque é mais fácil destruir um grupo por dentro do que enfrentar um grupo unido.
 
-Eu fiquei em silêncio, mastigando aquele pensamento como quem mastiga vidro.
-
-— Eu sei… — eu murmurei, sem conseguir dizer tudo o que pensava.
+— Eu sei, pô.
 
 — Eu nunca amei ninguém.
 
-Eu virei pra ela.
-
 — Tá brincando.
 
-Ela negou com a cabeça, séria.
+Ela negou com a cabeça.
 
 — Nunca amei porque tenho medo de amar.
 
 — Medo?
 
-Ela soltou o ar devagar.
-
 — Porque amar… me faz me apegar à pessoa. E eu sei que no final… essa pessoa se vai. Como todas as outras. 
 
 — E eu não quero sentir isso de novo. — ela completou. — Não depois do que senti com minha mãe. 
 
-Olhei para ela. Eu conhecia aquele medo. Depois da Kelly, também tinha achado que nunca mais ia gostar de alguém daquele jeito.
-
 — Não quero te perder também, Jen.
 
-Ela ficou quieta. Esperei que respondesse.
+Ela não respondeu.
 
-— O que foi? — eu perguntei, porque o meu corpo já começou a ficar atento. — Jen?
+— O que foi? Jen?
 
-Ela não respondeu olhando pra mim. Ela olhou pro corredor, pra sala, pra direção da cozinha.
+Ela olhou pro corredor.
 
-E aí eu vi também.
+A Sra. Olívia estava no fim do corredor.
 
-A Sra. Olívia estava ao fundo, parada, como se tivesse aparecido do nada. 
+Ela tossiu pra chamar nossa atenção.
 
-Ela limpou a garganta e tossiu, pedindo licença como quem entra numa conversa normal; o olhar dela dizia que não era.
+— Desculpem interromper — disse a Sra. Olívia. — Você sentiu isso?
 
-— Desculpem interromper — disse a Sra. Olívia, com aquele jeito firme que parecia sempre estar segurando um terremoto com as mãos. — Você sentiu isso?
-
-Jennifer assentiu, já tensa, como se o corpo dela tivesse reconhecido antes da mente.
+Jennifer assentiu.
 
 — Eu senti.
-
-Sra. Olívia encarou Jennifer com a seriedade de quem não tá pedindo, tá avisando.
 
 — Sentiram o quê? — perguntei, confuso.
 
 — Vamos treinar agora. Com urgência — disse a Sra. Olívia. 
 
-Jennifer se levantou num impulso. O rosto dela tinha mudado. A leveza de segundos atrás sumiu, engolida por aquela responsabilidade pesada que ela carregava como se fosse a própria coluna.
+Jennifer levantou depressa.
 
-Ela me olhou uma última vez, e havia um pedido silencioso ali: fica atento.
+Ela foi com a Sra. Olívia pelo corredor.
 
-Eu assenti, e ela foi com a Sra. Olívia pelo corredor.
-
-Subi pro quarto de novo, devagar, e quando entrei vi Filipo sentado na cama dele, de costas, imóvel, como se estivesse tentando não existir.
+Subi pro quarto e encontrei Filipo sentado na cama, de costas.
 
 — Desculpa — eu disse, pro chão. — Pelo teu pai. Eu falei aquilo só pra te machucar.
 
@@ -248,65 +186,61 @@ Ele demorou a responder.
 
 — Ele dizia que quem tem razão não precisa levantar a voz. — Olhou para mim. — Eu também fui injusto com a Jennifer. Desculpa, Pedro.
 
-Eu não consegui dizer mais nada. Também não queria existir naquele minuto.
+Sentei na minha cama. O celular da Jennifer estava em cima da cômoda e começou a vibrar. Eu sabia que não devia mexer, mas podia ser a Mel. Levantei e olhei. “Você disse que queria me ver… eu também quero ser vista. Me encontre no porão. MJ”
 
-Sentei na minha cama, longe da dele, e fiquei olhando pro chão. O celular da Jennifer estava em cima de uma cômoda, perto da parede, vibrando com a luz acendendo e apagando. Uma mensagem nova. Eu não devia. Eu sabia que não devia. Mas tinha coisas naquele mundo que tiravam o direito da gente ser educado. Levantei, dei dois passos, e olhei. “Você disse que queria me ver… eu também quero ser vista. Me encontre no porão. MJ”
-
-Nos últimos dois dias eu tinha falado com a Mel sempre que a Jennifer me emprestava o celular. Ela me perguntou do Filipo, contou que também tinha vergonha de cantar na frente dos outros e me fez prometer que, quando nos encontrássemos, eu ia cantar Starman com ela. Pedi que escolhesse outra música se tinha amor aos próprios ouvidos.
+Desde que chegamos à casa da dona Olívia eu tinha falado com a Mel sempre que a Jennifer me emprestava o celular. Ela me perguntou do Filipo, contou que também tinha vergonha de cantar na frente dos outros e me fez prometer que, quando nos encontrássemos, eu ia cantar Starman com ela. Pedi que escolhesse outra música se tinha amor aos próprios ouvidos.
 
 Agora ela estava ali? E queria me ver?
 
 Guardei o celular no bolso.
 
-Peguei o toco de vela da cozinha e desci as escadas devagar, protegendo a chama com a mão, evitando fazer barulho. O corredor parecia mais estreito, mais longo. A casa da Sra. Olívia tinha aquele ar de lugar que respira por conta própria, mas naquele momento parecia estar prendendo o ar.
+Peguei uma vela na cozinha e desci devagar, protegendo a chama com a mão. Tentei não fazer barulho.
 
-O porão ficava atrás de uma porta antiga, quase invisível se tu não soubesse onde olhar. Abri com cuidado. O cheiro veio primeiro: terra úmida, ferro velho, algo antigo demais para ter nome. A chama se dobrou toda para um lado quando pisei no último degrau, como se alguma coisa lá embaixo tivesse inspirado.
+O porão ficava atrás de uma porta antiga, difícil de notar. Abri e desci. Cheirava a terra molhada e ferro velho. A chama entortou quando pisei no último degrau. Estranho, não tinha vento ali.
 
 O celular vibrou de novo.
 
 “Mais fundo. Perto da parede do fundo.”
 
-Andei com passos curtos, o corpo inteiro tenso. O chão de terra batida estava frio mesmo através do tênis. A chama deitou de leve, embora não houvesse vento algum ali.
+Fui até a parede do fundo, com a vela na mão.
 
 “Você precisa desenterrar. Só assim posso aparecer.”
 
 — Mel… — eu chamei baixo, odiando o quão fraca a minha voz soou.
 
-Vi um ponto no chão diferente do resto. A terra parecia… mexida. Como se alguém tivesse cuidado demais ao escondê-la.
+Vi um monte de terra mais solta perto da parede. Alguém tinha cavado ali.
 
 Ajoelhei.
 
-As mãos começaram a cavar quase sozinhas, a terra fria entrando por baixo das unhas, o cheiro ficando mais forte a cada movimento.
+Comecei a cavar com as mãos. A terra tava fria e entrava por baixo das minhas unhas.
 
 Meus dedos tocaram algo sólido.
 
-Era um objeto pequeno, envolto num pano antigo, já gasto pelo tempo. Quando desembrulhei, meus dedos tocaram algo que não parecia feito para ser segurado: uma espécie de amuleto de osso escurecido, curvado de forma irregular, como se tivesse sido moldado por pressão e não por mãos humanas. Símbolos estavam entalhados na superfície, afundados como cicatrizes, linhas curvas e sobrepostas que davam a impressão de estarem se movendo quando eu piscava. No centro, havia uma fenda fina, quase uma boca selada, preenchida com resina negra endurecida.
+Era um objeto pequeno, enrolado num pano velho. Desembrulhei e vi uma espécie de amuleto de osso escuro, meio torto. Tinha símbolos entalhados. No centro havia uma fenda cheia de alguma coisa preta e dura.
 
 Então a casa estalou.
 
-A chama se dobrou uma vez. Duas. Três. E se apagou.
+A chama balançou três vezes e se apagou.
 
 — Mel? — chamei, agora mais alto, a voz tremendo apesar do esforço.
 
 No escuro, vi um vulto no fundo do porão.
 
-Dei um passo. Depois outro. As mãos erguidas. O silêncio era tão pesado que meus próprios movimentos pareciam intrusos.
+Dei mais dois passos com as mãos estendidas.
 
 Quando cheguei perto, o vulto se moveu.
 
-Ele passou por mim. Não ao lado. Através.
+Ele atravessou meu corpo.
 
-Um som estranho atravessou o ar — algo entre um arrastar úmido e um sussurro sufocado — e o objeto na minha mão se partiu em dois, como se nunca tivesse sido feito para existir fora da terra.
+Ouvi um barulho de alguma coisa sendo arrastada, junto de um sussurro. O objeto se partiu em dois na minha mão.
 
-A Sra. Olívia estava no topo da escada. Jennifer ao lado dela, o rosto pálido demais, os olhos arregalados não de susto, mas de compreensão.
+Olhei pra escada. A Sra. Olívia estava lá no topo, com a Jennifer do lado.
 
-Olívia desceu dois degraus, devagar, como quem pisa num campo minado.
+Olívia desceu dois degraus devagar.
 
 — O que você fez? — perguntou, sem elevar a voz.
 
-Eu abri a boca. Nenhuma palavra saiu.
-
-Ela olhou para o chão. Para o objeto partido. Pela expressão dela, achei que algo muito pior do que raiva estivesse surgindo. 
+Ela olhou pro objeto partido no chão. Putz, fiz merda.
 
 — Não… — ela hesitou — o amuleto manteve esta casa segura por anos.
 
@@ -318,23 +252,21 @@ Ela levantou os olhos para mim.
 
 — Não estão mais seguros aqui.
 
-Meu peito apertou tanto que doeu fisicamente.
+— Vocês precisam fugir — disse Olívia, já se virando. — Agora. Para a cidade. Não fiquem parados aqui. Filipo, leve a folha. Não podemos deixá-la nesta casa sem proteção.
 
-— Vocês precisam fugir — disse Olívia, já se virando. — Agora. Para a cidade. Onde houver gente. Movimento. Barulho.
+Jennifer me puxou pelo braço e eu quase tropecei ao passar pela Sra. Olívia.
 
-Jennifer me puxou pelo braço e eu quase tropecei, passando pela Sra. Olívia de cabeça baixa, sem conseguir encará-la. 
-
-Jennifer gritou por Filipo no corredor, a voz quebrando.
+Jennifer gritou pelo Filipo no corredor.
 
 — Filipo! A gente tem que sair!
 
-Ele apareceu na escada, confuso, abrindo a boca para perguntar qualquer coisa.
+Ele apareceu na escada, enfiando a folha dobrada no bolso do casaco.
 
 — Agora! — Jennifer gritou. 
 
 Saímos da casa quase correndo.
 
-Do lado de fora, o ar estava diferente. A garoa caía fina sobre os degraus, e os vidrinhos pendurados no portão tilintavam com o vento. Ouvi aquele som até começarmos a atravessar o caminho. Depois ele parou de uma vez, embora o vento continuasse batendo nas árvores.
+A garoa caía fina sobre os degraus e os vidrinhos pendurados no portão tilintavam com o vento. Quando começamos a atravessar o caminho, os vidros pararam de bater, mas o vento continuava.
 
 Jennifer diminuiu o passo e olhou para a floresta. Filipo passou à frente dela.
 
@@ -342,13 +274,13 @@ Jennifer diminuiu o passo e olhou para a floresta. Filipo passou à frente dela.
 
 — Nada que eu consiga explicar agora — ela respondeu. — Só não fica para trás.
 
-Claro. Uma das melhores frases para se dizer a um sujeito que já tinha dificuldade de acompanhar duas pessoas caminhando, quanto mais correndo.
+Até parece que eu conseguia correr tanto quanto aqueles dois.
 
-Entramos entre as árvores. A chuva engrossou depressa. Meu tênis afundava na terra, saía com um estalo molhado e afundava outra vez. Jennifer e Filipo corriam poucos passos adiante. Eu conseguia distinguir a voz dos dois, mas não as palavras; o barulho da chuva engolia as sílabas no meio.
+Entramos entre as árvores. A chuva engrossou. Meu tênis afundava na lama a cada passo. Jennifer e Filipo corriam na frente. Ouvi os dois falando, mas não entendi nada com aquela chuva.
 
 — Gente... — chamei, tentando recuperar o fôlego. — Espera!
 
-Uma pontada atravessou meu peito. Parei junto a um tronco, com a mão sobre as costelas, contando as respirações até poder dar outro passo. Quando ergui os olhos, não vi mais ninguém.
+Senti uma pontada no peito. Parei junto a um tronco, com a mão nas costelas, pra ver se conseguia respirar. Quando levantei os olhos, cadê os dois?
 
 — Jennifer? Filipo?
 
@@ -356,31 +288,29 @@ Ouvi três passos à minha direita. Apressados, claros, como os de alguém volta
 
 — Jen?
 
-Os passos pararam. Esperei ouvir uma resposta ou o barulho de um galho. Em vez disso, veio um ruído pequeno e arrastado, como um sapato sendo puxado pelo chão. Olhei para onde o som tinha vindo. A chuva caía sobre folhas imóveis. Não havia ninguém ali.
+Os passos pararam. Ouvi um barulho de alguma coisa raspando no chão. Olhei naquela direção. Não havia ninguém.
 
-Dei alguns passos para trás. O ruído mudou de lugar e surgiu à minha esquerda, perto demais. Senti a pele da nuca arrepiar. Eu conhecia o som da Jennifer correndo e o passo mais pesado do Filipo. Aquilo não era nenhum dos dois.
+Dei uns passos pra trás. Ouvi o mesmo ruído à minha esquerda. Droga, não eram os dois.
 
-A mata ficou silenciosa. Não a chuva, que continuava molhando meu rosto, mas todos os ruídos por baixo dela. Não havia bichos, nem folhas raspando umas nas outras. A minha respiração parecia alta demais. Então ouvi duas pancadas, secas, vindo de algum lugar onde não havia árvore nem parede.
+De repente não ouvi mais bicho nenhum. Só a chuva e minha respiração. Aí vieram duas pancadas fortes. Não consegui ver de onde.
 
 TUM. TUM.
 
 Corri.
 
-Saí da mata tão depressa que nem percebi quando o terreno mudou. A relva de uma clareira estava achatada em círculos, como se alguma coisa pesada tivesse sido arrastada ali repetidas vezes. A lua aparecia entre as nuvens. Parei para procurar uma trilha, uma cerca, qualquer coisa que me dissesse para onde ir.
+Saí da mata e fui parar numa clareira. A grama estava amassada em círculos. Procurei uma trilha.
 
 Atrás de mim, um galho estalou.
 
 Virei. Não havia ninguém entre as árvores. Um segundo depois, algo escorreu de um ramo baixo e caiu no chão com um ruído úmido. Uma larva. Depois outra.
 
-O corpo estava na clareira. Eu não o tinha visto chegar. Era alto, pálido, nu, com a pele aberta em lugares onde não deveria haver abertura nenhuma. A massa de larvas no lugar do rosto se moveu na minha direção antes que o resto dele desse o primeiro passo.
+O Cara-de-Larva tava na clareira. Eu nem vi o maldito chegar. Era alto, pálido, nu, com a pele cheia de cortes. As larvas do rosto se mexiam.
 
-O Cara-de-Larva não vinha pela trilha. Estava a poucos metros de mim.
+Voltei correndo pra floresta. Escorreguei numa poça e caí de joelhos.
 
-As pernas obedeceram por instinto, não por coragem. Entrei de novo na floresta, a chuva agora forte, batendo no rosto. Corri até escorregar em uma poça e cair de joelhos.
+Duas mãos geladas me agarraram pelas pernas.
 
-Senti mãos. Fortes e geladas.
-
-O Cara-de-Larva me agarrou pelas pernas e começou a me arrastar. Eu enfiei os dedos na terra, tentando segurar alguma raiz, alguma pedra, qualquer coisa. As unhas rasparam uma superfície lisa.
+O Cara-de-Larva começou a me arrastar. Enfiei os dedos na terra, procurando uma raiz, uma pedra, qualquer coisa. Minhas unhas rasparam uma superfície lisa.
 
 Azulejo azul. Frio. Eu estava estendido no chão da cozinha de casa.
 
@@ -388,7 +318,7 @@ Minha mãe cantarolava perto do fogão, com a colher de pau na mão. O cheiro de
 
 — Mãe? — chamei.
 
-Ela não olhou. Serviu um pedaço de bolo para o garoto e passou a mão no cabelo dele. Eu me levantei, pronto para dizer que estava ali, que aquela cadeira era minha. O ar entrou inteiro nos meus pulmões. Puxei outra vez, até o fundo, e não senti chiado nenhum.
+Ela não olhou. Serviu bolo pro garoto e passou a mão no cabelo dele. Levantei. Peraí... consegui respirar fundo. Puxei o ar de novo. Não chiou!
 
 O garoto se virou. Tinha o meu rosto, só que mais fino, os olhos secos. Levantou-se da cadeira e caminhou até mim. Quando parou, percebi que seus tênis não tocavam o chão. Ele abriu a boca, e a voz que saiu foi a minha, sem nenhuma falta de ar:
 
@@ -398,11 +328,11 @@ Eu quis responder, mas o azulejo começou a se mover sob os meus pés. Vi então
 
 TUM. TUM.
 
-O chão me puxou pelos calcanhares. O forno apagou e, por um instante, vi a barriga rasgada do Cara-de-Larva onde devia estar a mesa. O barro voltou contra a minha boca. Eu ainda estava sendo arrastado, os dedos cheios de terra, a chuva batendo na nuca. Não sabia quanto daquilo eu tinha gritado de verdade.
+O chão me puxou pelos calcanhares. O forno apagou e vi a barriga rasgada do Cara-de-Larva no lugar da mesa. Caí de boca no barro. O monstro ainda tava me arrastando.
 
 — NÃO! NÃO!
 
-Ouvi galhos se partirem no meio da chuva e a voz de Filipo, mais perto do que eu esperava.
+Ouvi galhos se partirem e a voz do Filipo.
 
 — Pedro! Abaixa a cabeça!
 
@@ -410,43 +340,39 @@ Tentei obedecer. Filipo vinha correndo entre as árvores, segurando um tronco ca
 
 O Cara-de-Larva me levantou do chão.
 
-Meu rosto ficou a centímetros do dele. Um buraco se abriu no meio da massa de larvas, escuro, profundo, sugando o ar ao redor.
+Meu rosto ficou pertinho do dele. Abriu um buraco no meio das larvas e senti o ar sair dos meus pulmões.
 
 — Não… — implorei, sem dignidade alguma.
 
-Então ouvi.
-
 — EI, SEU DESGRAÇADO!
 
-A voz da Jennifer cortou a chuva.
-
-Consegui virar o rosto a tempo de vê-la parada entre as árvores, os olhos brilhando de um jeito errado. Seus cabelos estavam colados no rosto molhado. Luzes surgiam ao redor dela: rostos deformados, espíritos no nevoeiro, dezenas, talvez mais. Eles não pareciam perdidos. Pareciam furiosos.
+Virei o rosto. Jennifer tava entre as árvores, com os olhos brilhando. O cabelo grudado na cara. Tinha um monte de luzes em volta dela e rostos aparecendo no meio da névoa. Eram espíritos!
 
 Jennifer avançou um passo na chuva e gritou para que parassem. Os espíritos se precipitaram sobre a criatura antes que ela conseguisse me arrastar outra vez.
 
-O Cara-de-Larva foi empurrado para trás, o corpo rasgado por mãos invisíveis, larvas se espalhando no ar. Ele me soltou e recuou, se arrastando pelo chão enquanto se contorcia de forma anormal para qualquer ser humano.
+Os espíritos jogaram o Cara-de-Larva pra trás. Larvas voaram pra todo lado. Ele me soltou e recuou se arrastando pelo chão. Tentou se levantar, mas os espíritos o alcançaram de novo. O corpo dele foi se desfazendo no meio da névoa, até restarem larvas na grama.
 
-Eu caí de joelhos, ofegante. Procurei a bombinha no bolso da jaqueta e a mão errou duas vezes antes de achá-la. Sacudi a lata no ouvido: o chocalhar de quem tem pouco mais de duas doses. Puxei uma, e o ar entrou torto.
+Caí de joelhos e procurei a bombinha no bolso da jaqueta. Sacudi. Devia ter umas duas doses. Usei uma.
 
 Quando levantei o olhar, vi Jennifer cair também.
 
-Corri imediatamente até ela.
+Corri até ela.
 
 — Jen! Jen, olha pra mim!
 
-Ela estava pálida, fria, respirando raso demais. Segurei o rosto dela com as mãos tremendo.
+Ela tava pálida, gelada e mal respirava. Segurei o rosto dela.
 
 — Desculpa… — eu chorava sem perceber. — Foi culpa minha. 
 
 Ela não respondeu.
 
-Filipo apareceu cambaleando, a mão no próprio pescoço. Tocou o dela e o rosto dele empalideceu. 
+Filipo apareceu cambaleando, com a mão no pescoço. Se abaixou e tocou no pescoço da Jennifer.
 
 — O pulso tá fraco… — disse, engolindo em seco. — Pedro… ela tá morrendo.
 
-O mundo encolheu. Minha mão tocou em algo no meu bolso. Era o celular dela. Tirei com mãos desesperadas e liguei para o primeiro nome que apareceu.
+Peguei o celular dela no meu bolso. A Glenda morava em São Paulo e era a única pessoa por aqui que podia nos ajudar. Procurei o número na agenda e liguei.
 
-Glenda. Chamou duas, três, quatro vezes, e então: 
+Chamou duas, três, quatro vezes, e então:
 
 — Alô? — ela atendeu.
 

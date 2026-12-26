@@ -10,7 +10,7 @@ Dareth enrijeceu diante do assunto. Selina não demonstrava curiosidade nem pena
 
 — Ele fala demais — respondeu Dareth, por fim, a voz baixa, sem acusação real.
 
-— Fala. — Selina cruzou os braços, mas não pelo hábito defensivo que usava em Kaendar. Parecia estar se sustentando contra alguma coisa. — Quando fui até sua propriedade e disse que você era um covarde por se esconder lá, eu não sabia disso.
+— Fala. — Selina cruzou os braços, mas não pelo hábito defensivo de sempre. Parecia estar se sustentando contra alguma coisa. — Quando fui até sua propriedade e disse que você era um covarde por se esconder lá, eu não sabia disso.
 
 — Eu sei.
 
@@ -102,7 +102,7 @@ A mesa da Câmara estava coberta de alimentos trazidos de várias terras. Havia 
 
 Um dos conselheiros de linhagem mordeu um fruto-de-bruma, fez uma careta discreta com a textura e o deixou de lado, meio comido. Pegou outra coisa da bandeja mais próxima sem pensar duas vezes.
 
-Vetarius observava tudo com o tédio de um homem que já vira a mesma mesa, os mesmos pratos e os mesmos assuntos administrativos se repetirem por décadas, interrompendo de vez em quando com uma piada que ninguém ali teria coragem de deixar sem resposta.
+Vetarius observava tudo com o tédio de um homem que já vira a mesma mesa, os mesmos pratos e os mesmos assuntos administrativos se repetirem por ciclos a fio, interrompendo de vez em quando com uma piada que ninguém ali teria coragem de deixar sem resposta.
 
 Quando a discussão chegou aos registros religiosos, Hadris, na Cadeira do Culto em nome do Sumo Vigia, pediu a palavra.
 
@@ -154,7 +154,7 @@ Vetarius ficou com o fruto-de-bruma a meio caminho da boca. Então se levantou t
 
 Dareth não participou da celebração que se formava. Atravessou a sala até a mesa farta, ignorando os conselheiros que já se levantavam para cumprimentá-lo, pegou uma garrafa qualquer, serviu-se num copo de metal que encontrou por perto e bebeu de uma vez, sem brinde. Levou o copo consigo quando se virou para ir embora, e a porta se fechou atrás dele antes que Vetarius conseguisse decidir se devia segui-lo ou ficar ali recebendo os parabéns que já começavam a chover de todos os lados da mesa.
 
-Selina não se levantou com os outros. Apenas observou Dareth anunciar a decisão do jeito dele: sem discurso, sem cerimônia.
+Selina não se levantou com os outros. Apenas observou Dareth.
 
 
 
@@ -162,13 +162,13 @@ Antes de a reunião terminar, Vetarius chamou escribas, arautos e administradore
 
 Os dias seguintes passaram na cidade como uma febre lenta e organizada.
 
-Dareth observava tudo com a distância de quem via, ao mesmo tempo, o nascimento de um símbolo e o sequestro silencioso da própria vida. Tecidos azul-escuros começaram a ser pendurados nas fachadas do Caminho da Permanência, alguns tão antigos que precisaram ser tirados de depósitos que ninguém abria havia anos, o cheiro de mofo ainda preso nas dobras. Estandartes que Dareth reconhecia de campanhas que preferia não lembrar voltaram a aparecer nas mãos de homens jovens demais para saber o que representavam. Artesãos erguiam plataformas de madeira numa velocidade que só dinheiro conseguia comprar, e símbolos Polar eram repintados em muralhas e portões, as raízes entrelaçadas ganhando cor nova sobre a pedra desbotada.
+Dareth observava tudo com a distância de quem via, ao mesmo tempo, o nascimento de um símbolo e o sequestro silencioso da própria vida. Tecidos azul-escuros começaram a ser pendurados nas fachadas do Caminho da Permanência, alguns tão antigos que precisaram ser tirados de depósitos que ninguém abria havia ciclos, o cheiro de mofo ainda preso nas dobras. Estandartes que Dareth reconhecia de campanhas que preferia não lembrar voltaram a aparecer nas mãos de homens jovens demais para saber o que representavam. Artesãos erguiam plataformas de madeira numa velocidade que só dinheiro conseguia comprar, e símbolos Polar eram repintados em muralhas e portões, as raízes entrelaçadas ganhando cor nova sobre a pedra desbotada.
 
 Guardas ensaiavam rotas de circulação para o dia da cerimônia, mensageiros atravessavam os três distritos levando anúncios que a população já conhecia de boca em boca. Dareth ouviu, sem procurar ouvir, versões cada vez mais generosas da Passagem de Arven contadas por gente que não tinha nascido quando aquilo aconteceu: números de inimigos que cresciam a cada boca, feridos que se multiplicavam, um dedo perdido que em algumas versões já eram dois. Viu crianças brincando de recriar a passagem estreita com paus de madeira, um deles insistindo em ser Quatro-Dedos e recusando-se a "morrer", porque todo mundo sabia que Quatro-Dedos não morria. Viu comerciantes vendendo pequenas réplicas de espada, fitas azuis, até pães moldados vagamente em formato de mão com um dedo faltando, uma piada de mau gosto que ainda assim vendia bem.
 
 Foi durante esses mesmos dias que cruzou com Amaric num corredor estreito perto dos portões da guarda.
 
-Por um instante os dois pareceram prontos para se cumprimentar como sempre tinham feito, o mesmo gesto de décadas prestes a se repetir sem pensar. Então algo em Amaric hesitou, um instante apenas, e ele desviou o rosto e passou por Dareth como se não o tivesse reconhecido, os olhos fixos em algum ponto adiante no corredor que não existia de verdade.
+Por um instante os dois pareceram prontos para se cumprimentar como sempre tinham feito, o mesmo gesto de tantos ciclos prestes a se repetir sem pensar. Então algo em Amaric hesitou, um instante apenas, e ele desviou o rosto e passou por Dareth fingindo não o reconhecer, os olhos fixos em algum ponto adiante no corredor que não existia de verdade.
 
 Dareth não foi atrás dele. Não havia nada para discutir. Só continuou andando, guardando aquilo no mesmo lugar onde guardava o resto das coisas que preferia não examinar demais.
 
@@ -178,7 +178,7 @@ Vetarius insistiu, através de um servo, em oferecer a Dareth uma das melhores l
 
 Levou-a até Mestre Orvath.
 
-A forja de Orvath ficava numa ala baixa de Kaendar, longe o suficiente das salas cerimoniais para que o calor e a fumaça não incomodassem ninguém importante, perto o suficiente para que qualquer soberano pudesse chamá-lo em menos de um quarto de hora. Orvath era um homem de mãos enormes e movimentos lentos, a lentidão de décadas de trabalho que não perdoava pressa, e recebeu a espada de Dareth com as duas mãos, virando-a contra a luz de uma lamparina antes de dizer qualquer coisa.
+A forja de Orvath ficava numa ala baixa de Kaendar, longe o suficiente das salas cerimoniais para que o calor e a fumaça não incomodassem ninguém importante, perto o suficiente para que qualquer soberano pudesse chamá-lo em menos de um quarto de hora. Orvath era um homem de mãos enormes e movimentos lentos, a lentidão de quem passara a vida num trabalho que não perdoava pressa, e recebeu a espada de Dareth com as duas mãos, virando-a contra a luz de uma lamparina antes de dizer qualquer coisa.
 
 — Varkhama — disse, por fim, passando o polegar ao longo da lâmina, sentindo pequenas imperfeições que só quem conhecia o metal conseguia perceber pelo tato. — Forjada bem. Material bom, técnica melhor ainda. Isso não se faz em qualquer forja, mesmo lá.
 
@@ -198,15 +198,15 @@ Renar cumpriu exatamente a promessa de Orvath.
 
 Reuniu alguns homens experientes num pátio de treino afastado, o tipo de lugar sem plateia, sem propósito cerimonial, só terra batida e paredes altas o suficiente para conter o som, e colocou Dareth diante deles sem nenhum discurso de boas-vindas.
 
-Nos primeiros treinos, Dareth cansou antes de aceitar que estava cansado. O corpo pesava de um jeito que a memória não reconhecia como próprio, o fôlego se esgotava antes que a luta merecesse cansaço, e golpes que durante décadas executara sem pensar saíam um instante atrasados, tempo suficiente para o adversário responder. Um dos homens, bem mais jovem, conseguiu empurrá-lo para trás com facilidade constrangedora. Outro o acertou de raspão no ombro antes que Dareth visse o golpe se formar. O suor vinha mais rápido do que devia, e por duas vezes ele precisou parar, as mãos nos joelhos, sentindo o peso dos próprios vinte anos de ausência de um jeito que nenhuma conversa com Vetarius tinha conseguido lhe mostrar.
+Nos primeiros treinos, Dareth cansou antes de aceitar que estava cansado. O corpo pesava de um jeito que a memória não reconhecia como próprio, o fôlego se esgotava antes que a luta merecesse cansaço, e golpes que durante ciclos executara sem pensar saíam um instante atrasados, tempo suficiente para o adversário responder. Um dos homens, bem mais jovem, conseguiu empurrá-lo para trás com facilidade constrangedora. Outro o acertou de raspão no ombro antes que Dareth visse o golpe se formar. O suor vinha mais rápido do que devia, e por duas vezes ele precisou parar, as mãos nos joelhos, sentindo o peso dos próprios vinte ciclos de ausência de um jeito que nenhuma conversa com Vetarius tinha conseguido lhe mostrar.
 
 Então, devagar, alguma coisa começou a mudar.
 
-Dareth parou de tentar acompanhar a velocidade dos homens mais jovens, porque já sabia que aquela batalha específica estava perdida antes de começar. Em vez disso, começou a observar. Postura. Peso do corpo antes de cada ataque. As mãos que se preparavam um instante antes de o golpe vir. Os pés que revelavam intenção antes de qualquer arma se mover. O ritmo da respiração de cada adversário, a distância exata em que cada um se sentia confortável demais para continuar cauteloso. Economizou movimentos. Deixou que os outros atacassem primeiro, provocando erros pequenos que décadas de instinto ainda sabiam reconhecer e explorar antes que a própria cabeça formulasse o plano.
+Dareth parou de tentar acompanhar a velocidade dos homens mais jovens, porque já sabia que aquela batalha específica estava perdida antes de começar. Em vez disso, começou a observar. Postura. Peso do corpo antes de cada ataque. As mãos que se preparavam um instante antes de o golpe vir. Os pés que revelavam intenção antes de qualquer arma se mover. O ritmo da respiração de cada adversário, a distância exata em que cada um se sentia confortável demais para continuar cauteloso. Economizou movimentos. Deixou que os outros atacassem primeiro, provocando erros pequenos que ciclos de instinto ainda sabiam reconhecer e explorar antes que a própria cabeça formulasse o plano.
 
 O desempenho melhorou de um jeito que surpreendeu até os homens mais experientes. Dareth não voltou a ser o soldado de trinta ciclos que uma vez segurara sozinho a boca de uma passagem estreita.
 
-Renar observava dos dois lados da mesma verdade, sem esconder nenhum dos dois de Dareth quando o treino terminou.
+Renar esperou o treino terminar.
 
 — Você ainda sabe lutar — disse Renar, enxugando o rosto. — Mas está mais lento. Se tentar acompanhar os mais novos, perde. Hoje só começou a acertar quando parou de correr atrás deles.
 
@@ -254,7 +254,7 @@ A resposta pareceu incomodar Caeren mais do que qualquer uma das anteriores, uma
 
 — Como é matar alguém?
 
-Dareth olhou para ele por um instante mais longo do que a pergunta merecia, avaliando quanto daquilo o garoto realmente queria saber e quanto só queria ouvir repetido de volta o que já tinha decidido de antemão que era verdade.
+Dareth olhou para ele por um instante mais longo do que a pergunta merecia, medindo quanto o garoto queria mesmo saber.
 
 — Arven não foi bonita — respondeu Dareth. — Eu só queria tirar a comitiva de lá. O resto veio depois, nas histórias.
 
@@ -278,9 +278,9 @@ Caeren começou a se irritar, a decepção substituindo devagar o brilho de ante
 
 Caeren olhou para ele com uma decepção que já não se esforçava para esconder, os olhos descendo, quase sem querer, até a mão esquerda de Dareth, os quatro dedos, o espaço vazio onde o quinto devia estar. Olhou também para o cansaço ainda visível no corpo dele, o suor que não tinha secado por completo, os ombros que ainda buscavam o próprio fôlego.
 
-— Soral matou trinta e um e voltou inteiro — disse, num tom que não parecia maldade calculada, só uma avaliação fria, quase objetiva, do tipo que se faz sobre um tarrak ou uma ferramenta. — Você perdeu um dedo e nem sabe quantos homens matou. Meu pai fala de você como se fosse alguma coisa muito maior do que isso.
+— Soral matou trinta e um e voltou inteiro — disse, no tom frio, sem maldade calculada, de quem avalia um tarrak ou uma ferramenta. — Você perdeu um dedo e nem sabe quantos homens matou. Meu pai fala de você como se fosse alguma coisa muito maior do que isso.
 
-O silêncio que se seguiu não veio de raiva. Dareth conhecia raiva bem demais para confundi-la com o que sentia agora, um cansaço antigo, generoso o bastante para incluir até aquele garoto arrogante sentado ao seu lado.
+O silêncio que se seguiu não veio de raiva. Dareth a conhecia bem demais. Aquilo era um cansaço antigo, largo o bastante para incluir até aquele garoto arrogante sentado ao seu lado.
 
 — Você quer saber como é uma guerra de verdade — disse, por fim, a voz baixa, sem nenhuma pressa. — Não a Passagem de Arven. Essa já virou história demais para servir de exemplo de qualquer coisa. Vou te contar a minha primeira.
 

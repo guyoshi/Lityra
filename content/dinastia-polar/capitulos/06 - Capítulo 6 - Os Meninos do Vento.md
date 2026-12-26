@@ -4,7 +4,7 @@ Elis já estava de pé quando ele entrou, enrolando na cintura a faixa onde guar
 
 Só então foi até o canto onde ficava o caixote de grãos vazio, ergueu o fundo falso que ele mesmo tinha reforçado com um pedaço de tábua solta, e tirou a caixa que trouxera da Casa da Permanência. Sabia que devia estar dormindo, mas precisava ver de novo, com a cabeça mais fria do que na manhã em que a furtara, se aquilo que pensava ter entendido continuava fazendo sentido.
 
-Passou os dedos pelos papéis dobrados e amarelados, a maioria sem nenhum interesse: pedidos de desvinculação de família, registros de nascimento com letra apagada, uma petição de alguém chamado Aleris, nascido Buldar, pedindo reconhecimento como Nular em Kaeliran havia tantos anos que a tinta já ia clareando, coisa comum, gente que trocava de vida e de papel o tempo inteiro nos bairros de fora. Kalan nem deteve os olhos nela mais do que o necessário, e seguiu adiante até achar de novo a ficha do garoto que vivia com o tio Belan.
+Passou os dedos pelos papéis dobrados e amarelados, a maioria sem nenhum interesse: pedidos de desvinculação de família, registros de nascimento com letra apagada, uma petição de alguém chamado Aleris, nascido Buldar, pedindo reconhecimento como Nular em Kaeliran havia tantos ciclos que a tinta já ia clareando, coisa comum, gente que trocava de vida e de papel o tempo inteiro nos bairros de fora. Kalan nem deteve os olhos nela mais do que o necessário, e seguiu adiante até achar de novo a ficha do garoto que vivia com o tio Belan.
 
 Leu duas vezes, devagar. Os pais de Darven constavam como Polar, ao contrário do que Tair afirmara. Kalan fechou os olhos um instante. Não tinha mais nenhuma desculpa fácil se alguém perguntasse por que aqueles registros tinham sumido da Casa da Permanência logo depois da agressão a Orel.
 
@@ -32,7 +32,7 @@ Foi por causa disso que errou a marcação de um lote inteiro de sacas, trocando
 
 — Nada. É coisa lá de casa — respondeu Kalan, corrigindo o número depressa.
 
-Cairon ficou um instante ali, como se fosse dizer mais alguma coisa, e não disse. Só balançou a cabeça devagar e seguiu para o próximo carregamento, deixando Kalan com a sensação incômoda de ter decepcionado alguém que nunca cobrava nada além de trabalho bem-feito, o que doía mais do que se tivesse gritado.
+Cairon ficou um instante ali, de boca entreaberta, e não disse o resto. Só balançou a cabeça devagar e seguiu para o próximo carregamento, deixando Kalan com a sensação incômoda de ter decepcionado alguém que nunca cobrava nada além de trabalho bem-feito. Um grito teria doído menos.
 
 O resto do turno passou pesado, e quando liberaram os trabalhadores, Kalan caminhou para casa sem pressa, adiando o momento de chegar. Foi só ao virar a última esquina que notou a porta entreaberta, uma fresta escura demais para aquela hora, e o cansaço do dia inteiro sumiu do corpo dele de uma vez. Atravessou o resto da rua correndo, empurrou a porta pronto para encontrar qualquer coisa errada, e parou na soleira, sem saber o que fazer com o susto de encontrar exatamente o contrário.
 
@@ -48,7 +48,7 @@ Sobre a mesa, ao lado da garrafa, estava o velho livro de capa escura que Karesi
 
 — Viajando — repetiu Kalan, e riu, um som seco sem nenhuma graça dentro dele. — Você some pra beber em qualquer canto e chama isso de viagem.
 
-Karesis não respondeu. Levou a garrafa até a boca de novo, devagar, como se o gesto custasse mais esforço do que devia.
+Karesis não respondeu. Levou a garrafa até a boca de novo, devagar, o braço pesado.
 
 — Não dá mais, Karesis. — Kalan cruzou os braços. — Eu passo o dia no cais e ainda tenho que resolver tudo aqui. Você não trabalha, não ajuda em nada. Bateram no Orel e a gente não tinha nem um adulto pra ir reclamar.
 
@@ -68,7 +68,7 @@ Karesis ergueu os olhos. Abriu a boca, mas desistiu de falar e tornou a olhar as
 
 — Fala comigo, pelo menos! — Kalan se aproximou. — Vai ficar olhando pra essa mesa até quando?
 
-Foi assim que Elis o encontrou, parada na porta com a faixa do mapa ainda amarrada na cintura, os olhos indo de um para o outro. Kalan se calou no meio do próprio fôlego ao vê-la ali, engoliu o resto do que ia dizer, e pegou a própria jaqueta pendurada perto da porta.
+Foi assim que Elis o encontrou, parada na porta com a faixa do mapa ainda amarrada na cintura, os olhos indo de um para o outro. Kalan se calou no meio do próprio fôlego ao vê-la ali e engoliu o resto do que ia dizer.
 
 — Vou buscar legumes pro almoço — disse, pegando a jaqueta. Não olhou para Karesis.
 
@@ -80,7 +80,7 @@ Elis esperou os passos de Kalan se afastarem na rua. Depois sentou diante de Kar
 
 Karesis riu baixinho, um som cansado que virou quase tosse no meio.
 
-— Eu sei — respondeu, e não acrescentou mais nada, como se soubesse não haver defesa possível e tampouco quisesse uma.
+— Eu sei — respondeu, e não acrescentou defesa nenhuma.
 
 Ficaram um tempo assim, sem falar, Elis observando os cortes no braço dele, até que Karesis, sem erguer muito a voz, disse:
 
@@ -90,7 +90,7 @@ Elis parou de olhar para os cortes. Karesis raramente prometia histórias novas:
 
 — Conta — pediu ela, puxando o banco para mais perto, o corpo já se acomodando do jeito que se acomodava desde pequena para ouvir Karesis, com os joelhos dobrados contra o peito e o queixo apoiado neles.
 
-Karesis passou a mão pelo rosto, como quem tenta limpar dele o cansaço e a bebida ao mesmo tempo. Por um instante, os dedos tocaram a capa do velho livro sobre a mesa. Ele não o abriu.
+Karesis passou a mão pelo rosto, devagar. Por um instante, os dedos tocaram a capa do velho livro sobre a mesa. Ele não o abriu.
 
 Quando começou a falar, a voz saiu diferente: mais lenta, mais funda, do jeito que só ficava quando contava as histórias de verdade e não as brincadeiras rápidas do dia a dia.
 
@@ -138,7 +138,7 @@ A mão direita dele, que descansava aberta sobre a mesa, foi se fechando devagar
 
 — E a menina que não voava? — perguntou Elis, e não percebeu que tinha prendido a respiração.
 
-Karesis olhou para ela como se tivesse esquecido, por um instante, quem estava sentada ali. Depois desviou os olhos para o próprio punho.
+Karesis piscou para ela, perdido por um instante. Depois desviou os olhos para o próprio punho.
 
 — Ninguém sabe.
 

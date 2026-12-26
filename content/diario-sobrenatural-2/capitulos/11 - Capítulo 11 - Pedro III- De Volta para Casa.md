@@ -1,12 +1,8 @@
-Acordei, olhei para o relógio e tomei uma decisão importantíssima: naquele dia eu seria um adolescente normal. Ia à escola, reclamaria dos professores, comeria alguma coisa na cantina e não pensaria em monstros. Plano perfeito.
-
-Durou até eu me lembrar das larvas na torneira.
-
-Passei boa parte da noite tentando convencer a mim mesmo de que tinha sonhado. Talvez fosse o encanamento. Talvez o lixo. Talvez a minha casa tivesse decidido produzir vermes em série para abrir uma fábrica. O problema é que eu já tinha visto coisas piores em Vila Velha e sabia que o sobrenatural não costumava pedir licença antes de aparecer.
+Acordei e olhei pro relógio. Tinha que ir pra escola, mas ainda tava pensando nas larvas. Será que tinha alguma coisa no encanamento? Se tivesse, minha mãe ia acabar vendo também.
 
 Fui conferir a pia. Não havia larvas, mas uma mancha amarelada continuava no azulejo. Esfreguei com a ponta do dedo. Não saiu. Deixei quieto antes que a minha mãe aparecesse e me obrigasse a lavar a cozinha inteira.
 
-Na rua, a padaria estava aberta e o pessoal seguia para o trabalho. Uma senhora varria a calçada. Tudo parecia absolutamente normal, o que depois do ano anterior deixara de ser uma boa notícia. Eu só queria encontrar o Junior na esquina e ouvir alguma teoria maluca dele. Em vez disso, estava em outra cidade, indo para outra escola, com a sensação de que havia alguma coisa me seguindo.
+Saí de casa e olhei pra trás umas duas vezes. A padaria tava aberta, tinha uma senhora varrendo a calçada. Não vi nada de estranho.
 
 Antes de chegar à escola, passei pelo orelhão da banca de revistas. O telefone começou a tocar. Olhei para a banca, fechada, e para os dois lados da calçada. Não havia ninguém por perto.
 
@@ -16,7 +12,7 @@ Atendi.
 
 — Bom dia, meu príncipe.
 
-Era uma voz de menina, um pouquinho rouca. Demorei a responder.
+Era uma voz de menina, um pouquinho rouca.
 
 — Mel?
 
@@ -38,8 +34,6 @@ Eu tinha contado isso numa das nossas conversas. Só não lembrava de ter dito q
 
 — É mais bonita.
 
-Fiquei olhando para o chão, sorrindo.
-
 — A sua também. Achei que você fosse ter voz de locutora de rádio de madrugada.
 
 Ela riu outra vez. Perguntou se eu tinha dormido, se havia ouvido a música. Contei que tinha acordado assustado e acabei falando das larvas.
@@ -56,51 +50,43 @@ O sinal da escola tocou ao longe.
 
 — Combinado.
 
-Desliguei e fiquei um instante com a mão no telefone. Nunca tinha ouvido aquela voz antes. Já estava com vontade de ouvi-la de novo.
+Desliguei. Caramba, a Mel tinha me ligado!
 
 Filipo apareceu perto do portão e veio andando na minha direção.
 
 — E aí, Starman — ele disse, batendo de leve na minha mochila.
 
-Eu até tentei sorrir. Starman era um nome ótimo para um herói. Para um aluno chamado na frente da turma, nem tanto.
-
 — Só não me chama assim na frente da turma. Já tenho apelido demais.
 
-Ele riu e depois reparou na minha cara de sono.
+Ele riu.
 
 — Você tá com cara de quem brigou com o travesseiro e perdeu.
 
-— Eu só dormi mal — eu disse. “Só” foi a palavra mais mentirosa da minha manhã.
+— Eu só dormi mal.
 
-A gente entrou junto, conversando sobre a aula. Foi bom passar alguns minutos sem pensar naquela porcaria de torneira.
+A gente entrou junto, conversando sobre a aula.
 
 Passei as aulas copiando matéria sem prestar atenção. No intervalo, abri a mochila atrás de um salgadinho e encontrei a bombinha da asma. Estava ali, graças a Deus. Sempre carreguei uma, mas depois de Vila Velha passei a conferir o bolso umas vinte vezes por dia. Nem minha mãe fiscalizava tanto a minha vida.
 
-No fim da manhã, avisaram que uma aula tinha sido cancelada. Em qualquer outro dia eu teria comemorado. Naquele, não estava com vontade de voltar pra casa.
+No fim da manhã, avisaram que uma aula tinha sido cancelada. Justo naquele dia! Eu não tava com vontade de ir pra casa.
 
-Filipo caminhou comigo para fora. Aproveitei pra reclamar que tinham cancelado justamente uma das poucas aulas em que eu conseguia tirar nota decente.
+Filipo saiu comigo.
 
-Passamos pelo pátio, pelo portão, e paramos na calçada. Vi gente indo embora, uma mãe chamando o filho pelo apelido, um professor ao telefone, e o mundo todo parecia tão inteiro. Eu me sentia um pedaço fora do lugar.
+Paramos na calçada.
 
 — Ainda tá preocupado com alguma coisa? — Filipo perguntou.
-
-Eu virei para ele.
 
 — Lembra daquela lenda que você me contou?
 
 — A do Cara-de-Larva?
 
-Engoli seco. Só de ouvir aquele nome me deu nojo de novo.
-
 — Cara-de-Larva é um nome péssimo, vamos combinar. Parece coisa de programa do Ratinho.
 
-Filipo sorriu. O meu estômago apertou só de lembrar da pia.
+Filipo sorriu.
 
 — Aconteceu alguma coisa? — ele perguntou.
 
-Hesitei. Minha vontade era dizer “não”, virar e ir embora. Mas lembrei da mancha no azulejo e da noite inteira acordando com a sensação de que tinha algo perto do meu rosto. Eu não tinha prova de nada, mas tinha o corpo inteiro gritando.
-
-— Ontem à noite… apareceu larva na minha casa — eu disse, rápido, como se falar rápido tornasse menos real.
+— Ontem à noite… apareceu larva na minha casa — eu disse, baixinho.
 
 O sorriso dele sumiu.
 
@@ -108,21 +94,17 @@ O sorriso dele sumiu.
 
 — Na pia. Na torneira. Não me pergunta como porque eu também queria saber.
 
-Ele ficou um segundo quieto, olhando para o chão, e depois voltou para mim com a voz mais baixa.
+— Putz, Pedro. Você contou isso pra sua mãe?
 
-— Meu pai vem me buscar hoje. Se você quiser… a gente pode passar num lugar.
+— Pra ela mandar eu limpar a pia? Não, valeu.
 
-— Num lugar? — eu repeti.
+— Quer almoçar comigo? Meu pai vem me buscar hoje. A gente pode passar num senhor que conhece essas histórias daqui. Meu pai conhece ele.
 
-— Um senhor que ajuda com essas coisas. Não é centro espírita nem nada… é só alguém que sabe… rezas, oração, essas coisas antigas. E antes que você ria: eu tô falando sério.
+— Será que ele sabe alguma coisa sobre as larvas?
 
-Eu quase disse “eu sempre rio”. Mas não saiu.
+— Pode ser. A gente pergunta. Se ele não souber, pelo menos você almoça comigo.
 
-— Tá me chamando pra quê? Pra uma benzedura? Minha mãe vai adorar saber disso.
-
-— Tô te chamando pra não ficar sozinho com isso. Se for só stress, beleza, você volta pra casa e eu te pago um refrigerante. Se não for… pelo menos a gente tenta alguma coisa.
-
-Olhei para o portão da escola, depois para a rua, depois para a cara dele. Pensei na minha mãe perguntando como foi a aula, e eu respondendo “normal”, a maior mentira do mundo.
+Até que era uma boa. Eu não tava com a menor vontade de voltar pra casa agora.
 
 — Tá — eu disse. — Mas eu aviso lá em casa.
 
@@ -136,31 +118,31 @@ O orelhão ficava ao lado de uma banca de revistas, perto do portão. Tirei o ca
 
 — Que colega?
 
-Olhei para Filipo. Ele esperava na calçada, com as mãos nos bolsos, olhando para a esquina.
+Olhei pro Filipo, que esperava na calçada.
 
 — O Filipo. É da minha turma.
 
 — Tá bom. Só me liga se mudar de planos. E confere se está com a bombinha.
 
-Apertei a mochila contra o quadril. A bombinha estava no bolso da frente, onde eu a colocara no intervalo.
+Conferi o bolso da mochila.
 
 — Tá aqui, mãe. Pode deixar.
 
-Ela ainda perguntou se eu tinha almoçado. Respondi que ia comer alguma coisa com o Filipo, outra parte do plano que eu estava inventando na hora. Desliguei e guardei o cartão. Pelo menos agora minha mãe não ia ficar preocupada com a demora.
+Ela ainda perguntou se eu tinha almoçado. Disse que ia comer com o Filipo, desliguei e guardei o cartão.
 
 Um carro preto parou na frente da escola. Filipo acenou para o motorista.
 
 O pai do Filipo desceu um pouco o vidro.
 
-— Filipo — ele chamou. Ele falou com firmeza, embora parecesse cansado.
+— Filipo — ele chamou.
 
 — Pai, esse é o Pedro — Filipo disse, abrindo a porta de trás. — Pedro, esse é o Mike.
 
-— Oi — eu respondi, tentando sorrir.
+— Oi.
 
 Mike me cumprimentou com um aceno.
 
-— Entra aí, Pedro. A gente resolve isso rápido.
+— Opa, Pedro. Tudo bem? Pode entrar.
 
 Eu entrei. Filipo sentou do meu lado. O carro começou a andar.
 
@@ -172,25 +154,21 @@ As portas travaram com um clique. Meu pai também tinha mania de fazer isso quan
 
 — Veio de onde?
 
-Eu congelei um pouco, porque essa pergunta, pra mim, era sempre um buraco.
-
 — Vila Velha.
 
 Mike assentiu pelo retrovisor.
 
-Filipo falou por cima, tentando manter leve.
+Filipo falou:
 
 — O Pedro era famoso lá, pai. Blog, histórias, essas coisas.
 
-— Não sou famoso — eu cortei na hora, porque eu odeio esse tipo de frase. — Eu só escrevia besteira.
+— Famoso nada, cara. Eu só escrevia besteira.
 
 Filipo riu.
 
 — “Besteira”. Aham.
 
-O carro seguiu por ruas que eu conhecia… e depois por ruas que eu não conhecia. Aí eu comecei a notar detalhes: a rota estava saindo do centro. A paisagem ficando mais aberta. Menos casas, mais estrada.
-
-Eu falei sem pensar:
+O carro seguiu por ruas que eu conhecia, depois entrou numa avenida que eu nunca tinha visto. Tinha cada vez menos casas.
 
 — Esse senhor que vocês vão encontrar… é onde?
 
@@ -198,17 +176,15 @@ Mike respondeu sem olhar para trás.
 
 — É perto.
 
-“Perto” é a palavra que todo mundo usa quando não quer dar endereço.
+Esperei ele dizer o nome do bairro, mas ele não disse mais nada.
 
-Filipo cutucou meu braço de leve, como quem diz “calma”.
+Filipo cutucou meu braço de leve.
 
-— É rapidinho — ele reforçou. — Ele só vai… orientar.
+— É rapidinho. Você vai ver.
 
-Comecei a ficar incomodado. Não conhecia nenhuma daquelas ruas.
+Mais cinco minutos e vi a placa da rodovia.
 
-Mais cinco minutos, e eu vi a placa da rodovia. A minha boca secou.
-
-— A gente tá saindo da cidade — falei, tentando deixar a voz normal.
+— A gente tá saindo da cidade.
 
 Mike deu de ombros antes de responder.
 
@@ -216,21 +192,23 @@ Mike deu de ombros antes de responder.
 
 — Você disse que era perto.
 
-— E é — ele respondeu, firme, sem agressividade, mas sem espaço pra discussão.
+— E é. Não demora.
 
-Eu olhei para o Filipo. Ele evitou meu olho por um segundo. Um segundo só. Mas foi o suficiente.
+— Mas onde? Eu tenho que voltar pra casa depois.
 
-Ali eu senti a primeira fisgada de medo de verdade. Aquele medo que vira peso no peito e começa a empurrar a respiração pra baixo.
+Mike não respondeu. Filipo mexeu no rádio.
 
-— Filipo… — eu chamei, mais baixo. — Que lugar é esse?
+— Vocês tão me ouvindo? — perguntei.
 
-Ele tentou sorrir.
+— Tamo, Pedro. Relaxa — disse Filipo.
+
+Olhei pro Filipo. Ele virou o rosto.
+
+Já tava começando a respirar mal.
+
+— Filipo, que lugar é esse?
 
 — Relaxa, Pedro. É só… um passo antes da gente falar com a pessoa certa.
-
-“Pessoa certa”.
-
-Meu estômago apertou. Tentei falar firme.
 
 — Tá. Mas eu vou te falar uma coisa: se isso for algum tipo de brincadeira, eu juro que eu…
 
@@ -240,275 +218,235 @@ Mike falou sem virar.
 
 — Ninguém tá brincando, Pedro.
 
-A voz dele, nessa hora, tinha um detalhe que eu não tinha ouvido antes: pressa, e não de quem quer fazer mal: de quem quer chegar antes que alguma coisa aconteça.
+Fiquei quieto. Será que aqueles malucos estavam me sequestrando? Minha mãe nem sabia com quem eu tava direito.
 
-Fiquei quieto. Pensei em sequestro. Pensei na minha mãe esperando que eu chegasse antes do jantar.
-
-E então, quase duas horas depois de sairmos da escola, reconheci uma curva. Um canavial. Um poste específico.
+Quase duas horas depois de sairmos da escola, reconheci um canavial, uma curva e um poste.
 
 Vila Velha.
 
-Senti o sangue gelar. Lembrei de Vila Velha e comecei a respirar mais depressa.
+— Não… a gente tá indo pra Vila Velha!
 
-— Não… — eu falei, sem perceber. — A gente tá indo pra Vila Velha.
-
-Filipo soltou um suspiro curto, como quem perde uma discussão interna.
+Filipo suspirou.
 
 — É.
 
-Eu virei pra ele de vez.
-
 — Você tá maluco? Pra quê?
 
-Ele demorou uma batida.
+Ele demorou a responder.
 
 — Porque você tem alguém lá. Alguém que entende o que você viveu. Alguém que vê o que os outros não veem.
 
-O meu peito apertou.
+— Não mete a Jennifer nisso.
 
-— Não mete ela nisso — eu falei, já sabendo de quem ele estava falando.
-
-Filipo não respondeu de cara. Mike respondeu por ele, com a calma mais pesada do mundo.
+Filipo não respondeu de cara. Mike respondeu por ele, sem tirar os olhos da estrada.
 
 — Não é “meter”. É pedir ajuda. Ajuda de verdade.
 
-Eu senti o meu corpo entrar naquela fase em que a respiração fica curta e a ideia de “bombinha” vira pensamento fixo.
+Procurei a bombinha na mochila.
 
-Eu tentei insistir.
+— Para o carro. Eu quero descer.
 
-— Eu… eu não devia estar aqui. Eu… eu vou descer. Eu volto a pé. Eu…
+Mike reduziu a velocidade e parou perto de uma padaria. Filipo se virou pra mim.
 
-— Pedro — Filipo cortou, finalmente sem máscara. — Olha pra mim.
+— Pedro, minha irmã desapareceu. Meu pai e eu estamos procurando alguém que possa ajudar há meses. A Jennifer pode ser essa pessoa.
 
-Olhei. Pela primeira vez, vi desespero no rosto dele.
+— E por que vocês não me falaram antes? Eu não vou levar vocês até a casa dela.
 
-— A gente precisa dela — ele disse. — E eu sei que é errado te puxar pra isso. Eu sei. Mas eu não tenho mais ninguém.
+— Eu sei que devia ter falado. Mas, por favor, só deixa a gente conversar com ela.
 
-Mike apertou o volante.
+— Não. Vocês me trouxeram até aqui sem me falar nada, cara.
 
-— Você tem alguém que a gente não tem mais — ele falou. — A sua amiga tá viva.
+Mike se virou no banco.
 
-A palavra “viva” saiu como faca.
+— Eu não sei onde sua amiga mora. Se você não quiser levar a gente, tudo bem. Eu te levo de volta. Só te peço que pense na minha filha.
 
-Eu fiquei mudo. Porque a minha raiva brigou com uma coisa pior: pena.
+Eu precisava falar com a Jennifer sobre aquelas larvas. Já tava ali mesmo. Se ela não quisesse ouvir os dois, eu ligava pros meus pais da casa dela.
 
-A gente entrou na rua da Jennifer. Reconheci cada casa. A vontade de dar meia-volta era enorme. Mike parou do outro lado da rua.
+— Eu vou falar com ela primeiro — falei. — Vocês ficam no carro. Se ela não quiser conversar, acabou. Tá bom?
 
-— É aqui? — ele perguntou.
+— Tá — Filipo respondeu.
 
-Eu não respondi. Eu só senti a minha boca seca de um jeito ridículo.
+Mike confirmou com a cabeça.
 
-Filipo inclinou um pouco na minha direção.
+— Vira na próxima à direita.
 
-— Você só precisa bater. Dizer que precisa falar com ela. Só isso.
+Fui indicando as ruas até chegarmos perto da casa dela.
 
-— E depois? — eu sussurrei.
+— Para aqui. Não é pra vocês virem atrás de mim.
 
-Filipo hesitou, e foi o último segundo em que eles tentaram manter segredo.
+Abri a porta do carro e a chuva me acertou na cara. Atravessei a rua, subi os dois degraus e bati.
 
-— Depois a gente fala com ela aqui dentro.
+Quando a porta abriu, vi a Jennifer. Caramba, fazia tempo! O cabelo dela tava mais comprido.
 
-Mike soltou um ar pelo nariz.
+— Pedro? — ela perguntou, arregalando os olhos.
 
-— Vai, Pedro. Por favor.
+— Jen, por favor, me ajuda. Eu não sei o que fazer.
 
-Ele disse “por favor” quase sem voz.
+Ela me puxou pra dentro.
 
-Abri a porta do carro e a chuva me acertou na cara. A rua parecia mais cinza do que eu lembrava.
+— O que aconteceu? Você tá tremendo.
 
-Eu atravessei com a sensação de que minhas pernas não eram minhas, subi os dois degraus, e bati.
+— Vim de Jaguariúna com um cara da minha escola e o pai dele. Eles não me disseram que a gente vinha pra cá. Só me falaram no caminho.
 
-Quando a porta abriu, eu senti um alívio tão grande que quase chorei de raiva.
+Jennifer olhou pela janela e viu o carro.
 
-Jennifer estava ali. Mais cabelo, o rosto mais adulto, os olhos do mesmo jeito: atentos demais. Ela me olhou como quem vê um fantasma vivo.
+— Eles te machucaram?
 
-— Pedro?
+— Não. Mas tão querendo falar contigo. Dizem que a irmã dele tá desaparecida. E andei vendo umas coisas lá em casa, umas larvas... não sei se tem a ver.
 
-— Oi — eu falei, e a minha voz falhou logo no “oi”. — Eu… eu preciso falar com você. É urgente.
+Ela fechou a porta e girou a chave.
 
-Ela me mediu de cima a baixo e viu tudo: a chuva, a minha cara, o jeito que eu não conseguia manter o corpo parado.
+— Você quer que eu ligue pro seu pai?
 
-— Entra — ela disse na hora, já abrindo espaço.
+— Quero falar com ele depois. Só não deixa esses caras te convencerem a fazer nenhuma loucura, tá?
 
-Eu entrei meio tropeçando. E, quando eu virei para fazer sinal, eu vi Filipo e o pai dele saindo do carro.
+— Quer mesmo ouvir o que eles têm a dizer? — Jennifer perguntou.
 
-Jennifer também viu. Eu senti a mão dela tocar no meu braço, firme.
+— Quero. Mas eu fico aqui contigo.
 
-— Quem são? — ela perguntou, baixo.
+Ela destrancou a porta, abriu só uma fresta e eu fiz sinal pro Filipo. Os dois vieram até a entrada. Jennifer não abriu mais a porta.
 
-Eu engoli.
+— Meu nome é Filipo. Esse é meu pai, Mike — disse o Filipo. — Desculpa, a gente só quer conversar.
 
-— Amigo meu da escola… e o pai dele.
+— Por que vocês trouxeram o Pedro até aqui sem avisar pra onde estavam indo?
 
-— E por que o pai dele tá aqui?
+Mike baixou a cabeça.
 
-Eu não tive tempo de inventar uma mentira boa. Eu só soltei uma verdade ruim:
+— Foi errado. Desculpa. Minha filha desapareceu em Alvorada Alegre. A gente precisa da sua ajuda.
 
-— Eu acho que eu fiz uma burrice.
+Jennifer olhou pra mim. Fiz que sim com a cabeça.
 
-Jennifer apertou a mandíbula, como sempre fazia quando estava controlando o medo.
+— Podem entrar pra conversar. Só conversar — ela disse. — Se eu pedir que saiam, vocês saem.
 
-— Tá. Deixa comigo — ela sussurrou.
+Filipo concordou e Mike agradeceu. Os dois entraram. Jennifer deixou a porta destrancada e ficou de pé perto de mim. Eu não lembrava da sala daquele jeito. Tinha um móvel deslocado e uma cadeira perto demais da porta.
 
-Ela abriu a porta de novo e chamou alto, com a voz normal de visita na chuva.
+— Agora me expliquem. O que a sua filha tem a ver comigo? — Jennifer perguntou.
 
-— Oi! Podem entrar, tá chovendo muito.
+— Minha irmã — Filipo começou. — O que prendeu ela não é uma coisa normal. E você vê espíritos. O Pedro falou. Eu li o blog dele e fui procurar você por causa disso.
 
-Filipo entrou primeiro, com um sorriso treinado. Mike entrou depois, olhando a casa como quem já tinha visto aquilo num sonho ou num mapa.
+Então o cara tinha me procurado por causa da Jennifer?
 
-Jennifer fechou a porta. A sala estava “arrumada” de um jeito estranho: um móvel ligeiramente deslocado, uma cadeira perto demais da porta, coisas pequenas que só quem vive com medo faz.
+— Você me usou?
 
-— Então — Jennifer disse, educada, mas com a tensão escondida por baixo — o Pedro chegou aqui… desse jeito. Vocês podem me explicar o que está acontecendo?
+— Eu precisava encontrar minha irmã. Desculpa.
 
-Mike deu um passo à frente.
+Jennifer se virou pra Mike.
 
-— Obrigado por receber a gente, Jennifer. Eu sei que é estranho.
+— O que prendeu sua filha?
 
-— Estranho é pouco — ela respondeu, sorrindo com a boca, não com os olhos.
-
-Filipo pigarreou, ensaiando.
-
-— Jen… a gente precisa de ajuda.
-
-Jennifer franziu a testa no “Jen”, como se o apelido viesse rápido demais pra alguém que ela acabou de conhecer.
-
-— Ajuda com o quê?
-
-Mike olhou para mim, depois para ela. E, quando ele falou, deu pra ver: ele não estava ali pra bancar o perigoso. Ele estava ali pra não enlouquecer.
-
-— A minha filha ficou presa — ele disse. A voz dele tremeu um milímetro. Só um. — Em Alvorada Alegre.
-
-O nome da cidade fez o ar ficar mais pesado. Jennifer não disse nada.
-
-— E o que isso tem a ver comigo? — ela perguntou, controlada.
-
-Filipo cerrou o maxilar.
-
-— Tem a ver porque… o que prendeu minha… uma pessoa lá… não é “normal”. E você… você vê espíritos. O Pedro falou. Eu li o que ele escreveu. Eu… eu procurei você por causa disso.
-
-Eu senti o estômago cair. Então era isso. Desde quando ele estava planejando aquilo? Até a conversa sobre Star Wars passou pela minha cabeça. Eu tinha achado que tinha feito um amigo.
-
-— Você me usou — eu falei, a voz saindo com raiva e vergonha misturadas.
-
-Filipo me olhou, e o rosto dele fechou.
-
-— Eu fiz o que eu tinha que fazer — ele disse, e doeu porque tinha verdade ali. — Desculpa.
-
-Jennifer levantou a mão.
-
-— Filipo. Mike. Explica. Sem rodeio.
-
-Mike olhou para a chuva na janela, evitando encarar qualquer um de nós.
+Mike olhou para a chuva na janela.
 
 — Existe uma criatura — ele disse. — Um condenado… uma coisa… que apareceu na nossa cidade. Pegou pessoas. Pegou minha filha.
 
-Ele engoliu seco e continuou.
-
 — Eu não tô aqui pra machucar ninguém. Eu tô aqui porque eu preciso trazer ela de volta. Eu não durmo. Eu não como direito. Eu só… eu só ando. E eu sei que parece loucura, mas é real.
 
-Jennifer ficou mais pálida.
+— O Cara-de-Larva — falei. — É dele que vocês tão falando, né?
 
-— Você tá falando do Cara-de-Larva — ela disse, baixinho.
+— É — Filipo respondeu.
 
-Eu vi a reação dela antes de ela disfarçar. Ela lembrava do nome. E eu lembrei também, como um eco velho: “Selifa”.
+— Cara-de-quê? — Jennifer perguntou, olhando pra mim.
 
-Mike piscou.
+— Uma história que ele me contou na escola. Sobre um homem com a cara cheia de larva.
 
-— Sim.
+— Pedro, você achou uma folha velha no caderno? — Filipo perguntou.
 
-Filipo deu um passo e tirou da mochila um caderno velho, de capa de couro, embrulhado num pano. Ele não disse o que era. Só segurou como se aquilo queimasse mesmo frio.
+— Achei. Como é que você sabe?
 
-— Isso aqui… — ele começou.
+— Fui eu que coloquei lá.
 
-Jennifer cortou.
+— O quê?
 
-— Eu já vi uma coisa parecida… uma vez.
+— Eu tirei aquela folha de um livro em Alvorada. Desde que saí de lá, aquela coisa vem atrás de mim e do meu pai. Quando eu deixava a folha em outro cômodo, as larvas apareciam lá. Eu achei que, se você visse aquilo, ia procurar a sua amiga.
 
-Ela ficou um segundo com o olhar perdido, como quem puxa uma memória de um lugar enterrado. Faz um ano, mas certas palavras não envelhecem.
+— Você sabia das larvas? — perguntei. — Quando eu te contei na escola, tu já sabia?
 
-— Selifa — ela falou, quase pra si.
+Filipo assentiu.
 
-Meu estômago apertou.
+— Puta que pariu, cara. Tu fez aquilo de propósito?
 
-— Você lembra? — eu perguntei, sem querer.
+— Eu achei que a gente ia conseguir resolver antes de acontecer alguma coisa pior.
 
-Jennifer me olhou rápido, e eu vi uma tristeza irritada, de quem odiava lembrar.
+— E por que não me pediu ajuda, seu idiota? Eu teria te ajudado!
 
-— Lembro — ela respondeu. — Porque tem coisas que ficam na gente mesmo quando a gente finge que esqueceu.
+Jennifer se meteu entre nós.
 
-Mike deu um passo mais perto, segurando o controle de si mesmo com os dentes.
+— Pedro, fica aqui do meu lado. — Ela olhou para Filipo. — E você explica como a gente vai tirar isso de cima dele. Agora.
 
-— Se você é isso… se você consegue fazer ponte… então você pode mandar essa coisa embora. Pra Colina. Você pode fazer ele seguir. Pode abrir caminho.
+Filipo tirou da mochila um caderno velho de capa de couro, embrulhado num pano.
 
-Jennifer balançou a cabeça na hora.
+— O meu avô estudava essas coisas. Essa criatura não é um demônio. Era um homem chamado Charlie, que sofreu uma maldição. O livro ensina um jeito de mandar um espírito condenado pra Colina.
 
-— Eu não sei fazer isso.
+— E o que é a Colina? — Jennifer perguntou.
 
-— Sabe sim — Mike insistiu, não agressivo, mas firme. — Você vê. Você sente. Você é… você é diferente.
+— Um lugar onde ficam certos espíritos que ainda não seguiram adiante. Meu avô dizia que algumas médiuns conseguem ir até lá.
 
-— Ser diferente não significa ter manual — Jennifer rebateu, com um tremor de raiva. — Eu não sou uma arma que você aponta e usa.
+Jennifer olhou pra ele.
 
-Filipo entrou no meio rápido.
+— Eu já estive num lugar assim. Uma floresta cheia de neve. Levei um homem comigo pra ele encontrar a mulher dele, que tinha morrido. Mas nunca soube o nome daquele lugar.
 
-— Pai, calma. Ela… ela pode não saber conscientemente, mas o caderno tem um trecho, que o vô copiou do livro dele. Eu posso guiar. Eu aprendi… eu li… eu vi meu avô lendo.
+— A Colina — Filipo repetiu, se aproximando um pouco. — Você conseguiu levar outra pessoa até lá?
 
-Jennifer recuou meio passo ao ver o caderno.
+— Consegui. Mas foi horrível.
 
-— E você quer que eu leia? — ela perguntou.
+— Então talvez você seja uma selifa mesmo.
 
-— Sim — Filipo disse, e dessa vez a voz dele falhou. — Eu não tenho mais ninguém. Eu… eu trouxe isso comigo desde… desde o dia em que tudo aconteceu. Eu não sei mais pra onde ir.
+— Selifa? Que é isso?
 
-Mike apertou a mão na cintura, num gesto automático, e eu vi o contorno de uma arma por baixo da camisa. Ele não puxou. Mesmo assim, dei um passo para trás.
+— Uma mulher me chamou assim uma vez — Jennifer disse. — Mas ela não me explicou o que significava.
 
-Jennifer notou. E o rosto dela endureceu.
+— Meu avô dizia que selifas são médiuns raras. Não precisam de sessão nem de ritual pra ver os mortos. Elas também podem atravessar pro mundo deles e agir sobre os espíritos. No seu blog, Pedro, você contou que ela via os mortos na escola, na rua, em casa, estando acordada. As médiuns que procuramos não conseguiam fazer isso. Foi por isso que tentei encontrar você, Jennifer. Não tinha certeza até agora.
 
-— Você trouxe arma pra minha casa.
+— Eu consigo ver os mortos, mas isso não quer dizer que eu sei mandar uma criatura pra outro lugar.
 
-— Eu trouxe medo pra minha vida — Mike respondeu, seco. — A arma é só… só hábito.
+— A folha tem as palavras — Filipo disse. — O caderno tem as anotações do meu avô. Ele traduziu o texto. Eu posso ajudar com a leitura.
 
-Filipo baixou a cabeça.
+Mike apertou a mão na cintura, e eu vi o contorno de uma arma por baixo da camisa. Dei um passo pra trás.
 
-— Jennifer… por favor. Se você ler, talvez ele venha. E se ele vier, a gente continua. Tem outro trecho logo depois… pra mandar ele embora. Pra Colina.
+— Você trouxe arma pra minha casa?
 
-Jennifer olhou pra mim.
+— Eu não saio desarmado desde que a minha filha sumiu — ele respondeu. — Não vou fazer nada contra vocês.
 
-Eu queria dizer “não”. Queria gritar “não faz isso”. Mas eu também vi uma coisa no rosto do Mike que eu reconheci: desespero de gente que perdeu alguém. Eu vi isso em muita gente em Vila Velha. Contra a minha vontade, acabei sentindo pena dele.
+— Isso é pra me tranquilizar?
 
-— Eu não quero que ninguém morra aqui — Jennifer disse, baixa.
+— Jennifer, por favor — Filipo disse. — Se não mandarmos ele embora, vai continuar vindo atrás do Pedro também.
 
-— Nem eu — Mike respondeu, e eu acreditei.
+— Se eu devolver a folha, ele para de vir atrás de mim? — perguntei.
 
-Jennifer puxou o ar e fez um gesto com a cabeça, como quem aceita entrar no mar frio.
+— Eu não sei. Ele já encontrou você. E eu e meu pai precisamos voltar pra cidade. Sem a folha e as anotações, não temos nem como tentar mandar ele embora.
 
-— Tá. Mas se der errado… vocês vão embora na hora. Entenderam?
+Jennifer se virou pra mim.
 
-Mike assentiu. Filipo assentiu rápido demais.
+— Você quer tentar, Pedro?
 
-Filipo abriu o caderno com cuidado. As folhas pareciam mais velhas do que deviam, cheias de uma letra miúda, escrita à mão. Ele apontou uma parte com o dedo, tremendo.
+— Eu quero que isso acabe, Jen.
 
-— Lê isso aqui — ele disse. — Só isso. Eu vou te dizendo o ritmo.
+— Tá. Eu vou tentar por você. Mas não sei fazer isso. Se alguma coisa der errado, a gente para. Entenderam?
 
-— Que língua é essa? — eu perguntei, porque eu precisava agarrar em alguma coisa normal.
+Mike assentiu. Filipo também.
 
-— Latim — Filipo respondeu, e a palavra “latim” fez a sala parecer igreja e prisão ao mesmo tempo.
+Peguei o caderno da escola na mochila e tirei a folha dobrada. Jennifer abriu o papel em cima da mesa. Reconheci as palavras da margem e o desenho da porta.
 
-Jennifer passou os olhos. Engoliu seco. E começou.
+Filipo abriu o caderno do avô ao lado dela.
 
-A voz dela saiu mais baixa e firme do que de costume.
+— Primeiro você chama o condenado. Depois, quando ele aparecer, tem que ordenar que atravesse. Aqui, no caderno, tá escrito como se pronuncia.
 
-Eu não vou fingir que entendi o latim. Eu só entendi o efeito.
+— Que língua é essa? — perguntei.
 
-O ar mudou. A sala ficou mais fria, não de clima: de presença. A chuva lá fora ficou mais alta, como se o mundo batesse no vidro pra avisar.
+— Latim.
 
-Mike deu um passo para trás sem perceber. Filipo ficou ao lado dela, guiando com o dedo, como quem conduz um cego por escada.
+Jennifer passou os olhos pela folha, conferiu as anotações e começou a ler. Não entendi nada do latim.
+
+A sala ficou mais fria. Não tinha nenhuma janela aberta. A chuva lá fora parecia mais forte.
+
+Mike deu um passo pra trás. Filipo ficou ao lado dela, acompanhando as palavras com o dedo no caderno.
 
 — Continua… isso… mantém — ele sussurrou.
 
-Jennifer continuou, e senti algo dentro do peito raspar, como se um animal pequeno tivesse acordado. O medo entrou no corpo sem pedir licença: suor nas mãos, garganta seca, respiração curta.
+Jennifer continuou. Eu já tava respirando mal de novo.
 
-Foi aí que eu ouvi.
+Ouvi duas batidas bem fortes.
 
-Duas batidas muito graves. Distantes. Como se viessem debaixo da casa.
+Parecia que vinham debaixo da casa.
 
 Tum… tum.
 
@@ -516,7 +454,7 @@ Silêncio.
 
 Tum… tum.
 
-Eu olhei em volta, procurando explicação. Não tinha.
+Olhei pro chão.
 
 Jennifer parou um segundo.
 
@@ -530,47 +468,39 @@ Tum… tum.
 
 A luz piscou. A sala escureceu e voltou.
 
-Mike deu um passo, impaciente.
+Mike deu um passo.
 
 — Tá, chega — ele falou. — Faz ele ir embora logo.
 
 — Pai, NÃO — Filipo cortou. — A gente ainda não chegou na parte do comando.
 
-— Você tá ouvindo essas batidas? — Mike respondeu, e eu vi a linha dele quebrando. — Você tá sentindo o que eu tô sentindo? É ele. É ele aqui. Minha filha… minha filha tá…
-
-A palavra “filha” saiu como choro engolido.
+— Você tá ouvindo essas batidas? — Mike respondeu, cada vez mais alterado. — Você tá sentindo o que eu tô sentindo? É ele. É ele aqui. Minha filha… minha filha tá…
 
 Jennifer tentou manter a leitura, mas o olho dela já estava vidrado num canto da sala, perto do corredor.
 
-— Ele tá… — ela começou, e travou.
+— Ele tá…
 
 Eu segui o olhar dela.
 
-No início, não tinha nada. Só a sombra normal do corredor.
+Não tinha nada no corredor.
 
-Aí apareceu o primeiro movimento.
+Até que começaram a cair larvas do batente da porta.
 
-Larvas.
+Um monte delas.
 
-Não uma. Nem duas. Um punhado, caindo devagar do alto da porta, como se a casa estivesse cuspindo um segredo.
+— Não…
 
-O meu estômago virou.
+Jennifer leu mais uma frase, e ouvi um trovão tão forte que o vidro tremeu.
 
-— Não… — eu soltei, e a palavra saiu como gemido.
+De repente, o bicho tava ali.
 
-Jennifer leu mais uma frase, e a sala respondeu com um trovão tão forte que o vidro tremeu.
+Era alto, parecia um homem. O rosto era branco, cheio de buracos e larvas.
 
-E então ele apareceu.
-
-Não de um jeito cinematográfico, com fumaça e luz. Apareceu como se sempre tivesse estado ali e a gente só agora tivesse permissão pra ver.
-
-Uma figura alta, humana e errada. O rosto branco era um vazio tomado por larvas. Como se a pele fosse uma máscara frágil e o que tinha por baixo fosse buraco.
-
-Meu pulmão esqueceu como funciona. O medo virou o animal no peito, raspando as unhas por dentro.
+Tentei puxar o ar e não consegui direito.
 
 Eu ouvi uma bola quicar.
 
-O piso sob meus tênis estava encerado. Havia linhas pintadas de branco no chão, marcas de basquete, e um apito pendurado no pescoço de uma mulher perto da porta. Reconheci a quadra da minha escola. As arquibancadas estavam cheias. Gente da minha turma, rostos que eu via todos os dias, enfileirados como se tivessem sido chamados para assistir.
+O piso estava encerado. Vi as linhas brancas de uma quadra de basquete e a professora de Educação Física perto da porta, com um apito no pescoço. Era a quadra da minha escola. As arquibancadas estavam cheias de alunos da minha turma.
 
 O apito soou. Tentei perguntar o que estava acontecendo, mas o ar não entrou. Um menino na primeira fila disse meu apelido, aquele que eu odiava ouvir em voz alta. Todos abriram a boca ao mesmo tempo, rindo sem produzir som. A professora apontou para o centro da quadra. Eu estava ali, de bermuda, sozinho, e tinha algo me segurando pela cintura. Não vi mãos, só senti a pressão.
 
@@ -578,19 +508,17 @@ Dei um passo para sair e encontrei a arquibancada mais perto. Dei outro e bati c
 
 A luz piscou. Eu estava na sala da Jennifer, encostado no sofá, as unhas marcadas no tecido. O Cara-de-Larva continuava onde estivera. A arquibancada tinha sumido, mas a falta de ar não. Não consegui saber quanto tempo tinha passado.
 
-Jennifer ficou imóvel, mas a voz dela continuou por instinto, falhando no fim das palavras. O olho dela estava preso no canto da sala, e o rosto relaxou um centímetro, como o de quem ouve alguém dizer que já é hora de dormir. Isso me deu mais medo do que o monstro.
+Jennifer continuava lendo. A voz dela falhava no fim das palavras. De repente, parou de gaguejar, sem tirar os olhos do canto da sala.
 
-Filipo apontou com o dedo no caderno.
+Filipo apontou a parte de baixo da folha.
 
-— Continua. Continua. Agora vem o trecho… o trecho pra Colina.
+— Continua. Agora vem o trecho pra Colina.
 
-Jennifer tentou virar a página com a mão tremendo.
+Jennifer virou a folha com a mão tremendo.
 
-O Cara-de-Larva se mexeu.
+O Cara-de-Larva começou a andar.
 
-E quando ele se mexeu, eu entendi uma coisa que não dava pra explicar: ele não estava com pressa. Ele tinha tempo. Ele era tempo.
-
-Mike estava olhando para a porta do corredor com um sorriso que eu nunca vou esquecer. Estendeu a mão, a palma voltada para cima, como quem chama uma criança que acabou de chegar em casa.
+Mike olhava para a porta do corredor, sorrindo. Estendeu a mão.
 
 — Filha? — disse.
 
@@ -600,73 +528,73 @@ Eu olhei para a mesma porta. Não havia ninguém. Mike acariciou o ar na altura 
 
 Filipo agarrou o ombro dele. Mike o afastou sem sequer olhar. De onde eu estava, vi a sombra da mão do Cara-de-Larva subir pela parede atrás dos dois. Mike sorria para alguma coisa que não podíamos ver. A sombra já estava alcançando o pescoço dele.
 
-Ele deu um passo pra frente, sem querer, com a arma já quase saindo, não pra atirar, mas como reflexo de desespero.
+Ele deu mais um passo. A mão que estava na arma tremia.
 
 — Ela tá tão gelada, Filipo — ele sussurrou, sem baixar a mão. — Tem alguma coisa errada com ela.
 
 — Pai, não tem ninguém aí! — o Filipo gritou. — Ela não está aí!
 
-Mas o pai dele já não escutava ninguém.
+Mike nem olhou pro filho.
 
 — Mike, NÃO — Jennifer falou, mas foi tarde.
 
-O Cara-de-Larva virou o rosto na direção dele, devagar. Dei um passo para trás.
+O Cara-de-Larva virou o rosto na direção dele.
 
 Filipo puxou o pai pelo braço.
 
 — Pai, por favor, fica atrás de mim!
 
-Jennifer tentou ler o trecho do comando. O latim saiu atropelado, porque o medo dela agora era real, nu, sem disfarce.
+Jennifer repetiu as palavras do comando, mas o Cara-de-Larva não recuou. Ela olhou pro Filipo.
+
+— Não tá funcionando. Eu não sei como fazer ele ir! — gritou.
+
+— Tem que ordenar! — Filipo respondeu.
 
 O Cara-de-Larva deu um passo.
 
-E o caderno… o caderno começou a escurecer nas bordas.
+As bordas do caderno começaram a escurecer.
 
-Uma chama pequena apareceu no canto da página, sozinha, sem fósforo, sem isqueiro. A chama correu pelo papel e chegou à outra ponta num instante.
+Uma chama apareceu no canto do caderno e se espalhou pelo papel num instante.
 
-— NÃO! — Filipo gritou, tentando arrancar o caderno da mão da Jennifer.
+— NÃO! — Filipo gritou, tentando fechar o caderno.
 
-Jennifer soltou num reflexo, a pele ardendo.
-
-O caderno caiu no tapete e pegou fogo inteiro, rápido demais para ser normal.
+Jennifer recuou e esbarrou na mesa. O caderno caiu no tapete e pegou fogo inteiro. A folha solta caiu perto da mesa. Filipo a pegou e enfiou no bolso antes que o fogo chegasse até ela.
 
 O Cara-de-Larva avançou.
 
-O pânico estourou dentro de mim de uma vez, daquele que rouba ar e pensamento.
-
 Mike puxou a arma, mas a mão dele travou. Ele mirou, baixou, mirou de novo. O disparo estourou na sala. Senti uma pancada quente na lateral do corpo, perto das costelas, e me apoiei na parede. Minha camisa começou a grudar na pele. Mike olhou para a arma, horrorizado. Ele não tinha conseguido acertar o monstro.
 
-— Não… não… — ele falava, como se pudesse convencer o monstro com “não”.
+— Não… não… — ele repetia.
 
 Filipo ficou na frente do pai.
 
 — Pai, corre! CORRE!
 
-O Cara-de-Larva ergueu o braço e pegou Mike pelo pescoço com uma facilidade absurda. Foi lento de propósito, uma humilhação. Como se dissesse: “você é pequeno”.
+O Cara-de-Larva pegou Mike pelo pescoço e o ergueu. Mike tentou se soltar.
 
 Mike fez um som engasgado. A arma caiu.
 
-Filipo gritou um grito que eu nunca vou esquecer, um som de animal ferido.
+Filipo gritou.
 
-Jennifer tentou puxar o Mike pela cintura, inútil.
+Jennifer tentou puxar Mike pela cintura, mas não conseguiu.
 
-E então aconteceu a coisa mais horrível: o Cara-de-Larva encostou o rosto-vazio no rosto do Mike, e eu vi as larvas se movendo como se estivessem com fome.
+O Cara-de-Larva encostou aquele rosto no do Mike. As larvas começaram a se mexer mais rápido.
 
-Eu não vou descrever tudo, porque o meu corpo inteiro tenta apagar essa cena. Só vou dizer o suficiente: foi rápido, foi brutal, e quando acabou, o Mike caiu no chão como se tivesse desligado.
+Nem quero lembrar do resto. Mike caiu no chão e não se mexeu mais.
 
-Filipo caiu junto, desesperado, agarrando o pai como se pudesse encaixar ele de volta na vida.
+Filipo se ajoelhou ao lado dele e começou a sacudi-lo.
 
-— NÃO… NÃO… PAI… — ele repetia, e o choro dele não era bonito, era feio, era real.
+— NÃO… NÃO… PAI… — ele repetia, chorando sem parar.
 
 Jennifer puxou meu braço.
 
 — Pedro, VEM!
 
-Tentei andar, mas a perna falhou e percebi que tremia inteiro. Era choque.
+Tentei andar, mas minhas pernas tremiam tanto que quase caí.
 
 O Cara-de-Larva virou para nós.
 
-A lateral ferida ardia a cada respiração. O ar sumiu do meu peito. Pensei na bombinha como se fosse Deus.
+A lateral ferida ardia a cada respiração. O ar sumiu do meu peito. Precisava da bombinha.
 
 — Eu… eu… — eu tentei falar, e não saiu nada.
 
@@ -674,136 +602,112 @@ Jennifer me puxou para o corredor.
 
 Filipo ficou com o pai. Vi quando soltou a fivela do relógio dele e guardou o relógio no bolso. Continuou segurando o braço do Mike.
 
-Jennifer olhou pro Filipo só uma vez, e eu vi a decisão atravessar o rosto dela como um corte.
+Jennifer me deixou no corredor e voltou pra buscar o Filipo.
 
 — Filipo! Agora! — ela gritou.
 
-Ele levantou num pulo, com os olhos destruídos, e eu achei que ele ia fazer a pior escolha possível: correr pra cima do Cara-de-Larva com as mãos, a dor virando coragem. Só que a Jennifer não deu tempo.
+Ele levantou num pulo, chorando. Ia pra cima do monstro?
 
 Ela foi até ele, agarrou a camisa dele e puxou com força.
 
 — Eu não vou te deixar aqui. Anda.
 
-Foi ordem, daquela voz que não pede licença pra existir. E senti que tinha uma coisa maior nela acordando, mesmo que ela ainda não soubesse o nome.
+Subimos as escadas aos trambolhões, com a Jennifer nos empurrando.
 
-Subimos as escadas tropeçando, eu com a perna falhando, o Filipo quase caindo de novo, a Jennifer nos empurrando pra cima.
+Fazia um frio danado no quarto.
 
-No quarto, a primeira coisa foi o cheiro: madeira úmida, roupa guardada, e aquele frio que não combina com casa. A segunda eu só percebi quando olhei pra cara da Jennifer.
+Ela parou na entrada, pálida.
 
-Ela parou na entrada, pálida, como se tivesse visto alguém conhecido morto.
+Olhei na mesma direção que ela.
 
-Eu virei o rosto, procurando o que ela estava olhando.
+Não vi ninguém.
 
-Não tinha nada.
-
-Só o quarto.
-
-Mas a Jennifer olhava pra um canto vazio perto do guarda-roupa, os olhos se mexendo, seguindo pessoas, e desviava o olhar como se estivesse sendo julgada.
+Jennifer olhava pro canto perto do guarda-roupa.
 
 — O que foi? — eu sussurrei, sem ar.
 
-Ela não respondeu de cara. Engoliu seco.
-
-— Tem… tem um homem e uma mulher aqui — ela disse, baixinho, e eu senti o cabelo da nuca levantar. — Eles… eles tão me olhando.
-
-Filipo fez uma cara confusa.
+— Tem… tem um homem e uma mulher aqui. Eles tão me olhando.
 
 — Que homem? Que mulher?
 
-Jennifer apontou, mas o dedo dela tremia, e apontar pra nada parecia ainda pior do que apontar pra um monstro.
+Jennifer apontou pro canto.
 
 — Ali — ela insistiu, a voz falhando. — Eles não tão… normal. Eles tão… como se tivessem vindo de muito longe.
 
-Olhei novamente, mas só ouvi a chuva batendo na janela e a casa rangendo.
+Só ouvia a chuva batendo na janela e a casa rangendo.
 
-— Jen… — eu comecei, tentando trazer ela pra “realidade”, mas eu nem sabia mais qual era a realidade ali.
+— Jen…
 
-E foi nessa hora que o ar mudou de vez.
+Minhas pernas ficaram geladas. Meus ouvidos começaram a doer e ouvi um monte de gente cochichando ao mesmo tempo. Não entendi uma palavra.
 
-Um frio veio de baixo, subindo pelas pernas como água de poço. A pressão no ouvido aumentou, como se alguém tivesse posto as duas mãos na minha cabeça e apertado. E um sussurro que eu não entendia, mas o corpo entendia: um sussurro coletivo, sem boca, sem língua.
+— Ele tá vindo — ela falou, com os olhos arregalados.
 
-Jennifer ficou rígida.
+A sombra na parede foi aumentando. A lâmpada do corredor acendeu. Ouvi minha mãe lá embaixo, mandando eu ir logo pra escola. Mãe? Dei um passo na direção da escada.
 
-— Ele tá vindo — ela falou, e eu vi o medo dela finalmente perder a máscara.
+Uma larva caiu no corrimão. Depois outra. A voz da minha mãe parou no meio de uma palavra e a lâmpada apagou. O Cara-de-Larva apareceu entre Jennifer e a parede. Nem ouvi o monstro subir a escada.
 
-Na frente do homem e da mulher que Jennifer dizia enxergar, a sombra do quarto pareceu engrossar. A lâmpada do corredor acendeu, embora eu tivesse certeza de que a víramos apagar. Por um segundo escutei minha mãe chamando lá de baixo para eu não me atrasar para a escola. Era a voz dela, com a impaciência de toda manhã. Dei até meio passo na direção da escada.
+Dei um passo pra trás. Filipo fez um barulho estranho e quase vomitou.
 
-Uma larva caiu no corrimão. Depois outra. A voz da minha mãe parou no meio de uma palavra, como uma fita cortada com tesoura. A lâmpada estava apagada outra vez. No quarto, entre Jennifer e a parede, uma figura alta e pálida ganhou contorno. O rosto tomado por larvas abriu-se numa massa viva de insetos e dentes. O Cara-de-Larva não tinha subido a escada. Estava ali, ao alcance do braço.
+O Cara-de-Larva avançou na minha direção. Jennifer me empurrou para trás e se colocou na frente dele.
 
-O meu estômago virou. Eu dei um passo pra trás, sem perceber. Filipo fez um som engasgado, como se fosse vomitar e gritar ao mesmo tempo.
+A criatura virou pra Jennifer.
 
-O Cara-de-Larva avançou direto na direção da Jennifer.
+Ela ergueu as mãos.
 
-E eu juro: foi como se ele ignorasse a mim e ao Filipo, e a Jennifer fosse o único ponto de luz.
-
-Ela ergueu as mãos num reflexo inútil, travada.
-
-— Não… — ela sussurrou, num tipo de pânico quieto. — Eu não…
+— Não… eu não…
 
 Ele levantou o braço pra agarrar ela.
 
-E aí o quarto… respondeu.
+Mas ele não conseguiu.
 
-O homem e a mulher, que eu não via, se moveram. Eu senti, não vi: o ar ao redor do Cara-de-Larva ficou pesado. O monstro travou no meio do movimento, como se tivesse batido num muro.
+O Cara-de-Larva esticou o braço e parou. Tentou avançar de novo, mas alguma coisa tava segurando ele. Eu não via o homem nem a mulher.
 
-Jennifer arregalou os olhos, chocada, olhando pros lados como quem assiste a uma briga que só ela enxerga.
+Jennifer olhou de um lado pro outro.
 
 — Vocês… — ela murmurou. — Eu não chamei vocês…
 
-O Cara-de-Larva se debateu, irritado, e o som que fez foi de coisa viva no lugar errado, um rangido úmido, como carne rasgando. As larvas no rosto se mexeram mais rápido.
+O Cara-de-Larva se debateu, irritado, e fez um barulho horrível, de carne rasgando. As larvas no rosto se mexeram mais rápido.
 
-Jennifer tremia, mas não recuou. Olhava sem entender, como se o mundo tivesse mudado de regra na frente dela.
-
-Eu vi a decisão dela nascer no mesmo segundo.
-
-— Corre — ela disse, baixo, para nós dois.
-
-E então, alto, como comando:
+— Corre — ela disse.
 
 — CORRE!
 
-Ela me puxou primeiro, porque eu era o mais lento. Agarrei o Filipo pela manga e arrastei com o resto da força que tinha. Saímos quase caindo pelo corredor, descendo as escadas aos trambolhões, com a sensação de que algo enorme estava preso lá em cima só por um fio.
+Ela me puxou pelo braço. Agarrei o Filipo pela manga e a gente desceu a escada aos trambolhões.
 
-No meio do caminho, olhei de canto e vi a Jennifer olhar pra trás uma última vez. Não pro Cara-de-Larva: pro ponto onde ela via o homem e a mulher. Como se estivesse agradecendo sem saber pra quem.
+Jennifer ainda olhou uma vez pro canto onde tinha visto o homem e a mulher.
 
-A porta de entrada parecia longe demais. A chuva batia na janela como se o mundo tentasse lavar a cena.
+Ouvi um barulho de larvas atrás da gente e nem olhei.
 
-Atravessamos a casa com o coração na boca, e eu juro que senti o som das larvas atrás da gente, mesmo sem olhar.
+Saímos pra rua.
 
-A porta abriu.
+A chuva me bateu no rosto.
 
-A rua nos engoliu.
+Filipo caiu de joelhos na calçada, chorando.
 
-A chuva me bateu no rosto e o lado de fora deu aquela esperança falsa, a ideia idiota de que “fora” é seguro.
+Jennifer voltou e o puxou pelo braço.
 
-Filipo tropeçou e caiu de joelhos na calçada, como se o corpo dele finalmente tivesse entendido que o pai tinha morrido.
-
-Jennifer voltou e o puxou pelo braço com uma força que eu não sabia que ela tinha.
-
-— Vem comigo — ela disse, e parecia mais uma ordem do que um pedido. — Vem agora.
+— Vem comigo. Vem agora.
 
 Ele foi, chorando, sem olhar pra trás.
 
-Tentei respirar e não vinha. A asma foi acordando junto com o pânico, o peito virando uma mão fechando.
+Tentei respirar e não vinha. Meu peito tava cada vez mais apertado.
 
 — A bombinha… — eu consegui dizer, a voz falhando. — Tá… tá na mochila… não, tá…
 
-Eu nem sabia onde estava mais. Na hora eu só sabia uma coisa: eu ia apagar.
+Eu já nem sabia onde tava a mochila.
 
 Jennifer segurou meu rosto, me obrigando a olhar.
 
-— Pedro, fica comigo — ela falou, e o jeito que ela disse meu nome me ancorou.
+— Pedro, fica comigo.
 
-Corremos mancando, puxando o Filipo, tentando ganhar distância. Ouvi atrás um som como vidro arranhando pedra. Larvas. Não olhei. Não tive coragem.
+Corremos mancando, puxando o Filipo. Ouvi atrás um som de vidro raspando na pedra.
 
-A visão escureceu pelas bordas. Eu puxava ar e o ar não chegava. O mundo ficou distante, como se eu ouvisse tudo dentro d’água.
+Minha visão começou a escurecer. Tentava respirar, mas não conseguia. Mal ouvia o que a Jennifer dizia.
 
-A última coisa que eu pensei, antes de apagar, foi uma frase idiota e perfeita: “Eu sou muito burro.”
+Putz, Pedro, seu burro.
 
-E a última coisa que eu ouvi foi a voz da Jennifer, alta como um grito:
+Ouvi Jennifer gritar:
 
 — Eu vou dar um jeito. Eu vou dar um jeito, tá me ouvindo?
 
-A chuva ficou mais alta.
-
-E depois, tudo ficou preto.
+Apaguei.

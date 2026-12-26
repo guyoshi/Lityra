@@ -8,13 +8,13 @@ O homem continuou na soleira. Aquilo bastava. O Sumo Vigia não costumava vir ao
 
 — Não.
 
-Vetarius serviu-se de qualquer forma, sentou-se sem convidar o outro a sentar, e esperou que o Sumo dissesse o que tinha vindo dizer, já cansado antes de a conversa começar.
+Vetarius serviu-se de qualquer forma, sentou-se sem convidar o outro a sentar, e esperou que o Sumo dissesse o que tinha vindo dizer.
 
-— Seu campeão impediu que Filhos da Raiz cumprissem uma ordem direta minha contra uma jovem Nular — disse o Sumo Vigia, sem preâmbulo, a voz rouca carregando o mesmo ritmo lento de sempre, como se estivesse relatando o tempo do dia anterior e não uma afronta.
+— Seu campeão impediu que Filhos da Raiz cumprissem uma ordem direta minha contra uma jovem Nular — disse o Sumo Vigia, sem preâmbulo, a voz rouca carregando o mesmo ritmo lento de sempre, o tom de quem relata o tempo da véspera, não uma afronta.
 
-Vetarius levou um instante longo demais para entender do que ele falava, e só quando o Sumo repetiu a palavra "campeão" alguma coisa se encaixou: Caeren tinha mencionado, no dia anterior, entre uma reclamação e outra sobre o próprio tédio durante o Erguimento, algo sobre Dareth ter parado na Cidade Exterior por causa de uma garota. Vetarius mal prestara atenção, ocupado demais com outras dez coisas, e só agora entendia que aquilo e o que o Sumo Vigia descrevia eram a mesma coisa.
+Vetarius só entendeu quando o Sumo repetiu a palavra "campeão": Caeren tinha mencionado, no dia anterior, entre uma reclamação e outra sobre o próprio tédio durante o Erguimento, algo sobre Dareth ter parado na Cidade Exterior por causa de uma garota. Vetarius mal prestara atenção.
 
-— Ah — disse, e a palavra saiu quase leve, quase aliviada, o tipo de reação que só piorava as coisas. — Isso.
+— Ah — disse, e a palavra saiu quase leve, quase aliviada. — Isso.
 
 — Isso — confirmou o Sumo, sem nenhuma leveza equivalente.
 
@@ -24,7 +24,7 @@ Vetarius levou um instante longo demais para entender do que ele falava, e só q
 
 Vetarius quase riu daquilo, um som curto que engoliu na metade ao perceber que o Sumo não tinha nenhuma intenção de rir junto.
 
-— Então ele devia agradecer por ainda ter a mão — disse Vetarius, mas já sem a mesma leveza de antes, sentindo o peso da audiência começar a se assentar de verdade.
+— Então ele devia agradecer por ainda ter a mão — disse Vetarius, mas já sem a mesma leveza de antes.
 
 — Eu não vim aqui pela garota — disse o Sumo Vigia, devagar, como quem corrige um aluno que entendeu a lição pela metade errada. — Nem pelo homem que quase sacou uma espada contra o seu campeão. Vim porque Dareth colocou a própria autoridade acima de uma ordem religiosa, diante de uma multidão inteira, no exato dia em que Kaeliran o apresentou como campeão da Dinastia Polar.
 
@@ -36,7 +36,7 @@ Deixou aquilo pesar no ar antes de continuar, as mãos cruzadas diante do corpo,
 
 — E amanhã ele vai fazer a mesma coisa — respondeu o Sumo Vigia. — Não me preocupa só o que ele fez pela menina. Preocupa-me que milhares de pessoas tenham visto um homem ignorar uma ordem da Raiz e sair aclamado por isso.
 
-Vetarius conhecia aquela disputa desde muito antes de subir ao trono. Vetarius comandava guardas, estradas e leis. O Sumo Vigia decidia quem tinha direito a pertencer, quem podia casar, o que era pecado e que juramento valia perante a Raiz. Um soberano podia assinar uma ordem. Nem sempre conseguia fazê-la cumprir sem o Culto.
+Vetarius conhecia aquela disputa desde muito antes de subir ao trono. Ele comandava guardas, estradas e leis. O Sumo Vigia decidia quem tinha direito a pertencer, quem podia casar, o que era pecado e que juramento valia perante a Raiz. Um soberano podia assinar uma ordem. Nem sempre conseguia fazê-la cumprir sem o Culto.
 
 — O que você quer, exatamente? — perguntou Vetarius, por fim, cansado o bastante para ir direto ao ponto.
 
@@ -60,7 +60,7 @@ Saiu sem se despedir, e Vetarius ficou sozinho na sala menor, com a bebida ainda
 
 Encontrou Caeren pouco depois, perto do meio-dia, numa das salas de refeição menores reservadas à família, onde o filho já estava sentado diante de uma travessa farta demais para uma refeição comum.
 
-Caeren comia rápido, escolhendo os melhores pedaços de carne Quendrar antes de terminar os anteriores, e a certa altura se esticou sobre a mesa para alcançar um fruto-de-bruma em vez de pedir que o aproximassem. Levantou-se no meio da refeição para examinar um pássaro entalhado em dravenito sobre um aparador, que provavelmente estava ali havia anos sem que ele reparasse, girou-o entre os dedos e voltou a sentar sem comentário. Quando um criado se aproximou para servir mais água, estendeu a taça vazia sem erguer os olhos, um gesto tão automático que nem parecia crueldade deliberada, só o hábito de quem nunca precisara aprender a olhar para quem o servia.
+Caeren comia rápido, escolhendo os melhores pedaços de carne Quendrar antes de terminar os anteriores, e a certa altura se esticou sobre a mesa para alcançar um fruto-de-bruma em vez de pedir que o aproximassem. Levantou-se no meio da refeição para examinar um pássaro entalhado em dravenito sobre um aparador, que provavelmente estava ali havia ciclos sem que ele reparasse, girou-o entre os dedos e voltou a sentar sem comentário. Quando um criado se aproximou para servir mais água, estendeu a taça vazia sem erguer os olhos para quem o servia.
 
 Vetarius sentou-se diante dele, serviu-se de pão, e deixou o filho falar primeiro.
 
@@ -84,7 +84,7 @@ Caeren largou a faca, mas não pareceu entender que a correção também valia p
 
 — Você sabe por que é Polar? — perguntou Vetarius, depois de um momento, olhando para o filho com uma atenção que raramente reservava para conversas àquela hora do dia.
 
-Caeren olhou para ele como se a pergunta fosse óbvia demais para merecer resposta.
+Caeren só olhou para ele, ofendido com o óbvio da pergunta.
 
 — Porque sou seu filho.
 
@@ -100,7 +100,7 @@ O filho franziu a testa, a primeira reação genuína de confusão desde que Vet
 
 — Tem Nular cujo avô já nasceu em Kaeliran. E tem Polar que nunca pisou nesta cidade, mas continua Polar porque a família tem o nome reconhecido. Nascer aqui não resolve isso.
 
-Caeren pareceu confuso, não por estupidez:  pela primeira vez um sistema em que sempre acreditara sem examinar precisava fazer sentido lógico.
+Caeren pareceu confuso. Pela primeira vez, um sistema em que sempre acreditara sem examinar precisava fazer sentido.
 
 — Isso não faz sentido. Como alguém nasce aqui e não é daqui?
 
@@ -120,7 +120,7 @@ Vetarius considerou a pergunta com mais seriedade do que o filho provavelmente e
 
 — Isso parece desculpa.
 
-Vetarius quase sorriu diante da precisão involuntária daquilo, embora não tivesse intenção de admitir o quanto o filho tinha, sem querer, encostado num ponto que ele preferia não examinar de perto.
+Vetarius quase sorriu diante da precisão involuntária daquilo. Não ia admitir.
 
 — Mestre Serad já lhe ensinou a Lei do Portão?
 
@@ -194,7 +194,7 @@ Selina o encontrou no Santuário da Raiz Eterna depois de esperar mais tempo do 
 
 — Acesso a detidos exige autorização específica, conselheira. Este caso, em particular, envolve furto de registros da própria Raiz. Não é território que eu abra por cortesia.
 
-— Não estou pedindo cortesia. — Selina manteve o tom que sempre usava quando precisava que alguém entendesse rápido que a conversa não era sobre favor, e sim sobre troca. — Estou pedindo porque pretendo tentar localizar a caixa de Roven. Isso interessa diretamente à Raiz, tanto quanto a mim.
+— Não estou pedindo cortesia. — Selina manteve o tom de quem não pede favor, propõe troca. — Estou pedindo porque pretendo tentar localizar a caixa de Roven. Isso interessa diretamente à Raiz, tanto quanto a mim.
 
 Hadris a estudou por um momento mais longo do que a frase exigia, e Selina reconheceu o mesmo cálculo silencioso que fazia todos os dias em Kaendar: o instante em que alguém decidia se o ganho valia mais do que o incômodo.
 
@@ -208,7 +208,7 @@ Levaram-na por um corredor de pedra estreito até uma cela sem nada além de um 
 
 — Selina Polar. Conselheira de Kaendar.
 
-O nome não pareceu significar nada para ele, e Selina notou, sem surpresa, o quanto aquilo dizia sobre a distância entre os dois mundos que Kaeliran mantinha dentro das mesmas muralhas.
+O nome não pareceu significar nada para ele.
 
 — Vim falar sobre sua irmã.
 
@@ -222,7 +222,7 @@ Kalan se endireitou tão rápido que quase bateu a cabeça na parede atrás dele
 
 — Dareth Quatro-Dedos. Campeão Polar.
 
-Kalan olhou para ela sem reconhecimento imediato, o nome familiar de algum jeito distante, o tipo de lenda que chegava ao cais em fragmentos de conversa, e Selina entendeu que não fazia sentido esperar que um trabalhador de armazém carregasse o mesmo mapa mental que qualquer pessoa nascida dentro de Kaendar carregava sem esforço.
+Kalan olhou para ela sem reconhecimento imediato, o nome familiar de algum jeito distante, o tipo de lenda que chegava ao cais em fragmentos de conversa.
 
 — O guerreiro do torneio — disse Kalan, devagar, juntando as peças por conta própria. — Ele parou por causa dela?
 

@@ -38,7 +38,7 @@ A voz dele não tremeu. Kaelina quis lembrar o nome dele, mas a dor e o cansaço
 
 — Abram.
 
-O oficial não respondeu de imediato. Olhou para Kaelina, depois para os barcos. O oficial contou os homens nos barcos e os que já estavam no cais. Olhou para as bestas de seus guardas, depois para a faca no pescoço da soberana. Uma ordem de Kadrir ainda não chegara.
+O oficial não respondeu de imediato. Olhou para Kaelina, depois contou os homens nos barcos e os que já estavam no cais. Olhou para as bestas de seus guardas, depois para a faca no pescoço da soberana. Uma ordem de Kadrir ainda não chegara.
 
 — O cais está fechado por ordem do Primeiro Kae — disse ele. — Nenhuma carga entra, nenhum barco descarrega, nenhum homem atravessa sem confirmação do Anel Médio.
 
@@ -80,7 +80,7 @@ O oficial do cais endureceu.
 
 — E se não largarem, a soberana de vocês perde a cabeça. LARGUEM AS ARMAS.
 
-O guarda tremeu. Tavra riu baixo, mas alguns dos próprios Glydar não riram. Havia gente ali que queria passagem, não incêndio. Havia gente que queria vingança, não controle. E havia Rendar, no centro, tentando fazer uma guerra obedecer a um homem que a havia soltado.
+O guarda tremeu. Tavra riu baixo, mas alguns dos próprios Glydar não riram. Havia gente ali que queria passagem, não incêndio. Havia gente que queria vingança, não controle. E havia Rendar, no centro, tentando fazer obedecer a guerra que ele mesmo havia soltado.
 
 O oficial do cais respirou fundo e baixou a ponta da arma. Não a soltou. Rendar moveu a faca de novo. Kaelina sentiu a ameaça antes do corte. O oficial olhou para a linha de sangue no pescoço dela, depois largou a arma no chão de pedra. Uma a uma, as outras armas caíram. Não todas ao mesmo tempo. Um dos soldados segurou a besta por mais tempo que os outros antes de largá-la. Algumas mãos resistiram até o último instante. Um soldado jovem quase ergueu a besta quando um Glydar se aproximou para tomá-la. Um Vendrar viu o movimento e enfiou uma lâmina sob a costela dele antes que alguém gritasse.
 
@@ -116,7 +116,7 @@ No alto de uma passagem lateral, ela viu Nalia do Rio correndo com dois guardas 
 
 Kaelina chegou a pensar em chamar Nalia. Antes que abrisse a boca, veio a primeira flecha.
 
-A primeira flecha acertou um Glydar no pescoço. Ele caiu sem som, as mãos fechadas na própria garganta, e o homem atrás tropeçou nele. A segunda veio de uma janela alta, atravessando o ombro de um Vendrar. Em seguida, pedras despencaram de uma passarela, lanças curtas foram arremessadas de um telhado, e uma fileira de soldados Polar surgiu nas posições superiores como se a própria cidade tivesse criado dentes.
+Acertou um Glydar no pescoço. Ele caiu sem som, as mãos fechadas na própria garganta, e o homem atrás tropeçou nele. A segunda veio de uma janela alta, atravessando o ombro de um Vendrar. Em seguida, pedras despencaram de uma passarela, lanças curtas foram arremessadas de um telhado, e uma fileira de soldados Polar surgiu nas posições superiores como se a própria cidade tivesse criado dentes.
 
 As posições tinham sido preparadas antes de os invasores alcançarem a escadaria.
 
@@ -142,7 +142,7 @@ A família ainda estava ali. Uma mulher se colocou entre Rendar e dois meninos, 
 
 A mulher não se moveu. A faca tremia, mas o corpo dela não recuava. Rendar deu um passo. Ela atacou.
 
-Foi rápido. Não houve grito heroico, nem golpe belo. A mulher avançou como mãe, não como guerreira, e isso quase a tornou mais perigosa. Rendar desviou o braço, prendeu o pulso dela contra a borda da mesa e usou o próprio cotovelo para empurrar a lâmina para longe sem quebrar seus dedos. A faca caiu, girando no chão, e ele a chutou para debaixo de um banco.
+Foi rápido. Foi sem grito heroico e sem golpe belo. A mulher avançou como mãe, não como guerreira, e isso quase a tornou mais perigosa. Rendar desviou o braço, prendeu o pulso dela contra a borda da mesa e usou o próprio cotovelo para empurrar a lâmina para longe sem quebrar seus dedos. A faca caiu, girando no chão, e ele a chutou para debaixo de um banco.
 
 A mulher tentou se soltar. Rendar apenas a segurou firme o bastante para impedir outra tentativa.
 
@@ -184,7 +184,7 @@ Kaelina soltou um riso pequeno, seco e sem humor.
 
 — Você invadiu minha cidade com uma faca no meu pescoço e quer falar de escolhas?
 
-Rendar olhou para ela então. Rendar estudava o rosto dela, atento ao que dizia, mas sem qualquer sinal de arrependimento.
+Rendar olhou para ela então. Estudava o rosto dela, atento ao que dizia, mas sem qualquer sinal de arrependimento.
 
 — Quero saber qual das duas governa de verdade.
 
@@ -210,7 +210,7 @@ Rendar não respondeu. O silêncio dele tinha forma de morte. Kaelina sentiu med
 
 — Quero que saiba uma coisa — disse ela. — Embora tenhamos nossas diferenças, Alyra ainda é minha irmã. Se fizer algo com ela, eu te mato.
 
-Ela estava encostada à parede, com os pulsos marcados, a pele acinzentada, uma linha de sangue no pescoço e as pernas instáveis. Não havia arma em sua mão. Não havia guarda ao redor. Não havia trono atrás. A ameaça, dita naquela condição, não parecia grande. Parecia verdadeira. Rendar olhou para ela por tempo demais.
+Ela estava encostada à parede, com os pulsos marcados, a pele acinzentada, uma linha de sangue no pescoço e as pernas instáveis. Tinha as mãos vazias, nenhum guarda ao redor e nenhum trono às costas. A ameaça, dita naquela condição, não parecia grande. Parecia verdadeira. Rendar olhou para ela por tempo demais.
 
 — Você ameaça mal.
 
@@ -332,7 +332,7 @@ Por um instante, ela achou que a tontura havia criado o rosto dele. Mas não. Er
 
 Marken levou um dedo aos lábios.
 
-Daryon não os viu. Seguiu até uma parede ao fundo do corredor, perto de uma antiga marca da Raiz quase apagada pelo tempo. Tocou a pedra num ponto baixo, depois em outro mais alto, e uma fenda se abriu onde Kaelina teria jurado que só havia parede. Não era grande. A passagem era estreita, feita para uma pessoa sem armadura pesada e sem espaço para orgulho. Daryon entrou e a pedra voltou a se fechar devagar.
+Daryon não os viu. Seguiu até uma parede ao fundo do corredor, perto de uma antiga marca da Raiz quase apagada pelo tempo. Tocou a pedra num ponto baixo, depois em outro mais alto, e uma fenda se abriu onde Kaelina teria jurado que só havia parede. A passagem era estreita, feita para uma pessoa sem armadura pesada e sem espaço para orgulho. Daryon entrou e a pedra voltou a se fechar devagar.
 
 Kaelina ficou imóvel.
 
@@ -346,7 +346,7 @@ A passagem seguia o mesmo rumo de Daryon, mas não o mesmo caminho. Isso Kaelina
 
 Marken olhou adiante, mas não respondeu. A voz de Daryon surgiu antes que a raiva pudesse sair. Não dava para entender as palavras ainda. Apenas o tom. Havia outra voz.
 
-Kaelina e Marken chegaram a uma abertura estreita no fim da passagem. Do outro lado havia um cômodo escondido, baixo, iluminado por lamparina fraca. Não era depósito. Depósito não tinha manta dobrada com cuidado, nem restos de comida guardados, nem jarra de água coberta com pano, nem roupa simples pendurada numa corda, nem marcas de unha na madeira de uma mesa pequena. Alguém vivia ali. Ou vivera por tempo suficiente para transformar esconderijo em casa.
+Kaelina e Marken chegaram a uma abertura estreita no fim da passagem. Do outro lado havia um cômodo escondido, baixo, iluminado por lamparina fraca. Depósito nenhum tinha manta dobrada com cuidado, nem restos de comida guardados, nem jarra de água coberta com pano, nem roupa simples pendurada numa corda, nem marcas de unha na madeira de uma mesa pequena. Alguém vivia ali. Ou vivera por tempo suficiente para transformar esconderijo em casa.
 
 Kaelina sentiu um frio mais fundo que a noite. A voz de Daryon ficou mais clara. Então uma mulher respondeu.
 

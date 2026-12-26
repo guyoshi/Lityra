@@ -28,7 +28,7 @@ Kaelina pousou o talismã sobre o braço do trono, como se pousasse uma lâmina 
 
 Alyra inclinou a cabeça, um sorriso pequeno, de canto, e os fios da Ramagem nas maçãs do rosto subiram junto com ele. Por um instante, o ar do salão ficou mais fino. Bateu o dedo no apoio do trono, inquieta.
 
-— Dois dos nossos — ela disse. — Dois garotos foram mortos. Isso é um ataque. Não só ao nosso povo, como a nossa dinastia.
+— Dois dos nossos — ela disse. — Dois garotos foram mortos. Isso é um ataque. Não só ao nosso povo, à nossa dinastia.
 
 Kaelina hesitou. Alyra riu de novo, sem humor.
 
@@ -369,8 +369,6 @@ Edran ficou imóvel. Não pareceu surpreso. Pareceu lembrar.
 — Lirron — disse ele.
 
 Kaelina conhecia a história de Lirron, capitão e amigo de Orionus. Durante uma trégua, ele matara um emissário protegido pela palavra do soberano e quase entregara Kaendar a uma guerra. Orionus mandou prendê-lo e o condenou à morte diante de testemunhas.
-
-Depois daquele julgamento, Orionus transformara o antigo costume da Lei do Portão em obrigação pública: a palavra de trégua dada pela soberania teria de ser protegida também contra a raiva dos próprios Polar.
 
 — Seu pai tornou a lei mais dura porque um homem de confiança quase incendiou Kaendar acreditando que a defendia — disse Edran.
 

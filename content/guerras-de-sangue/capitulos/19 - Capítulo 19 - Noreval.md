@@ -50,7 +50,7 @@ Kaelina aproximou-se da mesa.
 
 — Traga tudo.
 
-Maelis chamou uma auxiliar e ditou os códigos: corredor de luto, quinto ano anterior, morte soberana, anexos não votados, servidores internos, acusação suspensa, exílio administrativo.
+Maelis chamou uma auxiliar e ditou os códigos: corredor de luto, terceiro ciclo anterior, morte soberana, anexos não votados, servidores internos, acusação suspensa, exílio administrativo.
 
 Enquanto esperava, Kaelina leu registros de Orionus: o Atraso Proposital diante das emissárias Cendar, o Julgamento na Lama, a mudança no horário do pão e um corte de fornecimento a uma aldeia menor descrito como “contenção de recursos externos”.
 
@@ -128,7 +128,7 @@ O nome dele aparecia em registros de ascensão administrativa. Noreval. Pais nã
 
 Os registros mostravam Daryon reorganizando audiências, percebendo diferenças nos nós das mensagens Buldar, usando a vaidade de um capitão Tondrar e corrigindo falhas de guarda em depósitos. Kaelina reconheceu ali uma atenção às condições parecida com a de Orionus, mas aplicada às pessoas com frieza muito maior.
 
-Então ela encontrou uma tábua menor, presa ao conjunto por uma tira antiga de couro ressecado. Não era um feito, e sim uma regularização. Kaelina leu duas vezes.
+Então ela encontrou uma tábua menor, presa ao conjunto por uma tira antiga de couro ressecado. Aquilo registrava uma regularização. Kaelina leu duas vezes.
 
 O documento dizia que, aos quinze ciclos, Daryon Noreth Polar fora admitido nos serviços internos de Kaendar mediante confirmação de origem por Noreval. A inscrição era tardia, feita depois da chegada dele à cidade, e trazia duas marcas de testemunho: uma de um antigo responsável local já morto, e outra de um homem ainda vivo à época do último levantamento populacional.
 
@@ -216,7 +216,7 @@ A rota cruzava aldeias dependentes, currais, zonas de lenha e depósitos menores
 
 Noreval apareceu depois de uma curva baixa entre colinas úmidas.
 
-Noreval era feita de madeira escura, pedra pobre, telhados inclinados, pátios de lama, secadores de couro e armazéns de lenha. Não havia muralha. A Raiz aparecia riscada em vigas e queimada em batentes, bem menos solene do que em Kaendar. Kaelina viu os homens de Alyra antes mesmo de descer do tarrak.
+Noreval era feita de madeira escura, pedra pobre, telhados inclinados, pátios de lama, secadores de couro e armazéns de lenha. No lugar de muralha, a Raiz aparecia riscada em vigas e queimada em batentes, bem menos solene do que em Kaendar. Kaelina viu os homens de Alyra antes mesmo de descer do tarrak.
 
 Cinco soldados de capas escuras ocupavam a rua principal, distribuídos entre ponte, poço e armazém. Kaelina conhecia muitos homens das rotas de Kaendar, mas não reconhecia nenhum deles. O primeiro reconheceu Kaelina, ou reconheceu os traços brancos borrados de chuva na testa dela, e ficou rígido.
 
@@ -466,7 +466,7 @@ Kaelina esperou. Savel bebeu um gole do chá e fez uma careta. Talvez pelo gosto
 
 Kaelina não interrompeu.
 
-— A mãe morreu na estrada. Febre, sangue ruim, azar, escolha o nome que preferir. Gente pobre morre de tantas coisas que os nomes acabam servindo mais para consolar vivos do que para explicar mortos. Eu cheguei aqui com ele ainda pequeno. Vivemos aqui por anos.
+— A mãe morreu na estrada. Febre, sangue ruim, azar, escolha o nome que preferir. Gente pobre morre de tantas coisas que os nomes acabam servindo mais para consolar vivos do que para explicar mortos. Eu cheguei aqui com ele ainda pequeno. Vivemos aqui por ciclos.
 
 — Ylvena também era daqui?
 
@@ -562,7 +562,7 @@ O rosto de Savel mudou pouco. Mas mudou.
 
 — Não sabia.
 
-— O senhor disse que ela tinha veneno na língua.
+— O senhor disse que ela tinha a língua fina.
 
 — Tinha.
 

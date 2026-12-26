@@ -396,7 +396,7 @@ Kaelina caminhou entre as relíquias até o fim do corredor.
 
 Uma escadaria estreita descia ainda mais. Orionus a levara ali uma única vez, quando ela era criança, dizendo que algumas memórias não deviam ficar perto demais dos tronos.
 
-A escadaria terminava numa câmara circular, escavada na pedra antiga de Kaendar. Não era grande como os salões de cerimônia, nem rica como as histórias faziam parecer.
+A escadaria terminava numa câmara circular, escavada na pedra antiga de Kaendar. Era menor que os salões de cerimônia e muito mais pobre do que as histórias contavam.
 
 As Tumbas Soberanas ficavam no fundo, onde Kaendar escondia seus mortos mais importantes debaixo da cidade que eles diziam ter mantido de pé. O túmulo de Orionus era o último.
 
@@ -452,7 +452,7 @@ O homem de preto lançou uma segunda lâmina, escondida até então na outra mã
 
 O jovem puxou a lâmina e o assassino caiu.
 
-Kaelina tentou levantar-se, mas o corpo não obedeceu de imediato. O jovem virou-se para ela. O jovem deu um passo em sua direção, mas parou quando Kaelina ergueu o rosto.
+Kaelina tentou levantar-se, mas o corpo não obedeceu de imediato. O jovem virou-se para ela e deu um passo em sua direção, mas parou quando Kaelina ergueu o rosto.
 
 — Está ferida — disse ele.
 
@@ -463,8 +463,6 @@ A voz era baixa, sem reverência ensaiada. Kaelina olhou para o próprio braço.
 Antes que ele respondesse, passos começaram a ecoar pelo túnel. Vinham de vários lados, multiplicados pela pedra. Luzes de tochas surgiram entre os pilares, acompanhadas por vozes tensas e pelo som de guardas correndo.
 
 Daryon Polar apareceu primeiro, acompanhado por dois homens do Conselho e pelos guardas dos túneis. Parou ao ver o corpo no chão, a arma ensanguentada e Kaelina ferida.
-
-Kaelina estava de pé com dificuldade, a túnica rasgada e o braço ensanguentado. O homem de preto jazia morto e o jovem ainda segurava a lâmina vermelha.
 
 — Pelas raízes... — murmurou Daryon.
 

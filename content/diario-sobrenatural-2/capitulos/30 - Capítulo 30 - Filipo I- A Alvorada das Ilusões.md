@@ -22,7 +22,7 @@ O Pedro guardou o telefone. Ficou calado por alguns quilômetros.
 
 Mantive os olhos na estrada.
 
-— Desde aquele dia na escola, né? Tu só queria chegar na Jennifer. — Ele olhou pela janela. — Eu achava que tu gostava de conversar comigo. Que a gente era amigo. Fiquei me perguntando como não percebi nada.
+— Desde aquele dia na escola, né? Até aquela folha. Tu só queria chegar na Jennifer. — Ele olhou pela janela. — Eu achava que tu gostava de conversar comigo. Que a gente era amigo. Fiquei me perguntando como não percebi nada.
 
 — Usei — eu disse.
 
@@ -318,7 +318,9 @@ Hesitei antes de responder. Não porque não sabia o que dizer, mas porque tenta
 
 — O vô não costumava inventar coisas. Se elas existem, podemos procurar uma.
 
-Enquanto falava, folheava mais algumas páginas até encontrar algo diferente: um encantamento. O Caminho das Sombras. Um portal feito de névoa capaz de atravessar domínios selados, acompanhado de uma advertência escrita em letras maiores que o resto do texto, alertando que o tempo não acompanhava quem ousasse atravessar.
+Encontrei uma instrução anterior, sobre chamar um condenado e ordenar que seguisse para a Colina. Reconheci na margem a letra do meu avô, inclusive a advertência sobre a voz de quem ouve os mortos. Arranquei a folha com cuidado e dobrei. Se conseguíssemos sair dali, teríamos algo para mostrar a uma médium. Guardei-a junto do caderno.
+
+Continuei folheando até encontrar algo diferente: um encantamento. O Caminho das Sombras. Um portal feito de névoa capaz de atravessar domínios selados, acompanhado de uma advertência escrita em letras maiores que o resto do texto, alertando que o tempo não acompanhava quem ousasse atravessar.
 
 — É isso… é a nossa saída daqui.
 
@@ -342,11 +344,11 @@ Algo grande se arrastava pela rua. A silhueta surgiu na névoa, larga demais, er
 
 Senti uma pressão forte nos ouvidos. Depois perdi a consciência.
 
-Quando acordei, o sol batia direto no rosto. Estávamos caídos à beira de uma estrada, diante de um arco grande onde havia os dizeres “Bem-Vindo a Alvorada Alegre”. Minhas mãos estavam vazias: o livro tinha ficado para trás, aberto na rua de pedra, onde caiu quando meu pai me puxou. No bolso do casaco, só o caderno do vô, intacto.
+Quando acordei, o sol batia direto no rosto. Estávamos caídos à beira de uma estrada, diante de um arco grande onde havia os dizeres “Bem-Vindo a Alvorada Alegre”. Minhas mãos estavam vazias: o livro tinha ficado para trás, aberto na rua de pedra, onde caiu quando meu pai me puxou. No bolso do casaco estavam o caderno do vô e a folha que eu tinha arrancado do livro.
 
-Meu pai arrumou trabalho numa barbearia em Jaguariúna. Alugamos dois cômodos e, durante meses, voltávamos ao arco nos dias de folga. Na última tentativa, ele me puxou de volta antes de a criatura nos alcançar. Pesquisávamos nos jornais e nas lan houses, visitamos médiuns que nos indicavam e não encontramos nenhuma selifa.
+Meu pai arrumou trabalho numa barbearia em Jaguariúna. Alugamos dois cômodos e, durante meses, voltávamos ao arco nos dias de folga. Na última tentativa, ele me puxou de volta antes de a criatura nos alcançar. Pesquisávamos nos jornais e nas lan houses, visitamos médiuns que nos indicavam e não encontramos nenhuma selifa. As larvas começaram a aparecer mesmo longe de Alvorada. Notei que surgiam sobretudo perto de onde eu guardava a folha. Quando a mudei de lugar, elas apareceram no outro cômodo, mas só depois de alguns dias. Meu pai e eu ficamos um tempo mudando de lugar e, enquanto estávamos na estrada, quase não víamos larvas. Foi assim que entendi que havia trazido algo da prisão que aquela criatura continuava procurando. Só não sabia quanto tempo ela levava para nos encontrar.
 
-Poucas semanas antes de conhecer Pedro, achei uma notícia antiga sobre Vila Velha e comecei a pesquisar relatos daquela região. Encontrei o blog do Starman. O endereço dele aparecia também na assinatura de um usuário de um fórum de videogames. Nas mensagens antigas, o rapaz dizia que se chamava Pedro. Numa discussão sobre locadoras, contou que tinha acabado de se mudar para Jaguariúna e reclamou do uniforme do colégio Joana Andrade. Pedi ao meu pai que me matriculasse lá. Não tinha certeza de que era o mesmo Pedro até ouvir o que ele contou no intervalo.
+Poucas semanas antes de conhecer Pedro, achei uma notícia antiga sobre Vila Velha e comecei a pesquisar relatos daquela região. Encontrei o blog do Starman. O endereço dele aparecia também na assinatura de um usuário de um fórum de videogames. Nas mensagens antigas, o rapaz dizia que se chamava Pedro. Numa discussão sobre locadoras, contou que tinha acabado de se mudar para Jaguariúna e reclamou do uniforme do colégio Joana Andrade. Pedi ao meu pai que me matriculasse lá. Na aula de Química, ele confirmou que tinha uma amiga em Vila Velha que via os mortos. Naquele dia, antes de sairmos da escola, escondi a folha no caderno dele. Eu sabia o que podia acontecer. Queria que ele procurasse a Jennifer.
 
 — Então você escolheu a escola por minha causa? — ele perguntou.
 

@@ -10,7 +10,7 @@ Ela revirou os olhos. Minha mãe tinha esse talento para ignorar uma piada quand
 
 Eu estava de mudança para o Morumbi por algum tempo. A casa era enorme, eu conhecia Jason desde criança e, o melhor de tudo, estaria perto da Paper. Já tinha uma entrevista marcada para o programa de formação do jornal.
 
-Meus pais resolveram “aproveitar a vida” e viajar pela Europa no começo do ano. Do jeito que anunciaram, parecia mais um comunicado do que um convite. Perguntaram se eu queria ir, com o tom educado de quem já conta com a recusa para não ter de lidar com a culpa.
+Meus pais resolveram “aproveitar a vida” e viajar pela Europa no começo do ano. Perguntaram se eu queria ir depois de já terem acertado tudo.
 
 Eu recusei.
 
@@ -20,21 +20,21 @@ A minha mãe, claro, achou isso “perigoso”. Duas palavras que ela usa para t
 
 Acabei aceitando. A localização da casa era ótima e fazia anos que eu não passava tanto tempo com Jason.
 
-A mansão dele ficava no Morumbi, a poucos minutos da Paper. Eu lia aquele jornal desde pequena. Guardava algumas reportagens e gostava de procurar outras matérias assinadas pelos mesmos jornalistas. Kátia Sobral era uma das minhas favoritas. Eu tinha uma pasta cheia de recortes das investigações que ela publicara na Paper. Quando vi o anúncio do programa Jovens Talentos, mandei meus textos no mesmo dia. Eram três meses de formação com bolsa para jovens de dezoito a vinte e um anos que já tivessem terminado o ensino médio. Se me saísse bem, talvez conseguisse colaborar com o jornal depois.
+A mansão dele ficava no Morumbi, a poucos minutos da Paper. Eu lia aquele jornal desde pequena. Guardava algumas reportagens e gostava de procurar outras matérias assinadas pelos mesmos jornalistas. Kátia Sobral era uma das minhas favoritas. Tinha uma pasta cheia de recortes das investigações que ela publicara na Paper. Quando vi o anúncio do programa Jovens Talentos, mandei meus textos no mesmo dia. Eram três meses de formação com bolsa para jovens de dezoito a vinte e um anos que já tivessem terminado o ensino médio. Se me saísse bem, talvez conseguisse colaborar com o jornal depois.
 
-Quando éramos crianças, Diego e tia Muriel moravam em São Paulo, no Morumbi, e era Jason quem passava boa parte do tempo na nossa casa, no Rio. Às vezes vinha para o fim de semana e acabava ficando vários dias. Outras vezes, passava as férias quase inteiras comigo. Eu nunca tinha ido à casa de Diego, nem quando ele ainda vivia com tia Muriel. Os adultos combinavam onde deixar a gente, e a nossa casa costumava ganhar. Era como se nós dois estivéssemos sempre “sobrando”: ele porque precisava de alguém da idade dele por perto, eu porque meus pais achavam mais fácil delegar a minha presença do que lidar com ela. Criança é isso: é alguém que os outros estacionam.
+Quando éramos crianças, Diego e tia Muriel moravam em São Paulo, no Morumbi, e era Jason quem passava boa parte do tempo na nossa casa, no Rio. Às vezes vinha para o fim de semana e acabava ficando vários dias. Outras vezes, passava as férias quase inteiras comigo. Eu nunca tinha ido à casa de Diego, nem quando ele ainda vivia com tia Muriel. Minha mãe e tia Muriel sempre davam um jeito de nos deixar juntos no Rio.
 
-Então crescemos como irmãos. Corríamos na chuva, inventávamos regras para jogos que não precisavam de regras, apostávamos corrida contra carros na rua como se a vida fosse um vídeo-game e não um risco real. Eu lembro do cheiro do corredor depois de limpar o chão, do barulho da TV ligada sem ninguém assistir.
+Crescemos como irmãos. Corríamos na chuva, inventávamos jogos e até apostávamos corrida contra os carros da rua. Lembro do cheiro do corredor depois de limparem o chão e da televisão ligada sem ninguém assistir.
 
 Meus pais sempre estiveram ocupados com a empresa. Reuniões, viagens, “pessoas importantes”. Quando Jason vinha, ficávamos juntos por horas, inventando maneiras de não atrapalhar os adultos. Diego aparecia nos almoços, nas festas, às vezes em reuniões que tinham cara de negócio e eram chamadas de encontros de família. Ele se dava bem com os meus pais e costumava conversar com eles sobre a empresa.
 
 Por volta dos quinze anos, comecei a recusar alguns dos convites de família e as visitas de Jason ficaram mais raras. Senti falta das nossas tardes juntos, principalmente quando ele me ligava e lembrava de alguma besteira que tínhamos feito na infância.
 
-Depois disso, tudo mudou rápido. Tia Muriel se separou do Diego quando Lucas, irmão mais novo de Jason, ainda era pequeno. Ela se mudou com os dois para um sítio em Vila Velha, enquanto Diego continuou em São Paulo. Jason passou o resto dos anos de escola lá com a mãe. Eu nunca mais o vi direito. A distância virou hábito, e hábito vira silêncio sem a gente perceber.
+Depois disso, tia Muriel se separou de Diego quando Lucas, irmão mais novo de Jason, ainda era pequeno. Ela se mudou com os dois para um sítio em Vila Velha, enquanto Diego continuou em São Paulo. Jason passou o resto dos anos de escola lá com a mãe. Eu quase não o via.
 
 Dois anos atrás, ele me ligou com a notícia que ninguém sabe como receber: o Lucas tinha levado um tiro e não resistiu. Só tinha nove anos. 
 
-Até então, Jason era um rapaz feliz, que sonhava alto. Mas, depois do Lucas, ficou sozinho de um jeito que eu não sabia consertar com conversa. Diego queria que ele voltasse para São Paulo, para a casa “com mais segurança” que nunca deixara de ser dele. Jason preferiu ficar no sítio com a mãe até terminar o ensino médio.
+Até então, Jason era um rapaz feliz, que sonhava alto. Depois da morte de Lucas, já não sabia o que dizer a ele. Diego queria que voltasse para São Paulo, para uma casa “com mais segurança”. Jason preferiu ficar no sítio com a mãe até terminar o ensino médio.
 
 Desde então, eu e Jason quase não nos falávamos.
 
@@ -44,7 +44,7 @@ No sábado, depois de desembarcar em São Paulo, peguei um táxi para a casa de 
 
 A câmera tremia porque eu segurava com uma mão só, encostando o aparelho no vidro do carro para firmar a imagem.
 
-— Oi… Glenda aqui, começando meu… diário em vídeo pessoal — eu disse, e dei um sorrisinho de quem está brincando com a própria vida. — Se você estiver assistindo isso, pode significar duas coisas: ou eu estou viva… ou eu estou morta. Eu prefiro a primeira opção. Não estou com vontade de morrer, obrigada.
+— Oi… Glenda aqui, começando meu… diário em vídeo pessoal. — Sorri para a câmera. — Se você estiver assistindo isso, pode significar duas coisas: ou eu estou viva… ou eu estou morta. Eu prefiro a primeira opção. Não estou com vontade de morrer, obrigada.
 
 — Eu vou ficar um tempo na casa de um parente. Coisas de família. E vou tentar conseguir uma vaga na Paper. Se eu passar, vocês vão me ver trabalhando num jornal. Se não passar… vão me ver reclamando do jornal.
 
@@ -62,7 +62,7 @@ Ele me puxou para um abraço apertado. Fazia muito tempo que não nos víamos.
 
 — Delicada? Eu sou mais homem que você, querido. Do tipo bruto.
 
-Ele riu, mas o riso dele não ficou inteiro. Veio com um fundo de coisa não dita.
+Ele riu, mas logo ficou sério.
 
 — Cara… você não faz ideia de como é bom te ver de novo. Aconteceram tantas coisas.
 
@@ -84,7 +84,7 @@ Ele ficou sério de um jeito que eu não lembrava.
 
 — Encontraram?
 
-— Não. E se não encontraram até agora é porque ninguém está com vontade de encontrar. Bala perdida, Glenda. — Ele soltou a expressão como quem cospe algo amargo. — Você sabe o que isso significa.
+— Não. E se não encontraram até agora é porque ninguém está com vontade de encontrar. Bala perdida, Glenda. Você sabe o que isso significa.
 
 — Que até agora ninguém foi preso — respondi.
 
@@ -104,7 +104,7 @@ Entramos. Jason pendurou a chave na entrada e seguiu até a sala à esquerda. Um
 
 — Que dia ótimo para assistir O Iluminado — comentei.
 
-Jason olhou para a parede como se só então tivesse notado.
+Jason olhou para a parede.
 
 — Ah. Meu pai deixou ligado e foi treinar. Quer beber alguma coisa?
 
@@ -158,7 +158,7 @@ Diego se aproximou.
 
 — Obrigada, tio. 
 
-— Sente-se, fique à vontade — ele continuou, como se fosse anfitrião de hotel. — Nesses dois meses, a casa é sua. Pode nadar, treinar, usar o salão de jogos… e, se quiser, conhecer a Gisele. 
+— Sente-se, fique à vontade — ele continuou. — Nesses dois meses, a casa é sua. Pode nadar, treinar, usar o salão de jogos… e, se quiser, conhecer a Gisele.
 
 — Quem é Gisele?
 
@@ -166,13 +166,13 @@ Diego se aproximou.
 
 — Você tem uma cobra…
 
-— Uma anaconda — ele disse, como se falasse de um cachorro velho que dorme no sofá. — É menos assustadora quando se acostuma com sua presença.
+— Uma anaconda. É menos assustadora quando se acostuma com sua presença.
 
 Jason voltou com a taça.
 
 — E essa Gisele… consegue engolir uma pessoa? — perguntei.
 
-Diego riu alto, prazeroso.
+Diego riu alto.
 
 — Jason, sua prima quer saber se a Gisele engole um humano.
 
@@ -192,7 +192,7 @@ Diego pegou a taça.
 
 Passei por Diego e subi com Jason.
 
-No primeiro piso, um corredor longo iluminado por vidraças. O tipo de luz que não deixa canto em paz.
+No primeiro piso havia um corredor longo, cheio de vidraças.
 
 — Isso aqui é… enorme — eu comentei.
 
@@ -258,15 +258,15 @@ Jason não riu.
 
 Ele recolheu os cacos e saiu dizendo que ia preparar alguma coisa para comermos. O espelho do guarda-roupa estava coberto por um lençol claro. Fiquei sentada até minhas mãos pararem de tremer.
 
-À tarde, Jason fez batatas fritas e filé mignon para almoçarmos, um almoço de “bem-vinda”, desses que servem de fotografia mental. Eu mexi no prato mais do que comi. Jason não reparou. Ou escolheu não reparar.
+À tarde, Jason fez batatas fritas e filé mignon para almoçarmos. Mexi mais no prato do que comi.
 
 Às quatro eu tinha compromisso. Tomei banho, me vesti e avisei que voltaria até as seis. Caminhei dez minutos até a Paper.
 
-É engraçado andar na rua quando você parece uma celebridade involuntária. Eu tenho poliose congênita e heterocromia: uma mecha do cabelo completamente branca e um olho de cada cor. As pessoas olham duas vezes. Às vezes me confundem com a Cruella. Eu deixo. Estranheza abre espaço.
+Tenho poliose congênita e heterocromia: uma mecha do cabelo completamente branca e um olho de cada cor. As pessoas na rua costumam olhar duas vezes. Às vezes me confundem com a Cruella. Eu deixo.
 
 A entrevista atrasou. Às 16:30 chamaram meu nome. 
 
-O entrevistador era o tipo de homem que tenta parecer cansado para parecer importante. Não me ofereceu o nome. Também não ofereceu simpatia. Eu gostei disso: gente simpática demais costuma querer algo.
+O entrevistador parecia cansado. Não se apresentou nem fez questão de sorrir.
 
 — Você é a Glenda, certo?
 
@@ -282,7 +282,7 @@ O entrevistador era o tipo de homem que tenta parecer cansado para parecer impor
 
 — Infelizmente, não. — Ele pegou os meus textos.
 
-Ele nem folheou as minhas folhas com cuidado. Passou o olho como quem já decidiu antes de ler.
+Ele passou os olhos pelas primeiras folhas.
 
 — Você é uma das candidatas mais novas que recebemos. A maioria já está na faculdade.
 
@@ -292,9 +292,9 @@ Ele nem folheou as minhas folhas com cuidado. Passou o olho como quem já decidi
 
 — Eu já escrevi algumas matérias. Trouxe mais do que as que mandei na inscrição.
 
-Eu entreguei. Ele colocou óculos que estavam pendurados no peito e analisou com uma paciência que parecia ensaiada.
+Entreguei as matérias. Ele colocou os óculos que estavam pendurados no peito e começou a ler.
 
-Quando terminou, largou as folhas sobre a mesa, como se estivesse pousando algo sujo.
+Quando terminou, largou as folhas sobre a mesa.
 
 — Sendo sincero: você escreve bem, mas faltam fontes. A matéria sobre a biblioteca do bairro, por exemplo. Você diz que fecharam por falta de verba. Quem confirmou isso?
 
@@ -362,13 +362,13 @@ Ele tornou a olhar para a matéria sobre a biblioteca.
 
 — Com certeza — eu disse, e levantei. — Muito obrigada.
 
-Voltei para a mansão e contei ao Jason. Ele me abraçou com uma alegria honesta que não imaginava receber dele. 
+Voltei para a mansão e contei ao Jason, que comemorou me dando um abraço.
 
 À noite, abri o notebook no quarto, mas não havia e-mails novos. Precisava encontrar uma pauta que interessasse ao jornal.
 
 Jason tinha me mostrado a piscina aquecida do térreo, numa sala voltada para o jardim. Resolvi estrear o maiô que tinha trazido. Deixei a toalha numa espreguiçadeira e apaguei as luzes da sala. As lâmpadas dentro da água eram suficientes. As paredes ficaram azuis.
 
-Nadei algumas vezes de uma ponta à outra e parei junto à borda, pensando no que poderia apresentar ao Rodrigo. Tinha uma semana inteira. Alguma coisa haveria de aparecer.
+Nadei algumas vezes de uma ponta à outra e parei junto à borda, pensando no que poderia apresentar na Paper. Tinha uma semana inteira. Alguma coisa haveria de aparecer.
 
 Quando ergui a cabeça, vi alguém junto à porta de vidro do corredor. Levei um susto.
 
@@ -406,15 +406,15 @@ Jason deu de ombros.
 
 Assenti.
 
-No fim, eu não comprei nada. Jason comprou um boné e um casaco. Quando saímos, ele quis almoçar e escolheu um restaurante. E foi ali que o dia resolveu me entregar coincidências demais.
+No fim, não comprei nada. Jason comprou um boné e um casaco. Quando saímos, ele quis almoçar e escolheu uma hamburgueria.
 
 Priscila. Uma “amiga” de Jason. Trabalhava lá.
 
-Eu não conhecia o rosto dela, mas reconheci na hora o tipo de tensão que aparece quando alguém tenta agir normal e falha. O jeito como ele ajustou a postura, como ela segurou o olhar meio segundo a mais do que o necessário, como o nome “Jason” saiu da boca dela com um cuidado que não era casual.
+Não a conhecia, mas bastou vê-los trocar olhares para desconfiar de que havia alguma coisa entre os dois.
 
-Ali, observando os dois, uma matéria começou a se formar. Matéria boa não cai do céu. Ela aparece nas reações das pessoas ao próprio passado.
+A morte da irmã dela me interessou. Dava uma boa pauta.
 
-Voltamos para a mansão. Subi e usei o computador do quarto para pesquisar sobre a morte da irmã da Priscila. Precisava haver alguma coisa. Uma notícia. Um registro policial. Cidades pequenas adoram transformar tragédias em sussurros organizados.
+Voltamos para a mansão. Subi e usei o computador do quarto para procurar notícias sobre a morte da irmã de Priscila.
 
 Demorei alguns minutos até encontrar algo concreto: fóruns antigos, um recorte digitalizado de jornal local. Vila Velha. O nome da cidade aparecia repetido, sempre acompanhado das mesmas palavras: tragédia, crime passional, jovens envolvidos.
 
@@ -424,11 +424,11 @@ O caso tinha acontecido à noite, numa casa antiga nos arredores da cidade. A ve
 
 As matérias falavam de choque, de como “ninguém esperava”, de como ele era “um rapaz problemático”, de como o tiro tinha sido direto no peito. Algumas diziam que ele tentou fugir. Nenhuma concordava totalmente com a outra, mas todas levavam ao mesmo lugar.
 
-Não havia menção a cúmplices. Nenhuma dúvida levantada. Vila Velha parecia satisfeita em ter um culpado.
+Nenhuma das matérias mencionava cúmplices ou levantava dúvidas sobre o acusado.
 
 Fechei algumas abas e abri outras. Comentários. Gente que dizia que ele sempre foi estranho. Gente que jurava que ele amava a garota.
 
-Quanto mais eu lia, menos aquilo parecia uma história interessante. Fechei o navegador devagar.
+Ainda faltava alguma coisa para aquilo render uma matéria. Fechei o navegador.
 
 Enquanto eu estava mergulhada na pesquisa, alguém bateu na porta. Eu levei um susto.
 
@@ -438,7 +438,7 @@ Enquanto eu estava mergulhada na pesquisa, alguém bateu na porta. Eu levei um s
 
 Fechei a tela, destranquei a janela para deixar entrar um pouco de ar e fui abrir a porta.
 
-Quando abri, Diego estava encostado no batente, ocupando a entrada com o corpo. Sorriso tranquilo. Olhar calmo. Educação impecável.
+Diego estava encostado no batente, sorrindo.
 
 — Está tudo bem com você? — ele perguntou.
 
@@ -464,9 +464,9 @@ Diego deu uma olhada no quarto.
 
 — Eu não sou muito de… parar para isso — eu respondi. — Eu prefiro resolver o que eu tenho para resolver.
 
-Ele sorriu, como se eu tivesse dito algo fofo.
+Ele sorriu.
 
-— Que pena. Você combinaria com as unhas vermelhas — ele comentou, com a mesma naturalidade de quem sugere um filme. — Vermelho é uma cor… forte.
+— Que pena. Você combinaria com as unhas vermelhas — ele comentou. — Vermelho é uma cor… forte.
 
 Ouvi a voz de Jason na porta. Soltei o ar.
 
@@ -486,11 +486,11 @@ Diego sorriu e se virou para o filho.
 
 Diego saiu e encostou a porta.
 
-Quando tive certeza de que ele estava longe, eu fui direta, porque com Jason eu podia ser.
+Esperei Diego sair.
 
 — Primeiro: por que você realmente veio morar com seu pai?
 
-Jason franziu a testa, como se eu tivesse trocado o idioma.
+Jason franziu a testa.
 
 — Ué. Eu já te disse. Eu vim porque você disse que vinha.
 
@@ -508,7 +508,7 @@ Ele se irritou.
 
 — Jason Douglas. Eu sou praticamente sua irmã — eu disse, sem mudar o volume. — E eu vou te aconselhar mesmo que você odeie. Só abre os olhos, tá?
 
-Ele soltou um ar pelo nariz, irritado, mas a raiva dele apontava para dentro: era contra a vulnerabilidade de gostar de alguém.
+Ele soltou o ar pelo nariz.
 
 — Obrigado, Glenda, mas não preciso de seus conselhos — ele disse, já perto da porta.
 
@@ -516,7 +516,7 @@ Lembrei da notícia que tinha lido sobre a irmã da Priscila.
 
 — Ei — chamei. — Como foi que a irmã da Priscila morreu exatamente?
 
-Jason parou. O corpo dele fez um micro-ajuste, como quem engole algo que não gosta de lembrar.
+Jason parou.
 
 — Você sabe. Ela foi assassinada — ele disse. — Levou um tiro no coração.
 
@@ -532,6 +532,6 @@ Demorei um instante a responder. O acusado estava preso, o que tornava mais fác
 
 — Você conhecia o acusado? — eu perguntei.
 
-Jason respirou como quem não gosta de dizer certos nomes.
+Jason respirou fundo.
 
 — Não… Mas ele é o ex-namorado da Priscila.

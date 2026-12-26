@@ -46,7 +46,7 @@ Alyra não olhou para ele, mas a frase a agradou.
 
 O mensageiro abaixou a cabeça e saiu. O terceiro vinha das rotas Vendrar.
 
-Não se ajoelhou tão rápido. Não por desrespeito, mas por cansaço verdadeiro. Tinha a capa chamuscada numa ponta e uma queimadura recente atravessando dois dedos da mão esquerda. Alyra notou. Daryon também.
+Não se ajoelhou tão rápido. O cansaço era verdadeiro demais para passar por desrespeito. Tinha a capa chamuscada numa ponta e uma queimadura recente atravessando dois dedos da mão esquerda. Alyra notou. Daryon também.
 
 — Os Vendrar? — perguntou ela.
 
@@ -464,7 +464,7 @@ Daryon inclinou levemente a cabeça.
 
 Sarkan aproximou-se.
 
-— Parece que entende bem de facas, não é Mestre Daryon?
+— Parece que entende bem de facas, não é, Mestre Daryon?
 
 — Não sou mais Mestre. Sou conselheiro da soberana.
 
@@ -472,9 +472,9 @@ Sarkan não riu imediatamente. Mas a gargalhada seguiu logo em seguida. A mão d
 
 — Olha só. Temos um homem importante entre nós. Será que este homem sangra como nós? Ou será que se contarmos ele ao meio, ele sangrará ouro?
 
-Alyra já tinha ouvido que Sarkan era bem imprevisível, então decidiu agir. Ela abriu a porta da carruagem. O povoado inteiro pareceu prender a respiração. Ela desceu sem pressa.
+Sarkan era imprevisível demais. Alyra abriu a porta da carruagem. O povoado inteiro pareceu prender a respiração. Ela desceu sem pressa.
 
-Não usava armadura de soberana, nem trazia brasão grande. Mas algumas coisas não precisam de metal para serem reconhecidas. A Ramagem branca na testa dela, o tronco que nenhum exilado jamais teria, fez dois homens recuarem meio passo antes que ela dissesse uma palavra. O modo como pisou no chão seco bastou. O modo como olhou ao redor, também. Sarkan virou-se para ela. O sorriso rasgado moveu-se um pouco.
+Deixara em casa a armadura de soberana e o brasão grande. Mas algumas coisas não precisam de metal para serem reconhecidas. A Ramagem branca na testa dela, o tronco que nenhum exilado jamais teria, fez dois homens recuarem meio passo antes que ela dissesse uma palavra. O modo como pisou no chão seco bastou. O modo como olhou ao redor, também. Sarkan virou-se para ela. O sorriso rasgado moveu-se um pouco.
 
 — Ah.
 
@@ -524,7 +524,7 @@ O povoado ficou mais quieto. Alyra caminhou até a carruagem, pegou um saco pequ
 
 Um velho riu, seco.
 
-— Ah lembra é?
+— Ah, lembra, é?
 
 Alyra olhou para ele.
 
@@ -596,7 +596,7 @@ Uma criança tossiu dentro de uma das casas. O som fez a frase parecer mais suja
 
 — Homens, mulheres, crianças? — perguntou Sarkan.
 
-Sarkan falou em tom de cálculo. Daryon olhou para Alyra.
+Daryon olhou para Alyra.
 
 O ventre voltou a apertar. Alyra lembrou-se da mãe ajoelhada no pátio de Kaendar, abraçada ao filho morto, e fechou a mão.
 
@@ -620,9 +620,7 @@ Sarkan pegou o objeto. Virou-o entre os dedos. A boca partida deixava parte dos 
 
 — Acha mesmo que o conselho aprovaria isso? Isso será feito por ordem minha, eu sou a soberana. E se um deles recusar… tenho meus meios de garantir que nunca mais me contrariem.
 
-Um homem atrás de Sarkan rosnou:
-
-— E se ela nos fechar os portões depois? — perguntou um homem atrás de Sarkan.
+— E se ela nos fechar os portões depois? — rosnou um homem atrás de Sarkan.
 
 Alyra virou-se para ele.
 
@@ -720,7 +718,7 @@ Alyra riu baixo.
 
 — Já teria feito se não gostasse dela.
 
-O silêncio entre os dois não era novo. Havia anos aparecia em corredores, reuniões tardias e discussões depois do vinho. Daryon tocou a mão dela. Alyra não afastou.
+O silêncio entre os dois não era novo. Havia ciclos surgia em corredores, reuniões tardias e discussões depois do vinho. Daryon tocou a mão dela. Alyra não afastou.
 
 — Ainda há tempo de recuar — disse ele.
 

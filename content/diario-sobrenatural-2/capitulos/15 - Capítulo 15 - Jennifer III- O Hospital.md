@@ -1,8 +1,8 @@
 — Comece a se explicar — ordenei assim que ficamos a sós numa das salas do hospital.
 
-O pânico tinha um som próprio ali dentro: o barulho do ar condicionado insistindo num frio artificial, as lâmpadas brancas vibrando, e o meu coração tentando acompanhar o que já tinha acontecido.
+O ar-condicionado estava ligado e as lâmpadas brancas vibravam. Não conseguia parar de pensar no que tinha acontecido.
 
-Filipo permaneceu de pé, a alguns passos de mim, com os olhos vermelhos, horas sem piscar.
+Filipo estava de pé, a alguns passos de mim, com os olhos vermelhos.
 
 — Explicar o quê? — ele respondeu, com uma calma que soava errada.
 
@@ -16,27 +16,27 @@ O corpo de Mike tinha ficado no chão da minha sala. Meu pai ainda não sabia de
 
 Eu sabia o que era perder um dos pais. Mas o Pedro estava ali, ferido por causa dele. Respirei antes de responder.
 
-— Aquilo não é um demônio, Filipo — eu disse, devagar, com o cuidado de quem tenta não despertar algo só por nomear. — Eu vi… nos olhos dele… dentro… havia…
+— Você tinha razão sobre uma coisa. Aquilo não é um demônio, Filipo — eu disse. — Quando ele atacou seu pai, eu senti outras presenças dentro dele.
 
-— Almas — ele completou.
+— Almas — ele confirmou.
 
-A palavra caiu na sala. Eu sabia o cheiro daquilo. Eu associava aquilo à ausência de tudo que havia sido roubado daquela pessoa, não ao fogo ou ao enxofre das histórias sobre o inferno.
+Reconheci o cheiro. Era o que eu sentira quando Mike morreu. Tinha mais a ver com o que faltava ali do que com o fogo das histórias sobre o inferno.
 
 — Você tem noção de que a notícia vai espalhar, não tem? A polícia vai querer saber o que aconteceu. E quando perguntarem, ninguém vai acreditar que um monstro apareceu, matou o seu pai e levou a alma dele. Eles vão concluir que você foi até a minha casa com o carro do seu pai e tentou me matar. E eu não vou negar.
 
-Eu tentei manter a minha mente no que era imediato: Pedro. Tinham dito que ele estava estável, mas eu precisava saber se ficaria bem. A ansiedade fez o que sempre faz comigo quando a realidade começa a escorregar: os meus dedos bateram um no outro, um hábito que eu odiava por me denunciar.
+Tinham dito que Pedro estava estável, mas eu precisava saber se ficaria bem. Meus dedos não paravam de bater uns nos outros.
 
 Olhei para Filipo outra vez. Ele estava com os cotovelos nos joelhos, o rosto vermelho, os olhos inchados.
 
 — Não dá mais, Filipo. Explica logo tudo o que sabe sobre aquela coisa.
 
-Achei que ele ficaria em silêncio outra vez. Mas, lentamente, ele ergueu a cabeça e me olhou de frente.
+Filipo ergueu a cabeça.
 
 — Ele disse que a mataria.
 
 — Ele? O Cara-de-Larva? Quem é que ele mataria?
 
-— A minha irmã — disse Filipo, e a frase saiu como se tivesse sido guardada com os dentes. — Ele ameaçou matá-la. E agora matou o meu pai.
+— A minha irmã — disse Filipo. — Ele ameaçou matá-la. E agora matou o meu pai.
 
 — O Cara-de-Larva ameaçou a sua irmã? Onde ela está agora?
 
@@ -44,17 +44,13 @@ Achei que ele ficaria em silêncio outra vez. Mas, lentamente, ele ergueu a cabe
 
 — Eu vi nos meus pesadelos.
 
-Eu senti o estômago afundar, não por surpresa, mas por reconhecimento.
-
 — Como assim? Você sonha com ele?
 
-Filipo me olhou, incrédulo. Era a pergunta mais infantil do mundo.
-
-— Você é muito inocente. Como acha que eles nos veem? Como acha que nos encontram?
+— Meu avô dizia que, quando a gente dorme, fica mais fácil pra certas coisas entrarem na nossa cabeça.
 
 — Está dizendo que eles nos acham enquanto dormimos?
 
-— Quando dormimos, não temos controle nenhum sobre os nossos pensamentos. Sem esse controle, a mente fica fácil. Acesso aberto. Imagens que não parecem suas… São eles que implantam isso na sua cabeça. Eu vejo a minha irmã sempre que durmo. Ela grita num lugar escuro, desesperada, o rosto coberto de sangue. Se nos livrássemos do Cara-de-Larva, poderíamos voltar a Alvorada Alegre e salvá-la.
+— Não sei. O Cara-de-Larva já estava atrás de mim antes de começar a sonhar com ele. Mas, quando durmo, vejo minha irmã gritando num lugar escuro, com o rosto coberto de sangue. Às vezes acordo e ainda ouço a voz dela. Não sei se é ela tentando falar comigo ou se ele quer que eu volte. Preciso descobrir.
 
 — O Cara-de-Larva está guardando a cidade. Ele impede os vivos de entrar e os mortos de sair.
 
@@ -78,7 +74,7 @@ Olhei para o médico.
 
 — Foi bala perdida, doutor. Estávamos os três na cozinha, conversando sobre a escola. Quando ouvimos o disparo, o Pedro caiu no chão. Chamamos um táxi e viemos imediatamente.
 
-O médico segurou o meu olhar por um segundo a mais do que precisava. Depois olhou para Filipo, que estava com a cabeça baixa.
+O médico olhou de mim para Filipo, que estava de cabeça baixa.
 
 — O seu amigo parece angustiado.
 
@@ -86,23 +82,35 @@ O médico segurou o meu olhar por um segundo a mais do que precisava. Depois olh
 
 — Calma. A polícia já está chegando. Vocês têm algum telefone para eu ligar para os pais de vocês?
 
-— Não — Filipo respondeu antes de mim. Levantou a cabeça, como se fosse dizer mais alguma coisa, e voltou a olhar para o chão. — Não tenho ninguém para ligar.
+— Não — Filipo respondeu antes de mim. — Não tenho ninguém para ligar.
 
 — Quando os policiais chegarem, vocês explicam. Eles vão poder ajudar.
 
-Então se virou para Filipo, com uma gentileza cansada.
+O médico se virou para Filipo.
 
 — Rapaz, o seu amigo está bem. E você também. Fique tranquilo.
 
-Filipo não respondeu. O médico saiu, e o corredor voltou a ter aquele silêncio errado.
+Filipo não respondeu. O médico saiu.
 
-— Não podemos ficar aqui — disse ele. — O seu amigo viu as larvas porque eu entrei em contato com ele. E agora você também está envolvida. Se não o derrotarmos, nós também morremos.
+— Não podemos ficar aqui — disse ele. — Ele seguiu a página até o Pedro. Depois da leitura, viu o que a gente estava tentando fazer.
 
-Eu senti vontade de dizer coisas cruéis. Mas o meu cansaço era antigo, e a crueldade não resolve assombrações.
+— E a folha? Onde está?
+
+Filipo tirou o papel dobrado do bolso.
+
+— Por que você ainda está com isso? — perguntei. — Queima logo.
+
+— É tudo o que sobrou das coisas do meu avô. Não sei o que acontece se eu queimar uma parte do livro. A Manu ainda está presa naquela cidade.
+
+— Você podia pelo menos sair daqui com ela.
+
+— E deixar vocês sozinhos? Não sei se ele vai parar de perseguir vocês só porque eu fui embora.
+
+Ainda estava com raiva dele. Queria ver o Pedro.
 
 — E quer que eu faça o quê? Foi você que o trouxe para nós. Você causou tudo isso. O Pedro levou um tiro por culpa sua. Eu não vou abandoná-lo. Se quiser fugir, fuja. A minha prioridade é ver o meu amigo bem.
 
-Filipo baixou a cabeça. Tinha perdido o direito de discutir.
+Filipo baixou a cabeça.
 
 — Desculpa. Meu pai e eu procurávamos uma selifa desde que saímos de Alvorada. Fomos atrás de médiuns, igrejas, qualquer notícia estranha. Quando li o blog do Pedro, achei que você podia ser uma. Nunca tínhamos encontrado alguém que visse os mortos em qualquer lugar.
 
@@ -112,7 +120,7 @@ Filipo baixou a cabeça. Tinha perdido o direito de discutir.
 
 — Sim, derrotamos um demônio, mas isto não é um demônio.
 
-— Você viu alguma coisa quando olhou nos olhos dele, não viu? Sabe o que significa aquilo.
+— E o que você sentiu quando ele matou meu pai?
 
 — Aquilo são almas — Filipo disse, e a voz dele falhou no meio. — Ele devorou a alma do meu pai. Ele não vai ter descanso do outro lado. Você precisa me ajudar, Jennifer. Você é a minha única alternativa.
 
@@ -122,11 +130,11 @@ Filipo baixou a cabeça. Tinha perdido o direito de discutir.
 
 Queria ver o Pedro. Ainda não sabia quanto sangue ele tinha perdido.
 
-Saí do quarto e deixei Filipo sozinho. Caminhei pelos corredores, abrindo portas com o cuidado de quem teme encontrar mais do que procura, até finalmente o encontrar deitado numa cama. Conferi que ninguém me via, e entrei.
+Deixei Filipo sozinho e procurei Pedro pelos corredores. Encontrei-o deitado numa cama. Entrei sem ser vista.
 
-Ouvi o monitor cardíaco assim que entrei.
+Ouvi os apitos do monitor cardíaco.
 
-Assim que entrei, Pedro se virou para mim. Os meus olhos marejaram antes de eu ter tempo de impedir. Eu sorri, porque havia uma gratidão que não cabia em palavras: ele estava ali.
+Pedro se virou para mim. Meus olhos se encheram de lágrimas. Sorri.
 
 — Oi — eu disse.
 
@@ -154,7 +162,7 @@ Me aproximei e parei ao lado dele.
 
 — Nada que não seja da minha conta, ou nada com que eu deva me preocupar?
 
-— Eu passei anos achando que não precisava de amigos. Tinha meus pais, tinha meus livros e os espíritos, que apareciam mesmo quando eu não queria. Só que hoje, quando te vi ali sem conseguir respirar… — parei, tentando disfarçar as lágrimas. — Fiquei com medo de nunca mais ouvir uma das suas piadas idiotas, Pedro. Não quero perder mais ninguém. Eu gosto de ter vocês na minha vida. Gosto mesmo.
+— Passei anos achando que não precisava de amigos. Hoje, quando te vi sem conseguir respirar… — Parei, tentando não chorar. — Fiquei com medo de nunca mais ouvir uma das suas piadas idiotas, Pedro. Não quero perder mais ninguém.
 
 Pedro sorriu.
 
@@ -162,23 +170,23 @@ Pedro sorriu.
 
 — Que bom que você não é como os outros — eu disse.
 
-Pedro soltou um suspiro meio riso, meio vergonha.
+Pedro riu baixinho.
 
 — Eu nunca beijei uma garota, sabe. E todos os meus colegas já. Até o Junior já beijou alguém. Também tem o lado ruim de ser diferente.
 
-— Eu também nunca beijei ninguém — eu ri, e foi um riso raro. — Mas isso nunca me incomodou de verdade.
+— Eu também nunca beijei ninguém — ri. — Mas nunca me incomodou.
 
 — Não é que me incomode. É que… eu queria saber como é gostar de alguém e essa pessoa gostar de volta, sabe? Aquilo que a gente vê em filmes, tipo 10 Coisas que Eu Odeio em Você. O idiota encontra uma garota idiota que o completa e que o ama mesmo ele sendo idiota. Eu queria sentir isso com alguém.
 
-Nunca tinha pensado muito em namorar. Gostava de ter Pedro por perto, mesmo quando ele me irritava.
+Nunca tinha pensado muito em namorar. Gostava de ter Pedro por perto.
 
 — Eu não entendo muito de amor, Pedro — eu disse. — Mas enquanto você não encontra o seu amor… eu posso ser a sua idiota. Só não vou te beijar.
 
-Pedro gargalhou, e eu ri junto. Por alguns segundos, o hospital pareceu só um hospital. Uma maca passou do outro lado da porta, com uma das rodinhas rangendo a cada volta. Ouvi uma enfermeira rir de alguma coisa que outra pessoa disse. Foram duas notas curtas. Ela começou a terceira e parou no meio, tão abruptamente que ergui os olhos. A maca continuou pelo corredor, e logo ouvi as vozes conversando outra vez. Devia ser apenas alguém interrompendo uma piada. Pedro nem percebeu. Os apitos espaçados do monitor continuavam normais, e eu voltei a olhar para ele.
+Pedro gargalhou e eu ri junto. Uma maca passou pela porta, com uma das rodinhas rangendo. Ouvi uma enfermeira rir no corredor. Duas notas curtas. A terceira parou no meio e ergui os olhos. Logo ouvi as vozes conversando outra vez. Pedro nem percebeu. Voltei a olhar para ele.
 
 — Obrigado por salvar a minha vida, Jenni — ele disse.
 
-Sorri. Havia uma coisa que eu ainda não tinha conseguido contar a ele.
+Sorri. Precisava contar uma coisa a ele.
 
 — Eu vi o Junior esses dias.
 
@@ -200,11 +208,11 @@ Pedro não respondeu. Pelo menos voltou a olhar para mim.
 
 Pedro se virou de lado e ficou de costas para mim. Não insisti.
 
-O que eu tinha para dizer, eu disse. Esperei alguns minutos, puxei uma cadeira para perto da cama e apoiei a cabeça no braço dele, fechando os olhos. Eu estava exausta.
+Puxei a cadeira para perto da cama, apoiei a cabeça no braço dele e fechei os olhos. Estava exausta.
 
-Eu estava em frente a uma casa com um muro vermelho. A entrada era velha, numa rua de comunidade, num lugar onde eu nunca tinha estado. Era noite, e o local estava deserto demais para ser só silêncio. Caminhei até o fim da rua e vi a placa: “Rua Jonas Eudoque dos Santos”.
+Eu estava em frente a uma casa com um muro vermelho. A entrada era velha, numa rua de comunidade. Era noite e eu nunca tinha estado ali. No fim da rua, vi a placa: “Rua Jonas Eudoque dos Santos”.
 
-Ao redor, rostos me observavam da escuridão. Eu estava habituada àquilo, mas me perguntei o que eu fazia ali. Foi quando lembrei do que Filipo dissera: dormir era ficar vulnerável. Eu precisava acordar.
+Havia rostos na escuridão. Lembrei do que Filipo dissera sobre dormir e tentei acordar.
 
 Então ouvi um ruído no fim da rua. Virei instintivamente e arregalei os olhos. Havia larvas em grupos de centenas, espalhadas por cada canto. Ele estava ali.
 
@@ -214,7 +222,7 @@ O monitor ao lado da cama soltou dois apitos. Esperei o terceiro, mas ele não v
 
 Pedro dormia com a boca entreaberta. A lâmpada sobre a pia estava acesa, e o restante do quarto, escuro demais. Não lembrava de ter apagado a luz. Levantei a cabeça devagar. A tela do monitor havia ficado preta.
 
-Do outro lado da porta, ouvi uma mulher rir. O riso começou pequeno, cresceu em duas notas e terminou num soluço. Depois veio outra vez, idêntico, com a mesma pausa entre as notas. Como se alguém tivesse repetido um pedaço de conversa.
+Do outro lado da porta, uma mulher riu. Duas notas curtas, seguidas de um soluço. O riso se repetiu, com a mesma pausa entre as notas.
 
 — Pedro?
 
@@ -226,11 +234,11 @@ Ele se mexeu sem acordar. Eu toquei o braço dele.
 
 — Não sei. Escuta.
 
-Ficamos parados. O rangido da roda voltou. Um passo. Outro. Eu contava os passos para ter alguma coisa em que pensar. Ouvi cinco. Depois silêncio.
+O rangido da roda voltou. Ouvi cinco passos. Depois pararam.
 
 — Deve ser a enfermeira — ele disse, ainda sonolento.
 
-Uma coisa bateu de leve na porta. Não foi uma batida de quem pede para entrar. Pareceu o toque de um cotovelo numa madeira ao passar. Levantei, mas Pedro segurou a ponta da minha blusa.
+Alguma coisa bateu de leve na porta. Levantei, mas Pedro segurou a ponta da minha blusa.
 
 — Jen. Não vai.
 
@@ -240,7 +248,7 @@ A maçaneta se moveu para baixo, muito devagar. Esperamos que a porta abrisse. E
 
 Ninguém respondeu.
 
-Foi então que percebi outra coisa. O hospital tinha deixado de fazer os ruídos que eu não notava até pararem. Não havia telefone tocando no posto, nem passos ao longe, nem a conversa abafada que atravessava a parede desde que chegáramos. Nem mesmo a chuva parecia chegar às janelas. Só ouvia Pedro respirando, cada vez mais depressa.
+O hospital estava quieto. Não ouvia o telefone do posto, passos, conversas, nem a chuva nas janelas. Só a respiração de Pedro, cada vez mais rápida.
 
 Ele olhou para os aparelhos apagados.
 
@@ -248,15 +256,15 @@ Ele olhou para os aparelhos apagados.
 
 — A lâmpada está acesa.
 
-Apontei para a pia. No instante em que nos viramos, ela se apagou também. O pequeno estalo do interruptor veio depois da escuridão, como se alguém tivesse decidido fazer os sons fora de ordem.
+Apontei para a pia. A luz apagou, e só depois veio o estalo do interruptor.
 
-Senti frio. Muito frio. E o cheiro do quarto tinha mudado. O desinfetante ainda estava ali, mas por baixo vinha alguma coisa adocicada, antiga, que me fez lembrar o corredor da casa dos Marques.
+Fazia muito frio. O cheiro de desinfetante se misturava ao de alguma coisa adocicada que me lembrava a casa dos Marques.
 
 Pedro pegou a bombinha na mesinha, apertando-a sem usar.
 
 — Jen, tem alguém atrás de você?
 
-Virei tão depressa que bati o quadril na cama. Não havia ninguém. A porta continuava fechada. Por baixo dela passou uma sombra comprida, como a de alguém muito alto cruzando o corredor. Ouvi um arrastar úmido. Depois nada.
+Virei tão depressa que bati o quadril na cama. A porta estava fechada. Vi uma sombra comprida passar por baixo dela e ouvi um ruído de algo se arrastando.
 
 — Eu não vi ninguém — respondi.
 
@@ -268,29 +276,29 @@ A luz do corredor acendeu por baixo da porta. O relógio sobre a parede marcava 
 
 — Lembra do ano passado, quando o Agouro fez aquilo? — perguntei. — O céu escuro, o frio, todo mundo parado...
 
-Pedro se sentou, esquecendo a dor na lateral do corpo por um segundo.
+Pedro se sentou de súbito.
 
 — Tá dizendo que tem um demônio no hospital?
 
 A risada do corredor voltou. As mesmas duas notas. Desta vez, terminou perto demais, do outro lado da porta.
 
-Eu olhei para a maçaneta, esperando vê-la se mover outra vez.
+Olhei para a maçaneta.
 
-— Não é qualquer demônio.
+— Não é um demônio.
 
 — O Cara-de-Larva?
 
-Antes que eu respondesse, a porta abriu com tudo e eu não contive um grito. Filipo entrou correndo, ofegante.
+A porta abriu de repente. Gritei. Era Filipo, ofegante.
 
 — Ele nos encontrou — disse.
 
-Pedro se ergueu na cama, abrupto.
+Pedro se ergueu na cama.
 
 — O que você faz aqui?
 
-— Tudo bem — eu disse. — Ele não é nosso inimigo. A irmã dele está presa em Alvorada Alegre, e só sai de lá se derrotarmos o Cara-de-Larva.
+— Pedro, agora a gente precisa sair daqui — eu disse. — Ele pode nos ajudar a entender o que está acontecendo. Depois vocês conversam.
 
-Pedro olhou para ele sem piscar, o tempo de uma respiração.
+Pedro olhou para ele.
 
 — Agora não — disse. — A gente conversa depois.
 
@@ -306,17 +314,17 @@ Pedro não respondeu. Virou o rosto para a janela.
 
 — Ok — ele disse, pegando o inalador na mesinha. — Pra onde vamos?
 
-— Para longe daqui — Filipo respondeu. — Temos que sair da cidade, ir para um lugar onde seja mais difícil ele nos achar. Onde há muita gente. Muitas almas misturadas.
+— Pra longe daqui. Ele demorava mais pra encontrar meu pai e eu quando mudávamos de lugar. Acho que numa cidade grande, com tanta gente e tanta alma andando por aí, vai ter mais dificuldade ainda.
 
 — Quer ir para a cidade grande? — eu perguntei, e a ideia me fez sentir a pele apertar. — Eu não me sinto bem em lugares com muita gente.
 
-— Quer sobreviver? Então temos que nos proteger enquanto você aprende a controlar as suas habilidades como selifa. Quando estiver pronta, enfrentamos o monstro. Por agora, temos que nos esconder.
+— Não é garantia, Jennifer. Mas ficar parado aqui não deu certo. A gente precisa de um lugar seguro até descobrir como enfrentar ele.
 
-Peguei a mochila que estava ao lado da cadeira. A filmadora continuava lá no fundo, embrulhada no casaco. Eu e Pedro corremos até Filipo e saímos pela porta. O corredor estava escuro e silencioso, e havia pessoas paralisadas por toda a extensão, como num museu de corpos vivos.
+Peguei a mochila junto à cadeira. A filmadora continuava lá, embrulhada no casaco. Eu e Pedro seguimos Filipo pelo corredor escuro. Havia pessoas paradas por toda parte.
 
 — Que negócio sinistro — Pedro murmurou. — Será que eles conseguem ouvir a gente?
 
-Ele cutucou um dos médicos. A pele dele era gelada e dura como pedra.
+Ele cutucou um dos médicos. A pele estava gelada e dura.
 
 — Acho que não sentem — eu respondi. — É como se o tempo estivesse parado pra eles. Quando acordarem, na cabeça deles não vai ter passado um segundo.
 
@@ -332,9 +340,7 @@ Conferi o bolso da mochila. Estava ali.
 
 — Tenho. Mas não acho certo roubar o dinheiro desse homem — eu disse, e a minha voz saiu mais fraca do que deveria.
 
-Então ouvimos um ruído à frente. Reconheci as duas batidas consecutivas. Era o mesmo som que eu ouvira na minha casa.
-
-Ele estava perto.
+Ouvi duas batidas à frente. As mesmas da minha casa.
 
 — Vamos para o outro lado. Corram!
 
@@ -342,35 +348,35 @@ Corremos na direção oposta, atravessamos corredores, descemos uma escadaria. F
 
 — Pai? — disse, olhando para o patamar abaixo.
 
-Segui seus olhos. Havia apenas uma cadeira de rodas encostada na parede, vazia. Filipo começou a descer até ela, a expressão mudando de medo para um alívio que me fez gelar. Ele estendeu a mão, como se alguém o esperasse ali.
+Havia uma cadeira de rodas vazia junto à parede. Filipo começou a descer sorrindo, de mão estendida.
 
-Foi então que um braço branco, coberto de cortes, o agarrou pelo ombro. Filipo gritou, e a cabeça da criatura surgiu de trás da cadeira: larvas se empurrando no lugar do rosto, dentes entre elas. Não tive tempo de perguntar o que ele tinha visto.
+Um braço branco, coberto de cortes, saiu da parede ao lado da cadeira e agarrou Filipo pelo ombro. Ele gritou. A cabeça da criatura emergiu da parede, seguida pelos ombros. No lugar do rosto, as larvas se empurravam entre os dentes. O reboco continuava intacto.
 
-Subi os degraus e puxei Filipo com força. Quando ele se soltou, caímos juntos e rolamos escada abaixo. As minhas costas bateram e doeram, mas dor era luxo.
+Puxei Filipo com força. Quando ele se soltou, rolamos escada abaixo. Bati as costas nos degraus.
 
 — Vamos! — Pedro gritou, me ajudando a levantar.
 
 Corremos. Pedro quase caiu ao escorregar nas larvas espalhadas no chão.
 
-O corredor à nossa frente tinha piso de madeira. Eu conhecia aquele corredor; era o de casa, o que levava até o quarto da minha mãe. Um chinelo estava caído junto ao rodapé, no mesmo lugar em que ela sempre o deixava quando vinha me chamar de manhã.
+O corredor à nossa frente tinha piso de madeira. Eu conhecia aquele corredor. Era o de casa, o que levava até o quarto da minha mãe. Um chinelo estava caído junto ao rodapé, no mesmo lugar em que ela sempre o deixava quando vinha me chamar de manhã.
 
 No fim, a porta do quarto estava entreaberta. Havia luz acesa por dentro e o cheiro do creme de cabelo que ela usava. Ouvi o ruído de uma gaveta fechando. Depois a voz dela, impaciente e carinhosa, exatamente como antes do acidente:
 
 — Jen. Vem.
 
-Eu quis responder. Não consegui. Andei na direção da porta sem perceber que tinha soltado o braço de Pedro. Havia algo passando devagar sob a fresta, uma sombra comprida demais para a largura da cama. Não parei. Queria ouvir aquela voz outra vez, mesmo se estivesse com medo do que encontraria lá dentro.
+Andei na direção da porta e soltei o braço de Pedro. Queria ouvir a voz dela outra vez. Havia uma sombra comprida passando devagar sob a fresta.
 
 Pedro me agarrou pelo pulso.
 
 — Pra lá não.
 
-Olhei para ele. Seu rosto estava úmido de suor, e atrás dele havia paredes brancas, uma placa de enfermaria e o chão frio do hospital. Pedro não parecia ver porta nenhuma. Ainda assim, por um instante senti entre os dedos a madeira da maçaneta que acabara de tocar.
+Olhei para ele. Estava suado. Atrás dele, vi as paredes brancas e o chão frio do hospital. Mas ainda sentia a madeira da maçaneta nos dedos.
 
-Filipo estava parado no meio do corredor, encarando a parede vazia. Abriu e fechou a boca, sem produzir som. Quando voltou a andar, olhou para trás duas vezes. No fim havia uma bifurcação: direita ou esquerda.
+Filipo estava parado no meio do corredor, encarando a parede vazia e mexendo a boca sem produzir som.
 
 — Pra lá não — ele disse, e percebi que ele não via porta nenhuma.
 
-O Filipo tinha parado no meio do corredor, olhando a parede vazia, a boca se mexendo sem som. Depois, devagar, ele voltou a andar. No fim, uma bifurcação: direita ou esquerda.
+Quando voltou a andar, olhou para trás duas vezes. No fim do corredor havia uma bifurcação: direita ou esquerda.
 
 — Então… para onde vamos? — Pedro perguntou.
 
@@ -380,7 +386,7 @@ O Filipo tinha parado no meio do corredor, olhando a parede vazia, a boca se mex
 
 Ouvimos um ruído forte. A entrada do corredor estava vazia quando olhei. Então as duas batidas vieram de novo, muito perto, e uma porta abriu onde antes havia parede. Por ela surgiu a figura alta, com a barriga rasgada e a cabeça tomada por larvas. O Cara-de-Larva correu na nossa direção.
 
-Eu gritei e corri com Filipo e Pedro até o portão de grades. Por um segundo ele pareceu estar atrás de nós e à nossa frente ao mesmo tempo, a sombra ocupando as duas extremidades do corredor. Só encontrei o trinco quando bati com a mão no metal. Atravessamos, fechamos o portão e continuamos correndo até a avenida principal.
+Corri com Filipo e Pedro até o portão de grades. Vi a sombra da criatura nas duas extremidades do corredor. Só encontrei o trinco quando bati a mão no metal. Atravessamos, fechamos o portão e corremos até a avenida principal.
 
 Um táxi parou na esquina, perto da entrada do hospital. Uma mulher desceu às pressas, quase deixando a bolsa cair, e um homem saiu pelo outro lado e foi atrás dela. Pedro parou tão de repente que quase esbarrei nas suas costas.
 
@@ -400,22 +406,22 @@ Só quando paramos, ao lado de uma lanchonete, Pedro conseguiu falar sem ofegar.
 
 — E onde seria longe o suficiente? — Pedro perguntou.
 
-Eu senti a palavra antes de dizê-la.
-
 — São Paulo.
 
-Pensei no meu pai. Se eu contasse que ia para outra cidade porque um monstro estava atrás de mim, ele largaria o trabalho e viria me buscar. Se não contasse nada, ficaria preocupado do mesmo jeito. Prometi a mim mesma que ligaria assim que estivéssemos num lugar seguro. Não podia protegê-lo desaparecendo sem uma palavra.
+Pensei no meu pai. Se contasse o que acontecera, ele viria me buscar. Precisava avisá-lo assim que encontrássemos um lugar seguro.
 
 — Eu tive um sonho. E nele eu vi uma casa com um muro vermelho, numa rua que eu nunca estive antes. Era num morro, e no horizonte tinha casas e prédios enormes até onde dava pra ver. Tenho certeza de que aquilo era São Paulo. De alguma forma, parece que eu sonho com lugares onde ainda vou estar.
 
-— Selifas fazem isso — Filipo disse. — Elas sonham muito. Mas nem sempre os sonhos mostram um bom destino.
+— Meu avô falava de médiuns que viam lugares e pessoas enquanto dormiam — Filipo disse. — Mas nunca soube dizer se tudo o que viam era verdade.
 
-— Eu tenho consciência disso — respondi. — Mas eu estou convicta de que devemos ir para São Paulo.
+— Ao menos temos um endereço — respondi. — Acho que devemos ir para São Paulo.
 
-Pedro fez a pergunta que eu já ouvia na minha própria cabeça.
+Pedro perguntou:
 
 — Tá. Mas São Paulo é enorme. Onde exatamente a gente vai se esconder?
 
 — Rua Jonas Eudoque dos Santos — eu disse. — Era o que dizia a placa da rua. Com isso, a gente consegue achar o lugar.
 
 — Então vamos de ônibus pra São Paulo e lá pegamos um táxi até esse endereço? — Pedro perguntou.
+
+— Vamos — respondi. — Mas, no ônibus, pelo menos um de nós fica acordado. Se perceber alguma coisa estranha, acorda os outros.

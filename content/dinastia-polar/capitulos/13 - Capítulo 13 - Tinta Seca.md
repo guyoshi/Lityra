@@ -6,7 +6,7 @@ O medo tinha a altura de Elis, o jeito como ela mordia o lábio quando mentia ma
 
 Orel piorava mais rápido do que os outros dois. Chorava até a voz virar um urro que enchia o corredor, e até os guardas mais endurecidos baixavam os olhos antes de fingir que não tinham ouvido. Batia na porta com as duas mãos até os punhos ficarem vermelhos. Quando alguém entrava para contê-lo, empurrava, se debatia, golpeava. Kalan conhecia aquele desespero, porque Orel já fora segurado à força vezes demais. Em determinados momentos, no meio de tudo isso, ele chamava por ela, a voz raspando nas consoantes que nunca conseguia formar direito.
 
-— E-is! — gritava, e depois de novo, mais alto, como se aumentar o volume pudesse compensar o que a boca não conseguia fazer. — E-is!
+— E-is! — gritava, e depois de novo, mais alto, compensando no volume o que a boca não conseguia fazer. — E-is!
 
 Tair tentava. Sentava-se perto o bastante para que Orel sentisse a presença sem se sentir cercado, falava baixo, repetia o nome dele como quem puxa uma corda com cuidado para não arrebentar. Kalan também tentava, e em alguns dias funcionava: Orel aceitava a mão de um ou de outro no ombro, deixava o corpo relaxar um pouco contra a parede, parava de bater. Em outros dias não havia nada que servisse. Ele se encolhia no canto mais escuro da cela e recusava qualquer aproximação, os olhos fixos em algum ponto que só ele via, e Kalan aprendera a reconhecer, com um nó na garganta, que aquele silêncio era mais assustador do que os gritos.
 
@@ -28,7 +28,7 @@ Vieram buscá-lo outra vez numa manhã que não parecia diferente de nenhuma out
 
 — Minha irmã?
 
-O Filho da Raiz que abrira a porta não respondeu, e Kalan insistiu pelo corredor inteiro, repetindo a pergunta de formas ligeiramente diferentes a cada poucos passos, como se mudar as palavras pudesse forçar uma resposta que o silêncio recusava. Nada. Só o eco dos passos e o som de outra porta se abrindo mais adiante.
+O Filho da Raiz que abrira a porta não respondeu, e Kalan insistiu pelo corredor inteiro, repetindo a pergunta de formas ligeiramente diferentes a cada poucos passos, atrás de qualquer versão que arrancasse uma resposta. Nada. Só o eco dos passos e o som de outra porta se abrindo mais adiante.
 
 Levaram-no à mesma sala comprida de antes, com a lamparina fraca sobre a mesa. Hadris corrigia anotações sem levantar a cabeça. Molhou a pena na tinta e alinhou duas folhas pelas bordas, enquanto Kalan esperava. Hadris demorava a reconhecer que ele estava ali.
 
@@ -40,13 +40,13 @@ Não era pergunta, e Kalan sentiu o próprio corpo inclinar para a frente antes 
 
 — Onde ela está?
 
-Hadris não respondeu. Continuou olhando para ele com a mesma paciência absoluta de antes, como se a pergunta fosse apenas um ruído que precisava se dissipar antes que a conversa continuasse do jeito que ele tinha planejado.
+Hadris não respondeu. Continuou olhando para ele com a mesma paciência absoluta de antes, esperando a pergunta se dissipar, feito ruído, antes de continuar do jeito que planejara.
 
 — Vocês voltaram a Maruva depois que nos levaram — disse Kalan, a voz já mais alta do que pretendia. — Ela estava lá?
 
 — Sua irmã também está sendo procurada — respondeu Hadris, ajeitando o registro diante de si.
 
-Kalan sentiu o peito apertar. Hadris dissera apenas "localizada". Não dissera que Elis estava bem ou em casa.
+Kalan sentiu o peito apertar. Hadris dissera apenas "procurada". Não dissera que Elis estava bem ou em casa.
 
 — Onde ela está? — repetiu, já de pé, embora não lembrasse de ter decidido levantar.
 
@@ -64,13 +64,13 @@ Parou atrás de Kalan, perto o suficiente para que ele sentisse a proximidade se
 
 — Vocês fizeram alguma coisa com ela?
 
-— Seria uma pena se fosse necessário — respondeu Hadris, e havia, naquela frase, uma ausência total do que Kalan esperava de uma ameaça. Nenhum grito. Nenhuma promessa direta de dor. Só uma constatação triste, quase compassiva, sobre um sofrimento hipotético que Hadris já colocava, de antemão, na conta da própria Elis, como se fosse ela, e não as mãos que a seguravam, a responsável por qualquer coisa que pudesse acontecer.
+— Seria uma pena se fosse necessário — respondeu Hadris, e havia, naquela frase, uma ausência total do que Kalan esperava de uma ameaça. Nenhum grito, nenhuma promessa de dor. Só uma tristeza quase compassiva, que punha na conta da própria Elis, e não das mãos que a segurassem, qualquer coisa que acontecesse.
 
 Kalan sentiu o corpo tremer, não de frio.
 
 Hadris voltou à mesa e abriu um registro.
 
-— Houve uma disputa por uma criança, anos atrás — disse. — Dois homens afirmavam ser o pai. Depois apareceu uma briga pela terra da família. Cada um lembrava dos fatos de um jeito. Ficaram meses discutindo, até chegarmos aos documentos.
+— Houve uma disputa por uma criança, ciclos atrás — disse. — Dois homens afirmavam ser o pai. Depois apareceu uma briga pela terra da família. Cada um lembrava dos fatos de um jeito. Ficaram meses discutindo, até chegarmos aos documentos.
 
 Passou o dedo pela borda da folha.
 
@@ -94,9 +94,9 @@ Hadris enumerou as acusações. A agressão original, mesmo se Orel fosse consid
 
 A frase pousou exatamente onde Hadris queria que pousasse.
 
-Kalan resistiu ainda por um tempo, embora já sentisse a resistência esvaziando por dentro, como areia escorrendo entre dedos que já não conseguiam se fechar. Perguntou de novo onde Elis estava. Hadris não respondeu de novo. E no silêncio entre uma pergunta sem resposta e a próxima, Kalan pensou nela sozinha, pensou na casa vazia, pensou em comida que talvez não existisse mais, pensou em Orel gritando o nome dela pelo corredor todas as noites, pensou em Tair paralisado do outro lado de uma porta que Kalan não conseguia ver. Pensou, por fim, que todo o plano que tinha montado, proteger todo mundo carregando o silêncio sozinho, tinha falhado de um jeito tão completo que já não sobrava nada para proteger, só gente que sofria de qualquer forma, com ou sem a mentira dele no meio.
+Kalan resistiu ainda por um tempo, embora já sentisse a resistência esvaziando por dentro, como areia escorrendo entre dedos que já não conseguiam se fechar. Perguntou de novo onde Elis estava. Hadris não respondeu de novo. E no silêncio entre uma pergunta sem resposta e a próxima, Kalan pensou nela sozinha, pensou na casa vazia, pensou em comida que talvez não existisse mais, pensou em Orel gritando o nome dela pelo corredor todas as noites, pensou em Tair paralisado do outro lado de uma porta que Kalan não conseguia ver. Pensou, por fim, que todo o plano que tinha montado, proteger todo mundo carregando o silêncio sozinho, tinha falhado. Sobrava só gente que sofria, com ou sem a mentira dele no meio.
 
-Hadris não precisou pressionar mais. Só esperou, com a paciência de quem sabia reconhecer o momento exato em que a ideia certa tinha se instalado dentro da cabeça de alguém.
+Hadris não precisou pressionar mais. Só esperou.
 
 — Fui eu — disse Kalan, por fim.
 
@@ -170,7 +170,7 @@ Silêncio.
 
 — DEIXEM ELA EM PAZ!
 
-Tair virou a cabeça na direção da voz dele, só por um instante, os olhos cheios de alguma coisa que Kalan não teve tempo de nomear antes que os guardas o empurrassem para frente de novo. Orel continuava chamando, cada vez mais fraco, cada vez mais rouco, como se a garganta estivesse se recusando a continuar formando aquele único nome que ainda fazia sentido para ele.
+Tair virou a cabeça na direção da voz dele, só por um instante, os olhos cheios de alguma coisa que Kalan não teve tempo de nomear antes que os guardas o empurrassem para frente de novo. Orel continuava chamando, cada vez mais fraco, cada vez mais rouco, a garganta já se recusando a formar o único nome que ainda fazia sentido para ele.
 
 — E-is. E-is.
 
@@ -194,7 +194,7 @@ Kalan sentiu o corpo congelar por um instante longo demais.
 
 — Hadris disse...
 
-— Hadris permitiu que você acreditasse no que já temia — completou o Sumo, sem culpa na voz, sem vergonha institucional, só a constatação simples de um método que funcionara como devia.
+— Hadris permitiu que você acreditasse no que já temia — completou o Sumo, sem culpa na voz.
 
 — Vocês fizeram eu acreditar que tinham prendido a Elis!
 
@@ -230,7 +230,7 @@ Kalan sentiu aquilo como um golpe físico, mais forte do que qualquer mão que j
 
 — Liberdade da mentira não é liberdade da consequência.
 
-Kalan olhou para ele, tentando entender se havia ali algum resquício de crueldade deliberada, e não encontrou nenhum. Havia só convicção absoluta, do tipo que nunca tinha sido seriamente questionada.
+Kalan olhou para ele, tentando entender se havia ali algum resquício de crueldade deliberada, e não encontrou nenhum. Havia só convicção absoluta.
 
 — Vocês falaram da minha irmã pra me fazer confessar — disse Kalan, tentando encontrar alguma culpa no rosto do velho.
 
@@ -256,7 +256,7 @@ O Sumo não prometeu nada.
 
 Kalan não teve resposta para aquilo, e o Sumo pareceu reconhecer o silêncio como o fim natural daquela parte da conversa.
 
-— Você queria proteger todos assumindo, sozinho, aquilo que fez — disse, sem nenhum tom de deboche, só a constatação simples de um fato. — Agora vai ter essa oportunidade.
+— Você queria proteger todos assumindo, sozinho, aquilo que fez — disse, sem nenhum deboche. — Agora vai ter essa oportunidade.
 
 Explicou o resto sem pressa, como quem lê um veredito que já conhecia de memória. Existia agora uma confissão registrada, e essa confissão mudava a natureza do caso inteiro. Kalan não seria julgado apenas pela agressão que envolvera a própria casa. Seria julgado por retirada ilegal de registros de uma Casa da Permanência, por furto dentro de suas dependências, por ocultação deliberada de provas, pelo desaparecimento contínuo do material roubado, por mentiras sustentadas durante toda a investigação, e por crimes contra a autoridade legítima da Raiz e contra a própria Permanência que a sustentava.
 
@@ -272,6 +272,6 @@ Kalan olhou para o registro aberto à frente do velho. Hadris passara dias pergu
 
 Terminou de falar e ficou olhando para Kalan. Ele não conseguiu perguntar o que aconteceria se fosse condenado.
 
-O Sumo Vigia continuou olhando para ele por alguns segundos mais, e então falou de novo, no mesmo tom calmo e rouco, como se completasse uma frase que já tinha começado havia muito tempo.
+O Sumo Vigia continuou olhando para ele por alguns segundos mais, e então falou de novo, no mesmo tom calmo e rouco, retomando uma frase antiga.
 
 — Se for condenado pelas acusações que agora pesam sobre você, a pena será execução pública.

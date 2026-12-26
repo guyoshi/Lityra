@@ -1,14 +1,28 @@
-A chuva batia nas janelas da casa da Sra. Olívia havia horas. A vela do criado-mudo já estava quase no fim, e eu não conseguia dormir. Tinha medo de sonhar de novo com o Cara-de-Larva. Fiquei olhando para o teto até ouvir alguma coisa rolar por cima do forro. Parou junto à parede. Esperei, mas não ouvi mais nada.
+Na sexta e no sábado, quase não saí da sala da Sra. Olívia. Ela me pedia para fechar os olhos enquanto se lembrava de alguma coisa e eu tentava reconhecer o que ela sentia. Na sexta, consegui perceber quando ficou triste, mas errei todas as outras vezes. No sábado, já conseguia distinguir tristeza de medo algumas vezes, até me confundir quando tentávamos de novo. Filipo perguntava todos os dias quando poderíamos ir a Alvorada. Eu também queria saber.
+
+À noite, a Sra. Olívia conferia os vidrinhos do portão e as fitas. Nós três continuávamos nos revezando para dormir, embora o Pedro às vezes apagasse antes da hora. Nenhum sinal do Cara-de-Larva. Ainda assim, a folha ficou dentro de casa, onde Olívia dissera que poderia protegê-la.
+
+Na sexta, Pedro pediu meu celular para ligar pra casa. Chegou a digitar o número, mas desistiu antes de apertar a tecla e me devolveu o aparelho. Meu pai continuava tentando falar comigo. Eu não atendia.
+
+Glenda me escreveu na sexta, querendo saber se eu estava bem. Respondi durante uma das pausas do treino e perguntei como estava a matéria. Ela me contou que tinha passado a manhã lendo notícias e ainda nem havia almoçado. No sábado, foi minha vez de mandar uma mensagem.
+
+“E aí, conseguiu almoçar hoje?”
+
+“Consegui. Quer o cardápio também?”
+
+Ri e escrevi que sim. Tive de guardar o telefone antes que Olívia chamasse minha atenção de novo.
+
+Na madrugada de domingo, a chuva batia nas janelas da casa da Sra. Olívia havia horas. A vela do criado-mudo já estava quase no fim, e eu não conseguia dormir. Tinha medo de sonhar de novo com o Cara-de-Larva. Fiquei olhando para o teto até ouvir alguma coisa rolar por cima do forro. Parou junto à parede. Esperei, mas não ouvi mais nada.
 
 Levantei e saí do quarto, obedecendo à minha bexiga. Mas o corredor da casa tinha mudado: era estreito, cercado por grades enferrujadas que se estendiam até onde a vista alcançava. O chão estava coberto por um líquido viscoso e frio que engolia meus passos, e o ar tinha cheiro de carne queimada e decomposição.
 
-Mais adiante, um corpo em chamas alaranjadas estalava e lançava sombras dançantes nas paredes. O calor parecia real.
+Mais adiante, um corpo em chamas alaranjadas estalava e iluminava as paredes. Eu sentia o calor.
 
 Continuei andando, os pés descalços afundando no líquido. Avistei um grande espelho encostado na parede e o reflexo mudou: meu rosto se desfigurava e apodrecia, os olhos fundos e vazios. Mal conseguia respirar.
 
-Nas sombras atrás de mim, algo branco se destacou. Apertei os olhos e vi, pelo espelho, um crânio de bode, de olhos vazios e fixos, que parecia me observar, esperando algo.
+Vi pelo espelho algo branco atrás de mim. Apertei os olhos. Era um crânio de bode. As órbitas vazias estavam voltadas para mim.
 
-O grito que tentei soltar foi abafado, e acordei com o coração disparado e o corpo coberto de suor frio. O quarto estava em silêncio, a chuva menos densa do que de madrugada.
+Tentei gritar, mas acordei antes. Estava suando. A chuva havia diminuído.
 
 Pedro dormia ali perto, mas Filipo estava sentado em sua cama, olhando para mim. Se levantou com rapidez.
 
@@ -20,11 +34,11 @@ Tentei falar, mas minha voz saiu num sussurro trêmulo.
 
 Filipo franziu a testa, com uma compreensão inquieta.
 
-— Conta isso pra Sra. Olívia. Meu avô dizia que, quando um médium dorme, pode ver coisas do outro lado. Talvez não tenha sido só um sonho. 
+— Conta isso pra Sra. Olívia. Meu avô dizia que, quando um médium dorme, pode ver coisas do outro lado. Mas eu não sei se foi isso que aconteceu com você. 
 
 — Eu vi um crânio de bode em meu sonho — falei, o que fez Filipo franzir o cenho e me olhar com extrema preocupação.  
 
-Ele não respondeu, e eu não queria falar sobre aquilo. Fui ao banheiro e me recusei a olhar no espelho. Ao sair, encontrei a Sra. Olívia preparando chá e cortando peras com uma calma que contrastava com o meu tumulto.
+Ele não respondeu. Fui ao banheiro, evitando o espelho. Ao sair, encontrei a Sra. Olívia preparando chá e cortando peras.
 
 — Oh, Jennifer, está com a cara péssima. Parece que teve uma visão — disse ela com uma voz suave e acolhedora. — Venha, sente-se. Beba um pouco de chá. 
 
@@ -32,7 +46,7 @@ Sentei à mesa. O aroma do chá e das peras trouxe um pouco de alívio.
 
 — Obrigada, Sra. Olívia — disse eu, tentando controlar a voz. — Estou pronta para a próxima lição.
 
-A Sra. Olívia me observou como se entendesse mais do que dizia.
+A Sra. Olívia me observou por um instante.
 
 — O que foi que você viu, menina? Me conta desde o começo. 
 
@@ -122,7 +136,7 @@ Sra. Olívia pareceu perceber meu desconforto e se levantou, apagando as chamas 
 
 — Você precisa ter apego à própria vida. Assim pode aprender a transferir parte da sua vitalidade a um objeto ou a outra pessoa. O medo pode fazer você perder o controle, mas os sentimentos também podem ajudar a recuperá-lo. Você precisa amar a vida.
 
-Pensei no café da manhã com meu pai. Fazia meses que eu já não procurava desculpas para ficar no quarto. Tinha voltado a ouvir meus discos, e até combinara de ir à feira com ele. Queria voltar para casa, ver Pedro na cozinha atrás de comida e conversar com Junior sem que ele fugisse. Não estava tudo bem. Mas agora eu tinha coisas que queria fazer.
+Lembrei do café da manhã com meu pai. Tinha voltado a ouvir meus discos e até combinara de ir à feira com ele. Queria voltar para casa, ver Pedro mexendo na geladeira e conversar com Junior sem que ele fugisse.
 
 — Eu não sei se consigo — admiti. — Mas quero tentar. 
 
@@ -176,13 +190,17 @@ Olhei para a estrada. Filipo se deitou na grama. Antes de entrar perguntei se el
 
 Fechei os olhos um segundo e vi cinza caindo como neve sobre uma estrada de terra, e um livro grande ardendo sem fazer fumaça. Abri os olhos: era só o sol por entre as folhas.
 
-“Desculpa ter faltado ontem. Está disponível hoje à noite?”
+“Desculpa por quinta. Você consegue sair hoje à noite?”
 
 Não demorou para que eu recebesse a resposta:
 
-“Sim, querida, às 21hrs”
+“Sim, querida. Tenho umas cópias das notícias sobre o Vinícius e as notas da entrevista. Tem coisas que não batem. Quero que você veja. Às 21hrs?”
 
-Desde a ligação do meu pai, eu mantinha o aparelho no silencioso. Ele continuava ligando e mandando mensagens. Naquela tarde, o visor mostrou um número que eu não conhecia. Pensei que pudesse ser Glenda e atendi.
+“Pode ser. Ainda no mesmo lugar?”
+
+“Isso. Vou te esperar.”
+
+Desde a ligação do meu pai, eu mantinha o aparelho no silencioso. Ele continuava ligando e mandando mensagens. Naquela tarde, o visor mostrou um número que eu não conhecia. Atendi, pensando que pudesse ser alguma coisa relacionada ao Vinícius.
 
 — Filha? Sou eu.
 
@@ -190,9 +208,27 @@ Desde a ligação do meu pai, eu mantinha o aparelho no silencioso. Ele continua
 
 — Me deixa ir buscar você. Pelo amor de Deus.
 
-Fechei os olhos. Disse que estava bem, que sentia saudade e que mandaria notícias. Ele ainda falava quando desliguei. Fiquei um tempo com o telefone na mão. Depois escrevi que continuava bem, guardei o celular e me deitei. Às 19 horas desci para a janta e depois subimos de volta. A Sra. Olívia perguntou se eu queria treinar mais um pouco, e recusei. Quando todos já estavam na cama, desci à cozinha e acompanhei o relógio. 20 horas. 20 e meia. Por fim, 21 horas.
+Disse que estava bem e que sentia saudade. Ele ainda falava quando desliguei. Guardei o celular e me deitei.
 
-Em situações normais, eu voltaria para a cama. Mas naquela noite abri a porta e corri pelo terreno da Sra. Olívia até a estrada dos fundos. Sabia que era perigoso. O Cara-de-Larva ainda podia nos encontrar. Mesmo assim, depois de tantos dias me escondendo, eu queria escolher uma coisa por vontade própria. Não queria que a minha vida se resumisse a esperar pelo próximo ataque.
+Adormeci por alguns minutos. Sonhei que estava numa sala que não conhecia. Glenda estava atrás de uma poltrona, com as mãos nos ombros de um homem sentado. Ele tinha o cabelo comprido, preso atrás da cabeça. Virou o rosto para ela e sorriu. Ouvi uma mulher chorar em algum lugar da casa. Glenda continuou conversando com o homem. Eu tentei descobrir de onde vinha o choro, mas acordei antes de alcançar a porta.
+
+Às 19 horas desci para a janta. Mostrei a mensagem da Glenda à Sra. Olívia e contei que precisava conversar com ela sobre o Vinícius.
+
+— A folha fica aqui — disse Filipo, tirando-a do bolso. — Você não leva nada daquela cidade.
+
+— Ele ainda pode encontrar você — Olívia me advertiu. — Se for, fique onde houver movimento e volte assim que terminar. Não vá atrás de barulho nem de morto algum.
+
+Pedro interrompeu a conversa.
+
+— Jen, é mesmo necessário ir hoje?
+
+— Eu quero ajudar o Vini. Não vou trazer a Glenda pra cá, nem passar o endereço da senhora. Vou de táxi e volto de táxi. Prometo avisar você assim que chegar lá e voltar antes da meia-noite.
+
+— Meia-noite? — Pedro resmungou. — E eu aqui tendo que aguentar o Filipo até lá.
+
+— Eu volto, Pedro.
+
+Pouco antes das 21 horas, saí pela porta da cozinha e caminhei até a estrada dos fundos, onde havia combinado com o taxista.
 
 Vi uma luz se aproximando. Parei no instante em que um carro freou a poucos metros, protegi os olhos com as mãos e fui devagar até a lateral. O vidro escuro desceu e um homem moreno de cavanhaque olhou para mim.
 
@@ -212,7 +248,7 @@ Só então vi a placa “Táxi” sobre o veículo. Entrei e me ajeitei no banco
 
 O taxista deu meia volta e partiu pela estrada. Quase dez minutos pela serra, e chegamos aos bairros da zona norte de São Paulo. Eu não fazia ideia de onde estava indo, nem se deveria estar fazendo aquilo. O taxista, Romario, era um tagarela: reclamava dos clientes mal-educados e, embora eu apenas concordasse, repetia que eu era uma ótima pessoa e que me adorava. Estranho. Os rostos mortos me seguiam no caminho, e Romario gritaria em desespero se visse aquelas almas. Cruzamos uma ponte sobre um rio sujo e seguimos para o centro da cidade que nunca dorme.
 
-Romario disse que o endereço era o número 531, mas que não conseguia chegar pela quantidade de gente na rua. A corrida estava paga no cartão, então ele me deixou no início da rua, se despedindo com beijos e dizendo que eu era uma das melhores clientes que já tinha levado. Curioso.
+Romario disse que o endereço era o número 531, mas que não conseguia chegar pela quantidade de gente na rua. Paguei a corrida e ele me deixou no início da rua, se despedindo com beijos e dizendo que eu era uma das melhores clientes que já tinha levado. Curioso.
 
 Quando Romario foi embora, me virei para a multidão e travei. Gente em todos os lugares, jovens rindo e bebendo, e eu, apavorada, evitando contato. O que eu estava fazendo ali?
 
@@ -220,7 +256,7 @@ Segui os números dos estabelecimentos até o 531. A entrada estava cheia e eu n
 
 — Desculpe — falei. 
 
-Então vi um homem me olhando, encostado num carro preto, sorrindo. Olhei para os lados para ver se era para outra pessoa, mas não havia ninguém. Desviei o olhar. Era melhor pedir um táxi e voltar para a casa da Sra. Olívia. Aquilo me fazia mal.
+Um homem encostado num carro preto sorria para mim. Olhei para os lados. Não havia mais ninguém. Desviei o olhar. Devia pegar um táxi e voltar para a casa da Sra. Olívia.
 
 — Oi — disse uma voz, tocando meu braço. Saltei de susto. Era aquele homem.
 
@@ -258,9 +294,15 @@ Glenda encheu o copo e me ofereceu. Dei um gole e fiz uma careta.
 
 Pedi um refrigerante ao barman. Glenda afastou uma mecha do meu cabelo.
 
-— Olha, me desculpa por ontem — falei. — Eu estou passando por uns problemas.
+— Olha, me desculpa por quinta — falei. — Eu estou passando por uns problemas.
 
 — Relaxa. Você veio hoje, não veio?
+
+Avisei Pedro por mensagem que tinha chegado e Glenda tirou algumas folhas da bolsa. Procuramos uma mesa mais afastada. Numa das reportagens, o nome do Vinícius aparecia associado à morte da Kelly, mas o que ele tinha contado à Glenda na entrevista não explicava como ela tinha morrido. Mostrei os trechos que estavam errados. Glenda fez perguntas sobre quem mais estava lá naquela noite. Não quis dar nomes. Ela anotou o que eu pude contar e guardou os papéis.
+
+— Eu vou tentar conversar com ele outra vez — disse ela. — Mas preciso que ele confie em mim.
+
+— Obrigada, Glenda.
 
 Sorri. A música mudou.
 
@@ -384,7 +426,7 @@ Perto da saída, Glenda pegou um copo de vinho e me pediu para segurá-lo enquan
 
 Peguei o copo dela e atravessei a pista. Na saída, ainda estava cantarolando a música.
 
-Com a brisa gelada, já estava fora do bar, mas ao olhar para o lado me assustei com o casal me olhando mais uma vez. O susto me fez chacoalhar os braços e derramar vinho, que caiu em cima de uma garota de um grupo de amigos, de roupas claras que não pareciam baratas.
+Já do lado de fora do bar, senti a brisa gelada. O mesmo casal estava me olhando. Me assustei e derramei vinho na roupa clara de uma garota que estava com um grupo de amigos.
 
 — Me desculpe — pedi para a garota. 
 
@@ -412,7 +454,7 @@ A menina se levantou e encarou Glenda, de forma ameaçadora. Glenda não se move
 
 — A menina ali sujou a Amanda e a outra deu um soco na cara dela — disse um dos amigos. 
 
-Glenda olhou para mim e em seguida para a mulher alta. Eu não sabia o que ela ia fazer, mas não a apoiaria em enfrentar um brutamonte daquele tamanho. A reação dela foi imediata: pegou minha mão e correu. Meu braço doeu com a puxada, mas a segui o mais rápido que pude. A brutamonte vinha atrás. Corremos pela multidão, Glenda empurrando as pessoas, e a louca saltou sobre um carro, mas eu não tive a mesma agilidade. Nos separamos, dei a volta para alcançá-la, e seguimos até uma porta entreaberta, que dava na cozinha de um restaurante de sushi. Glenda esbarrou em um cozinheiro e eu me desculpei por ela. Cruzamos a cozinha e o salão inteiro, ganhando olhares confusos, e saímos numa ponte. Atrás de nós, um garçom derrubado pela mulher alta discutia com ela; sem paciência, ela lhe deu um soco. Glenda me puxou para uma escadaria ao lado da ponte e descemos para debaixo dela. Ali, ela encostou na parede e sentou, ofegante. Sentei ao seu lado, exausta, suando frio. Ela se virou para mim, os cabelos na cara, e começou a rir. Eu ri em resposta enquanto ela deitava em meu ombro.
+Glenda olhou para mim e depois para a mulher alta. Eu não tinha a menor intenção de enfrentar aquela mulher. Glenda pegou minha mão e saiu correndo. A puxada doeu no meu braço, mas corri. A brutamonte vinha atrás. Glenda abriu caminho pela multidão e saltou sobre um carro. Dei a volta e a alcancei do outro lado. Entramos por uma porta entreaberta, na cozinha de um restaurante de sushi. Glenda esbarrou num cozinheiro, e eu me desculpei por ela. Cruzamos a cozinha e o salão e saímos numa ponte. Atrás de nós, a mulher derrubou um garçom. Ele começou a discutir com ela e levou um soco. Glenda me puxou escada abaixo, para debaixo da ponte. Sentou-se junto à parede, ofegante. Sentei ao lado dela. Estava exausta. Glenda se virou para mim, com os cabelos na cara, e começou a rir. Eu ri também. Ela deitou em meu ombro.
 
 — O que foi tudo isso? — perguntei. 
 
@@ -438,5 +480,4 @@ Hesitei antes de me expressar.
 
 Glenda se aproximou e me beijou de novo. Desta vez não havia ninguém a gritar nem a correr atrás de nós. Só o barulho da rua lá em cima e a mão dela na minha.
 
-Pensei no meu pai e na cara que faria se soubesse que eu tinha cantado num palco, fugido de uma briga e acabado de beijar uma garota debaixo de uma ponte. Ia ficar desesperado com a parte da briga. Com o resto, talvez sorrisse. Eu queria muito estar lá para lhe contar.
-
+Olhei as horas no celular. Já tinha passado da meia-noite e havia duas chamadas perdidas do Pedro. Mandei uma mensagem dizendo que estava bem e que ia pedir um táxi. Pensei no meu pai e na cara que faria se soubesse que eu tinha cantado num palco, fugido de uma briga e acabado de beijar uma garota debaixo de uma ponte. Ia ficar desesperado com a parte da briga. Com o resto, talvez sorrisse. Eu queria muito estar lá para lhe contar.

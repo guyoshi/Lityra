@@ -12,7 +12,7 @@ Orel fazia a mesma pergunta desde que voltara da prisão. Elis nunca sabia o que
 
 Não sabia se era verdade. Disse mesmo assim.
 
-Orel não pareceu convencido, mas não insistiu, como nunca insistia quando alguma coisa doía demais para palavras. Só se virou e abraçou Elis, o corpo grande envolvendo o dela por completo, e ficou ali mais tempo do que o habitual, o queixo apoiado no topo da cabeça dela, como se precisasse daquilo para acreditar no que acabara de ouvir.
+Orel não pareceu convencido, mas não insistiu, como nunca insistia quando alguma coisa doía demais para palavras. Só se virou e abraçou Elis, o corpo grande envolvendo o dela por completo, e ficou ali mais tempo do que o habitual, o queixo apoiado no topo da cabeça dela, custando a acreditar no que ouvira.
 
 Elis retribuiu o abraço. Desde que Karesis voltara, tudo o que ela queria era descobrir como trazer Kalan para casa.
 
@@ -42,7 +42,7 @@ Vesna baixou os olhos por um instante, os dedos apertando o embrulho com mais fo
 
 — Ainda não. — Elis sentiu a garganta apertar ao dizer o resto. — Mas o caso é mais grave agora. Por causa dos registros que ele levou.
 
-Alguma coisa mudou no rosto de Vesna, pequena, mas perceptível para quem aprendera a lê-la em anos de curativos e conversas curtas: os olhos correram para os lados, avaliando quem estava perto o bastante para ouvir, e a voz, quando voltou, tinha descido de volume sem que o corpo mudasse de postura.
+Alguma coisa mudou no rosto de Vesna, pequena, mas perceptível para quem aprendera a lê-la em ciclos de curativos e conversas curtas: os olhos correram para os lados, avaliando quem estava perto o bastante para ouvir, e a voz, quando voltou, tinha descido de volume sem que o corpo mudasse de postura.
 
 — Vem à minha casa hoje à noite.
 
@@ -56,7 +56,7 @@ Não explicou mais nada, e Elis, olhando o rosto tenso da mulher que a conhecia 
 
 — Vou.
 
-Vesna assentiu, ajustou o embrulho e seguiu andando, sem se despedir do jeito costumeiro, como se qualquer palavra extra pudesse desmontar alguma coisa que ainda estava decidindo como carregar.
+Vesna assentiu, ajustou o embrulho e seguiu andando, sem se despedir do jeito costumeiro. Ainda decidia como carregar aquilo.
 
 Quando Elis voltou, Karesis consertava a moldura inchada da janela. Usava um formão improvisado e testava o fecho a cada poucos golpes. Não havia garrafa à vista. Tair conferia as moedas da casa e Orel continuava junto à janela do andar de cima. Elis pensou em cobrar de Karesis o resto da história de Neiva. Ainda estava brava demais com ele para começar a conversa, e passou direto pela escada. Quando desceu, encontrou-o raspando o mesmo encaixe, concentrado no trabalho.
 
@@ -72,7 +72,7 @@ O interior conservava o cheiro de sempre, ervas, água quente, tecido limpo, os 
 
 — De desvinculação.
 
-— Isso. — Vesna respirou fundo, como quem se prepara para atravessar uma coisa que decidira atravessar havia tempo. — Naquela vez, eu disse que não podia te ajudar. Não tinha autorização. Aquele tipo de arquivo ficava guardado em outro lugar, com outra permissão que eu não possuía.
+— Isso. — Vesna respirou fundo. — Naquela vez, eu disse que não podia te ajudar. Não tinha autorização. Aquele tipo de arquivo ficava guardado em outro lugar, com outra permissão que eu não possuía.
 
 — Eu lembro.
 
@@ -86,6 +86,8 @@ Puxou do avental dois papéis dobrados e os pôs sobre a mesa com um cuidado qua
 
 — Preciso te avisar: eu não tinha permissão para copiar esses papéis. Se alguém descobrir, posso responder por violação de arquivo. E você também pode acabar envolvida, ainda mais com seu irmão preso.
 
+— Essas aí são as cópias que eu fiz — continuou, mais baixo. — Os originais eu não devolvi. Se alguém der pela falta e mandar mexer no registro, papel escrito com a minha letra não prova nada pra ninguém. Por enquanto ficam aqui em casa, escondidos.
+
 — Você não precisava ter feito isso.
 
 — Eu sei que não precisava. — Vesna tirou a mão de cima dos papéis. — Mas fiquei pensando no que você me disse. E Kalan continua preso, e o que essa caixa começou já não é uma curiosidade sobre uma mulher morta. É a vida de alguém vivo.
@@ -97,6 +99,8 @@ Elis puxou o primeiro papel com as mãos tremendo mais do que gostaria de admiti
 Elis leu devagar, do jeito que aprendera a ler tudo que importava: sílaba por sílaba, sem deixar nada escapar sem entender.
 
 Na escola de Maruva aprendera números, sinais de portão, contas simples, nomes da Raiz e frases curtas suficientes para seguir instruções de trabalho. Tair ensinara o resto em casa, com paciência e papel reaproveitado. Aquilo diante dela era outra coisa. Escrita de arquivo usava palavras que quase nunca apareciam numa cozinha, num cais ou numa oficina, e Vesna precisou manter o dedo sob a linha para que Elis não se perdesse entre abreviações.
+
+Polar.
 
 Não era Nular.
 

@@ -1,6 +1,6 @@
 Kaelina saiu dos túneis com as mãos ainda cobertas de sangue.
 
-Havia sangue em suas mãos, nos braços, na parte da roupa que roçara o chão e no lado do rosto onde Ylvena a atingira. O corte no pescoço voltara a abrir durante a luta, formando uma linha escura que desaparecia por baixo do tecido. Parte daquilo lhe pertencia. Parte pertencia à mulher que continuava estendida no quarto escondido sob Kaendar.
+Havia sangue também nos braços, na parte da roupa que roçara o chão e no lado do rosto onde Ylvena a atingira. O corte no pescoço voltara a abrir durante a luta, formando uma linha escura que desaparecia por baixo do tecido. Parte daquilo lhe pertencia. Parte pertencia à mulher que continuava estendida no quarto escondido sob Kaendar.
 
 Kaelina não sabia dizer quanto tempo passara lá embaixo. Os sinos chegavam aos túneis como pancadas abafadas, distantes demais para indicarem de onde vinha o perigo, mas constantes o suficiente para avisar que a cidade ainda não conseguira vencê-lo. Ao sair por uma passagem estreita atrás de um depósito abandonado, encontrou outra Kaendar. A noite não estava escura.
 
@@ -42,7 +42,7 @@ Varron aproximou-se, olhando o sangue em Kaelina.
 
 — Não é todo meu.
 
-Varron olhou para os ferimentos dela, mas não perguntou de quem era o sangue. Varron observou suas mãos, o corte no pescoço e a espada retirada de um morto. O olho restante endureceu, mas ele não perguntou. Um ruído de passos veio da rua lateral.
+Varron observou suas mãos, o corte no pescoço e a espada retirada de um morto. O olho restante endureceu, mas ele não perguntou de quem era o sangue. Um ruído de passos veio da rua lateral.
 
 — Depois — disse Varron. — Primeiro saímos daqui.
 
@@ -230,7 +230,7 @@ Kaelina atravessou. A passagem fechou atrás dela. O som da tranca voltando ao l
 
 Os Tondrar mais próximos perceberam-na imediatamente. Lanças se ergueram. Arcos foram puxados. Um guerreiro gritou que era uma Polar. Outro pediu ordem. O ruído espalhou-se para trás, alcançando as formações Buldar e os homens próximos a Kharvok. Kaelina caminhou.
 
-Não havia escudo, espada ou guarda entre ela e o exército. O vento puxava seus cabelos soltos, alguns queimados, outros colados ao rosto pelo sangue. Da Ramagem restavam só riscos brancos partidos, mas eram brancos, e de longe o exército os viu. O manto estava rasgado e colado à pele. Mesmo assim, os soldados reconheceram a Ramagem.
+Entre ela e o exército não restava escudo, espada ou guarda. O vento puxava seus cabelos soltos, alguns queimados, outros colados ao rosto pelo sangue. Da Ramagem restavam só riscos brancos partidos, mas eram brancos, e de longe o exército os viu. O manto estava rasgado e colado à pele. Mesmo assim, os soldados reconheceram a Ramagem.
 
 Parou quando as primeiras lanças ficaram perto o bastante para alcançá-la após poucos passos.
 
@@ -390,7 +390,7 @@ Kharvok mostrou os dentes. Nynestra virou-se para seus homens.
 
 — Recolham os feridos. Levem os corpos que conseguirem carregar. As carroças voltam antes que a Garganta feche atrás de nós.
 
-Hadrun soltou o ar que parecia prender desde o início do discurso. Os Buldar começaram a se mover.
+Hadrun soltou o ar que parecia prender desde o início do discurso.
 
 Os Buldar recuaram em formação. Escudos abriram corredores, feridos foram colocados em carroças e arqueiros vigiaram Kaendar e os Tondrar ao mesmo tempo. Kharvok avançou para cima de Kaelina.
 
@@ -620,7 +620,7 @@ Rendar não demonstrou surpresa.
 
 Kadrir aproveitou a resposta e atacou. Rendar bloqueou, mas o impacto o empurrou para perto da entrada da fortaleza. Varron ordenou que os homens avançassem pelos lados.
 
-Rendar olhou para a porta aberta atrás de si. A porta aberta atrás de Rendar era a sua chance de escapar de Kadrir e chegar às salas onde acreditava encontrar Alyra. Kadrir atacou outra vez.
+Rendar olhou para a porta aberta atrás de si. Era a sua chance de escapar de Kadrir e chegar às salas onde acreditava encontrar Alyra. Kadrir atacou outra vez.
 
 Rendar não tentou vencer o golpe. Deixou a lâmina deslizar pela própria espada, girou o corpo e chutou a lateral do joelho ferido de Kadrir. O Primeiro Kae caiu por um instante. Rendar passou por ele. Entrou na fortaleza. Cal Kadrir levantou-se antes que qualquer homem pudesse ajudá-lo e correu.
 
@@ -672,7 +672,7 @@ Alyra virou o rosto e entraram na sala do trono. Rendar esperou alguns instantes
 
 Os dois tronos permaneciam no fundo, iluminados por fogo vindo das janelas. Colunas de pedra dividiam o espaço. Tapeçarias balançavam com a corrente de ar, e uma parte do teto deixava cair poeira sempre que algo atingia a fortaleza.
 
-Não havia sinal das mulheres. Rendar avançou. Um ruído metálico veio da direita. Ele se virou no momento em que Alyra acionou o tubo de fogo.
+Nenhum sinal das mulheres. Rendar avançou. Um ruído metálico veio da direita. Ele se virou no momento em que Alyra acionou o tubo de fogo.
 
 A chama atravessou o espaço onde seu rosto estivera. Rendar jogou-se para o lado, rolou pelo chão e sentiu o calor passar sobre as costas. O fogo atingiu uma tapeçaria, subiu pelo tecido e iluminou o salão inteiro. Alyra gritou e tentou disparar outra vez.
 
@@ -710,7 +710,7 @@ Uma voz surgiu na porta:
 
 — Afaste-se dela.
 
-Daryon entrou no salão com uma espada na mão. Não usava armadura completa. Apenas um gibão escuro reforçado sob o manto e pequenas placas nos braços. O cabelo estava desarrumado, e a fumaça manchava-lhe o rosto. Ainda assim, Daryon entrou com o mesmo passo medido que usava na Câmara.
+Daryon entrou no salão com uma espada na mão. Não usava armadura completa. Apenas um gibão escuro reforçado sob o manto e pequenas placas nos braços. O cabelo estava desarrumado, e a fumaça manchava-lhe o rosto. Ainda assim, vinha com o mesmo passo medido que usava na Câmara.
 
 Alyra não desviou os olhos de Rendar.
 
@@ -734,7 +734,7 @@ Alyra virou-se para ele. Por um instante, Rendar viu algo entre os dois que não
 
 — Saia.
 
-Alyra recuou um passo. Não por obediência completa. Por cálculo. Daryon atacou. Lutava melhor do que Rendar esperava.
+Alyra recuou um passo. Calculava mais do que obedecia. Daryon atacou. Lutava melhor do que Rendar esperava.
 
 Os golpes não tinham força de soldado, mas possuíam disciplina. Daryon conhecia as posições ensinadas nos anéis altos, protegia o centro do corpo, não abria o braço sem necessidade e usava a distância com cuidado. Cada movimento parecia aprendido em pátios limpos, diante de instrutores que corrigiam pés, mãos e respiração. Rendar aprendera na mata.
 
@@ -768,7 +768,7 @@ Rendar não olhou para ela. Alyra tentou levantar. A lâmina pressionou sua pele
 
 — Olhe para mim.
 
-Alyra ergueu o rosto devagar. Não havia submissão no gesto. Mesmo cercada, ferida e com uma espada diante de si, sustentou os olhos de Rendar como se ainda estivesse sentada no trono e ele fosse apenas mais um homem obrigado a responder diante dela.
+Alyra ergueu o rosto devagar. Mesmo cercada, ferida e com uma espada diante de si, sustentou os olhos de Rendar como se ainda estivesse sentada no trono e ele fosse apenas mais um homem obrigado a responder diante dela.
 
 — Estou olhando.
 

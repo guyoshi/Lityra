@@ -12,7 +12,7 @@ Sentada diante de uma mesa baixa, Nynestra estudava grão, rotas e pedras de cl�
 
 Então Rendar chegou. Um Tondrar parou de bater a lâmina, depois outro, até os tambores perderem o ritmo.
 
-Rendar atravessou o espaço entre as fogueiras com o rosto sujo de viagem, as tranças enroladas num coque alto, a barba cheia e o corpo magro envolto por couro escuro e por uma capa de folhas secas costuradas. A fita marcada de sangue antigo continuava presa ao pulso, pequena demais para ele, grande demais para ser ignorada. Torgun vinha atrás, de olhos fundos, passos pesados e pintura negra descendo das pálpebras até a mandíbula como se a sombra tivesse escorrido pelo rosto dele. Dois Tondrar seguiam atrás dele.
+Rendar atravessou o espaço entre as fogueiras com o rosto sujo de viagem, as tranças enroladas num coque alto, a barba cheia e o corpo magro envolto por couro escuro e por uma capa de folhas secas costuradas. A fita marcada de sangue antigo continuava presa ao pulso, pequena demais para ele, grande demais para ser ignorada. Torgun vinha atrás, de olhos fundos, passos pesados e pintura negra descendo das pálpebras até a mandíbula como se a sombra tivesse escorrido pelo rosto dele. Dois Tondrar os seguiam.
 
 Rendar parou no centro e percorreu com os olhos as fogueiras, as lâminas e os homens que ainda respiravam como se tivessem vencido algo maior.
 
@@ -354,7 +354,7 @@ Chegaram aos tarraks. Os animais bufavam, nervosos, mas não fugiam. A primeira 
 
 — Eu abro.
 
-O Buldar hesitou. Torgun cortou a corda num gesto curto e puxou a lona. O cheiro de carne queimada e cinza saiu sob a lona. Dentro havia corpos carbonizados sob a lona. Nynestra contou três formas, mas a carne queimada e os panos dificultavam distinguir onde cada uma terminava. Acima delas, uma Raiz enorme estava queimada na madeira da carroça.
+O Buldar hesitou. Torgun cortou a corda num gesto curto e puxou a lona. O cheiro de carne queimada e cinza saiu de dentro. Havia corpos carbonizados. Nynestra contou três formas, mas a carne queimada e os panos dificultavam distinguir onde cada uma terminava. Acima delas, uma Raiz enorme estava queimada na madeira da carroça.
 
 Ninguém falou. Nynestra tentou entender. Então um Glydar caiu. Não houve grito. Só um som curto, molhado, quase confundido com o barro. A rede enrolada no ombro dele soltou-se devagar, inútil antes de tocar o chão. A cabeça virou antes do corpo, a garganta aberta de lado a lado. Nynestra girou, puxando a faca. Por um instante, pensou que havia Polar escondidos entre as pedras.
 
@@ -413,7 +413,7 @@ Vieram quatro, depois oito, depois mais Tondrar armados.
 
 Eles viram Torgun. Depois, uma mulher Buldar ajoelhada ao lado dele, coberta de sangue, com uma faca na mão. Um dos Tondrar ergueu a lança. Outro rosnou algo que ela não entendeu.
 
-Nynestra tentou levantar-se, mas a perna ferida não deixou. Então soltou a faca no barro. Devagar, muito devagar, e ergueu as duas mãos.
+Nynestra tentou levantar-se, mas a perna ferida não deixou. Então soltou a faca no barro e, devagar, muito devagar, ergueu as duas mãos.
 
 A chuva escorria pelas mãos erguidas de Nynestra e pelo rosto de Torgun, imóvel no barro.
 

@@ -1,6 +1,6 @@
 Elis voltou aos túneis naquela manhã para conferir a caixa. O Culto ainda procurava os documentos de Roven e, se alguém tivesse descoberto seu esconderijo, ela nem saberia por onde começar a procurá-los de novo. Desceu pela entrada atrás do mercado, pisando nos trechos de pedra que conhecia mesmo no escuro.
 
-Encontrou tudo como deixara: a pedra solta no lugar, a rachadura funda escondendo a caixa, os pedaços de mapa que ninguém mais em Maruva sabia ler. Sentou-se no chão seco, puxou a caixa para o colo e abriu-a sob o mesmo fio de luz cinzenta que descia da fresta na pedra. Dessa vez, quando os olhos encontraram a folha dobrada com o nome da mãe, as palavras vieram mais fáceis, como se alguma parte dela tivesse continuado praticando aquela leitura enquanto dormia.
+Encontrou tudo como deixara: a pedra solta no lugar, a rachadura funda escondendo a caixa, os pedaços de mapa que ninguém mais em Maruva sabia ler. Sentou-se no chão seco, puxou a caixa para o colo e abriu-a sob o mesmo fio de luz cinzenta que descia da fresta na pedra. Dessa vez, quando os olhos encontraram a folha dobrada com o nome da mãe, as palavras vieram mais fáceis. Alguma parte dela continuara praticando enquanto dormia.
 
 Pertencimento atual: Nular.
 
@@ -102,17 +102,17 @@ Elis procurou alívio no rosto de Tair e não encontrou.
 
 — O guarda perguntou se eu tinha certeza. — A voz saiu quase um sussurro. — E eu disse que sim.
 
-Elis não disse nada. Sentiu Orel apertar um pouco mais o abraço, como se sentisse, sem entender as palavras, que alguma coisa pesada estava acontecendo bem perto dele.
+Elis não disse nada. Sentiu Orel apertar um pouco mais o abraço. Ele não entendia as palavras, mas sabia que alguma coisa pesada estava acontecendo bem perto dele.
 
-— Foi por isso que o Kalan foi verificar — continuou Tair, e agora as palavras vinham mais rápido, como se, uma vez aberta, não conseguisse mais fechar a porta. — Foi porque eu disse que tinha certeza que ele foi lá antes dos guardas. E foi o que ele encontrou lá que fez ele roubar a caixa. — Olhou para Elis, os olhos vermelhos, e disse a última parte tão baixo que ela quase não ouviu: — Ele foi lá porque eu disse que tinha certeza.
+— Foi por isso que o Kalan foi verificar — continuou Tair, e agora as palavras vinham mais rápido, uma empurrando a outra. — Foi porque eu disse que tinha certeza que ele foi lá antes dos guardas. E foi o que ele encontrou lá que fez ele roubar a caixa. — Olhou para Elis, os olhos vermelhos, e disse a última parte tão baixo que ela quase não ouviu: — Ele foi lá porque eu disse que tinha certeza.
 
-Tair estava tentando explicar por que errara, e Elis nunca o vira tão envergonhado. Ele continuava olhando as mãos.
+Elis nunca o vira tão envergonhado.
 
 Elis já sabia que Darven era Polar. Tinha lido aquilo com os próprios olhos, dias antes, na mesma caixa que ninguém mais conseguia encontrar. Podia dizer isso a Tair agora, talvez aliviasse um pouco o peso saber que a confirmação existia fora do erro dele. Chegou a abrir a boca, sentindo as palavras se formarem, eu sei, eu vi os papéis, mas parou antes que qualquer som saísse, porque dizer aquilo significava explicar de onde vinha o conhecimento, e explicar significava abrir mão do único segredo que ainda controlava sozinha.
 
 Ficou em silêncio, e escutou.
 
-Enquanto escutava, Elis entendeu por que Kalan tinha ido à Casa da Permanência depois do depoimento de Tair. Descobrira que Darven era Polar, roubara a caixa para atrasar a descoberta e escondera tudo sem contar nem a ela. Agora Tair e Orel estavam em casa, machucados mas livres. Kalan continuava preso.
+Enquanto escutava, Elis juntou o resto: Kalan roubara a caixa para atrasar a descoberta e escondera tudo sem contar nem a ela. Agora Tair e Orel estavam em casa, machucados mas livres. Kalan continuava preso.
 
 Kalan fazia isso desde sempre. Dizia que já tinha comido quando faltava comida e pegava mais turnos quando faltava dinheiro. Sempre decidia sozinho o que os outros podiam suportar. Elis tinha vontade de abraçá-lo e de dar um soco nele. Mas Kalan continuava preso, longe demais para as duas coisas.
 
@@ -140,7 +140,7 @@ Elis desconfiou que Kalan teria pedido a Selina para esconder o quanto sofria. A
 
 — Não.
 
-A mentira saiu rápido, mais rápido do que Elis planejara, e ficou ali entre as duas, pequena e concreta. Nasceu de três medos ao mesmo tempo: devolver a caixa podia colocar Orel de volta em perigo, agora que provaria que os agressores eram Polar. Podia piorar tudo para Kalan, entregando justamente os documentos que ele acabara de confessar ter roubado. E podia significar perder a única pista concreta sobre a própria mãe.
+A mentira saiu mais rápido do que Elis planejara e ficou ali entre as duas. Devolver a caixa podia colocar Orel de volta em perigo, agora que provaria que os agressores eram Polar. Podia piorar tudo para Kalan, entregando justamente os documentos que ele acabara de confessar ter roubado. E podia significar perder a única pista concreta sobre a própria mãe.
 
 Selina não tinha como saber de nada disso. Só percebeu, com a precisão fria que Elis já vira nela, que a resposta não a satisfazia inteiramente, ou que Elis hesitara um instante a mais do que uma resposta simples precisava. Não tinha prova para pressionar, e pareceu decidir que não valia a pena insistir.
 
@@ -150,7 +150,7 @@ Elis assentiu, mas não disse o que sabia. Selina olhou mais uma vez para dentro
 
 A chuva ficou forte durante o resto da tarde, batendo no telhado com um ritmo que abafava quase todo o resto do bairro, e Tair e Elis fizeram uma sopa juntos, usando parte do que Vessa tinha mandado e o pouco que restava na prateleira, mexendo a panela em silêncio, cada um perdido no próprio cansaço. Pela primeira vez em dias havia várias pessoas ao redor da mesa, mas Kalan não estava entre elas, e a cadeira vazia parecia maior do que qualquer outra coisa na casa.
 
-Orel continuava perto demais de Elis, sentado ao lado dela em vez do lugar de sempre, como se não quisesse arriscar perdê-la de vista nem por um instante. Tair falava pouco, mexendo a colher na tigela sem comer. Uma vela solitária iluminava o térreo, tremulando toda vez que o vento entrava por baixo da porta, e a escada estreita e íngreme que subia para os dois quartos do andar de cima, o maior, que Kalan dividia com Tair e Orel, e o menor, que era só dela, desaparecia na escuridão depois do terceiro degrau. A chuva batia na janela e escorria pelas paredes com um som contínuo, quase confortável, se não fosse por tudo o mais.
+Orel continuava perto demais de Elis, sentado ao lado dela em vez do lugar de sempre, sem a perder de vista. Tair falava pouco, mexendo a colher na tigela sem comer. Uma vela solitária iluminava o térreo, tremulando toda vez que o vento entrava por baixo da porta, e a escada estreita e íngreme que subia para os dois quartos do andar de cima, o maior, que Kalan dividia com Tair e Orel, e o menor, que era só dela, desaparecia na escuridão depois do terceiro degrau. A chuva batia na janela e escorria pelas paredes com um som contínuo, quase confortável, se não fosse por tudo o mais.
 
 A casa estava mais cheia do que estivera em dias. Parecia, ainda assim, mais vazia.
 
@@ -186,7 +186,7 @@ Elis parou de bater. Ficou parada na frente de Karesis, os punhos ainda fechados
 
 A pergunta saiu antes que Elis decidisse fazê-la, arrancada de algum lugar por baixo da raiva, e ela viu Karesis parar de vez, o corpo inteiro ficando imóvel de um jeito diferente do cansaço de sempre.
 
-— Desvinculada. — Repetiu a palavra devagar, como se testasse o peso dela. — Onde você ouviu isso?
+— Desvinculada. — Repetiu a palavra devagar. — Onde você ouviu isso?
 
 — Não importa onde. — Elis sustentou o olhar, do mesmo jeito que tinha aprendido a fazer com Vesna dias antes. — Você sabia ou não sabia?
 
@@ -232,6 +232,6 @@ Karesis olhou para a chuva batendo na janela, o rosto quase sereno, quase triste
 
 — Não sei onde você escondeu.
 
-Uma pausa, longa o bastante para que Elis prendesse a respiração sem perceber que estava prendendo.
+Uma pausa, longa o bastante para que Elis prendesse a respiração.
 
 — Mas conheço os lugares onde sua mãe escondia as coisas.

@@ -20,7 +20,7 @@ No instante seguinte a neve desapareceu.
 
 Sefter acordou com os dedos fechados no vazio e uma dor funda na coxa. O que estava acima de sua cabeça não era o teto de casa. Eram pedras inclinadas, galhos cobertos por uma pele e um pedaço de céu branco, cortado por neve que o vento fazia passar de lado.
 
-Demorou um pouco para entender onde estava. Haviam passado a noite sob uma saliência de rocha, depois de descer tanto pela mata que já não ouviam os homens do posto de bandeira desconhecida. Não tinham encontrado abrigo melhor. A parede natural os escondia da estrada, mas deixava entrar o frio pela abertura mais larga. Nefestra tapara aquele lado com uma pele e algumas pedras. Antes de se deitar, arrastara um ramo de pinho sobre as pegadas que ligavam o abrigo à trilha. Se os guardas daquele posto tornassem a procurar gente sem proteção, não precisariam encontrar uma arma nem provar um furto para levá-los. Bera dormia enroscada perto da entrada.
+Demorou um pouco para entender onde estava. Tinham descido tanto pela mata que já não ouviam os homens do posto, e a noite os alcançara debaixo de uma saliência de rocha que escondia o fogo da estrada e deixava o frio entrar pelo lado mais largo, onde Nefestra pendurara uma pele presa com pedras. Antes de se deitar, a prima arrastara um ramo de pinho sobre as pegadas até a trilha, porque gente sem Casa não precisava ter roubado nada para ser levada. Bera dormia enroscada perto da entrada.
 
 Kedran não estava ali.
 
@@ -28,7 +28,7 @@ Sefter tentou sentar de uma vez. A perna respondeu com uma pontada que lhe roubo
 
 — Você vai abrir tudo outra vez — disse a prima.
 
-Ela parecia não ter dormido. Havia sujeira escura embaixo das unhas da mão direita e uma marca de tecido apertado no ombro. Tinha usado a noite para manter o fogo vivo, trocar o pano úmido da menina e impedir que a pele de cobertura levantasse com o vento. A lamparina permanecia guardada sob a gola, pendendo do lado em que não tinha braço.
+Ela parecia não ter pregado o olho. Havia terra preta debaixo das unhas da mão direita e um sulco vermelho no ombro, onde a tira da menina passara o dia inteiro, e o fogo ainda vivia porque ela o alimentara a noite toda, entre um pano úmido trocado e uma ponta de pele que o vento insistia em levantar.
 
 — Faz quanto tempo que a gente deixou o Ked lá?
 
@@ -36,15 +36,13 @@ Nefestra olhou a abertura do abrigo. A neve ainda caía forte.
 
 — Uma noite. Não sei mais que isso.
 
-Ela ajeitou a pele sobre Litara.
-
-Ele olhou para a entrada. Durante a noite imaginara ouvir tarraks na estrada várias vezes. Em todas havia despertado e procurado a figura do irmão além do fogo, até lembrar que Kedran ficara atrás das pedras com Ravira.
+Ela ajeitou a pele sobre Litara, e Sefter olhou para a entrada. Durante a noite imaginara ouvir tarraks na estrada várias vezes. Em todas havia despertado e procurado a figura do irmão além do fogo, até lembrar que Kedran ficara atrás das pedras com Ravira.
 
 — A gente devia ter esperado.
 
 — Se esperasse, os homens chegavam aqui — respondeu Nefestra. — A Bera rosnou duas vezes perto da descida. Não era vento.
 
-Sefter esfregou o rosto com as duas mãos. O cordão de três cores raspou sua bochecha. Tinha o nó apertado no pulso desde a tarde em que Ravira o entregara, quando ele ainda achava que a pior coisa que poderia acontecer era o pai descobrir com quem falara.
+Sefter esfregou o rosto com as duas mãos. O cordão de três cores raspou sua bochecha.
 
 — Se eu tivesse ficado com ele na garganta...
 
@@ -58,9 +56,9 @@ Ele se virou. A menina dormia com a boca aberta, respirando pelo nariz com dific
 
 — Ela melhorou?
 
-— Um pouco. Conseguiu beber mais água. A tosse deu descanso por um tempo.
+— Um pouco. Bebeu água e não cuspiu. E parou de tossir um bocado.
 
-A notícia deveria tê-lo deixado feliz. Deixou. Mas uma parte dele se recusava a receber qualquer coisa boa enquanto imaginava Kedran estendido sob as botas daqueles homens.
+Sefter ficou feliz, e logo em seguida viu Kedran estendido sob as botas daqueles homens, e a alegria azedou.
 
 Litara mexeu os dedos, encontrou a mão dele e a segurou. Abriu os olhos estreitos.
 
@@ -84,9 +82,7 @@ Nefestra olhou para Sefter. Era a primeira vez desde a manhã anterior que ouvia
 
 Litara tentou tocar as orelhas da cátila. Bera se aproximou, farejou a mão e encostou a cabeça nela. A pequena manteve a palma aberta sobre o pelo, sonolenta. Sefter ficou observando até que a irmã tornou a fechar os olhos.
 
-Sefter ficou mais um pouco junto das duas, até a mão de Litara relaxar sobre o pelo de Bera.
-
-O dia não clareou completamente. Uma faixa de nuvens cobria o vale, e a neve que começara durante a fuga tornara-se mais espessa. Sefter mediu a abertura do abrigo com a própria bota. Se conseguisse cortar mais dois galhos grossos, poderia apoiar a pele sobre eles e fazer uma parede que não levantasse a cada rajada. Pegou a faca e o galho de caminhar.
+O dia não chegou a clarear, e a neve que começara durante a fuga engrossou até apagar a metade das árvores. Sefter mediu a abertura do abrigo com a própria bota. Com mais dois galhos grossos dava para escorar a pele e fazer uma parede que não batesse a cada rajada. Pegou a faca e o galho de caminhar.
 
 — Vou procurar lenha.
 
@@ -98,33 +94,31 @@ Nefestra examinou sua perna.
 
 — Ontem você também disse que ia ajudar. Voltou correndo pra garganta.
 
-Sefter abriu a boca, mas fechou. Tinha visto Nefestra carregar Litara com um braço enquanto ele tentava voltar. Não tinha como negar.
+Sefter abriu a boca, viu no ombro dela a marca da tira que carregara Litara, e fechou.
 
 — Vou ficar onde dá pra ver a entrada — disse por fim.
 
 — Então leva a Bera. Ela encontra caminho melhor que você.
 
-A cátila acompanhou-o entre os pinhos, farejando a neve nova. Sefter escolheu galhos mortos ainda presos às árvores, porque os que estavam no chão haviam absorvido água demais. Cortou os menores, puxou os maiores até partir a madeira e amarrou tudo numa tira que arrastou atrás de si. A cada volta, a coxa se enrijecia. Quando a atadura começou a ficar úmida, ele fingiu não perceber.
+A cátila o acompanhou entre os pinhos, sumindo até o peito nos montes novos e reaparecendo com a barba de neve. Sefter escolheu galhos mortos ainda presos às árvores, porque os do chão tinham bebido água demais e pesavam como carne, e amarrou tudo numa tira que arrastou atrás de si. Quando a atadura começou a ficar quente e úmida, fingiu não perceber.
 
 Na terceira ida encontrou marcas de cascos perto de uma árvore de casca arrancada. Eram recentes e grandes. Alguém com mais força nas pernas teria seguido o rastro sem pensar duas vezes. Sefter se abaixou para tocar a neve junto à marca, depois olhou a encosta em busca do animal.
 
-Uma figura imóvel apareceu por entre os pinhos.
-
-Tinha o pescoço grosso, coberto por uma pelagem cinza-pálida que se confundia com os galhos de neve. Acima da cabeça, duas galhadas ramificadas se erguiam em pontas irregulares, altas o bastante para parecerem ramos de uma árvore morta. O animal ficou de frente para ele, com os olhos escuros refletindo a luz fraca, e não se moveu enquanto Sefter tentava compreender seu tamanho.
+Entre os pinhos havia um animal parado, de pescoço grosso e pelagem cinza-pálida que se confundia com os galhos, com duas galhadas ramificadas, altas como ramos de árvore morta.
 
 Um brastel.
 
-Sefter o conhecia pelas histórias de caça e por uma galhada antiga que Maltaren guardara pendurada em casa. Não era bicho de atacar sem motivo. Comia casca, brotos, o que encontrasse debaixo da neve. Um adulto daquele porte daria carne suficiente para vários dias, talvez tempo bastante para descerem até um povoado onde alguém soubesse tratar Litara.
+Sefter o conhecia pelas histórias de caça e por uma galhada antiga que o pai guardava pendurada em casa. Não era bicho de atacar sem motivo. Comia casca, brotos, o que encontrasse debaixo da neve. Um adulto daquele porte daria carne suficiente para vários dias, talvez tempo bastante para descerem até um povoado onde alguém soubesse tratar Litara.
 
 Bera parou junto às pernas de Sefter, farejando o vento. O brastel ergueu a cabeça, atento ao movimento da cátila.
 
 Sefter recuou devagar. Não tinha intenção de persegui-lo naquele momento. Precisava levar a lenha, cuidar da coxa e descobrir se Nefestra conseguiria alimentar a menina com o pouco que restara. Mas, quando chegou ao abrigo, encontrou a prima contando raízes dentro do saco.
 
-Havia um pedaço cozido, duro de frio, e algumas migalhas de pão.
+Havia um pedaço de raiz cozida, duro de frio, e um punhado de raspas.
 
 — Isso é tudo? — perguntou.
 
-— Tem mais um pouco de grão, se a gente achar água que dê pra ferver — respondeu Nefestra. — Separei uma parte pra Litara antes de contar.
+— Tem essas raspas, se a gente conseguir água quente — respondeu Nefestra. — Separei uma parte pra Litara antes de contar.
 
 Sefter viu a raiz que ela guardava sob um pano. Nefestra percebeu o olhar dele e a colocou mais perto da menina.
 
@@ -134,7 +128,7 @@ Sefter viu a raiz que ela guardava sob um pano. Nefestra percebeu o olhar dele e
 
 — Ainda não tô com fome.
 
-Ficaram algum tempo sem falar. Nefestra partiu a raiz com a mão boa, usando os dentes quando não conseguiu fazer o pedaço menor se soltar. Deu a Litara primeiro. A menina aceitou um pouco, mastigou devagar e parou. Nefestra guardou o restante para mais tarde, embora a parte exposta já estivesse amolecida pela saliva.
+Ficaram algum tempo sem falar, ouvindo a pele estalar lá em cima. Nefestra partiu a raiz com a mão boa e, onde o pedaço menor não quis se soltar, com os dentes. Deu a Litara primeiro. A menina aceitou um pouco, mastigou devagar e parou com a boca aberta, e Nefestra recolheu o resto para mais tarde, já mole de saliva.
 
 Sefter ajudou a firmar os galhos. O abrigo ficou mais fechado, mas a fumaça começou a se acumular sob a pele. Ele abriu uma fenda junto à pedra mais alta. O vento levou a fumaça e trouxe pequenas partículas de neve.
 
@@ -142,7 +136,7 @@ Sefter ajudou a firmar os galhos. O abrigo ficou mais fechado, mas a fumaça com
 
 Nefestra olhou para ele.
 
-— Eu vi as marcas quando fui buscar água ontem.
+— Eu vi as marcas quando fui buscar neve hoje cedo.
 
 — É grande.
 
@@ -156,19 +150,19 @@ Nefestra olhou para ele.
 
 — E se acertar? Vai arrastar um bicho desse com essa perna?
 
-Sefter encarou o saco de comida. Imaginou a carne assando perto do fogo, Litara pedindo a parte mais macia, Nefestra podendo comer sem fingir que já estava satisfeita. Imaginou também Kedran olhando as marcas, escolhendo um lugar para esperar e dizendo que a caça se perdia quando o caçador confundia fome com pressa.
+Sefter encarou o saco de comida e imaginou a carne assando, Litara pedindo a parte mais macia, Nefestra comendo sem fingir que já estava satisfeita.
 
 — Posso trazer só uma parte — respondeu.
 
 Nefestra aproximou-se da entrada e olhou a neve caindo quase na horizontal.
 
-— Sef, se escurecer e você não voltar, eu não posso sair atrás de você e deixar a Litara.
+— Se escurecer e você não voltar, eu não vou atrás. Não vou mesmo. Alguém tem que ficar com ela.
 
 — Volto.
 
 — Então não vai longe. Olha essa neve.
 
-A frase saiu mais triste do que zangada. Sefter ficou parado com o arco curto nas mãos. Era o mesmo que levara nas primeiras caçadas com o pai. Depois da ferida na coxa, mal conseguira puxar a corda sem se desequilibrar. Testou-a ali dentro, com o pé bom apoiado na pedra. Conseguiu chegar ao fim do movimento, embora a dor subisse pela perna.
+Sefter ficou parado com o arco curto nas mãos, o mesmo das primeiras caçadas com o pai, e testou a corda com o pé bom apoiado na pedra. Conseguiu chegar ao fim do movimento, embora a dor subisse pela perna.
 
 — Vou até a árvore de casca arrancada — disse. — Se ele ainda estiver lá, tento. Se não estiver, volto.
 
@@ -182,7 +176,7 @@ A cátila ergueu a cabeça ao ouvir o nome. Sefter coçou-lhe a nuca e fez um ge
 
 Sefter aceitou a ajuda. Precisou sentar e esticar a perna enquanto Nefestra prendia o pano novo usando o joelho para firmar a ponta. Ele quis dizer que sabia fazer sozinho. Lembrou de como o pai costumava corrigir seus nós e ficou calado até a prima terminar.
 
-Quando saiu, o vento lhe bateu no rosto com tanta força que precisou baixar a cabeça. Contou mentalmente as árvores até a que tinha a casca ferida. Ali encontrou mais marcas e um caminho pisado pelo brastel entre os pinhos. O animal havia descido até a margem de um barranco e seguido em direção a uma faixa de arbustos baixos, onde a neve cobria as bagas de inverno.
+Quando saiu, o vento lhe bateu no rosto com tanta força que ele precisou enfiar o queixo na gola e caminhar olhando as próprias botas. Contou as árvores até a de casca ferida. Ali encontrou mais marcas e um rasto fundo entre os pinhos, que descia até a margem de um barranco e seguia para uma faixa de arbustos baixos, onde as bagas de inverno apareciam escuras sob a neve.
 
 Sefter escolheu um tronco caído para apoiar o arco e esperou.
 
@@ -216,21 +210,13 @@ Tentou uma vez. A mão alcançou a raiz, o ombro suportou parte do corpo e a bot
 
 Ficou respirando com dificuldade, a testa encostada na parede fria.
 
-Lembrou do dia em que Kedran o tirara de uma água congelada, anos antes, segurando-o pela gola até que ambos tombassem na margem. Naquele tempo achara humilhante precisar da ajuda do irmão. Agora teria trocado qualquer coisa para ouvir a voz dele acima da pedra, dizendo que havia escolhido um lugar idiota para pisar.
+Lembrou do alargamento do sarnak, de Kedran deitado no gelo atrás dele, puxando a corda e xingando baixo. Na hora achara que teria dado conta sozinho. Agora teria trocado qualquer coisa para ouvir a voz dele acima da pedra, dizendo que ele havia escolhido um lugar idiota para pisar.
 
-Tentou outra vez, passando a tira de couro por uma raiz baixa para ter onde se apoiar. O nó aguentou no começo. Quando ergueu o corpo, o couro ressecado se rompeu e ele caiu de lado, batendo a cabeça na rocha.
-
-O céu clareou por um instante. Depois ficou escuro nas bordas.
-
-Sefter apertou os olhos, esperando que a tontura passasse. Não sabia quanto tempo ficara ali. O vento aumentava e já não enxergava as marcas por onde descera. Estendeu os dedos para recolher o pedaço de couro e descobriu que mal sentia a ponta deles.
-
-Precisava voltar. Tinha prometido chegar antes da noite, e a luz sobre a encosta já estava pior.
-
-Arrastou-se até o ponto mais estreito do vão, onde duas pedras quase se encontravam. Conseguiu apoiar o pé bom contra uma e as costas contra a outra. A posição lhe deu altura suficiente para alcançar a raiz com as duas mãos. Empurrou o corpo para cima aos poucos, interrompendo a subida toda vez que a perna ferida tremia. Quando a mão passou da borda, encontrou um galho fino, que se partiu. A queda teria sido maior se ele não tivesse prendido o cotovelo contra a pedra.
+Amarrou na raiz a tira com que arrastara a lenha, mas o couro ressecado se rompeu na primeira tentativa de se içar, e ele caiu de lado, batendo a cabeça na rocha. Quando a tontura passou, o vento tinha aumentado, a luz sobre a encosta estava pior e ele mal sentia a ponta dos dedos. Arrastou-se até o ponto mais estreito do vão, apoiou o pé bom numa pedra e as costas na outra, e foi empurrando o corpo para cima aos poucos até alcançar a raiz com as duas mãos. Quando a mão passou da borda, o galho fino que encontrou se partiu, e o cotovelo preso na pedra foi tudo que o impediu de cair.
 
 Ficou pendurado, sem conseguir terminar.
 
-Foi então que ouviu um ruído acima, curto e áspero. Uma sombra se moveu na neve, e Sefter pensou primeiro no brastel. Mas o focinho que apareceu sobre a borda era pequeno, escuro e conhecido.
+Acima dele alguma coisa raspou a neve, curta e áspera. Uma sombra se moveu na neve, e Sefter pensou primeiro no brastel. Mas o focinho que apareceu sobre a borda era pequeno, escuro e conhecido.
 
 — Bera?
 
@@ -248,7 +234,7 @@ A cátila lambeu a manga molhada. Sefter tentou rir e acabou tossindo.
 
 Quando conseguiu ficar de pé, faltava-lhe o galho de apoio. Cortou uma vara baixa com a faca, apoiou o peso nela e começou a caminhar. Não encontrou a flecha nem o arco. Também não viu mais o brastel. A neve cobrira as marcas de fuga, as dele e as da caça. Só Bera parecia saber em que direção ficava o abrigo.
 
-Caminharam devagar. A cada rajada, Sefter precisava parar e esperar que a visão deixasse de ser uma faixa branca sem árvores. A cátila parava junto dele e tornava a avançar quando ele mexia a bota. Em duas ocasiões, Sefter achou que estavam andando em círculos. Na terceira, viu a pedra escura onde haviam apoiado a primeira pele e reconheceu a entrada.
+Caminharam devagar, dentro de um branco que não tinha céu nem chão. A cada rajada Sefter parava, esperando que uma árvore surgisse de novo, e a cátila parava junto, encostada na sua canela, até ele mexer a bota. Duas vezes achou que andavam em círculos. Na terceira, viu a pedra escura onde tinham apoiado a primeira pele e reconheceu a entrada.
 
 Nefestra veio até eles tão depressa que quase escorregou.
 
@@ -290,7 +276,7 @@ Sefter olhou para o nó de três cores. Tinha a marca da pele apertada embaixo, 
 
 A menina roçou o polegar na lã, mas não tentou puxá-la. Nefestra a acomodou melhor e foi buscar a última comida.
 
-Partiu o pedaço de raiz em porções minúsculas. Os grãos que sobravam já estavam de molho na água morna da tigela. Um pedaço foi para Litara, junto de água morna, para que conseguisse engolir. Sefter recusou o seu. Nefestra também não quis.
+Partiu o pedaço de raiz em porções minúsculas. As raspas já estavam de molho na água morna da tigela. Um pedaço foi para Litara, junto de água morna, para que conseguisse engolir. Sefter recusou o seu. Nefestra também não quis.
 
 — Você precisa comer — disse Sefter.
 
@@ -302,7 +288,7 @@ A prima olhou o rosto dele, arranhado pela pedra, e colocou a própria parte ao 
 
 — Eu não tenho fome agora.
 
-Nefestra insistiu em guardar a menor porção, mas, quando Litara começou a chorar fraco por causa da tosse, desfez a raiz e o resto dos grãos já amolecidos na água morna e ofereceu à menina. Ela conseguiu engolir um pouco antes de adormecer.
+Nefestra insistiu em guardar a menor porção, mas, quando Litara começou a chorar fraco por causa da tosse, desfez a raiz e o resto das raspas na água morna e ofereceu à menina. Ela conseguiu engolir um pouco antes de adormecer.
 
 O saco ficou vazio.
 
@@ -316,7 +302,7 @@ Ela continuou ajeitando a pele.
 
 — Pra procurar o Kedran.
 
-Nefestra virou o rosto devagar. A expressão que tinha não era de surpresa. Era o cansaço de alguém que passara o dia inteiro esperando que ele dissesse aquilo.
+Nefestra virou o rosto devagar. Não parecia surpresa, só cansada, com a cara de quem esperou o dia inteiro por aquilo.
 
 — Você mal chegou vivo até aqui, Sef.
 
@@ -328,19 +314,11 @@ Sefter sentiu o frio do vão de pedra voltar por dentro da roupa.
 
 — Eu preciso saber.
 
-— Eu também queria voltar pra buscar a minha mãe. Nem sei se ainda tá onde caiu. Mas olha pra Litara. Como vou levar ela até lá?
+— Eu também queria voltar pra buscar a minha mãe, e nem sei se ela ainda tá onde caiu. — Nefestra dobrava o pano sujo para guardá-lo longe de Litara, como a mãe fazia com toda roupa molhada. — Olha pra pequena. Como é que eu levo ela até lá?
 
-Ele olhou para ela. Nefestra tinha os olhos vermelhos, mas não chorava. Falava enquanto dobrava o pano sujo para guardá-lo longe de Litara, o mesmo cuidado que Mentesra sempre tivera com roupas molhadas.
+— Ele ficou por mim. Se eu tivesse uma perna boa...
 
-— Ele ficou lá por mim — disse Sefter. — Se eu tivesse uma perna boa...
-
-— Se você tivesse duas, o Kedran ia mandar você correr do mesmo jeito.
-
-— Você não sabe.
-
-— Eu ouvi ele mandando.
-
-Sefter tentou se levantar, mais para fugir da conversa do que por necessidade. A coxa doeu, e Nefestra não precisou tocá-lo para fazê-lo sentar outra vez.
+— Com duas pernas boas o Ked ia te mandar correr do mesmo jeito. Eu ouvi ele mandando.
 
 — Eu não vou deixar meu irmão lá — disse ele, agora mais baixo.
 
@@ -348,9 +326,9 @@ Nefestra se agachou perto de Litara.
 
 — Não tô dizendo pra esquecer o Kedran. Só não me deixa sozinha com ela, Sef.
 
-Sefter olhou as pedras que seguravam a pele, lembrando das que Nefestra carregara para cobrir o pai. Ela ainda nem tinha conseguido voltar para buscar a mãe. Ele ficou calado.
+Sefter olhou as pedras que seguravam a pele e lembrou das que ela carregara, uma de cada vez, para cobrir o pai. Ficou calado.
 
-Ele puxou a manga sobre o cordão.
+Sefter puxou a manga sobre o cordão.
 
 — Eu vou encontrar ele. Nem que leve a vida inteira.
 
@@ -358,13 +336,13 @@ Nefestra não respondeu. Levantou-se para olhar a abertura do abrigo. O vento ha
 
 Sefter se sentou para aliviar a coxa. Pela fresta que restara, via uma faixa de montanha descendo para além do bosque. Kedran tinha escolhido aquela direção quando ainda estavam juntos. Agora Sefter não sabia o que havia depois das cristas, só que o chão parecia baixar mais a cada vale.
 
-— Quando a neve der trégua, a gente desce mais — disse Nefestra, juntando os panos limpos. — Talvez encontre um lugar sem esse gelo todo.
+— Quando parar de nevar a gente desce mais — disse Nefestra, juntando os panos limpos. — Eu não quero mais esse gelo.
 
 — E se aparecer outro posto?
 
 Ela olhou para a entrada.
 
-— A gente não entra. Procura um caminho entre as árvores. Nem que demore.
+— A gente não entra. Nunca mais. Vai pelo meio das árvores, mesmo que demore um monte.
 
 — O Kedran saberia por onde ir.
 
@@ -374,7 +352,7 @@ Sefter olhou para a pouca luz que entrava. Não via o sol naquela nevasca, mas l
 
 — Tá. A gente desce — concordou. — Mas não vai ser pela estrada daquela bandeira.
 
-Quando a noite chegou, Nefestra saiu para buscar neve limpa. A fogueira estava tão baixa que já não aquecia água suficiente para os dois e para Litara. Encontrou uma pequena reserva protegida entre duas pedras e encheu a tigela. Ao se levantar, viu alguém parado entre os pinhos, muito acima da trilha.
+Quando a noite chegou, Nefestra saiu para buscar neve limpa, porque a fogueira estava tão baixa que mal dava água morna para os três. Achou uma reserva protegida entre duas pedras e encheu a tigela, com os dedos doendo através do pano. Ao se levantar, viu alguém parado entre os pinhos, muito acima da trilha.
 
 A figura era distante. Estava do outro lado de um trecho de floresta onde a neve passava em faixas grossas, ocultando as pernas e parte do casaco. Nefestra não conseguiu reconhecer cor de roupa, rosto ou altura. Ficou olhando até que o vento soprou mais forte e as árvores esconderam aquele lugar.
 
@@ -414,7 +392,9 @@ Sefter ficou olhando a abertura por alguns instantes. Depois apoiou a faca ao al
 
 — Não encosta demais.
 
-Nefestra fez um som cansado de concordância. Era o tipo de instrução que Kedran costumava dar quando se preocupava e não sabia dizer de outro jeito. Sefter percebeu a semelhança no mesmo instante e virou o rosto para a parede.
+— Tá falando igual o Ked — disse Nefestra, sem levantar os olhos.
+
+Sefter virou o rosto para a parede.
 
 Litara tossiu. Depois tornou a tossir, mais fraco, sem conseguir virar o corpo de lado. Nefestra se deitou perto dela e a apoiou contra o peito, segurando a nuca da menina com a mão boa. O corpo pequeno tremia sob a pele, mas o rosto parecia ter perdido a cor. A febre vinha e ia de um jeito que nenhum deles sabia acompanhar.
 
@@ -442,7 +422,7 @@ Costumava bastar aquilo. Mesmo cansada, Litara tirava a pele do rosto e respondi
 
 A pequena não puxou o cobertor.
 
-Nefestra descobriu-lhe o rosto. A menina olhava para algum ponto próximo da gola dela, sem acompanhar a mão que se movia. O que saía de sua boca era um choro fraco, tão diferente das gargalhadas que enchiam a antiga casa que Nefestra levou um instante para reconhecê-lo como dela.
+Nefestra descobriu-lhe o rosto. A menina olhava para algum ponto próximo da gola dela, sem acompanhar a mão que se movia. O que saía de sua boca era um choro fraco, tão diferente das gargalhadas que enchiam a ravina que Nefestra levou um instante para reconhecê-lo como dela.
 
 — Não, pequena. Olha pra mim.
 

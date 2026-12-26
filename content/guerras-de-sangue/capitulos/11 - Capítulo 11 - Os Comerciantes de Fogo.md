@@ -76,9 +76,9 @@ Kharvok caminhou até ele. A cada passo, a roda parecia abrir-se sem que ningué
 
 — Sim, Voz.
 
-O garoto manteve a cabeça baixa. Quem falou em seguida foi um homem de olhos fundos, sentado junto à fogueira.
+O garoto manteve a cabeça baixa.
 
-Torgun estava sentado perto da fogueira, magro, com pintura negra em volta dos olhos. Entre os Tondrar, diziam que corria como fome em dia de porta aberta.
+Torgun estava sentado perto da fogueira, magro, de olhos fundos cercados de pintura negra. Entre os Tondrar, diziam que corria como fome em dia de porta aberta.
 
 — Sem Fendelar, teremos que caçar mais.
 
@@ -206,7 +206,7 @@ Kharvok não se moveu.
 
 Kharvok olhou para os homens ao redor antes de voltar a Rendar.
 
-— O que propõe? — perguntou Kharvok.
+— O que propõe?
 
 Rendar olhou para a fogueira.
 
@@ -437,7 +437,7 @@ Rendar ergueu a voz antes que alguém disparasse.
 
 — Eles não vieram atacar!
 
-Os Tondrar pararam primeiro. Depois os Buldar. Por último, os Glydar. Não como um exército único. Ainda não. Havia distância entre eles, desconfiança, ódio velho e contas abertas. As lanças Tondrar apontavam um pouco para todos. Os Buldar mantinham formação suficiente para proteger Nynestra de qualquer lado. Os Glydar observavam cada pedra como se procurassem água onde não havia.
+Os Tondrar pararam primeiro. Depois os Buldar. Por último, os Glydar. Ainda eram muitos, e não um. Havia distância entre eles, desconfiança, ódio velho e contas abertas. As lanças Tondrar apontavam um pouco para todos. Os Buldar mantinham formação suficiente para proteger Nynestra de qualquer lado. Os Glydar observavam cada pedra como se procurassem água onde não havia.
 
 Mas os quatro povos estavam ali. Rendar gastara os cinco dias desde a Boca Seca acertando o encontro por mensageiros de carga e guias. Nynestra, Torgun e Ossar tinham aceitado trazer representantes por caminhos separados. Nenhum prometera uma guerra. Haviam prometido estar diante dos Vendrar à mesma hora. Por enquanto, bastava.
 

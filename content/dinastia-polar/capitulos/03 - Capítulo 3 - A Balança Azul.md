@@ -6,13 +6,11 @@ Na noite anterior, diante dos guardas, Kalan dissera que iria à Casa da Perman�
 
 O torneio começava a mudar Kaeliran antes mesmo de trazer qualquer campeão. Uma carroça passou carregada de caixotes protegidos por tecido encerado, seguida por dois tarraks com sacos presos dos dois lados do corpo. Os condutores não eram de Maruva, e um deles perguntou onde ficava o acesso para Roven sem sequer diminuir o passo. Kalan apontou o caminho enquanto continuava andando. Mais adiante, homens descarregavam barris diante de uma venda que normalmente só recebia mercadoria uma vez a cada poucos dias.
 
-A Casa da Permanência de Maruva ocupava uma construção antiga de pedra, comprimida entre uma oficina e moradias que haviam crescido sobre parte de sua parede lateral. Acima da entrada, duas raízes de pedra se encontravam sob o símbolo do Culto da Raiz Eterna. Uma perdera a ponta havia anos, e a outra servia de apoio para um varal quando ninguém do Culto estava olhando.
+A Casa da Permanência de Maruva ocupava uma construção antiga de pedra, comprimida entre uma oficina e moradias que haviam crescido sobre parte de sua parede lateral. Acima da entrada, duas raízes de pedra se encontravam sob o símbolo do Culto da Raiz Eterna. Uma perdera a ponta havia ciclos, e a outra servia de apoio para um varal quando ninguém do Culto estava olhando.
 
 Kalan chegou antes da abertura e encontrou três pessoas esperando: uma mulher com uma criança adormecida no colo, um velho com uma caixa de documentos amarrados com barbante e um rapaz que ele conhecia de vista e que fingiu não conhecê-lo assim que percebeu que os dois haviam ido resolver assuntos de Permanência na mesma manhã.
 
 Uma porta lateral se abriu pouco depois, e uma mulher varreu parte da entrada e voltou para dentro sem dirigir uma palavra à fila. Outros funcionários chegaram carregando livros, embrulhos de comida e uma quantidade de mau humor que parecia necessária ao trabalho. Por fim, uma placa foi pendurada na porta, e Kalan entrou com os demais.
-
-Kalan entrou com os demais.
 
 O salão era comprido, estreito e frio. Três mesas de atendimento ocupavam um dos lados, e do outro havia bancos de madeira polidos pelo uso. Atrás dos funcionários, prateleiras cobriam quase toda a parede, carregadas de caixas, livros grossos, rolos de papel e tábuas numeradas que pareciam capazes de guardar a vida de metade de Maruva.
 
@@ -130,7 +128,7 @@ O funcionário que carregava as caixas respondeu de dentro da sala, e Sovar foi 
 
 Kalan parou. Roven ficava embaixo de Vardeno. Olhou para a porta, depois para a estante. Não tinha planejado aquilo.
 
-Voltou pelo salão como se tivesse esquecido alguma coisa e passou pela mesa de Sovar. Ninguém o chamou. Seguiu até a estante mais distante, onde os nomes dos setores estavam marcados em pequenas placas. Encontrou Vardeno primeiro e, logo abaixo, Roven.
+Voltou pelo salão com ar de quem esquecera alguma coisa e passou pela mesa de Sovar. Ninguém o chamou. Seguiu até a estante mais distante, onde os nomes dos setores estavam marcados em pequenas placas. Encontrou Vardeno primeiro e, logo abaixo, Roven.
 
 A caixa estava ali.
 
@@ -250,7 +248,7 @@ No controle da Cidade Interna, Kalan apresentou novamente a identificação. O f
 
 Kalan entrou.
 
-A Cidade Interna sempre o incomodava. Trabalhadores, servidores, comerciantes e guardas enchiam as ruas, mas havia espaço para todos passarem sem se espremer, e até perto das casas maiores havia jardins onde as árvores cresciam sem invadir as fundações. Água corria por canais limpos, e algumas fontes serviam apenas de enfeite, o que mais incomodava Kalan. Em Maruva, Tair passara a manhã anterior enfrentando fila para conseguir água para quatro pessoas, e ali a água caía de uma escultura para outra sem que ninguém se abaixasse para encher um recipiente.
+A Cidade Interna sempre o incomodava. Ali ninguém precisava espremer o ombro para deixar o outro passar, e as árvores cresciam ao lado das casas grandes sem rachar fundação nenhuma. O que mais o incomodava eram as fontes. Na manhã anterior, Tair enfrentara fila em Maruva para levar água a quatro pessoas, e ali ela caía de uma escultura para outra sem que ninguém se abaixasse para encher um pote.
 
 Num dos canais antigos, a água passava por blocos de pedra escura muito mais velhos que a fonte erguida sobre eles. Kalan já tinha reparado, outras vezes, num sinal quase apagado numa dessas pedras: um pequeno quadrado aberto na parte inferior, sustentado por três traços curtos. Alguém havia raspado o desenho até transformá-lo em cicatriz, e uma placa mais nova, dedicada às obras de Nerya Polar, ocupava o espaço logo acima.
 
@@ -278,7 +276,7 @@ Kalan ajustou a bolsa no ombro.
 
 — Não. Por isso ainda estou irritado.
 
-Cairon era largo, de braços grossos e cabelos quase inteiramente grisalhos, com uma mancha de tinta que nunca saía do indicador. Falava com alguém enquanto conferia outra coisa, como se pudesse dividir a atenção em pedaços sem perder nenhum, e conhecia Kalan havia tempo suficiente para perceber quando uma desculpa era verdadeira, quando era ruim e quando seria melhor não perguntar.
+Cairon era largo, de braços grossos e cabelos quase inteiramente grisalhos, com uma mancha de tinta que nunca saía do indicador. Falava com alguém enquanto conferia outra coisa, dividindo a atenção sem perder pedaço nenhum, e conhecia Kalan havia tempo suficiente para perceber quando uma desculpa era verdadeira, quando era ruim e quando seria melhor não perguntar.
 
 — Foi assunto da casa — disse Kalan. — Precisei resolver antes do turno.
 

@@ -6,15 +6,13 @@ Foi rápido demais para Selina segurar: um instante de peso morto contra o corpo
 
 Ninguém foi atrás. Tair virou a cabeça tarde demais, o rosto ainda molhado, incapaz de decidir para que lado o corpo deveria se mover primeiro. Selina deu dois passos e parou. O Pátio já estava cheio demais de gente saindo, e Elis conhecia cada rua daquela cidade melhor do que qualquer guarda que pudesse mandar atrás dela.
 
-Selina ficou na entrada da multidão, olhando por onde Elis desaparecera. Não mandou nenhum guarda atrás: a menina conhecia Maruva melhor do que os homens que poderiam alcançá-la.
-
 O Pátio de Namar estava voltando ao normal.
 
-Era a parte que Selina não conseguia deixar de notar, mesmo com o corpo ainda duro de segurar Elis, mesmo com o nome de Kalan ainda ecoando atrás dos ouvidos. Os arqueiros já recolhiam os arcos. Um funcionário da Permanência dobrava o pergaminho de Hadris com o cuidado de qualquer documento arquivado. A multidão se movia para as saídas em conversas baixas, algumas pessoas já falando do preço do grão, de uma disputa entre casas menores, como se o que tinham visto fosse só um intervalo na tarde.
+Era a parte que Selina não conseguia deixar de notar, mesmo com o corpo ainda duro de segurar Elis, mesmo com o nome de Kalan ainda ecoando atrás dos ouvidos. Os arqueiros já recolhiam os arcos. Um funcionário da Permanência dobrava o pergaminho de Hadris com o cuidado de qualquer documento arquivado. A multidão se movia para as saídas em conversas baixas, algumas pessoas já falando do preço do grão, de uma disputa entre casas menores, já de volta à tarde de sempre.
 
 Kalan continuava ali, preso à faixa, três hastes atravessando o peito, e o Pátio já tinha decidido seguir em frente sem ele.
 
-Alguém trouxe uma maca. Selina reconheceu o procedimento de praxe: o corpo desamarrado com cuidado profissional, levado para uma das salas de preparo encostadas no muro do Pátio. Ela seguiu. Tair seguiu, sem dizer nada. Orel foi atrás, ainda repetindo o nome de Kalan em voz baixa, como se parar significasse aceitar que não haveria resposta.
+Alguém trouxe uma maca. Selina reconheceu o procedimento de praxe: o corpo desamarrado com cuidado profissional, levado para uma das salas de preparo encostadas no muro do Pátio. Ela seguiu. Tair seguiu, sem dizer nada. Orel foi atrás, ainda repetindo o nome de Kalan em voz baixa, sem coragem de parar e aceitar o silêncio.
 
 Dareth não estava mais lá quando ela olhou para trás. Não perguntou onde tinha ido.
 
@@ -22,9 +20,9 @@ A sala de preparo era pequena, iluminada por uma única fresta alta, cheirando a
 
 Selina estava habituada a registrar mortes. Sabia o que cada funcionário precisava fazer, de que assinaturas dependiam os funerais, em que livro se lançava a causa. Mas Kalan, agora deitado sem correntes, tinha só dezessete ciclos. Havia calos nas mãos, um risco antigo na palma e o rosto de quem ainda não acabara de crescer. Nenhum formulário tornava aquilo mais fácil de olhar.
 
-A lembrança de ter dito «dessa gente» voltou. Selina olhou para as mãos do rapaz e não encontrou desculpa para a expressão.
+A lembrança de ter dito «essas famílias» voltou. Selina olhou para as mãos do rapaz e não encontrou desculpa para a expressão.
 
-Tair chorava perto da porta, o corpo inteiro tenso como se a tristeza procurasse um lugar para virar outra coisa. Orel ficou junto à mesa e, de vez em quando, soltava um som comprido, quase um uivo baixo. Em algum momento ele se afastou até a estante de panos limpos, pegou um, voltou. Ninguém prestou atenção.
+Tair chorava perto da porta, o corpo inteiro tenso, a tristeza virando outra coisa. Orel ficou junto à mesa e, de vez em quando, soltava um som comprido, quase um uivo baixo. Em algum momento ele se afastou até a estante de panos limpos, pegou um, voltou. Ninguém prestou atenção.
 
 Karesis chegou pouco depois, parado perto da porta, sem se aproximar da mesa.
 
@@ -40,7 +38,7 @@ Selina não teve vontade de suavizar.
 
 — Os terrenos funerários reconhecidos dentro das muralhas são reservados a quem pertence formalmente à Raiz. Nulares são sepultados fora.
 
-Ela conhecia a regra havia anos. Nunca tinha precisado dizer em voz alta na frente de alguém que amava a pessoa enterrada.
+Ela conhecia a regra havia ciclos. Nunca tinha precisado dizer em voz alta na frente de alguém que amava a pessoa enterrada.
 
 Tair ficou olhando para ela por um segundo, esperando que acrescentasse uma exceção, um caminho. Não veio nenhum.
 
@@ -50,7 +48,7 @@ Ninguém respondeu.
 
 — Ele nasceu aqui! Trabalhou aqui, carregou carga, pagou o que vocês cobravam! — A voz de Tair falhou, mas ele continuou. — Que é que ele fez pra nem poder ser enterrado perto de casa?
 
-Aquilo pesou. Selina não teve resposta moral para dar, só a regra, pequena e insuficiente, como as regras costumavam ser quando alguém finalmente perguntava por que existiam.
+Selina não teve resposta para dar, só a regra.
 
 — Tair — Karesis disse, dando um passo à frente.
 
@@ -58,7 +56,7 @@ Aquilo pesou. Selina não teve resposta moral para dar, só a regra, pequena e i
 
 Karesis parou onde estava.
 
-— Você era o responsável dele — Tair continuou, virando o corpo inteiro na direção dele, como se tivesse encontrado onde descarregar. — Onde você estava quando prenderam ele? Onde você estava quando leram a sentença? Onde você estava agora há pouco, quando as flechas saíram?
+— Você era o responsável dele — Tair continuou, virando o corpo inteiro na direção dele. Tinha achado onde descarregar. — Onde você estava quando prenderam ele? Onde você estava quando leram a sentença? Onde você estava agora há pouco, quando as flechas saíram?
 
 Karesis não disse nada.
 
@@ -258,7 +256,7 @@ Agora os dois sabiam o que era.
 
 Caeren estava parado perto da porta dos aposentos de Vetarius quando Dareth chegou.
 
-— Ia falar com meu pai — disse, rápido demais, como se a frase já estivesse pronta havia um tempo.
+— Ia falar com meu pai — disse, rápido demais, com a frase pronta havia tempo.
 
 Dareth passou por ele sem responder. Caeren não fez esforço nenhum para sair dali quando a porta se fechou. Só recuou um passo, o suficiente para continuar ouvindo.
 
@@ -272,7 +270,7 @@ O homem sentiu a mudança antes de qualquer palavra ser dita.
 
 Restaram só os dois.
 
-— Eu assinei — Vetarius disse primeiro, como se aquilo resolvesse alguma coisa.
+— Eu assinei — Vetarius disse primeiro.
 
 — Chegou tarde.
 
@@ -352,7 +350,7 @@ O rosto de Vetarius avermelhou. Bateu o copo na mesa, com mais força do que qua
 
 — Eu sei.
 
-Isso pareceu piorar tudo: não havia desrespeito formal para punir, só uma resposta simples demais para a fúria dele.
+Isso pareceu piorar tudo.
 
 — Você assumiu um compromisso diante de toda Kaeliran! A Dinastia inteira se preparou para acompanhá-lo! — Vetarius avançou um passo. — Não vou permitir que abandone essa responsabilidade pela morte de um Nular condenado por furto!
 
@@ -388,7 +386,7 @@ Alguma coisa mudou no rosto de Vetarius. Não era mais raiva. Era mais próxima 
 
 — O que aconteceu com você? — perguntou, e a raiva mal escondia o afeto que restava.
 
-— Vinte anos — Dareth disse.
+— Vinte ciclos — Dareth disse.
 
 Só isso.
 

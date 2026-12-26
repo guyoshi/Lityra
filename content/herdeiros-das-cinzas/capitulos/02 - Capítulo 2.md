@@ -2,7 +2,7 @@ O pau de Kedran bateu no gelo três vezes e devolveu três sons diferentes, o pr
 
 — Qual dos três você pisaria? — perguntou Kedran, e esperou, com o queixo apoiado no cabo do pau.
 
-Sefter olhou os três lugares sem tirar as mãos de baixo dos braços. Eram três manchas na curva larga do rio, todas do mesmo cinza de pano molhado, e a única diferença que ele via era uma risca fina e azulada na do meio, como a veia de um pulso, que corria por baixo do gelo e sumia. O sol tinha aparecido pela primeira vez em muitos dias, baixo e de lado, por cima das colinas da outra margem, e a superfície inteira do rio brilhava com um brilho de faca limpa que fazia os olhos lacrimejar. Atrás deles, numa pele estendida sobre a neve da margem, Litara arrumava as orelhas de Bera uma de cada vez, com a seriedade de quem conserta um defeito de nascença, e a cátila aguentava aquilo de olhos fechados, deitada de lado, já sem o tremor dos primeiros dias. A luva direita da menina tinha caído duas vezes pelo caminho, e Kedran acabara prendendo-a à manga com um fio de lã. Ela já procurava uma maneira de soltar o fio. A tosse da vovó tinha atravessado a noite inteira, curta e seca, e de manhã a tia Mentesra, que não dormira, mandara os dois irmãos para o rio com a menina e a cátila, em nome do silêncio da casa.
+Sefter estudou os três lugares sem tirar as mãos de baixo dos braços. Eram três manchas na curva larga do rio, todas do mesmo cinza de pano molhado, e a única diferença que ele via era uma risca fina e azulada na do meio, como a veia de um pulso, que corria por baixo do gelo e sumia. O sol tinha aparecido pela primeira vez em muitos dias, baixo e de lado, por cima das colinas da outra margem, e a superfície inteira do rio brilhava com um brilho de faca limpa que fazia os olhos lacrimejar. Atrás deles, numa pele estendida sobre a neve da margem, Litara arrumava as orelhas de Bera uma de cada vez, com a seriedade de quem conserta um defeito de nascença, e a cátila aguentava aquilo de olhos fechados, deitada de lado, já sem o tremor dos primeiros dias. A luva direita da menina tinha caído duas vezes pelo caminho, e Kedran acabara prendendo-a à manga com um fio de lã. Ela já procurava uma maneira de soltar o fio. A tosse da vovó tinha atravessado a noite inteira, curta e seca, e de manhã a tia Mentesra, que não dormira, mandara os dois irmãos para o rio com a menina e a cátila, em nome do silêncio da casa.
 
 — O do meio — disse Sefter.
 
@@ -72,7 +72,7 @@ Sefter disparou pela margem, porque o pé dele ainda lembrava a veia azul. Pelo 
 
 — Não, não vem para cá. Fica aí. Fica com a cátila, que ela sabe o que faz.
 
-Ele parou entre dois troncos do pinhal e olhou.
+Ele parou entre dois troncos do pinhal.
 
 A curva de cima fazia o rio estreitar entre pedras, e o gelo avançava ali em lajes tortas, uma delas projetada sobre a água preta como uma língua. Alguém estava deitado de bruços nessa laje, com os braços esticados à frente e um gancho de osso preso a um cabo comprido, e uma corda saía da cintura dessa pessoa, atravessava o gelo e a margem e dava uma volta no tronco de um pinheiro novo, perto de onde Sefter estava. Na neve, ao pé do pinheiro, Litara tentava passar ao lado de Bera, que se sentava no caminho dela com um ar de guarda que decidiu não tomar partido. A cátila olhava para a moça da laje e não rosnava.
 
@@ -88,7 +88,7 @@ Sefter atravessou a neve num trote de quem fora pego fazendo alguma coisa errada
 
 — Não ajuda — disse Sefter. — A moça pesca, e você fica quieta. — Pôs a menina de pé ao lado de Bera e lhe apontou um dedo. — Se sair daí, eu conto para a vovó.
 
-Litara, que conhecia aquela ameaça havia tempo bastante para saber que nunca era cumprida, sentou-se na neve com ar de quem faz um favor. Sefter se aproximou do pinheiro, devagar, e olhou o que a moça tentava alcançar.
+Litara, que conhecia aquela ameaça havia tempo bastante para saber que nunca era cumprida, sentou-se na neve com ar de quem faz um favor. Sefter se aproximou do pinheiro para ver o que a moça tentava alcançar.
 
 Era um cesto de varas finas amarradas com tira de couro cru, preso por um cordão a uma estaca que o rio tinha arrancado, e estava encaixado debaixo do beiço da laje, balançando com a corrente. Faltava um braço para o gancho chegar. A corda da cintura dela estava esticada até o limite, vibrando a cada vez que ela avançava um palmo, e Sefter entendeu que o problema era o comprimento, e que ela já tinha chegado ao fim.
 
@@ -96,11 +96,9 @@ Era um cesto de varas finas amarradas com tira de couro cru, preso por um cordã
 
 — Eu sei quanto falta, obrigada.
 
-Então ela virou o rosto, só de lado, e olhou por cima do ombro. Tinha uma mancha de neve na bochecha e o cabelo preso no alto da cabeça numa massa de cachos escuros, com duas tranças finas rente à têmpora, e os olhos eram castanhos e atentos, os de quem mede a distância de um pulo. Devia ter a idade de Kedran, ou pouco menos. Usava um casaco de lã grossa em faixas de ferrugem e cinza, tecido, coisa que a família dele nunca tivera, e no pulso esquerdo, entre a manga e a luva sem dedos, um cordão trançado de três tiras, uma ferrugem, uma cinza e uma azul-escura. Olhou Sefter da cabeça às botas, e ele sentiu que a medida não lhe dava vantagem.
+Então ela virou o rosto, só de lado, por cima do ombro. Tinha uma mancha de neve na bochecha e o cabelo preso no alto da cabeça numa massa de cachos escuros, com duas tranças finas rente à têmpora, e os olhos eram castanhos e atentos, os de quem mede a distância de um pulo. Devia ter a idade de Kedran, ou pouco menos. Usava um casaco de lã grossa em faixas de ferrugem e cinza, tecido, coisa que a família dele nunca tivera, e no pulso esquerdo, entre a manga e a luva sem dedos, um cordão trançado de três tiras, uma ferrugem, uma cinza e uma azul-escura. Olhou Sefter da cabeça às botas, e ele sentiu que a medida não lhe dava vantagem.
 
 — Eu tenho corda — disse ele.
-
-Ela olhou a corda que ele trazia a tiracolo.
 
 — Quanto tem aí?
 
@@ -116,17 +114,23 @@ Sefter emendou a corda dele na ponta que sobrava com o nó que Kedran lhe ensina
 
 — Então não vai ser hoje que vai soltar, espero.
 
-Ela se arrastou para a frente, e a laje respondeu com um gemido grave que subiu por todo o gelo da curva. Sefter ficou com as duas mãos na corda, dando-a aos poucos, o pé no tronco, a respiração presa, e viu a moça estender o gancho, errar por um dedo, voltar e tentar de novo, devagar, sem pressa nenhuma. Abaixo dela, a água preta fazia barulho de couro sendo esticado. No terceiro lance o gancho pegou na alça do cesto e ela puxou, e o cesto veio pesado, brilhando, com a água escorrendo pelas varas e dois zírrios de barriga clara batendo lá dentro.
+Ela se arrastou para a frente, e a laje respondeu com um gemido grave que subiu por todo o gelo da curva. Sefter ficou com as duas mãos na corda, dando-a aos poucos, o pé no tronco, a respiração presa, e viu a moça estender o gancho, errar por um dedo, voltar e tentar de novo. No terceiro lance o gancho pegou na alça do cesto. Ela puxou, e o cesto não veio. A estaca arrancada tinha levado o cordão para baixo de uma raiz, e a cada puxão era a moça que escorregava mais um palmo na direção da água preta, com o cabo fugindo dos dedos.
 
-— Puxa! — disse ela. — Puxa mais!
+— Puxa! — disse ela. — Puxa comigo, que ele sai!
 
-— Estou puxando!
+Sefter já tinha o corpo jogado para trás quando lembrou do primeiro covo que armara com o irmão, partido ao meio porque ele achava que tudo saía na força.
 
-A laje estalou com um som de lenha verde. Sefter se jogou para trás com a corda no ombro, o tronco do pinheiro entre as botas, e sentiu a moça ser arrastada de bruços sobre o gelo, o cesto agarrado contra o peito, enquanto atrás dela a ponta da laje se soltava com um suspiro comprido e caía na água, e a água se fechava sobre ela com um barulho de pedra sendo engolida. A corda doeu nas mãos dele e não soltou. Ela chegou à margem de joelhos, arfando, com o cesto abraçado, e os dois ficaram um instante sentados na neve, sem ter o que dizer, enquanto os zírrios se debatiam e Bera inspecionava tudo com o nariz.
+— Se eu puxar, rasga, e você fica só com a alça na mão. Solta um pouco. Deixa ele descer e passa o cabo pelo outro lado da estaca.
+
+— Soltar? O jantar tá aí dentro!
+
+— Tá preso na raiz. Se não soltar, vai continuar preso na raiz.
+
+Ela o encarou por cima do ombro, com raiva, pelo tempo de duas respirações, e afrouxou. A corrente levou o cesto dois palmos para baixo, o cordão deu a volta na estaca e se soltou sozinho, e o cesto veio à tona brilhando, com a água escorrendo pelas varas e dois zírrios de barriga clara batendo lá dentro. A moça voltou de bruços pela laje com ele abraçado enquanto Sefter recolhia a corda, braço por braço, e os dois se sentaram na neve, arfando, enquanto Bera inspecionava tudo com o nariz.
 
 — Eu judê! — disse Litara.
 
-— Ajudou, sim — disse a moça, ainda recuperando o fôlego. — Quase veio junto com o cesto.
+— Ajudou, sim — disse a moça, ainda recuperando o fôlego. — Ficou bem quietinha, que é o que mais ajuda.
 
 Sefter, que ainda sentia o coração batendo nos dentes, levou dois dedos à testa e depois ao peito, como fazia depois de qualquer coisa que acabava melhor do que devia, e só quando abaixou a mão percebeu que ela o olhava. Ela tinha parado no meio do movimento de amarrar a tampa do cesto, com os dedos fechados em volta do cordão do pulso.
 
@@ -162,7 +166,7 @@ Levantou o pulso para mostrar o cordão trançado, e Sefter entendeu que cada um
 
 — A gente é Sem-Nome.
 
-— Eu sei. Basta olhar essas botas remendadas até o joelho. — Não disse como quem insulta. Disse como quem confere uma lista. — Eu te devo uma. Não gosto de ficar devendo.
+— Eu sei. Basta olhar essas botas remendadas até o joelho. — Não disse como quem insulta. Falava do jeito que se confere uma lista. — Eu te devo uma. Não gosto de ficar devendo.
 
 — Não deve nada.
 
@@ -188,7 +192,7 @@ Foi nesse instante que a voz veio de longe, rio acima, de mulher mais velha, cha
 
 — Não. — Pegou o cesto. — Não diz que me viu. Esconde isso. E não vem atrás.
 
-Foi por cima do gelo da margem, andando depressa e sem correr, rente às árvores onde a neve estava dura e guardava mal as pegadas, e Sefter ficou parado olhando-a diminuir entre os troncos, com o cesto no ombro e a laje que sobrara estalando atrás. Na curva ela não se virou. Ele ficou um tempo ainda com a mão no pulso, onde o cordão estava morno de outra pessoa.
+Foi por cima do gelo da margem, andando depressa e sem correr, rente às árvores onde a neve estava dura e guardava mal as pegadas, e Sefter ficou parado olhando-a diminuir entre os troncos, com o cesto no ombro e o gelo da curva estalando atrás. Na curva ela não se virou. Ele ficou um tempo ainda com a mão no pulso, onde o cordão estava morno de outra pessoa.
 
 — Ravira — disse, só para ver como soava.
 
@@ -212,7 +216,7 @@ Kedran vinha no sentido contrário, entre os troncos, a passos largos. Parou ao 
 
 — Ouvi. Não dava pra largar a corda naquele instante.
 
-Kedran levantou o rosto devagar. O olhar passou pela corda que Sefter trazia a tiracolo, dura de gelo e escura de água, e desceu para as palmas dele, esfoladas em duas riscas vermelhas.
+Kedran levantou o rosto. O olhar passou pela corda que Sefter trazia a tiracolo, dura de gelo e escura de água, e desceu para as palmas dele, esfoladas em duas riscas vermelhas.
 
 — Que corda é essa?
 
@@ -232,7 +236,7 @@ Kedran assentiu uma vez, e o canto da boca se mexeu e voltou ao lugar, mas o olh
 
 Sefter apertou o galho, sem encontrar outra desculpa.
 
-Kedran estendeu a mão que não segurava a irmã e tomou-o dele. Olhou rio acima, para a curva de onde Sefter tinha vindo, por tempo bastante para Sefter sentir o cordão sob a manga, e raspou com a ponta do galho a trilha atrás deles até a neve ficar lisa, mais do que precisava. Depois devolveu o galho e olhou para o rio, que ainda brilhava.
+Kedran estendeu a mão que não segurava a irmã e tomou-o dele. Olhou rio acima, para a curva de onde Sefter tinha vindo, por tempo bastante para Sefter sentir o cordão sob a manga, e raspou com a ponta do galho a trilha atrás deles até a neve ficar lisa, mais do que precisava. Depois devolveu o galho. O rio ainda brilhava.
 
 — Não tinha mais ninguém lá — disse.
 

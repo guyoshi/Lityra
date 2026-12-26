@@ -32,7 +32,7 @@ Não se permitiu pensar muito nisso. Colocou a caixa sobre a cama e abriu a tamp
 
 Selina reconstruíra como a caixa chegara a ela. Avisada por Karesis do risco de alagamento, Elis a tirara dos túneis e a escondera num vão alto de uma oficina de redes abandonada, atrás do mercado de Maruva. Só pouco antes da execução, depois das perguntas insistentes de Selina, revelara aquele esconderijo. Selina recuperara a caixa horas antes das flechas, sem encontrar a tempo nada que pudesse salvar Kalan.
 
-Organizou os documentos como organizava qualquer coisa: por data primeiro, depois por tipo, depois por relevância aparente. Espalhou-os sobre a cama em fileiras cuidadosas, cada canto alinhado com o seguinte. O cansaço pesava atrás dos olhos, mas o corpo conhecia aquele movimento havia décadas, e as mãos seguiram o ritual sem pedir permissão.
+Organizou os documentos como organizava qualquer coisa: por data primeiro, depois por tipo, depois por relevância aparente. Espalhou-os sobre a cama em fileiras cuidadosas, cada canto alinhado com o seguinte. O cansaço pesava atrás dos olhos, mas o corpo conhecia aquele movimento havia ciclos e ciclos, e as mãos seguiram o ritual sem pedir permissão.
 
 A maior parte era o que parecia ser: registros administrativos comuns, do tipo que passava pelas mãos de qualquer funcionário da Permanência sem levantar suspeita. Nascimentos registrados fora de prazo. Vínculos familiares reconhecidos ou desfeitos. Mudanças de residência entre bairros da Cidade Interna e da periferia. Consultas antigas sobre linhagem, das que famílias menores encomendavam para provar parentesco e herdar uma pequena propriedade ou justificar um casamento. Papel depois de papel de vida comum, sem nada que explicasse por que alguém mataria para impedir que aquilo fosse visto.
 
@@ -56,9 +56,9 @@ Alveris dissera, numa conversa qualquer, casual, do tipo que ninguém registra: 
 
 Ela voltou ao documento na mão.
 
-A petição fora registrada havia uns trinta e oito ciclos. Aleris declarava ter cerca de vinte e dois anos.
+A petição fora registrada havia uns trinta e oito ciclos. Aleris declarava ter cerca de vinte e dois ciclos.
 
-Selina fez a conta duas vezes, devagar, como se a primeira pudesse estar errada.
+Selina fez a conta duas vezes, devagar, desconfiando da primeira.
 
 Trinta e oito mais vinte e dois.
 
@@ -68,7 +68,7 @@ Ficou sentada, imóvel, olhando para o número.
 
 Agora não era mais apenas um nome parecido.
 
-Selina foi até a mesa de trabalho, onde guardava numa gaveta trancada cópias e anotações próprias sobre quase todas as figuras políticas relevantes de Kaeliran, o arquivo pessoal que uma mulher na posição dela mantinha havia anos sem justificar a ninguém. Trouxe para a cama tudo o que tinha sobre Alveris Polar.
+Selina foi até a mesa de trabalho, onde guardava numa gaveta trancada cópias e anotações próprias sobre quase todas as figuras políticas relevantes de Kaeliran, o arquivo pessoal que uma mulher na posição dela mantinha havia ciclos sem justificar a ninguém. Trouxe para a cama tudo o que tinha sobre Alveris Polar.
 
 Contratos antigos. Autorizações de comércio. Registros de propriedade.
 
@@ -104,8 +104,6 @@ E qualquer documento assim precisaria passar pelos sistemas registrários ligado
 
 Aquilo não provava que o Sumo Vigia atual tivesse criado Alveris. Não provava sequer que todo o Culto soubesse. Selina se obrigou a não ir além do que os papéis diziam: era o erro que sempre cobrava dos outros, a pressa de transformar uma lacuna em certeza porque a certeza era mais satisfatória.
 
-Se Aleris e Alveris eram o mesmo homem, alguém tivera de registrar a mudança. Sem o processo citado, não sabia quem o fizera nem com que fundamento.
-
 Foi então que o estômago dela apertou de um jeito diferente.
 
 Kalan podia ter passado por aquele mesmo documento.
@@ -126,13 +124,13 @@ Cada etapa, isolada, parecia correta. Só ao seguir o caminho inteiro aparecia a
 
 O problema seguinte era mais simples de formular e muito mais difícil de resolver: o que fazer com aquilo.
 
-Pensou em levar tudo a Vetarius. Era o caminho óbvio, o que teria seguido sem hesitar anos antes: apresentar as evidências ao soberano e deixar que ele decidisse o que fazer com um homem que talvez tivesse fraudado a própria identidade para chegar ao topo da hierarquia Polar.
+Pensou em levar tudo a Vetarius. Era o caminho óbvio, o que teria seguido sem hesitar ciclos antes: apresentar as evidências ao soberano e deixar que ele decidisse o que fazer com um homem que talvez tivesse fraudado a própria identidade para chegar ao topo da hierarquia Polar.
 
 Mas acabara de vê-lo agir tarde demais. Vira com os próprios olhos o pergaminho selado chegar depois das três flechas. Vetarius continuava acreditando que assinar um papel resolvia o problema que o papel descrevia, sem entender que o tempo entre a decisão e a ação era onde as pessoas morriam.
 
 Levar ao Culto estava fora de cogitação: o próprio Culto, ou alguém dentro dele, procurara obsessivamente aquela caixa. E qualquer reconhecimento de linhagem passava pelos registros da Raiz. Entregar aquilo ao Sumo Vigia seria entregar a prova ao sistema que provavelmente a produzira.
 
-Levar à administração, então? Selina quase riu, sem vontade. A fraude, se era fraude, sobrevivera dentro da administração durante décadas sem que ninguém suspeitasse. Não por incompetência (conhecia gente competente ali dentro), mas porque o sistema inteiro dependia de confiar em registros que, aparentemente, podiam ser reescritos por quem soubesse onde apertar.
+Levar à administração, então? Selina quase riu, sem vontade. A fraude, se era fraude, sobrevivera dentro da administração durante ciclos sem que ninguém suspeitasse. Não por incompetência (conhecia gente competente ali dentro), mas porque o sistema inteiro dependia de confiar em registros que, aparentemente, podiam ser reescritos por quem soubesse onde apertar.
 
 Não sabia a quem confiar aquilo. Passou mentalmente pelas cadeiras da Câmara e pelos nomes do Culto sem encontrar alguém.
 
@@ -150,7 +148,7 @@ Ficou parada um instante, esperando o som de passos no corredor, o "já vou" de 
 
 Chamou de novo, mais alto, e desceu ela mesma até a sala, com dois dos documentos na mão.
 
-Amira estava onde tinha estado antes, o mesmo livro fechado no colo, como se não tivesse se mexido desde que Selina subira. A lamparina estava quase sem óleo, a luz mais fraca.
+Amira estava onde tinha estado antes, o mesmo livro fechado no colo, sem ter se mexido desde que Selina subira. A lamparina estava quase sem óleo, a luz mais fraca.
 
 — Preciso consultar um processo antigo de propriedade — disse Selina. — Uns trinta e cinco, trinta e seis ciclos atrás. Você sabe em que anexo guardam os reconhecimentos desse período?
 
@@ -160,7 +158,7 @@ Amira olhou para ela por um momento antes de responder.
 
 Levantou-se, e as duas passaram a hora seguinte debruçadas sobre os papéis espalhados pela cama: Amira sentada de um lado, as pernas cruzadas, anotando referências cruzadas com letra rápida, Selina do outro, comparando datas e remontando a linha do tempo numa velocidade que só existia quando trabalhavam juntas.
 
-Amira era boa naquilo. Sempre fora, talvez melhor que Selina em achar padrões escondidos em listas enormes de nomes e datas, talento que Selina explorava havia anos sem dizer em voz alta o quanto dependia dele. Foi Amira quem encontrou a proximidade entre a data de encerramento do registro de Aleris e a da primeira propriedade conhecida de Alveris Polar: poucos meses, tempo para um processo de reconhecimento, curto demais para coincidência.
+Amira era boa naquilo. Sempre fora, talvez melhor que Selina em achar padrões escondidos em listas enormes de nomes e datas, talento que Selina explorava havia ciclos sem dizer em voz alta o quanto dependia dele. Foi Amira quem encontrou a proximidade entre a data de encerramento do registro de Aleris e a da primeira propriedade conhecida de Alveris Polar: poucos meses, tempo para um processo de reconhecimento, curto demais para coincidência.
 
 Selina sentiu, pela primeira vez naquela noite, algo parecido com energia voltando ao corpo.
 

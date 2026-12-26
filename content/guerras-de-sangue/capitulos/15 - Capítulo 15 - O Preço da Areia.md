@@ -1,4 +1,4 @@
-Kaelina voltou a pensar em Daryon. Se havia uma ligação entre o talismã desaparecido, a morte de Yvenn, os Fendelar e a pressa em atacar Khar-Tondr, o conselheiro poderia conhecer essa ligação. À noite, ela deixou o quarto por uma passagem lateral.
+Se havia uma ligação entre o talismã desaparecido, a morte de Yvenn, os Fendelar e a pressa em atacar Khar-Tondr, Daryon poderia conhecê-la. À noite, ela deixou o quarto por uma passagem lateral.
 
 Foi sem escolta, de manto escuro e capuz sobre a Ramagem. Precisaria dos traços brancos se algum guarda exigisse identificação, mas não queria anunciá-los pelos corredores.
 
@@ -136,7 +136,7 @@ Daryon inclinou a cabeça.
 
 — Foi um prazer negociar contigo, homem da areia.
 
-Os exilados começaram a recuar. Não com pânico. Com ódio disciplinado. Sarkan foi o último a afastar-se. Olhou para Daryon como alguém que não encerrava uma conversa, apenas guardava a última frase para uma lâmina futura.
+Os exilados começaram a recuar. Não com pânico. Com ódio disciplinado. Sarkan foi o último a se afastar. Olhou para Daryon como alguém que não encerrava uma conversa, apenas guardava a última frase para uma lâmina futura.
 
 — Ainda vai nos pagar o que deve, Daryon.
 
@@ -196,7 +196,7 @@ Kaelina observou as mãos dele sobre as rédeas.
 
 Daryon demorou a respirar. Os dedos ficaram imóveis junto à rédea, e ele perdeu a cor. A reação durou pouco, mas Kaelina estava perto o bastante para perceber.
 
-A surpresa dele confirmou que a notícia o atingira. Não confirmava quem era o pai, nem sequer se já suspeitava. Kaelina guardou a reação.
+Aquilo não provava que ele fosse o pai, nem que já suspeitasse de algo. Kaelina guardou a reação.
 
 Daryon abriu a boca, mas nenhuma frase veio pronta. Kaelina sorriu sem alegria.
 

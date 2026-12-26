@@ -24,9 +24,9 @@ O rapaz examinou as mãos de Sefter. Havia uma risca vermelha atravessando a pal
 
 Sefter tornou a erguer o barril e esperou que a carroça começasse a andar. O caminho descia das oficinas pela orla da mata, onde os pinhos cresciam separados o bastante para deixar passar carroças carregadas. Não havia neve ali. O chão estava coberto de agulhas secas e terra escura, úmida por baixo, e um vento frio trazia cheiro de madeira queimada das chaminés distantes. No alto, as árvores se moviam devagar. Mais embaixo, um riacho fazia a curva que marcava o limite entre os terrenos alugados pelas oficinas e a faixa de floresta onde ninguém gostava de reconhecer morador.
 
-A cada mudança de estação, alguém vinha dizer que aquele lado do riacho tinha dono. No inverno anterior, o dono cobrara uma medida de carvão por abrigo. No seguinte, ninguém aparecera para receber. Sefter aprendera a não perguntar qual das duas coisas era melhor.
+A cada mudança de estação alguém vinha dizer que aquele lado do riacho tinha dono. Num inverno o tal dono cobrara uma medida de carvão por abrigo, no seguinte ninguém aparecera para buscar, e Sefter aprendera a não perguntar qual das duas coisas era melhor.
 
-Seu cabelo, ainda comprido, estava preso na nuca por uma tira de couro. Ele puxou o nó mais alto para tirar os fios do rosto, mas a mão ardia e o movimento ficou pela metade. A coxa ferida há muitos ciclos incomodava quando ele carregava peso por muito tempo, sobretudo nas descidas. Já não mancava quase nunca. De vez em quando uma pedra solta lembrava que a perna não era inteiramente a mesma.
+O cabelo, ainda comprido, ia preso na nuca por uma tira de couro que ele puxou mais para cima, a fim de tirar os fios do rosto, e desistiu no meio porque a palma ardeu. A coxa, ferida há muitos ciclos, reclamava nas descidas quando o peso passava tempo demais nos ombros. Já quase não mancava. De vez em quando uma pedra solta lhe lembrava que aquela perna nunca tinha voltado a ser a mesma.
 
 — E o pagamento? — perguntou o rapaz quando avistaram a primeira ponte de troncos. — Deu pra comprar as correias novas?
 
@@ -40,9 +40,9 @@ Sefter bateu com dois dedos no saco que trazia à cintura.
 
 O rapaz praguejou. Sefter não respondeu, porque vinha pensando naquela mesma palavra desde que saíra da oficina e ainda não achara uma maneira útil de dizê-la.
 
-À frente, uma linha de fumaça subia entre as copas. Não era a fumaça grossa das forjas. Era lenha verde misturada com casca seca, fogo de panela e roupa pendurada. Quando cruzaram o riacho, ouviram o bater de uma tábua contra outra e vozes discutindo a distância exata entre duas estacas.
+À frente, uma linha de fumaça subia entre as copas, fina e azulada, cheirando a lenha verde, casca seca e panela no fogo, tão diferente do rolo escuro das forjas que as pernas dele apressavam sozinhas. Quando cruzaram o riacho, ouviram o bater de uma tábua contra outra e vozes discutindo a distância exata entre duas estacas.
 
-Uma mulher estava de pé no meio da passagem, segurando uma corda esticada entre as mãos. Tinha os cabelos escuros presos num pano que deixava algumas mechas soltas sobre a testa. A manga esquerda fora remendada com tecido diferente do resto da túnica, e as botas tinham barro seco até os tornozelos. Diante dela, dois homens esperavam para saber onde cavar.
+Etrinna estava de pé no meio da passagem, segurando uma corda esticada entre as mãos. Tinha os cabelos escuros presos num pano que deixava algumas mechas soltas sobre a testa. A manga esquerda fora remendada com tecido diferente do resto da túnica, e as botas tinham barro seco até os tornozelos. Diante dela, dois homens esperavam para saber onde cavar.
 
 — Se puserem aí, a água da chuva vai entrar por baixo — disse a mulher.
 
@@ -50,7 +50,7 @@ Uma mulher estava de pé no meio da passagem, segurando uma corda esticada entre
 
 — Então não precisam perder tempo aprendendo. Já sabem cavar. Mudam duas passadas pra cima.
 
-Um dos homens olhou para o outro e começou a arrancar a estaca. A mulher viu a carroça, soltou a corda e foi ao encontro deles.
+Um dos homens olhou para o outro e começou a arrancar a estaca. Ela viu a carroça, soltou a corda e foi ao encontro deles.
 
 — Trouxeram o pagamento?
 
@@ -66,7 +66,7 @@ Ele despejou sobre a palma boa quatro peças pequenas de ferro e um recibo dobra
 
 — Segundo ele, o carvão que a gente levou tinha umidade demais. Descontou o transporte, a espera e o uso da plataforma. Se pudesse, cobrava também o ar que a gente respirou lá dentro.
 
-A mulher pegou o recibo sem desdobrar.
+Etrinna pegou o recibo sem desdobrar.
 
 — Mas o combinado não era por barril entregue? Quem encheu e pesou os barris?
 
@@ -104,9 +104,9 @@ Etrinna olhou a mão dele.
 
 — Precisa, sim. Essa conta não é só sua.
 
-Ela saiu andando, chamando alguém para assumir a corda das estacas. Sefter conhecia aquele jeito. Etrinna encontrava a pessoa seguinte e lhe entregava a parte que faltava. Se não houvesse ninguém, fazia ela mesma.
+Ela saiu andando, chamando alguém para assumir a corda das estacas.
 
-Sefter seguiu até o centro da clareira. Havia abrigos de pele, coberturas de tecido grosso e pequenas estruturas de madeira que podiam ser desmontadas quando fosse preciso partir. Nenhuma era igual à outra. Uma família mantinha suas panelas sobre pedras alinhadas, outra pendurava tudo em galhos altos para afastar os animais. Na borda mais seca, um homem consertava o fundo de um cesto enquanto uma mulher lavava panos numa bacia, com o filho menor sentado sobre um cobertor. Mais adiante, dois rapazes disputavam quem conseguiria tirar o maior número de espinhas de um zírrio sem rasgar a carne. O que perdia teria de limpar a panela.
+Sefter seguiu até o centro da clareira, entre abrigos de pele, cobertas de tecido desbotado e armações de madeira que se desmontavam quando era preciso partir, nenhum igual ao outro. Numa bacia, uma mulher batia panos com o filho sentado num cobertor, e dois rapazes disputavam quem tirava mais espinhas de um zírrio sem rasgar a carne, porque o que perdesse limpava a panela.
 
 Uma menina correu levando um feixe de galhos e quase esbarrou em Sefter.
 
@@ -186,7 +186,7 @@ Litara ergueu uma sobrancelha.
 
 — Então põe uma placa na entrada com a sua cara. Uma testa franzida, um dedo apontando e uma boca enorme dizendo não.
 
-Aldra soltou uma gargalhada. Sefter tentou parecer ofendido, mas reconheceu tarde demais a expressão de quem percebe que virou a brincadeira do dia.
+Aldra soltou uma gargalhada. Sefter tentou parecer ofendido e descobriu que já era a brincadeira do dia.
 
 — A passagem tá caindo — disse ele, indicando uma tábua solta.
 
@@ -214,7 +214,7 @@ Litara encostou o ombro no dele ao passar e deu uma batida leve em seu braço.
 
 As duas saíram correndo, ainda discutindo quem ganhara a aposta. Sefter ficou um instante junto à entrada. Depois voltou a pôr a tábua no lugar, apoiou uma pedra sobre a ponta frouxa e foi buscar água para lavar a mão.
 
-A panela do almoço estava sob uma cobertura baixa de tecido encerado, num dos pontos em que o fogo podia ficar aceso sem que a fumaça entrasse nas tendas. Uma mulher separava raiz cozida em porções enquanto um homem de braços queimados acrescentava água ao caldo para fazê-lo render. Ao lado, duas crianças aguardavam com tigelas vazias. Uma delas tinha a marca de uma Casa antiga costurada na túnica, já tão gasta que mal dava para reconhecer o desenho. A outra usava o casaco de um adulto cortado pela metade.
+A panela do almoço fumegava sob uma cobertura baixa de tecido encerado, num dos pontos em que o fogo podia arder sem que a fumaça entrasse nas tendas. Uma mulher separava raiz cozida em porções enquanto um homem de braços queimados despejava mais água no caldo para que chegasse para todos. Duas crianças esperavam de tigela na mão. Uma trazia na túnica a marca de uma Casa antiga, tão gasta que mal se adivinhava o desenho, e a outra nadava num casaco de adulto cortado pela metade.
 
 — Não tem mais peixe? — perguntou a menor.
 
@@ -242,7 +242,7 @@ Ele se sentou no tronco perto do fogo. A mão esquerda ardia quando a encostava 
 
 — A de três dias atrás tinha um buraco no polegar. Agora abriu até a palma.
 
-Sefter olhou para ela. Aos vinte e um ciclos, Nefestra tinha os cabelos escuros presos mais acima da nuca e a mesma maneira de olhar as coisas até que elas parecessem aceitar a ordem que ela queria dar. A manga esquerda terminava dobrada junto ao ombro. Levava um pequeno livro de contas preso entre o corpo e o braço que tinha, e uma bolsa de couro atravessada sobre o peito. O metal da lamparina permanecia escondido sob a gola.
+Sefter olhou para ela. Aos vinte e um ciclos, Nefestra tinha os cabelos escuros presos mais acima da nuca e a mesma maneira de olhar as coisas até que elas parecessem aceitar a ordem que ela queria dar. A manga esquerda terminava dobrada junto ao ombro. Levava um pequeno livro de contas preso entre o corpo e o braço que tinha, e uma bolsa de couro atravessada sobre o peito.
 
 — Você anda contando minhas luvas?
 
@@ -372,7 +372,7 @@ Aldra quis acompanhar. Etrinna entregou-lhe a conta.
 
 — Não. Eu vi quando passei.
 
-Aldra fez uma careta e tornou a olhar os números, derrotada por dois adultos que pareciam combinar as coisas sem avisá-la.
+Aldra fez uma careta e tornou a olhar os números.
 
 O caminho de volta às oficinas era estreito, com raízes salientes e pedras que a chuva descobrira. Sefter preferia andar pela margem alta, onde o terreno era firme. Etrinna acompanhou o passo dele sem perguntar pela coxa. Quando passaram pela última cobertura, Sefter olhou na direção da cozinha.
 
@@ -414,9 +414,7 @@ Etrinna não respondeu de imediato. Parou para tirar uma pedra presa na sola da 
 
 — Também não é fácil nascer sem nome. Você sabe disso.
 
-— Quero saber se ele tá fugindo de alguém, Etrinna.
-
-— Por que tiraram o nome dele?
+— Quero saber se ele tá fugindo de alguém, Etrinna. Por que tiraram o nome dele?
 
 — Perguntei. Ele disse que a Casa o tirou dos registros. Não me deu o motivo inteiro.
 
@@ -424,9 +422,9 @@ Etrinna não respondeu de imediato. Parou para tirar uma pedra presa na sola da 
 
 — Deixei ficar perto da cozinha, onde todo mundo vê quem entra e quem sai. Não dei a ele a conta do depósito nem mandei que cuidasse sozinho de ninguém.
 
-Sefter ficou calado. Etrinna era mais cuidadosa do que ele gostaria de admitir em voz alta.
+Sefter ficou calado.
 
-— A Olhara olhou as folhas que ele trouxe. Disse que eram boas. Pode comer e dormir aqui por enquanto. Se a gente descobrir outra coisa, decide o que fazer.
+— A Vrenna olhou as folhas que ele trouxe. Disse que eram boas. Pode comer e dormir aqui por enquanto. Se a gente descobrir outra coisa, decide o que fazer.
 
 Antes de chegar ao pátio das oficinas, tiveram de parar no acesso dos carregadores. Um vigia conferia as marcas de serviço numa tábua e não deixava ninguém passar pela entrada usada pelas famílias das oficinas. Acima do portão principal, uma chapa de ferro trazia a marca Vendrar: espada erguida sobre uma bigorna, martelo de um lado e torquês do outro. A passagem dos carregadores tinha apenas um número pintado na madeira. Sefter entregou o recibo do carvão. A autorização de trabalho valera para a manhã, não para entrar de novo ao cair da tarde.
 
@@ -434,19 +432,11 @@ Antes de chegar ao pátio das oficinas, tiveram de parar no acesso dos carregado
 
 — O pagamento não — respondeu Etrinna, mostrando a conta.
 
-O homem olhou primeiro para ela, depois para os reparos de seu casaco.
+— Você não está na lista — disse o homem, reparando nos remendos do casaco dela.
 
-— Você não está na lista.
+— Estou na conta. Faltam três barris, e se o encarregado não conferir agora a carga de amanhã fica parada. Chama ele e pergunta o que ele prefere.
 
-— Estou na conta. Foi meu grupo que trouxe a carga.
-
-— Então espera do lado de fora.
-
-Sefter percebeu dois carregadores parados junto à cerca, ambos com marcas de trabalho penduradas no peito. Um deles segurava o chapéu entre as mãos. Um guarda conferia sua bolsa enquanto o outro escrevia uma cobrança por ter ficado no pátio depois do horário. Etrinna viu também. Não ergueu a voz.
-
-— Faltam três barris na conta. Se o encarregado não conferir agora, a carga de amanhã fica esperando. Chama ele e pergunta o que prefere.
-
-O vigia ficou olhando o recibo. Mandou um aprendiz buscar o encarregado e, quando recebeu sinal de dentro, permitiu que entrassem pela passagem estreita dos carregadores, sem se afastar das mesas de pagamento. Etrinna pegou de volta o papel, e Sefter teve o cuidado de manter a autorização à vista até ultrapassarem a cerca.
+Dois carregadores esperavam junto à cerca, um deles com o chapéu nas mãos, enquanto um guarda escrevia a cobrança por terem ficado no pátio depois da hora. O vigia mandou um aprendiz buscar resposta e, quando veio o sinal de dentro, deixou os dois entrarem pela passagem estreita.
 
 Chegaram ao pátio das oficinas pouco antes de fecharem os depósitos. Ali o ar tinha cheiro de metal úmido, carvão e água aquecida nas caldeiras. Homens e mulheres empurravam carrinhos por cima de tábuas compridas, e uma fila se formava diante da pequena janela onde o encarregado guardava os registros. Sefter reconheceu a plataforma de carga pelo risco claro na borda.
 
@@ -484,11 +474,7 @@ O encarregado hesitou.
 
 — A gente espera.
 
-A fila atrás deles começou a reclamar. Etrinna afastou a mesa para liberar espaço e ficou de pé junto à parede, sem sair. Sefter permaneceu ao lado dela. O encarregado tentou atender dois trabalhadores, mas a discussão recomeçou quando um deles viu o recibo aberto.
-
-— Ah, vocês também? — perguntou o homem, levantando a própria conta.
-
-O encarregado se apressou a chamar o pesador.
+A fila atrás deles começou a reclamar. Etrinna liberou a mesa e ficou de pé junto à parede, sem sair, até um carregador ver o recibo aberto e levantar a própria conta, perguntando se com eles também tinha sido assim. O encarregado se apressou a chamar o pesador.
 
 A tábua apareceu com cinco marcas de entrega, feitas em carvão escuro, e três riscos menores sob cada uma. O pesador, um rapaz de mãos queimadas, não olhou para o encarregado enquanto confirmava o que estava ali.
 
@@ -526,7 +512,7 @@ Sefter olhou para Etrinna, que já andava em direção ao portão.
 
 — Amanhã ela decide quem vem.
 
-O homem soltou o casaco. Na cerca, o vigia conferiu cada peça antes de permitir a saída. Um trabalhador de túnica limpa atravessou o portão principal sem mostrar nada, conversando com outro sobre a refeição daquela noite. Sefter precisou esperar a contagem terminar.
+O homem soltou o casaco. Na cerca, o vigia conferiu cada peça antes de permitir a saída. Um trabalhador de túnica limpa atravessou o portão principal sem mostrar nada, conversando com outro sobre a refeição daquela noite.
 
 Alcançou a líder na curva da estrada. Ela caminhou algum tempo sem falar, até que o ar das oficinas ficou para trás.
 
@@ -554,7 +540,7 @@ Etrinna pousou as peças ao lado dela.
 
 — Pagaram o bastante para a roda.
 
-Nefestra contou uma por uma. Quando chegou ao último pino, ergueu os olhos para Sefter.
+Nefestra contou uma por uma, o que tinha chegado e o que ainda faltava. Sefter não se lembrava da última vez que a ouvira contar gente. Quando chegou ao último pino, ela ergueu os olhos para ele.
 
 — Então amanhã eu fecho a lista.
 
@@ -604,9 +590,9 @@ Hadrel voltou os olhos para a atadura de Sefter.
 
 O sorriso do homem diminuiu, mas não sumiu.
 
-— Não. Você tem razão. Desculpa.
+— Não. Só das coisas que doem. — Ele tornou a sorrir, depressa demais. — Essa sua doeu, né?
 
-Sefter esperava outra graça. Hadrel apenas mudou a tigela para longe do vento e perguntou a Etrinna se Olhara tinha conseguido as folhas que pedira.
+Sefter não respondeu. Hadrel mudou a tigela para longe do vento e perguntou a Etrinna se Vrenna tinha conseguido as folhas que pedira.
 
 — Conseguiu. Tá no riacho, vendo a margem que cedeu. Vai querer que você confira as folhas quando voltar.
 
@@ -620,9 +606,9 @@ Sefter esperava outra graça. Hadrel apenas mudou a tigela para longe do vento e
 
 — Pois eu achei melhor olhar.
 
-Hadrel levou as mãos ao alto em rendição e saiu para buscar a cesta de ervas. Etrinna acompanhou a cena com um olhar breve, sem comentário. Sefter conhecia aquele olhar, de quando ela via uma mudança nas pessoas antes que elas próprias aceitassem.
+Hadrel levou as mãos ao alto em rendição e saiu para buscar a cesta de ervas. Etrinna acompanhou a cena com um olhar breve, sem comentário.
 
-— Eu não gosto muito dele — disse, assim que o homem se afastou.
+— Eu não gosto muito dele — disse Sefter, assim que o homem se afastou.
 
 — Porque ele falou da sua mão?
 
@@ -639,8 +625,6 @@ Ela largou o livro de contas sobre o colo.
 — Nem você.
 
 — Eu não disse que conheço.
-
-Sefter ficou incomodado por não haver briga na voz dela. Era mais fácil discutir quando Nefestra levantava o tom.
 
 — Faz pouco tempo que ele está aqui — insistiu.
 
@@ -676,17 +660,17 @@ Sefter pegou uma lasca de madeira do chão e começou a desfazê-la entre os ded
 
 — Eu não sabia da outra vez também.
 
-Nefestra não respondeu de imediato. Olhou para a fileira de ferro, conferiu outra vez as quatro peças longas e os dois pinos, como se faltasse uma conta mais urgente.
+Nefestra não respondeu de imediato. Conferiu outra vez as quatro peças longas e os dois pinos.
 
 — Vê a roda amanhã, por favor. Etrinna tá contando com você.
 
 — Eu sei.
 
-Ela pegou a tigela, sem retomar o assunto.
+Ela pegou a tigela e levou-a para dentro da cobertura, sem retomar o assunto.
 
-Ela levou a tigela para dentro da cobertura. Sefter ficou junto ao depósito até Etrinna chamá-lo para ajudar a guardar o ferro. Quando voltou a procurar Nefestra, encontrou apenas o livro de contas, fechado sob uma pedra para que o vento não virasse as páginas.
+Sefter ficou junto ao depósito até Etrinna chamá-lo para ajudar a guardar o ferro. Quando voltou a procurar Nefestra, encontrou apenas o livro de contas, fechado sob uma pedra para que o vento não virasse as páginas.
 
-Olhara surgiu da parte baixa da mata trazendo uma vara longa e uma sacola pendurada no ombro. Era pequena, de ombros curvados, com cabelo quase todo branco preso em duas tranças finas. Tinha as botas molhadas e um pedaço de barro escuro grudado na ponta do nariz, que parecia não incomodá-la. Parou ao lado do depósito e encostou a vara na madeira.
+Vrenna surgiu da parte baixa da mata trazendo uma vara longa e uma sacola pendurada no ombro. Era pequena, de ombros curvados, com cabelo quase todo branco preso em duas tranças finas. Tinha as botas molhadas e um pedaço de barro escuro grudado na ponta do nariz, que parecia não incomodá-la. Parou ao lado do depósito e encostou a vara na madeira.
 
 — Aquele canal vai abrir uma boca nova antes da próxima chuva.
 
@@ -700,7 +684,7 @@ A velha soltou um som de desaprovação.
 
 — Então me mostra que sabe e põe uma tábua decente.
 
-Etrinna veio ouvir. Olhara apontou com a vara na direção do riacho, sem caminhar até lá.
+Etrinna veio ouvir. Vrenna apontou com a vara na direção do riacho, sem caminhar até lá.
 
 — A água corre por baixo das raízes e bate na pedra do outro lado. Dá pra ouvir quando a madeira perde apoio. Se botarem outra tábua em cima sem escorar por baixo, ela também vai ceder.
 
@@ -708,29 +692,25 @@ Etrinna veio ouvir. Olhara apontou com a vara na direção do riacho, sem caminh
 
 — Entrei coisa nenhuma. Encostei a vara no chão e ouvi. Se o rapaz aqui ficasse um pouco quieto, também ouvia.
 
-Sefter pensou em sua própria voz diante do canal e decidiu não responder.
+Sefter decidiu não responder.
 
 — Vou mandar fechar a entrada até trocarem as madeiras — disse Etrinna.
 
-— Fecha com coisa que aguente — avisou Olhara. — Se deixar só um galho, vão passar por baixo.
+— Fecha com coisa que aguente — avisou Vrenna. — Se deixar só um galho, vão passar por baixo.
 
 — Eu já sei quem.
 
-A velha olhou na direção do lugar e sorriu por um instante, como se conhecesse a resposta. Depois se agachou perto da roda da carroça, tocou a terra com dois dedos e esfregou a umidade entre eles. Sefter perguntou o que estava procurando.
+A velha olhou na direção do lugar e sorriu por um instante, como se já soubesse o nome. Depois se agachou junto da roda da carroça e esfregou a terra úmida entre dois dedos.
 
-— Água parada debaixo da roda — respondeu. — Se ninguém abrir a saída, a madeira apodrece e depois a carroça afunda bem na hora que a gente precisa dela.
+— E abram um caminho pra essa água antes da chuva, ou a roda apodrece e a carroça afunda bem na hora que a gente precisar dela.
 
-— É por causa da água que vem da estrada?
+Ela se levantou com dificuldade.
 
-— Parte dela. Quando chover, vai descer tudo pra cá. Precisa abrir um caminho pra água antes que chegue na roda.
-
-Ela se levantou com dificuldade. Etrinna ofereceu o braço, que Olhara aceitou depois de reclamar que não estava velha a ponto de precisar ser carregada. Sefter ouviu as duas discutirem o preço de uma viga nova enquanto se afastavam em direção ao depósito de madeira.
-
-A noite começou a chegar mais cedo sob as árvores. O frio daquela região era úmido, diferente do gelo seco das terras altas, e entrava pelas costuras do casaco quando o vento parava. Acenderam pequenas fogueiras perto das tendas, usando casca e galhos que as crianças haviam recolhido. Alguns trabalhadores se reuniram para afiar ferramentas. Outros estenderam roupa sobre cordas, ao alcance do calor, mas longe o bastante para não pegar fumaça. Junto à cozinha, um homem dividia pão achatado em pedaços de tamanhos diferentes e dizia que todos eram iguais. Ninguém acreditou, mas aceitaram assim mesmo.
+A noite chegava cedo debaixo das árvores, com um frio molhado que entrava pelas costuras, tão diferente do gelo seco das terras altas. Acenderam fogueiras pequenas, levaram a roupa para longe da fumaça, e junto à cozinha um homem partia pão achatado em pedaços de tamanhos diferentes, jurando que eram iguais. Ninguém acreditou, e todos aceitaram assim mesmo.
 
 Sefter passou de fogo em fogo com a tábua das contas, entregando a cada um a parte de ferro que poderia usar no trabalho seguinte. Um casal precisaria de pinos para consertar a cobertura da carroça. O rapaz da correia arrebentada ganhou uma tira nova e um comentário sobre aprender a reclamar com quem devia. Uma mulher pediu pregos para reforçar o abrigo onde dormia com dois filhos, e Etrinna mandou que Sefter separasse quatro, não dois, porque a tenda receberia mais uma família na semana seguinte.
 
-O acampamento mudava sem parar. Havia gente que partia para trabalhar em outras oficinas e voltava depois de uma lua. Alguns não voltavam. Outros chegavam ao escurecer com um fardo às costas e passavam a noite junto do fogo comum até que Etrinna descobrisse o que sabiam fazer, de que precisavam e quem poderia responder por eles. Não perguntava de qual dinastia tinham saído antes de lhes dar comida. Perguntava depois, quando era preciso saber se alguém viria procurá-los.
+O acampamento mudava sem parar. Havia gente que saía para trabalhar em outras oficinas e voltava depois de uma lua, ou não voltava. Outros chegavam ao escurecer com um fardo às costas, e Etrinna lhes dava comida antes de perguntar de qual dinastia tinham saído. Isso ela perguntava depois, quando era preciso saber se alguém viria procurá-los.
 
 Perto da última fogueira, um menino segurava um pedaço de tecido enquanto a mãe tentava costurar uma alça com os dentes e uma agulha grande. Sefter se ajoelhou para prender a ponta que escorregava. O menino olhou os cabelos compridos dele, amarrados atrás da cabeça.
 
@@ -748,7 +728,7 @@ A mãe do menino pediu desculpa pela pergunta. Sefter terminou de segurar a alç
 
 — Foi verdade?
 
-Ele pensou no frio que subia pela manga, no vento que apagava as próprias pegadas e na sensação de não saber mais em que direção ficava o abrigo. A cicatriz da coxa formigou.
+A cicatriz da coxa formigou.
 
 — Caí, sim.
 
@@ -804,7 +784,7 @@ Ele ia embora quando Hadrel voltou carregando uma caneca de água morna. Entrego
 
 — Podia ter posto uma folha.
 
-— Tô guardando as boas pro chá da Olhara.
+— Tô guardando as boas pro chá da Vrenna.
 
 Nefestra balançou a cabeça, mas tomou outro gole. Hadrel puxou o banco para que ela pudesse encostar as costas na madeira da parede. Só então percebeu Sefter na entrada.
 
@@ -842,15 +822,15 @@ Sefter esperara uma desculpa que pudesse desmontar. Não sabia o que fazer com a
 
 — Eu sei.
 
-Sefter se afastou. Atrás dele, ouviu Hadrel perguntar a Nefestra se ela queria mais água e ouviu a prima responder que preferia o resto do caldo. Não houve silêncio constrangido nem conversa sobre a rudeza dele. Aquilo o irritou mais do que uma discussão.
+Sefter se afastou. Atrás dele, ouviu Hadrel perguntar a Nefestra se ela queria mais água e ouviu a prima responder que preferia o resto do caldo.
 
-No centro da clareira, Etrinna já distribuía as tarefas da manhã seguinte. Olhara tinha conseguido que fechassem a passagem de água com uma viga nova. Aldra reclamava que a obra atrapalharia o jogo, e a líder perguntou se ela preferia brincar ali enquanto o teto caía. A adolescente respondeu que não, mas que podiam ter esperado ela ganhar primeiro. O homem dos barris riu e recebeu uma tábua para carregar.
+No centro da clareira, Etrinna já distribuía as tarefas da manhã seguinte. Vrenna tinha conseguido que fechassem a passagem de água com uma viga nova. Aldra reclamava que a obra atrapalharia o jogo, e a líder perguntou se ela preferia brincar ali enquanto o teto caía. A adolescente respondeu que não, mas que podiam ter esperado ela ganhar primeiro. O homem dos barris riu e recebeu uma tábua para carregar.
 
 Sefter ajudou a erguer a viga. Quando a assentaram atravessada sobre a entrada, o som da água continuou vindo de dentro, sem que ninguém pudesse entrar. Ele testou a firmeza com a bota.
 
 — Agora ninguém passa.
 
-— Hoje, não — disse Olhara, apoiada na vara. — Amanhã vão achar outro buraco.
+— Hoje, não — disse Vrenna, apoiada na vara. — Amanhã vão achar outro buraco.
 
 Etrinna deu a última martelada e se levantou, limpando a testa com o antebraço.
 
@@ -858,62 +838,54 @@ Etrinna deu a última martelada e se levantou, limpando a testa com o antebraço
 
 As pessoas começaram a voltar para os fogos. Sefter ficou um pouco mais, ouvindo a água correr sob a madeira. A mata estava escura entre as últimas faixas de luz, e havia um cheiro de terra molhada que naquela altura do ano anunciava chuva, não neve. Muito longe, acima dos pinhos, uma ave cruzou o céu claro e desapareceu atrás da encosta.
 
-Mais acima, Litara terminava de amarrar as botas quando Bera se aproximou devagar. A cátila trazia a pelagem mais grossa ao redor do pescoço, agora misturada com fios claros, e o focinho tinha manchas cinzentas que não existiam nos primeiros invernos. Andava com cuidado ao pôr peso numa das patas dianteiras. Às vezes ficava tanto tempo escolhendo onde deitar que Litara acabava puxando a pele para perto dela.
+Litara estava sentada num toco ali perto, terminando de amarrar as botas, quando Bera se aproximou devagar. A cátila trazia a pelagem mais grossa ao redor do pescoço, agora misturada com fios claros, e o focinho tinha manchas cinzentas que não existiam nos primeiros invernos. Andava com cuidado ao pôr peso numa das patas dianteiras. Às vezes ficava tanto tempo escolhendo onde deitar que alguém acabava puxando uma pele para perto dela.
 
-A garota se agachou e passou a mão atrás da orelha da companheira.
+A garota passou a mão atrás da orelha da companheira.
 
-— Você ouviu tudo, né, Bê? O Sefter acha que a gente vai esquecer o canal só porque fechou a entrada.
+— Você ouviu tudo, né, Bê? O Sefter acha que a gente vai esquecer o canal só porque fecharam a entrada.
 
-Bera ergueu os olhos.
+— O Sefter tá aqui.
 
-— Não me olha assim. Não vou abrir. Prometi pra Etrinna.
+— Eu sei. Por isso falei alto. — Ela se levantou e prendeu a capa curta na cintura. — A gente vai subir até a pedra. Se tá com medo de eu sumir dentro de algum buraco, pode vir.
 
-A cátila deu uma lambida no punho dela e se afastou em direção à trilha. Litara pegou a capa curta, prendeu-a na cintura e correu alguns passos atrás da amiga.
+Ele olhou a subida e pensou na coxa. Litara já ia longe, e Bera, que começara a trotar, animada pela voz, alcançou a primeira curva. Sefter foi atrás.
 
-— Ei! A gente vai subir ou você vai ficar fingindo que tá cansada?
+A trilha subia entre pinhos altos e pedras cobertas de musgo escuro, e as folhas úmidas escorregavam debaixo das botas. Litara passava sem procurar onde pisar. Abaixava a cabeça antes de o galho baixo aparecer e pulava o lugar onde a água da nascente atravessava as pedras sem fazer barulho, e só depois ele descobria, com o pé molhado, por que ela tinha pulado.
 
-Bera começou a trotar, animada pela voz, e alcançou a primeira curva. Litara riu, apertou o passo e passou por ela, desviando de uma raiz grossa. A trilha subia entre pinhos altos e pedras cobertas de musgo escuro. O chão estava firme, mas frio, e algumas folhas úmidas escorregavam sob as botas. Litara conhecia cada curva. Sabia onde um galho baixo obrigava a abaixar a cabeça e onde a água da nascente atravessava as pedras sem fazer barulho.
-
-Na segunda curva, percebeu que Bera ficara para trás.
+Na segunda curva, Bera ficou para trás.
 
 — Anda, preguiçosa!
 
-A cátila vinha devagar, com a língua um pouco de fora, farejando o solo entre uma passada e outra. Parou antes de uma pedra alta e tentou subir de uma vez. A pata escorregou. Litara desceu até ela, segurou a pele solta do pescoço e ajudou-a a encontrar uma parte mais baixa da rocha.
+A cátila vinha devagar, com a língua um pouco de fora. Parou antes de uma pedra alta e tentou subir de uma vez. A pata escorregou. Sefter já estendia a mão quando Litara desceu, segurou a pele solta do pescoço e levou a amiga para uma parte mais baixa da rocha.
 
 — Por aqui. Não precisa mostrar que você ainda consegue pular tudo.
 
-Bera subiu sem pressa. Litara acariciou-lhe o lombo e continuou andando ao lado dela. Mais acima, onde a trilha ficava larga, experimentou correr de novo. Deu três passos, ouviu as patas atrás e parou. Bera estava vindo, mas já não tentava alcançá-la.
-
-A garota voltou.
+Mais acima, onde a trilha ficava larga, a menina experimentou correr de novo. Deu três passos, ouviu as patas atrás e parou. Bera vinha, mas já não tentava alcançá-la. Litara voltou.
 
 — Tá bom. Hoje você ganha andando.
 
-Seguiram juntas. O vento do alto trazia cheiro de folhas frias e água distante. A mata se abria aos poucos. Litara cantarolou a melodia que conhecia desde pequena. Quando se confundiu numa nota, inventou outra e continuou. Bera encostou o focinho na mão dela.
+Seguiram juntas, na frente dele. Litara cantarolou a melodia que conhecia desde pequena, confundiu uma nota, inventou outra e continuou. Sefter parou um instante antes de retomar o passo, e disse a si mesmo que era por causa da perna.
 
-A última subida era curta e inclinada. Litara chegou primeiro, mas não avançou até a ponta da pedra. Ficou esperando com a mão na árvore mais próxima até Bera vencer os passos finais. A cátila encostou o peito na perna da garota e soltou um suspiro longo. Litara se sentou sobre uma laje aquecida pela luz do dia e lhe abriu espaço.
-
-Dali a floresta parecia não ter fim. As copas formavam uma sucessão de verdes escuros e claros, cortada por faixas de névoa que desciam pelos vales. O rio, muito abaixo, desenhava uma curva larga entre pedras prateadas e seguia para além de um campo onde a vegetação baixava. Ao longe, montanhas azuis fechavam o horizonte, algumas com os cumes escondidos por nuvens que recebiam a última luz da tarde. A clareira dos Sem-Nome era apenas um intervalo entre as árvores. Dava para ver uma linha fina de fumaça, duas tendas de tecido mais claro e nada das brigas, das contas ou das pessoas que discutiam embaixo.
+A última subida era curta e inclinada. Litara chegou primeiro, mas não avançou até a ponta. Ficou esperando com a mão numa árvore até Bera vencer os passos finais, sentou-se numa laje aquecida pela luz do dia e lhe abriu espaço. Quando Sefter chegou, sem fôlego, a floresta se estendia até onde a vista alcançava, verdes escuros e claros cortados por faixas de névoa que desciam pelos vales. O rio, muito abaixo, fazia uma curva larga entre pedras prateadas, e ao longe montanhas azuis fechavam o horizonte, com os cumes metidos em nuvens que recebiam a última luz. A clareira dos Sem-Nome era só um intervalo entre as árvores. Dava para ver uma linha fina de fumaça, duas tendas de tecido mais claro e nada das brigas, das contas ou das pessoas que discutiam lá embaixo.
 
 Litara abriu os braços, deixando o vento puxar a capa.
 
 — Olha isso, Bê!
 
-A cátila deitou ao lado dela, o focinho pousado sobre as patas. Litara puxou a cabeça de Bera para seu colo e ficou coçando devagar a parte de trás das orelhas, onde ela sempre gostara. Lá embaixo, alguém chamou outra pessoa junto das tendas, e uma risada subiu por um instante até desaparecer entre os pinhos.
+A cátila deitou ao lado dela, o focinho pousado sobre as patas. A menina puxou a cabeça de Bera para o colo e ficou coçando atrás das orelhas, onde ela sempre gostara. Lá embaixo, uma risada subiu por um instante e desapareceu entre os pinhos. Sefter se sentou na outra ponta da laje e não falou em voltar.
 
-Litara acompanhou com os olhos o rio até onde ele sumia na distância. Depois olhou para Bera, que já tinha fechado os olhos. A garota diminuiu o carinho para não acordá-la e ficou ali, com a mão enterrada no pelo antigo da amiga, enquanto o verde escurecia nos vales e a última faixa de sol deslizava pelas montanhas.
+Passou-se um bom tempo antes que Litara diminuísse o carinho, para não acordar a amiga, e se inclinasse para a frente.
 
-Foi quando percebeu uma tira amarela amarrada num pinho abaixo da pedra. Estava longe da trilha, onde ninguém costumava pendurar nada. Mais abaixo havia outra, depois uma terceira. Seguiam a curva do riacho, mas, em certo ponto, a linha deixava a água e atravessava o bosque na direção das tendas.
+— Sef. Desde quando tem fita amarela ali?
 
-Litara se inclinou para ver melhor. Dois homens carregando uma corda de medida saíram de trás das árvores. Um deles fincou uma estaca na terra, o outro esticou a corda até a próxima marca. Tinham vindo do caminho das oficinas. Ela não os conhecia.
+Havia uma tira amarrada num pinho abaixo da pedra, longe da trilha, onde ninguém costumava pendurar nada. Mais abaixo havia outra, depois uma terceira. Seguiam a curva do riacho, mas em certo ponto a linha deixava a água e atravessava o bosque na direção das tendas. Dois homens saíram de trás das árvores carregando uma corda de medida. Um fincou uma estaca na terra, o outro esticou a corda até a marca seguinte. Vinham do caminho das oficinas.
 
-Bera ergueu o focinho antes que Litara terminasse de contar as estacas. O rosnado saiu baixo, quase um pigarro. A garota pousou a mão em sua nuca.
+Bera ergueu o focinho e rosnou baixo, quase um pigarro. Litara pousou a mão na nuca dela.
 
 — Também não gostei.
 
-Um dos homens apontou para a clareira. O outro tirou uma pequena tábua de dentro do casaco e fez uma marca.
+Um dos homens apontou para a clareira. O outro tirou uma pequena tábua de dentro do casaco e fez uma marca. Lá embaixo, o fogo da cozinha continuava aceso, Aldra corria com as outras crianças e Etrinna ajudava a carregar madeira junto do depósito. Ninguém olhava para cima.
 
-Lá embaixo, o fogo da cozinha continuava aceso. Aldra corria com as outras crianças. Etrinna ajudava a carregar madeira junto do depósito. Ninguém olhava para cima.
+— A gente precisa contar pra Etrinna — disse Sefter, já se apoiando na pedra para levantar.
 
-Litara juntou a capa, esperando Bera conseguir se levantar.
-
-— Vem, Bê. A gente precisa contar uma coisa pra Etrinna.
+— Eu conto. Fui eu que vi.

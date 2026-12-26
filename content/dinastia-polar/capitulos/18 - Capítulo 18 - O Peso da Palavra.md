@@ -26,7 +26,7 @@ Selina explicou o resto: as rotas noturnas, os destinos que mudavam de nome sem 
 
 Amira pousou os talheres, esperando a resposta.
 
-— Você tinha identificado repetições — disse Selina, escolhendo as palavras como faria diante de um adversário político, sem perceber ainda o quanto aquilo soava errado naquela mesa. — Mas não sabia o que significavam.
+— Você tinha identificado repetições — disse Selina, escolhendo as palavras como faria diante de um adversário político. — Mas não sabia o que significavam.
 
 — Eu também não sei o que significam. — Amira segurou o olhar dela. — Só sei que existem.
 
@@ -60,7 +60,7 @@ Amira olhou para a comida.
 
 — Só não precisava ser ouvida.
 
-— Amira, seu trabalho é me trazer informação. — Selina falou devagar, escolhendo as palavras como faria numa reunião. — O meu é decidir o que fazer com ela.
+— Amira, seu trabalho é me trazer informação. — Selina falou devagar. — O meu é decidir o que fazer com ela.
 
 Amira não explodiu. Não chorou.
 
@@ -230,29 +230,29 @@ Dareth olhou para a própria mão, os dedos que restavam fechando-se devagar em 
 
 Selina riu, um riso curto e genuíno que a pegou de surpresa mais do que a ele, e Dareth riu junto, baixo, o corpo inteiro relaxando por um instante raro. Ela não se lembrava de já tê-lo ouvido rir daquele jeito.
 
-Dareth ficou olhando para o oeste enquanto girava o cantil entre os dedos. Selina reconheceu a direção da propriedade onde ele vivia e lembrou que a casa fora da família dele muito antes da tragédia.
+Dareth ficou olhando para o oeste enquanto girava o cantil entre os dedos. Selina reconheceu a direção da propriedade onde ele vivia e lembrou que ele mesmo escolhera aquele lugar, nas terras que Vetarius lhe oferecera, muito antes da tragédia.
 
 — Você nunca pensou em sair daquela propriedade? — perguntou, com cuidado.
 
 Dareth não fingiu não entender a pergunta.
 
-— Porque era nossa antes de ser o lugar onde elas morreram.
+— Fui eu que escolhi aquele lugar — disse. — Era a nossa casa antes de ser o lugar onde elas morreram.
 
 — Foi lá que minha filha nasceu — continuou ele. — Mas eu passava tempo demais longe. Serviço, campanhas, treino. Sempre tinha alguma coisa em Kaendar.
 
-Nos primeiros anos, a Guerra dos Estandartes Partidos tornara as famílias dos oficiais alvos de pressão. Casas influentes disputavam ordens de Vetarius e o comando das tropas. Quem servia aos Kaes podia ver esposa e filhos usados como ameaça. Dareth escolhera manter as duas na propriedade a oeste, longe da cidade e de quem podia querer atingi-lo.
+Nos primeiros ciclos, a Guerra dos Estandartes Partidos tornara as famílias dos oficiais alvos de pressão. Casas influentes disputavam ordens de Vetarius e o comando das tropas. Quem servia aos Kaes podia ver esposa e filhos usados como ameaça. Dareth escolhera manter as duas na propriedade a oeste, longe da cidade e de quem podia querer atingi-lo.
 
 — Depois daquilo, nunca pensei em trazê-las pra perto de Kaeliran — disse Dareth. — Achei que, pelo menos deixando as duas longe, tinha feito uma coisa certa.
 
 A guerra acabou. Dareth continuou em Kaeliran.
 
-— Sempre havia outra campanha. Outra crise. Outro motivo pra voltar só no próximo ciclo da lua maior. — Bebeu um gole, e a pausa pesou mais do que qualquer palavra. — Passei anos dizendo a mim mesmo que elas estavam mais seguras longe daqui.
+— Sempre havia outra campanha. Outra crise. Outro motivo pra voltar só no próximo ciclo da lua maior. — Bebeu um gole, e a pausa pesou mais do que qualquer palavra. — Passei ciclos dizendo a mim mesmo que elas estavam mais seguras longe daqui.
 
 Silêncio.
 
 — Depois a guerra acabou de verdade, e eu continuei usando a mesma desculpa.
 
-Selina ficou em silêncio. Dareth acabara de admitir uma culpa antiga, talvez pela primeira vez desde que ela o conhecia.
+Selina ficou em silêncio.
 
 — E você? — perguntou Dareth, depois de um tempo. — Tem alguém esperando quando volta pra casa?
 

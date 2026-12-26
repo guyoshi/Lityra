@@ -8,7 +8,7 @@ Alyra estava cansada de receber novas tábuas enquanto os barris de água desapa
 
 — Se mais um fiscal disser que precisa contar os barris antes de deixar as pessoas beberem, vou mandar ferver a tábua dele e servir de caldo — disse ela.
 
-Cal não sorriu.
+Kadrir não sorriu.
 
 — Iressa tem razão em pedir contagem.
 
@@ -24,7 +24,7 @@ Ela puxou uma pedra pequena sobre o mapa, marcando a escadaria de Cima-Leste.
 
 — Às vezes panela mata mais que lâmina.
 
-Alyra olhou para Cal e conteve um sorriso. Então a batida veio, duas vezes, secas, e Cal virou-se antes dela.
+Alyra olhou para Kadrir e conteve um sorriso. Então a batida veio, duas vezes, secas, e Kadrir virou-se antes dela.
 
 — Entra — disse Alyra.
 
@@ -34,7 +34,7 @@ Daryon parou ao ver Cal Kadrir. Não muito. Só o suficiente. O olhar dele passo
 
 — Vejo que o Primeiro Kae já aprendeu o caminho dos aposentos internos.
 
-Cal não se mexeu. Alyra apoiou as mãos na mesa.
+Kadrir não se mexeu. Alyra apoiou as mãos na mesa.
 
 — Ele aprende caminhos úteis.
 
@@ -48,7 +48,7 @@ Daryon aceitou a resposta com uma inclinação curta.
 
 — Para a soberana Alyra Polar.
 
-Cal deu um passo.
+Kadrir deu um passo.
 
 — Quem abriu?
 
@@ -62,13 +62,13 @@ Daryon olhou para a caixa.
 
 — Vi o suficiente.
 
-Cal estendeu a mão.
+Kadrir estendeu a mão.
 
 — Eu abro.
 
 — Não — disse Alyra.
 
-Cal parou. Ela contornou a mesa e aproximou-se da caixa. Daryon a colocou sobre a superfície com cuidado excessivo. A madeira tocou o mapa de Kaendar, cobrindo uma parte do anel baixo e metade da marca de uma cisterna antiga. Alyra puxou a faca do cinto. Daryon observou a lâmina.
+Kadrir parou. Ela contornou a mesa e aproximou-se da caixa. Daryon a colocou sobre a superfície com cuidado excessivo. A madeira tocou o mapa de Kaendar, cobrindo uma parte do anel baixo e metade da marca de uma cisterna antiga. Alyra puxou a faca do cinto. Daryon observou a lâmina.
 
 — Talvez seja melhor chamar Odran. Ou Varron. Se for armadilha…
 
@@ -78,7 +78,7 @@ Ela cortou a corda. A cera partiu-se. Antes que a tampa se abrisse por completo,
 
 Alyra abriu a caixa. Dentro havia uma cabeça raspada, pele escura marcada por tinta negra borrada, a boca meio aberta, dentes cerrados como se ainda mordesse a última palavra. A pintura descia dos olhos até a mandíbula, interrompida pelos cortes na pele. Tondrar. A orelha esquerda tinha sido cortada. O pescoço, separado com lâmina limpa.
 
-Ao lado da cabeça havia um pequeno conjunto de objetos: três pedras cinzentas presas por fio metálico, uma argola de sobrancelha arrancada com pele seca ainda presa, um pedaço de couro com marcas de contrato e uma tira de pano úmido que cheirava a rio. Cal aproximou-se mais.
+Ao lado da cabeça havia um pequeno conjunto de objetos: três pedras cinzentas presas por fio metálico, uma argola de sobrancelha arrancada com pele seca ainda presa, um pedaço de couro com marcas de contrato e uma tira de pano úmido que cheirava a rio. Kadrir aproximou-se mais.
 
 — Urtistar.
 
@@ -114,7 +114,7 @@ Cal Kadrir estreitou os olhos.
 
 — Parece que sim — disse Daryon. — “A mulher da colheita viu a isca.” A Mão da Colheita estava lá.
 
-Cal olhou para ela.
+Kadrir olhou para ela.
 
 — Sabia disso?
 
@@ -136,7 +136,7 @@ Daryon aproximou-se da mesa.
 
 — E eu?
 
-Alyra virou-se para ele. Daryon percebeu tarde demais quanto a pergunta soara pessoal. Cal também, e o aposento ficou em silêncio.
+Alyra virou-se para ele. Daryon percebeu tarde demais quanto a pergunta soara pessoal. Kadrir também, e o aposento ficou em silêncio.
 
 — Você aconselha — disse Alyra.
 
@@ -162,7 +162,7 @@ Alyra percebeu a rigidez incomum de Daryon. A dor no ventre voltou, breve, e ela
 
 — Queria alguma coisa, Daryon?
 
-Ele não respondeu logo. Cal Kadrir moveu-se meio passo, só o suficiente para lembrar que estava ali. Daryon olhou para Cal. Depois para Alyra.
+Ele não respondeu logo. Cal Kadrir moveu-se meio passo, só o suficiente para lembrar que estava ali. Daryon olhou para Kadrir. Depois para Alyra.
 
 — Queria saber se ainda sou útil.
 
@@ -172,11 +172,11 @@ Daryon sorriu pouco. Não havia calor algum.
 
 — Naturalmente.
 
-Alyra pegou o pedaço de couro Urtistar e entregou a Cal.
+Alyra pegou o pedaço de couro Urtistar e entregou a Kadrir.
 
 — Leve isto a Varron. Só a Varron. Quero que ele descubra se os sinais pertencem a Kahul ou a alguma lâmina menor da casa dele. Ele precisa saber que Buldar caminhava com Tondrar e Glydar, mas não diga ainda diante do Conselho. Se Nynestra estava lá, cada palavra errada pode virar guerra antes da hora.
 
-Cal assentiu.
+Kadrir assentiu.
 
 — E a cabeça?
 
@@ -184,7 +184,7 @@ Alyra olhou para a caixa.
 
 — Faça um ensopado e dê de alimento para os anéis baixos.
 
-Cal não sorriu. Daryon também não. Alyra olhou para ele.
+Kadrir não sorriu. Daryon também não. Alyra olhou para ele.
 
 — Não faça essa cara, Daryon.
 
@@ -218,7 +218,7 @@ Alyra secou os dedos devagar, embora já não houvesse sangue neles.
 
 — Vamos visitar o hóspede da minha irmã.
 
-Cal olhou para a caixa fechada sobre a mesa e assentiu. Alyra olhou para Daryon. Daryon se retirou. Os corredores do Anel Alto estavam cheios de criados com jarros, guardas discutindo turnos e representantes do Anel Médio esperando por Iressa. Alyra passou sem intervir.
+Kadrir olhou para a caixa fechada sobre a mesa e assentiu. Alyra olhou para Daryon até ele se retirar. Os corredores do Anel Alto estavam cheios de criados com jarros, guardas discutindo turnos e representantes do Anel Médio esperando por Iressa. Alyra passou sem intervir.
 
 Kadrir caminhava ao lado dela, e os guardas se endireitavam ao reconhecer o Primeiro Kae.
 
@@ -228,7 +228,7 @@ Ao chegarem à galeria oeste, dois guardas estavam à porta. Um deles era Lorian
 
 Lorian hesitou. Foi breve, mas Alyra viu.
 
-— Alguma dificuldade? — perguntou Cal.
+— Alguma dificuldade? — perguntou Kadrir.
 
 Harvus respondeu antes do rapaz.
 
@@ -250,7 +250,7 @@ Marken estava sentado no chão junto à janela estreita, com as costas apoiadas 
 
 Ele olhava para cima. Não se levantou. Cal Kadrir entrou atrás de Alyra e fechou a porta. Marken virou o rosto.
 
-Os olhos dele passaram por Cal, depois voltaram a Alyra. Ela esperava que se levantasse. Marken continuou sentado.
+Os olhos dele passaram por Kadrir, depois voltaram a Alyra. Ela esperava que se levantasse. Marken continuou sentado.
 
 — Então este é o homem que salvou a vida de minha irmã — disse Alyra.
 
@@ -258,7 +258,7 @@ Marken não respondeu. Alyra caminhou pelo quarto, olhando para as pinturas. Alg
 
 Não era Kaendar nos detalhes, mas os anéis, a garganta e o Rio Grande bastavam para reconhecê-la.
 
-Chamas subiam dos anéis internos. Não como incêndio comum. Como se o fogo tivesse nascido dentro da pedra e encontrado saída pelas janelas. Alyra parou diante dela.
+Chamas subiam dos anéis internos. O fogo parecia nascido dentro da pedra e encontrado saída pelas janelas. Alyra parou diante dela.
 
 — É isso que deseja?
 
@@ -296,7 +296,7 @@ Alyra virou-se para ele.
 
 — Ainda não.
 
-Cal deu um passo, mas Alyra ergueu a mão. Não tirou os olhos de Marken.
+Kadrir deu um passo, mas Alyra ergueu a mão. Não tirou os olhos de Marken.
 
 — De onde veio?
 
@@ -322,7 +322,7 @@ Marken voltou os olhos para ela.
 
 — Você também tem medo. Só prefere descontá-lo em quem não pode responder.
 
-Cal respirou mais fundo. Alyra aproximou-se.
+Kadrir respirou mais fundo. Alyra aproximou-se.
 
 — Cuidado, hóspede.
 
@@ -482,7 +482,7 @@ Kaelina perguntou-se novamente quanto Marken sabia sobre Orionus.
 
 Marken não disse nada.
 
-Kaelina caminhou lentamente pelo quarto. As pinturas trouxeram à memória Orionus vivo. Não como pai da lembrança, mas como soberano. O homem que transformava orgulho em ferramenta. Que deixava uma porta parecer aberta para ver quem se apressava. Que oferecia pão, água e sal a emissário de paz porque recusar comida revelava mais do que ameaça.
+Kaelina caminhou lentamente pelo quarto. As pinturas trouxeram à memória Orionus vivo. Via o soberano, e o pai da lembrança ficava para trás. O homem que transformava orgulho em ferramenta. Que deixava uma porta parecer aberta para ver quem se apressava. Que oferecia pão, água e sal a emissário de paz porque recusar comida revelava mais do que ameaça.
 
 — Meu pai morreu numa hora conveniente — disse ela.
 

@@ -1,5 +1,3 @@
-# Capítulo 37: Antes da Noite
-
 Dareth deixou o salão sem conseguir tirar os olhos dos que continuavam de pé. Alguns o observavam em silêncio desde o brinde.
 
 Saelira Buldar estava de pé junto à mesa da própria comitiva, tão imóvel que parecia não ouvir os pedidos de ajuda à sua volta. Não fizera menção de se aproximar de Alveris quando ele caíra. Agora encontrava os olhos de Dareth sem desviar, com a mesma serenidade com que participara do jantar. Perto dela, um dos homens Buldar aguardava junto à porta, e o outro deixou escapar um sorriso breve, que desapareceu assim que notou ter sido visto. Do lado oposto, o homem que propusera o brinde baixou a taça vazia e trocou um olhar com alguém que vestia as cores Vendrar.
@@ -104,7 +102,7 @@ Kerath parou por menos de um segundo.
 
 — Não é só o palácio — respondeu Dareth.
 
-Ele também tinha acreditado, até ali, que o envenenamento e os homens nos corredores faziam parte de um golpe concentrado no governo. A cidade inteira diante deles corrigia a hipótese. A celebração espalhara guardas pelos portões, praças, alojamentos e corredores de visitantes. Agora cada foco de ataque puxava uma parte dessa força para longe das outras.
+Dareth também acreditara num golpe contra o governo. A cidade inteira diante deles corrigia a hipótese. A celebração espalhara guardas pelos portões, praças, alojamentos e corredores de visitantes. Agora cada foco de ataque puxava uma parte dessa força para longe das outras.
 
 Um grupo armado apareceu na esquina antes que pudessem decidir para onde seguir. Um deles apontou para Dareth e gritou alguma coisa que o barulho engoliu. Kerath puxou a espada.
 
@@ -600,7 +598,7 @@ A voz quebrou na última palavra. Dareth colocou uma mão atrás da cabeça dela
 
 — Foi horrível — Elis disse contra a roupa dele. — Tinha gente gritando... pedindo ajuda... e depois parou.
 
-Kerath conhecia Caeren havia anos demais para imaginá-lo apenas como herdeiro. Já o vira transformar medo em brincadeira, já correra por um perigo inventado por ele. Dessa vez ninguém inventara nada.
+Kerath conhecia Caeren havia ciclos demais para imaginá-lo apenas como herdeiro. Já o vira transformar medo em brincadeira, já correra por um perigo inventado por ele. Dessa vez ninguém inventara nada.
 
 Ela abaixou os olhos por uma respiração. Quando tornou a levantá-los, a dor não tinha desaparecido. Só estava novamente atrás do dever.
 
@@ -780,7 +778,7 @@ Eles continuaram vindo. Um conseguiu abrir-lhe o ombro quando o braço da espada
 
 Olhou para a abertura. A última pessoa tinha desaparecido do outro lado. Não via mais Elis. Não via Selina. Os passos prosseguiam, cada vez mais distantes, na direção da terra aberta.
 
-Lembrou da Passagem de Arven, vinte anos antes. Pensou em Kalan e no selo de Vetarius chegando ao Pátio depois das três flechas. Atrás de si havia apenas a fenda vazia e o som dos passos que seguiam para fora da cidade.
+Lembrou da Passagem de Arven, vinte ciclos antes. Pensou em Kalan e no selo de Vetarius chegando ao Pátio depois das três flechas. Atrás de si havia apenas a fenda vazia e o som dos passos que seguiam para fora da cidade.
 
 O próximo homem avançou por cima de um companheiro caído. Dareth o deteve, mas a perna ferida dobrou e o invasor conseguiu se apertar contra a parede, ao seu lado. A lâmina curta entrou-lhe pelas costas, alta, junto ao ombro. Dareth agarrou o homem pela roupa, puxou-o de volta para o centro do corredor e o feriu antes que pudesse passar. Outra arma veio por cima deles. Seu braço tentou acompanhar. Dessa vez a espada não chegou a tempo. Dareth permaneceu de pé ainda por um instante, sustentado pela parede e pelo peso dos homens à sua frente. Quando caiu, os últimos passos dos sobreviventes já não podiam ser ouvidos.
 

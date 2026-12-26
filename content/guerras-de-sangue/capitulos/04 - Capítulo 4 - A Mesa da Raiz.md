@@ -8,7 +8,7 @@ Cal Edran Polar ficava de pé junto à porta, sem cadeira na Mesa. Tinha as mão
 
 Daryon estava sentado à direita da cadeira vazia de Alyra, com os dedos longos repousados sobre a mesa.
 
-Brokan das Forjas mantinha os braços cruzados, escondendo as mãos deformadas por anos de martelo sob os cotovelos. A barba espessa ainda trazia cinza. Iressa Mão-de-Sal já fazia contas numa tábua, enquanto Varron Meio-Olho observava a sala com a cavidade esquerda descoberta. Nalia do Rio permanecia calada, os punhos da roupa escura arrematados em corda trançada.
+Brokan das Forjas mantinha os braços cruzados, escondendo as mãos deformadas por ciclos de martelo sob os cotovelos. A barba espessa ainda trazia cinza. Iressa Mão-de-Sal já fazia contas numa tábua, enquanto Varron Meio-Olho observava a sala com a cavidade esquerda descoberta. Nalia do Rio permanecia calada, os punhos da roupa escura arrematados em corda trançada.
 
 Do outro lado, Thoren dos Grãos tossia, com farinha nas dobras da túnica. Odran Porta-Baixa vigiava a porta, as chaves quietas no cinto. Maelis preparava os registros. Yvenn Raiz-Branca murmurava, os dedos longos entrelaçados. Lurok, de barba aparada e anéis discretos, acompanhava quem parecia ganhar a discussão. Seron, de cabelos grisalhos nas têmporas, batia dois dedos na madeira.
 
@@ -30,7 +30,7 @@ A porta se abriu.
 
 — Presente — disse Alyra.
 
-Alyra chegou atrasada e começou a falar antes de alcançar a cadeira. Usava roupa escura de corte militar, sem excesso de adorno, mas com uma faixa vermelha presa ao ombro esquerdo. O cabelo estava puxado para trás, firme, e seus olhos percorreram a Mesa.
+Usava roupa escura de corte militar, sem excesso de adorno, mas com uma faixa vermelha presa ao ombro esquerdo. O cabelo estava puxado para trás, firme, e seus olhos percorreram a Mesa.
 
 Atrás dela, dois guardas pararam do lado de fora. Alyra seguiu sozinha.
 
@@ -116,7 +116,7 @@ Pão, água, sal, testemunha e palavra pública: o costume antigo.
 
 Varron Meio-Olho inclinou a cabeça, o olho bom fixo nas trilhas marcadas no mapa.
 
-— A Lei do Portão não é usada há anos. Orionus mesmo não a usou por muito tempo.
+— A Lei do Portão não é usada há ciclos. Orionus mesmo não a usou por muito tempo.
 
 Edran, junto à porta, moveu os olhos para ele. Varron percebeu, mas não recuou.
 
@@ -148,7 +148,7 @@ Um dos membros que ainda não havia falado, Lurok, levantou a mão.
 
 — Com respeito, minha soberana, talvez seja hora de menos conservação e mais pragmatismo. Orionus foi grande, sim. Ninguém aqui nega. Mas até as melhores ferramentas lascam. Talvez insistir em métodos antigos diante de inimigos que aprenderam a contorná-los seja… devoção, não governo.
 
-Alguns assentiram. Kaelina sentiu o Conselho a afastar-se dela, um rosto de cada vez. Foi então que Cal Edran falou da porta.
+Alguns assentiram. Kaelina sentiu o Conselho se afastar dela, um rosto de cada vez. Foi então que Cal Edran falou da porta.
 
 — Peço licença aos membros da Mesa.
 
@@ -276,7 +276,7 @@ Alyra ergueu o olhar.
 
 — Mas obriga gente faminta a escolher que mentira está disposta a sustentar.
 
-Thoren dos grãos tossiu.
+Thoren dos Grãos tossiu.
 
 — A Lei do Portão tinha função dentro de Kaendar. Bandeira de trégua. Entrada observada. Pão, água, sal. O emissário come diante de testemunhas. Se come, aceita estar dentro da nossa paz. Se recusa, entrega medo, veneno ou mentira antes mesmo de abrir a boca. Mas estamos falando dos Tondrar. Eles conhecem veneno, fome e teatro tão bem quanto nós.
 
@@ -296,7 +296,7 @@ Kaelina assentiu.
 
 Alyra cruzou os braços.
 
-— E você acredita que falarão a verdade? Que não inventarão de que os garotos os atacaram primeiro, ou que invadiram suas terras primeiro?
+— E você acredita que falarão a verdade? Que não inventarão que os garotos os atacaram primeiro, ou que invadiram suas terras primeiro?
 
 — Não temos prova de que foram os Tondrar que mataram os rapazes. Temos um talismã. Um deles era raiz-aprendiz. O outro vivia se aventurando fora das muralhas. Nem sabemos por que foram caçar tão longe.
 
@@ -352,7 +352,7 @@ Yvenn assentiu devagar. Kaelina continuou:
 
 — Se me matarem, ainda darão a Kaendar uma justificativa para a guerra. Até os clãs que nos detestam terão de escolher se vão defender um assassinato durante uma trégua.
 
-Thoren dos grãos murmurou:
+Thoren dos Grãos murmurou:
 
 — Ela tem razão.
 

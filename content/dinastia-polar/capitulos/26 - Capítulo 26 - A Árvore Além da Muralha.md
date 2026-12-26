@@ -1,6 +1,6 @@
 Elis não soube quanto tempo passou andando depois da execução. Quando encontrou o caminho de casa, já estava escuro. Não disse onde tinha ido, e ninguém perguntou. O som das carroças e das pessoas na rua continuava, mas ela quase não o ouvia.
 
-A casa parecia menor sem Kalan dentro dela, e ao mesmo tempo maior demais para o silêncio que sobrava.
+A casa parecia menor sem Kalan dentro dela, e ao mesmo tempo grande demais para o silêncio que sobrava.
 
 Karesis estava sentado perto da porta, os cotovelos nos joelhos, sem a máscara de bêbado inútil que Elis conhecia em público. Só um homem cansado, esperando. Tair estava encostado na parede oposta, os olhos vermelhos e secos. Orel olhava de vez em quando para a escada, à espera de passos que não viriam mais.
 
@@ -22,15 +22,13 @@ Ninguém discutiu. Elis só assentiu, devagar, e foi se sentar num canto da sala
 
 Acordaram ainda no escuro.
 
-As duas luas ainda resistiam no céu, pálidas diante do amanhecer. A maior já descia atrás dos telhados, a menor permanecia mais alta, e as duas luzes fracas davam às torres, chaminés e passarelas uma segunda borda de sombra, como se a cidade estivesse ligeiramente deslocada de si mesma.
+As duas luas ainda resistiam no céu, pálidas diante do amanhecer. A maior já descia atrás dos telhados, a menor permanecia mais alta, e as duas luzes fracas davam às torres, chaminés e passarelas uma segunda borda de sombra, e a cidade parecia deslocada de si mesma.
 
 Elis conhecia as ruas de Maruva a quase todas as horas, mas nunca fizera aquele caminho antes de o sol nascer. Os padeiros começavam a trabalhar. Homens do turno da noite voltavam para casa, e um tarrak resfolegou no frio. Depois da multidão que comemorara a sentença de Kalan, o silêncio das ruas parecia errado. As janelas estavam fechadas, mas Elis ainda procurava, sem perceber, os rostos que vira no pátio.
 
-Os guardas da Raiz já esperavam no ponto combinado, o corpo de Kalan sobre uma padiola simples, envolto em tecido. Não havia crueldade no jeito como se moviam: cumprimentaram a família com um aceno curto, ergueram a padiola com o cuidado profissional de quem já fizera aquilo antes, e começaram a andar.
+Os guardas da Raiz já esperavam no ponto combinado, o corpo de Kalan sobre uma padiola simples, envolto em tecido. Não havia crueldade no jeito como se moviam: cumprimentaram a família com um aceno curto, ergueram a padiola com o cuidado profissional de quem já fizera aquilo antes, e começaram a andar. Tair acompanhou cada movimento, os punhos fechados, mas não falou nada.
 
-Os guardas não foram cruéis. Tratavam a padiola como mais uma tarefa da manhã, sem olhar para a família. Tair acompanhou cada movimento, os punhos fechados, mas não falou nada.
-
-Orel se mantinha o mais perto que conseguia da padiola, ajustando o passo sempre que os guardas mudavam de ritmo, como se precisasse garantir a cada segundo que Kalan ainda estava ali, ainda coberto, ainda com ele.
+Orel se mantinha o mais perto que conseguia da padiola, ajustando o passo sempre que os guardas mudavam de ritmo, precisando conferir a cada segundo que Kalan ainda estava ali, ainda coberto, ainda com ele.
 
 Elis quase não falou durante o caminho. Sentia as palavras presas em algum lugar fundo demais para alcançar.
 
@@ -48,9 +46,7 @@ Saíram pelo lado oeste, por um caminho estreito que os guardas pareciam conhece
 
 Quando olhou para trás pela primeira vez, Elis viu Kaeliran inteira.
 
-Nunca vira a cidade assim, de longe, o bastante para que coubesse inteira numa única vista. De dentro, Kaeliran sempre fora ruas, becos, prédios altos demais para enxergar além deles, o mundo reduzido ao quarteirão em que se estava. Dali era outra coisa. As muralhas se erguiam contra o céu que clareava, torres pontuando o contorno, os telhados se sobrepondo numa massa só, enorme, sólida, o tipo de coisa que parecia impossível de derrubar.
-
-Quando olhou para trás, viu Kaeliran inteira. As muralhas, os telhados de Maruva amontoados na parte baixa, as torres de Kaendar no alto. De dentro, ela só enxergava pedaços de cada vez. Ali dava para ver tudo. O sol nascia atrás da cidade, recortando as muralhas contra a claridade. Era bonito, e Elis ficou com raiva de achar bonito o lugar que nem deixaria Kalan ser enterrado ali.
+Nunca vira a cidade assim, de longe, o bastante para que coubesse inteira numa única vista. De dentro, Kaeliran sempre fora ruas, becos, prédios altos demais para enxergar além deles, o mundo reduzido ao quarteirão em que se estava. Dali era outra coisa. As muralhas se erguiam contra o céu que clareava, torres pontuando o contorno, os telhados se sobrepondo numa massa só, enorme, sólida, o tipo de coisa que parecia impossível de derrubar. O sol nascia atrás da cidade, recortando as muralhas contra a claridade. Era bonito, e Elis ficou com raiva de achar bonito o lugar que nem deixaria Kalan ser enterrado ali.
 
 Os guardas pararam num trecho de terreno aberto, cercado de vegetação baixa e algumas árvores maiores mais além, e puseram a padiola no chão com o mesmo cuidado de antes.
 
@@ -64,7 +60,7 @@ Depois sobrou só a família. E Kalan, deitado sobre a padiola, o tecido branco 
 
 Karesis não começou a cavar logo.
 
-Andou primeiro, olhando ao redor com uma atenção que Elis não conseguia decifrar. Passou perto de uma árvore, deu alguns passos, olhou para outra mais além. Os olhos subiam pelas copas, desciam pelos troncos, viravam de vez em quando na direção da muralha, como se medisse alguma coisa contra a distância que os separava dela.
+Andou primeiro, olhando ao redor com uma atenção que Elis não conseguia decifrar. Passou perto de uma árvore, deu alguns passos, olhou para outra mais além. Os olhos subiam pelas copas, desciam pelos troncos, viravam de vez em quando na direção da muralha, medindo alguma coisa contra a distância que os separava dela.
 
 — O que você tá procurando? — Elis perguntou.
 
@@ -72,9 +68,7 @@ Andou primeiro, olhando ao redor com uma atenção que Elis não conseguia decif
 
 Para Elis, ele só tentava escolher um canto bonito, como qualquer um faria ao decidir onde enterrar alguém que amava. Mas havia algo mais detido no jeito como examinava cada árvore, algo que parecia procurar reconhecimento, não beleza.
 
-Karesis foi de árvore em árvore, olhando os troncos e, de vez em quando, a distância até a muralha. Elis achou que ele queria escolher um lugar bonito. Não entendia por que estava demorando tanto.
-
-Até que parou diante de uma árvore alta e antiga, o tronco grosso e retorcido de um jeito que sugeria décadas, talvez séculos, de crescimento lento. A copa se abria larga acima deles, os primeiros galhos altos o bastante para dar sombra a uma área considerável, e havia na forma dela, na maneira como os ramos se torciam antes de se abrirem, algo que a tornava diferente de qualquer outra por ali. Era, sem dúvida, a mais bonita daquele pedaço de terra.
+Até que parou diante de uma árvore alta e antiga, o tronco grosso e retorcido de um jeito que sugeria dezenas de ciclos, talvez centenas, de crescimento lento. A copa se abria larga acima deles, os primeiros galhos altos o bastante para dar sombra a uma área considerável, e havia na forma dela, na maneira como os ramos se torciam antes de se abrirem, algo que a tornava diferente de qualquer outra por ali. Era, sem dúvida, a mais bonita daquele pedaço de terra.
 
 Karesis ficou parado diante dela por mais tempo do que parecia necessário.
 
@@ -84,9 +78,9 @@ Não explicou por quê. Elis quis perguntar, mas uma quietude estranha no rosto 
 
 Karesis começou a cavar.
 
-Tair, depois de observar por um instante, pegou uma das ferramentas deixadas pelos guardas e se ajoelhou ao lado dele, cavando também. No começo com força demais, golpes rápidos e ásperos, como se ainda restasse raiva para descarregar contra a própria terra. Depois o ritmo foi cedendo, o cansaço tomando o lugar da fúria, até que continuava cavando só porque parar parecia impossível ali, na frente de todos.
+Tair, depois de observar por um instante, pegou uma das ferramentas deixadas pelos guardas e se ajoelhou ao lado dele, cavando também. No começo com força demais, golpes rápidos e ásperos, descarregando na terra a raiva que sobrara. Depois o ritmo foi cedendo, o cansaço tomando o lugar da fúria, até que continuava cavando só porque parar parecia impossível ali, na frente de todos.
 
-Orel tentou ajudar também, mas as mãos dele voltavam sempre para perto de Kalan, ajeitando um dos panos, alisando uma dobra, como se ainda houvesse algum ajuste importante a fazer antes que fosse tarde.
+Orel tentou ajudar também, mas as mãos dele voltavam sempre para perto de Kalan, ajeitando um dos panos, alisando uma dobra, atrás de um último ajuste antes que fosse tarde.
 
 Elis ficou perto do irmão o tempo todo, sem cavar, só olhando para a forma coberta que já não parecia Kalan de jeito nenhum e ainda assim era só ele.
 
@@ -166,7 +160,7 @@ Silêncio.
 
 Elis olhou de novo para o túmulo. Kalan morrera por decisões que nunca tivera poder de tomar. Se Dareth desistisse do Torneio, quem pagaria pela guerra seguinte?
 
-— Então não luta por ele — disse, finalmente, quando Dareth terminou de explicar.
+— Então não luta por ele — disse, finalmente.
 
 Ele a olhou, e algo pareceu se mexer no rosto dele, não surpresa, mais parecido com reconhecimento.
 

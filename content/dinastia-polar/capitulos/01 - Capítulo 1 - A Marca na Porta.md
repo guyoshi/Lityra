@@ -38,7 +38,7 @@ A escuridão a recebeu como um lugar conhecido. Havia três passos antes do prim
 
 — Não sou ladra!
 
-O corredor se dividia poucos metros adiante. Escolheu a passagem da direita, porque a esquerda terminava num dreno, algo que descobrira da pior maneira em uma tempestade de anos antes, correu até enxergar um fio de luz, subiu por duas pedras quebradas e empurrou uma grade solta, saindo entre caixas empilhadas atrás de uma oficina. Esperou, respirando com as mãos nos joelhos. Nenhum dos garotos apareceu. Uma de suas tranças começara a se desfazer, e ela tentou ajeitá-la antes de enfiar a mão por dentro da roupa.
+O corredor se dividia poucos metros adiante. Escolheu a passagem da direita, porque a esquerda terminava num dreno, algo que descobrira da pior maneira numa tempestade, ciclos antes, correu até enxergar um fio de luz, subiu por duas pedras quebradas e empurrou uma grade solta, saindo entre caixas empilhadas atrás de uma oficina. Esperou, respirando com as mãos nos joelhos. Nenhum dos garotos apareceu. Uma de suas tranças começara a se desfazer, e ela tentou ajeitá-la antes de enfiar a mão por dentro da roupa.
 
 Três lascas pequenas descansavam em sua palma. Elis olhou para elas e franziu a testa.
 
@@ -46,15 +46,15 @@ Três lascas pequenas descansavam em sua palma. Elis olhou para elas e franziu a
 
 Guardou duas, pensou melhor e guardou a terceira também. Não tinha mentido completamente. Eles haviam perguntado se estava com as lascas enquanto ela corria, e naquela situação uma resposta curta era muito mais útil do que uma resposta exata.
 
-Seguiu em direção às muralhas superiores. Quanto mais avançava, mais Kaeliran mudava: a terra dava lugar à pedra, as passarelas improvisadas desapareciam, os guardas surgiam com maior frequência. Carroças eram separadas por carga. Trabalhadores mostravam autorizações nas filas, divididas conforme o destino, a profissão e o registro.
+Seguiu em direção às muralhas superiores. A terra virou pedra sob suas botas, as passarelas remendadas ficaram para trás e os guardas começaram a aparecer em toda esquina. Carroças eram separadas por carga, e os trabalhadores esperavam em filas com a autorização já na mão, cada fila para um destino e um tipo de registro.
 
-A cidade guardava obras de soberanos diferentes, uma por cima da outra. Elis passou por uma fonte ligada aos canais que Nerya fizera correr sob as ruas. Na pedra de uma construção reconstruída depois de um grande incêndio, o nome de Kareth estava gravado acima de uma antiga marca de fuligem. Mais adiante, um portão ampliado trazia a Ramagem de Kaelyr, o soberano que dera à cidade outro nome. As vias usadas por mensageiros e Kaes lembravam a expansão de Alysen para além das muralhas. Em Maruva, aqueles nomes apareciam nas cantigas e nas placas, mas os benefícios das obras chegavam de forma bem diferente às ruas de baixo.
+Desviou de um canal que roncava sob a grade, obra de Nerya, passou a mão sem parar numa parede ainda manchada de fuligem, onde o nome de Kareth fora gravado depois do grande incêndio, e atravessou um portão largo com a Ramagem de Kaelyr, o soberano que dera à cidade outro nome. Mais adiante começavam as vias de Alysen, por onde mensageiros e Kaes passavam sem olhar para os lados. Em Maruva aqueles nomes viviam nas cantigas. As obras eram quase todas ali em cima.
 
 Naquele dia havia muito mais gente que o habitual, e todos queriam a mesma coisa.
 
 Ver o soberano.
 
-Elis nunca tinha visto Vetarius Polar. Quase ninguém de Maruva tinha. Algumas histórias diziam que ele passava semanas sem sair de Kaendar, outras que bebia mais do que qualquer homem deveria conseguir beber e ainda assim aparecia diante da Câmara sabendo o nome de todos. Kalan dizia que metade das histórias sobre soberanos era criada por gente que nunca chegara a dez ruas deles, e Elis pretendia diminuir essa distância naquele dia.
+Elis nunca tinha visto Vetarius Polar. Quase ninguém de Maruva tinha. Uns diziam que ele passava semanas sem sair de Kaendar, outros que bebia mais do que qualquer homem aguentava e ainda assim chegava à Câmara sabendo o nome de todos. Kalan dizia que metade das histórias sobre soberanos era inventada por gente que nunca chegara a dez ruas deles, e Elis pretendia diminuir essa distância naquele dia.
 
 No controle provisório, entrou numa fila em que duas mulheres discutiam porque uma tinha autorização de trabalho, mas não de circulação durante cerimônias, e um homem precisou mostrar três papéis diferentes antes de passar. Quando chegou a vez de Elis, o guarda olhou primeiro para ela e depois para trás dela.
 
@@ -90,11 +90,11 @@ Elis atravessou sentindo a última lasca escondida na roupa e sorriu. Os dois ga
 
 O som da multidão cresceu à medida que ela se aproximava do Caminho da Permanência. Já estivera perto dali, mas nunca num dia como aquele. Uma avenida monumental subia até Kaendar entre construções mais limpas e antigas, com estandartes azuis pendendo das fachadas e guardas mantendo corredores livres para autoridades. Estátuas ocupavam os pontos elevados, e Elis reconheceu Kaelyr, Nerya, Alysen e Selyra sem precisar ler as inscrições. Numa parede, as gêmeas apareciam diante de exércitos que avançavam de todos os lados. *Vieram todos, Kaendar permaneceu*, dizia a pintura. Era também o verso que as crianças cantavam, embora quase ninguém soubesse contar aquela guerra inteira.
 
-Elis ergueu a cabeça. Kaendar ainda estava no centro da metrópole, pequena diante dos bairros que tinham crescido ao redor e grande o bastante para mandar ordens a toda Jesed. Suas torres e muralhas pertenciam a épocas diferentes, e ninguém ali saberia apontar com segurança onde acabava a antiga fortaleza e começava o palácio. Elis queria apenas chegar perto o suficiente para enxergar quem morava lá dentro.
+Elis ergueu a cabeça. Kaendar parecia pequena no meio de tantos bairros, até ela reparar em quanta gente parava quando uma das janelas altas se abria. Havia torre clara encostada em muralha escura, pedra nova por cima de pedra gasta, e ela não soube dizer onde acabava a fortaleza e começava o palácio. Queria só chegar perto o bastante para enxergar quem morava lá dentro.
 
 Um homem enorme bloqueava sua visão. Tentou a esquerda e encontrou uma mulher de chapéu alto, tentou a direita e esbarrou em dois soldados, e só depois de passar por baixo do braço de alguém achou um espaço entre um barril e uma família, de onde via parte do caminho. Atrás das barreiras, tarraks batiam os cascos largos contra a pedra e moviam as orelhas diante do barulho. Mais longe, dois bravões puxavam uma carroça de recipientes de água, tão tranquilos com a multidão que um deles apenas virou a cabeça quando duas crianças começaram a discutir sobre qual conseguiria tocar primeiro seus quatro chifres se o condutor se distraísse.
 
-Um toque de metal atravessou o ruído, e a multidão começou a se calar, primeiro perto de Kaendar, depois ao longo do Caminho. Elis se colocou na ponta dos pés e viu primeiro os Filhos da Raiz, fáceis de reconhecer nas roupas azul-negras. Alguns permaneciam junto aos acessos, outros acompanhavam figuras do Culto da Raiz Eterna, e mais perto da plataforma estava o próprio Sumo Vigia, imóvel entre autoridades. Mesmo de longe, seu rosto chamava atenção: inteiro coberto de branco, com uma faixa escura atravessando os olhos de têmpora a têmpora e um traço da mesma tinta selando os lábios de canto a canto. As mãos cruzadas diante do corpo vinham cobertas por luvas brancas em que alguém pintara raízes finas, como se a Ramagem tivesse escorrido do rosto até elas.
+Um toque de metal atravessou o ruído, e a multidão começou a se calar, primeiro perto de Kaendar, depois ao longo do Caminho. Elis se colocou na ponta dos pés e viu primeiro os Filhos da Raiz, fáceis de reconhecer nas roupas azul-negras. Alguns permaneciam junto aos acessos, outros acompanhavam figuras do Culto da Raiz Eterna, e mais perto da plataforma estava o próprio Sumo Vigia, imóvel entre autoridades. Mesmo de longe, seu rosto chamava atenção: inteiro coberto de branco, com uma faixa escura atravessando os olhos de têmpora a têmpora e um traço da mesma tinta selando os lábios de canto a canto. As mãos cruzadas diante do corpo vinham cobertas por luvas brancas em que alguém pintara raízes finas: a Ramagem parecia ter escorrido do rosto até elas.
 
 Elis baixou um pouco a cabeça por reflexo. Tinha medo daquele rosto desde pequena, quando as crianças de Maruva diziam que o Sumo Vigia era um morto que o Culto pintava de novo toda manhã para que ninguém deixasse de obedecer.
 
@@ -110,9 +110,9 @@ Elis subiu outra vez na ponta dos pés até conseguir enxergar o homem que surgi
 
 Vetarius Polar.
 
-Por um instante ela esqueceu o resto. Era mais velho do que imaginava, embora não exatamente velho. As pinturas espalhadas pela cidade mostravam um homem que parecia nunca passar dos trinta ciclos, enquanto o verdadeiro Vetarius tinha o alto da cabeça sem cabelo, grisalho nas têmporas, um cavanhaque também grisalho, o corpo pesado de quem governava sentado e um rosto que revelava mais noites mal dormidas do que seus artistas costumavam admitir. Ainda assim, parecia um soberano. A Ramagem, ao menos, era a mesma dos retratos: o tronco branco descendo do meio da testa, claro como osso contra a pele escura, as raízes se abrindo pelas sobrancelhas e pelas têmporas até se afinarem em fios sobre as maçãs do rosto, e raízes menores subindo pelas costas das mãos. Elis já ouvira dizer que, em Kaeliran inteira, só duas pessoas podiam usar aqueles traços sem perder a cabeça por isso. O manto azul-profundo caía dos ombros sem um vinco, e adornos de dravenito brilhavam quando ele se movia. Quase todo dravenito que chegava às oficinas ricas de Kaeliran vinha de Khar-Kaelyr, tão longe para Elis que o nome significava mais moeda e metal do que lugar.
+Por um instante ela esqueceu o resto. Era mais velho do que imaginava. As pinturas da cidade mostravam um homem que nunca passava dos trinta ciclos, e o verdadeiro Vetarius tinha o alto da cabeça sem cabelo, as têmporas e o cavanhaque grisalhos, o corpo pesado de quem governava sentado e olheiras que nenhum artista tivera coragem de pintar. Ainda assim, parecia um soberano. A Ramagem, ao menos, era a mesma dos retratos: o tronco branco descendo do meio da testa, claro como osso contra a pele escura, as raízes se abrindo pelas sobrancelhas e têmporas até virarem fios sobre as maçãs do rosto, e raízes menores subindo pelas costas das mãos. Em Kaeliran inteira, diziam, só duas pessoas podiam usar aqueles traços sem perder a cabeça por isso. O manto azul-profundo caía sem um vinco, e o dravenito preso nele piscava a cada movimento. Metal de Khar-Kaelyr, um nome que para Elis soava mais a moeda do que a lugar.
 
-Vetarius ergueu uma mão e esperou. Enquanto o povo silenciava, homens em plataformas menores se preparavam para repetir suas palavras a quem estivesse longe demais para ouvi-lo. Era assim que uma fala atravessava Kaeliran: primeiro a voz, depois os repetidores, depois as cópias resumidas que escribas autorizados levavam às Casas da Permanência, aos portões, aos mercados e às cozinhas coletivas. Em Maruva, muita gente saberia do anúncio sem jamais ver o texto inteiro. Elis conseguia atravessar um aviso curto se tivesse paciência, e decretos longos acabavam nas mãos de Tair ou de alguém que cobrasse para lê-los.
+Vetarius ergueu uma mão e esperou. Nas plataformas menores, homens encheram o peito, prontos para repetir cada frase a quem estivesse longe. Perto deles, um escriba já molhava a ponta do carvão. Mais tarde aquilo chegaria resumido às Casas da Permanência, aos portões e aos mercados, e Elis, que vencia um aviso curto quando tinha paciência, acabaria pedindo a Tair que lesse o resto.
 
 — Há gerações nos reunimos para decidir se um rio pertence a um povo ou a outro, se uma estrada pode atravessar determinada terra, quem deve pagar por uma carga perdida, quem feriu primeiro e quem deve responder por homens que já morreram.
 
@@ -184,7 +184,7 @@ Vetarius ergueu novamente a mão.
 
 — Sei o que alguns de vocês estão pensando. Por que os Polar aceitariam colocar sua posição numa arena?
 
-Ninguém respondeu. Ele inclinou a cabeça como se esperasse ouvir uma resposta e sorriu.
+Ninguém respondeu. Ele inclinou a cabeça à espera de uma resposta e sorriu.
 
 — Porque uma posição que precisa ser protegida do desafio já começou a ser perdida.
 
@@ -202,7 +202,7 @@ O Caminho da Permanência explodiu em gritos. Elis sentiu o som no peito, viu os
 
 — POLAR!
 
-Dessa vez ela gritou também. Não tão alto quanto algumas pessoas, mas gritou. Era difícil não acreditar olhando para Kaendar. Os muros estavam ali, assim como as estátuas, os nomes e tudo aquilo que outras dinastias não tinham conseguido construir. Buldar sabiam plantar e armazenar comida. Vendrar dominavam o metal. Cendar faziam máquinas e erguiam cidades em lugares que pareciam impossíveis. Mardrar conseguiam colocar preço até em dívidas antigas. Ainda assim, Kaeliran era Kaeliran.
+Dessa vez ela gritou também. Não tão alto quanto algumas pessoas, mas gritou. Era difícil não acreditar olhando para Kaendar, para os muros, as estátuas, os nomes gravados. Ao redor, um homem concedia que os Buldar sabiam encher um celeiro, outro que ninguém dobrava metal como os Vendrar, uma mulher falava das cidades que os Cendar penduravam em lugares impossíveis e um velho jurava que os Mardrar botavam preço até em dívida de avô. Nada daquilo era Kaeliran.
 
 — Eles não duram nem três lutas — disse alguém. — Quendrar? Teryon já ensinou a eles. E Vendrar? Ferreiro sabe fazer espada, não significa que saiba usar.
 
@@ -234,7 +234,7 @@ O xale caiu.
 
 — Solta!
 
-Tentou virar, mas o Filho da Raiz puxou com força e ela caiu de joelhos, com a pedra raspando o joelho.
+Tentou virar, mas o Filho da Raiz puxou com força e ela caiu de joelhos, ralando a pele na pedra.
 
 — ME SOLTA!
 
@@ -462,7 +462,7 @@ Uma mulher que varria a própria porta olhou para os homens antes de olhar para 
 
 — Viemos medir uma parede — respondeu um dos estranhos, embora ninguém tivesse perguntado.
 
-Os cátilos os acompanharam pela rua a uma distância constante, rosnando sempre que eles diminuíam o passo perto de alguma porta. Não mordiam todo estranho que entrava em Maruva, ou metade dos mensageiros da cidade perderia a perna. Apenas sabiam quem costumava estar ali. Elis conhecia aquele comportamento desde pequena: depois de algumas visitas, paravam, e antes disso qualquer pessoa nova atravessava Maruva anunciada. Ela passou pelos animais sem receber sequer um olhar.
+Os cátilos foram atrás pela rua, sempre à mesma distância, e rosnavam quando os homens diminuíam o passo perto de alguma porta. Só faziam isso com quem não conheciam, e depois de algumas visitas paravam. Elis passou pelos dois sem receber um olhar.
 
 Perto de uma Casa da Permanência, algumas pessoas esperavam do lado de fora. Vesna estava ajoelhada diante de um menino, enrolando um pano em sua mão. Elis tentou passar sem ser vista.
 
@@ -516,7 +516,7 @@ Tair observou a trança quase desfeita.
 
 — Que não adianta perguntar.
 
-Elis passou por ele sem responder. A casa era estreita e crescia mais para cima do que para os lados. No térreo ficavam a mesa, dois baús, uma prateleira torta, um fogareiro pequeno e a escada de madeira que subia espremida junto à parede, e um dos pés da mesa continuava apoiado sobre uma pedra desde que a madeira apodrecera no inverno anterior. No andar de cima havia dois quartos pequenos: Elis ocupava o menor, e Kalan, Tair e Orel dividiam o outro. Karesis, quando resolvia dormir ali, ficava no térreo. As tábuas e as paredes eram finas o bastante para ninguém acreditar de verdade que possuía privacidade.
+Elis passou por ele sem responder. Contornou a mesa, que ainda mancava sobre a pedra enfiada debaixo de um pé desde o último inverno, bateu o quadril na prateleira torta e desviou da escada espremida contra a parede. Lá em cima ficavam os dois quartos, o dela, menor, e o que Kalan dividia com Tair e Orel. Karesis, quando resolvia dormir ali, ficava no térreo. Do andar de cima dava para ouvir qualquer um respirar.
 
 O espelho ficava perto da bacia. Era pequeno e rachado em três partes, de modo que o rosto de Elis aparecia dividido. Havia sangue seco perto da testa, e um lado do cabelo continuava preso enquanto o outro parecia ter desistido completamente. Molhou um pano e começou a limpar o rosto, fazendo uma careta quando o tecido passou perto do ferimento.
 

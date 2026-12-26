@@ -2,7 +2,7 @@ Os portões da Cidade Interna nunca perguntavam nada a Selina.
 
 O guarda a reconheceu antes de ela chegar à marca de pedra onde a fila deveria começar, e não havia fila. Inclinou a cabeça, disse seu nome como quem confirma um fato já sabido e abriu passagem sem tocar no selo que ela trazia preso ao punho, aquele que autorizava sua entrada em qualquer hora do dia em qualquer um dos seis acessos internos. Selina passou por baixo do arco sem diminuir o passo. Não sentiu o alívio de quem atravessa um obstáculo, porque ali nunca existira obstáculo algum, apenas o hábito antigo de ser reconhecida, o mesmo hábito que a acompanhava desde que aprendera a andar por aquelas ruas ainda menina, quando Kaendar parecia maior do que qualquer coisa que um dia ela precisasse entender.
 
-Selina crescera acostumada à Cidade Interna. As fontes que escorriam água sobre pedra esculpida só para serem bonitas, os jardins onde as árvores cresciam sem disputar espaço com uma parede, o silêncio que sobrava depois de resolvida qualquer necessidade de quem morava ali, tudo aquilo era apenas a paisagem normal da vida de Selina, como fome, fila e barulho eram a de outra pessoa em outro anel da cidade. Ela media a riqueza de Kaeliran pela ausência do que deveria ver e não via. Nenhuma fila. Nenhum guarda perguntando duas vezes a mesma coisa. Nenhum documento a produzir, porque os documentos apareciam antes que alguém pensasse em pedi-los, entregues por servidores que já sabiam o que ela precisaria.
+Selina crescera na Cidade Interna e quase não via o que passava: a água escorrendo sobre pedra esculpida só para ser bonita, árvores sem parede a disputar, um silêncio de quem já tinha tudo resolvido. Reparava mais no que faltava. Nenhuma fila. Nenhum guarda perguntando duas vezes. Nenhum documento a apresentar, porque algum servidor o poria em sua mão antes que ela pensasse em pedir.
 
 Os Nular que cruzavam seu caminho estavam sempre trabalhando. Carregavam cestos de roupa, bandejas cobertas, rolos de papel amarrados por cordão, baldes de água que não precisavam buscar em fila. Nenhum parava para admirar uma fonte. Selina reparou nisso do mesmo jeito automático com que reparava em tudo que valia a pena: não os rostos, mas o ritmo, a direção, o motivo de cada um estar ali e não em outro lugar.
 
@@ -44,7 +44,7 @@ O pajem anotou a segunda frase sem perguntar qual delas era, de fato, ordem de V
 
 O corredor externo da Casa dos Estandartes se abriu diante delas, colunas de pedra clara sustentando um teto alto o bastante para que o calor do meio da tarde não descesse até quem trabalhava ali embaixo. Foi ali, entre duas colunas, que a voz do Sumo Vigia alcançou Selina antes mesmo que ela visse seu rosto.
 
-— Doação não é autoridade — disse ele, a voz rouca carregando cada palavra como se arrastasse um peso morto por trás dela. — Alguém devia lembrar a Companhia disso antes que eu precise fazê-lo pessoalmente, diante de quem for necessário.
+— Doação não é autoridade — disse ele, a voz rouca arrastando cada palavra. — Alguém devia lembrar a Companhia disso antes que eu precise fazê-lo pessoalmente, diante de quem for necessário.
 
 Ele saía de uma das salas de audiência acompanhado por dois Filhos da Raiz. Era um homem muito velho. A pele fina marcava os ossos do rosto, e os olhos quase desapareciam nas órbitas. A pintura do Culto não ajudava: a base branca cobria o rosto inteiro, a faixa de tinta de registro escurecia os olhos de uma têmpora à outra, e um traço da mesma tinta lhe atravessava os lábios. Selina já vira aquele rosto assustar visitantes de outras dinastias. Nunca a assustara.
 
@@ -68,7 +68,7 @@ Foi perto do segundo pátio, onde os aposentos privados do soberano começavam, 
 
 O filho de Vetarius estava parado junto de uma gaiola de vime pendurada entre duas colunas, dessas que os servidores de Kaendar mantinham nos jardins internos para aves de canto capturadas nos juncos do Rio Grande. Dentro dela, uma lurélia-de-margem batia as asas contra o vime, penas castanhas eriçadas, o bico batendo na grade fina. Caeren tinha um graveto na mão e cutucava a gaiola devagar, sem pressa, observando o pássaro se debater com o mesmo interesse impassível que outra pessoa reservaria para observar água ferver.
 
-— Ele não para de gritar — disse Caeren, sem se virar, como se soubesse que era Selina quem se aproximava antes mesmo de olhar. — Achei que ia se acostumar.
+— Ele não para de gritar — disse Caeren, sem se virar. Sabia que era Selina antes mesmo de olhar. — Achei que ia se acostumar.
 
 — Alguns não se acostumam.
 
@@ -86,7 +86,7 @@ Ele estava sentado numa poltrona baixa perto da janela aberta, o manto azul-prof
 
 — Vi seu filho lá fora. Estava incomodando um pássaro.
 
-— Ele incomoda tudo que grita menos que ele. — Vetarius bebeu, sem parecer particularmente interessado em desenvolver o assunto. — Vai melhorar quando parar de ser adolescente. Ou não vai, e nesse caso o problema será de outra pessoa daqui a uns anos, não meu.
+— Ele incomoda tudo que grita menos que ele. — Vetarius bebeu, sem parecer particularmente interessado em desenvolver o assunto. — Vai melhorar quando parar de ser adolescente. Ou não vai, e nesse caso o problema será de outra pessoa daqui a uns ciclos, não meu.
 
 Selina não insistiu.
 
@@ -106,9 +106,9 @@ Selina deixou que ele terminasse antes de perguntar.
 
 — Nenhum desses. — Vetarius bebeu um gole. — Vou mandar buscar Dareth.
 
-Selina conhecia a reputação havia anos sem nunca ter conhecido o homem. Quatro-Dedos. Havia quem contasse a Passagem de Arven como lenda e quem lembrasse apenas que Dareth se afastara da vida pública e nunca parecera interessado em voltar. Em Kaendar, seu nome ainda pesava.
+Selina conhecia a reputação havia ciclos sem nunca ter conhecido o homem. Quatro-Dedos. Havia quem contasse a Passagem de Arven como lenda e quem lembrasse apenas que Dareth se afastara da vida pública e nunca parecera interessado em voltar. Em Kaendar, seu nome ainda pesava.
 
-— Dareth deve ter o quê hoje? Quase cinquenta ciclos? — disse Selina, escolhendo as palavras com cuidado. — Está afastado há anos. Vai entrar numa arena contra campeões escolhidos justamente por serem jovens, rápidos e ainda cheios de motivo pra provar alguma coisa. Procure alguém mais novo, Vetarius. Alguém que ainda tenha o corpo do lado dele, mesmo que não tenha a lenda.
+— Dareth deve ter o quê hoje? Quase cinquenta ciclos? — disse Selina, escolhendo as palavras com cuidado. — Está afastado há ciclos. Vai entrar numa arena contra campeões escolhidos justamente por serem jovens, rápidos e ainda cheios de motivo pra provar alguma coisa. Procure alguém mais novo, Vetarius. Alguém que ainda tenha o corpo do lado dele, mesmo que não tenha a lenda.
 
 — Não. Ninguém é melhor que Dareth.
 
@@ -118,7 +118,7 @@ Selina conhecia a reputação havia anos sem nunca ter conhecido o homem. Quatro
 
 — Isso foi há ciclos.
 
-— Foi na Passagem de Arven, vinte ciclos atrás, e eu estava lá, então não me venha com "isso foi há muito tempo". — A voz dele ganhou peso. — Fomos emboscados numa passagem que mal cabia dois homens lado a lado. Gente sem estandarte, não sei até hoje de onde vieram. A única saída dependia de atravessar uma travessia quebrada com feridos que mal ficavam de pé. Dareth ficou na boca daquela passagem enquanto eu e os feridos atravessávamos, sozinho, Selina, porque o terreno só deixava um inimigo por vez chegar perto dele, e ele aguentou até não sobrar mais ninguém pra atravessar. Perdeu o dedo da mão esquerda ali. Ele levou oitenta e cinco homens. OITENTA E CINCO, Selina. Quando os reforços chegaram, ele ainda estava de pé, segurando a espada com três dedos porque os outros dois já não obedeciam.
+— Foi na Passagem de Arven, vinte ciclos atrás, e eu estava lá, então não me venha com "isso foi há muito tempo". — A voz dele ganhou peso. — Fomos emboscados numa passagem que mal cabia dois homens lado a lado. Gente sem estandarte, não sei até hoje de onde vieram. A única saída dependia de atravessar uma travessia quebrada com feridos que mal ficavam de pé. Dareth ficou na boca daquela passagem enquanto eu e os feridos atravessávamos, sozinho, Selina, porque o terreno só deixava um inimigo por vez chegar perto dele, e ele aguentou até não sobrar mais ninguém pra atravessar. Perdeu o dedo da mão esquerda ali. Ele levou oitenta e cinco homens. OITENTA E CINCO, Selina. Quando os reforços chegaram, ele ainda estava de pé, segurando a espada com dois dedos porque os outros dois já não obedeciam.
 
 Selina já ouvira aquela história com números diferentes. Oitenta e cinco era novo. O dedo perdido e a passagem, no entanto, ninguém contestava.
 
@@ -160,7 +160,7 @@ Teral chegou antes que ela terminasse de se levantar, o manto azul impecável e 
 
 Teral inclinou a cabeça, mas Selina viu, no mesmo instante, o momento exato em que a frase deixava de pertencer a Vetarius.
 
-— "O soberano Vetarius Polar" — começou ele, já experimentando o som, os olhos fixos em algum ponto acima da cabeça dos dois, como se falasse para um salão cheio em vez de duas pessoas — "honra a Passagem de Arven e anos de lealdade ao escolher, entre todos os homens de Kaeliran, aquele que uma vez já salvou seu soberano com a própria mão." — Fez uma pausa, satisfeito consigo mesmo. — Isso comove os Braedar. Eles gostam de dívida de sangue.
+— "O soberano Vetarius Polar" — começou ele, já experimentando o som, os olhos fixos em algum ponto acima da cabeça dos dois, falando para um salão cheio em vez de duas pessoas — "honra a Passagem de Arven e ciclos de lealdade ao escolher, entre todos os homens de Kaeliran, aquele que uma vez já salvou seu soberano com a própria mão." — Fez uma pausa, satisfeito consigo mesmo. — Isso comove os Braedar. Eles gostam de dívida de sangue.
 
 — Isso não é comoção, Teral. É uma convocação — disse Selina.
 

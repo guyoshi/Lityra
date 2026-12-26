@@ -1,4 +1,4 @@
-O grupo parou ao sinal dos batedores. Eshvar desapareceu entre duas pedras com três homens. Kharvok esperou sem mostrar impaciência. Kaelina ouviu primeiro o vento. Depois um ruído curto, abafado, quase humano. Um corpo sendo impedido de terminar um grito.
+Depois dos Urtistar, a marcha parava a cada sinal dos batedores. No trecho seguinte, Eshvar sumiu outra vez entre as pedras, com três homens. Kaelina ouviu um ruído curto, abafado, quase humano. Um corpo sendo impedido de terminar um grito.
 
 Quando Eshvar voltou, havia sangue fresco numa das facas. Atrás dele, dois Tondrar arrastavam um homem de Kaendar pelo casaco. Não era Kae, nem guarda alto. Um Vigia de rota talvez, ou batedor enviado para observar as passagens. Tinha olhos abertos, boca cheia de sangue e a Raiz pequena gravada no cabo da faca presa à cintura. Kaelina reconheceu o gesto de dois dedos que ele tentara fazer antes de morrer. A mão ficara perto da testa, incompleta.
 
@@ -8,7 +8,7 @@ Kharvok olhou apenas o suficiente.
 
 — Tirem do caminho. Que os corvos secos aprendam primeiro.
 
-Kaelina reconheceu o gesto da Raiz interrompido pela morte. O homem talvez nem soubesse quem os Tondrar levavam. Não pôde avisar Kaendar, e ela teve de seguir sem sequer saber seu nome.
+O homem talvez nem soubesse quem os Tondrar levavam. Não pôde avisar Kaendar, e ela teve de seguir sem sequer saber seu nome.
 
 Nynestra passou por ela depois. Mancava menos do que pela manhã, ou fingia melhor. Kaelina manteve a cabeça baixa. Eles já andavam por quase um dia inteiro.
 
@@ -76,11 +76,11 @@ Kharvok mostrou os dentes.
 
 O vento moveu folhas baixas entre os grupos. Kaelina mantinha a cabeça baixa, o rosto escondido por cabelo, poeira e sombra. Ouvia tudo. Cada palavra de Rendar parecia pedra posta sobre pedra, sem ornamento. Ele não falava como Alyra, nem como Daryon, nem como Kaelina. Não tentava vestir violência de lei.
 
-— Solte Nynestra — disse Rendar.
+— Devolva Nynestra aos Buldar — disse Rendar.
 
 Kharvok riu sem humor.
 
-— Ela é minha prisioneira.
+— Solta ela já está. Ir embora é outra história. A garganta ainda não decidiu o que fazer com ela.
 
 Os Buldar se retesaram. Hadrun tossiu, mas não recuou. Rendar deu um passo à frente.
 
@@ -92,7 +92,7 @@ Os Buldar se retesaram. Hadrun tossiu, mas não recuou. Rendar deu um passo à f
 
 Kharvok sustentou o olhar de Rendar por tempo demais. Então olhou para os próprios Tondrar que tinham voltado com ele, para Varkun, para as marcas de combate, para o sangue seco que não vinha de pátio, mas de campo. Olhou para Nynestra, para Hadrun, para os Buldar que aguardavam com a tensão de homens tentando não transformar reverência em ataque. Por fim, fez um gesto curto.
 
-A corda no pulso de Nynestra foi cortada.
+Os guardas que cercavam Nynestra abriram passagem.
 
 A Mão da Colheita não correu. Caminhou. Cada passo mostrava a dor que ela não queria mostrar. Ao atravessar entre os Tondrar, alguns a olharam como inimiga poupada, outros como peça útil, outros como mentira que ainda não se decidira. Quando chegou aos Buldar, Hadrun enfim tocou seu braço. Nynestra quase perdeu o equilíbrio. Dois homens a ampararam com cuidado rápido, discreto, como se ajudá-la demais diante dos Tondrar fosse roubar parte da vitória.
 
@@ -254,7 +254,7 @@ Rendar continuou encarando Kaelina. Por um momento, ela achou que ele a mataria 
 
 Kharvok inclinou a cabeça, satisfeito não por concordar, mas por não ter sido contrariado diante dos seus. Nynestra permaneceu ao lado dos Buldar, apoiada em Hadrun, o rosto fechado. Eles não marcharam de imediato. Rendar virou-se para a direção de Kaendar. Ninguém falou.
 
-A marcha voltou a se mover antes que o silêncio virasse discussão. Não como exército inteiro de uma vez. Como partes de uma coisa maior fingindo não se conhecer. Primeiro os batedores Tondrar, baixos entre pedra e musgo-seco. Depois grupos de Buldar com escudos simples, cargas cobertas por folha-de-chuva e sacos de pão de campo endurecido. Mais atrás, Vendrar com as carroças abafadas em couro e barro, metal embrulhado, rodas presas com tiras para não cantar na pedra. Os Glydar que seguiam por terra andavam pouco e falavam menos, sempre olhando para o lado onde o mundo descia em direção à água.
+A marcha voltou a se mover antes que o silêncio virasse discussão. Ia aos pedaços, partes de uma coisa maior fingindo não se conhecer. Primeiro os batedores Tondrar, baixos entre pedra e musgo-seco. Depois grupos de Buldar com escudos simples, cargas cobertas por folha-de-chuva e sacos de pão de campo endurecido. Mais atrás, Vendrar com as carroças abafadas em couro e barro, metal embrulhado, rodas presas com tiras para não cantar na pedra. Os Glydar que seguiam por terra andavam pouco e falavam menos, sempre olhando para o lado onde o mundo descia em direção à água.
 
 Kaelina foi posta no meio de dois Tondrar, com o rosto parcialmente coberto por pano sujo. O ferimento abaixo das costelas latejava de modo fundo. A febre ia e vinha, fazendo o mundo parecer próximo demais e distante demais ao mesmo tempo. Cada passada mais longa puxava os pontos sob a faixa e obrigava Kaelina a encurtar o passo sem demonstrar por quê. Uma vez, quando tropeçou numa raiz-de-pedra exposta, a costura repuxou com tanta força que sua visão embranqueceu. Um dos guardas segurou seu braço antes que caísse.
 
@@ -474,7 +474,7 @@ Rendar desviou o olhar.
 
 Nynestra sustentou o olhar.
 
-— Não farei isso. A guerra é contra os Polar, no fim das contas.
+— Não vou ficar. A guerra é contra os Polar, no fim das contas.
 
 A conversa terminou ali. Nynestra deixou-o sozinho. Não voltou para discutir. Hadrun lhe dera um aviso, e Rendar acabara de confirmá-lo. Pouco depois, os sinais começaram.
 
@@ -482,8 +482,8 @@ Nenhuma ordem alta. Nenhum toque de tambor. Um assobio curto imitando ave noturn
 
 Os Buldar recolheram as cargas. Os Tondrar apagaram marcas de joelho na terra. Vendrar prenderam melhor seus embrulhos perigosos.
 
-Kaelina foi erguida por dois guardas. As pernas falharam no primeiro instante. Ninguém a amparou por gentileza. Apenas impediram que a pergunta de Rendar caísse antes de chegar à muralha.
+Kaelina foi erguida por dois guardas. As pernas falharam no primeiro instante. Ninguém a amparou por gentileza. Apenas impediram que a refém de Rendar caísse antes de chegar à muralha.
 
-A marcha continuou. Não por estrada, nem por aldeia, muito menos por onde Kaendar esperaria.
+A marcha continuou. Deixou de lado estradas e aldeias e tudo o que Kaendar vigiaria.
 
 Três mil e quinhentos homens avançaram divididos em grupos e rotas paralelas, espaçados o bastante para que nenhum vigia isolado conseguisse medir de imediato o tamanho do exército ou adivinhar onde voltariam a se reunir.

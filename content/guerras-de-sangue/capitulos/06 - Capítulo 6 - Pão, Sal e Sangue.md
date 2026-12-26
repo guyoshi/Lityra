@@ -132,8 +132,6 @@ Estenderam um pano cru entre as pedras. No centro ficaram água, flor-de-sal, p�
 
 Iressa conferiu a disposição e afastou dois guardas que chegaram perto demais dos mantimentos.
 
-Kaelina ainda pensava no talismã desaparecido.
-
 Edran distribuiu os guardas entre as carroças, as bordas da clareira e as soberanas, sem formar um cerco.
 
 Os Tondrar chegaram quando o sol ainda estava baixo.
@@ -364,7 +362,7 @@ Alyra pegou o arco de um guarda caído e mirou.
 
 — Alyra, não! — gritou Kaelina.
 
-A flecha partiu. O Tondrar caiu antes de alcançar os arbustos. O corpo rolou uma vez, bateu contra uma raiz e ficou imóvel, metade à sombra, metade no sol fraco. Naquele instante, algo dentro de Kaelina entendeu antes dela. Nenhum deles sairia dali.
+A flecha partiu. O Tondrar caiu antes de alcançar os arbustos. O corpo rolou uma vez, bateu contra uma raiz e ficou imóvel, metade à sombra, metade no sol fraco.
 
 Nenhum Tondrar sairia dali para contar que Dravun negara as mortes ou que a trégua existira por alguns instantes. Maedra foi a última perto da mesa.
 
@@ -380,7 +378,7 @@ Os homens repetiram: traidores. Kaelina ouviu a palavra ganhar ritmo na boca dos
 
 Algo quente escorria pelo rosto de Kaelina. Ela levou a mão à face, e os dedos voltaram vermelhos.
 
-Não era seu sangue. Estava em sua pele, no pescoço, no manto e por cima da Ramagem branca.
+O sangue era de outro e estava em sua pele, no pescoço, no manto e por cima da Ramagem branca.
 
 Edran olhava para Dravun, Maedra, Yvenn e o sal misturado ao sangue. Kaelina olhou para Alyra.
 

@@ -10,7 +10,7 @@ Daryon estava de costas para a fenda. Kaelina se encolheu contra a pedra e procu
 
 A voz dela estava mais rouca do que Kaelina lembrava, embora a lembrança que tivesse fosse quase nenhuma. Ylvena sempre fora mais rumor do que pessoa para ela: uma serva pequena até se tornar a mulher que encontrara Orionus morto.
 
-Ela estava ali, viva, magra, dura, com o rosto marcado por anos que não haviam sido gentis. A luz da lamparina fazia sombras fundas sob os olhos dela, e mesmo sentada parecia pronta para avançar.
+Ela estava ali, viva, magra, dura, com o rosto marcado por ciclos que não haviam sido gentis. A luz da lamparina fazia sombras fundas sob os olhos dela, e mesmo sentada parecia pronta para avançar.
 
 Daryon olhou para a porta. Depois para o corredor escondido atrás da parede.
 
@@ -22,7 +22,7 @@ Ylvena deu uma risada seca.
 
 — Não torne isso mais difícil.
 
-— Difícil? — Ela inclinou a cabeça. — Você faz ideia de tudo o que passei? De como eu vivo aqui nessa merda de buraco úmido. Como é não poder ver gente, respirar ar puro, comer comida fresca?
+— Difícil? — Ela inclinou a cabeça. — Você faz ideia de tudo o que passei? De como eu vivo aqui nesse buraco úmido. Como é não poder ver gente, respirar ar puro, comer comida fresca?
 
 — Aqui você está segura. Eu protegi você.
 
@@ -112,9 +112,7 @@ Ylvena abriu um sorriso sem alegria.
 
 — Sei que Alyra quer vencer. Sei que você faz questão de lhe dar um inimigo a cada vez que ela vacila. E sei que gosta de vê-la acreditar que tudo foi ideia dela.
 
-
-
-Daryon virou o rosto por um instante, e Kaelina percebeu algo que a atingiu com uma precisão inesperada. Kaelina viu Daryon apertar a mandíbula. Ele parecia exausto, mas continuava escolhendo as palavras com cuidado.
+Daryon virou o rosto por um instante, e Kaelina o viu apertar a mandíbula. Ele parecia exausto, mas continuava escolhendo as palavras com cuidado.
 
 — Há coisas agora que precisam permanecer limpas — disse ele.
 
@@ -222,8 +220,6 @@ Daryon olhou para o chão. Ylvena não esperou que ele respondesse.
 
 — E você aproveitou cada morte que podia aproveitar.
 
-
-
 Kaelina teve de apoiar a testa na pedra para continuar ouvindo. Queria que aquilo fosse uma mentira, mas as confissões encaixavam-se nos registros que encontrara e nas mortes que testemunhara. Daryon respirou fundo.
 
 — Você enlouqueceu.
@@ -326,8 +322,6 @@ Daryon se apoiou na borda da mesa.
 
 — E agora não pode descobrir como tudo começou.
 
-
-
 Ylvena olhou para ele com uma ternura que Kaelina não conseguia compreender.
 
 — Viu? Você aprendeu.
@@ -350,7 +344,7 @@ Daryon retirou a mão.
 
 Ele foi até a parede oposta, tocou uma pedra baixa e outra mais alta, e uma passagem estreita se abriu. Ylvena ficou imóvel. Daryon atravessou a passagem, e a pedra voltou ao lugar com um ruído baixo, como se a cidade engolisse mais um segredo. Por um tempo, ninguém se moveu.
 
-Kaelina continuava atrás da fenda. Daryon encobrira as duas mortes, desviara a investigação de Orionus e fizera a Lei do Portão servir à guerra. Ylvena executara os crimes dos quais ele tirara proveito. Do outro lado da pedra, a mulher permaneceu imóvel depois que Daryon saiu.
+Kaelina continuava atrás da fenda. Daryon encobrira as duas mortes, desviara a investigação de Orionus e fizera a Lei do Portão servir à guerra. Ylvena executara os crimes dos quais ele tirara proveito.
 
 Então agarrou a jarra sobre a mesa e a arremessou contra a parede. O barro se quebrou em pedaços, a água escorreu pela pedra, e o som pareceu acordar Kaelina de dentro do próprio horror.
 

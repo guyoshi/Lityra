@@ -2,9 +2,9 @@ A chuva da noite anterior deixara poças entre as tábuas do cais. Selina chegou
 
 Corven a recebeu na entrada e começou a explicar o movimento dos pátios antes que ela perguntasse. Selina o acompanhou pelas passarelas, ouvindo o administrador e observando as cargas.
 
-Do alto das passarelas, Selina viu a Balança Azul em pleno funcionamento, e a ordem dos pátios dificultava enxergar o que poderia estar errado. Barcos encostavam e descarregavam em sequência contínua, como se o próprio Rio Grande tivesse virado uma esteira de trabalho. Animais esperavam em currais temporários, tarraks e bravões amontoados por tipo e destino. Funcionários conferiam peso numa fileira de balanças que nunca parava, e escribas copiavam destinos numa velocidade que fazia a caligrafia perder metade da beleza sem perder nada da exatidão. Carroças chegavam vazias e saíam cheias antes que Selina terminasse de olhar para a fileira anterior.
+Do alto das passarelas, Selina viu a Balança Azul em pleno funcionamento, e a ordem dos pátios dificultava enxergar o que poderia estar errado. Barcos encostavam e descarregavam um atrás do outro, sem deixar o Rio Grande descansar. Animais esperavam em currais temporários, tarraks e bravões amontoados por tipo e destino. Funcionários conferiam peso numa fileira de balanças que nunca parava, e escribas copiavam destinos numa velocidade que fazia a caligrafia perder metade da beleza sem perder nada da exatidão. Carroças chegavam vazias e saíam cheias antes que Selina terminasse de olhar para a fileira anterior.
 
-Entre dois pátios, sob o vão de madeira que sustentava a cobertura de um galpão, Selina notou um pequeno corte na viga, baixo, quase na altura de uma mão. Duas linhas curtas, recentes, encontrando-se num ângulo fechado. Podia ser marca de carregador, pensou, o tipo de sinal que qualquer cais acumulava depois de anos de gente contando caixa e riscando madeira. Corven nem desacelerou, explicando alguma coisa sobre o próximo pátio, e ela seguiu em frente sem perguntar.
+Entre dois pátios, sob o vão de madeira que sustentava a cobertura de um galpão, Selina notou um pequeno corte na viga, baixo, quase na altura de uma mão. Duas linhas curtas, recentes, encontrando-se num ângulo fechado. Podia ser marca de carregador, pensou, o tipo de sinal que qualquer cais acumulava depois de ciclos de gente contando caixa e riscando madeira. Corven nem desacelerou, explicando alguma coisa sobre o próximo pátio, e ela seguiu em frente sem perguntar.
 
 Selina olhou novamente para as carroças que partiam. Mesmo que encontrasse uma caixa irregular, ainda precisaria descobrir quem a autorizara a sair, por onde passara e quem recebera o conteúdo.
 
@@ -24,13 +24,13 @@ Sacos de grão Buldar se acumulavam num volume que Selina não soube calcular de
 
 Havia couro, carne conservada e gordura de terras que Selina reconheceu como Quendrar antes de Corven confirmar, um dos caixotes ainda marcado com o nome de Harquen como origem. Barris de resina e madeira tratada vinham dos Leidar, junto com zírrio conservado que carregava o cheiro das terras frias do norte. E dos Lusdar chegavam recipientes pequenos, cuidadosamente identificados, medicamentos e substâncias de conservação destinados aos curadores da comitiva e ao tratamento dos animais, com a precisão que combinava com gente que transformara estudo e cuidado em identidade.
 
-Dos Mardrar não vinha praticamente mercadoria alguma. Selina percebeu isso por um funcionário mencionando, entre uma anotação e outra, que determinado lote estava garantido por uma Casa de Garantia, pago em merais antes mesmo de sair do pátio de origem. Os Mardrar não precisavam descarregar caixas para participar dos negócios do cais. Naquele lote, a presença deles estava nos valores de uma garantia.
+Dos Mardrar não vinha praticamente mercadoria alguma. Selina percebeu isso por um funcionário mencionando, entre uma anotação e outra, que determinado lote estava garantido por uma Casa de Garantia, pago em merais antes mesmo de sair do pátio de origem. Os Mardrar não precisavam descarregar caixas para participar dos negócios do cais.
 
 Selina viu duas carroças da mesma remessa tomarem saídas diferentes, uma na direção das oficinas, outra rumo aos depósitos oficiais.
 
 — E quem recebe tudo isso, depois que sai daqui?
 
-— Pra cidade inteira. — Corven quase riu, como se a pergunta fosse ingênua. — Vardeno recebe material de oficina, madeira, ferragem, corda. Selyra recebe couro, arreio, equipamento de animal. Cozinha e depósito recebem grão e carne. Curador recebe material Lusdar. Outros depósitos recebem peça que depois vai se juntar em lote de viagem.
+— Pra cidade inteira. — Corven quase riu da ingenuidade. — Vardeno recebe material de oficina, madeira, ferragem, corda. Selyra recebe couro, arreio, equipamento de animal. Cozinha e depósito recebem grão e carne. Curador recebe material Lusdar. Outros depósitos recebem peça que depois vai se juntar em lote de viagem.
 
 — E depois tudo volta pra cá?
 
@@ -44,7 +44,7 @@ Selina perguntou por um funcionário específico, sem nomear ninguém, só quere
 
 Corven mostrou a anotação da segunda conferência. A carga tivera o peso questionado e seguira com a ressalva registrada, algo permitido pelo procedimento atual. Selina pediu o nome de quem autorizara o prosseguimento e anotou a resposta.
 
-A caminho, passou perto do trecho onde os barcos menores amarravam para descarregar volume mais leve. Numa das estacas de amarração, gasta por décadas de corda, havia outro corte, mais fundo, o ângulo mais aberto, mas com a mesma qualidade de coisa feita de propósito. Não parou para examinar. Havia gente demais trabalhando perto.
+A caminho, passou perto do trecho onde os barcos menores amarravam para descarregar volume mais leve. Numa das estacas de amarração, gasta por ciclos e ciclos de corda, havia outro corte, mais fundo, o ângulo mais aberto, mas com a mesma qualidade de coisa feita de propósito. Não parou para examinar. Havia gente demais trabalhando perto.
 
 Encontrou Cairon num dos pátios internos, ocupado demais com uma fileira de carroças para se impressionar com uma conselheira do jeito que Corven se impressionara. Continuou verificando cargas enquanto falava.
 
@@ -70,19 +70,19 @@ A pergunta pareceu incomodar Cairon de um jeito diferente das anteriores, e Seli
 
 — Senhora, não é carga suspeita que temos demais aqui. São erros. — Cairon ergueu a cabeça. — Isso faz diferença.
 
-Explicou o resto sem se fazer de rogado, como se explicar restaurasse o orgulho. Desde o anúncio do torneio, havia mais carga, mais contrato, mais gente trabalhando, mais alteração de última hora, mais redistribuição. A tolerância do sistema crescera junto, sem que ninguém decidisse isso. Antes, uma diferença de peso parava uma carga ali mesmo. Agora ganhava anotação e seguia para outra conferência. Antes, destino alterado exigia nova autorização. Agora existia uma categoria só para redistribuição ligada ao torneio, criada para não travar o fluxo. Antes, uma carroça fora de horário chamava a atenção de qualquer guarda decente. Agora dezenas possuíam licença noturna, e ninguém mais olhava duas vezes.
+Explicou o resto sem se fazer de rogado, recuperando o orgulho a cada frase. Desde o anúncio do torneio, havia mais carga, mais contrato, mais gente trabalhando, mais alteração de última hora, mais redistribuição. A tolerância do sistema crescera junto, sem que ninguém decidisse isso. Antes, uma diferença de peso parava uma carga ali mesmo. Agora ganhava anotação e seguia para outra conferência. Antes, destino alterado exigia nova autorização. Agora existia uma categoria só para redistribuição ligada ao torneio, criada para não travar o fluxo. Antes, uma carroça fora de horário chamava a atenção de qualquer guarda decente. Agora dezenas possuíam licença noturna, e ninguém mais olhava duas vezes.
 
 — Continua tudo no registro — insistiu Cairon. — Só que, quando alguém confere uma anotação, a carga já passou por mais três pátios.
 
 Selina perguntou pelos selos, e Cairon explicou: a Balança pesava e registrava, e o Culto não pesava nada. A Raiz fornecia ou reconhecia o selo de inspeção, e pelo acordo atual uma carga apresentada pela Companhia como já verificada podia receber aquele selo sem ser reaberta em cada controle seguinte. Era o acordo que Kalan ouvira dias antes de ser preso. Cairon não sabia disso, e Selina não o esclareceu.
 
-— Achei que voltaria mais coisa — disse Cairon, de repente, olhando para o pátio ao redor como se buscasse alguma coisa que não estava mais lá.
+— Achei que voltaria mais coisa — disse Cairon, de repente, varrendo o pátio com os olhos.
 
 — O que quer dizer?
 
 — Pelo volume que saiu pras oficinas nesses meses, eu esperava ver mais equipamento acabado voltando pra cá. — Encolheu os ombros de novo. — Mas deve estar indo direto pros depósitos finais. Não acho aquilo criminoso, senhora. Só... esperava mais volta do que teve.
 
-Selina apenas registrou o comentário, sem insistir, porque insistir transformaria uma observação honesta numa acusação que Cairon não pretendera fazer, e ela precisava dele falando livremente.
+Selina apenas registrou o comentário, sem insistir: precisava dele falando livremente.
 
 Foi Neris quem, mais tarde naquele mesmo dia, transformou impressões em números.
 
@@ -108,7 +108,7 @@ As cargas problemáticas não compartilhavam origem. Compartilhavam o que aconte
 
 As anotações não provavam fraude. Mostravam apenas que a Balança Azul era o ponto por onde todas aquelas cargas haviam passado.
 
-Tentou falar com Alveris no dia seguinte. Corven disse que ele estava fora. Deixou o pedido, e no outro dia não houve resposta. Tentou de novo, num horário diferente, e ele continuava indisponível. Não pareceu fuga, e Selina não a interpretou como tal: Alveris era poderoso o bastante para não correr quando uma conselheira mandava chamá-lo, e correr seria, para um homem daquela posição, quase um erro de cálculo.
+Tentou falar com Alveris no dia seguinte. Corven disse que ele estava fora. Deixou o pedido, e no outro dia não houve resposta. Tentou de novo, num horário diferente, e ele continuava indisponível. Não pareceu fuga: um homem como Alveris não corria só porque uma conselheira mandava chamá-lo.
 
 Dois dias se passaram, depois três. Torneio, autorizações, reuniões, Dareth, o caso de Kalan, Elis: tudo puxava a atenção dela ao mesmo tempo, e os registros da Balança ficaram esquecidos num canto da mesa, revisitados só nos intervalos curtos entre uma obrigação e outra.
 

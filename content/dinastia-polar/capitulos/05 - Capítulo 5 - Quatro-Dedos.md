@@ -1,22 +1,22 @@
-A terra começava onde o barulho de Kaeliran parava de insistir. Não havia muralha marcando a fronteira, nenhum portão, nenhuma placa de dravenito: apenas um afrouxar gradual do solo trabalhado até ele virar campo aberto, depois um bosque baixo que os viajantes atravessavam sem perceber que já estavam em propriedade particular. A casa ficava numa leve elevação que dava vista para o rio distante e para nada mais, cercada por currais de madeira remendada, um poço de pedra e um pomar que alguém plantara há muitos anos com mais cuidado do que qualquer outra coisa daquele lugar parecia receber agora.
+A terra começava onde o barulho de Kaeliran parava de insistir. Não havia muralha marcando a fronteira, nenhum portão, nenhuma placa de dravenito: apenas um afrouxar gradual do solo trabalhado até ele virar campo aberto, depois um bosque baixo que os viajantes atravessavam sem perceber que já estavam em propriedade particular. A casa ficava numa leve elevação que dava vista para o rio distante e para nada mais, cercada por currais de madeira remendada, um poço de pedra e um pomar que alguém plantara há muitos ciclos com mais cuidado do que qualquer outra coisa daquele lugar parecia receber agora.
 
 Vetarius oferecera terras a Dareth como recompensa pelo serviço, e ele escolhera aquele lugar a oeste. Em Kaendar, servos reportavam a outros senhores, vizinhos contavam visitas e qualquer inimigo da cidade saberia onde encontrá-lo. Ali, longe dos corredores da corte, ele imaginara poder manter a família a salvo.
 
 Passara a manhã levando água do poço aos cochos dos tarraks. Fazia aquele trajeto sozinho desde que os empregados haviam parado de vir. Havia dias em que não lembrava se tinham deixado de vir ou se ele próprio já não os chamava. O balde de madeira pesava mais depois da décima viagem do que na primeira, e ele carregava assim mesmo, o ombro do lado da mão incompleta compensando havia tanto tempo que o corpo já esquecera que aquilo fora, uma vez, um ajuste. Quando parava, era só o tempo de beber, a caneca de metal mergulhada direto no balde, a água descendo rápido demais para ser saboreada.
 
-A cerca baixa junto à horta ainda tinha um trecho pintado de azul-claro, cor que ele nunca comprara de novo depois que a tinta acabou, e as pedras do canteiro ao lado estavam dispostas num círculo torto demais para ter sido obra de um adulto. Uma corda desbotada pendia de um dos galhos mais baixos do pomar, curta demais para servir a qualquer coisa, e ele contornava aquele galho quando cortava lenha por perto, do jeito que se contorna uma pedra afiada sem nunca comentar que ela existe. A porta lateral da casa, menor que as outras, ficava sempre fechada, e ele organizava as tarefas do dia, sem nunca decidir isso em voz alta, de um jeito que o mantinha de costas para ela.
+A cerca baixa junto à horta ainda tinha um trecho pintado de azul-claro, cor que ele nunca comprara de novo depois que a tinta acabou, e as pedras do canteiro ao lado estavam dispostas num círculo torto demais para ter sido obra de um adulto. Uma corda desbotada pendia de um dos galhos mais baixos do pomar, curta demais para servir a qualquer coisa, e ele contornava aquele galho quando cortava lenha por perto. A porta lateral da casa, menor que as outras, ficava sempre fechada, e ele organizava as tarefas do dia de um jeito que o mantinha de costas para ela.
 
 Foi assim, de costas para a porta pequena e de frente para o caminho que vinha do leste, que viu o movimento distante: poeira baixa, do tipo que só cavalgada organizada levantava, não comerciantes nem caçadores perdidos. Apertou os olhos contra o sol da tarde até distinguir a cor dos mantos: azul-profundo, o azul que só uma dinastia em toda Jesed tinha o direito de usar daquele jeito. Não se apressou. Terminou a água que faltava no cocho, encostou o balde na pedra do poço e só então caminhou até o portão baixo que separava a horta do caminho, secando as mãos na túnica.
 
 Quando chegou perto o suficiente, os cavaleiros já haviam parado, e uma figura descia do próprio tarrak sem esperar ajuda, desafivelando os alforjes com a eficiência de quem aprendera cedo demais a não achar aquilo cansativo. Dareth reconheceu os Polar de longe pela cor. Reconheceu a mulher só quando ela ergueu o rosto, e levou um instante mais longo do que gostaria para encontrar um nome para aquele rosto adulto.
 
-— Selina? — ele disse, a voz mais rouca do que pretendia, como se a pergunta lhe custasse esforço.
+— Selina? — ele disse, a voz mais rouca do que pretendia.
 
 Ele a vira pela última vez quando ela ainda não alcançava a cintura de ninguém, filha de um conselheiro que já não existia mais nos corredores de Kaendar, uma criança séria demais para ter dez ciclos completos, que observava os adultos com mais atenção do que qualquer adulto observava as crianças.
 
 — Você cresceu — disse ele, o mais próximo que se permitiu de um cumprimento. — Seus pais estão bem?
 
-— Mortos — disse ela, sem suavizar a palavra. — Minha mãe, de febre, há muitos anos. Meu pai não durou muito mais que ela, o coração, dizem.
+— Mortos — disse ela, sem suavizar a palavra. — Minha mãe, de febre, há muitos ciclos. Meu pai não durou muito mais que ela, o coração, dizem.
 
 — Sinto muito — disse Dareth, e havia peso genuíno na frase.
 
@@ -24,19 +24,17 @@ Contou quatro cavaleiros esperando no caminho, um séquito grande demais para um
 
 — Entre — disse Dareth, voltando para casa sem esperar a resposta.
 
-A casa por dentro era menor do que a distância entre os cômodos parecia sugerir de fora: um único cômodo que servia de cozinha, sala e depósito de ferramentas, com uma mesa larga de madeira maciça ocupando o centro. Sobre ela, um quarto de sarnak esperava, parcialmente cortado, a faca ainda presa na carne onde ele a deixara. Havia coisas quebradas por toda parte esperando um conserto que nunca chegava rápido o bastante: uma cadeira de encosto rachado junto à parede, um balde com o aro de metal solto, uma janela cujo batente não fechava mais direito e fora calçado com um pedaço de pano. Selina percorreu o cômodo com os olhos. Notou um banquinho baixo demais para qualquer adulto, largado num canto, mas não perguntou sobre ele. Dareth tampouco olhou naquela direção.
+A casa por dentro era menor do que parecia de fora: um único cômodo que servia de cozinha, sala e depósito de ferramentas, com uma mesa larga de madeira maciça ocupando o centro. Sobre ela, um quarto de sarnak esperava, parcialmente cortado, a faca ainda presa na carne onde ele a deixara. Havia coisas quebradas por toda parte esperando um conserto que nunca chegava rápido o bastante: uma cadeira de encosto rachado junto à parede, um balde com o aro de metal solto, uma janela cujo batente não fechava mais direito e fora calçado com um pedaço de pano. Selina percorreu o cômodo com os olhos. Notou um banquinho baixo demais para qualquer adulto, largado num canto, mas não perguntou sobre ele. Dareth tampouco olhou naquela direção.
 
 Ele limpou dois copos de barro na própria túnica e serviu uma bebida clara de um jarro sem tampa, uva-de-raiz fermentada que prensava todo outono, forte o bastante para justificar o cheiro que já dominava o cômodo antes mesmo de a garrafa ser aberta.
 
 — Não é o que servem na Cidade Interna — disse, entregando um copo a ela e sentando-se na cadeira de encosto rachado sem parecer notar o rangido. — Mas mata a sede melhor que aquele vinho perfumado que bebem lá dentro.
 
-Bebeu o próprio copo de uma vez e falou um pouco sobre os últimos dias, sem que ela perguntasse nada: a chuva que atrasara a colheita, um tarrak novo que ainda não confiava nele, o vizinho mais próximo, que morava a uma hora dali e que ele só via duas vezes por ciclo. Contou, quase de passagem, que viera para aquelas terras quando se aposentara porque queria distância do barulho da cidade e porque os joelhos já não perdoavam escada de guarda. Selina não tocou no copo. Escutou até ele terminar.
+Bebeu o próprio copo de uma vez e falou um pouco sobre os últimos dias, sem que ela perguntasse nada: a chuva que atrasara a colheita, um tarrak novo que ainda não confiava nele, o vizinho mais próximo, que morava a uma hora dali e que ele só via duas vezes por ciclo. Contou, quase de passagem, que viera para aquelas terras quando se aposentara porque queria distância do barulho da cidade e porque os joelhos já não perdoavam escada de guarda. Selina escutou até ele terminar, sem tocar no copo. Dareth voltou a encher o dele.
 
-Dareth terminou de falar da colheita e voltou a encher o copo. Selina ainda não tocara na bebida.
+— Aposto que Vetarius continua bebendo antes da hora e decidindo depois que já é tarde — disse Dareth, sem sorrir.
 
-— Aposto que continua bebendo antes da hora e decidindo depois que já é tarde — disse Dareth, sem sorrir.
-
-Selina pousou o copo na mesa, o som baixo o suficiente para não parecer um gesto, alto o suficiente para marcar o fim da conversa fácil.
+Selina pousou o copo na mesa. O som foi pequeno, e a conversa fácil acabou ali.
 
 — Ele quer que você volte.
 
@@ -86,19 +84,19 @@ Ele virou a cabeça.
 
 — Ele já apresentou seu nome. Se você faltar, os Polar serão eliminados. E quando os outros decidirem nossas disputas, não teremos ninguém lá para contestar.
 
-A frase pareceu alcançar um lugar que ela não pretendia tocar. Dareth desviou o rosto por um instante, a mandíbula tensa, e quando voltou a olhá-la havia algo mais duro nos olhos, embora a voz, ao responder, saísse mais baixa que a dela.
+Dareth desviou o rosto por um instante, a mandíbula tensa, e quando voltou a olhá-la havia algo mais duro nos olhos, embora a voz, ao responder, saísse mais baixa que a dela.
 
 — Eu sinto muito pelos Polar.
 
-Ela deu um passo à frente, o suficiente para que a distância entre os dois deixasse de ser apenas espaço vazio.
+Ela deu um passo à frente.
 
 — Você é Polar, Dareth. Isso ainda significa alguma coisa pra você?
 
-Ele riu, sem nenhuma alegria na garganta, e voltou a olhar para fora, como se a resposta lá fora interessasse mais do que qualquer coisa que pudesse dizer a ela.
+Ele riu, sem nenhuma alegria na garganta, e voltou a olhar para fora, mais interessado no que havia lá do que em qualquer coisa que pudesse dizer a ela.
 
 — Faz tempo que parei de saber o que sou.
 
-Selina cruzou os braços, e o julgamento na voz dela ficou mais afiado do que qualquer coisa que dissera até ali.
+Selina cruzou os braços, e a voz ficou mais afiada do que em qualquer momento até ali.
 
 — Parece que sim. Você se escondeu aqui e agora vai deixar dez dinastias decidirem o que fazer com a sua. Quer que eu volte e diga a Vetarius que o grande Quatro-Dedos está ocupado cuidando dos tarraks?
 
@@ -120,6 +118,6 @@ Dareth entrou na casa quando a poeira dos tarraks ainda não tinha assentado no 
 
 A espada tinha lâmina reta e comprida, forjada em Varkhama, e o couro do punho perdera a cor de tanto uso. Dareth a levara na Passagem de Arven, antes de os outros começarem a chamá-lo de Quatro-Dedos.
 
-Levantou-se, retirou a espada do suporte e fechou a mão no cabo. O metal estava frio. O braço precisou de um instante para se acostumar ao peso. Testou a empunhadura que aprendera a fazer com quatro dedos, mas não ergueu a lâmina.
+Levantou-se, retirou a espada do suporte e fechou a mão no cabo. O metal estava frio. O braço precisou de um instante para se acostumar ao peso. Testou a empunhadura que criara para os quatro dedos, mas não ergueu a lâmina.
 
 A garoa bateu mais forte no telhado. Dareth continuou junto à parede, segurando a espada.

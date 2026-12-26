@@ -12,9 +12,7 @@ Dareth notou, num desses encontros breves, que Amira não estava mais ao lado de
 
 No meio daquela semana comprimida, alguém contou a Dareth, quase como piada, sobre a segunda travessura de Caeren.
 
-O garoto trocara nomes em algumas escalas de guarda, o bastante para que dois homens se apresentassem ao mesmo posto na mesma hora, enquanto outros dois ficavam certos de que deveriam estar noutro setor. O atraso gerou confusão, e por alguns minutos um dos corredores de segurança de Kaendar ficou com menos homens do que deveria enquanto Kerath tentava entender de onde viera o erro.
-
-Não houve feridos, mas um corredor de Kaendar ficou com menos guardas do que deveria. Kerath precisou conferir as escalas e redistribuir os homens enquanto Caeren assistia à confusão escondido atrás de uma armadura cerimonial.
+O garoto trocara nomes em algumas escalas de guarda, o bastante para que dois homens se apresentassem ao mesmo posto na mesma hora, enquanto outros dois ficavam certos de que deveriam estar noutro setor. O atraso gerou confusão, e por alguns minutos um dos corredores de segurança de Kaendar ficou com menos homens do que deveria enquanto Kerath tentava entender de onde viera o erro. Não houve feridos.
 
 Levou um tempo até perceberem Caeren escondido atrás de uma velha armadura cerimonial num canto do salão, observando tudo, rindo baixinho. Quando se viu descoberto, sumiu corredor adentro antes que algum adulto o alcançasse.
 
@@ -38,15 +36,15 @@ O estandarte Polar era preparado à parte, dobrado com cuidado quase religioso a
 
 Dareth viu um funcionário voltar três vezes à mesma carroça para redistribuir a carga que um senhorio insistia em levar. O funcionário já suava antes de a comitiva partir.
 
-Dareth escolheu roupa leve de viagem, botas resistentes e uma capa que não prendesse os movimentos. Ainda não precisava da armadura completa do Torneio, que viria depois, no destino. Ele tinha voltado a assumir, de corpo inteiro, a função de campeão.
+Dareth escolheu roupa leve de viagem, botas resistentes e uma capa que não prendesse os movimentos. Ainda não precisava da armadura completa do Torneio, que viria depois, no destino. Tinha voltado a ser campeão, de corpo inteiro.
 
 Um servidor ofereceu uma peça de armadura excessivamente decorada, cheia de gravuras que pareciam feitas mais para impressionar do que para proteger.
 
 — Não precisa disso — Dareth disse, recusando com um gesto simples.
 
-Preferia o que conseguia usar de verdade. O equipamento dele refletia o guerreiro real que sempre fora, não a lenda embelezada que Vetarius gostava de vender sempre que precisava lembrar alguém do valor de ter Dareth Quatro-Dedos ao seu lado.
+Preferia o que conseguia usar de verdade. A lenda enfeitada era coisa que Vetarius gostava de vender.
 
-Vetarius estava presente na organização da comitiva, caminhando entre os grupos, trocando palavras rápidas com um oficial aqui, um nobre ali. Em algum momento, os olhos dos dois se cruzaram através do pátio. Nenhum dos dois se aproximou.
+Vetarius estava presente na organização da comitiva, caminhando entre os grupos, trocando palavras rápidas com um oficial aqui, um nobre ali. Em algum momento, os olhos dos dois se cruzaram através do pátio.
 
 Nenhum dos dois se aproximou para conversar. O pátio inteiro os via como soberano e campeão. Dareth só conseguia pensar no rapaz enterrado fora das muralhas e na promessa que Vetarius cumprira tarde demais.
 
@@ -64,7 +62,7 @@ Um silêncio breve.
 
 Dareth percebeu que havia ali uma história inteira que Selina não queria contar. Não insistiu. Também tinha as suas.
 
-A comitiva partiu de Kaendar pouco depois do amanhecer, descendo pelo Caminho da Permanência numa fila que parecia não ter fim: cavaleiros, carroças, tarraks carregados, servidores a pé, guardas em formação. Dareth cavalgava perto da frente, junto ao estandarte, e a descida funcionou como uma última visita guiada por uma cidade que ele conhecia havia décadas, mas que agora enxergava de outro jeito.
+A comitiva partiu de Kaendar pouco depois do amanhecer, descendo pelo Caminho da Permanência numa fila que parecia não ter fim: cavaleiros, carroças, tarraks carregados, servidores a pé, guardas em formação. Dareth cavalgava perto da frente, junto ao estandarte, e a descida funcionou como uma última visita guiada por uma cidade que ele conhecia havia tantos ciclos, mas que agora enxergava de outro jeito.
 
 A Cidade Interna se abriu com sua pedra limpa, as casas grandes, tecidos caros pendurados em janelas onde famílias Polar se debruçavam para ver a partida. Bandeiras tremulavam nos beirais. Guardas bem equipados ladeavam as ruas principais. Alguns moradores acenaram, chamando o nome dele, e Dareth respondeu com um aceno curto, sem se deter.
 
@@ -78,7 +76,7 @@ Foi na descida pela Cidade Exterior que Dareth reparou, de relance, numa marca p
 
 Olhou por um instante mais longo do que pretendia. A comitiva avançava num ritmo constante demais para qualquer parada. Virou o rosto de novo para a frente, e a casa já desaparecia entre as construções seguintes.
 
-Não interrompeu a marcha. Não comentou com ninguém. A marca ficou para trás, sem explicação, só mais um detalhe estranho entre tantos que aquela cidade guardava sem nunca revelar por completo.
+Não interrompeu a marcha nem comentou com ninguém. A marca ficou para trás.
 
 Os acessos terrestres de Kaeliran funcionavam como deveriam, mesmo diante de uma comitiva soberana completa.
 
@@ -102,7 +100,7 @@ Ao longo do dia o mundo foi mudando devagar. As construções de Kaeliran cedera
 
 A comitiva se estendia por uma distância considerável, pois viajar com uma dinastia inteira era lento por natureza. Carroças atrasavam nas subidas, animais precisavam parar para beber, cozinheiros se adiantavam para preparar o acampamento. Batedores iam e voltavam. Alguns nobres reclamavam do ritmo, da poeira, do calor, e os trabalhadores, sem tempo para reclamar, resolviam os problemas conforme apareciam.
 
-Dareth observava tudo com um misto de familiaridade e estranhamento. Jesed, visto assim, em movimento, parecia maior do que Kaeliran jamais fizera parecer de dentro das próprias muralhas.
+Dareth reconhecia e estranhava. Jesed, visto assim, em movimento, parecia maior do que Kaeliran jamais fizera parecer de dentro das próprias muralhas.
 
 Perto do fim da tarde começaram a aparecer os primeiros sinais de território Buldar: estruturas de irrigação bem cuidadas, marcos territoriais discretos ao lado da estrada, pequenos postos de vigilância agrícola.
 
@@ -112,7 +110,7 @@ Junto às margens do Rio Grande, Dareth notou comunidades que não combinavam co
 
 — Glydar — Selina respondeu, sem tirar os olhos da estrada à frente.
 
-— Aqui? — Dareth estranhou. Sempre associara os Glydar a regiões mais distantes, não àquele pedaço de terra que reconhecia como Buldar havia décadas.
+— Aqui? — Dareth estranhou. Sempre associara os Glydar a regiões mais distantes, não àquele pedaço de terra que reconhecia como Buldar havia ciclos e ciclos.
 
 — Agora, sim — Selina disse.
 
@@ -146,7 +144,7 @@ Dareth olhou para ela.
 
 — De quê?
 
-Selina observou a estrada pela qual tinham vindo, já perdida na escuridão. Acima dela, as duas luas ocupavam pontos diferentes do céu. A maior se refletia inteira numa curva distante do Rio Grande, a menor aparecia quebrada pela corrente e pelos galhos, como se a água não conseguisse decidir qual luz guardar.
+Selina observou a estrada pela qual tinham vindo, já perdida na escuridão. Acima dela, as duas luas ocupavam pontos diferentes do céu. A maior se refletia inteira numa curva distante do Rio Grande, a menor aparecia quebrada pela corrente e pelos galhos, e a água não se decidia por nenhuma das duas.
 
 — De termos saído agora.
 
@@ -196,11 +194,7 @@ Explicou então a linha completa: Aleris entrando nos registros, vivendo como Nu
 
 Dareth olhou para ela, esperando a explicação.
 
-— Nular não é dinastia — explicou Selina. — É como Kaeliran registra quem vive ali sem pertencimento Polar reconhecido. Pode ser Buldar, Glydar, Cendar ou alguém sem qualquer linhagem. A condição não conta de onde a pessoa veio.
-
-— Então o que importa não é de onde a pessoa vem.
-
-— É se existe ascendência Polar reconhecida — confirmou Selina. — Com a prova de um pai, uma mãe ou até um avô Polar, a classificação poderia ser corrigida. Isso exigiria documentos e validação.
+Selina explicou que o registro de Nular dizia só que não havia ascendência Polar reconhecida, não de onde a pessoa vinha. Com a prova de um pai, uma mãe ou até um avô Polar, a classificação podia ser corrigida, desde que houvesse documentos e validação.
 
 — Então Aleris podia realmente ser Polar — Dareth disse, devagar, processando aquilo.
 
@@ -236,7 +230,7 @@ Dareth ficou alguns segundos olhando para o fogo.
 
 — Não sabemos isso — corrigiu Selina na mesma hora. — O registro passou por instâncias ligadas à Raiz, mas ainda não sei quem assinou a validação.
 
-Explicou que qualquer reconhecimento de linhagem passava de algum jeito pela estrutura registral ligada à Raiz, mas isso podia ter acontecido décadas atrás, podia envolver alguém já morto, podia ser falsificação puramente civil sem nenhum religioso saber, ou podia envolver diretamente alguém do Culto. Ela ainda não sabia, e não ia fingir que sabia mais do que os papéis mostravam.
+Explicou que qualquer reconhecimento de linhagem passava de algum jeito pela estrutura registral ligada à Raiz, mas isso podia ter acontecido dezenas de ciclos atrás, podia envolver alguém já morto, podia ser falsificação puramente civil sem nenhum religioso saber, ou podia envolver diretamente alguém do Culto. Ela ainda não sabia, e não ia fingir que sabia mais do que os papéis mostravam.
 
 — Kalan sabia? — Dareth perguntou, depois de um silêncio.
 

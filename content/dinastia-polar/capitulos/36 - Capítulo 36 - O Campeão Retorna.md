@@ -1,5 +1,3 @@
-# Capítulo 36: O Campeão Retorna
-
 Na manhã seguinte à final, os soldados Polar ainda comemoravam entre as tendas.
 
 Soldados que mal se falavam durante o Torneio agora bebiam juntos, repetindo entre risadas a mesma piada, cada vez maior: tinham sido necessárias nove outras dinastias, um incêndio, uma arena inteira e o sangue de dois campeões para descobrir que ninguém derrubava um velho Polar de quatro dedos. Alguém imitava o jeito como Khalir erguia o escudo. Outro imitava, sem piedade, o sotaque arrastado que atribuía aos Vendrar, e a plateia ria alto demais para o horário. Uma canção improvisada durante a noite já circulava entre as fogueiras, mudando de letra a cada pessoa que a repetia.
@@ -8,7 +6,7 @@ Homens desconhecidos se abraçavam porque usavam o mesmo azul. Crianças repetia
 
 Estava ferido demais para fingir energia que não tinha, e perturbado demais para deixar a comemoração alcançá-lo. As últimas palavras de Orven continuavam girando, sem se acomodar em lugar nenhum. Ainda acha que chegou aqui sozinho?
 
-Deitado, incapaz de dormir direito, começou a reorganizar pequenos instantes do Torneio que na hora não tinham significado nada. Serka recuando cedo demais numa luta que podia ter vencido. Rhevara afrouxando a pressão num momento em que apertar um pouco mais teria bastado. Khalir, atacando Orven no instante exato em que Orven decidira matá-lo de verdade. Orven, na primeira luta contra ele, cometendo um erro pequeno demais para ser natural.
+Deitado, incapaz de dormir direito, voltava a instantes do Torneio que na hora não tinham significado nada: Serka, Rhevara, o golpe de Khalir, o erro de Orven pequeno demais para ser natural.
 
 Não sabia ligar aqueles instantes. Procurou Selina assim que o corpo permitiu.
 
@@ -48,13 +46,13 @@ Moradores subiam em janelas só para ver passar. Crianças seguiam caravanas int
 
 Por alguns minutos, parada com Tair no meio daquilo, Elis sentiu Kaeliran ser exatamente aquilo que Vetarius sempre dissera que ela podia ser: o centro de Jesed. Depois começou a notar coisas.
 
-Um homem, no meio da multidão, olhou rápido demais para uma marca pintada na parede antes de virar numa rua que a maioria dos visitantes não teria motivo para conhecer. Outra pessoa atravessou Maruva com uma segurança de passo que ninguém sem anos de prática conseguiria imitar na primeira visita. Uma carga inteira, com o símbolo da Balança Azul pintado na lateral, passou por um posto de controle quase sem parar, o funcionário mal erguendo os olhos. Filhos da Raiz, de faixa azul-negra, guiavam grupos de estrangeiros por caminhos que pareciam decorados de cor, sem hesitar uma vez.
+Um homem, no meio da multidão, olhou rápido demais para uma marca pintada na parede antes de virar numa rua que a maioria dos visitantes não teria motivo para conhecer. Outra pessoa atravessou Maruva com uma segurança de passo que ninguém sem ciclos de prática conseguiria imitar na primeira visita. Uma carga inteira, com o símbolo da Balança Azul pintado na lateral, passou por um posto de controle quase sem parar, o funcionário mal erguendo os olhos. Filhos da Raiz, de faixa azul-negra, guiavam grupos de estrangeiros por caminhos que pareciam decorados de cor, sem hesitar uma vez.
 
 Algumas pessoas não pareciam interessadas na festa. Elis reconheceu, em pelo menos dois rostos, a expressão exata que vira perto dos depósitos que ela e Tair tinham investigado.
 
 Elis trocou um olhar com Tair. Tinham visto armas escondidas na oficina, e agora as marcas se espalhavam pelas ruas.
 
-Não tinham ficado calados. Na manhã seguinte à descoberta, Tair escrevera o endereço e descrevera as caixas num aviso dirigido à Cadeira dos Caminhos e Estandartes. Entregara-o num posto de receção de pedidos. Elis fora com ele, mas não quis que assinassem seus nomes. Depois de Kalan, não confiava num papel que os identificasse como pessoas que tinham entrado numa casa alheia e mexido em documentos de carga.
+Não tinham ficado calados. Na manhã seguinte à descoberta, Tair escrevera o endereço e descrevera as caixas num aviso dirigido à Cadeira dos Caminhos e Estandartes. Entregara-o num posto de recepção de pedidos. Elis fora com ele, mas não quis que assinassem seus nomes. Depois de Kalan, não confiava num papel que os identificasse como pessoas que tinham entrado numa casa alheia e mexido em documentos de carga.
 
 O funcionário aceitara o aviso, mas não o encaminhara à Guarda sem uma testemunha identificada ou uma inspeção formal. Dissera que o caso ficaria pendente até a conselheira voltar. Tair insistira uma vez. Elis o puxara pela manga antes que dissesse mais.
 
@@ -62,7 +60,7 @@ Agora não havia sequer como saber se alguém tinha aberto aquele papel. A cidad
 
 Entre as provisões que subiam dos cais administrados pela Balança Azul naquela semana, junto de frutas conservadas, especiarias, presentes diplomáticos e barris variados, os últimos carregamentos de vinho para a celebração chegaram a Kaendar numa manhã qualquer, sem destaque entre o resto da logística.
 
-A Balança movimentava mercadoria pela cidade inteira havia anos. Era comum que o vinho de uma festa daquele tamanho passasse pelos mesmos cais, junto de tudo mais que Kaeliran precisava.
+A Balança movimentava mercadoria pela cidade inteira havia ciclos. Era comum que o vinho de uma festa daquele tamanho passasse pelos mesmos cais, junto de tudo mais que Kaeliran precisava.
 
 Os barris seguiram com os demais para Kaendar.
 
@@ -110,7 +108,7 @@ Vetarius ouviu com atenção real. Considerou estranho, chegou a repetir a frase
 
 — Amanhã analisaremos os relatos com calma — respondeu Vetarius. — Você acabou de sair vivo de uma arena. É natural procurar explicação para o que os outros decidiram em segundos de combate.
 
-Vetarius falava como se houvesse tempo. Dareth pensou em Kalan.
+Vetarius falava sem pressa nenhuma. Dareth pensou em Kalan.
 
 — Foi o que você disse quando Kalan ainda estava vivo.
 
@@ -136,7 +134,7 @@ Encontrou Amaric perto da entrada principal do salão, ocupado organizando a che
 
 — Amaric! Vi estrangeiros num corredor de serviço. Tem um acesso destrancado, e os guardas estão deixando homens armados entrar!
 
-Amaric olhou para ele com a expressão de quem já ouvira aquele garoto contar histórias demais para acreditar de imediato em qualquer uma nova. Conhecia Caeren havia anos. Conhecia os exageros, as invenções, o gosto antigo por criar emergências onde não existia nenhuma.
+Amaric olhou para ele com a expressão de quem já ouvira aquele garoto contar histórias demais para acreditar de imediato em qualquer uma nova. Conhecia Caeren havia ciclos. Conhecia os exageros, as invenções, o gosto antigo por criar emergências onde não existia nenhuma.
 
 — O soberano autorizou a circulação de visitantes, Caeren. Algumas entradas de serviço estão em uso hoje. Não volte a inventar um ataque no meio da cerimônia.
 
@@ -150,7 +148,7 @@ Dois Filhos da Raiz se aproximaram, educados, quase gentis.
 
 — Vossa Soberania não pode ser interrompida agora — disse um dos Filhos da Raiz, com toda a cortesia. — Acompanharemos o jovem Caeren aos aposentos.
 
-Amaric assentiu, sem pensar duas vezes. Para ele, era só retirar um adolescente inconveniente do centro da maior celebração política da década.
+Amaric assentiu, sem pensar duas vezes. Para ele, era só retirar um adolescente inconveniente do centro da maior celebração política em muitos ciclos.
 
 Caeren tentou resistir, sem força real, levado pelos dois homens por um corredor lateral, ainda protestando, a voz se perdendo entre a música e a conversa que vinham do salão. Ninguém olhou para trás.
 
@@ -172,7 +170,7 @@ O jantar foi servido antes de escurecer de vez. Ninguém teve pressa de começar
 
 Vetarius queria ouvir cada detalhe da final. Pediu a Dareth que contasse de novo como Khalir se levantara depois do ferimento. Ria de uma história envolvendo Orven que um soldado contava com exagero evidente. Provocava, com bom humor, um soberano rival, comemorando a primazia sem parecer, nem por um segundo, cruel a respeito.
 
-Vetarius falava de projetos, novas rotas comerciais e obras para depois daquela semana. Entre risadas, chegou a mencionar o Segundo Torneio Decenal, como se a tradição já estivesse garantida.
+Vetarius falava de projetos, novas rotas comerciais e obras para depois daquela semana. Entre risadas, chegou a mencionar o Segundo Torneio Decenal, dando a tradição por garantida.
 
 Amaric participava da conversa com o entusiasmo de sempre. O Conselho relaxava, aos poucos, depois de dias de tensão. O Sumo Vigia falava da Raiz, de continuidade, de destino cumprido. Alveris conversava calmamente com quem estivesse próximo, o rosto composto na medida de sempre. Saelira permanecia controlada, participando o suficiente para não chamar atenção por excesso nem por falta.
 
@@ -206,7 +204,7 @@ O primeiro sinal veio de um conselheiro afastado da mesa central, cuja fala come
 
 Então outro conselheiro apresentou o mesmo sintoma. Tentou se levantar e não completou o movimento. Uma taça caiu contra a pedra, uma cadeira virou. Vetarius chamou por ajuda, ainda mais irritado do que preocupado, até que uma terceira pessoa caiu e o salão começou a entender, rápido demais e tarde demais, que aquilo não era embriaguez.
 
-Os corpos reagiram de formas diferentes. Alguns vomitavam. Outros lutavam para respirar, apertando a garganta como se força bastasse para fazer o ar entrar. Havia quem perdesse as pernas devagar, escorregando contra mesas e cadeiras, e quem desabasse de uma vez. Comida, louça e gente caíam juntos. Servidores corriam pelas portas laterais enquanto os curadores já não sabiam qual chamado atender primeiro.
+Os corpos reagiram de formas diferentes. Alguns vomitavam. Outros lutavam para respirar, apertando a garganta, tentando puxar o ar à força. Havia quem perdesse as pernas devagar, escorregando contra mesas e cadeiras, e quem desabasse de uma vez. Comida, louça e gente caíam juntos. Servidores corriam pelas portas laterais enquanto os curadores já não sabiam qual chamado atender primeiro.
 
 Dareth segurou um homem que tentava se levantar, gritou por ajuda, voltou-se para outro corpo e percebeu Amaric começando a ceder. Mesmo assim, Amaric tentou organizar o salão: ordenou que fechassem as portas e procurou, por um instante, o corredor por onde Caeren fora levado. Não chegou a dizer o nome do rapaz antes de cair.
 
@@ -230,7 +228,7 @@ Vetarius tentou falar. Não conseguiu formar palavra inteira. Tentou de novo, os
 
 Dareth segurou-o, sem saber o que mais fazer com as próprias mãos.
 
-Não era a primeira vez que via aquele homem depender inteiramente dele para continuar vivo. Vinte anos antes sustentara sozinho a boca da Passagem de Arven para que Vetarius e os feridos pudessem atravessar. Agora Vetarius dependia dele de novo, do mesmo jeito. Desta vez não havia passagem para atravessar. Vetarius parou de se mover. O suor da agonia desfizera metade da Ramagem, e os fios brancos escorriam pelas têmporas até o cabelo grisalho.
+Não era a primeira vez que via aquele homem depender inteiramente dele para continuar vivo. Vinte ciclos antes sustentara sozinho a boca da Passagem de Arven para que Vetarius e os feridos pudessem atravessar. Agora Vetarius dependia dele de novo, do mesmo jeito. Desta vez não havia passagem para atravessar. Vetarius parou de se mover. O suor da agonia desfizera metade da Ramagem, e os fios brancos escorriam pelas têmporas até o cabelo grisalho.
 
 Pelas janelas altas, Dareth ainda via uma faixa de céu cinzento sobre os telhados. O dia não acabara.
 
@@ -240,9 +238,9 @@ Dareth permaneceu de pé, coberto de sangue e vômito alheio, sem entender por q
 
 Os representantes das outras dinastias não estavam morrendo. Alguns tinham recuado até as paredes, genuinamente assustados. Alguns só observavam, parados, sem expressão que Dareth conseguisse decifrar. Saelira continuava de pé, entre os Buldar. Outros estrangeiros também.
 
-Não sabia dizer quem, ali, sabia de algo antes do brinde, e quem sobrevivera por sorte. Não tinha como saber.
+Não sabia dizer quem, ali, sabia de algo antes do brinde, e quem sobrevivera por sorte.
 
-No chão: Vetarius. Amaric. O Sumo Vigia, a faixa escura dos olhos borrada sobre o branco. Alveris. Corven. Conselheiros que Dareth conhecia havia anos. Boa parte da elite de Kaeliran, espalhada entre mesas derrubadas e taças quebradas.
+No chão: Vetarius. Amaric. O Sumo Vigia, a faixa escura dos olhos borrada sobre o branco. Alveris. Corven. Conselheiros que Dareth conhecia havia ciclos. Boa parte da elite de Kaeliran, espalhada entre mesas derrubadas e taças quebradas.
 
 Recuou, devagar, até uma das portas laterais. Pelo vão viu as lamparinas acesas no pátio e a névoa apagando as pontes ao longe. Ainda havia claridade atrás dela, cada vez menos. Olhou para todos eles.
 

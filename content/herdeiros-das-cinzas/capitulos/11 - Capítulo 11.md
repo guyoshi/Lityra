@@ -1,4 +1,4 @@
-Na manhã seguinte, Olhara arrancou a estaca com as duas mãos e quase caiu sentada quando ela cedeu. Sefter a segurou pelo casaco antes que batesse no chão. A velha se desvencilhou, sacudiu a terra das botas e examinou a ponta da madeira.
+Na manhã seguinte, Vrenna arrancou a estaca com as duas mãos e quase caiu sentada quando ela cedeu. Sefter a segurou pelo casaco antes que batesse no chão. A velha se desvencilhou, sacudiu a terra das botas e examinou a ponta da madeira.
 
 — Não era para sair tão fácil — reclamou.
 
@@ -6,11 +6,11 @@ Na manhã seguinte, Olhara arrancou a estaca com as duas mãos e quase caiu sent
 
 — Essa terra tá mole. Deviam ter enterrado mais fundo. Quem fez isso tava com pressa.
 
-A tira amarela continuava amarrada à estaca, embora a tinta já tivesse manchado os dedos da velha. Etrinna se agachou ao lado de um dos pinhos, onde a corda deixara uma marca clara no musgo. Mais abaixo, o riacho corria entre pedras escuras. Do outro lado, a fumaça das oficinas ainda não tinha subido.
+A tira amarela continuava na estaca, mole de orvalho, e a tinta já tinha passado para os dedos da velha. Etrinna se agachou ao pé de um dos pinhos, onde a corda abrira no musgo um sulco claro. Mais abaixo o riacho corria entre pedras escuras, e do outro lado a fumaça das oficinas ainda não se levantara.
 
 — Tem mais duas naquela curva — disse Litara, apontando. — E outra depois do pinho partido. Da pedra lá em cima dá pra ver a linha inteira.
 
-Sefter olhou para a irmã. Ela vestira a capa mais grossa e prendera o cabelo para trás, mas uma ponta da mecha branca escapava perto da orelha. Estava apoiada numa árvore, esperando que alguém lhe pedisse outra informação. A vontade dela de ajudar lhe parecia ótima enquanto o assunto era carregar água ou separar ferramentas. Quando havia homens estranhos marcando terreno, ele preferia que ela estivesse sentada perto do fogo.
+A irmã vestira a capa mais grossa e prendera o cabelo para trás, mas uma ponta da mecha branca escapava perto da orelha. Estava apoiada numa árvore, esperando que alguém lhe pedisse outra informação. A vontade dela de ajudar lhe parecia ótima enquanto o assunto era carregar água ou separar ferramentas. Quando havia homens estranhos marcando terreno, ele preferia que ela estivesse sentada perto do fogo.
 
 — Já mostrou onde estavam. Agora pode voltar pra casa.
 
@@ -30,15 +30,13 @@ Sefter soltou o ar pelo nariz.
 
 — A gente não vai a lugar nenhum ainda — disse a líder. — Primeiro precisamos saber quem mandou fincar essas marcas.
 
-Olhara virou a estaca. Na base havia três cortes paralelos e um pequeno quadrado queimado na madeira. A velha aproximou o objeto dos olhos e passou a unha pelo desenho.
+Vrenna virou a estaca. Na base havia três cortes paralelos e um pequeno quadrado queimado na madeira. A velha aproximou o objeto dos olhos e passou a unha pelo desenho.
 
 — Vieram de Varkhama. É marca de medição de oficina, não de caminho. Usavam desse jeito quando mudaram o curso da água perto da ponte velha.
 
 — Pra fazer o quê? — perguntou Litara.
 
 — Pra medir terra de oficina. Às vezes fincam as estacas de um lado e dizem que o outro também entrou na conta.
-
-Litara olhou para a árvore que tinha à frente.
 
 — Mas do outro lado ficam as tendas.
 
@@ -56,7 +54,7 @@ Etrinna recolheu a tira amarela e dobrou-a duas vezes.
 
 — E se voltarem com mais dez homens e não quiserem conversar? Prefiro que a gente chegue com o papel na mão.
 
-Olhara recolocou a estaca no buraco sem enterrá-la até o fim. Etrinna indicou que a deixasse daquele jeito, para que ninguém dissesse que as marcas tinham sido destruídas.
+Vrenna recolocou a estaca no buraco sem enterrá-la até o fim. Etrinna indicou que a deixasse daquele jeito, para que ninguém dissesse que as marcas tinham sido destruídas.
 
 — Não é só a oficina que precisa saber disso — acrescentou a velha. — A linha que vi da margem não bate com a que a menina viu de cima. O registro das terras fica na cidade.
 
@@ -94,7 +92,7 @@ Litara ergueu a cabeça com a satisfação de quem tinha acabado de ganhar uma d
 
 — Dessa vez acertou.
 
-Sefter olhou para a linha amarela entre as árvores. Se aquelas marcas realmente fossem um pedido de terra, não resolveriam nada ficando escondidos no bosque. Mas também não gostava da ideia de levar a irmã até uma cidade onde homens com contas bem escritas podiam transformar o trabalho de alguém numa dívida que nunca acabava.
+Se aquelas marcas fossem mesmo um pedido de terra, não resolveriam nada ficando escondidos no bosque. Mas também não gostava da ideia de levar a irmã até uma cidade onde homens com contas bem escritas podiam transformar o trabalho de alguém numa dívida que nunca acabava.
 
 — Ela fica comigo o tempo todo — disse.
 
@@ -110,7 +108,7 @@ Litara inclinou a cabeça.
 
 — Você quer que eu respire?
 
-Olhara soltou uma risada, curta e seca.
+Vrenna soltou uma risada, curta e seca.
 
 — Respira pouco, menina. O ar da cidade vem caro.
 
@@ -128,15 +126,15 @@ Na cozinha, Nefestra preparava uma sacola com pão de grão-alto, carne seca e u
 
 — E você sabe andar numa rua cheia?
 
-— Sei — respondeu Litara, antes que Sefter entrasse. — O Sefter é que acha que não.
+— Sei — respondeu Litara, antes que Sefter se metesse. — O Sefter é que acha que não.
 
 Hadrel examinou a atadura da mão dele.
 
-— Olha a mão dele. Pelo menos já sabe o que não fazer.
+— Então olha a mão do seu irmão e faz tudo ao contrário. Não tem como errar.
 
 Nefestra segurou um sorriso enquanto fechava a sacola.
 
-— Tem pão e água aí — disse Nefestra. — Não esquece de dar pra ela quando parar.
+— Tem pão e água aí. Não esquece de dar pra ela quando parar.
 
 — Eu não faço isso.
 
@@ -174,7 +172,7 @@ Sefter ficou observando Hadrel guardar as ervas na bolsa.
 
 — Não vai precisar ir à cidade buscar mais folha?
 
-— Não hoje. A Olhara trouxe umas do rio. Vou ver quais ainda prestam.
+— Não hoje. A Vrenna trouxe umas do rio. Vou ver quais ainda prestam.
 
 — E se algum dia encontrar alguém da sua antiga Casa por lá?
 
@@ -196,13 +194,11 @@ Hadrel sorriu de leve e apertou a correia da bolsa. Nefestra empurrou uma tigela
 
 — Tá bem.
 
-Ela aproximou a colher da tigela.
+Nefestra aproximou a colher, e ele aceitou o caldo sem discutir. Sefter não tinha vontade de continuar aquela conversa diante de Litara e Nefestra. Pegou o saco com o recibo, conferiu a faca curta na cintura e chamou a irmã.
 
-Ele aceitou o caldo. Sefter não tinha vontade de continuar aquela conversa diante de Litara e Nefestra. Pegou o saco com o recibo, conferiu a faca curta na cintura e chamou a irmã.
+A estrada saía da floresta por um vale de pedra cortada, depósitos baixos, barris empilhados e tarraks mascando à espera da carga, com o vapor subindo do lombo. A água do riacho entrava num canal, sumia debaixo de um muro e voltava mais depressa, empurrando rodas que batiam martelos do outro lado das paredes. Mais acima um cano novo levava a água morna da rocha até um tanque de lavar peças engorduradas, e dois operários discutiam se ele aguentaria até o próximo conserto.
 
-A estrada saía da floresta por um vale onde a terra escura dava lugar a pedras cortadas e caminhos de carroça. Quanto mais andavam, mais a mata se afastava das margens. Apareceram depósitos baixos com telhados de metal remendado, abrigos de carvão, barris empilhados e fileiras de tarraks esperando carga. A água do riacho seguia por um canal reforçado de pedra e sumia sob um muro. Quando reaparecia, já corria mais depressa, empurrando rodas de madeira que moviam martelos do outro lado das paredes. Mais acima, uma água diferente saía morna de uma abertura na rocha. Alguém assentara um cano novo ali, desviando o jorro para o tanque onde lavavam peças engorduradas. Dois operários discutiam se o cano aguentaria até o próximo conserto e passaram por Sefter sem olhar para ele.
-
-Litara tentou contar quantas rodas via. Desistiu depois da sexta, porque algumas estavam escondidas uma atrás da outra e o número mudava toda vez que a estrada fazia uma curva.
+Litara tentou contar quantas rodas via e desistiu depois da sexta.
 
 — Como sabem qual delas está quebrada? — perguntou.
 
@@ -214,13 +210,13 @@ Ele olhou para os eixos, procurando uma resposta melhor.
 
 — O homem que cuida delas deve conhecer o barulho.
 
-— Igual a Olhara?
+— Igual a Vrenna?
 
 — É, deve ser igual.
 
 Litara abriu a boca para devolver uma provocação, mas ficou olhando para além do muro. A estrada saía do vale e subia uma encosta em vários níveis. Varkhama se espalhava por ela, com casas e oficinas sobrepostas, pontes passando entre telhados, torres de ventilação e plataformas sustentadas por pilares de pedra. Não havia uma linha única de muralha. Havia portões, muros acrescentados depois, passagens que terminavam em escadas e prédios que pareciam ter sido levantados por cima de outros. O metal das coberturas brilhava onde o sol tocava. Nos pátios de sombra, a fumaça se acumulava até encontrar as aberturas altas. Sobre a entrada de um edifício maior, o emblema Vendrar fora trabalhado em ferro escuro. Litara distinguiu primeiro a espada erguida acima da bigorna. Conforme a estrada se aproximava, percebeu também o martelo, a torquês e as correntes desenhadas nas laterais.
 
-Em um dos níveis superiores, uma corrente puxava enormes cestos de minério por cima de um vão. Em outro, uma fileira de caldeiras devolvia vapor por tubos inclinados para longe das janelas. A água que entrava limpa pelo canal saía por passagens separadas, uma usada para as rodas, outra para resfriar metal e outra para lavar os pátios. Algumas oficinas também recebiam água aquecida da própria encosta. Um homem abriu a tampa de um poço de pedra, deixou o vapor escapar e mergulhou uma peça presa por uma tenaz. Ao lado, uma mulher sacudiu os panos úmidos antes de estendê-los sobre um suporte morno, reclamando que os aprendizes ocupavam sempre o melhor lugar. Carroças ocupavam as vias mais largas. Pessoas passavam por pontes estreitas sem diminuir o passo, acostumadas ao ruído contínuo das oficinas.
+Nos níveis de cima, correntes puxavam cestos enormes de minério por cima dos vãos, caldeiras devolviam vapor por tubos inclinados, e a mesma água que movia as rodas saía adiante para resfriar metal e lavar pátios. Pessoas atravessavam pontes estreitas sem diminuir o passo, acostumadas ao barulho que não parava.
 
 — A cidade começa aqui ou lá na montanha?
 
@@ -244,7 +240,25 @@ Litara parou para observar, mas não houve outro movimento. Ele a chamou para n�
 
 Na primeira barreira havia duas filas, separadas por uma corda grossa. Uma levava ao portão do mercado, onde famílias entravam mostrando pequenas placas de metal presas às roupas ou aos carros de carga. A outra seguia para uma mesa de madeira e um posto coberto. Sefter entrou na segunda sem hesitar, mantendo o recibo da oficina à vista. Sem aquele papel, não poderia passar nem pelo portão dos carregadores. Um trabalhador de cabelos raspados aguardava com uma criança pela mão, e atrás deles uma mulher carregava uma cesta de roupa suja. Um guarda escrevia marcas numa tábua enquanto o companheiro examinava os braços de quem passava. Dois homens que não tinham documento de serviço esperavam separados, junto à cerca, com as bolsas já recolhidas por outro vigia. Um deles perguntava se poderia ao menos avisar à família para onde seria levado. Ninguém lhe respondia.
 
-Litara olhou para os dois homens e chegou mais perto do irmão. Sefter não precisava mandar que ela ficasse quieta. A cidade só tolerava gente como eles enquanto tivesse alguma utilidade para as oficinas.
+Litara olhou para os dois homens e chegou mais perto do irmão, calada antes que ele pedisse.
+
+Antes que a fila andasse, um guarda Vendrar atravessou a corda e mandou todo mundo recuar. Fecharam o portão do mercado. As famílias que já tinham as placas na mão foram empurradas para junto das paredes, e uma mulher reclamou alto até ver de onde vinha a ordem.
+
+Um grupo subiu pela estrada principal sem parar em barreira nenhuma. Na frente, um homem de manto grosso e gola alta levava uma haste com uma bandeira estreita. Sefter viu primeiro os pratos, pendurados por correntes numa barra trabalhada, e depois o losango na ponta da haste central. A coxa doeu antes que ele entendesse por quê. Tinha visto aquele desenho de longe, estalando ao vento num posto de passagem, no dia em que o irmão ficou para trás.
+
+O homem que vinha atrás da bandeira não tinha pressa. Era estreito de ombros, a pele escura, o cabelo cacheado, volumoso e grisalho caindo até os ombros, e sobrancelhas tão grossas que, àquela distância, eram quase a única coisa que se via do rosto. Usava luvas sem dedos e, no peito, três fechos de metal presos uns aos outros. Dois oficiais Vendrar o esperavam no portão. Curvaram-se o mínimo que uma pessoa consegue se curvar.
+
+— Fecharam a rua por minha causa — disse o homem, sem levantar a voz, e ela chegou até a fila mesmo assim. — Quanta atenção. Desse jeito não preciso ver nada que vocês não queiram me mostrar.
+
+A boca de um dos oficiais endureceu. O visitante já tinha passado por ele.
+
+— Quem é, Sef? — perguntou Litara, bem baixo.
+
+— Não sei.
+
+— Então por que você tá segurando o pulso?
+
+Ele soltou. A bandeira dobrou a esquina, o guarda tornou a erguer a corda, e a fila voltou a andar.
 
 — Nome da Casa? — perguntou o guarda quando chegou a vez de Sefter.
 
@@ -286,7 +300,7 @@ O homem apontou para a fila ao lado, onde trabalhadores aguardavam diante de um 
 
 — Trabalha até quitar.
 
-Uma mulher atrás deles baixou os olhos. O trabalhador com a criança finalmente recebeu uma placa e seguiu pela passagem mais estreita. Litara viu que ele tinha um anel de ferro preso por corrente curta a uma tira de couro na cintura. Não era enfeite. A corrente terminava numa marca de oficina.
+Uma mulher atrás deles baixou os olhos. O trabalhador com a criança enfim recebeu uma placa e seguiu pela passagem mais estreita. Litara viu que ele tinha um anel de ferro preso por corrente curta a uma tira de couro na cintura. Não era enfeite. A corrente terminava numa marca de oficina.
 
 — Quanto tempo leva? — perguntou baixinho a Sefter, quando já tinham passado.
 
@@ -298,7 +312,7 @@ Sefter olhou para trás. Um guarda já chamava a próxima pessoa.
 
 — Aqui, é melhor não perguntar isso em voz alta. Vamos.
 
-No mercado baixo, o barulho mudou. Ali não era apenas metal batendo em metal. Havia gente anunciando comida, água limpa, ferramentas, serviços de transporte, reparos e quartos para viajantes. Uma mulher vendia doce de flor em potes pequenos e discutia com um comprador que queria pagar depois. Um homem testava a dureza de facas diante de três aprendizes que fingiam não estar impressionados. Crianças carregavam cestos de barro e corriam por passagens laterais, desviando das rodas das carroças. Numa ponte, dois músicos tocavam instrumentos de corda enquanto um terceiro batia o pé para marcar o ritmo. Perto da escada, uma bica antiga estava fechada e outra, de cano recém-trocado, servia às barracas de comida. Uma vendedora reclamava de ter de dar a volta para buscar água. O rapaz que lavava tigelas respondeu que a bica velha esquentava demais os dedos, e ela mandou que parasse de reclamar e trouxesse logo o balde.
+No mercado baixo o barulho mudou. Havia gente anunciando comida, água limpa, consertos e quartos, crianças correndo com cestos de barro, dois músicos numa ponte e uma vendedora reclamando de ter de dar a volta até a bica nova para encher o balde.
 
 Litara acompanhava tudo com os olhos. Sefter precisava lembrar-lhe de olhar para onde pisava, mas era ele quem ficava mais devagar ao passar pelos registros de trabalho. Em frente a uma oficina maior, um homem recebia um papel enquanto o dono apontava um número. O trabalhador tentou devolver o papel. O dono o empurrou de volta contra seu peito.
 
@@ -324,7 +338,7 @@ O rapaz se virou. Parecia ter passado a noite sem dormir. Havia uma marca roxa s
 
 — Se eu tivesse escrito que o carvão tava úmido, diz ele, não teria que pagar os barris. Agora botou a diferença na minha conta.
 
-Sefter olhou para o homem do papel. O sujeito observava a conversa, uma caneta presa atrás da orelha.
+O homem do papel observava a conversa, uma caneta presa atrás da orelha.
 
 — Mas você só escreveu o que entregaram.
 
@@ -346,13 +360,13 @@ O homem da caneta aproximou-se.
 
 — Quem fez a conta foi o homem que descontou nosso pagamento.
 
-O sujeito olhou para a placa de madeira na capa de Litara.
+O sujeito reparou na placa de madeira na capa de Litara.
 
 — E você quer discutir mais alguma? Esse passe é de acompanhante, não de aprendiz contratada. Se ela trabalhar aqui, a responsabilidade é sua.
 
-Litara segurou a sacola com força. Sefter tocou o braço dela, pedindo que ficasse quieta. Não porque concordasse com o homem, mas porque via outros guardas a poucos passos e sabia que uma discussão naquele pátio acabaria mal para todos.
+Litara segurou a sacola com força. Sefter tocou o braço dela, pedindo que ficasse quieta. Havia outros guardas a poucos passos.
 
-O pesador recuou para dentro da oficina. Antes de desaparecer, olhou uma última vez para Sefter. Não havia raiva naquele olhar. Isso incomodou ainda mais.
+O pesador recuou para dentro da oficina. Antes de desaparecer, olhou uma última vez para Sefter. Não havia raiva nenhuma naquele olhar.
 
 — Vamos — disse Sefter.
 
@@ -378,9 +392,9 @@ Ele parou no meio da escada, deixando que uma mulher com dois cestos passasse po
 
 — Aqui não consigo tirar ele de lá. Se continuar discutindo, vão levar a gente também.
 
-Litara olhou para a porta da oficina, agora quase escondida pela multidão. Não gostou da resposta. Sefter percebeu, mas não encontrou outra que fosse verdadeira.
+A porta da oficina já quase sumia atrás da multidão. Litara não gostou da resposta, e Sefter não tinha outra.
 
-A Casa de Medidas ficava num pátio cercado por muros de pedra, com uma cobertura alta sustentada por pilares de ferro. Havia bancos para visitantes, mesas de desenho e prateleiras cheias de tábuas enroladas em tecidos para protegê-las da poeira. Um funcionário levava um mapa grande de um lado ao outro com ajuda de dois aprendizes. Outro lia medidas em voz alta, e alguém atrás de uma janela repetia os números antes de anotá-los.
+A Casa de Medidas ficava num pátio fechado por muros de pedra, sob uma cobertura alta que descansava em pilares de ferro. Cheirava a couro curtido e cera. Ao longo das paredes havia bancos para os visitantes e prateleiras cheias de tábuas enroladas em pano contra a poeira, um funcionário atravessava o pátio com um mapa maior que ele, ajudado por dois aprendizes, e alguém atrás de uma janela repetia os números que outro lia em voz alta.
 
 Sefter esperou até que a mesa ficasse livre.
 
@@ -410,7 +424,7 @@ O escrivão não sorriu.
 
 — Menina, afasta.
 
-Sefter puxou-a suavemente pela capa.
+Sefter puxou-a de leve pela capa.
 
 — Ela viu os homens medindo. Sabe onde puseram as estacas.
 
@@ -438,7 +452,13 @@ Sefter se inclinou. Litara precisou subir num pequeno degrau de madeira para enx
 
 O desenho mostrava o riacho, uma estrada e as encostas em volta. Uma linha amarela saía da margem leste e seguia pela floresta. No lugar onde devia encontrar uma curva do rio, cortava reto em direção a um retângulo identificado por um selo de oficina. Havia marcas de árvores grandes, pontes e um canal antigo, mas a linha não seguia o curso que Litara conhecia.
 
-Ela passou o dedo sobre o couro, parando antes de tocar a tinta.
+Ao lado do selo da oficina havia outro, mais novo, a cera ainda clara nas bordas. Dois pratos e um losango.
+
+— Guarda essa folha assim que eles acabarem — disse um funcionário que passava com um feixe de tábuas atrás da mesa. — O Mardrar quer ver antes de escurecer.
+
+O escrivão mandou que ele calasse a boca, sem virar a cabeça. Sefter continuou curvado sobre o couro. Mardrar. Dez ciclos sem saber de quem era a bandeira do posto, e o nome vinha assim, de passagem, na boca de um homem carregando tábuas.
+
+Litara passou o dedo sobre o couro, parando antes de tocar a tinta.
 
 — Esse riacho não passa aí.
 
@@ -462,13 +482,13 @@ O escrivão se aproximou com a impaciência de quem já tinha ouvido reclamaçõ
 
 — Mas o pinho partido tá do lado errado. Olha. Depois dele vem a pedra grande e depois a água. A água no desenho tá antes da pedra. Se marcarem assim, vão pegar as nossas tendas.
 
-Sefter olhou de novo. A linha amarela deixava a margem exatamente onde estavam as primeiras tendas. Com a curva corrigida, ela não alcançaria a clareira. O erro parecia pequeno no couro. No terreno, alcançava quase toda a área onde dormiam.
+Sefter olhou de novo. A linha amarela deixava a margem justo onde estavam as primeiras tendas. Com a curva corrigida, ela não alcançaria a clareira. O erro parecia pequeno no couro. No terreno, alcançava quase toda a área onde dormiam.
 
 — Se a gente trouxer alguém que conheça a margem, vocês mudam? — perguntou.
 
 — Se tiver nome reconhecido e pagar a contestação.
 
-— A Olhara conhece aquela margem. Nasceu entre os Vendrar.
+— A Vrenna conhece aquela margem. Nasceu entre os Vendrar.
 
 — Tem registro de Casa?
 
@@ -512,9 +532,19 @@ Ele olhou a bolsa quase vazia.
 
 — Então me dá pelo menos o número e a marca da oficina.
 
-O aprendiz fez isso numa tira pequena de madeira, contra a vontade visível do escrivão. Sefter guardou a tira junto do recibo. Litara ficou olhando o mapa até o funcionário recolhê-lo. Quando a folha desapareceu na prateleira, a garota acompanhou Sefter para fora sem pedir mais nada.
+O aprendiz fez isso numa tira pequena de madeira, contra a vontade visível do escrivão. Sefter guardou a tira junto do recibo. Litara ficou olhando o mapa até o funcionário recolhê-lo. Quando a folha desapareceu na prateleira, a garota acompanhou Sefter para fora.
 
-No pátio, precisaram parar para uma carroça de minério atravessar a passagem. Um dos tarraks derrubou uma peça de metal da carga, e dois aprendizes correram para apanhá-la. A roda pesada passou tão perto do pé de Litara que Sefter a puxou pelo braço.
+Já no pátio, Litara puxou a manga dele.
+
+— Se eu tivesse um nome desses, reconhecido, eu podia ter assinado o que eu vi?
+
+— Podia.
+
+— E como é que a pessoa arruma um?
+
+Sefter pensou no único que a família tinha, e no que já custara dizer em voz alta. Ajeitou o recibo dentro da roupa e continuou andando.
+
+Mais adiante, precisaram parar para uma carroça de minério atravessar a passagem. Um dos tarraks derrubou uma peça de metal da carga, e dois aprendizes correram para apanhá-la. A roda pesada passou tão perto do pé de Litara que Sefter a puxou pelo braço.
 
 — Eu vi — reclamou ela.
 
@@ -540,7 +570,7 @@ Ele acompanhou o olhar dela.
 
 — Dá pra fazer um colar.
 
-O vendedor, que estava contando peças numa caixa, ergueu a cabeça. Tinha cabelos cuidadosamente aparados e usava no peito uma marca de oficina gravada em metal.
+O vendedor, que estava contando peças numa caixa, ergueu a cabeça. Tinha os cabelos aparados com cuidado e usava no peito uma marca de oficina gravada em metal.
 
 — Essa custa duas medidas pequenas — disse.
 
@@ -556,11 +586,11 @@ O homem recolheu a bandeja um pouco para perto de si.
 
 — Se não vai comprar, não mexe.
 
-— Eu não pus — respondeu Litara.
+— Eu não mexi — respondeu Litara.
 
 — Gente sem marca costuma falar isso depois que some coisa. Anda.
 
-A garota ficou com o rosto vermelho. Sefter viu a mão dela fechar sobre a própria sacola, mas ela não respondeu ao homem. Estava tentando se comportar como ele mandara desde o início da viagem.
+A garota ficou com o rosto vermelho. Sefter viu a mão dela fechar sobre a própria sacola. Estava tentando se comportar como ele mandara desde o início da viagem.
 
 — Ela só olhou — disse Sefter.
 
@@ -576,7 +606,7 @@ Dois aprendizes do outro lado da banca riram. Litara se virou para a rua.
 
 — Vamos, Sef. Não quero mais.
 
-Ele acompanhou a irmã por alguns passos. A raiva demorou mais a passar do que o rosto vermelho dela. Não era pelo dinheiro. Havia conhecido homens que cobravam demais, e quase todos pareciam achar que faziam um favor. O que lhe ficou preso foi o modo como o vendedor olhara para Litara, como se ela pudesse ser acusada antes de tocar em qualquer coisa.
+Ele acompanhou a irmã por alguns passos. A raiva demorou mais a passar do que o rosto vermelho dela. O homem tinha olhado para Litara como se ela já tivesse pegado alguma coisa.
 
 Uma carroça estreita precisou parar diante da banca. O vendedor se afastou para conferir a passagem, segurando a caixa de peças com uma mão. Na pressa, deixou a bandeja sobre a borda de uma tábua, perto do caminho. Sefter viu o risco verde da pedra de mel uma última vez.
 
@@ -588,7 +618,7 @@ Litara o esperava perto da esquina. Quando ele chegou, a menina olhou para a mã
 
 — Nada.
 
-Ela continuou olhando. Sefter conhecia aquele jeito desde que ela aprendera a pedir coisas sem falar.
+Ela esperou. Sefter conhecia aquele jeito desde que ela aprendera a pedir coisas sem falar.
 
 — Não olha assim pra mim.
 
@@ -610,7 +640,7 @@ Sefter olhou para trás. O vendedor atendia outra pessoa.
 
 — Eu peguei.
 
-A menina encarou o chão. O pequeno disco de madeira preso à capa balançou quando ela mudou de peso de uma bota para a outra.
+A menina encarou o chão. O disco de madeira preso à capa balançou quando ela mudou de peso de uma bota para a outra.
 
 — Você ficou falando pra eu não pegar nada de ninguém.
 
@@ -618,9 +648,7 @@ Sefter abriu a boca para responder.
 
 — E aí foi lá e pegou você.
 
-Ele baixou os olhos.
-
-Litara ergueu os olhos, agora mais magoada que surpresa.
+Ele baixou os olhos, e Litara ergueu os dela, agora mais magoada que surpresa.
 
 — Eu não queria que você roubasse pra mim.
 
@@ -634,7 +662,7 @@ Litara apontou para a tira de tecido no cabelo, o presente de Hadrel e Nefestra.
 
 — Olha. Eu já ganhei uma coisa bonita hoje.
 
-Sefter olhou para a trança, depois para a pedra. Pensou em devolvê-la, mas o vendedor ainda estava perto e os guardas da esquina olhavam quem voltava pelo caminho contrário. Se o homem apontasse para o disco de Litara e dissesse que tinham roubado, ninguém se daria ao trabalho de escutá-la. Poderiam ser levados junto com os que esperavam na cerca, e ele não tinha uma Casa a quem pedir que os soltasse.
+Sefter pensou em devolver a pedra, mas o vendedor ainda estava perto e os guardas da esquina olhavam quem voltava pelo caminho contrário. Se o homem apontasse para o disco de Litara e dissesse que tinham roubado, ninguém se daria ao trabalho de escutá-la. Poderiam ser levados junto com os que esperavam na cerca, e ele não tinha uma Casa a quem pedir que os soltasse.
 
 — Não dá pra voltar agora. Desculpa, Li. Eu não devia ter pegado.
 
@@ -684,7 +712,7 @@ Sefter olhou para ela, caminhando ao seu lado com a sacola apertada contra o cor
 
 Litara lhe ofereceu a mão por um instante. Não era mais pequena o bastante para andar de mãos dadas por necessidade, mas apertou seus dedos até terminarem a ponte e depois se soltou, voltando a caminhar sozinha.
 
-Quando a floresta apareceu de novo, o vento trouxe cheiro de folhas molhadas e lenha. O caminho de pedras se estreitou entre os pinhos. Ali o ruído das oficinas desapareceu depressa, e Litara começou a falar mais. Contou que tinha visto um homem com um chapéu cheio de ferramentas, uma criança tentando ensinar um tarrak a dar a pata e uma vendedora que medira um tecido duas vezes porque não confiava no próprio braço.
+Quando a floresta voltou a fechar sobre eles, com cheiro de folha molhada e lenha, o martelar das oficinas foi ficando para trás até sumir, e Litara desatou a falar do homem com o chapéu cheio de ferramentas e da vendedora que media o tecido duas vezes porque não confiava no próprio braço.
 
 — E aquela coisa na caverna? Você viu voar?
 
@@ -710,11 +738,11 @@ Litara riu. Sefter se pegou rindo também, apesar do peso da sacola e da preocup
 
 Litara guardou a pedra com cuidado. Quando avistaram a primeira fumaça entre os pinhos, acelerou o passo e chamou por Aldra. Sefter a viu correr entre as árvores, mais à vontade ali do que em qualquer rua da cidade. O próprio corpo relaxou ao reconhecer a clareira, embora soubesse que ainda não tinham resolvido nada.
 
-Etrinna os esperava junto ao depósito. Olhara estava sentada num banco baixo, ouvindo duas mulheres discutirem sobre o melhor lugar para estender os panos antes da chuva. Quando viu a tira de registro na mão de Sefter, levantou-se sem terminar a conversa.
+Etrinna os esperava junto ao depósito. Vrenna estava sentada num banco baixo, ouvindo duas mulheres discutirem sobre o melhor lugar para estender os panos antes da chuva. Quando viu a tira de registro na mão de Sefter, levantou-se sem terminar a conversa.
 
 — E então?
 
-Ele contou o que encontraram. Espalhou no chão um desenho improvisado da margem, usando pedaços de madeira para indicar as curvas e três pedras para as estacas que Litara vira do alto. A menina corrigiu um trecho, mudando a pedra do meio para o lado de lá do risco. Olhara acompanhou em silêncio e assentiu.
+Ele contou o que encontraram. Espalhou no chão um desenho improvisado da margem, usando pedaços de madeira para indicar as curvas e três pedras para as estacas que Litara vira do alto. A menina corrigiu um trecho, mudando a pedra do meio para o lado de lá do risco. Vrenna acompanhou em silêncio e assentiu.
 
 — O canal velho ficava ali — disse. — Mudou de lugar antes de você nascer, menina. Eles mediram pela margem que já não existe.
 
@@ -722,7 +750,7 @@ Ele contou o que encontraram. Espalhou no chão um desenho improvisado da margem
 
 Etrinna ficou olhando o mapa improvisado. Uma mulher deixou a tigela de lado. O homem que consertava a roda ergueu a cabeça.
 
-— Seu nome ainda vale pra contestar na cidade, Olhara?
+— Seu nome ainda vale pra contestar na cidade, Vrenna?
 
 A velha levou algum tempo para responder.
 
@@ -732,7 +760,7 @@ A velha levou algum tempo para responder.
 
 — Preciso mostrar o canal velho e o novo. Se ainda tiverem o registro da obra antiga, quero ver também.
 
-Etrinna mandou dois homens marcar a margem verdadeira com pedras pequenas, sem arrancar as estacas oficiais. Aldra prepararia uma tábua limpa para o desenho do curso da água. Nefestra anotaria quem tinha visto a mudança. Sefter voltaria com Olhara se fosse preciso. Antes disso, ajudaria o homem que já estava terminando o reparo da roda.
+Etrinna mandou dois homens marcar a margem verdadeira com pedras pequenas, sem arrancar as estacas oficiais. Aldra prepararia uma tábua limpa para o desenho do curso da água. Nefestra anotaria quem tinha visto a mudança. Sefter voltaria com Vrenna se fosse preciso. Antes disso, ajudaria o homem que já estava terminando o reparo da roda.
 
 Litara ficou ajudando a pôr as pedras no lugar até Nefestra chamá-la para jantar. Quando chegaram à cobertura, Hadrel estava terminando de lavar uma tigela. Tinha uma pequena mancha de caldo na gola e os cabelos desgrenhados, como se tivesse passado boa parte da tarde perto do fogo.
 
@@ -776,7 +804,7 @@ Litara o encarou por um instante. Depois sorriu só com um canto da boca.
 
 Litara voltou a mexer no colar. Sefter afastou os olhos.
 
-O jantar foi feito perto do fogo comum, porque a chuva começava a cair em fios finos e Etrinna preferiu manter as pessoas juntas enquanto decidiam o que fazer se a obra avançasse. Um rapaz trouxe lenha seca. Uma mulher repartiu peixe e pão, e alguém deixou um lugar para Olhara perto da parte mais quente. As crianças, que tinham passado o dia ouvindo falar de estacas e canais sem entender direito, começaram a pedir histórias.
+O jantar foi feito perto do fogo comum, porque a chuva começava a cair em fios finos e Etrinna preferiu manter as pessoas juntas enquanto decidiam o que fazer se a obra avançasse. Um rapaz trouxe lenha seca. Uma mulher repartiu peixe e pão, e alguém deixou um lugar para Vrenna perto da parte mais quente. As crianças, que tinham passado o dia ouvindo falar de estacas e canais sem entender direito, começaram a pedir histórias.
 
 Hadrel estava guardando as ervas quando Aldra o alcançou.
 
@@ -788,7 +816,7 @@ Hadrel estava guardando as ervas quando Aldra o alcançou.
 
 — Ontem a sombra tava de mau humor.
 
-Litara se sentou ao lado de Nefestra, segurando a pedra nova sob a roupa. Sefter ficou do outro lado do fogo, onde podia ver Etrinna conversando em voz baixa com Olhara. A líder tinha trazido o recibo da oficina e o colocara junto do desenho da margem. Mesmo enquanto ouvia as crianças, continuava olhando para os dois papéis.
+Litara se sentou ao lado de Nefestra, segurando a pedra nova sob a roupa. Sefter ficou do outro lado do fogo, onde podia ver Etrinna conversando em voz baixa com Vrenna. A líder tinha trazido o recibo da oficina e o colocara junto do desenho da margem. Mesmo enquanto ouvia as crianças, continuava olhando para os dois papéis.
 
 — Hoje vai a dos sete portões — disse Hadrel. — Vocês nunca me deixam chegar até o fim.
 
@@ -824,9 +852,9 @@ As crianças riram. Litara puxou a manga de Nefestra.
 
 — Sei. Também nunca vi homem carregar carroça nas costas. Mas é minha história, deixa eu terminar.
 
-Olhara resmungou que deviam pedir mesmo. Hadrel levou a mão ao peito, ofendido, e acrescentou um portão à história só para que a velha precisasse contar outra vez. Etrinna, que raramente ria alto diante de todos, soltou uma gargalhada quando o carregador resolveu vender a carroça ao próprio guarda para pagar a taxa de entrada.
+Vrenna resmungou que deviam pedir mesmo. Hadrel levou a mão ao peito, ofendido, e acrescentou um portão à história só para que a velha precisasse contar outra vez. Etrinna, que quase nunca ria alto diante de todos, soltou uma gargalhada quando o carregador resolveu vender a carroça ao próprio guarda para pagar a taxa de entrada.
 
-Nefestra se virou na direção de Hadrel. O fogo iluminava a ponta do nariz e a mancha clara junto do queixo. Quando uma criança interrompia, ele a deixava participar. Quando Olhara corrigia uma palavra, incorporava a correção. Nefestra gostou de vê-lo esperar que um menino voltasse com água antes de contar a parte mais engraçada.
+Nefestra se virou na direção de Hadrel. O fogo iluminava a ponta do nariz e a mancha clara junto do queixo. Quando uma criança interrompia, ele a deixava participar. Quando Vrenna corrigia uma palavra, incorporava a correção. Nefestra gostou de vê-lo esperar que um menino voltasse com água antes de contar a parte mais engraçada.
 
 Ela percebeu que estava sorrindo havia tempo demais quando Sefter a chamou para ver um risco no mapa. Levantou-se com alguma relutância, acomodou o livro contra o corpo e foi até ele.
 
@@ -834,7 +862,7 @@ Ela percebeu que estava sorrindo havia tempo demais quando Sefter a chamou para 
 
 Nefestra acompanhou o traço. A mão que tinha fez duas marcas pequenas ao lado da linha, indicando a distância que precisariam conferir pela manhã.
 
-— A Olhara vai saber que pedra usaram na obra velha. Tomara que ainda tenha o registro.
+— A Vrenna vai saber que pedra usaram na obra velha. Tomara que ainda tenha o registro.
 
 Sefter olhou para a fogueira, onde Hadrel acabava de imitar o guarda do quinto portão com uma voz tão fina que Litara se dobrou de rir.
 
@@ -852,7 +880,7 @@ Ela o olhou, sem desviar.
 
 Sefter não achou resposta. Nefestra guardou o livro e voltou ao fogo. Hadrel abriu espaço no banco sem precisar que ela pedisse, e ela se sentou ao lado dele, perto o bastante para que seus ombros se tocassem quando o rapaz erguia os braços para representar o homem carregando a carroça.
 
-A chuva engrossou por alguns minutos, batendo na cobertura. As crianças se apertaram mais perto do calor. Litara acabou encostada no joelho de Nefestra, a pedra nova quente contra o peito. Quando a história chegou ao último portão, Hadrel fez uma pausa longa.
+A chuva engrossou por algum tempo, tamborilando na cobertura, e as crianças se apertaram mais perto do calor. Litara acabou encostada no joelho de Nefestra, com a pedra nova morna contra o peito. Quando a história chegou ao último portão, Hadrel fez uma pausa longa.
 
 — E qual nome ele deu? — perguntou Aldra.
 
@@ -922,7 +950,7 @@ Etrinna deu um passo à frente.
 
 — Meu nome é Etrinna. Respondo por este grupo, mas não vou assinar por quem não escolheu.
 
-O primeiro emissário fez uma marca no rolo. O segundo olhou novamente as tendas e contou em voz baixa os fogos acesos.
+O primeiro emissário fez uma marca no rolo. O segundo tornou a olhar as tendas e contou em voz baixa os fogos acesos.
 
 — Nesse caso, voltamos no sexto dia com os homens da obra — disse. — E contamos as pessoas de novo.
 
@@ -930,7 +958,7 @@ Ele fechou a tábua. A tira amarela ficou pendurada na ponta do rolo como uma pe
 
 Etrinna acompanhou os dois até a borda do acampamento. Ninguém voltou a pedir história. Hadrel permaneceu sentado ao lado de Nefestra, com o cobertor ainda sobre os joelhos dela. Sefter ficou de pé perto da roda, olhando o caminho por onde os homens tinham ido.
 
-Quando a líder voltou, trouxe o rolo de couro que o emissário deixara para a comunidade. Pousou-o sobre o banco e desenrolou até a última linha. Nefestra se aproximou com o livro de contas, e Olhara puxou uma lamparina comum da cozinha para iluminar os números.
+Quando a líder voltou, trouxe o rolo de couro que o emissário deixara para a comunidade. Pousou-o sobre o banco e desenrolou até a última linha. Nefestra se aproximou com o livro de contas, e Vrenna puxou uma lamparina comum da cozinha para iluminar os números.
 
 Abaixo das condições de trabalho havia uma coluna vazia, preparada para os nomes de quem aceitasse.
 

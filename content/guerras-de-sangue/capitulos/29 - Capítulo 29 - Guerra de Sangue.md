@@ -306,7 +306,7 @@ Kaelina olhou para a irmã ajoelhada junto ao corpo.
 
 Alyra soltou uma risada baixa. Kaelina não permaneceu para ouvi-la crescer. Rendar ainda estava na primeira galeria.
 
-Encontraram-no numa galeria próxima, cercado por guardas que mantinham distância suficiente para obedecer sem confiar. Ele caminhava com dificuldade, arrastando uma das pernas e pressionando a mão contra o ferimento no lado do corpo. Kaelina e outros guardas o acompanharam.
+Encontraram-no cercado por guardas que mantinham distância suficiente para obedecer sem confiar. Ele caminhava com dificuldade, arrastando uma das pernas e pressionando a mão contra o ferimento no lado do corpo. Kaelina e outros guardas o acompanharam.
 
 A fortaleza devolveu-os a uma cidade que começava a perceber que a batalha havia mudado. Os sinos ainda tocavam, mas novos sinais passavam entre as torres. Homens gritavam que os Tondrar estavam recuando. Outros diziam que os portões continuavam firmes. A notícia dos Homens das Areias no cais chegava em versões diferentes: alguns afirmavam que tinham entrado para saquear, outros que haviam salvado a soberana diante dos Tondrar, e havia quem jurasse que Sarkan já caminhava pelos depósitos como dono de Kaendar.
 
@@ -342,7 +342,7 @@ Rendar voltou o rosto para ela.
 
 — Prendam todos que conseguirem. Buldar, Tondrar, Glydar ou Vendrar. Quem largar a arma será levado vivo. Quem continuar atacando, será contido.
 
-Os Vendrar trocaram olhares. Um deles ergueu o tubo de fogo. Os guardas responderam antes que a chama se firmasse. A luta durou pouco. Quando terminou, os sobreviventes foram desarmados e conduzidos para baixo.
+Um deles ergueu o tubo de fogo. Os guardas responderam antes que a chama se firmasse. A luta durou pouco. Quando terminou, os sobreviventes foram desarmados e conduzidos para baixo.
 
 Rendar acompanhou tudo em silêncio. O maxilar endureceu, mas ele não discutiu a ordem.
 
@@ -450,7 +450,7 @@ Alyra baixou o arco e o deixou cair no chão.
 
 Alyra olhou para os moradores reunidos nas portas, para os guardas, para os Homens das Areias, para os Glydar e Vendrar capturados. Então olhou para o tubo em sua mão. Kaelina olhou em seus olhos. Não conhecia mais sua irmã.
 
-— Foi assim que esta guerra começou, Alyra. Um homem entrou sob a palavra do Portão e morreu envenenado. Daryon transformou a lei em armadilha e deu aos Tondrar um morto para carregar até nossas muralhas.
+— Foi assim que esta guerra começou, Alyra. Daryon envenenou Yvenn no meio da trégua, e a Voz dos Tondrar morreu sob a palavra do Portão, de mãos erguidas. Daryon transformou a lei em armadilha e deu aos Tondrar um morto para carregar até nossas muralhas.
 
 Ela apontou para Rendar.
 
@@ -596,7 +596,7 @@ Alyra respirava pela boca. O sangue escorria do nariz e da testa. A armadura est
 
 Alyra correu até ele. Kaelina avançou, mas a perna ferida falhou. Tropeçou sobre o escudo e perdeu o espaço necessário. Alyra pegou o tubo. Enrolou as tiras rompidas no punho, ergueu o mecanismo e apontou para a irmã.
 
-Óleo continuava vazando pela junção atingida por Rendar. A haste cortada por Kaelina na torre permanecia torta. Pequenas chamas surgiam e morriam na abertura, como se a arma respirasse com dificuldade.
+Óleo continuava vazando pela junção atingida por Rendar. A haste que a própria Alyra cortara na torre permanecia torta. Pequenas chamas surgiam e morriam na abertura, como se a arma respirasse com dificuldade.
 
 Alyra sorriu.
 
@@ -618,7 +618,7 @@ Cada passo doía. O ombro sangrava, a perna quase não sustentava o corpo e part
 
 Alyra abriu o olho que conseguia abrir e viu a irmã aproximar-se. Tentou mover-se, mas o corpo não respondeu. Kaelina parou diante dela.
 
-Não havia vitória naquele rosto queimado. Não havia alívio. Apenas a constatação de que ambas haviam atravessado uma linha que nenhuma memória de infância poderia apagar.
+Naquele rosto queimado não encontrou vitória nem alívio. Apenas a constatação de que ambas haviam atravessado uma linha que nenhuma memória de infância poderia apagar.
 
 Iressa chegou primeiro. Passou entre os guardas, ajoelhou-se ao lado de Kaelina e segurou seu braço para impedir que caísse.
 
@@ -638,7 +638,7 @@ Lurok das Casas Antigas aproximou-se mais devagar. Alyra o expulsara da Câmara,
 
 Kaelina aceitou. Iressa segurou-a de um lado. Lurok, do outro. Quando a levantaram por completo, Kaelina viu o cais inteiro diante de si. Guardas Polar, invasores recuando, Homens das Areias, moradores dos anéis, membros do Conselho e os primeiros raios do sol atravessando a fumaça.
 
-No chão, entre os portões, Rendar permanecia morto sob a palavra que ela não conseguira proteger mais uma vez.
+No chão, entre os portões, Rendar permanecia morto sob a palavra que, mais uma vez, ela não conseguira proteger.
 
 Perto da parede, Alyra respirava entre as partes da arma que acreditara conseguir controlar.
 

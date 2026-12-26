@@ -2,7 +2,7 @@ Selina não gostava de se vestir para o poder alheio, mas era isso que fazia dia
 
 Sobre a cama, em pilhas organizadas com um cuidado que não condizia com a pressa que sentia por dentro, estavam os documentos: os originais de Neiva, o registro DV-0417, as poucas anotações sobre Tair, Cairon e a situação da casa. Vestiu o manto por cima. Prendeu os selos. Verificou duas vezes se tinha tudo, sabendo que já conferira da primeira.
 
-Numa reunião do Conselho, favores e ameaças veladas bastavam para abrir caminho. Diante daquele julgamento, Selina conferiu os documentos mais uma vez. Kalan tinha dezessete ciclos. O Culto podia condená-lo à morte.
+Numa reunião do Conselho, favores e ameaças veladas bastavam para abrir caminho. Ali, não. Kalan tinha dezessete ciclos. O Culto podia condená-lo à morte.
 
 Amira apareceu na porta, já vestida para o próprio dia de trabalho.
 
@@ -61,8 +61,6 @@ A reação começou antes que ele parasse de andar.
 — Raiz-de-barro!
 
 Um pedaço de alguma coisa, casca de fruta, talvez, passou perto dele e caiu na pedra. Ele não se abaixou, não reagiu, só continuou andando até o ponto que os guardas indicaram. Alguns riam. Outros observavam com um desprezo tranquilo, que não precisa erguer a voz para ser sentido. E havia também, Selina notou, rostos que não faziam nem uma coisa nem outra, que olhavam para o chão, desconfortáveis, sem coragem de discordar em voz alta do que a maioria parecia já ter decidido.
-
-Uma parte considerável daquele pátio já tinha condenado Kalan antes de ouvir uma única palavra do caso.
 
 Elis foi trazida logo depois e colocada um pouco atrás e ao lado do irmão, também acorrentada, embora com menos ferro.
 
@@ -144,7 +142,7 @@ Darven hesitou.
 
 Silêncio.
 
-— Ele bateu primeiro! — insistiu um dos outros, mais alto, como se o volume pudesse substituir a resposta que faltava.
+— Ele bateu primeiro! — insistiu um dos outros, mais alto, pondo volume onde faltava resposta.
 
 — Isso não é o que perguntei.
 
@@ -170,7 +168,7 @@ Orel procurou as palavras, o rosto tenso com o esforço. Depois, devagar, conseg
 
 — Ka-an... ajudou.
 
-Selina deixou a frase ficar sozinha no ar, sem tentar traduzi-la para a linguagem do tribunal. Para o registro que Hadris construía, Kalan agredira quatro jovens Polar. Para o único homem que estivera lá sendo protegido, Kalan ajudara. As duas coisas eram verdadeiras, e Selina deixou o pátio inteiro sentir o peso da contradição sem dizê-lo em voz alta.
+Selina deixou a frase ficar sozinha no ar, sem tentar traduzi-la para a linguagem do tribunal. Para o registro que Hadris construía, Kalan agredira quatro jovens Polar. Para o único homem que estivera lá sendo protegido, Kalan ajudara. As duas coisas eram verdadeiras.
 
 Hadris avançou para o passo seguinte.
 
@@ -178,7 +176,7 @@ Hadris avançou para o passo seguinte.
 
 Chamou Tair.
 
-Tair veio com o corpo curvado, como se pudesse se tornar menor.
+Tair veio com o corpo curvado, tentando ficar menor.
 
 Hadris leu o relato antigo do guarda: Tair afirmara que Darven era Nular, dependente de uma tal Meral Nular, e que os outros três também não seriam Polar.
 
@@ -292,7 +290,7 @@ Cairon veio devagar, visivelmente sem vontade de estar ali, os olhos evitando ta
 
 — Há quanto tempo Kalan trabalha sob sua supervisão?
 
-— Uns dois anos.
+— Uns dois ciclos.
 
 — Ele já faltou a algum turno sem aviso?
 
@@ -304,7 +302,7 @@ Cairon veio devagar, visivelmente sem vontade de estar ali, os olhos evitando ta
 
 — Como era o comportamento dele, antes da agressão a Orel?
 
-Cairon hesitou, como se pesasse o quanto valia a pena dizer.
+Cairon hesitou, pesando o quanto valia a pena dizer.
 
 — Regular. Cumpria o trabalho. Não dava problema.
 
@@ -319,8 +317,6 @@ Outra hesitação, mais longa.
 Cairon não respondeu de imediato. Olhou, pela primeira vez, diretamente para Kalan.
 
 — Ele nunca foi do tipo que rouba. Até onde eu vi.
-
-Selina acompanhou o testemunho seco e hesitante, apostando que os julgadores acreditariam mais nele do que numa declaração ensaiada.
 
 Hadris deixou passar sem grande contestação. Sabia, tanto quanto ela, que atacar aquele testemunho só o tornaria mais memorável.
 
@@ -358,7 +354,7 @@ Sovar assentiu, sem entusiasmo, mas sem hesitar.
 
 Selina voltou-se para Hadris.
 
-— A ausência física não extingue, por si só, uma responsabilidade legal. Se extinguisse, muitos responsáveis registados, inclusive famílias Polar, estariam em situação irregular.
+— A ausência física não extingue, por si só, uma responsabilidade legal. Se extinguisse, muitos responsáveis registrados, inclusive famílias Polar, estariam em situação irregular.
 
 Foi nesse instante que um homem começou a abrir caminho pela multidão.
 
@@ -390,11 +386,7 @@ Teral anotou alguma coisa, sem erguer os olhos.
 
 Selina não se sentou.
 
-Retirou da pasta três cópias estreitas, presas por fios azuis e seladas na margem. Não eram registros de família. Eram transcrições certificadas das Tábuas da Permanência.
-
-O nome era mais antigo que o material diante dela. As primeiras normas soberanas tinham sido preservadas em tábuas duráveis, copiadas sempre que o tempo ameaçava apagar alguma linha. Séculos depois, quase todo tribunal trabalhava com papel, mas o princípio continuava: uma lei nova era acrescentada às anteriores e só desaparecia quando outra declarava, de forma explícita, que aquela regra deixava de valer.
-
-O resultado era uma cidade governada por séculos de leis ainda empilhadas umas sobre as outras.
+Retirou da pasta três cópias estreitas, presas por fios azuis e seladas na margem. Não eram registros de família. Eram transcrições certificadas das Tábuas da Permanência, onde uma lei nova se somava às anteriores e só apagava uma regra quando dizia isso de forma explícita. Kaeliran era governada por centenas de ciclos de leis empilhadas umas sobre as outras.
 
 — Antes de discutirmos se Karesis exerce responsabilidade suficiente — disse Selina —, quero que o tribunal reconheça de onde essa responsabilidade veio.
 
@@ -406,7 +398,9 @@ Hadris viu os selos e entendeu antes que ela lesse.
 
 Selina entregou a cópia a Teral.
 
-— Uma pessoa sem pertencimento reconhecido podia receber moradia legal nas áreas externas de Kaendar quando um responsável reconhecido assumisse compromisso por ela. Abrigo, proteção mínima e alimento em necessidade. A palavra Nular nem aparece.
+O texto era curto: moradia legal, abrigo e alimento em necessidade para quem não pertencia a nenhum clã, desde que alguém reconhecido assumisse a responsabilidade.
+
+— A palavra Nular nem aparece — disse Selina.
 
 Um murmúrio atravessou parte do público. Hadris permaneceu imóvel.
 
@@ -414,21 +408,13 @@ Um murmúrio atravessou parte do público. Hadris permaneceu imóvel.
 
 — Exatamente.
 
-Selina ergueu a segunda cópia.
-
-— Nular começa como categoria administrativa. Linhagem reconhecida de um lado, pessoas registradas pela permanência do outro. Os filhos passam a receber o registro dos pais. Séculos depois, depois do movimento de Sarven Sem-Anel, vêm os Decretos dos Anéis.
-
-O nome provocou reações diferentes nas duas metades do pátio. Embaixo, algumas pessoas se entreolharam. Nas sacadas, uma senhora fez o sinal da Raiz contra o peito.
-
-Elis sentiu o estômago apertar. Lembrou-se das letras raspadas numa parede de Maruva.
+Selina ergueu as outras duas cópias, do registro por linhagem aos Decretos dos Anéis, que tinham vindo depois do movimento de Sarven Sem-Anel. O nome provocou reações diferentes nas duas metades do pátio. Embaixo, algumas pessoas se entreolharam. Nas sacadas, uma senhora fez o sinal da Raiz contra o peito, e Elis se lembrou das letras raspadas numa parede de Maruva.
 
 Hadris tomou a terceira cópia antes que Selina precisasse oferecê-la.
 
-— E os Decretos restringem residência, circulação e uso de símbolos por Nular — disse. — Vinculam permanência a trabalho reconhecido e autorizam retirada do estatuto em condições determinadas. É a norma posterior.
+— E os Decretos restringem residência, circulação e uso de símbolos por Nular — disse. — Vinculam permanência a trabalho reconhecido e autorizam retirada do estatuto em condições determinadas. É a norma posterior, e quando existe conflito é ela que vale.
 
 — Norma posterior não significa que apagou tudo que veio antes.
-
-— Quando existe conflito, a posterior determina a aplicação.
 
 — Então mostre onde ela revoga a responsabilidade.
 
@@ -480,7 +466,7 @@ Selina usou aquele silêncio.
 
 — Se o sangue determina o pertencimento, a ascendência deles deve ser considerada. Se apenas o registro determina, então é a validação de uma instituição que os distingue dos demais Polar. O tribunal precisa reconhecer qual regra está aplicando.
 
-Deixou a pergunta seguinte pairar sem formulá-la inteira: se um escriba, uma avó, uma validação tivessem sido diferentes anos atrás, Kalan valeria mais, ali, naquele pátio? Seria menos culpado? Sua vida seria mais difícil de tirar?
+Deixou a pergunta seguinte pairar sem formulá-la inteira: se um escriba, uma avó, uma validação tivessem sido diferentes ciclos atrás, Kalan valeria mais, ali, naquele pátio? Seria menos culpado? Sua vida seria mais difícil de tirar?
 
 Hadris não se apressou em responder.
 
@@ -644,7 +630,7 @@ Selina não conseguiu, depois, lembrar quanto tempo ficou parada, só olhando aq
 
 Os guardas removeram as correntes de Elis.
 
-Por um instante, ela pareceu não entender o próprio corpo livre: as mãos subiram, tocando os pulsos, como se checassem se aquilo era real.
+Por um instante, ela pareceu não entender o próprio corpo livre: as mãos subiram e apalparam os pulsos.
 
 O pátio continuava gritando ao redor.
 

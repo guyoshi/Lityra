@@ -26,7 +26,7 @@ Dareth deu um passo à frente, não como ameaça, só a distância que uma conve
 
 — Então seja meu soberano.
 
-Vetarius segurou o copo sem bebê-lo, como se tivesse esquecido que o tinha nas mãos.
+Vetarius segurou o copo sem bebê-lo, esquecido dele.
 
 Dareth insistiu, a voz baixa.
 
@@ -66,7 +66,7 @@ Dareth continuou, contando nos dedos sem perceber, como via Selina fazer quando 
 
 — Aqueles documentos significam alguma coisa para o Sumo. E ele não quer dizer o quê.
 
-Vetarius não confirmou a hipótese. Também não conseguiu descartá-la: Dareth viu isso no jeito como ele desviou os olhos de volta para a garrafa, como se ali existisse uma resposta mais fácil do que a que tinha diante de si.
+Vetarius não confirmou a hipótese. Também não conseguiu descartá-la: Dareth viu isso no jeito como ele desviou os olhos de volta para a garrafa, atrás de uma resposta mais fácil do que a que tinha diante de si.
 
 Dareth não insistiu na teologia. Foi ao ponto que restava.
 
@@ -160,9 +160,9 @@ Já conversara com Alveris e não encontrara prova concreta. A Balança, porém,
 
 A confiança do soberano em Alveris deveria tranquilizá-la. Fazia o contrário.
 
-Selina olhou para a mesa cheia de autorizações que exigiam seu selo. Kalan percebera o peso errado de uma carga, ouvira uma conversa sobre selos e agora corria risco de execução por uma caixa desaparecida. Amira também havia notado irregularidades, e Selina demorara a levá-la a sério. Não pretendia esperar até que o rapaz estivesse morto para descobrir se os casos se ligavam.
+Selina olhou para a mesa cheia de autorizações que exigiam seu selo. Amira também havia notado irregularidades, e Selina demorara a levá-la a sério. Não pretendia esperar até que Kalan estivesse morto para descobrir se os casos se ligavam.
 
-Olhou para a pilha de documentos sobre a mesa. Depois para Amira.
+Depois olhou para Amira.
 
 — Preciso que segure tudo que não exigir meu selo.
 
@@ -236,7 +236,7 @@ Selina baixou a cabeça, aceitando.
 
 — Não vou exigir que ele conte tudo. Quero que o tribunal veja os ferimentos e entenda por que ele tem dificuldade para responder. Se conseguir dizer alguma coisa, melhor. Se não conseguir, não vou forçá-lo.
 
-Kalan não respondeu de imediato, mas alguma coisa no rosto dele relaxou, como se aquilo bastasse por enquanto.
+Kalan não respondeu de imediato, mas alguma coisa no rosto dele relaxou. Por enquanto, bastava.
 
 — Cairon — disse, depois. — Ele pode falar do meu trabalho. Nunca faltei um turno, nunca levei nada que não fosse meu antes disso. Ele sabe. Só... não sei se vai querer se meter.
 
@@ -246,7 +246,7 @@ Kalan não respondeu de imediato, mas alguma coisa no rosto dele relaxou, como s
 
 — Ajuda muito.
 
-Selina já calculava como usaria aquilo: um homem que conhecia Kalan havia anos, sem motivo para mentir a favor dele, descrevendo o tipo de mudança que qualquer pessoa razoável reconheceria, não a de um ladrão nato, mas a de alguém carregando alguma coisa pesada demais para o próprio corpo.
+Selina já calculava como usaria aquilo: um homem que conhecia Kalan havia ciclos, sem motivo para mentir a favor dele, descrevendo o tipo de mudança que qualquer pessoa razoável reconheceria, não a de um ladrão nato, mas a de alguém carregando alguma coisa pesada demais para o próprio corpo.
 
 Antes que ela se levantasse para ir embora, Kalan segurou a manga da roupa dela.
 
@@ -294,7 +294,7 @@ Segurou os dois papéis com um cuidado quase físico, como se pudessem se desfaz
 
 Era a primeira prova real que tinha da origem de Elis e Kalan. E chegava contaminada pelo modo como fora tirada de onde estava.
 
-Já conseguia ouvir a pergunta, como se Hadris estivesse na sala.
+Já conseguia ouvir a pergunta na voz de Hadris.
 
 Onde conseguiu esses documentos?
 
@@ -308,7 +308,7 @@ Selina dobrou os papéis e guardou junto ao corpo.
 
 Os documentos mostravam que Neiva nascera Polar e depois pedira a própria desvinculação. Isso não provava que Kalan e Elis fossem Polar, pois ambos estavam registrados como Nular. Mas os registros não esclareciam o efeito da desvinculação sobre a linhagem dos filhos. Selina tinha um argumento para pedir a revisão da classificação antes de uma sentença irreversível.
 
-Hadris teria os próprios argumentos prontos. Neiva estava desvinculada havia anos. Os filhos tinham sido registrados Nular desde o nascimento. Nenhuma Casa os reconhecera depois. Ladira não os reconhecera. Não houve validação religiosa em momento algum. Origem e pertencimento, diria, não eram a mesma coisa.
+Hadris teria os próprios argumentos prontos. Neiva estava desvinculada havia ciclos. Os filhos tinham sido registrados Nular desde o nascimento. Nenhuma Casa os reconhecera depois. Ladira não os reconhecera. Não houve validação religiosa em momento algum. Origem e pertencimento, diria, não eram a mesma coisa.
 
 Selina guardou os dois argumentos para o julgamento.
 
@@ -326,7 +326,7 @@ Orel apareceu logo atrás dele.
 
 — Sob custódia do Culto.
 
-Orel deu um passo em direção à porta, como se pudesse ir buscá-la ali mesmo. Tair segurou o braço dele.
+Orel deu um passo em direção à porta, pronto para ir buscá-la. Tair segurou o braço dele.
 
 — Ela está bem — disse Selina, rápido.
 
@@ -342,7 +342,7 @@ Tair engoliu em seco, mas respondeu sem enrolar.
 
 — Você sabe onde viu isso? O registro, quero dizer. Onde ele está guardado.
 
-Tair pensou por um segundo, depois assentiu e indicou o caminho com uma precisão que surpreendeu Selina, o detalhe que só quem passou anos copiando recibos alheios guarda sem perceber que guarda.
+Tair pensou por um segundo, depois assentiu e indicou o caminho com uma precisão que surpreendeu Selina, o detalhe que só quem passou ciclos copiando recibos alheios guarda sem perceber que guarda.
 
 A primeira mentira daquela casa, pensou Selina, talvez nunca tivesse sido mentira. Só um erro de boa-fé, antes de qualquer roubo, antes de qualquer caixa, e ninguém se dera ao trabalho de corrigir.
 
@@ -350,7 +350,7 @@ Voltou-se então para Orel.
 
 — Você consegue me contar o que aconteceu naquela noite? Com suas próprias palavras?
 
-Orel tentou. Abriu a boca, os sons saíram trocados, repetidos, presos uns nos outros. Olhou para Tair, como se pedisse ajuda para atravessar algo que sozinho não conseguia. As mãos começaram a tremer de leve.
+Orel tentou. Abriu a boca, os sons saíram trocados, repetidos, presos uns nos outros. Olhou para Tair, pedindo com os olhos a ajuda que não sabia pedir. As mãos começaram a tremer de leve.
 
 Selina ergueu a própria mão, gentil, interrompendo antes que ele precisasse insistir mais.
 
@@ -366,7 +366,7 @@ Ao sair da casa, Selina repassou testemunhas e provas. Tair poderia explicar o e
 
 Kalan não estava inocentado. Mas, pela primeira vez desde que tudo aquilo começou, existia uma defesa de verdade.
 
-Alveris tentara descobrir quem ouvira a conversa sobre os selos. Selina ainda não sabia por quê. A Balança seguia no centro das irregularidades, e Vetarius acabava de dar a Alveris mais poder sobre as cargas da cidade. Não tinha prova para acusá-lo, mas também não podia deixar de investigar.
+Alveris tentara descobrir quem ouvira a conversa sobre os selos. Selina ainda não sabia por quê, mas não podia deixar de investigar.
 
 Já era fim de tarde quando Selina chegou à Casa da Permanência de Maelya. A posição garantiu acesso sem grandes discussões, embora os guardas na entrada a acompanhassem com os olhos de um jeito que deixava claro que ninguém ali confiava em visitas.
 
@@ -442,7 +442,7 @@ Não precisou citar Alveris. A garota parecia entender, de qualquer forma, que n
 
 — Se sabe onde ela está, preciso vê-la antes do julgamento.
 
-Elis manteve a desconfiança no rosto, os braços cruzados diante do corpo, como se aquilo pudesse protegê-la de mais uma decisão errada.
+Elis manteve a desconfiança no rosto, os braços cruzados diante do corpo, fechada contra mais uma decisão errada.
 
 — Não vou entregar nada à Raiz sem saber primeiro o que estou entregando — disse Selina, com toda a firmeza que conseguiu reunir. — Isso eu prometo.
 

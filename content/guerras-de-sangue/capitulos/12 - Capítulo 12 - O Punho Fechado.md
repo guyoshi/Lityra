@@ -344,7 +344,7 @@ Edran montava Bravro, um tarrak velho e cinzento, com cicatriz branca no focinho
 
 Levaram doze homens, poucos para guerra, mas o bastante para resgate. Rápidos o suficiente para chegar antes que as cinzas esfriassem.
 
-O caminho para Alestir atravessava campos, casas, depósitos de raiz seca, hortas, currais de balili e pequenos postos de vigia. A vila ficava em terra Polar, perto o bastante para confiar que Kaendar responderia se gritassem. Naquela noite, não respondeu a tempo. A fumaça estava lá no horizonte. Não como coluna única, mas como véu espalhado. Cinza baixa, grossa, arrastada pelo vento. O cheiro veio depois. Madeira queimada, palha, carne, óleo, grão estourado no calor e couro molhado virando fumo. Edran levantou a mão. Os homens pararam.
+O caminho para Alestir atravessava campos, casas, depósitos de raiz seca, hortas, currais de balili e pequenos postos de vigia. A vila ficava em terra Polar, perto o bastante para confiar que Kaendar responderia se gritassem. Naquela noite, não respondeu a tempo. A fumaça estava lá no horizonte. Vinha como um véu espalhado, cinza baixa, grossa, arrastada pelo vento. O cheiro veio depois. Madeira queimada, palha, carne, óleo, grão estourado no calor e couro molhado virando fumo. Edran levantou a mão. Os homens pararam.
 
 — Primeiro procuramos vivos. Depois inimigos. Dois a dois. Quem ouvir criança, chama. Quem vir óleo, recua. Quem encontrar rastro, não pisa.
 
@@ -496,7 +496,7 @@ Edran não respondeu. O ruído veio de novo. Tac. Mais baixo. Um dos soldados er
 
 Edran sentiu o cheiro crescer. Não vinha do fogo aberto. Vinha de dentro. Bafo-de-fenda.
 
-Edran reconheceu Bafo-de-fenda, vapor oleoso das fendas quentes de Varkhama. Vendrar o guardavam em recipientes selados, e em espaço fechado bastava uma chama.
+Era o vapor oleoso das fendas quentes de Varkhama. Os Vendrar o guardavam em recipientes selados, e em espaço fechado bastava uma chama.
 
 Edran viu, perto da porta, uma pequena linha brilhante escorrendo da madeira para o chão. Quase invisível na fumaça. Um fio de óleo claro demais. Um convite.
 
@@ -522,7 +522,7 @@ Ele a agarrou pelo ombro bom e a puxou de pé.
 
 Ela quase caiu de novo. Uma sombra moveu-se na fumaça. Edran virou. Um homem caminhava na direção deles.
 
-Não vinha como soldado. Não tinha formação, nem escudo, nem grito. Vinha baixo, sujo de cinza, a lâmina na mão, os olhos presos ao manto de Alyra.
+Não vinha como soldado. Vinha sem formação, sem escudo e sem grito. Vinha baixo, sujo de cinza, a lâmina na mão, os olhos presos ao manto de Alyra.
 
 A soberana tentou levar a mão à lâmina, mas a arma já não estava na cintura. Talvez perdida na queda. Talvez debaixo do tarrak morto.
 
@@ -546,7 +546,7 @@ Alyra virou-se. Edran não tirou os olhos do atacante.
 
 — Cal Kadrir.
 
-O rapaz endureceu ao ouvir o título. Não havia deboche na voz de Edran. Não havia correção. Pela primeira vez entre os dois, Edran falou sem disputa.
+O rapaz endureceu ao ouvir o título. A voz de Edran veio limpa de deboche e de correção. Pela primeira vez entre os dois, Edran falou sem disputa.
 
 — Leve a soberana.
 
@@ -572,7 +572,7 @@ Outra coisa apertou sua perna. Um laço. Tendão tratado, escondido na lama. Edr
 
 Edran socou-o no maxilar. O homem quase caiu, mas caiu para frente. A espada entrou sob as costelas de Edran. O desconhecido avançou ainda mais, impedindo-o de recuar.
 
-Edran sentiu a lâmina antes da dor. Depois a dor veio inteira, quente, absoluta. O ar fugiu. O mundo tentou diminuir até caber nos olhos do homem sobre ele. Os olhos do atacante estavam fixos nele. A respiração quente atingia o rosto de Edran.
+Edran sentiu a lâmina antes da dor. Depois a dor veio inteira, quente, absoluta. O ar fugiu. O mundo tentou diminuir até caber nos olhos do homem sobre ele. A respiração quente atingia o rosto de Edran.
 
 — Tua Dinastia vai cair, Polar — rosnou.
 

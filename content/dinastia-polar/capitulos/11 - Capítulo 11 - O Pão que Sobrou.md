@@ -22,7 +22,7 @@ Kalan devia estar no cais. Tair talvez tivesse saído para fazer alguma cobranç
 
 Foi só na segunda volta pela casa, mais devagar dessa vez, tocando as próprias paredes como fazia sempre que precisava pensar, que começou a notar o resto.
 
-Uma cadeira que devia estar encostada na parede tinha sido puxada para o meio do cômodo e deixada torta. As cobertas do canto onde Orel dormia estavam jogadas para trás, não dobradas do jeito que Karesis insistia em manter. Um dos potes de barro onde guardavam o que sobrava de comida estava aberto e virado de lado, vazio, como se alguém tivesse mexido lá dentro à procura de outra coisa. A pequena gaveta onde Tair guardava os recibos e as poucas contas da casa estava entreaberta, o conteúdo espalhado sobre a mesa.
+Uma cadeira que devia estar encostada na parede tinha sido puxada para o meio do cômodo e deixada torta. As cobertas do canto onde Orel dormia estavam jogadas para trás, não dobradas do jeito que Karesis insistia em manter. Um dos potes de barro onde guardavam o que sobrava de comida estava aberto e virado de lado, vazio, com marcas de dedos na borda. A pequena gaveta onde Tair guardava os recibos e as poucas contas da casa estava entreaberta, o conteúdo espalhado sobre a mesa.
 
 Elis conhecia o estado em que ficavam casas saqueadas. Ali, porém, nada parecia ter sido levado: os móveis estavam inteiros, as paredes intactas. Alguém revirara os cômodos com cuidado, procurando alguma coisa.
 
@@ -42,7 +42,7 @@ Saiu de novo antes mesmo de decidir sair, o pão ainda apertado contra o peito p
 
 Yaro foi o primeiro a admitir alguma coisa, embora levasse um instante para reconhecer a pergunta como pergunta de verdade. Estava sentado na soleira da própria porta, enrolando uma corda nova em torno do braço, e ergueu os olhos para Elis com a simpatia de sempre, a que distribuía para qualquer um que passasse perto o bastante.
 
-— Filhos da Raiz — disse, baixando a voz só um pouco, como se falar mais alto pudesse trazer de volta quem tinha ido embora. — Vieram de manhã, dois ou três. Iam sérios. Não parei para contar quantos.
+— Filhos da Raiz — disse, baixando a voz só um pouco, com medo de que falar mais alto os trouxesse de volta. — Vieram de manhã, dois ou três. Iam sérios. Não parei para contar quantos.
 
 — Kalan estava com eles?
 
@@ -52,15 +52,15 @@ Vessa, na cozinha coletiva, mal ergueu os olhos da fila que administrava quando 
 
 — Não sei de nada, menina. Tenho gente esperando aqui.
 
-Não havia maldade na resposta, nem sequer uma pausa na concha. Era o tipo de resposta que Elis já tinha aprendido a esperar de gente que também não tinha tempo sobrando para emprestar.
+Não havia maldade na resposta, nem sequer uma pausa na concha. Era a resposta de gente que também não tinha tempo para emprestar.
 
-Foi um vizinho mais velho, de quem Elis conhecia o rosto muito mais do que o nome, quem finalmente juntou o resto. Tinha visto Tair sendo levado, tentando explicar alguma coisa a um dos guardas, gesticulando, até desaparecer rua abaixo ainda falando. Tinha visto Orel, "o grandão", puxado pelo braço com uma cara que ele descreveu, sem jeito, como de bicho preso. Ninguém sabia dizer para onde tinham ido. Ninguém perguntou a Elis se ela precisava de alguma coisa, se estava sozinha, se tinha para onde ir: cada resposta vinha rápida, seguida de um corpo já se virando de volta para o próprio trabalho, como se parar mais um instante custasse alguma coisa que ninguém ali podia gastar.
+Foi um vizinho mais velho, de quem Elis conhecia o rosto muito mais do que o nome, quem finalmente juntou o resto. Tinha visto Tair sendo levado, tentando explicar alguma coisa a um dos guardas, gesticulando, até desaparecer rua abaixo ainda falando. Tinha visto Orel, "o grandão", puxado pelo braço com uma cara que ele descreveu, sem jeito, como de bicho preso. Ninguém sabia dizer para onde tinham ido. Ninguém perguntou a Elis se ela precisava de alguma coisa, se estava sozinha, se tinha para onde ir: cada resposta vinha rápida, seguida de um corpo já se virando de volta para o próprio trabalho.
 
 Elis voltou para casa sem saber para onde tinham levado Kalan, Tair e Orel. Deixou o pão embrulhado ao lado da lamparina e esperou.
 
-Passou a primeira noite certa de que Kalan ia voltar. Ele sempre voltava do cais, mesmo nos dias mais compridos, mesmo quando o turno se estendia até o escuro por alguma carga atrasada. Era só uma questão de horas, pensou, sentada perto da porta com a pequena lamparina que Karesis controlava com cuidado quase religioso sobre o óleo. Kalan ia voltar e explicar tudo, e ia rir um pouco da cara dela quando descobrisse o susto que ela tinha levado por nada. Até Karesis, mais cedo ou mais tarde, sempre reaparecia, cheirando a rio e a bebida barata, como se tivesse esquecido que existia um relógio.
+Passou a primeira noite certa de que Kalan ia voltar. Ele sempre voltava do cais, mesmo nos dias mais compridos, mesmo quando o turno se estendia até o escuro por alguma carga atrasada. Era só uma questão de horas, pensou, sentada perto da porta com a pequena lamparina que Karesis controlava com cuidado quase religioso sobre o óleo. Kalan ia voltar e explicar tudo, e ia rir um pouco da cara dela quando descobrisse o susto que ela tinha levado por nada. Até Karesis, mais cedo ou mais tarde, sempre reaparecia, cheirando a rio e a bebida barata, sem a menor ideia das horas.
 
-Ficou acordada bem mais tempo do que devia, ouvindo cada som da rua como se pudesse separar passos de Kalan dos passos de qualquer outra pessoa. Em algum momento, com fome demais para continuar esperando, desenrolou o pano e comeu metade do pão de grão-de-caule, mastigando devagar, tentando não pensar em quem devia ter comido aquele pedaço primeiro. Guardou a outra metade, enrolada de novo, perto do lugar onde Orel costumava dormir, do jeito automático de quem ainda pensa como parte de uma casa cheia.
+Ficou acordada bem mais tempo do que devia, tentando separar os passos de Kalan de todos os outros da rua. Em algum momento, com fome demais para continuar esperando, desenrolou o pano e comeu metade do pão de grão-de-caule, mastigando devagar, tentando não pensar em quem devia ter comido aquele pedaço primeiro. Guardou a outra metade, enrolada de novo, perto do lugar onde Orel costumava dormir, do jeito automático de quem ainda pensa como parte de uma casa cheia.
 
 
 
@@ -76,7 +76,7 @@ Kalan garantia boa parte do sustento da casa, e Tair também contribuía, com o 
 
 Quando acabou de verdade, Elis começou a roubar.
 
-Não era a mesma coisa de antes. Antes, roubar tinha sido brincadeira, prova de habilidade, uma uva-de-raiz tirada do parapeito de uma janela só para ver se conseguia sem ser vista. Agora era mais pesado, sem graça nenhuma: um pedaço de pão de uma banca desatenta, uma fruta caída que qualquer outra pessoa consideraria estragada demais para levar, restos do fundo de algum cesto que, semanas antes, Elis nem teria considerado comida. Fazia aquilo com o mesmo cuidado de sempre, os mesmos olhos rápidos, as mesmas mãos leves, mas o gosto era diferente: uma coisa era roubar porque conseguia, outra era roubar porque precisava, e a segunda deixava atrás de si um peso que a primeira nunca tinha deixado.
+Não era a mesma coisa de antes. Antes, roubar tinha sido brincadeira, prova de habilidade, uma uva-de-raiz tirada do parapeito de uma janela só para ver se conseguia sem ser vista. Agora era mais pesado, sem graça nenhuma: um pedaço de pão de uma banca desatenta, uma fruta caída que qualquer outra pessoa consideraria estragada demais para levar, restos do fundo de algum cesto que, semanas antes, Elis nem teria considerado comida. Fazia aquilo com o mesmo cuidado de sempre, os mesmos olhos rápidos, as mesmas mãos leves, mas o gosto era outro: agora roubava porque precisava.
 
 De dia, conseguia se manter ocupada o bastante para não pensar demais. Corria, perguntava, procurava, observava guardas, testava caminhos que talvez servissem depois. À noite, sozinha numa casa que parecia maior a cada dia que passava sem ninguém para encher os cantos dela, não havia nada que a ocupasse do mesmo jeito.
 
@@ -102,7 +102,7 @@ Saiu de casa depois que a última luz sumiu do céu, sem dizer a ninguém porque
 
 A Cidade Intermediária a recebeu com ruas mais largas, mais limpas, mais vigiadas, mas também mais cheias de gente e carga circulando em horários que normalmente não veriam ninguém acordado. Atravessou rápido, sem se deter, e foi só quando as primeiras muralhas da Cidade Interna apareceram diante dela, altas o bastante para fazer qualquer coisa do lado de fora parecer pequena, que hesitou de verdade.
 
-Estivera ali pouquíssimas vezes. Sabia que aquilo era território mais perigoso do que qualquer coisa que já tivesse enfrentado, e por um instante quase voltou. Mas os próprios preparativos que a assustavam também abriam caminho: carroças demais entrando e saindo, madeira e tecido carregados por gente que os guardas mal olhavam, postos de vigilância sendo redistribuídos como se ninguém tivesse decidido onde a atenção devia ficar. Elis se juntou a um grupo que levava rolos de tecido azul-escuro, ajustou o passo ao ritmo deles e atravessou o portão sem que ninguém erguesse os olhos na sua direção uma segunda vez.
+Estivera ali pouquíssimas vezes. Sabia que aquilo era território mais perigoso do que qualquer coisa que já tivesse enfrentado, e por um instante quase voltou. Mas os próprios preparativos que a assustavam também abriam caminho: carroças demais entrando e saindo, madeira e tecido carregados por gente que os guardas mal olhavam, postos de vigilância sendo redistribuídos sem ninguém decidir onde a atenção devia ficar. Elis se juntou a um grupo que levava rolos de tecido azul-escuro, ajustou o passo ao ritmo deles e atravessou o portão sem que ninguém erguesse os olhos na sua direção uma segunda vez.
 
 Do outro lado, seguiu por uma via de pedra clara que cortava a Cidade Interna em linha reta, ladeada por prédios altos demais e antigos demais para pertencerem a qualquer parte de Kaeliran que já tivesse visto. Passou por uma estátua enorme, erguida sobre uma base tão larga que sozinha parecia maior do que a casa inteira onde ela morava: uma figura de pedra armada, olhando para algum ponto distante. Não parou para ler nada. Só registrou o lugar do jeito rápido e prático com que registrava tudo que podia servir de referência depois, a base larga, a rua reta, o cruzamento logo adiante, e seguiu andando, porque não tinha vindo até ali para olhar estátua.
 
@@ -172,7 +172,7 @@ Selina não respondeu na mesma hora. Alguma coisa na pergunta pareceu genuinamen
 
 — Conselheira Selina!
 
-Corven atravessava o espaço na direção delas, limpando as mãos num pano preso ao cinto. Selina virou-se na direção da voz, e quando olhou de volta para onde Elis estivera, encontrou apenas espaço vazio entre as pilhas de material. A garota já corria, sem barulho, na direção contrária, tendo conseguido a única coisa que realmente precisava daquele encontro: colocar os próprios nomes, e o de Kalan, na cabeça de alguém que talvez, só talvez, tivesse motivo para continuar pensando neles.
+Corven atravessava o espaço na direção delas, limpando as mãos num pano preso ao cinto. Selina virou-se na direção da voz, e quando olhou de volta para onde Elis estivera, encontrou apenas espaço vazio entre as pilhas de material. A garota já corria, sem barulho, na direção contrária.
 
 Selina não teve tempo de ir atrás dela, e talvez nem tivesse ido de qualquer forma. Corven já tinha chegado perto o bastante para abaixar a voz, embora não parecesse achar necessário controlá-la de verdade.
 
@@ -216,7 +216,7 @@ Ele precisou pensar de novo, o rosto se fechando um pouco no esforço de separar
 
 — Obrigada.
 
-— Preciso voltar. — Corven já se virava, olhando na direção dos armazéns como se pudesse ver dali as cargas paradas e os homens esperando. — Tenho carga parada e gente demais esperando eu decidir alguma coisa.
+— Preciso voltar. — Corven já se virava, olhando na direção dos armazéns, já contando as cargas paradas e os homens esperando. — Tenho carga parada e gente demais esperando eu decidir alguma coisa.
 
 Saiu sem se despedir de verdade, do mesmo jeito apressado com que tinha chegado.
 

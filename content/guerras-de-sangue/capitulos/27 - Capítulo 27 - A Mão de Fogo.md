@@ -34,7 +34,7 @@ No alto, os sinos continuavam. O toque do cais já havia sido absorvido pelos ou
 
 Rendar olhou para o alto da fortaleza.
 
-A parte mais antiga de Kaendar erguia-se acima dos anéis como se tivesse sido colocada ali antes da cidade e apenas tolerasse tudo o que crescera ao redor. Torres de pedra escura cortavam a fumaça. Passagens suspensas ligavam uma ala a outra. Janelas estreitas devolviam lampejos de fogo e movimento. Em algum ponto lá dentro estava Alyra. Em algum ponto entre aquelas pedras, Kaelina havia desaparecido com Marken.
+A parte mais antiga de Kaendar erguia-se acima dos anéis como se tivesse sido colocada ali antes da cidade e apenas tolerasse tudo o que crescera ao redor. Torres de pedra escura cortavam a fumaça. Passagens suspensas ligavam uma ala a outra. Janelas estreitas devolviam lampejos de fogo e movimento. Em algum ponto lá dentro estava Alyra. Em algum ponto entre aquelas pedras, Kaelina havia desaparecido com o desconhecido.
 
 Ele afastou o pensamento. Kaelina já lhe custara tempo demais. O objetivo continuava o mesmo: abrir os portões principais.
 
@@ -378,7 +378,7 @@ A frase atingiu. Kadrir baixou o olhar, não em submissão completa, mas porque 
 
 Alyra tirou o manto e ergueu os braços. Kadrir colocou a proteção sobre o gibão, fechando as placas laterais sem apertar a parte baixa. Depois vieram as ombreiras, as braçadeiras, as placas das coxas e o reforço das costas. Cada peça aumentava o peso sobre o corpo. Alyra apoiou a mão na parte baixa da armadura, verificou se conseguia respirar sem dificuldade e mandou apertar a última correia.
 
-Quando Kadrir terminou, Alyra testou os ombros. A armadura acompanhou o movimento sem prender a respiração.
+Quando Kadrir terminou, Alyra testou os ombros.
 
 — O arco — disse ela.
 
@@ -406,8 +406,6 @@ Kadrir não respondeu. Eles deixaram os aposentos.
 
 Os três homens abriram caminho, enquanto Kadrir permanecia ao lado de Alyra. Desceram pelas passagens do Anel Alto em direção à entrada principal da fortaleza. Quanto mais avançavam, mais homens encontravam: feridos subindo, guardas descendo, mensageiros carregando ordens contraditórias. Alguns paravam ao ver Alyra armada. Outros endireitavam o corpo. Era por isso que ela saíra.
 
-Precisava que os homens a vissem seguindo em direção às partes atacadas da cidade.
-
 A entrada da fortaleza abria-se para um pátio comprido, cercado por paredes altas e passagens que conduziam aos anéis inferiores. A fumaça já havia alcançado o lugar. Entrava por um arco lateral, formando camadas baixas sobre a pedra. As tochas presas às paredes ardiam em luz instável. Corpos de dois guardas permaneciam junto a uma escada, e um terceiro homem, ferido na barriga, tentava arrastar-se até a proteção da porta.
 
 Kadrir ergueu a espada.
@@ -430,7 +428,7 @@ Mesmo lutando com quatro homens, não tirava os olhos de Alyra por mais de um in
 
 Uma chama curta atravessou o pátio e atingiu a pedra diante dos pés dela. Alyra recuou. O calor subiu pela armadura, entrou sob as placas e agarrou a pele. Virou-se. Uma mulher estava parada sobre a mureta lateral do pátio.
 
-A armadura dela brilhava sob as chamas. Placas negras protegiam o corpo como escamas de metal, reforçadas no ombro e presas por couro grosso. O lado esquerdo terminava num mecanismo de fogo acoplado ao braço incompleto. Havia sangue em seu rosto e tranças queimadas nas pontas. Tavra pousou com os joelhos flexionados e o mecanismo do braço apontado na direção de Alyra. As placas se moveram sem prender seus movimentos.
+A armadura dela brilhava sob as chamas. Placas negras protegiam o corpo como escamas de metal, reforçadas no ombro e presas por couro grosso. O lado esquerdo terminava num mecanismo de fogo acoplado ao braço incompleto. Havia sangue em seu rosto e tranças queimadas nas pontas. Tavra dobrou os joelhos, o mecanismo do braço apontado na direção de Alyra. As placas se moveram sem prender seus movimentos.
 
 A mulher sorria para Alyra. Alyra reconheceu a armadura Vendrar e o tubo de fogo que os seus soldados descreviam nos relatórios de Alestir. Alyra levantou o arco. Tavra saltou da mureta.
 
@@ -456,7 +454,7 @@ O fogo correu pelo óleo velho acumulado junto à madeira, encontrou a lateral d
 
 Alyra agarrou uma tábua de registros e a lançou contra a abertura. Tavra disparou. A tábua pegou fogo no ar e caiu sobre outros documentos. Alyra chutou uma estante.
 
-A madeira tombou diante da porta, espalhando tábuas, caixas e anos de contagem pelo chão. Tavra riu do outro lado.
+A madeira tombou diante da porta, espalhando tábuas, caixas e ciclos de contagem pelo chão. Tavra riu do outro lado.
 
 — Está queimando a própria história, soberana.
 
@@ -478,11 +476,11 @@ Alyra disparou outra. Tavra ergueu o braço protegido. A flecha bateu no mecanis
 
 O jato de fogo atravessou a galeria. Alyra jogou-se atrás de uma coluna. A chama lambeu sua ombreira, escurecendo o metal e aquecendo a placa até a pele gritar por baixo. Ela bateu o ombro contra a parede para apagar o fogo que agarrara a tira de couro. Tavra veio pela direita.
 
-Alyra largou o arco por meio instante, recebeu a lâmina dela com a espada e quase perdeu o equilíbrio. Tavra manejava a lâmina na mão direita e usava o mecanismo preso ao braço esquerdo para obrigar Alyra a recuar. O mecanismo preso ao outro braço obrigava Alyra a escolher entre observar a lâmina ou o fogo. Quando defendia o corte, o tubo se alinhava com seu rosto. Quando recuava do fogo, Tavra encontrava espaço para avançar.
+Alyra largou o arco por meio instante, recebeu a lâmina dela com a espada e quase perdeu o equilíbrio. Tavra manejava a lâmina na mão direita e usava o mecanismo preso ao coto esquerdo para obrigar Alyra a escolher entre observar a lâmina ou o fogo. Quando defendia o corte, o tubo se alinhava com seu rosto. Quando recuava do fogo, Tavra encontrava espaço para avançar.
 
 A armadura Vendrar recebia os golpes menores sem ceder. A espada de Alyra riscou placas, cortou tiras superficiais e produziu faíscas, mas a proteção havia sido construída por gente que testava metal onde outros povos mal conseguiam respirar. Tavra golpeou de baixo.
 
-Alyra bloqueou tarde. A lâmina passou pela lateral da armadura e abriu o couro sobre suas costelas. A dor veio quente, seguida pelo medo imediato da criança. Ela recuou com a mão sobre o ventre. Tavra viu. O sorriso diminuiu por um instante. Não por piedade. Por descoberta.
+Alyra bloqueou tarde. A lâmina passou pela lateral da armadura e abriu o couro sobre suas costelas. A dor veio quente, seguida pelo medo imediato da criança. Ela recuou com a mão sobre o ventre. Tavra viu. O sorriso diminuiu por um instante. Tinha descoberto alguma coisa.
 
 — Ah.
 

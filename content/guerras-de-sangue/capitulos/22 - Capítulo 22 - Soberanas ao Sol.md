@@ -34,7 +34,7 @@ Kaelina sentiu gosto de sangue seco no canto da boca. Talvez tivesse mordido a l
 
 Nynestra estudou o rosto dela antes de responder. Mas os guardas chegaram primeiro.
 
-Passos começaram no corredor antes que Nynestra respondesse. O som cresceu pelas Veias de Barro, botas secas sobre pedra úmida, metal curto batendo em osso, vozes baixas. Três Tondrar pararam diante da cela. Um deles trazia uma tigela com água. Outro carregava tiras de couro. A terceira era uma mulher de cabeça raspada, pintura negra descendo do olho esquerdo até a garganta, mãos manchadas de tinta ritual. Não tinha arma visível. Isso a tornava mais importante, não menos.
+Os passos cresceram pelo corredor das Veias de Barro, botas secas sobre pedra úmida, metal curto batendo em osso, vozes baixas. Três Tondrar pararam diante da cela. Um deles trazia uma tigela com água. Outro carregava tiras de couro. A terceira era uma mulher de cabeça raspada, pintura negra descendo do olho esquerdo até a garganta, mãos manchadas de tinta ritual. Não tinha arma visível. Isso a tornava mais importante, não menos.
 
 — De pé — disse a mulher.
 
@@ -46,7 +46,7 @@ A mulher soltou o rosto de Kaelina.
 
 — Se cair, cai diante de todos.
 
-Deram água primeiro a Nynestra. Não por gentileza, mas porque a Mão da Colheita precisava subir à plataforma com voz suficiente para negar, acusar ou morrer de modo útil. Nynestra bebeu pouco, o suficiente para molhar a boca, e devolveu a tigela antes que os Tondrar pudessem tomá-la. Quando a água chegou a Kaelina, ela segurou a borda com as duas mãos para esconder o tremor. O líquido era morno, com gosto de barro e pedra. Ainda assim, seu corpo o recebeu como bênção humilhante.
+Deram água primeiro a Nynestra. A Mão da Colheita precisava subir à plataforma com voz suficiente para negar, acusar ou morrer de modo útil. Nynestra bebeu pouco, o suficiente para molhar a boca, e devolveu a tigela antes que os Tondrar pudessem tomá-la. Quando a água chegou a Kaelina, ela segurou a borda com as duas mãos para esconder o tremor. O líquido era morno, com gosto de barro e pedra. Ainda assim, seu corpo o recebeu como bênção humilhante.
 
 A mulher pintora passou dois dedos escuros pelo pescoço de Nynestra, depois pelo de Kaelina. Não eram marcas completas, apenas traços duros, quase agressivos, feitos para que o povo visse que as duas pertenciam temporariamente ao julgamento da Boca Seca. Em Kaelina, a tinta cruzou a linha da corda deixada no dia anterior. Em Nynestra, desceu até perto do maxilar.
 
@@ -72,7 +72,7 @@ O silêncio veio em partes.
 
 — A Boca Seca ouviu mentiras ontem — disse a Voz. A frase saiu raspada, mas alcançou todos. — Hoje ouvirá sangue. Uma mulher de grão diz que não matou Torgun. Uma mulher de muralha diz que não mandou matar nossa Voz. As duas respiram porque ainda podem servir para alguma coisa. Mas coisa que respira também pode ser aberta.
 
-Os Tondrar bateram lanças no chão, uma vez só. O som subiu pelo barro e fez a Plataforma do Sol Alto parecer ainda mais isolada no centro do Pátio Seco. Ela era uma laje alta, clara, castigada por tantos ciclos de sol que a pedra parecia guardar calor mesmo antes do meio-dia. Não havia sombra ali. Não havia parede, nem coluna, nem canto onde um corpo pudesse se esconder. Apenas a plataforma, o céu aberto cortado por dois rasga-ventos, o povo em volta e o elevador estreito de madeira dura e cordas grossas usado para levar os julgados até o alto. Quem subia era visto por todos. Quem ficava ali em cima lutava sozinho.
+Os Tondrar bateram lanças no chão, uma vez só. O som subiu pelo barro e fez a Plataforma do Sol Alto parecer ainda mais isolada no centro do Pátio Seco. Ela era uma laje alta, clara, castigada por tantos ciclos de sol que a pedra parecia guardar calor mesmo antes do meio-dia. Ali o sol caía inteiro, sem parede, coluna ou canto onde um corpo pudesse se esconder. Apenas a plataforma, o céu aberto cortado por dois rasga-ventos, o povo em volta e o elevador estreito de madeira dura e cordas grossas usado para levar os julgados até o alto. Quem subia era visto por todos. Quem ficava ali em cima lutava sozinho.
 
 Kaelina foi conduzida primeiro. Os guardas a empurraram para o elevador com as mãos ainda presas à frente. Nynestra veio depois, mancando, o rosto fechado, recusando o braço de quem tentou ajudá-la. As duas ficaram lado a lado enquanto o mecanismo rangia e subia aos poucos, deixando o pátio abaixo mais largo, mais cheio, mais faminto. Kaelina sentiu o calor bater primeiro no rosto, depois no couro da roupa, depois na ferida antiga das pancadas. Ao redor, os Tondrar observavam em silêncio irregular: guerreiros de cabeça nua, mulheres de tambor, crianças escondidas entre pernas adultas, velhos marcados por pintura escura, Eshvar imóvel entre os do Círculo, Kharvok ao pé da estrutura, sem precisar subir. Voz não disputava centro com prisioneira.
 
@@ -106,7 +106,7 @@ Kaelina percebeu que Nynestra ainda conseguia escolher as palavras para a platei
 
 — Palavras — disse Kaelina, com desprezo. — É isso que você dá aos seus quando a comida acaba? Palavras? Talvez por isso os Tondrar tenham razão em desconfiar de você. Talvez a Mão da Colheita saiba mesmo trocar morte por vantagem e depois apontar para outro lado. Torgun caiu na estrada, você voltou viva, e agora quer que todos acreditem que foi só azar. Os Buldar sempre souberam onde esconder a culpa quando a colheita falha.
 
-Nynestra parou de responder com palavras. O rosto ficou vermelho de raiva e Kaelina teve medo de ter ido longe demais. A Buldar não respondeu. Não havia mais resposta. O primeiro golpe veio com todo o corpo. A mão de Nynestra acertou o rosto de Kaelina antes que qualquer voz no pátio acompanhasse o movimento. O som atravessou a plataforma. Kaelina cambaleou, sentiu a boca abrir por dentro e o gosto de sangue fresco se misturar à sede.
+Nynestra parou de responder com palavras. O rosto ficou vermelho de raiva e Kaelina teve medo de ter ido longe demais. O primeiro golpe veio com todo o corpo. A mão de Nynestra acertou o rosto de Kaelina antes que qualquer voz no pátio acompanhasse o movimento. O som atravessou a plataforma. Kaelina cambaleou, sentiu a boca abrir por dentro e o gosto de sangue fresco se misturar à sede.
 
 Kharvok não sorriu. Apenas ergueu um pouco o queixo. A luta começou. Depois disso, nenhuma das duas falou.
 
@@ -144,17 +144,17 @@ Lanças bateram no chão. Punhos golpearam peitos. Os tambores responderam com b
 
 Nynestra permanecia diante dela com a faca na mão. A lâmina ainda pingava.
 
-Kaelina ergueu o rosto. Viu o braço da Buldar tenso, a respiração pesada, a perna ferida sustentando mais peso do que devia. Viu, acima de tudo, os olhos. Não havia teatro ali. Não naquele instante. O ódio de Nynestra era antigo demais, alimentado por registros, rotas fechadas, sal negado, terra ameaçada, famílias obrigadas a sorrir diante de acordos que vinham com fome escondida na margem. Kaelina entendeu, com uma clareza que a dor tornou quase simples, que talvez tivesse provocado fundo demais.
+Kaelina ergueu o rosto. Viu o braço da Buldar tenso, a respiração pesada, a perna ferida sustentando mais peso do que devia. Viu, acima de tudo, os olhos. O teatro tinha acabado. O ódio de Nynestra era antigo demais, alimentado por registros, rotas fechadas, sal negado, terra ameaçada, famílias obrigadas a sorrir diante de acordos que vinham com fome escondida na margem. Kaelina entendeu, com uma clareza que a dor tornou quase simples, que talvez tivesse provocado fundo demais.
 
 Nynestra deu um passo. O pátio enlouqueceu.
 
 — Mata!
 
-Kaelina não desviou. Não por coragem inteira. O corpo estava lento demais. O mundo estava claro demais. A sombra da Buldar caiu sobre ela, pequena diante do sol e enorme diante da morte. A faca subiu só um pouco. O bastante para todos verem. O bastante para Kaelina ver. O bastante para que, por um instante, nenhuma das duas soubesse se aquilo ainda era plano ou se o plano tinha acabado na primeira gota de sangue.
+Kaelina não desviou. Tinha menos coragem do que parecia. O corpo estava lento demais. O mundo estava claro demais. A sombra da Buldar caiu sobre ela, pequena diante do sol e enorme diante da morte. A faca subiu só um pouco. O bastante para todos verem. O bastante para Kaelina ver. O bastante para que, por um instante, nenhuma das duas soubesse se aquilo ainda era plano ou se o plano tinha acabado na primeira gota de sangue.
 
 Kharvok observava sem interromper. A Voz queria ver. Nynestra olhou para o pescoço de Kaelina. Depois para o rosto. Depois para a multidão que pedia morte como se morte fosse pão. A mão dela tremeu uma vez, quase nada. Então ela gritou.
 
-Não uma palavra. Um som bruto, arrancado de algum lugar entre raiva e náusea. E atirou a faca para longe.
+Saiu um som bruto, arrancado de algum lugar entre raiva e náusea. E atirou a faca para longe.
 
 A lâmina girou no ar, brilhando sob o sol, e caiu fora da plataforma, batendo na pedra abaixo com um estalo seco. O pátio se calou.
 
@@ -194,7 +194,7 @@ Nynestra respirou fundo. Agora o pátio escutava, mas não por concordar. Escuta
 
 A palavra vergonha fez mais efeito que refém. Nynestra percebeu e avançou por ela.
 
-— Eu não matei Torgun. Os homens que nos enviaram seguem vivos, lutando. Torgun foi morto pelos Urtistar, que fizeram um acordo com os Polar para vigiar suas terras. Vocês querem vingança por Torgun? Então não deem aos Polar uma morte bonita. Deem a eles uma pergunta que não conseguem responder. Mostrem a soberana no caminho. Mostrem o sangue dela. Mostrem que a Boca Seca não precisa matar correndo porque sabe fazer uma muralha suar antes de cair.
+— Eu não matei Torgun. Os homens que nos emboscaram continuam vivos, escondidos nas passagens. Torgun foi morto pelos Urtistar, que fizeram um acordo com os Polar para vigiar suas terras. Vocês querem vingança por Torgun? Então não deem aos Polar uma morte bonita. Deem a eles uma pergunta que não conseguem responder. Mostrem a soberana no caminho. Mostrem o sangue dela. Mostrem que a Boca Seca não precisa matar correndo porque sabe fazer uma muralha suar antes de cair.
 
 Eshvar, entre os do Círculo, falou pela primeira vez:
 
@@ -248,7 +248,7 @@ Encheu o corte com uma pasta de cheiro forte e costurou a pele com fio escuro en
 
 — Os pontos precisam ficar fechados. Se a febre subir demais, chamem-me. Refém morta não puxa soberana nenhuma para fora da muralha.
 
-Kaelina não gritou. Não por orgulho, mas porque não tinha ar suficiente. Depois disso, passou horas com frio apesar do calor, ouvindo o próprio sangue bater nos ouvidos e perguntando-se, sem querer formular a pergunta inteira, se morrer longe de Kaendar seria uma forma de escapar ou de falhar.
+Kaelina não gritou. Faltava-lhe ar até para isso. Depois disso, passou horas com frio apesar do calor, ouvindo o próprio sangue bater nos ouvidos e perguntando-se, sem querer formular a pergunta inteira, se morrer longe de Kaendar seria uma forma de escapar ou de falhar.
 
 Nynestra ficou na cela ao lado, não na mesma. Kaelina via partes dela pelas barras: a sombra de uma perna estendida, a mão segurando tigela, o perfil duro quando algum Tondrar vinha perguntar nomes de famílias Buldar, rotas de grão, quem obedeceria a Hadrun, quem resistiria, quem venderia comida por medo, quem se recusaria por orgulho. Nynestra respondia pouco. Quando respondia, escolhia frases que pareciam úteis o bastante para mantê-la viva e incompletas o bastante para não entregar sua gente inteira.
 

@@ -66,7 +66,7 @@ Elis se encostou à parede. A mulher diante dela tinha o mesmo sobrenome dos pap
 
 Era ela. A mãe da mãe dela. Sua avó.
 
-Deixou Ladira entrar sem conseguir dizer uma palavra, sem se mover até muito depois de a porta se fechar, e voltou para Maruva furiosa consigo mesma, repetindo baixinho o próprio nome como se isso fosse ajudar na próxima vez.
+Deixou Ladira entrar sem conseguir dizer uma palavra, sem se mover até muito depois de a porta se fechar, e voltou para Maruva furiosa consigo mesma, ensaiando baixinho o próprio nome para a próxima vez.
 
 No terceiro dia, tentou de novo.
 
@@ -128,7 +128,7 @@ Ladira soltou um riso breve. Elis ficou contente por ter conseguido fazê-la rir
 
 — Você fala de um jeito engraçado, Elis.
 
-Havia mais dois, Suri e Vala, deitados entre o jardim e o corredor inferior, e nenhum dos três se moveu depois daquilo, como se a permissão de Mero valesse para todos.
+Havia mais dois, Suri e Vala, deitados entre o jardim e o corredor inferior, e nenhum dos três se moveu depois daquilo. A permissão de Mero valia para todos.
 
 Mais tarde, depois de Ladira comentar que Elis tinha mãos parecidas com as de alguém, veio sem que ela planejasse:
 
@@ -170,7 +170,7 @@ Elis confirmou com a cabeça.
 
 — Quando?
 
-— Eu era pequena. Já faz muitos anos.
+— Eu era pequena. Já faz muitos ciclos.
 
 Ladira ficou em silêncio. A mão que tirou o lenço da manga não estava tão firme quanto antes. Passou o tecido pelo canto do olho e deixou uma pequena mancha escura na maquiagem.
 
@@ -284,7 +284,7 @@ Levou Elis para o andar de cima, abriu uma porta no fim de um corredor estreito.
 
 — Este era o quarto dela.
 
-Não estava intacto como um relicário. Os móveis pareciam trocados havia anos, o cômodo usado para outra coisa na maior parte do tempo, mas alguma coisa sobrava: uma marca antiga na madeira do batente, uma prateleira baixa demais para adulto, um desenho apagado a carvão num canto da parede, uma janela de onde, segundo Ladira, Neiva gostava de olhar a rua. Uma gaveta que Ladira admitiu nunca ter esvaziado por completo.
+Não estava intacto como um relicário. Os móveis pareciam trocados havia ciclos, o cômodo usado para outra coisa na maior parte do tempo, mas alguma coisa sobrava: uma marca antiga na madeira do batente, uma prateleira baixa demais para adulto, um desenho apagado a carvão num canto da parede, uma janela de onde, segundo Ladira, Neiva gostava de olhar a rua. Uma gaveta que Ladira admitiu nunca ter esvaziado por completo.
 
 Elis andou por ali quase sem respirar, tocando a parede com a ponta dos dedos, perguntando onde a mãe dormia. Ladira mostrou. Elis encostou a mão no batente, onde ainda havia uma marca antiga na madeira, e ficou pensando que Neiva também tinha passado por aquela porta quando era pequena.
 
@@ -326,7 +326,7 @@ Por um instante, Elis quis acreditar que Ladira tinha mandado buscar alguém cap
 
 — Foi você que chamou eles?
 
-Ladira continuou com a mesma doçura de antes, como se nada tivesse mudado no ar entre as duas.
+Ladira continuou com a mesma doçura de antes, alheia ao ar que mudara entre as duas.
 
 — Precisamos esclarecer algumas coisas, querida. Depois cuidamos do seu irmão.
 
@@ -343,8 +343,6 @@ Ladira se aproximou. A voz continuava tão macia que Elis teve vontade de acredi
 Elis sentiu o sangue gelar.
 
 — Que caixa? Eu nem falei de caixa nenhuma!
-
-Nunca tinha mencionado caixa alguma durante toda a tarde.
 
 Olhou para Ladira, esperando que ela dissesse aos homens que havia algum engano. A avó não disse. Continuava ali, com a mesma voz e o mesmo rosto que Elis acabara de conhecer.
 
@@ -432,7 +430,7 @@ O rosnado do cátilo se aproximava por trás. Outros passos fechavam a passagem 
 
 Elis examinou as paredes em busca de uma fresta, um cano, qualquer apoio. Não havia nada ao alcance do seu corpo machucado.
 
-Hadris a observou por um instante mais longo do que precisava, os olhos passando pelo xale caro e rasgado, pela tinta azul na perna, pela lama, pelo sangue escurecido no joelho, pelo peito subindo e descendo como se fosse se partir.
+Hadris a observou por um instante mais longo do que precisava, os olhos passando pelo xale caro e rasgado, pela tinta azul na perna, pela lama, pelo sangue escurecido no joelho, pelo peito que arfava.
 
 Aproximou-se apenas o suficiente.
 

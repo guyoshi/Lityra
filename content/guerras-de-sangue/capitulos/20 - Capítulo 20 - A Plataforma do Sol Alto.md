@@ -72,7 +72,7 @@ Nhar-Veyr surgiu entre rochas e troncos secos, uma linha de casas de barro, bamb
 
 Na primeira casa, a porta estava arrancada, a mesa virada e uma tigela guardava restos secos de caldo de tubérculo de Nhar. Nhorros de antenas rastejavam junto à parede.
 
-Kaelina passou por outras casas. Não havia corpos. Alguém poderia ter retirado os mortos ou levado os moradores consigo.
+Kaelina passou por outras casas. Nenhum corpo. Alguém poderia ter retirado os mortos ou levado os moradores consigo.
 
 Perto do poço, uma parede trazia contagens e nomes abreviados. Um deles fora raspado até a argila clara aparecer. Kaelina tocou a marca, sem saber se Ylvena algum dia passara por ali.
 
@@ -272,7 +272,7 @@ No golpe seguinte, Kaelina apanhou o escudo rachado e recuou, tentando deslocar 
 
 Nynestra respondeu com outro golpe.
 
-— Explique isso aos Fendelar, ou à Voz que morreu sob tua lei. Aos Buldar que passaram anos contando grão enquanto Kaendar contava impostos. Aos que morreram pelos seus amigos Urtistar.
+— Explique isso aos Fendelar, ou à Voz que morreu sob tua lei. Aos Buldar que passaram ciclos contando grão enquanto Kaendar contava impostos. Aos que morreram pelos seus amigos Urtistar.
 
 — Eu não sabia dessa emboscada.
 
@@ -338,7 +338,7 @@ Um Tondrar gritou.
 
 — Morra, assassina de Torgun.
 
-Nynestra gritou de volta, mais uma vez:
+Nynestra gritou de volta:
 
 — Eu não matei Torgun!
 
@@ -408,7 +408,7 @@ Nynestra riu baixo.
 
 Kaelina sentou-se contra a pedra. Nynestra manteve a perna ferida esticada do outro lado.
 
-Acima, os tambores batiam baixo. Não era festa. O aviso servia também aos próprios Tondrar: uma Voz morta exigia resposta.
+Acima, os tambores batiam baixo. O aviso servia também aos próprios Tondrar: uma Voz morta exigia resposta.
 
 — Por que está aqui?
 
@@ -476,7 +476,7 @@ Kaelina começou a medir a força que Kaendar enfrentaria.
 
 — Talvez. Talvez outros mais. Surpresa, soberana?
 
-Kaelina calou-se por um instante, enquanto pensava.
+Kaelina calou-se por um instante.
 
 — Não fui eu quem planejou a armadilha. Provavelmente foi minha irmã.
 

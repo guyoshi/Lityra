@@ -6,41 +6,39 @@ Lembrei dela no palco, errando o início da música e depois cantando mais alto 
 
 Peguei o celular para mandar uma mensagem. Escrevi «Acordou, cantora?» e apaguei. Ficou infantil. Escrevi outra coisa. Apaguei também. Acabei ligando. Chamou até cair na caixa postal.
 
-Olhei para o notebook aberto na mesa. O artigo para a Paper continuava inacabado. Eu me aproximara de Jennifer por causa de Vila Velha, e na noite anterior sequer lembrara de lhe perguntar sobre aquilo. Não era um problema pequeno. O prazo terminava no domingo e eu ainda não tinha a matéria que prometera.
+Olhei para o notebook aberto na mesa. O artigo para a Paper continuava inacabado. Tinha passado boa parte do fim de semana conferindo as notícias e trocando algumas mensagens com Jennifer. Na noite anterior, tínhamos conversado sobre Vinícius, mas ainda me faltavam provas. O prazo terminava na terça à noite.
 
 Tentei ligar outra vez. Nenhuma resposta.
 
-Se ela decidisse nunca mais falar comigo depois daquela noite, eu sentiria falta dela. Não seria só pela matéria. Eu não esperava me importar tanto.
+Queria vê-la de novo, e não só por causa da matéria.
 
-Levantei para beber água e, ao passar diante da porta espelhada de um armário do corredor, desviei o olhar antes de me ver, como sempre. Não foi suficiente. No canto do vidro, por um segundo, dois pontos claros, altos demais. Eu não parei. Contei até dez com os olhos no chão e, quando voltei a olhar, havia só o corredor escuro e a minha sombra comprida. Ele nunca vinha de dia. Vinha quando eu cansava.
+Levantei para beber água. Ao passar pela porta espelhada de um armário do corredor, desviei o olhar. No canto do vidro, por um segundo, vi dois pontos claros, altos demais. Continuei andando, contei até dez de olhos no chão e olhei de novo. Só o corredor escuro e minha sombra.
 
-Queria falar com ela sobre Vila Velha, sim. Também queria saber se tinha chegado em segurança, se estava bem e se ainda se lembrava do que dissera debaixo da ponte. Talvez fosse melhor começar por essa parte. 
+Queria saber se Jennifer tinha chegado bem e se ainda se lembrava do que dissera debaixo da ponte.
 
-Levantei, lavei o rosto, prendi o cabelo com mais força do que o necessário e desci com o notebook debaixo do braço. A manhã passou num ritmo que eu gosto: tela, anotações, pesquisa, rascunho. Escrevi títulos possíveis, subtítulos, ganchos. “O massacre que a cidade esqueceu.” “A verdade que ninguém contou sobre Vila Velha.” “O diário de Vila Velha.” Nenhum dos títulos me agradou por inteiro.
+Lavei o rosto, prendi o cabelo e desci com o notebook. Passei a manhã pesquisando e escrevendo possíveis títulos: “O massacre que a cidade esqueceu.” “A verdade que ninguém contou sobre Vila Velha.” “O diário de Vila Velha.” Nenhum me agradou por inteiro.
 
-Ao meio-dia, o cheiro de comida me puxou para a cozinha. Jason já estava lá, sentado como se a casa fosse dele, com livros e apostilas espalhados na mesa. Tinha feito dois vestibulares, esperava os resultados e continuava se preparando para uma terceira prova. Uma das listas, a da FMU, devia sair a qualquer momento. Se eu perguntasse de novo, ele provavelmente começaria a roer a mesa.
+Ao meio-dia fui à cozinha. Jason estava lá, com livros e apostilas espalhados pela mesa. Tinha feito dois vestibulares, esperava os resultados e ainda estudava para a terceira prova. A lista da FMU devia sair a qualquer momento. Se eu perguntasse de novo, ele provavelmente começaria a roer a mesa.
 
-A Sra. Tereza polia a mesa de jantar com movimentos circulares, lentos, respeitosos. Ela fazia isso com tudo, como se o brilho pudesse segurar as coisas no lugar. Jason reclamou de uma questão de biologia, disse que tinha estudado aquilo a semana inteira e agora não conseguia lembrar nem o nome do assunto. Eu disse que, se o examinador visse a cara dele, daria pontos por esforço. Ele riu. Era bom ouvir aquela risada naquela casa.
+A Sra. Tereza polia a mesa de jantar. Jason reclamou de uma questão de biologia: tinha estudado aquilo a semana inteira e agora não lembrava nem o nome do assunto. Disse que, se o examinador visse a cara dele, daria pontos por esforço. Ele riu.
 
-Ao passar pelo calendário na parede, lembrei que era sábado. Diego tinha aquele encontro com Olga. Pensei em perguntar a Jason se conhecia alguém com esse nome, mas ele estava tão preocupado com as provas que deixei para depois.
+Ao passar pelo calendário na parede, lembrei que era segunda-feira. Diego tinha aquele encontro com Olga. Pensei em perguntar a Jason se conhecia alguém com esse nome, mas ele estava tão preocupado com as provas que deixei para depois.
 
-Após comer, subi com a promessa de continuar trabalhando, mas o corredor do andar de cima parecia mais frio do que de manhã, como se o sol não alcançasse aquela parte. Foi ali que ouvi o celular tocar.
+Depois de comer, subi para continuar trabalhando. Foi no corredor do andar de cima que o celular tocou.
 
 Atendi antes do terceiro toque.
 
 — Alô?
 
-Do outro lado, uma respiração curta, e uma voz de garoto, aguda de desespero.
+Do outro lado, ouvi uma respiração curta e a voz de um garoto.
 
 — É a Glenda? 
-
-A pergunta veio com urgência, mas também com medo, como se ele estivesse correndo enquanto falava.
 
 — Talvez, quem está falando? 
 
 — Por favor Glenda… — ele engoliu em seco. — a Jennifer tá morrendo. A gente precisa de ajuda. 
 
-Por um instante, não entendi o que ele estava dizendo. Jennifer morrendo? A mesma garota que rira comigo na noite anterior? O celular quase escorregou da minha mão. Apertei-o contra a orelha.
+Jennifer morrendo? A mesma menina que rira comigo na noite anterior? Apertei o celular contra a orelha.
 
 — Onde vocês estão?
 
@@ -48,7 +46,7 @@ Por um instante, não entendi o que ele estava dizendo. Jennifer morrendo? A mes
 
 — O que está acontecendo com ela? — perguntei — o que a Jennifer tem?
 
-— Ela está fraca… respirando fraco… fomos… — ele hesitou, como se continuar fosse errado, então disse: — precisamos só tirar ela daqui. 
+— Ela está fraca… respirando fraco… fomos… — ele hesitou. — Precisamos só tirar ela daqui.
 
 — Conseguem achar alguma estrada aí perto? Tem placa? Posto? Alguma referência?
 
@@ -58,67 +56,67 @@ Então outra voz falou:
 
 — Tem uma estrada logo a frente. Consigo ver um hotel — eles pareciam estar em movimento — Hotel Club A. 
 
-Pesquisei no meu notebook. Hotel clube A. Era perto do local onde enviei o táxi para buscar Jennifer na serra no dia anterior. 
+Pesquisei no meu notebook. Hotel clube A. Encontrei o endereço na serra e anotei o caminho.
 
 — Conseguem ir até o hotel?
 
 — Conseguimos…
 
-— Escuta — eu disse, numa calma que eu mesma não senti. — Fica no telefone. Não desliguem. Eu tô saindo.
+— Escuta — eu disse. — Fica no telefone. Não desliguem. Eu tô saindo.
 
-Desci as escadas num ritmo controlado, peguei a chave de um dos carros no aparador da entrada e avisei a Sra. Tereza, de passagem, que ia sair com pressa. Não dei espaço para perguntas. Jason não estava por perto, o que facilitou.
+Desci as escadas, peguei a chave de um dos carros no aparador da entrada e avisei a Sra. Tereza que precisava sair com pressa. Jason não estava por perto.
 
-O caminho foi um recorte de asfalto e barro, e eu conduzi com a cabeça limpa e o corpo tenso. Chovia forte, e eu perguntava o tempo todo como ela estava.
+Chovia forte. Durante o caminho, perguntei várias vezes como ela estava.
 
-Quando cheguei ao hotel, avistei um grupo próximo a um toldo. O garoto mais gordinho estava pálido, suado, além de estar coberto de barro, e o outro tinha o rosto sujo, com os olhos arregalados de quem não dorme há dias, e Jennifer… Jennifer estava caída ao chão, os lábios secos, os olhos semicerrados. 
+Quando cheguei ao hotel, avistei três pessoas perto de um toldo. O garoto mais gordinho estava pálido, suado e coberto de barro. O outro tinha o rosto sujo e os olhos arregalados. Jennifer estava no chão, com os lábios secos e os olhos semicerrados.
 
 — Ela acordou — disse o garoto mais magro. 
 
-Jennifer abriu a boca quando me viu e, mesmo delirante, foi direta.
+Jennifer abriu a boca quando me viu.
 
-— Não… hospital… — a voz saiu em cacos. 
+— Não… hospital… — disse, com dificuldade.
 
-O garoto magro tentou dizer alguma coisa, mas o som ficou preso. Ele parecia um menino tentando parecer homem. 
+O garoto magro tentou falar, mas não conseguiu.
 
-Abri a porta de trás e ajudei a colocar Jennifer no banco. Ela estava quente demais e mal conseguia manter os olhos abertos. Segurei a mão dela até o carro arrancar. Nem me lembrei de perguntar se os rapazes tinham dinheiro para o hospital. 
+Abri a porta de trás e ajudei a colocar Jennifer no banco. Estava quente demais e mal conseguia manter os olhos abertos. Segurei sua mão.
 
-— Entrem no carro. Agora. — Olhei para os garotos. 
+— Entrem no carro. Agora.
 
-Chegamos à mansão quando a tarde já começava a amolecer a luz. Levei os três pela entrada lateral, onde a Sra. Tereza não costumava ficar, e subi com eles quase sem respirar.
+Chegamos à mansão no fim da tarde. Levei os três pela entrada lateral, onde a Sra. Tereza não costumava ficar, e subi com eles.
 
-No meu quarto, fechei a porta com cuidado e só então olhei ao redor: três pessoas que eu não devia ter ali, e uma delas desmaiada na minha cama. Limpei rapidamente os rastros de chuva e barro do caminho e voltei ao quarto.
+Fechei a porta do quarto. Jennifer tinha desmaiado na minha cama. Saí para limpar a chuva e o barro que tínhamos deixado pelo caminho e voltei depressa.
 
 Jennifer tentou se erguer, mas o corpo não obedecia. Ajudei Jennifer a deitar, puxei o cobertor e afastei os cabelos grudados na testa dela. Minha mão ficou ali um pouco mais do que precisava.
 
 — Você vai ficar melhor — eu disse. — Só precisa descansar.
 
-O garoto gordinho largou no chão a mochila encharcada de Jennifer e ficou parado ao lado da cama, com os olhos vermelhos, e eu vi no jeito dele a pergunta que ele não queria fazer: E se ela não melhorar?
+O garoto gordinho largou no chão a mochila encharcada de Jennifer. Tinha os olhos vermelhos.
 
 Eu me virei para ele:
 
 — Por que você não chamou uma ambulância na hora?
 
-Ele abriu a boca e fechou, como se a resposta fosse vergonhosa.
+Ele abriu a boca e fechou.
 
 — Porque… — ele passou a mão no rosto, tremendo. — Eu… eu sabia que você e ela… — ele apontou com a cabeça para Jennifer — Você chegaria antes deles. 
 
-Então Jennifer abriu os olhos por um segundo e me puxou pelo colarinho da camisa com uma força que ela não devia ter. A boca dela encontrou a minha num beijo curto, febril, como se a vida estivesse fugindo e ela precisasse segurá-la nem que fosse pela pele.
+Jennifer abriu os olhos por um segundo, me puxou pelo colarinho da camisa e me beijou.
 
-Eu recuei primeiro, por prudência, mas então olhei para ela e sorri, um sorriso pequeno.
+Me afastei primeiro e sorri para ela.
 
-— Eu te salvei, sabia? — eu murmurei, baixo o suficiente para Pedro não ouvir como piada.
+— Eu te salvei, sabia? — murmurei, baixinho.
 
-E ela, mesmo fraca, pareceu rir com os olhos.
+Ela esboçou um sorriso.
 
-Eu sentei na beira da cama e, sem pedir licença para mim mesma, deixei escapar uma verdade que eu costumava guardar como se fosse munição.
+Sentei na beira da cama.
 
-— Estava aqui tentando pensar no meu artigo pra Paper. Tenho até amanhã. — falei como quem informa, não como quem confessa. 
+— Estava aqui tentando pensar no meu artigo pra Paper. Tenho até amanhã.
 
-Jennifer piscou devagar, e a voz dela veio com mais clareza do que antes, como se a palavra “sonho” tivesse acendido uma lâmpada nela.
+Jennifer piscou devagar.
 
 — Eu vou te ajudar… — ela disse. 
 
-Eu deixei a promessa ficar no ar e me levantei, pegando o notebook na mesa como se aquilo fosse um escudo. Dei uma última olhada para ela e apontei com o queixo para o travesseiro.
+Me levantei, peguei o notebook e apontei para o travesseiro.
 
 — Descansa. Depois você fala.
 
@@ -126,11 +124,11 @@ Eu mal tinha aberto o computador quando a voz dela, mais firme, me puxou de volt
 
 — Glenda… não... Eu posso… eu preciso falar.
 
-Eu fechei a tela com calma, porque algumas histórias exigem presença total.
+Fechei a tela.
 
-Jennifer começou. Falou da mãe dela, do amigo Junior, de Priscila. Do garoto gordinho ali chamado Pedro. Falou dos espíritos que via, dos demônios dos sentidos, dos Elos, da casa dos Marques e do tal do Agouro. Por fim ela concluiu com o que aconteceu neste ano. Que estavam sendo seguidos por um tal Cara-de-Larva. 
+Jennifer começou. Falou da mãe dela, do amigo Junior, de Priscila. Dos dois garotos ali comigo, Pedro e Filipo. Falou dos espíritos que via, dos demônios dos sentidos, dos Elos, da casa dos Marques e do tal do Agouro. Por fim, contou que estavam sendo seguidos por um tal Cara-de-Larva.
 
-— Eu sei… que parece idiotice. E não te julgo se não acreditar — ela completou, olhando para o lado, como se já estivesse habituada a não ser levada a sério. — Eu só… quero que você entenda que nós vivemos tudo isso.
+— Eu sei… que parece idiotice. E não te julgo se não acreditar — ela completou, olhando para o lado. — Eu só… quero que você entenda que nós vivemos tudo isso.
 
 Ela hesitou, olhou para Pedro e depois para mim.
 
@@ -142,65 +140,59 @@ Pedro entendeu antes de mim. Foi até a mochila encharcada que tinha largado ao 
 
 — Se eu falar de novo sem ter o que mostrar, ninguém vai acreditar de novo.
 
-Dentro do casaco havia uma filmadora pequena e preta, com a tela lateral dobrada e uma fita no compartimento. Jennifer a segurou com as duas mãos, como quem segura uma coisa quente demais, e apertou o botão. A bateria estava no fim. A tela acendeu fraca, esverdeada, com um REC vermelho piscando no canto.
+Dentro do casaco havia uma filmadora pequena e preta, com a tela lateral dobrada e uma fita no compartimento. Jennifer a segurou com as duas mãos e apertou o botão. A bateria estava no fim. A tela acendeu fraca, esverdeada, com um REC vermelho piscando no canto.
 
 — A Priscila me pediu para guardar, no colégio, para o Vinícius. Depois eu a achei no chão da casa dos Marques, ainda gravando — ela disse, e me estendeu o aparelho. — Só olha. Não mexe no tempo.
 
-Olhei.
-
-A imagem tremia, verde e granulada, a noite lavada em ácido. Um corredor, uma escada. A lente passou por uma parede lisa e, na volta, havia nela uma porta aberta no andar de baixo, que não estava ali um segundo antes. Voltei a cena duas vezes procurando o corte. Não havia corte. Numa passagem, encostada na parede de um quarto, uma forma magra demais, a pele grudada no osso, que ninguém no quadro estava olhando. A câmera, sim.
+A imagem tremia, verde e granulada. Em um corredor, a lente passou por uma parede lisa e, na volta, mostrou uma porta aberta no andar de baixo que não estava ali um segundo antes. Voltei a cena duas vezes procurando o corte. Não havia corte. Numa passagem, encostada na parede de um quarto, vi uma forma magra demais, com a pele grudada nos ossos. Ninguém no quadro olhava para ela.
 
 Depois vieram os corpos, no piso de uma cozinha, e uma fileira de facas penduradas na parede com um espaço vazio no meio. Um grito de menina fora de quadro, o som de alguém escorregando, a imagem girando de lado até parar no chão. No resto da fita aparecia o Vinícius, de facão na mão, e gente caindo. Eu não precisei ver tudo para saber o que aquilo valeria num tribunal.
 
-Pausei no quadro da porta aberta e olhei até os olhos doerem. Passei um ano treinada para desconfiar de qualquer imagem, e aquela não tinha emenda.
+Pausei no quadro da porta aberta e examinei a imagem. Não encontrei sinais de montagem.
 
 — Isso prova que ele matou — eu disse. — Não que foi em defesa.
 
 — Eu sei — Jennifer respondeu. — Por isso nunca mostrei pra ninguém.
 
-Devolvi o aparelho com mais cuidado do que pretendia. Ali estava parte do material de que eu precisava para a seleção da Paper. Também era a prova que podia salvar ou enterrar um garoto, e eu ainda não sabia qual dos dois eu seria capaz de fazer com ela.
-
-Eu não precisei pensar no que dizer.
+Devolvi o aparelho com cuidado. Ali estava parte do material de que eu precisava para a seleção da Paper. Mas se alguém mostrasse aquilo a um juiz, que chance Vinícius teria?
 
 — Eu acredito.
 
-Ela me olhou, surpresa de verdade, e eu percebi que eu tinha dito a coisa certa pelo motivo errado. Talvez eu acreditasse porque era conveniente. Mas também porque, eu já tinha visto coisas assustadoras anteriormente.
-
-Eu toquei o colar no meu pescoço, sentindo o metal frio e a pequena pedra no centro.
+Ela me olhou, surpresa. Eu mesma já tinha visto coisas que não conseguia explicar.
 
 — Às vezes, eu vejo um ser. Um monstro. Ele aparece… e some. No começo eu achava que era imaginação. Mas eu consigo ouvi-lo… e até sentir seu cheiro. Quando ele aparece, ele me persegue. E, se chega perto, ele pode me ferir.
 
-Jennifer franziu a testa, focada, como se estivesse medindo a palavra “ferir” numa régua invisível.
+Jennifer franziu a testa.
 
-— Quando ele está perto, o colar acende. — eu disse, a mostrando meu colar. — Laranja. Forte. Como um aviso.
+— Normalmente eu o vejo no espelho. Aqui na casa, eu o vi fora dele.
 
-Jennifer ficou em silêncio por um momento, e eu senti o ar do quarto pesar. 
+Ela ficou em silêncio por um momento.
 
-Eu me levantei e a levei até o banheiro, fechando a porta. Peguei toalhas e roupas limpas do armário sem olhar para Jennifer por muito tempo.
+Me levantei e peguei toalhas e roupas limpas do armário.
 
 — Você vai tomar banho — eu disse, prática. — Eu vou te trazer roupas.
 
-Ela tentou protestar, mas não tinha força. Quando se levantou para ir ao banheiro, cambaleou um pouco, e eu segurei o braço dela, firme, como se eu pudesse emprestar estabilidade.
+Ela tentou protestar. Quando se levantou para ir ao banheiro, cambaleou um pouco, e segurei seu braço até conseguir levá-la lá.
 
 No quarto, falei baixo com Pedro e Filipo. 
 
-— Vocês se banham depois. Tem roupa do Jason na lavanderia. Eu vou buscar. Vocês fiquem aqui e não façam barulho. Vou trancar a porta, se alguém bater, não abram. 
+— Vocês se banham depois. Tem roupa do meu primo na lavanderia. Eu vou buscar. Vocês fiquem aqui e não façam barulho. Vou trancar a porta, se alguém bater, não abram.
 
 Desci, peguei camisetas e calças limpas, aproveitei para abrir a geladeira e pegar algumas coisas. Voltei sem cruzar com ninguém, entreguei roupa e comida aos rapazes e, por fim, bati de leve na porta do banheiro.
 
 — Jennifer. Roupa.
 
-A porta abriu antes de eu terminar de respirar. Mas ela não estava lá. Empurrei um pouco a porta, e entrei. Jennifer apareceu enrolada numa toalha, encharcada, com o cabelo pingando no rosto, e a cena, que devia ser embaraçosa, me atingiu com um tipo específico de perigo: o de eu me importar.
+A porta abriu, mas Jennifer não estava logo atrás dela. Empurrei um pouco e entrei. Ela apareceu enrolada numa toalha, com o cabelo pingando no rosto.
 
 Eu levantei a sobrancelha.
 
 — Você tem um talento especial pra me testar.
 
-Ela corou de verdade, como se o corpo ainda fosse humano apesar de tudo, e eu sorri com uma leveza que eu não costumava oferecer a ninguém.
+Ela corou, e eu sorri.
 
 — Se vista antes que eu mude de ideia e leve essas roupas de volta — eu provoquei, entregando a roupa.
 
-Quando ela terminou de se vestir, saiu para o quarto. Alguns minutos depois, estava mais calma, mas o olhar dela varreu o quarto como se estivesse ouvindo outra música além da nossa.
+Quando terminou de se vestir, voltou ao quarto. Parecia mais calma, mas começou a olhar ao redor, inquieta.
 
 Ela parou no meio do tapete e ficou imóvel.
 
@@ -208,22 +200,20 @@ Ela parou no meio do tapete e ficou imóvel.
 
 — Tem alguma coisa errada — ela disse, num fio de voz. — Um tipo de… energia… ruim aqui.
 
-Eu ia responder, mas não tive tempo. Lá em baixo, uma porta bateu com força suficiente para ecoar pela escada. Passos pesados atravessaram o saguão. Uma chave girou com pressa, metal contra metal, como um aviso.
-
-Diego.
+Antes que eu respondesse, uma porta bateu lá embaixo. Ouvi passos pesados e o barulho de uma chave.
 
 Reconheci os passos dele no saguão.
 
-Levei o dedo aos lábios e falei baixo, firme, sem espaço para discussão:
+Levei o dedo aos lábios.
 — Não façam barulho. Ele não pode saber que vocês estão aqui.
 
-Desci antes que alguém pudesse me seguir. No saguão, Diego já estava tirando o casaco, movimentos largos e confiantes. O sorriso dele surgiu quando me viu. 
+Desci antes que alguém pudesse me seguir. No saguão, Diego tirava o casaco. Sorriu quando me viu.
 
-— Glenda — disse, arrastando meu nome como se fosse um elogio. — Sempre tão elegante. Achei que estaria trabalhando em seu quarto. 
+— Glenda! Sempre tão elegante. Achei que estaria trabalhando em seu quarto.
 
 — Boa noite — respondi. — Vim apenas ver se tinha algo para comer. 
 
-Ele se aproximou um pouco mais do que o necessário. Eu não recuei. 
+Ele se aproximou.
 
 — Quer que eu prepare alguma coisa pra você? Um drink? — perguntou ele, já virando na direção do bar da sala.
 
@@ -231,23 +221,23 @@ Ele se aproximou um pouco mais do que o necessário. Eu não recuei.
 
 Ele riu, curto, e apoiou a mão no encosto do sofá.
 
-— Cansada? Jason me disse que você saiu com o carro hoje. — o olhar deslizou por mim, avaliador. — Para onde foi? Casa do namorado? 
+— Cansada? Jason me disse que você saiu com o carro hoje. — Ele me olhou. — Para onde foi? Casa do namorado?
 
 — Isso não é da sua conta.
 
-O silêncio que veio depois foi denso, como um copo pousado com força numa mesa invisível. O sorriso dele caiu num segundo. A mudança foi imediata, quase mecânica.
+O sorriso dele desapareceu.
 
 — O que você disse? — disse, baixo.
 
-— Não é assunto seu. — repeti, no meu tom natural. Direto. Cortante. — Eu tenho o meu trabalho, minha vida, não preciso te dizer o que faço, onde… 
+— Não é assunto seu — repeti. — Eu tenho o meu trabalho, minha vida, não preciso te dizer o que faço, onde…
 
-O puxão veio sem aviso. A mão dele agarrou meu cabelo perto da nuca, força suficiente para me obrigar a inclinar a cabeça. A dor foi aguda, limpa, mas eu não gritei. 
+Ele agarrou meu cabelo perto da nuca e me obrigou a inclinar a cabeça. Doeu, mas não gritei.
 
-— Não fale comigo nesse tom, Glenda — disse ele, quase no mesmo volume de antes. — Não vou pedir outra vez. 
+— Não fale comigo nesse tom, Glenda — disse ele, sem levantar a voz. — Não vou pedir outra vez.
 
 Olhei para a escada. Jennifer estava lá em cima.
 
-Ele soltou meu cabelo. Olhou para a própria camisa e ajeitou a gola como se nada tivesse acontecido.
+Ele soltou meu cabelo e ajeitou a gola da camisa.
 
 Ainda doía onde ele tinha puxado meu cabelo.
 
@@ -261,7 +251,7 @@ Assenti.
 
 — Eu só… tive um dia difícil — falei.
 
-Ele pareceu gostar disso. Gostou demais. Passou por mim, caminhando em direção ao corredor, e antes de subir parou, como se se lembrasse de algo importante.
+Diego passou por mim em direção ao corredor. Antes de subir, parou.
 
 — Hoje à noite vou trabalhar no meu quarto — disse, sem olhar. — Não quero ninguém no último andar. 
 
@@ -269,7 +259,7 @@ Ele pareceu gostar disso. Gostou demais. Passou por mim, caminhando em direção
 
 Esperei até não ouvir mais os passos dele e voltei para o quarto.
 
-Jennifer e Pedro dormiam. Pedro respirava pesado, exausto, e Jennifer se mexia de vez em quando, como se fugisse de algo mesmo dormindo. Filipo estava deitado de olhos abertos. Me sentei na cadeira, sem acender luz.
+Jennifer e Pedro dormiam. Pedro respirava pesado, e Jennifer se mexia de vez em quando. Filipo estava deitado de olhos abertos. Sentei na cadeira, sem acender a luz.
 
 — Ela voltou a respirar normalmente? — ele perguntou, olhando para Jennifer.
 
@@ -289,11 +279,11 @@ Filipo sentou na beira da cama.
 
 Ele virou de costas. Não demorou a adormecer.
 
-E eu continuei ali. Pouco depois da meia-noite, ouvi um ruído baixo, algo se arrastando por um instante, seguido de um estalo seco, como o de madeira antiga sendo forçada.
+Continuei ali. Pouco depois da meia-noite, ouvi um ruído baixo de algo sendo arrastado, seguido de um estalo seco.
 
 Levantei sem pensar e destranquei a porta. O corredor estava escuro, iluminado apenas pelo brilho distante de um abajur no andar de baixo. Saí de fininho. Outro ruído, vindo do andar de cima.
 
-Subi as escadas com passos contidos, contando cada degrau. O som parecia vir da suíte de Diego. Parei no corredor, perto da entrada do salão de jogos. Quando a maçaneta do quarto dele se moveu, senti um frio no estômago.
+Subi devagar. O som parecia vir da suíte de Diego. Parei no corredor, perto da entrada do salão de jogos, e vi a maçaneta do quarto dele se mexer.
 
 Não esperei ver o que havia do outro lado. Ainda me doía a nuca. Não queria que ele me encontrasse ali.
 
@@ -315,12 +305,12 @@ Jennifer se deitou de novo, mas os olhos não fecharam de imediato.
 
 — Eu sonhei — disse, depois de um tempo. — Com uma igreja. Uma multidão em chamas. E alguém gritando. Uma garota. 
 
-— Sonhos são só sonhos — respondi, automática. — O cérebro tentando organizar o caos.
+— Foi só um sonho — respondi. — Tenta descansar.
 
-Jennifer não respondeu. Os olhos encararam o teto e tentei imaginar o que ela pensava. 
+Jennifer ficou olhando para o teto.
 
 — Eu vi mais uma coisa — ela continuou, a voz baixa, mas firme. — Você.
 
 Olhei para ela.
 
-— Você estava deitada, com medo — disse ela, sem rodeios, apenas descrevendo. — E não estava sozinha. Tinha um homem com você. Um homem mais velho. 
+— Você estava deitada, com medo — disse ela. — E não estava sozinha. Tinha um homem com você. Um homem mais velho.

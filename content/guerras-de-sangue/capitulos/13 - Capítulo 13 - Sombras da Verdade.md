@@ -40,7 +40,7 @@ Havia sangue seco no canto da boca, um corte junto à maçã do rosto e cinza na
 
 Kaelina tocou essa mão. Os dedos estavam rígidos, fechados com tanta força que pareciam agarrados a uma ordem que o corpo se recusara a largar. Tentou abrir aqueles dedos com cuidado. Não conseguiu. Soltou um som baixo, ferido, sem palavra. Então segurou a mão dele entre as suas e encostou a testa nos nós dos dedos.
 
-Então chorou. O ar saiu quebrado e o nome falhou na primeira tentativa.
+Chorou. O ar saiu quebrado e o nome falhou na primeira tentativa.
 
 — Edran...
 

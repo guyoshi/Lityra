@@ -1,16 +1,8 @@
 Antes de ver a arena, Dareth viu a cidade que haviam construído ao redor do Altar. Tendas de dez dinastias espalhavam-se pelos caminhos do cume. Cozinheiros alimentavam fogueiras, mercadores disputavam espaço, curadores montavam postos de atendimento e ferreiros trabalhavam sobre bigornas portáteis. Trabalhadores cochilavam encostados às cargas enquanto esperavam sua vez de descarregar.
 
-Entre os currais improvisados havia animais que Dareth não conhecia. Guardas trocavam sinais nas passagens, mensageiros desviavam das carroças e famílias inteiras negociavam lugares nas arquibancadas. O torneio ainda não tinha começado, mas o mercado já funcionava.
+Entre os currais improvisados havia animais que Dareth não conhecia, mensageiros desviavam das carroças e famílias inteiras negociavam lugares nas arquibancadas. Havia sotaques ali que ele não ouvia desde a guerra, e outros que nunca ouvira.
 
-Havia sotaques ali que Dareth não ouvia desde a guerra, e outros que nunca ouvira.
-
-As dez dinastias estavam juntas ali, mas não misturadas.
-
-Existiam caminhos comuns: áreas de refeição compartilhadas, um setor de administração central, um mercado que servia a todos, rotas que subiam na direção do Altar. Fora isso, cada delegação ocupava o próprio pedaço de terra, e as fronteiras, embora invisíveis, eram fáceis de sentir. Uma bandeira diferente. Um jeito específico de amarrar tenda. Um cheiro de comida que não pertencia ao setor vizinho. Uma música tocada baixo. Um guarda parado num ponto que marcava onde um território terminava e outro começava. Uma palavra dita alto demais, numa língua que Dareth reconhecia só pelo ritmo.
-
-Algumas pessoas atravessavam essas fronteiras sem hesitar. Outras evitavam. Havia curiosidade genuína em muitos olhares, comércio entre setores sem problema nenhum, e também preconceito puro e simples, gente olhando um estrangeiro só porque nunca vira alguém daquela região tão de perto.
-
-Dareth não via tantos povos reunidos desde a guerra. Dessa vez, um homem de outro estandarte podia estar comprando pão na mesma banca.
+As dez dinastias estavam juntas, mas não misturadas. Partilhavam áreas de refeição, a administração central, um mercado e as rotas que subiam para o Altar. Fora isso, cada delegação ocupava o próprio pedaço de terra, com fronteiras invisíveis e fáceis de sentir: uma bandeira, um jeito de amarrar tenda, um cheiro de comida, um guarda parado onde um território terminava. Dareth não via tantos povos reunidos desde a guerra. Dessa vez, um homem de outro estandarte podia estar comprando pão na mesma banca.
 
 A comitiva Polar foi recebida por funcionários da Administração dos Dez Estandartes, e entre eles estava uma mulher que Dareth levou poucos segundos para identificar como a responsável de fato por tudo aquilo, não pelo cargo anunciado, mas pelo jeito como as coisas paravam de ser problema assim que ela olhava para elas.
 
@@ -74,29 +66,15 @@ O auxiliar apontou a residência do homem nos campos Buldar. A mulher não mudou
 
 — Pode morar, receber proteção e trabalhar nas nossas terras. Buldar é descendência.
 
-O representante Grastar da mesa seguinte devolveu um documento pelo mesmo motivo. Nem casamento, nem riqueza, nem anos de serviço mudavam a linhagem que seus registros reconheciam. Os dois funcionários discordavam sobre muitas coisas, mas não sobre aquilo.
+O representante Grastar da mesa seguinte devolveu um documento pelo mesmo motivo. Nem casamento, nem riqueza, nem ciclos de serviço mudavam a linhagem que seus registros reconheciam. Os dois funcionários discordavam sobre muitas coisas, mas não sobre aquilo.
 
 Dareth viu então uma Cendar apresentar o reconhecimento de uma jovem acolhida por sua Casa. O escrevente apontou a ausência de parentesco.
 
-— A Casa responde por ela — explicou a Cendar, indicando o selo. — Faz anos. Não é sangue, é confiança conquistada.
+— A Casa responde por ela — explicou a Cendar, indicando o selo. — Faz ciclos. Não é sangue, é confiança conquistada.
 
-Um Leidar, que esperava atrás dela, examinou a data de admissão de outro requerente e fez o homem voltar à mesa.
+Cada mesa tinha a própria exigência. Um Leidar recusava reconhecimento a quem não tivesse atravessado um ciclo inteiro na comunidade, da fartura à escassez, com uma Casa Territorial que respondesse por ele. Um mestre Vendrar devolvia a credencial de um aprendiz sem a confirmação do Primeiro Compromisso. Os Lusdar só deixavam um estrangeiro chegar aos postos de atendimento depois da formação em higiene, substâncias e cuidado, e um Mardrar apresentava, no lugar de prova de linhagem, a garantia assinada pela Casa responsável. Diante da mesa Quendrar, uma mulher se recusou a apagar o nome antigo de uma família recém-acolhida.
 
-— Ainda não completou um ciclo na comunidade.
-
-— Mas já trabalho lá.
-
-— E vai continuar trabalhando. Só não vai receber reconhecimento antes de atravessar uma temporada inteira, da fartura até a escassez. Precisa de uma Casa Territorial que responda por você.
-
-Mais adiante, um mestre Vendrar reclamava porque a credencial do aprendiz trazia o ofício, mas não a confirmação do Primeiro Compromisso.
-
-— Saber usar uma ferramenta não basta — disse, entregando a folha de volta. — Primeiro ele assume o trabalho diante de quem vai responder por ele.
-
-As mesas vizinhas tinham outras exigências. Um curador Lusdar precisou confirmar que o auxiliar estrangeiro completara a formação em higiene, substâncias e cuidado antes de receber acesso ao posto de atendimento. Um representante Mardrar não apresentou prova de linhagem, mas uma garantia assinada pela Casa que responderia pela pessoa registrada.
-
-Diante da mesa Quendrar, uma mulher se recusou a apagar o nome antigo de uma família recém-acolhida. O escriba insistia em saber se ainda obedeciam a alguma autoridade de fora.
-
-— Nome não é coleira — ela respondeu. — Eles podem guardar os costumes. O que não podem é continuar recebendo ordens de outro governo enquanto vivem conosco.
+— Nome não é coleira — disse ao escriba. — Eles podem guardar os costumes. O que não podem é continuar recebendo ordens de outro governo enquanto vivem conosco.
 
 O jovem Polar, que acompanhara parte da confusão carregando fichas de uma mesa para outra, voltou a encontrar Selina. Olhou para o campo de pertencimento do formulário que segurava.
 
@@ -108,9 +86,7 @@ Serviço não bastava. Morar em Kaeliran não bastava. Casar com Polar não bast
 
 O formulário ganhou uma anotação no canto e seguiu adiante.
 
-Antes de qualquer figura política importante aparecer, Dareth se deixou atravessar pelo acampamento.
-
-Foi buscar água. Depois foi descobrir onde tinham deixado parte do equipamento. Em determinado momento acompanhou Selina até a Administração, porque os dois tinham questões separadas no mesmo lugar. Foi assim, sem procurar nada em especial, que começou a conhecer as outras culturas de verdade, não em blocos organizados, mas em fragmentos soltos, do jeito que uma cidade real se revela a quem passa por ela.
+Depois foi buscar água, descobrir onde tinham deixado parte do equipamento e resolver questões na Administração. Foi assim, em fragmentos soltos, que começou a conhecer as outras culturas.
 
 Um cozinheiro Buldar discutia com um fornecedor Braedar porque recebera menos óleo do que a marca da jarra prometia. Dois jovens Cendar jogavam alguma coisa sentados no chão, indiferentes ao movimento, enquanto uma mulher mais velha costurava a manga rasgada de um deles sem interromper o trabalho. Um Quendrar reclamava alto do preço do pão para quem quisesse ouvir. Uma criança Braedar tentava negociar uma peça de metal com um homem Vendrar, que recusou balançando a cabeça.
 
@@ -122,31 +98,17 @@ O Vendrar riu, alto e de verdade, e acabou pagando mais do que começara oferece
 
 Na quina de um barracão da Administração, meio escondida atrás de um barril, havia uma marca pintada. Dareth parou meio passo. Era a mesma da casa na Cidade Exterior. Ninguém ao redor olhava para ela, e ele também não ficou olhando.
 
-Dareth estava com fome, a fome de dias de estrada que não escolhia comida. O acampamento oferecia pratos que ele reconhecia e outros que não.
+Dareth estava com fome, a fome de dias de estrada que não escolhia comida. Alguém lhe entregou algo enrolado numa folha larga, e ele mordeu antes de perguntar o que era. A carne dentro era mais azeda do que esperava, temperada de um jeito que nunca provara em Kaeliran. Mais adiante vinham o cheiro denso de carne defumada do setor Quendrar, o caldo de ervas dos Lusdar e os grãos Buldar, cozidos por muito mais tempo que os de casa.
 
-Alguém lhe entregou algo enrolado numa folha larga, e ele mordeu antes de perguntar o que era. Era mais azedo do que esperava, a carne dentro temperada de um jeito que nunca provara em Kaeliran. Só depois ouviu alguém chamar o prato por um nome que não conseguiu guardar.
-
-Sentiu, mais adiante, o cheiro forte de carne defumada vinda do setor Quendrar, densa e escura. Viu alguém mergulhar pão num caldo cheio de ervas que não reconheceu, do lado dos Lusdar. Perto dos Buldar, grãos preparados de um jeito diferente do que via nas mesas de Kaeliran, mais temperados, cozidos por mais tempo.
-
-Um homem Vendrar, sentado perto de uma fogueira comum, comia a mesma carne preservada que qualquer soldado Polar levaria numa marcha. Dareth reparou mais nisso do que nos pratos estranhos.
-
-Percebia gente do leste esticando certos sons e comprimindo outros, gente do extremo oeste pronunciando palavras comuns de um jeito que soava quase estrangeiro mesmo sendo a mesma língua. Ouviu vocabulário técnico de ofícios que desconhecia, títulos que precisou escutar duas vezes, expressões cujo sentido só chegava pelo contexto. Não tentou decifrar tudo. Sabia que levaria dias, talvez o Torneio inteiro, para ficar familiar.
+Um homem Vendrar, sentado junto a uma fogueira comum, comia a mesma carne preservada que qualquer soldado Polar levaria numa marcha. Dareth reparou mais nisso do que nos pratos estranhos. A língua era a mesma, mas gente do leste e do extremo oeste esticava e comprimia os sons a ponto de ela parecer estrangeira.
 
 O primeiro grande susto do dia foi sonoro.
 
-Um estouro seco cortou o ar, forte o bastante para fazer várias pessoas virarem a cabeça. Algumas nem se incomodaram: já acontecera antes, mais de uma vez.
+Um estouro seco cortou o ar. Mais afastados, perto do próprio setor, um grupo de Vendrar testava um pequeno mecanismo montado sobre um tripé de metal. A mão direita de Dareth fechou sozinha antes que ele a relaxasse.
 
-Mais afastados, perto do próprio setor, um grupo de Vendrar testava um pequeno mecanismo montado sobre um tripé de metal. Dareth prendeu a respiração por um segundo. A mão direita fechou sozinha antes que ele a relaxasse. Não disse nada. Continuou observando.
+Conhecia descrições antigas de equipamentos Vendrar, ligados a guerras de muitos ciclos atrás. O que via ali era menor e mais controlado. Uma chama curta atingiu um alvo de palha a poucos metros e cessou quase na hora. As misturas de ignição funcionavam em jatos curtos, mas ficavam instáveis em grande volume, e carregar muito combustível junto ao corpo era pedir para que uma faísca matasse o operador. Por isso aquelas armas assustavam de perto sem substituir lanças, arcos ou infantaria. O calor ainda assim chegou até onde Dareth estava, e o cheiro de fumaça e metal quente ficou no ar.
 
-Dareth conhecia descrições antigas de equipamentos Vendrar, ligados a guerras que tinham décadas. O que via ali era menor, mais compacto, mais controlado. Uma chama curta saltou do mecanismo, atingiu um alvo de palha a poucos metros e cessou quase na hora. O reservatório também era pequeno. Misturas de ignição Vendrar funcionavam bem em jatos curtos, mas ficavam instáveis quando armazenadas em grande volume, e carregar muito combustível junto ao corpo era pedir para que uma faísca matasse o próprio operador. Por isso aquelas armas assustavam de perto sem substituir lanças, arcos ou linhas de infantaria. O calor ainda assim chegou até onde Dareth estava, e o cheiro de fumaça e metal quente ficou no ar.
-
-Os dois operadores verificaram a peça de imediato, trocando comentários rápidos, apontando um detalhe que precisava de ajuste.
-
-Dareth ficou olhando o mecanismo esfriar até se lembrar da água que tinha ido buscar.
-
-Ao redor do teste, a vida continuava. Alguém cozinhava numa fogueira próxima. Um homem Vendrar dormia com a cabeça sobre um saco de ferramentas, indiferente ao barulho. Uma mulher rica, vestida melhor do que qualquer um ali perto, reclamava da fumaça na roupa. Um garoto entregava bebida aos dois operadores. Um homem de mãos perfeitamente limpas observava de uma distância segura. Outro, mais perto, tinha calos grossos nas palmas. Um terceiro carregava cicatrizes de queimadura visíveis mesmo com as mangas compridas.
-
-Dareth foi percebendo que aquele tipo de marca era comum entre os Vendrar: pequenas queimaduras antigas nos braços, mãos ásperas, uma região de pele mais brilhante no pescoço de um homem, dedos com cicatrizes finas demais para serem de luta. Forja, brasas, mineração, fundição, testes de combustível: décadas de trabalho perigoso marcando o corpo, sem drama, só como parte do ofício.
+Dareth ficou olhando o mecanismo esfriar até se lembrar da água. Ao redor, um homem Vendrar dormia sobre um saco de ferramentas, indiferente ao barulho. Pequenas queimaduras antigas, mãos ásperas e cicatrizes finas demais para serem de luta eram comuns entre eles, marcas de forja, mineração e testes de combustível.
 
 Foi ali perto que Dareth ouviu, pela primeira vez, uma risada alta o bastante para virar cabeças em três direções. Depois outra.
 
@@ -168,7 +130,7 @@ Maerys o reconheceu de imediato, o que não o surpreendeu: também recebera rela
 
 — Ah. Já perdi uma boa história, então.
 
-Riu de si mesma. Era o tipo de jogo que Dareth já esperava, parte natural daquele sistema imperfeito de informações que todos ali carregavam uns sobre os outros.
+Riu de si mesma.
 
 Foi então que Maerys, ainda dentro do bom humor, deixou escapar algo que não deveria ter atravessado a distância entre Kaeliran e ali tão depressa.
 
@@ -202,7 +164,7 @@ Mais tarde, um dos Polar da comitiva tentou pagar um serviço usando merais.
 
 O dravus brilhou entre os dedos dele. Dravenito. Dareth crescera vendo aquele metal em moedas, selos, joias e peças de prestígio, quase sempre associado ao nome de Khar-Kaelyr. Nos mapas militares mais antigos que estudara, porém, a mesma cidade aparecia como Khar-Tondr.
 
-Kaelyr tomara a antiga cidade Tondrar séculos antes e pusera o próprio nome sobre ela. As cavernas conquistadas continham uma das maiores fontes conhecidas de dravenito, riqueza que ajudara a financiar a expansão Polar e, mais tarde, a própria moeda. Em Kaeliran, Khar-Kaelyr soava como geografia. Para quem ainda lembrava Khar-Tondr, o nome dizia outra coisa.
+Kaelyr tomara a antiga cidade Tondrar havia centenas de ciclos e pusera o próprio nome sobre ela. As cavernas conquistadas continham uma das maiores fontes conhecidas de dravenito, riqueza que ajudara a financiar a expansão Polar e, mais tarde, a própria moeda. Em Kaeliran, Khar-Kaelyr soava como geografia. Para quem ainda lembrava Khar-Tondr, o nome dizia outra coisa.
 
 O cambista Mardrar recalculou o preço com uma rapidez que só piorou a situação do Polar.
 
@@ -210,11 +172,11 @@ O cambista Mardrar recalculou o preço com uma rapidez que só piorou a situaç�
 
 O Polar reclamou, sem sucesso. O cambista não se abalou: era uma cena que se repetia dezenas de vezes por dia ali. A moeda Mardrar atravessara fronteiras que nenhum exército deles jamais precisara cruzar. Os Polar continuavam recusando usá-la, preferindo pagar a conversão.
 
-Foi assim, através de transações alheias, que Dareth começou a notar os Mardrar de verdade. Não tinham um setor visualmente dominante, nada como o teste Vendrar ou o cheiro Buldar. Apareciam dentro dos negócios dos outros: um comprovante Mardrar apresentado por um comerciante Braedar, uma garantia mencionada numa negociação, um funcionário discutindo taxas de conversão com outro. Alguém citou uma Casa de Garantia como se todos soubessem o que aquilo significava.
+Foi assim, por transações alheias, que Dareth começou a notar os Mardrar. Não tinham um setor que se impusesse. Apareciam dentro dos negócios dos outros: um comprovante, uma garantia, uma taxa de conversão, uma Casa de Garantia citada como se todos soubessem o que era.
 
 A Primeira da Mesa Mardrar apareceu quando a conversa exigiu presença política de verdade: Selina precisava confirmar documentação ligada à representação Polar, e a reunião acabou incluindo a própria Primeira da Mesa.
 
-Ela era diferente de Maerys de um jeito que Dareth notou quase de imediato. Não competia por espaço. Fazia a sala vir até ela, sem esforço aparente: calma, cuidadosa, cada palavra escolhida como se tivesse considerado, um instante antes, se precisava mesmo dizer aquilo.
+Ela era diferente de Maerys de um jeito que Dareth notou quase de imediato. Não competia por espaço. Fazia a sala vir até ela, sem esforço aparente: calma, cuidadosa, cada palavra pesada um instante antes de sair.
 
 — Conselheira, gostaria de confirmar os termos já registrados por sua Cadeira — disse a Primeira da Mesa, com uma cortesia precisa.
 
@@ -262,19 +224,11 @@ Dareth não perguntou qual incêndio.
 
 A construção do Altar também carregava história. As obras, rotas e regras técnicas tinham começado a ser negociadas meses antes do anúncio público do Torneio, quando os dez governos ainda acertavam os termos do acordo. Os nomes dos campeões vieram depois.
 
-Dareth só percebeu quanto daquela preparação antecedia a cerimônia ao ouvir um trabalhador Braedar reclamando, meio de brincadeira, meio a sério, da dificuldade de fazer Cendar e Vendrar concordarem sobre o mesmo componente estrutural.
-
-— Já foi pior — respondeu outro, mais velho, sem entrar em detalhes.
-
-A conversa tocou em rotas fechadas, disputas por água e metal, desconfiança antiga entre equipes técnicas de povos diferentes. Dareth lembrava, vagamente, de uma guerra antiga entre aqueles dois povos. Cinquenta ciclos depois, as equipes ainda mediam palavras antes de dividir o mesmo componente.
-
-A tensão entre Cendar e Vendrar apareceu de novo, mais tarde, quando um Vendrar comentou, casualmente, sobre "vender uma ferramenta" para outro comprador. Um Cendar próximo respondeu, sem se alterar:
+Dareth só percebeu quanto daquilo antecedia a cerimônia ao ouvir um trabalhador Braedar reclamando da dificuldade de fazer Cendar e Vendrar concordarem sobre o mesmo componente estrutural. Houvera uma guerra entre os dois povos, com rotas fechadas e disputas por água e metal, e cinquenta ciclos depois as equipes ainda mediam palavras. Mais tarde, um Vendrar comentou sobre vender uma ferramenta a outro comprador, e um Cendar próximo respondeu, sem se alterar:
 
 — Depende de quem sabe pra que serve a ferramenta.
 
-Orven, por perto, revirou os olhos, cansado daquele tipo de discussão. Um Cendar mais velho, ao lado, não achou graça nenhuma. Mavira, presente por acaso, cortou o assunto com uma única frase objetiva sobre outro tema, e ninguém insistiu. Maerys tentou transformar tudo em piada, mas percebeu, rápido, que dessa vez ninguém riu.
-
-A conversa morreu sem reconciliação e sem ruptura. Minutos depois, os mesmos grupos voltaram a dividir ferramentas, comida e espaço de trabalho.
+Orven revirou os olhos, Mavira cortou o assunto com uma frase sobre outro tema, e Maerys tentou fazer piada, mas dessa vez ninguém riu. Minutos depois, os mesmos grupos voltaram a dividir ferramentas e comida.
 
 Foi perto da área de inspeção que Dareth encontrou os Lusdar de perto, quando o próprio equipamento precisou passar por verificação antes do Torneio.
 
@@ -300,9 +254,7 @@ Dareth sabia que idade não significava ausência de poder político real. Até 
 
 A representante Grastar, quando Dareth enfim cruzou com ela, tinha o jeito prático e contido de quem negocia em nome de outra pessoa sem perder de vista os próprios interesses. Tavena, a campeã Grastar, apareceu separadamente, horas depois, testando a corda longa contra um poste de madeira com uma paciência silenciosa que lembrou a Dareth, de longe, o jeito de Serka.
 
-Ao longo do dia, pequenas situações continuaram cruzando as dinastias sem virar incidente. Um Buldar comentou, incomodado, o desperdício de comida deixada num prato Polar. Um Braedar comprou uma ferramenta Vendrar e perguntou se conseguiriam uma versão mais simples, o que ofendeu visivelmente o vendedor. Um Cendar testou a estabilidade de uma arquibancada de madeira construída por Braedar. O Braedar disse que já fora inspecionada. O Cendar respondeu que agora fora inspecionada duas vezes, e ninguém discutiu. Um Quendrar perguntou, irritado, quem amarrara um animal daquele jeito tão ruim, e descobriu, sem graça, que fora outro Quendrar.
-
-E havia preconceito de verdade, espalhado por todo lado. Um Polar chamando os outros de clãs. Um Grastar recusando algo oferecido por um Lusdar. Um Mardrar usando linguagem que fez Yamara fechar a cara. Um estrangeiro chamando os Polar de arrogantes, em voz baixa, para outro estrangeiro. Alguém rindo abertamente do sotaque de outra pessoa. Nada daquilo foi resolvido. Algumas coisas passavam. Outras geravam resposta seca. Outras viravam discussão breve, sem solução.
+Ao longo do dia, pequenos atritos continuaram sem virar incidente. Um Buldar se incomodou com a comida desperdiçada num prato Polar, um Cendar inspecionou de novo uma arquibancada que os Braedar garantiam já ter inspecionado, um Grastar recusou algo oferecido por um Lusdar e um estrangeiro chamou os Polar de arrogantes em voz baixa. Nada daquilo foi resolvido.
 
 No fim do primeiro dia, uma reunião mais formal juntou representantes das dez delegações: não todos os soberanos em volta da mesma mesa, mas presença suficiente para que decisões fossem tomadas.
 
@@ -316,13 +268,9 @@ Selina podia rendê-lo. Ele sabia disso agora, com uma clareza que não tinha an
 
 Ela percebeu o olhar dele. Nenhum dos dois comentou, na frente de todo mundo. A conversa seguiu.
 
-A Primeira da Mesa participou da apresentação política que se seguiu, explicando, com a calma de sempre, que o Torneio não existia para eliminar conflito: existia para encerrar determinados conflitos sem mobilizar milhares de pessoas. Os Mardrar tinham ajudado a transformar promessas, compensações e obrigações num pacto capaz de sobreviver ao próprio combate. Os Buldar garantiram abastecimento. Os Lusdar exigiram regras claras de tratamento médico. Os Braedar ofereceram território neutro e administração.
+A Primeira da Mesa explicou à multidão que o Torneio não existia para eliminar conflito, e sim para encerrar certos conflitos sem mobilizar milhares de pessoas. Os Mardrar tinham ajudado a transformar promessas e compensações num pacto capaz de sobreviver ao combate, os Buldar garantiram abastecimento, os Lusdar exigiram regras de tratamento médico e os Braedar ofereceram território neutro.
 
-Averna abriu formalmente o evento pouco depois, e não glorificou combate nenhum. Falou da guerra recente contra os Leidar. Jovar continuava presente, ouvindo em silêncio.
-
-Falou de quantos homens não tinham voltado. De estradas que continuavam vazias. De cargas que nunca chegaram ao destino. De gente morta por uma disputa que começara longe de qualquer uma das próprias casas.
-
-Jovar ouviu até o fim. Dareth pensou nos homens que não tinham voltado e, pela primeira vez, quis acreditar que o Torneio pudesse ser melhor do que uma guerra.
+Averna abriu formalmente o evento sem glorificar combate nenhum. Falou da guerra recente contra os Leidar, dos homens que não tinham voltado, das estradas vazias, de gente morta por uma disputa que começara longe das próprias casas. Jovar ouviu até o fim. Dareth, pela primeira vez, quis acreditar que o Torneio pudesse ser melhor do que uma guerra.
 
 Depois da fala política, um funcionário da Administração apresentou as regras essenciais do Torneio à multidão reunida.
 
@@ -344,15 +292,7 @@ As dez peças do sorteio seriam preparadas pela Administração e retiradas de u
 
 O segundo dia amanheceu com o acampamento já funcionando como uma pequena cidade multinacional.
 
-O público continuava chegando em quantidade cada vez maior. Vendedores gritavam preços em línguas diferentes ao mesmo tempo. Apostas informais corriam por baixo dos panos, apesar do desagrado visível da Administração. Crianças carregavam pequenas réplicas dos dez estandartes, brincando de escolher favoritos.
-
-Uma criança disse a outra que Dareth tinha perdido quatro dedos, não um.
-
-— Se tivesse perdido quatro, era Um-Dedo! — corrigiu a outra, muito séria.
-
-Dareth continuou andando. Os outros campeões também observavam adversários.
-
-Um campeão passava, e outro observava seus joelhos, a maneira como carregava a arma, qual mão usava para beber água, se mancava, se protegia algum lado do corpo sem perceber. Os relatórios continuavam sendo corrigidos em tempo real, campeão por campeão. Alguns, Dareth suspeitava, ofereciam informação falsa de propósito. Orven testava um mecanismo que talvez nem levasse à arena, Serka treinava só movimentos básicos, Karev evitava mostrar a distância máxima que alcançava com a funda.
+O público continuava chegando. Apostas informais corriam apesar do desagrado da Administração, e uma criança explicou a outra, muito séria, que se Dareth tivesse perdido quatro dedos se chamaria Um-Dedo. Os campeões observavam uns aos outros: joelhos, armas, a mão usada para beber água. Alguns, Dareth suspeitava, ofereciam informação falsa de propósito. Orven testava um mecanismo que talvez nem levasse à arena, Serka treinava só movimentos básicos e Karev evitava mostrar o alcance da funda.
 A frase de Maerys continuou incomodando, baixo, no fundo da cabeça de Dareth ao longo do segundo dia.
 
 Mencionou aquilo a Selina num momento mais calmo entre uma obrigação e outra.
@@ -371,7 +311,7 @@ Falaram, no começo, das autoridades ausentes: Vetarius, o velho soberano Grasta
 
 A conversa seguiu, mais longa do que Dareth conseguiu acompanhar de perto, mas percebeu, de fora, que algo parecido com confiança começava a se formar entre as duas mulheres: cautelosa, ainda distante de qualquer aliança, mas real.
 
-Já quase no fim da conversa, o mesmo Mardrar mencionou de passagem um depósito ligado a Kaeliran, detalhe pequeno demais para chamar atenção de quem não conhecesse a estrutura administrativa da cidade.
+Já quase no fim, o mesmo funcionário Mardrar mencionou de passagem um depósito ligado a Kaeliran, detalhe pequeno demais para chamar a atenção de quem não conhecesse a administração da cidade.
 
 Selina olhou para ele por um instante. A conversa já seguira adiante antes que ela pudesse perguntar qualquer coisa.
 
@@ -389,7 +329,7 @@ Dareth conhecia o barulho de um exército gritando antes de uma batalha. Aquilo 
 
 A arena, vista de dentro pela primeira vez, era um círculo amplo de pedra clara, cercado por arquibancadas em níveis que subiam mais alto do que Dareth esperava. Dez entradas se distribuíam pelo perímetro, cada uma marcada pela posição de um estandarte. Áreas médicas ocupavam pontos discretos nas bordas. Corredores levavam a espaços de preparação escondidos atrás da estrutura visível.
 
-Dareth não parou para identificar qual povo contribuíra com qual parte da construção. A atenção, treinada por décadas de guerra, ia direto ao que importava: distância entre as paredes, tipo de piso sob os pés, localização das saídas, altura das bordas, espaço livre para se mover. Como um veterano observaria qualquer terreno antes de entrar nele.
+A atenção de Dareth, treinada por ciclos e ciclos de guerra, foi direto ao que importava: a distância entre as paredes, o piso, as saídas, o espaço livre para se mover.
 
 As arquibancadas estavam completamente lotadas. Milhares de pessoas, de dez povos diferentes, gritando ao mesmo tempo num volume que Dareth nunca ouvira na vida, nem em campo de batalha.
 
@@ -397,14 +337,10 @@ As arquibancadas estavam completamente lotadas. Milhares de pessoas, de dez povo
 
 — POLAR! — outras.
 
-Havia vaias também, nomes de outros campeões gritados com a mesma intensidade, palavras em línguas que ele não entendia, assobios, batidas de instrumentos que não identificava, gente de pé em quase todos os setores, bandeiras menores agitadas acima das cabeças e, acima de tudo, os dez grandes estandartes tremulando no alto, cada um representando um mundo inteiro de gente, história e ressentimento.
+Havia vaias, nomes de outros campeões gritados com a mesma força, línguas que ele não entendia e, acima de tudo, os dez estandartes tremulando no alto.
 
 Cada campeão tinha a própria entrada. As portas se abriram ao redor de todo o perímetro da arena, uma depois da outra, ou quase ao mesmo tempo, era difícil dizer em meio a tanto barulho. Dareth entrou.
 
 Ao redor de todo o círculo, os outros também apareciam. Khalir. Serka. Karev. Orven. Rhevara. Barek. Talira. Saren. Tavena. Dareth.
 
-No centro da arena, um espaço preparado esperava: talvez uma mesa, talvez recipientes selados, marcas gravadas no chão de pedra. Funcionários já ocupavam posição ao redor.
-
-Dareth avançou sobre a pedra clara. As arquibancadas abafavam os próprios passos, e os dez estandartes batiam ao vento acima do círculo. Os outros nove campeões tinham entrado pelas portas do perímetro. Ninguém se aproximara ainda dos recipientes do sorteio.
-
-Dareth olhou para os adversários. Não sabia qual enfrentaria primeiro.
+No centro, funcionários esperavam ao redor de recipientes selados. Ninguém se aproximara ainda. Dareth olhou para os adversários. Não sabia qual enfrentaria primeiro.

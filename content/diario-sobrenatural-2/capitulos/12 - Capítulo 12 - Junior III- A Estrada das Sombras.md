@@ -6,81 +6,69 @@ Coloquei os fones. Ouvi alguns segundos e tirei. A música me trouxe uma lembran
 
 Lembrei da Dona Esther falando das coisas do marido. Eu não queria jogar fora o que tinha sido da Kelly. Só queria conseguir ouvir aquela fita inteira sem acabar pensando na casa dos Marques.
 
-A tristeza deu lugar a uma raiva repentina. Queria arrebentar tudo que havia no quarto.
+De repente me deu vontade de quebrar tudo no quarto.
 
-— CHEGA! — gritei, antes mesmo de perceber que tinha aberto a boca.
+— CHEGA! — gritei.
 
-Atirei o toca-fitas contra a parede. O aparelho se partiu. Fiquei olhando os pedaços no chão, assustado com a força que tinha usado. Aquela explosão de raiva parecia vir de um lugar que eu não conhecia. Pensei no Agouro e senti ainda mais raiva por continuar pensando nele.
+Atirei o toca-fitas contra a parede. O aparelho se partiu. A Kelly tinha me dado aquilo! Me agachei pra juntar as peças e fiquei olhando pra elas.
 
-Me agachei para juntar as peças, mas desisti. Peguei a mochila e saí. Se ficasse mais um minuto ali, podia quebrar outra coisa.
+Larguei tudo, peguei a mochila e saí.
 
-Na quinta-feira, não vi a Jennifer na aula. Isso era estranho de um jeito quase estatístico: não era do feitio dela faltar.
+Na quinta-feira, não vi a Jennifer na aula. Ela quase nunca faltava.
 
-Às 17 horas, quando saí da escola, dei a volta pela rua de cima para passar em frente à casa dela. Uma daquelas decisões pequenas que a gente faz por impulso e depois finge que foi coincidência. Ao virar a esquina, vi a porta da casa da Jennifer aberta.
+Às 17 horas, quando saí da escola, dei a volta pela rua de cima para passar na frente da casa dela. A porta estava escancarada.
 
-Escancarada.
+Estranhei. O pai dela tinha um cuidado danado com a casa e a Jennifer mal saía.
 
-Não fazia sentido. O pai dela era superprotetor, e a Jennifer mal saía de casa. Quem vive em estado de alerta não tem descuido, tem lapsos. E lapsos, naquele nosso mundo, custavam caro.
-
-Pensei em ir lá. Pensei de verdade. Mas preferi me afastar daquela normalidade quebrada e ir direto para casa, decidido a não me meter em mais um problema.
+Pensei em ir lá, mas acabei indo direto pra casa.
 
 Cheguei em casa, subi ao quarto e encontrei o caderno da nave sobre a mesa. Abri na segunda página. Escrevi duas frases, risquei uma e deixei a outra. Não consegui continuar.
 
 Peguei então o manuscrito do terceiro livro dos Viajantes Dimensionais, que eu tinha deixado pela metade. Era mais fácil voltar a um mundo que já conhecia. Por algum tempo consegui me concentrar nos meus personagens e até resolver um problema que vinha me incomodando fazia meses.
 
-Enquanto eu escrevia, uma mosca enorme pousou na ponta da minha caneta. Sacudi a mão e a afugentei. Voltei à página, tentando decidir como finalizaria aquele arco. O “Senhor da Morte” precisava de um sentido. Ergui os olhos e ouvi o voo de mais duas moscas, grandes, pesadas, daquelas que fazem som, como se o ar fosse mais denso à volta delas.
+Uma mosca enorme pousou na ponta da minha caneta. Sacudi a mão e voltei à página. Ainda precisava decidir o que fazer com o Senhor da Morte. Ouvi mais duas moscas zumbindo perto da mesa.
 
 Pensei no inseticida. Nem estava tão quente para aquilo. Desde a casa dos Marques, eu prestava mais atenção nos animais. Pássaros, cães, insetos: às vezes reagiam a alguma coisa que ninguém conseguia ver.
 
-Me levantei para pegar o inseticida no andar de baixo. Passei ao lado do toca-fitas quebrado e evitei olhar para ele como quem evita olhar para um cadáver. Fui até o armário, procurei o spray, e então ouvi batidas na porta.
+Desci pra pegar o inseticida, passei pelo toca-fitas quebrado e fui procurar o spray no armário. Ouvi batidas na porta.
 
-Batidas.
-
-Nós não tínhamos costume de receber visitas. A minha mãe trabalhava demais, eu passava o tempo na escola ou escrevendo, e a nossa casa tinha o silêncio de duas pessoas que vivem juntas mas estão cada vez mais longe uma da outra. Por isso estranhei as batidas na porta.
+Estranhei. Minha mãe trabalhava o dia inteiro e dificilmente alguém vinha nos visitar.
 
 Caminhei até a porta e abri. A menina que eu tinha visto na segunda, enquanto voltava do cemitério, estava ali. Naquele dia, depois de me contar sobre a sombra, ela saiu correndo quando insisti em chamar a polícia. Procurei por ela nas ruas vizinhas, mas não a encontrei.
 
-— Manu — eu disse, e foi estranho reconhecer o nome com tanta facilidade.
+— Manu?
 
-Ela não respondeu. Apenas olhou ao redor, com uma expressão de confusão tão pura que parecia dor. Ela tinha o olhar de quem tenta identificar onde está pelo cheiro do ar.
+Ela olhou ao redor, sem responder.
 
-— Como é que sabe onde eu moro? — perguntei, porque era o tipo de pergunta que eu fazia quando não sabia o que fazer.
-
-Ela arregalou os olhos.
+— Como é que sabe onde eu moro?
 
 — Eu… acho que estou me lembrando de algumas coisas — disse, levando a mão à cabeça.
 
-Apertou os olhos como se um prego lhe atravessasse a testa. Depois os abriu outra vez. Ela estava pálida. Suja de estrada. Desgastada.
+Ela apertou os olhos e tornou a abri-los. Estava pálida e suja.
 
-— Está com uma aparência horrível — eu disse, e tentei não soar como acusação. — Quer comer alguma coisa? Beber água?
+— Nossa, Manu. Quer comer alguma coisa? Beber água?
 
 — Meu nome é Manu, sou de Alvorada Alegre. É isso o que sei.
 
-Aquilo saiu como um relatório, não como conversa.
-
-— Ok. Já é um começo, Manu. Quanto a Alvorada Alegre… onde exatamente fica essa cidade? — perguntei.
+— Já é um começo. Onde fica Alvorada Alegre?
 
 — Não muito longe daqui, eu acho. Eu me lembro de estar lá e então apareci aqui. Minha cabeça está confusa. Eu realmente não sei como vim parar aqui.
 
-Observei o modo como ela falava, com a confusão de quem tenta montar um quebra-cabeça sem bordas.
-
 — Calma. Qual a última coisa de que se lembra, antes de aparecer aqui?
 
-A Manu olhou para o chão e, estranhamente, encarou o nada por alguns segundos. Eu já tinha visto gente encarar o nada, e quem faz isso está escutando. Depois ela levantou a cabeça lentamente e me olhou nos olhos.
+Manu ficou olhando pro chão por alguns segundos antes de me responder.
 
 — Eu me lembro de estar sozinha na estrada. De não poder olhar para trás. E de uma voz… me dizendo para não parar de andar.
 
-— Você veio andando da sua cidade até aqui? — perguntei, tentando não mostrar o absurdo.
+— Você veio andando da sua cidade até aqui?
 
 — Eu preciso voltar pra lá — ela disse, limpando as lágrimas com as costas da mão.
 
-Eu já sabia que ia fazer alguma coisa idiota.
+— Calma. Vem cá, vamos ver onde fica.
 
-— Acalme-se. Vamos dar um jeito. Venha comigo.
+Levei-a para dentro. Só então vi que estava descalça. Peguei o mapa de municípios e estradas da minha mãe na estante e abri no sofá.
 
-Levei-a para dentro. Só então reparei que ela estava descalça, e isso tornou tudo mais real e mais errado. Corri até a estante e achei o mapa de municípios e estradas da minha mãe. Abri no sofá e procurei Vila Velha, que de repente parecia pequena demais para conter o que a gente viveu.
-
-Ali estava: Vila Velha. Agora eu precisava encontrar Alvorada Alegre. Deslizei o dedo pelo papel, para o sul, até um ponto pequeno, quase tímido.
+Achei Vila Velha e deslizei o dedo pelo mapa, para o sul, até encontrar Alvorada Alegre.
 
 — Aqui está. Você precisa pegar a estrada sul e só sair dela quando chegar em Mairinque, na segunda saída.
 
@@ -88,15 +76,13 @@ A Manu fez menção de se levantar e ir embora.
 
 — Tá. Obrigada.
 
-Eu me levantei rápido e segurei o impulso dela com a voz.
-
 — Espera… como é que você vai para lá?
 
-— A pé — respondeu, como se isso fosse normal.
+— A pé.
 
 — Por que não vamos à polícia? Você diz que precisa voltar para casa.
 
-Ela balançou a cabeça na hora, e a recusa soou como “não posso”.
+Ela balançou a cabeça na hora.
 
 — Não… não posso ir à polícia.
 
@@ -104,37 +90,31 @@ Ela balançou a cabeça na hora, e a recusa soou como “não posso”.
 
 — Eu não sei. Só não posso. Eu já te disse que não me lembro. Mas sei que algo ruim aconteceria se eu fosse à polícia.
 
-Eu franzi o cenho. Era assim que o sobrenatural entrava na vida: não com monstros, mas com frases que carregavam a certeza de quem viu algo por dentro.
-
 — Ok. Então você veio até aqui, e agora quer voltar. E quer fazer isso tudo a pé?
 
 — Sim.
 
-Eu estava prestes a rotular aquilo como loucura quando ela disse a palavra que cortou a minha cabeça ao meio.
-
 — Kelly. Conhece ela?
 
-O meu corpo recuou antes do meu cérebro.
+Dei um passo pra trás.
 
-— Como? — eu perguntei.
+— Como?
 
 — Kelly. Você está tentando se livrar dela, não é? Dos sentimentos?
 
-Pelo jeito como perguntou, tive a impressão de que já sabia a resposta.
-
-— Por que está me perguntando isso? — eu disse, recuando mais alguns passos.
+— Por que está me perguntando isso?
 
 — Eu não sei. Eu já te disse. Minha mente está uma bagunça. Às vezes algo aparece para mim, uma ideia, e eu simplesmente falo. Mas eu tenho certeza de que minha cabeça vai ficar mais clara quando eu voltar para casa.
 
-Fiquei olhando para ela, procurando mentira na postura, no olhar, nas pausas. Não encontrei. A hipótese óbvia era que tivesse batido com a cabeça. A que eu não queria aceitar era que tivesse tido contato com alguma coisa… com alguém.
+Será que ela tinha batido a cabeça? Mas como sabia quem era a Kelly? Será que tinha visto alguma coisa?
 
-Com a Kelly.
+Será que tinha visto a própria Kelly?
 
 Pensei se a Kelly teria trazido a Manu até mim. Depois lembrei da escada da Dona Esther. Uma menina perdida aparecia justo na porta da minha casa, dizia que uma sombra a tinha seguido e agora sabia da Kelly. Eu já devia ter aprendido a desconfiar dessas coincidências.
 
 Mas e se fosse a Kelly? E se aquela fosse a única chance de falar com ela outra vez?
 
-Olhei para o mapa, depois para os pés descalços dela, e fiz as contas com raiva. Caminhar quase 80 quilômetros era insano. Eu podia levá-la no carro da minha mãe, algumas horas para ir e voltar. 
+Olhei pro mapa e pros pés descalços dela. Eram quase oitenta quilômetros! No carro da minha mãe, levaria algumas horas pra ir e voltar.
 
 — Eu te dou uma carona. Minha mãe me ensinou a dirigir. Acho que consigo te levar até lá. Além disso…
 
@@ -148,13 +128,11 @@ Passei atrás do sofá e puxei uns chinelos da minha mãe, os que ela usava dent
 
 Ela riu e tentou andar de novo. Fui buscar um copo de água e um pacote de bolachas antes de sairmos.
 
-Manu olhou para os chinelos e sorriu, agradecida. Aquilo me fez lembrar da Kelly. Eu mal conhecia a Manu e já estava preocupado com ela.
-
 — Qual seu nome? — ela perguntou.
 
 — Junior. E posso te chamar de Manu, não é?
 
-Ela assentiu e calçou. Eu corri até a cozinha e peguei a chave do carro da minha mãe, que ficava pendurada ao lado da geladeira como se a casa fosse segura.
+Ela assentiu. Corri até a cozinha e peguei a chave do carro da minha mãe, que ficava pendurada ao lado da geladeira.
 
 Antes de sair, subi ao quarto e peguei uma mochila pequena. Enfiei nela o Diário Sobrenatural, que tinha começado depois da morte da Kelly. A gaveta onde eu guardava o diário da Kelly estava vazia. A carta dela ainda estava comigo, dobrada dentro do caderno da nave. Deixei ali. Fazia tempo que eu terminara de contar aqueles dias, mas ainda abria o meu caderno quando precisava lembrar exatamente do que tinha acontecido. Não sei por que decidi levá-lo para uma viagem que, em teoria, acabaria naquela mesma tarde. Talvez porque a Manu tivesse dito o nome dela.
 
@@ -164,15 +142,13 @@ Voltei à cozinha e deixei um bilhete: Mãe, fui ajudar uma menina perdida a vol
 
 — Entra.
 
-A Manu se sentou no banco do passageiro. Eu, no do motorista, senti o peso do que estava prestes a fazer: dirigir sem habilitação, sozinho, para uma cidade de que nunca ouvira falar, com uma menina sem memória, porque ela disse o nome da Kelly como quem chama fantasma.
+Manu se sentou no banco do passageiro e eu no do motorista. Pensei pela primeira vez na quantidade de coisas erradas que estava fazendo. Nem habilitação eu tinha, pra começar.
 
-O Junior de um ano atrás nunca faria isso.
-
-Eu devia ter pensado melhor antes de agir. Só que, depois de tudo o que vivera, às vezes tomava decisões antes de sentir medo delas.
+Um ano antes eu não teria coragem de dirigir nem até a esquina sem minha mãe. Mas aquela garota sabia da Kelly.
 
 — Pode abrir os vidros se estiver com calor — eu disse, enquanto colocávamos o cinto.
 
-A Manu assentiu sem olhar para mim. Ela estava olhando para o relógio no braço.
+Manu assentiu, olhando pro relógio no braço.
 
 — O que foi?
 
@@ -186,19 +162,19 @@ Liguei o carro e soltei o freio de mão. Sem minha mãe no banco do passageiro, 
 
 — Gosta de que tipo de música?
 
-Foi a pergunta mais idiota possível para alguém que não se lembra do próprio passado. Eu percebi isso no mesmo instante.
+Bela pergunta, Junior. A garota nem sabia como tinha chegado ali.
 
 — Eu não sei. Não me lembro de nenhuma.
 
-Liguei o rádio. Caiu num rock clássico agradável, o tipo de som que fazia a gente fingir que o mundo era um lugar normal.
+Liguei o rádio. Tava tocando um rock antigo.
 
 — Vamos seguir para a estrada sul, então.
 
-As ruas de paralelepípedo vibravam sob as rodas. Sol tímido, nuvens grossas, vento do oeste. As ovelhas do Sr. José, na saída sul da cidade, corriam a favor do vento e baliam como se estivessem discutindo com o mundo. Passei pela feira. As pessoas compravam legumes, reclamavam do preço, e eu tive a sensação que me perseguia desde o ano anterior: a normalidade era uma máscara usada por gente que não tinha escolha.
+As ruas de paralelepípedo vibravam sob as rodas. Passei pelas ovelhas do Sr. José, na saída sul, e pela feira. Ainda tinha gente comprando legumes.
 
-Chegamos à estrada sul ao som de “Tempo Perdido”. Aumentei o volume sem perceber. A música parecia ironia e diagnóstico ao mesmo tempo.
+Chegamos à estrada sul ao som de “Tempo Perdido”. Aumentei o volume.
 
-— Que tal? — perguntei, tentando trazer a Manu para o mundo.
+— Que tal?
 
 — Não conheço.
 
@@ -208,7 +184,7 @@ Chegamos à estrada sul ao som de “Tempo Perdido”. Aumentei o volume sem per
 
 Aumentei o volume e comecei a cantar baixinho.
 
-A Manu parecia assustada. Eu também. Nunca tinha dirigido sozinho, e o meu medo era menos de morrer do que de errar. Peguei os óculos escuros numa caixinha ao lado do banco e coloquei. Fiquei me achando um motorista experiente por uns três segundos.
+Nunca tinha dirigido sozinho, e tinha um medo danado de fazer besteira. Peguei os óculos escuros numa caixinha ao lado do banco e coloquei. Por uns três segundos me senti um motorista experiente.
 
 — Você sempre morou lá? — ela perguntou.
 
@@ -220,7 +196,7 @@ A Manu parecia assustada. Eu também. Nunca tinha dirigido sozinho, e o meu medo
 
 — Seu pai, ele…
 
-Ela parou. Eu entendi a frase não dita.
+Ela parou.
 
 — Pelo que ele diz, tem a família dele. Uma mulher e um filho.
 
@@ -232,17 +208,15 @@ Ela parou. Eu entendi a frase não dita.
 
 — É. Um pouco.
 
-Eu nunca tinha parado para pensar nele. A ideia sempre foi um ruído distante, e ruídos distantes eram fáceis de ignorar até virarem grito.
-
-Quando chegamos à saída que eu achava ser a correta, desacelerei. Havia uma cerca de frente para a estrada, como bloqueio. Parei no acostamento e desci. Era pequena, mas clara no significado: alguém não queria carros passando. A Manu desceu atrás de mim.
+Quando chegamos à saída que eu achava ser a correta, desacelerei. Havia uma cerca bloqueando a estrada. Parei no acostamento e desci. Manu desceu atrás de mim.
 
 — E agora, passamos? — ela perguntou.
 
 — Não sei. Se a via está bloqueada, deve ser por alguma razão.
 
-— Sem problemas. Pode me deixar aqui. Eu continuo sozinha — ela disse, com uma determinação que eu não conseguia aceitar.
+— Sem problemas. Pode me deixar aqui. Eu continuo sozinha — ela disse.
 
-Olhei para a estrada, depois para o carro. Eu podia voltar, fazer o que uma pessoa sensata faria: levar a Manu para casa, ligar para alguém, fingir que aquilo era problema de adulto. Mas eu tinha um problema antigo com escolhas sensatas: elas normalmente não salvavam ninguém.
+Olhei pra estrada. Não ia deixar a menina ir sozinha no meio daquele lugar.
 
 — Olha, Manu. Eu te levo até lá. Mas vamos devagar. Se virmos algum carro da polícia, eu te deixo na estrada, porque não posso prosseguir, ok?
 
@@ -250,19 +224,17 @@ Olhei para a estrada, depois para o carro. Eu podia voltar, fazer o que uma pess
 
 Empurrei a cerca para o lado do caminho. A Manu ajudou. Voltamos ao carro e seguimos.
 
-Os campos verdes dominavam a paisagem, plantações de café e arroz. Aos poucos deram lugar a uma floresta densa e alta. A estrada virou terra. Era a única entrada para a cidade, o que já me pareceu um erro, como se o lugar tivesse sido construído para ser isolado.
+Os campos verdes, com plantações de café e arroz, deram lugar a uma floresta densa e alta. A estrada virou terra. Aquele era o único acesso à cidade que aparecia no mapa.
 
 Seguimos por quase vinte minutos quando vi um homem surgir detrás das árvores e parar bem no meio da estrada, de frente para o carro.
 
-Eu travei. Pisei no freio com força, perdi a direção por um segundo e o carro deslizou na terra antes de parar. O motor morreu.
+Pisei no freio com força. O carro deslizou na terra antes de parar e o motor morreu.
 
-Era um homem velho. Chapéu de vaqueiro. Barba falha. Roupa simples. Um rosto que carregava tempo e cansaço. A Manu estava tão assustada quanto eu. Eu soltei o cinto com a perna trêmula, puxei a mochila para o ombro e saí do carro.
+Era um velho de chapéu de vaqueiro, barba falha e roupa simples. Soltei o cinto, peguei a mochila e saí do carro.
 
 — Vocês não podem continuar — disse ele.
 
-O tipo de frase que não pede discussão, pede obediência.
-
-— Não podemos por quê? — eu perguntei, e a minha garganta secou a meio da frase. — É da polícia? Desculpe… acho que deixei meu documento em casa…
+— Não podemos por quê? É da polícia? Desculpe… acho que deixei meu documento em casa…
 
 — Não sou da polícia. Só estou dizendo que vocês não podem entrar nessa cidade.
 
@@ -270,7 +242,7 @@ O tipo de frase que não pede discussão, pede obediência.
 
 — Porque nenhum dos que entraram conseguiu sair. Alvorada Alegre agora é o inferno.
 
-Eu olhei para a Manu sem saber se era medo ou alívio o que eu sentia. Ela franziu a testa, tentando lembrar de alguma coisa.
+Olhei pra Manu. Ela franziu a testa.
 
 — Como assim um inferno? Eu vivo lá — ela disse.
 
@@ -292,19 +264,19 @@ Ele olhou para mim.
 
 — Mas por que estão proibindo? — a Manu insistiu.
 
-O velho se aproximou e parou a poucos centímetros de nós. O cheiro dele era de terra e fumo, como casa de campo.
+O velho se aproximou. Cheirava a terra e fumo.
 
 — Há coisas que vocês não entenderiam acontecendo lá dentro. Coisas ruins.
 
-Ouvimos um som ao fundo: corvos crocitando, voando num só ponto no horizonte, na direção de Alvorada Alegre. Nós três viramos para ver, e eu senti um frio subir pela coluna.
+Ouvimos corvos crocitando. Estavam voando em círculos na direção de Alvorada Alegre.
 
-Uma sombra estranha parecia cobrir o chão da estrada. Era uma sombra viva, não de nuvem. Ela vinha em nossa direção, avançando depressa, escurecendo o caminho, as plantas, as árvores, como se a própria luz estivesse sendo engolida.
+Uma sombra avançava depressa pela estrada, escurecendo o caminho e as árvores. Olhei pro céu à procura de uma nuvem. Não era isso.
 
 — Não estamos seguros aqui. CORRAM ATRÁS DE MIM! — o velho gritou, saindo da estrada e entrando na floresta.
 
-Eu e a Manu corremos atrás dele sem discutir, porque havia momentos em que o corpo decide antes da mente.
+Eu e Manu corremos atrás dele.
 
-As sombras vinham rápido. O céu pareceu escurecer como se alguém tivesse abaixado um interruptor do mundo. Eu ouvi o alarme do carro da minha mãe disparar lá atrás e, logo depois, um som de metal rangendo, algo pressionando, esmagando, deformando.
+O céu escureceu. Ouvi o alarme do carro da minha mãe disparar e, logo depois, um barulho de metal sendo amassado.
 
 O velho não corria muito rápido, então conseguimos acompanhar. Depois de alguns minutos, saímos num campo com uma pequena lagoa e uma casa à frente.
 
@@ -312,23 +284,23 @@ Ele tirou um molho de chaves do bolso, destrancou a porta com urgência e abriu.
 
 — ENTREM, RÁPIDO.
 
-Um ano atrás eu tinha vivido uma experiência horrível ao ser convidado por um estranho para entrar em sua casa, e o instinto gritou para eu não repetir o erro. Mas quando olhei para trás e vi as sombras agitando as árvores como cortinas, entrei atrás da Manu. O velho entrou por último e trancou.
+Lembrei da casa dos Marques. Tinha prometido a mim mesmo nunca mais entrar na casa de um estranho. Olhei pra trás e vi a sombra agitando as árvores. Entrei atrás da Manu. O velho trancou a porta.
 
 Havia uma lareira acesa, móveis de madeira, algumas pinturas nas paredes e uma estante cheia de discos de vinil. Na mesa, ao lado da vitrola, havia pães caseiros cobertos por um pano. As janelas estavam fechadas com tábuas. O velho pendurou o molho de chaves num prego e tornou a conferir a fechadura.
 
-Pouco depois de entrarmos, um tremor intenso fez a casa vibrar como se atingida por um vento impossível. Me agachei, assustado, poeira caindo do teto, até cessar.
+Pouco depois, a casa inteira tremeu. Me agachei e caiu poeira do teto.
 
 — O que era aquilo lá fora? — eu perguntei.
 
 — Aquilo é a razão pela qual a cidade está fechada — o homem disse, indo até uma poltrona velha e rasgada e se sentando nela.
 
-— Aquilo era um demônio? — eu perguntei, e a palavra saiu com uma naturalidade que me deu nojo de mim mesmo.
+— Aquilo era um demônio?
 
 — Por que pergunta isso? — ele indagou.
 
 — Porque eu já vi um. Lutei contra ele.
 
-A Manu olhou para mim como se eu tivesse confessado um crime.
+Manu me encarou. Ainda era estranho ter de explicar pra alguém que eu já tinha lutado contra um demônio.
 
 O velho ergueu uma sobrancelha.
 
@@ -336,7 +308,7 @@ O velho ergueu uma sobrancelha.
 
 — O nome dele era Agouro.
 
-A reação dele foi imediata. Ele virou o rosto para mim e arregalou os olhos. Eu vi pânico surgir dentro de surpresa, como se duas memórias tivessem colidido.
+Ele virou o rosto e arregalou os olhos.
 
 — De onde você é? — ele perguntou.
 
@@ -346,7 +318,7 @@ A reação dele foi imediata. Ele virou o rosto para mim e arregalou os olhos. E
 
 — Há um ano. Nós lutamos contra ele. Nós o derrotamos.
 
-— Então ele esteve lá esse tempo todo — ele disse, como se estivesse falando consigo mesmo.
+— Então ele esteve lá esse tempo todo — murmurou.
 
 — Do que está falando?
 
@@ -366,19 +338,19 @@ Ele assentiu.
 
 — Vocês o chamam de Agouro. O nome que eu conheci é Varkhel. É a mesma criatura, e eu a conheci muito antes de vocês nascerem.
 
-— O Agouro não está mais aqui — eu disse, porque eu precisava acreditar nisso. — Ele queria abrir um portal para libertar outros demônios, mas não conseguiu. Nós o derrotamos.
+— O Agouro não está mais aqui. Ele queria abrir um portal para libertar outros demônios, mas não conseguiu. Nós o derrotamos.
 
-O velho balançou a cabeça, e havia luto no gesto.
+Pollux balançou a cabeça.
 
 — Nós também achamos que tínhamos acabado com ele. — O velho esfregou a testa. — Essas sombras vieram de algum lugar. O Varkhel é muito mais poderoso do que as criaturas que rondam a cidade. Poucos teriam força para atraí-las até aqui. Não sei se foi ele, mas eu não contaria com a morte dele.
 
-E o som veio. Um grito forte, distante, se aproximando. Ele cresceu rápido até chegar perto da porta e fazê-la tremer, como se algo estivesse tentando arrombá-la.
+Ouvimos um grito distante que foi ficando mais alto até a porta começar a tremer.
 
 — O que foi isso? — a Manu perguntou.
 
 — Espectros — o velho disse. — Partes malignas dos espíritos que são deixadas para trás. Eles vêm do mundo todo e estão se reunindo ao redor de Alvorada, vivendo na sombra que a circula. Há algum mal lá dentro, e os espectros o sentem. Por isso estão aqui.
 
-Eu olhei para a porta e depois para as paredes, tentando encontrar um ponto seguro para o olhar, e vi uma das pinturas. Uma garota, com laço na cabeça, retratada de um modo tão bem-feito que parecia uma pessoa presa dentro de tinta.
+Olhei para as paredes. Uma das pinturas me chamou a atenção: o retrato de uma garota com um laço na cabeça. Era muito bem-feito.
 
 — Quem é você? — eu perguntei, voltando ao velho.
 
@@ -404,19 +376,13 @@ Ele assentiu.
 
 — É de lá que eles vêm. Aqui encontram o que procuram: gente viva e mortos que ainda não descansaram. Alimentam-se dos dois. Há muito tempo que aparecem entre nós, embora quase ninguém sobreviva para contar.
 
-Ele falava com a certeza de quem repetiu aquela história mil vezes na cabeça.
-
 — Os mais fortes não atravessavam sozinhos. Mandavam outros em seu lugar. Até que, quarenta e cinco anos atrás, um grupo de jovens tentou falar com eles. Achavam que estavam no controle. Trouxeram um dos piores para cá.
-
-Eu já sabia a resposta antes de perguntar, e mesmo assim perguntei.
 
 — O Agouro?
 
 — Ele já recebeu nomes que não pertencem a nenhuma língua que eu conheça. As histórias dos vivos misturaram essas criaturas a lendas e religiões antigas, mas nunca contaram a verdade toda. Eu o conheci de outro jeito. E ele nunca tinha caminhado livremente entre nós. Não até aquele dia em Alvorada.
 
-Em Alvorada.
-
-— Foi você — eu disse, mais como constatação do que acusação. — Você foi um dos jovens que o soltou.
+— Você foi um dos jovens que o soltou?
 
 — Eu estava lá, sim. — Ele se ajeitou na poltrona. — Éramos nove. Uma semana depois, sobraram três de nós.
 
@@ -428,7 +394,7 @@ Ele ficou um tempo olhando para a lareira.
 
 — Quando nos livramos daquela criatura, achei que teríamos paz. Passei muito tempo sem notícia dela. Mas de vez em quando alguém contava uma história e eu voltava a pensar nisso.
 
-Eu juntei as peças do que ele dizia com as minhas.
+Fiz as contas.
 
 — Ele voltou há trinta anos — eu disse. — Em Vila Velha. Ele usou uma família para se fortalecer, junto a outros demônios menores. E depois de trinta anos se fortalecendo, ele agiu no ano passado. Eu perdi minha amiga enquanto lutávamos contra ele.
 
@@ -448,74 +414,66 @@ Ele se levantou, estralou o pescoço e foi até o fundo da casa, onde havia uma 
 
 — Vou me deitar. Se quiserem comer algo, tem biscoitos no armário e um suco de melancia na geladeira. Se quiserem descansar, tem um quarto vazio ao fundo com uma cama e dois colchões. Forrem um ao chão e durmam cada um em um. E em hipótese alguma saiam antes de amanhecer.
 
-Eu não respondi. Só a Manu agradeceu. Eu ainda estava processando tudo: o Refúgio das Sombras, o Agouro existindo de alguma forma, as visões, o professor Caetano, a faca, a minha mãe morta na minha cabeça.
+Só Manu agradeceu. Fiquei pensando no que ele havia dito sobre o Agouro. Será que tinha alguma relação com o que eu vinha vendo em casa? E a faca? E o professor Caetano?
 
-— Minha mãe vai ficar maluca — eu disse à Manu, tentando me agarrar num problema simples. — Quando ela ver que eu não voltei para casa e sumi com o carro dela. Eu estou ferrado.
+— Minha mãe vai ficar maluca, Manu. Quando vir que eu não voltei e sumi com o carro dela, eu estou ferrado.
 
-— Junior, talvez estejamos no apocalipse — a Manu disse, com uma lógica fria que me irritou pela sensatez. — Acha mesmo válido se preocupar com isso?
+— E se aquela coisa ainda estiver lá amanhã? — Manu perguntou.
 
-Se o mundo acabasse, ninguém mais me cobraria a morte da Kelly.
+— Não sei. Espero que o carro ainda funcione.
 
-— Tem razão. Amanhã eu explico tudo para ela. Quer dizer… não sei como vou explicar. Até onde eu sei, só os mais novos conseguem compreender o que envolve demônios…
+Manu sentou numa cadeira perto da mesa.
 
-Quando eu disse isso, a dúvida se abriu como um buraco: como o Pollux sabia? No ano anterior, descobrimos que os demônios afetavam mais a mente dos mais velhos, os confundindo, os impedindo de perceber. Quanto mais velho, mais suscetível. E o Pollux era mais velho. E ainda assim ele estava lúcido, inteiro, articulado.
-
-A Manu sentou numa cadeira perto da mesa, esfregando a testa.
+— E você? Lembrou de mais alguma coisa? — perguntei.
 
 — Eu tento lembrar, mas não consigo. Lembro de alguns rostos… — Ela esfregou a testa. — Aquilo lá fora me deu muito medo.
 
 — Você não viu nem metade do que essas coisas conseguem fazer. — Assim que falei, me arrependi.
 
-Ela me olhou aflita.
-
 — Então não me conta o resto.
 
-— Desculpe — eu ri, quase sem humor. — Vou me deitar um pouco. Pode dormir na cama. Eu durmo no chão.
+— Desculpe. Vou me deitar um pouco. Pode dormir na cama. Eu durmo no chão.
 
-Ela sorriu. Fui para o quarto ao fundo, mas antes de entrar o instinto, o mesmo que ignorei um ano atrás, pediu para eu não ser idiota. Fui até a cozinha do Pollux, abri gavetas, encontrei um facão grande e o escondi embrulhado num pano por dentro da roupa, como se fosse possível esconder a realidade com tecido.
+Antes de ir pro quarto, fui até a cozinha do Pollux. Depois do que aconteceu na casa dos Marques, não queria ficar desarmado. Encontrei um facão grande, embrulhei num pano e o escondi por dentro da roupa.
 
 O quarto era apertado, de janelas bloqueadas e chão empoeirado. Abri o armário: vazio, exceto por roupa de cama. Peguei um cobertor.
 
-Arrastei um colchão para o chão, deitei e me cobri. Deixei lençol e cobertor para a Manu na cama. Só então percebi o quanto estava cansado, carregando um ano inteiro dentro do corpo como chumbo.
+Arrastei um colchão para o chão, deitei e me cobri. Deixei lençol e cobertor para Manu na cama.
 
-Não demorou dez minutos para os pensamentos virarem sonho.
+Acabei dormindo.
 
-Eu abri os olhos.
+Abri os olhos. Estava na minha cama, em casa. Tentei me levantar e não consegui. Só conseguia mexer os olhos. A porta do quarto estava entreaberta.
 
-Eu estava na minha cama, em casa, e a primeira coisa que eu senti foi um erro: eu não conseguia mexer o corpo. Nem um músculo. Só os olhos. Olhei ao redor. Quarto silencioso. Porta entreaberta. Tentei levantar, não consegui. Senti pânico subir: respiração rápida, coração disparado, garganta apertada.
+A porta começou a abrir devagar. Vi uma sombra no chão, mas não consegui ver ninguém do outro lado.
 
-A porta começou a se mover lentamente, como se alguém a empurrasse com a ponta dos dedos. Eu vi uma sombra no chão. Alguém estava entrando. Quando a porta abriu mais, não havia ninguém do outro lado.
+Ouvi sussurros cada vez mais perto. Mexi os olhos, tentando descobrir de onde vinham.
 
-E mesmo assim eu sabia que havia alguma coisa ali.
+Ouvi estalos perto do ouvido, parecidos com os de ossos quebrando. A sombra no chão escureceu. As janelas e a porta começaram a se fechar.
 
-Ouvi vozes. Sussurros distantes, se aproximando aos poucos, como se atravessassem a parede. Eu tentava mover os olhos para achar a origem, mas o som estava em todo lado.
+Olhei pro espelho pequeno da mesa do computador. Vi alguma coisa acima de mim, perto do teto.
 
-Então ouvi estalos perto do meu ouvido. Estalos pequenos, como ossos finos partindo. A sombra no chão escureceu. As janelas e portas pareceram se fechar sozinhas, e o quarto ficou mais escuro do que devia.
+Duas gotas caíram na minha bochecha. Escorreram até os lábios. O líquido era gelado e viscoso. Tentei me mexer de novo.
 
-Eu virei os olhos para o pequeno espelho na mesa do computador. Eu não conseguia ver muito bem, mas havia algo acima de mim. Algo… pendurado no teto, talvez, ou parado no ar.
+Senti mãos grandes apertando minha cabeça. Tentei gritar, abrir a boca, me mexer, mas não consegui.
 
-Senti duas gotas caírem na minha bochecha. O líquido escorreu pelo rosto e chegou aos lábios. Era viscoso, gelado, como se não tivesse temperatura humana. Tentei me mexer, mas não consegui.
+Acordei.
 
-Então senti mãos no meu rosto, na minha cabeça, apertando. Mãos grandes. Eu quis gritar, mas a boca não abria. O ar não entrava. O corpo não obedecia. E eu tive a certeza desesperadora de que aquele era o tipo de morte que ninguém encontra.
-
-Então eu acordei.
-
-Me sentei puxando ar como se tivesse estado submerso. O quarto estava escuro, e eu não estava em casa. Eu estava na casa do Pollux. O cobertor e o lençol da Manu estavam na cama exatamente como eu deixei.
+Me sentei ofegante. O quarto estava escuro. Eu estava na casa do Pollux. O cobertor e o lençol da Manu continuavam na cama exatamente como deixei.
 
 — Manu? — eu chamei.
 
 Silêncio. A lareira tinha apagado. Me levantei e fui à sala. Tudo quieto. Olhei para o outro quarto e vi os pés do Pollux na cama. Ele ainda estava deitado.
 
-Mas a Manu não estava.
+Manu não estava.
 
-E havia uma coisa diferente, um detalhe que quebrava a ordem: a porta da casa estava aberta.
+A porta da casa estava aberta.
 
 O Pollux não tinha trancado?
 
 — Manu? — eu disse, correndo até a porta, mas parei antes de sair.
 
-O frio lá fora bateu como memória, daquele que sempre avisava antes dos olhos verem.
+Fazia um frio danado lá fora.
 
-Eu avancei um passo para fora e vi.
+Dei mais um passo.
 
-Um ser escuro, flutuando, com bordas que se moviam no ar como fumaça. A presença era calma e serena, o que tornava tudo pior, porque não havia pressa, havia certeza. O rosto esquelético tinha pele fina, ressecada e escura, colada aos ossos. Fios longos de cabelo branco caíam sobre os ombros. Os dedos compridos, articulados, parecidos com garras, se erguiam na minha direção como se ele estivesse medindo o espaço entre nós.
+Um ser escuro flutuava diante da casa. As bordas do corpo se moviam feito fumaça. A pele escura e ressecada estava colada aos ossos do rosto. Os cabelos brancos caíam sobre os ombros e os dedos compridos pareciam garras. Ele ergueu a mão na minha direção.

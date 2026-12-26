@@ -14,7 +14,7 @@ Havia algo errado na voz. Cairon nunca chamava ninguém daquele jeito. Chamava p
 
 — Conversar sobre o quê?
 
-— Não disseram. — Cairon olhou rapidamente para os dois homens e voltou a olhar para Kalan, com uma preocupação que não combinava com o que se reservava a um ladrão, ou a um homem perigoso. — Vá com eles. Não dê motivo.
+— Não disseram. — Cairon olhou rapidamente para os dois homens e voltou a olhar para Kalan, com uma preocupação que ninguém gastava com um ladrão ou um homem perigoso. — Vá com eles. Não dê motivo.
 
 Cairon já mandava Naro assumir a plataforma. Kalan ficou parado com as mãos sujas de pó de grão.
 
@@ -38,7 +38,7 @@ Kalan viu a mulher guardar o frasco junto ao peito, aliviada, e uma criança ter
 
 A sala onde o deixaram não tinha janelas, só uma mesa comprida, alguns bancos e uma lamparina que iluminava menos do que deveria. Kalan esperou até que os braços começassem a doer de um jeito diferente da dor do trabalho. A porta se abriu, e um homem entrou com os dois guardas que tinham ido à casa de Maruva. Kalan reconheceu os rostos, e algo no estômago se apertou ao vê-los ali, longe das ruas onde os encontrara pela primeira vez.
 
-O homem se sentou do outro lado da mesa sem se apresentar, como se soubesse que Kalan já entenderia quem ele era só pela cabeça raspada e pela cicatriz fina no centro da testa, pela forma como organizou os papéis à sua frente antes de erguer os olhos.
+O homem se sentou do outro lado da mesa sem se apresentar, certo de que Kalan entenderia quem ele era só pela cabeça raspada e pela cicatriz fina no centro da testa, pela forma como organizou os papéis à sua frente antes de erguer os olhos.
 
 — Hadris da Raiz — disse, por fim, quando terminou de organizar os papéis do jeito que queria. — Você é Kalan, de Maruva, residente sob a responsabilidade registrada de Karesis.
 
@@ -74,7 +74,7 @@ Hadris apoiou as mãos na mesa e aproximou o registro.
 
 — Não temos testemunha de que você pegou a caixa — concordou Hadris. — Mas você tinha motivo para esconder os registros. Foi visto na Casa naquela manhã, e logo depois eles desapareceram. Não é pouca coisa.
 
-Ouvindo o próprio caso ser narrado por outra pessoa, Kalan percebeu o rastro que deixara até a caixa escondida no caixote de grãos. Hadris não tinha uma testemunha do furto, mas sabia a quem pressionar.
+Ouvindo o próprio caso ser narrado por outra pessoa, Kalan percebeu o rastro que deixara até a caixa escondida no caixote de grãos.
 
 — Se foi coincidência, teve um azar extraordinário — disse Hadris, levantando-se. — Pense no que quer nos contar. Ainda há alguém que deseja conversar com você.
 
@@ -82,7 +82,7 @@ Ouvindo o próprio caso ser narrado por outra pessoa, Kalan percebeu o rastro qu
 
 O homem que entrou depois não se apresentou como autoridade, nem precisou. Kalan soube quem era antes mesmo de a porta se fechar: a cabeça raspada, o rosto tão magro que os ossos pareciam mais próximos da pele do que deveriam, os olhos afundados num escuro que a lamparina não alcançava. O Sumo Vigia se movia devagar, como um homem que já tinha decidido há muito tempo que o tempo lhe pertencia.
 
-Não se sentou do outro lado da mesa. Atravessou a sala e se ajoelhou diante de Kalan, os joelhos velhos assentando no chão de pedra, como se aquele gesto (um homem daquela idade, daquela posição, dobrando o corpo diante de um trabalhador do cais) custasse tão pouco que valia a pena gastá-lo ali. Ficou perto o suficiente para que Kalan sentisse o cheiro de incenso preso nas dobras da roupa azul-negra.
+Não se sentou do outro lado da mesa. Atravessou a sala e se ajoelhou diante de Kalan, os joelhos velhos assentando no chão de pedra. Um homem daquela idade e daquela posição dobrava o corpo diante de um trabalhador do cais e fazia parecer que não custava nada. Ficou perto o suficiente para que Kalan sentisse o cheiro de incenso preso nas dobras da roupa azul-negra.
 
 — Está com medo, meu filho? — A voz do Sumo Vigia era rouca, quase um murmúrio. — Não precisa ter vergonha. Ainda pode pedir ajuda à Raiz.
 
@@ -112,7 +112,7 @@ O Sumo Vigia inclinou a cabeça, e por um instante pareceu genuinamente interess
 
 Ele caminhou até a porta e parou ali, sem se virar de novo.
 
-— Eu não vou até Maruva, Kalan. Não preciso. — Havia algo quase gentil ainda na voz, mas também, por baixo, uma certeza absoluta do próprio poder, do tipo que não precisa ser demonstrada porque nunca foi questionada. — Hadris vai. E o que Hadris encontrar lá vai chegar até mim de qualquer forma, esteja eu sentado aqui ou não.
+— Eu não vou até Maruva, Kalan. Não preciso. — Havia algo quase gentil ainda na voz, mas também, por baixo, uma certeza absoluta do próprio poder. — Hadris vai. E o que Hadris encontrar lá vai chegar até mim de qualquer forma, esteja eu sentado aqui ou não.
 
 A porta se fechou. Kalan ficou sozinho por um tempo que não soube medir, tentando não pensar na sensação dos dedos frios ainda presos na própria pele, tentando construir na cabeça a imagem de Karesis em casa, sóbrio o suficiente, capaz de aparecer diante de qualquer autoridade e dizer as palavras certas pela primeira vez em muito tempo.
 
@@ -130,11 +130,11 @@ Foi Tair quem abriu, e o rosto dele mudou de expressão três vezes em menos de 
 
 — Ele... — Tair olhou para dentro, como se esperasse encontrar a resposta ali, entre as paredes. — Ele estava aqui ontem à noite. Foi dormir. Eu não... não sei quando saiu.
 
-Kalan sentiu o chão do próprio plano rachar sob os pés. Empurrou a porta um pouco mais, como se um segundo olhar pudesse produzir Karesis sentado em algum canto, mas a casa mostrava exatamente o que Tair dizia: nenhum sinal dele, nenhuma bota úmida perto da porta, nenhuma garrafa pela metade sobre a mesa. Era sempre assim. Karesis desaparecia sem aviso havia meses, cheirando a zírrio e bebida quando voltava, e nunca escolhia ficar exatamente no dia em que ficar significava alguma coisa.
+Kalan sentiu o chão do próprio plano rachar sob os pés. Empurrou a porta um pouco mais, à procura de Karesis em algum canto, mas a casa mostrava exatamente o que Tair dizia: nenhum sinal dele, nenhuma bota úmida perto da porta, nenhuma garrafa pela metade sobre a mesa. Era sempre assim. Karesis desaparecia sem aviso havia meses, cheirando a zírrio e bebida quando voltava, e nunca escolhia ficar exatamente no dia em que ficar significava alguma coisa.
 
 — Ele tava aqui ontem — insistiu Kalan, olhando de Hadris para a porta. — Sempre volta. Pode ter ido pro rio, pode...
 
-— Talvez — cortou Hadris, sem crueldade particular na voz, só com a frieza de quem já viu aquele exato tipo de esperança falhar antes. — Se Karesis estivesse aqui, disposto a se apresentar como responsável, poderíamos discutir uma multa, uma repreensão formal, algo que essa casa já conhece. Sem ele, não há ninguém aqui com autoridade reconhecida para assumir nada em nome dela. E uma casa sem responsável presente, diante de uma acusação como essa, fica... exposta.
+— Talvez — cortou Hadris, sem crueldade, com a frieza de quem já vira aquele tipo de esperança falhar. — Se Karesis estivesse aqui, disposto a se apresentar como responsável, poderíamos discutir uma multa, uma repreensão formal, algo que essa casa já conhece. Sem ele, não há ninguém aqui com autoridade reconhecida para assumir nada em nome dela. E uma casa sem responsável presente, diante de uma acusação como essa, fica... exposta.
 
 A palavra pareceu maior do que o resto da frase, e Kalan viu, no rosto de Tair, que ele também tinha sentido o peso dela.
 
@@ -168,7 +168,7 @@ Era a mesma mentira de antes, mais gasta agora, mais fina, e Kalan sentia o quan
 
 Kalan olhou para Tair. O rapaz tremia tanto que mal conseguia manter a mão estendida na direção do caixote.
 
-Hadris olhou para o canto que Tair apontava, e depois para Kalan, e não precisou perguntar mais nada. Atravessou a sala até o caixote de grãos vazio, agachou-se diante dele e passou os dedos pela madeira até encontrar a tábua que Kalan mesmo reforçara com cuidado excessivo, como se cuidado excessivo pudesse compensar o resto de tudo o que tinha feito errado.
+Hadris olhou para o canto que Tair apontava, e depois para Kalan, e não precisou perguntar mais nada. Atravessou a sala até o caixote de grãos vazio, agachou-se diante dele e passou os dedos pela madeira até encontrar a tábua que Kalan mesmo reforçara com cuidado excessivo, o único cuidado que tivera em tudo aquilo.
 
 Ergueu o fundo falso.
 

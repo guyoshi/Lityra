@@ -26,7 +26,7 @@ Dizia-se que ela saíra sozinha pela passagem menor, coberta de sangue e sem esp
 
 Alguns juravam que Kaelina ameaçara Nynestra com fome. Outros diziam que oferecera a própria vida em troca da retirada. Havia quem afirmasse que Kharvok se ajoelhara, embora centenas de homens tivessem visto que isso jamais acontecera.
 
-Kaelina não corrigira o pensamento de ninguém. Nem mesmo o Conselho sabia o que fora dito diante das muralhas.
+Kaelina não corrigira o pensamento de ninguém.
 
 Varron havia perguntado duas vezes durante os dias anteriores. Lurok perguntara de maneira mais cuidadosa. Maelis solicitara as palavras exatas para os registros. Kaelina recusara a todos.
 
@@ -110,7 +110,7 @@ Maelis escreveu. O som do estilete atravessou a Câmara.
 
 — Alyra ainda é soberana? — perguntou Lurok.
 
-A satisfação escondida apareceu de novo em seu olhar. Não era grande. Lurok era cuidadoso demais para celebrar abertamente a queda de alguém que ainda respirava. Mesmo assim, Kaelina viu a memória da noite em que ele fora expulso daquela mesma sala. “Está tentando sobreviver à própria covardia. Faça isso fora da minha mesa.” Agora era Alyra quem permanecia do lado de fora.
+A satisfação escondida apareceu de novo em seu olhar. Era pouca. Lurok era cuidadoso demais para celebrar abertamente a queda de alguém que ainda respirava. Mesmo assim, Kaelina viu a memória da noite em que ele fora expulso daquela mesma sala. “Então vá se explicar lá fora. Não na minha mesa.” Agora era Alyra quem permanecia do lado de fora.
 
 — Até esta Mesa decidir — respondeu Odran.
 
@@ -132,7 +132,7 @@ Varron tocou a cicatriz do olho ausente.
 
 O silêncio pesou sobre Iressa. Maelis ergueu outra tábua.
 
-— Há cinquenta e sete testemunhas identificadas para a morte do Fendelar, e o ataque de Alyra à irmã. Isso sem contar que ela tentou ferir Cal Kadrir quando fugiu da fortaleza até o cais. Guardas, moradores do Anel Baixo, homens do cais e membros dos Homens das Areias. Todas concordam que Kaelina concedeu passagem, que os guardas baixaram as armas e que o Fendelar caminhava em direção ao cais quando foi atingido pelas costas por uma flecha disparada por Alyra. E que a irmã avançou para cima de Kaelina e tentou matá-la.
+— Há cinquenta e sete testemunhas identificadas para a morte do Fendelar, e o ataque de Alyra à irmã. Isso sem contar que ela tentou ferir Cal Kadrir quando fugiu da fortaleza até o cais. Guardas, moradores do Anel Baixo, homens do cais e membros dos Homens das Areias. Todas concordam que Kaelina concedeu passagem, que os guardas baixaram as armas e que o Fendelar caminhava em direção ao cais quando foi atingido pelas costas por uma flecha disparada por Alyra.
 
 — A Lei do Portão não se aplica dentro da cidade durante uma invasão — disse Brokan.
 
@@ -318,7 +318,7 @@ Lurok virou-se para Kaelina.
 
 — Soberana. Seu pai não teria poupado Lirron só porque era alguém próximo. A lei precisa valer também para Alyra.
 
-Kaelina sentiu o nome do pai pousar sobre seus ombros outra vez. Quando hesitava, perguntavam o que Orionus faria. Se propunha paz, lembravam suas punições. Se defendia castigo, lembravam os anos sem guerra. A memória de Orionus servia a qualquer argumento.
+Kaelina sentiu o nome do pai pousar sobre seus ombros outra vez.
 
 Maelis organizou duas tábuas diante de si.
 
@@ -380,7 +380,7 @@ Maelis marcou os votos.
 
 — Resultado: sete pela execução. Cinco pelo exílio.
 
-A decisão estava tomada. A Mesa da Raiz havia escolhido a morte de Alyra Polar. Por alguns instantes, ninguém falou. Maelis colocou a tábua no centro da Mesa. A decisão estava registrada. Agora alguém precisaria executá-la.
+A Mesa da Raiz havia escolhido a morte de Alyra Polar. Por alguns instantes, ninguém falou. Maelis colocou a tábua no centro da Mesa. A decisão estava registrada. Agora alguém precisaria executá-la.
 
 — A decisão deve ser confirmada pela soberania para execução.
 
@@ -492,7 +492,7 @@ Brokan levantou-se. Os guardas junto à parede moveram as mãos para as armas. K
 
 — Apenas quem tentar retirar Alyra dos aposentos de cura para executá-la.
 
-Kadrir ergueu dois dedos, num gesto curto. Dois guardas deixaram a parede e se posicionaram junto à saída que levava à ala de cura. Não perguntou a Alyra. Não procurou a cadeira vazia dela. Apenas cumpriu a ordem.
+Kadrir ergueu dois dedos, num gesto curto. Dois guardas deixaram a parede e se posicionaram junto à saída que levava à ala de cura.
 
 — A sentença foi votada.
 
@@ -524,7 +524,7 @@ Kadrir sustentou seu olhar.
 
 — Fui erguido para proteger a soberania.
 
-Não perguntou quando ele decidira.
+Varron não perguntou quando ele tinha decidido.
 
 — Alyra Polar perde, a partir deste momento, o título de soberana, o direito de dar ordens em nome de Kaendar, terras ligadas à Dinastia, proteção permanente dos guardas Polar e qualquer direito de retorno sem autorização da Mesa ou da soberania vigente — declarou Kaelina. — Será exilada com a criança por nascer depois que os curandeiros prepararem os curativos e a carroça de viagem. Não vou esperar que as feridas desapareçam. A Ramagem lhe será lavada antes que deixe a fortaleza.
 
@@ -638,8 +638,6 @@ Iressa aproximou o rosto, falando baixo o suficiente para que os outros não esc
 
 Kaelina sustentou o olhar. Iressa saiu sem se curvar. Lurok curvou-se o dobro do necessário.
 
-Kaelina viu Lurok curvar-se mais do que antes. A mudança de poder já alterava o comportamento da Mesa.
-
 Alyra estava acordada quando Kaelina entrou.
 
 Os aposentos de cura cheiravam a sal, óleo, ervas queimadas e carne tratada. Panos cobriam uma mesa inteira. Bacias com água avermelhada esperavam ser levadas. Uma curandeira mantinha instrumentos pequenos sobre o fogo, enquanto outra trocava as faixas da mão destruída.
@@ -704,6 +702,10 @@ Alyra fechou o olho.
 
 Kaelina não respondeu. O nome dele permaneceu entre as duas.
 
+— Ele me contou do Yvenn — disse Alyra, sem abrir o olho. — Na noite do cerco, na Câmara do Primeiro Abrigo. Eu podia ter chamado os guardas ali mesmo, eles estavam do outro lado da porta. Fiquei com ele. E ia ficar calada pelo resto da vida, se você quer saber.
+
+Kaelina apoiou a mão no pé da cama. A Mesa votara sem aquilo. Ela também.
+
 — Você perdeu o título, as terras e o direito de retorno — disse Kaelina. — Sairá assim que conseguir viajar. Levará comida, água, roupas, curativos e o necessário para a criança. Não levará guarda permanente, símbolo soberano nem selo Polar. É mais do que a Mesa decidiu.
 
 — Não quero tua generosidade.
@@ -724,11 +726,9 @@ Alyra ficou imóvel. Depois falou devagar:
 
 Kaelina olhou para a mão enfaixada.
 
-— Não há nada limpo aqui.
+— Não há nada limpo aqui. Eu poderia ter deixado que a matassem.
 
 Alyra moveu a cabeça sobre o travesseiro.
-
-— Eu poderia ter deixado que a matassem.
 
 — Não. Você podia ter respeitado a votação. Preferiu decidir por todos porque não aceitava que me matassem sem a tua permissão.
 
@@ -820,7 +820,7 @@ Parou junto à água, a corrente já voltava a parecer água. Então abriu a mã
 
 Kaelina esperou sentir arrependimento, mas sentiu apenas a falta do peso. Na manhã seguinte, procurou Marken. A última vez que o vira fora no esconderijo de Ylvena. O quarto da galeria oeste estava vazio. A cama continuava quase intacta. Pigmentos, tábuas e panos permaneciam espalhados pelo chão. Algumas pinturas haviam sido retiradas da parede e organizadas junto ao canto, como se o rapaz tivesse escolhido quais memórias deixaria para trás.
 
-Kaelina encontrou a terra partida sob um céu vazio. A mulher de uma perna só diante da fogueira. A criança recém-nascida junto a uma mulher pálida e um homem ajoelhado. A torre caída entre poeira. Cal Edran morto diante de fumaça e fogo. Kaendar em chamas. Ela levou a última até a janela.
+Kaelina encontrou entre elas a terra partida sob um céu vazio. A mulher de uma perna só diante da fogueira. A criança recém-nascida junto a uma mulher pálida e um homem ajoelhado. A torre caída entre poeira. Cal Edran morto diante de fumaça e fogo. Kaendar em chamas. Ela levou a última até a janela.
 
 A fortaleza pintada era parecida com Kaendar, mas não era a cidade que sobrevivera àquela guerra. Os anéis apareciam maiores. As muralhas, mais altas. O Rio Grande corria negro ao lado de torres que ainda não existiam. O fogo não entrava pelo cais nem atravessava telhados do Anel Baixo. Mas nascera de dentro.
 
@@ -830,7 +830,7 @@ Durante muitos ciclos, passaria diante daquela galeria e lembraria o jovem estra
 
 ---
 
-Nos vinte ciclos do sol que se seguiram, Kaelina governou Kaendar sem dividir a soberania. Em cada manhã de ato público, o pintor de Kaendar passou a refazer a Ramagem num único rosto. Os primeiros anos foram de reconstrução.
+Nos vinte ciclos do sol que se seguiram, Kaelina governou Kaendar sem dividir a soberania. Em cada manhã de ato público, o pintor de Kaendar passou a refazer a Ramagem num único rosto.
 
 A reconstrução começou devagar. Nos primeiros tempos, Brokan mandou aproveitar ferragens das portas destruídas e armas que não voltariam às mãos de seus donos. Pedreiros reparavam primeiro as passagens que permitiam levar comida e água aos anéis. Casas ainda abertas ao vento esperaram enquanto o cais recebia madeira e os depósitos voltavam a ter teto. Kaelina ouviu reclamações de quem perdera tudo e não aceitava que uma corrente de portão fosse consertada antes de uma parede de casa. Não havia material nem mãos suficientes para todos ao mesmo tempo.
 
@@ -849,8 +849,6 @@ Não foram vinte ciclos de paz. Os Tondrar não esqueceram as mortes nem a quebr
 Mas acima de tudo, Kaendar cresceu. Novas casas ocuparam espaços além dos antigos anéis. As muralhas foram ampliadas. Os portões multiplicaram-se. Mercadores atravessaram a Garganta trazendo grão, sal, peixe, couro, metal e histórias. Crianças que haviam passado a noite da guerra escondidas sob mesas cresceram acreditando que Kaelina saíra sozinha diante de um exército e fizera milhares de homens recuarem apenas com a voz.
 
 Kaelina nunca corrigiu a história. Às vezes, antes de entrar na Câmara, lembrava-se de Cal Edran: “Um título novo não endurece os ossos. Só pendura peso neles.” O título nunca se tornou leve.
-
-Ela apenas aprendeu a carregá-lo sem perguntar ao túmulo de Orionus onde deveria pisar.
 
 Durante vinte ciclos, a cidade chamou aquilo de estabilidade, os cronistas de reconstrução, os conselheiros de governo.
 

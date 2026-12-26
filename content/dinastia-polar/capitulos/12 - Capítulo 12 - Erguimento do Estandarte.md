@@ -46,15 +46,15 @@ Vetarius ficou em silêncio por um momento que se esticou mais do que deveria. O
 
 — Eu não disse que ele fez certo. Perguntei quanto tempo levamos.
 
-Amaric hesitou só um instante antes de responder, como quem já sabe que a resposta vai doer de dois jeitos diferentes ao mesmo tempo.
+Amaric hesitou só um instante antes de responder.
 
 — Quatro minutos. Talvez cinco, até a ala leste fechar de verdade.
 
 — É muito — disse Vetarius.
 
-Vetarius voltou-se para Amaric e começou a exigir explicações: o portão da ala leste demorara demais para fechar, um guarda saíra sem a própria lança e a primeira patrulha levara minutos para chegar ao jardim.
+Vetarius voltou-se para Amaric e começou a exigir explicações sobre o portão lento, a lança esquecida e a demora da primeira patrulha.
 
-Caeren ficou parado onde estava, ainda respirando um pouco rápido do riso, olhando o pai discutir a própria falha de segurança como se ele já não estivesse mais no jardim.
+Caeren ficou parado onde estava, ainda respirando um pouco rápido do riso, esquecido no jardim enquanto o pai discutia a própria falha de segurança.
 
 Kerath ficou onde estava também, a espada ainda na mão, e foi a única que continuou olhando para o menino em vez do soberano. Ele não parecia envergonhado. Parecia atento, contando por dentro alguma coisa que os adultos ao redor ainda não tinham dito em voz alta.
 
@@ -70,7 +70,7 @@ Mestre Orvath o encontrou num dos salões menores, de passagem entre lugares mai
 
 — Está pronta — disse, desembrulhando a lâmina sobre uma mesa estreita perto da janela, deixando a luz da manhã correr por ela antes de dizer qualquer outra coisa. — Levou mais tempo do que eu queria, mas está pronta.
 
-A lâmina brilhava de um jeito que Dareth não via nela havia muito tempo. Orvath tinha limpado cada centímetro, realinhado o que o tempo desalinhara. Mas as marcas continuavam lá: um entalhe fino perto da base que Dareth conhecia de memória, uma mancha mais escura que nunca saía de todo por mais que fosse polida, o desgaste irregular na empunhadura onde décadas de mãos, a dele principalmente, tinham deixado forma própria na madeira.
+A lâmina brilhava de um jeito que Dareth não via nela havia muito tempo. Orvath tinha limpado cada centímetro, realinhado o que o tempo desalinhara. Mas as marcas continuavam lá: um entalhe fino perto da base que Dareth conhecia de memória, uma mancha mais escura que nunca saía de todo por mais que fosse polida, o desgaste irregular na empunhadura onde ciclos e ciclos de mãos, a dele principalmente, tinham deixado forma própria na madeira.
 
 — Ainda consigo tirar um pouco mais disso aqui — comentou Orvath, tocando o entalhe com a ponta do dedo, um convite mais do que uma sugestão. — Não muito. Mas dava pra deixar mais apresentável.
 
@@ -84,7 +84,7 @@ A armadura veio depois, peça por peça, com Orvath supervisionando cada ajuste.
 
 As primeiras versões que Orvath lhe mostrara dias antes tinham peças cerimoniais demais, dravenito demais, um elmo emplumado que Dareth recusara só de olhar. O que sobrava agora era funcional o bastante para um homem que ainda pretendia se mover como soldado, não como estátua.
 
-Orvath ajustou as últimas fivelas e afastou-se para ver o conjunto. A armadura trazia novamente o símbolo Polar sobre o peito de Dareth. Ele movimentou o ombro, testou a luva refeita e tentou não pensar em quantos anos fazia que vestira tudo aquilo pela última vez.
+Orvath ajustou as últimas fivelas e afastou-se para ver o conjunto. A armadura trazia novamente o símbolo Polar sobre o peito de Dareth. Ele movimentou o ombro, testou a luva refeita e tentou não pensar em quantos ciclos fazia que vestira tudo aquilo pela última vez.
 
 — Está apertando aqui? — perguntou Orvath, ajustando uma tira sobre o ombro.
 
@@ -138,7 +138,7 @@ Aqui, o grito predominante continuava sendo o mesmo de antes.
 
 Dareth viu uma mulher erguer uma criança sobre os ombros. O menino apontou para a Ramagem bordada na armadura e gritou junto com a multidão. O nome de Dareth não importava ali tanto quanto o símbolo que ele carregava.
 
-Vetarius seguia ao lado dele durante toda essa primeira parte, a Ramagem tão fresca que ainda brilhava de resina sob o sol, acenando, chamando pessoas pelo nome de vez em quando de um jeito que fazia cada uma delas se afastar depois contando aos vizinhos que o soberano a reconhecera. Dareth entendeu, observando aquilo de perto pela primeira vez em anos, por que Vetarius continuava sendo amado apesar de tudo: sabia fazer dezenas de milhares de pessoas acreditarem, ainda que só por alguns instantes, que ele conhecia cada uma delas.
+Vetarius seguia ao lado dele durante toda essa primeira parte, a Ramagem tão fresca que ainda brilhava de resina sob o sol, acenando, chamando pessoas pelo nome de vez em quando de um jeito que fazia cada uma delas se afastar depois contando aos vizinhos que o soberano a reconhecera. Dareth entendeu, observando aquilo de perto pela primeira vez em ciclos, por que Vetarius continuava sendo amado apesar de tudo: sabia fazer dezenas de milhares de pessoas acreditarem, ainda que só por alguns instantes, que ele conhecia cada uma delas.
 
 — Olha pra eles, Dareth — disse Vetarius, em algum momento, inclinando a cabeça na direção da multidão sem parar de acenar. — Só um pouco. Não vai te matar.
 
@@ -148,7 +148,7 @@ Dareth manteve os olhos na estrada.
 
 Vetarius riu daquilo também, do jeito leve que tornava difícil separar quanto da provocação era real e quanto era só o hábito de dois homens que sabiam onde cutucar um no outro sem machucar de verdade.
 
-Na Cidade Intermediária, os estandartes dividiam espaço com oficinas e depósitos. O trabalho continuava, mesmo no dia da cerimônia. Oficinas abriam as portas para a rua só para que os trabalhadores pudessem assistir sem abandonar o posto. Forjas continuavam soltando fumaça em algumas esquinas, como se o fogo não soubesse ou não se importasse com o motivo da multidão. Os mercados de Talarim transbordavam pelas ruas adjacentes, misturados à procissão em vez de interrompidos por ela. Tarraks de carga esperavam amarrados enquanto seus donos se erguiam nas pontas dos pés para ver melhor. Canais refletiam o azul dos estandartes na água parada.
+Na Cidade Intermediária, os estandartes dividiam espaço com oficinas e depósitos. O trabalho continuava, mesmo no dia da cerimônia. Oficinas abriam as portas para a rua só para que os trabalhadores pudessem assistir sem abandonar o posto. Em algumas esquinas, as forjas continuavam soltando fumaça, alheias à multidão. Os mercados de Talarim transbordavam pelas ruas adjacentes, misturados à procissão em vez de interrompidos por ela. Tarraks de carga esperavam amarrados enquanto seus donos se erguiam nas pontas dos pés para ver melhor. Canais refletiam o azul dos estandartes na água parada.
 
 A celebração aqui ficou menos coordenada e muito mais barulhenta. Alguém bateu uma ferramenta contra uma peça de metal, um som seco e alto que devia ter sido acidental na primeira vez e deixou de ser depois que outros começaram a imitá-lo de propósito. Soldados bateram o punho contra o peito, uma vez, duas vezes, num ritmo que se espalhou por fileiras inteiras antes que Dareth conseguisse identificar quem tinha começado.
 
@@ -178,7 +178,7 @@ Virou-se então para o filho, que ainda mantinha a mesma distância cautelosa de
 
 — Eu não preciso ir — disse Caeren, rápido demais, a voz perdendo por um instante toda a indiferença que vinha construindo desde Kaendar. — Não vejo motivo para me fazer acompanhar a comitiva pela Cidade Exterior.
 
-— Vai gostar — respondeu Vetarius, já ajeitando as rédeas do próprio tarrak, no mesmo tom de quem trata a última palavra como se já fosse, por si só, argumento suficiente.
+— Vai gostar — respondeu Vetarius, já ajeitando as rédeas do próprio tarrak, no tom de quem acha que ter a última palavra basta.
 
 Não esperou concordância. Kerath já tinha aproximado o próprio tarrak do dele, pronta para o mesmo caminho de volta, e trocou com Dareth apenas um aceno breve, o tipo que não precisava de mais nada entre duas pessoas que tinham dividido a mesma muralha antes de qualquer um dos dois ser o que era agora. Dareth assentiu, sem perguntar quais compromissos, e Vetarius se afastou com parte da comitiva, deixando Dareth seguir como figura central pela última parte do percurso, e ao lado dele um garoto que claramente não tinha escolhido estar ali.
 
@@ -196,7 +196,7 @@ Dareth ergueu os olhos.
 
 Dois Filhos da Raiz tentavam dominar uma garota magra, de tranças desfeitas, contra a parede de um prédio baixo, um segurando o braço dela enquanto o outro tentava contê-la pelos ombros, e ela não facilitava nada: chutava, puxava o braço com toda a força que o corpo pequeno conseguia reunir, gritava de um jeito que não pedia ajuda, só recusava. Um dos homens, perdendo a paciência mais rápido do que devia, ergueu a mão livre e acertou-a, um tapa forte o bastante para virar o rosto dela contra a pedra da parede, deixando ali uma marca vermelha que já começava a inchar antes mesmo de a garota terminar de recuperar o equilíbrio.
 
-Dareth parou. A garota era mais velha do que sua filha tinha sido quando morreu, mas o tapa trouxera de volta a lembrança de um rosto pequeno, de uma voz que ele já não ouvia havia vinte ciclos. Abaixou os olhos para a mão do agente ainda fechada no braço dela.
+Dareth parou. O tapa trouxera de volta a lembrança de um rosto pequeno, de uma voz que ele já não ouvia havia vinte ciclos. Abaixou os olhos para a mão do agente ainda fechada no braço dela.
 
 Puxou o tarrak para fora do caminho previsto sem pensar duas vezes.
 
@@ -286,7 +286,7 @@ Ele começou a se virar. Dareth acrescentou, sem pressa:
 
 — Diga que foi Dareth Quatro-Dedos, campeão Polar.
 
-Os dois se afastaram entre a multidão que abria caminho sem que ninguém precisasse pedir, e não pareciam derrotados por dentro, só contidos por fora. O que tinha batido em Elis olhou para Dareth por cima do ombro antes de desaparecer de vista, um olhar que não escondia nada: aquele assunto ainda não tinha acabado.
+Os dois se afastaram entre a multidão que abria caminho sem que ninguém precisasse pedir. O que tinha batido em Elis olhou para Dareth por cima do ombro antes de desaparecer de vista, um olhar que não escondia nada: aquele assunto ainda não tinha acabado.
 
 A multidão esperava, ainda atenta. Dareth se abaixou diante de Elis, na altura dela, e tocou o rosto machucado com um cuidado que não combinava com o tamanho das próprias mãos. Virou o queixo dela um pouco para ver onde o golpe tinha acertado, e reconheceu naquele cuidado um gesto que já não fazia havia muitos ciclos.
 
@@ -350,7 +350,7 @@ Outra voz seguiu a primeira. Depois outra. E então explodiu, sem nenhuma coorde
 
 Desta vez, o nome de Dareth se espalhou pela multidão sem que ninguém precisasse conduzir o coro.
 
-Dareth seguiu de novo pelo caminho, mas havia uma diferença que sentiu no pescoço antes de conseguir nomeá-la: não baixou mais a cabeça. Olhou para as pessoas. Olhou para Maruva, para as janelas apertadas, para os trabalhadores que tinham interrompido o dia só para vê-lo passar, para todos aqueles que Kaeliran preferia não mostrar quando queria parecer grandiosa. Pela primeira vez desde que a cerimônia começara, viu de verdade a cidade que gritava seu nome.
+Dareth seguiu de novo pelo caminho, mas havia uma diferença, e ele a sentiu no pescoço: não baixou mais a cabeça. Olhou para as pessoas. Olhou para Maruva, para as janelas apertadas, para os trabalhadores que tinham interrompido o dia só para vê-lo passar, para todos aqueles que Kaeliran preferia não mostrar quando queria parecer grandiosa. Pela primeira vez desde que a cerimônia começara, viu de verdade a cidade que gritava seu nome.
 
 Atrás dele, ainda segurando o pão com as duas mãos como quem segura alguma coisa rara demais para arriscar deixar cair, Elis observava o campeão seguir.
 

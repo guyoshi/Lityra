@@ -28,7 +28,7 @@ Iressa Mão-de-Sal apertou a boca, mas não respondeu. Talvez porque soubesse qu
 
 Brokan assentiu, mas olhou para Kadrir ao saber que a decisão já fora tomada.
 
-Nalia do Rio inclinou-se sobre os mapas fluviais. Os dedos dela, fortes e marcados por anos de margem, estavam sobre a curva do Rio Grande acima de Kaendar.
+Nalia do Rio inclinou-se sobre os mapas fluviais. Os dedos dela, fortes e marcados por ciclos de margem, estavam sobre a curva do Rio Grande acima de Kaendar.
 
 — Se Lutharus realmente tomou os barcos Glydar, o rio acima está nas nossas mãos. Pelo menos por enquanto.
 
@@ -68,7 +68,7 @@ Thoren dos Grãos pigarreou, trazendo na túnica o cheiro seco de farinha e o od
 
 Lurok das Casas Antigas resmungou:
 
-— A guerra que Orionus evitou durante tantos anos.
+— A guerra que Orionus evitou durante tantos ciclos.
 
 A frase caiu mal antes mesmo de terminar. Alyra ergueu os olhos do mapa. Não de imediato. Primeiro ficou quieta. Quieta demais. Depois virou o rosto para Lurok, devagar, como se tivesse acabado de perceber que havia alguém respirando alto demais na sala.
 
@@ -248,11 +248,9 @@ Ele fechou os olhos por menos de um segundo. Quando abriu, havia algo quase dese
 
 — De Kadrir.
 
-Daryon ficou em silêncio, sem conseguir olhar para ela.
-
 Daryon ficou imóvel. Olhou para a mão dela sobre a barriga, depois para o rosto de Alyra. Quando voltou os olhos para a porta por onde Kadrir saíra, tentou dizer alguma coisa, mas a voz falhou.
 
-Alyra viu Daryon apertar a mão direita e olhar para a porta por onde Kadrir saíra. Ele parecia refazer em silêncio o tempo das ausências dela, das noites em que não o recebera e da proximidade recente do Primeiro Kae.
+Alyra viu Daryon apertar a mão direita. Ele parecia refazer em silêncio o tempo das ausências dela, das noites em que não o recebera e da proximidade recente do Primeiro Kae.
 
 Daryon falou enfim.
 
@@ -308,7 +306,7 @@ Kaendar erguia-se atrás deles em camadas de pedra, madeira, sal e luz controlad
 
 Nalia do Rio já estava no cais quando Alyra chegou com Daryon, Kadrir e seis homens. A conselheira tinha o rosto virado para a corrente. Os detalhes de corda trançada nos punhos estavam úmidos.
 
-O barco vinha devagar, descendo pela escuridão como coisa abandonada. Não trazia remadores visíveis, lanterna de margem, nem chamada. Apenas panos grossos cobrindo a parte central, amarrados de forma apressada. A proa batia de leve na corrente, corrigindo-se em movimentos pequenos demais para parecer acaso. Nalia conhecia aquela dobra de água: barqueiros Glydar a usavam para deixar a própria corrente conduzir a proa até os ganchos do cais. Bastava largar um casco vazio no ponto certo, mais acima.
+O barco vinha devagar, descendo pela escuridão como coisa abandonada. Vinha sem remadores à vista, sem lanterna de margem e sem chamada. Apenas panos grossos cobrindo a parte central, amarrados de forma apressada. A proa batia de leve na corrente, corrigindo-se em movimentos pequenos demais para parecer acaso. Nalia conhecia aquela dobra de água: barqueiros Glydar a usavam para deixar a própria corrente conduzir a proa até os ganchos do cais. Bastava largar um casco vazio no ponto certo, mais acima.
 
 — Onde estão os homens? — perguntou um guarda.
 
@@ -348,7 +346,7 @@ O homem que tentava soltar a corda conseguiu puxar o gancho no mesmo instante em
 
 O fogo tocou o fundo escuro. Por meio fôlego, nada aconteceu. Então o barco abriu-se em chama.
 
-Não como trovão de céu. Como barril cuspindo inferno para os lados. A labareda saltou baixa e larga, alimentada pelo Bafo-de-Fenda escondido sob os corpos e pelos panos encharcados de óleo. A força empurrou o barco contra o cais, partiu madeira, arrebentou cordas e lançou dois guardas para trás. Um caiu na água já queimando, gritando até o rio fechar sobre sua boca. Outro bateu contra os barris junto à plataforma e ficou imóvel, com metade da capa tomada por fogo.
+Foi como um barril cuspindo inferno para os lados. A labareda saltou baixa e larga, alimentada pelo Bafo-de-Fenda escondido sob os corpos e pelos panos encharcados de óleo. A força empurrou o barco contra o cais, partiu madeira, arrebentou cordas e lançou dois guardas para trás. Um caiu na água já queimando, gritando até o rio fechar sobre sua boca. Outro bateu contra os barris junto à plataforma e ficou imóvel, com metade da capa tomada por fogo.
 
 Daryon puxou Alyra para baixo atrás de uma mureta de pedra e a protegeu com o próprio corpo quando o calor passou por cima deles. Alyra sentiu o impacto dele, o cheiro de tecido queimado, a respiração presa junto ao ouvido. A mão dele estava na nuca dela, dura, protetora, quase desesperada. Kadrir já estava de pé, a espada fora da bainha, o rosto iluminado pela explosão.
 
@@ -484,7 +482,7 @@ A humilhação foi pequena. Por isso funcionou. Daryon retirou a espada da cintu
 
 Os guardas olharam para Alyra. Ela assentiu. A porta fechou-se, deixando os guardas e servos do lado de fora. Dentro da Câmara do Primeiro Abrigo ficaram apenas os dois, a pedra antiga, as lamparinas tremendo e a guerra batendo contra Kaendar como um punho distante.
 
-Os sons da guerra diminuíram, mas não sumiram. A pedra filtrava tudo: sinos, passos, gritos distantes, pancadas surdas, estalos de fogo, chifres. Os sons chegavam abafados pelas paredes grossas. Daryon virou-se para ela.
+Os sons da guerra diminuíram, mas não sumiram. A pedra filtrava tudo: sinos, passos, gritos distantes, pancadas surdas, estalos de fogo, chifres. Daryon virou-se para ela.
 
 — Estamos cercados.
 
@@ -512,7 +510,7 @@ Daryon parou.
 
 Daryon não respondeu. Observava onde ela queria chegar. Alyra caminhou até a mesa, a luz da lamparina fazendo a sombra dela alongar-se pela parede.
 
-— Há meses, Daryon. Meses. Eu vejo. Cada conselho que me dá termina sempre no mesmo lugar: você entre mim e o mundo. Você traduz minha raiva. Você dá palavras à minha vontade. Você aproxima aliados, afasta vozes, organiza medo, e depois olha para mim como se a força que eu uso tivesse passado primeiro pela tua mão.
+— Faz tempo, Daryon. Muito tempo. Eu vejo. Cada conselho que me dá termina sempre no mesmo lugar: você entre mim e o mundo. Você traduz minha raiva. Você dá palavras à minha vontade. Você aproxima aliados, afasta vozes, organiza medo, e depois olha para mim como se a força que eu uso tivesse passado primeiro pela tua mão.
 
 — Não é pra isso que estou aqui? Pra te ajudar?
 
@@ -528,7 +526,7 @@ Alyra riu, baixo.
 
 — Desde que eu reine sob sua aprovação.
 
-Daryon abriu a boca, mas ela já tirara uma faca da cintura. Não era muito grande, tinha lâmina fina, cabo escuro, equilibrada para mão rápida. Alyra aproximou-se dele devagar, até ficarem perto o bastante para que Daryon pudesse sentir o cheiro de fumaça nos cabelos dela.
+Daryon abriu a boca, mas ela já tirara uma faca da cintura. Era pequena, de lâmina fina, cabo escuro, equilibrada para mão rápida. Alyra aproximou-se dele devagar, até ficarem perto o bastante para que Daryon pudesse sentir o cheiro de fumaça nos cabelos dela.
 
 — Eu sou a soberana de Kaendar.
 
@@ -568,11 +566,11 @@ Os olhos de Alyra brilharam.
 
 — Você não tem poder, Daryon.
 
-— Quero que o poder se foda.
+— Que se dane o poder.
 
 A frase saiu tão crua que Alyra piscou. Daryon respirava mais rápido agora. A máscara ainda estava ali, mas rachada o bastante para mostrar o calor por baixo.
 
-— Que o trono se foda. Que o Conselho se foda. Que cada velho com voto, cada Kae com lança, cada família antiga, cada registro, cada homem que acha que me entende porque sabe onde sento se foda. Eu não quero a tua cadeira, Alyra.
+— Que se dane o trono. Que se dane o Conselho. Que se danem cada velho com voto, cada Kae com lança, cada família antiga, cada registro, cada homem que acha que me entende porque sabe onde sento. Eu não quero a tua cadeira, Alyra.
 
 — Mentira.
 
@@ -680,7 +678,7 @@ Ele olhou para ela como se quisesse odiá-la. Talvez odiasse, mas o amor dele er
 
 Alyra soltou a faca sobre a mesa. O som foi pequeno. Daryon olhou para a lâmina, e depois para ela. A soberana tocou a mão dele e a levou até a própria barriga. Daryon tremeu, não muito, mas o bastante.
 
-Lá fora, algo bateu contra uma das muralhas com força suficiente para fazer poeira cair do teto da Câmara do Primeiro Abrigo. Homens gritaram em algum corredor distante. Os sinos continuavam. Os chifres respondiam. Kaendar ardia nas bordas, e os dois ainda estavam fechados na Câmara do Primeiro Abrigo.
+Lá fora, algo bateu contra uma das muralhas com força suficiente para fazer poeira cair do teto da Câmara do Primeiro Abrigo. Homens gritaram em algum corredor distante. Os sinos continuavam. Os chifres respondiam. Kaendar ardia nas bordas, e os dois ainda estavam fechados ali dentro.
 
 Daryon a beijou depois de olhar uma última vez para a porta, onde Kadrir poderia reaparecer.
 

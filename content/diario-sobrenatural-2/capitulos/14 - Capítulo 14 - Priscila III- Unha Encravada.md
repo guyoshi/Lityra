@@ -8,15 +8,73 @@ O pior era que tinha passado a noite pensando no Jason. Num dia eu queria que el
 
 Fui até o espelho, ajeitei o cabelo e passei batom. Não tinha compromisso nenhum. Tirei o batom. Passei de novo. Que ódio.
 
-Na manhã de terça-feira ligaram para reagendar a prova do curso de Hotelaria e Turismo. Próxima terça. Ótimo. Eu tinha uma semana para fingir que ia estudar com disciplina, como se a minha vida fosse um caderno organizado e não um monte de folhas amassadas. Pelo menos uma coisa funcionou: o Sr. Estevan finalmente me pagou e eu consegui acertar o aluguel. Fui conferir o dinheiro que sobrou na carteira. Dava para comprar comida e pagar a passagem, desde que eu não me metesse a querer nada muito caro. Ainda me dava uma raiva absurda depender do dia em que o Sr. Estevan resolvia pagar.
+Na manhã de terça-feira ligaram para reagendar a prova do curso de Hotelaria e Turismo. Quinta da semana que vem. Ótimo, mais alguns dias de estudo. Pelo menos o Sr. Estevan finalmente me pagou e consegui acertar o aluguel. Conferi o dinheiro que sobrou na carteira. Dava pra comida e passagem, desde que eu não inventasse de comprar nada caro.
 
-Na quarta-feira acordei cedo com aquela ideia idiota de fazer atividade física, porque os últimos dias me fizeram ganhar uns quilinhos. Estava calçando o sapato quando o telefone tocou. E eu corri para atender, não porque fosse carente, mas porque ninguém me liga. Ninguém. Deve ser o Jason, pensei. Eu tinha passado meu número pra ele.
+Perto do almoço, o telefone tocou outra vez. Dessa vez era o Jason. Tinha passado o número de casa pra ele quando nos despedimos naquela madrugada.
+
+— E aí, melhorou de ontem?
+
+— Tô ótima. Por quê?
+
+— Fiquei preocupado. Você quer que eu passe aí depois do seu trabalho?
+
+— Desde que você não me faça subir mais nenhum prédio abandonado.
+
+— Prometo.
+
+— Tem uma padaria perto de casa. Me encontra lá às seis e meia.
+
+Às seis e meia, lá estava ele, numa mesa da Padaria Dois Jardins, folheando o jornal. Eu me sentei e tirei o pé do sapato debaixo da mesa.
+
+— Que foi?
+
+— Unha encravada. Não enche.
+
+Ele empurrou o cardápio pra mim.
+
+— O que você quer?
+
+— Misto quente e suco.
+
+— Misto quente? Acabou de sair de uma lanchonete e vai comer outro lanche?
+
+— Você sabe fazer outra coisa pra comer, por acaso?
+
+— Sei. Faço um macarrão muito bom.
+
+— Até parece.
+
+Ele me contou da vez em que tentou fazer macarrão sem a mãe em casa e deixou o molho queimar porque estava jogando videogame. Dei tanta risada que quase engasguei com o suco.
+
+— Depois me ensina — disse ele.
+
+— Vai ter que lavar a louça.
+
+— Fechado.
+
+A gente ficou conversando sobre o pessoal de Vila Velha. Ele sabia de uns colegas que eu nem lembrava mais. Quis saber se eu tava gostando de morar sozinha e eu disse que sim. Antes que fizesse mais perguntas, pedi notícias da Vitória.
+
+Quando o garçom trouxe a conta, ele estendeu a mão.
+
+— Nem vem — falei, pegando minha carteira. — Meu lanche eu pago.
+
+— Tá bom, mulher.
+
+Saímos da padaria e ele me acompanhou até a porta do prédio. Não pediu pra subir, nem me perguntou quando a gente ia sair de novo. Só me desejou boa noite.
+
+Puxei a gola da camisa dele e dei um beijo antes que se afastasse.
+
+— Pronto. Agora pode ir embora.
+
+Subi sorrindo. Que raiva.
+
+Na quarta-feira acordei cedo com a ideia idiota de fazer atividade física, porque tinha ganhado uns quilinhos. Estava calçando o sapato quando o telefone tocou. Corri pra atender. Deve ser o Jason, pensei.
 
 — Alô — falei.
 
 — Priscila? — disse uma voz que eu não esperava.
 
-Eu devia ter desligado na hora. Mas eu não desliguei, porque infelizmente eu ainda tenho educação, e isso às vezes parece uma doença.
+Devia ter desligado na hora. Mas infelizmente ainda tenho educação.
 
 — Ah… o que é? — perguntei, do jeito mais monótono que eu consegui, para ver se a pessoa entendia a mensagem sem eu ter que desenhar.
 
@@ -24,9 +82,9 @@ Eu devia ter desligado na hora. Mas eu não desliguei, porque infelizmente eu ai
 
 — Eu estou ótima — respondi, fria.
 
-— Que ótimo. Sua avó estava perguntando de você semana passada. Você podia dar uma passada lá um dia. Sei que não se importa mais com seus pais, mas deixar de ver sua avó…
+— Que ótimo. Passei na casa da sua avó semana passada, e ela perguntou por você. Eu sei que não quer falar comigo, mas podia dar uma passada lá. Ela sente sua falta.
 
-— Por que você não para com isso? De ficar colocando minha avó no meio pra eu me sentir culpada? Eu nunca deixei de falar com a vó. Agora vê se arruma outra coisa pra fazer, porque eu estou ocupada.
+— Por que você não para de colocar minha avó no meio pra eu me sentir culpada? Eu não esqueci da vó, mãe. Agora vê se arruma outra coisa pra fazer, porque eu estou ocupada.
 
 — Priscila… sua avó está doente. Câncer. Ela não tem muito tempo de vida.
 
@@ -34,67 +92,25 @@ Fiquei sem reação. Câncer? Minha avó?
 
 Então ouvi minha mãe chorar do outro lado da linha. Tive vontade de desligar, mas me senti mal só de pensar nisso. Ela também tinha perdido a Kelly.
 
-— Pense o que quiser sobre mim, só… vai vê-la, ok. Eu e seu pai vamos contratar alguém para cuidar dela. Para que não fique sozinha.
+— Pense o que quiser sobre mim, só… vai vê-la, tá? Eu e seu pai estamos procurando alguém pra cuidar dela. Pra ela não ficar sozinha.
 
-Eu não respondi. Se eu abrisse a boca eu ia dizer alguma coisa que não poderia desdizer depois. Olhei para baixo, como se o chão fosse me dar uma solução prática. Não deu.
+Fiquei calada. Se abrisse a boca, ia acabar falando merda.
 
-— Tenha uma ótima tarde, filha — disse minha mãe.
+— Só pensa no que eu te falei, filha — disse minha mãe.
 
-Eu desliguei. Porque eu não ia ficar ali participando do teatro dela.
+Desliguei.
 
-Coloquei o telefone no gancho e voltei para a cama. Deitei de bruços, como se a posição pudesse esmagar o pensamento. Ao lado da cama, estava a foto que eu tirei da Kelly no parque de diversão. Aquelas fotos sempre parecem mentira, não parecem? Uma versão limpa do mundo, com sorriso e fundo colorido. Eu olhei para a foto e pensei a coisa mais óbvia e mais injusta: por que a minha família era tão amaldiçoada? Primeiro Enzo, depois Kelly… agora a minha avó. A minha avó, que era literalmente a única pessoa que conseguia me irritar e me fazer sentir falta ao mesmo tempo.
+Coloquei o telefone no gancho e voltei pra cama. Ao lado dela estava a foto da Kelly no parque de diversão. Primeiro Enzo, depois Kelly, e agora minha avó. Logo minha avó!
 
-Para distrair a mente, liguei o rádio. Estava tocando “Beat It”. A música enchia o quarto e, por alguns minutos, eu consegui fingir que aquilo era só uma manhã qualquer em 2003, com a vida acontecendo em ritmo de rádio e não em ritmo de tragédia.
+Liguei o rádio. Estava tocando “Beat It”. Aumentei o volume.
 
-Fui ao banheiro e, no meio do caminho, a lembrança voltou, como se alguém tivesse me cutucado a nuca: minha avó está doente. Aquilo me deu uma necessidade física de falar com ela. Eu não sou sentimental, mas eu sou prática. E, naquele momento, o prático era ligar.
+Fui até o banheiro, mas não conseguia parar de pensar na minha avó. Não tinha telefone naquela casa. Se quisesse falar com ela, teria que ir até lá.
 
-Voltei para o quarto e vasculhei as agendas antigas até achar o número, numa agenda surrada que eu teria jogado fora há dias, se não fosse por um desenho que a Kelly tinha feito nela quando pequena. Um desenho torto, de criança, e mesmo assim mais honesto do que muita gente adulta. Liguei.
+Olhei o relógio. Até pegar os ônibus, subir aquela estrada e voltar, perderia praticamente a manhã inteira. E mal conseguia calçar o sapato com aquela porcaria de unha.
 
-— Vó? — falei, quando ouvi a voz.
+Separei o dinheiro que me restava na carteira. Iria na minha próxima folga. Tomei banho e me arrumei pro trabalho.
 
-— Oi, quem tá falando?
-
-— Vó, sou eu. A Priscila. Sua neta.
-
-— Priscila? Sua sem vergonha, onde você esteve esse tempo todo? Sua avó estava aqui preocupada e você nem sequer deu satisfação.
-
-— Me desculpa. Eu estive com a cabeça muito bagunçada nos últimos tempos.
-
-— Sua mãe fala o tempo todo de você, minha menina. Por que está fazendo isso com ela?
-
-Eu apertei o telefone com mais força. O assunto “minha mãe” tinha o dom de me irritar em menos de dois segundos.
-
-— É complicado, vó. Eu preciso viver minha vida e ela a dela.
-
-— Eu concordo, mas não é assim que se faz, minha menina. Quando sua mãe tinha a sua idade, ela também me deu bastante trabalho. Ela conheceu um rapaz.
-
-— O verme tinha sido preso duas vezes antes de completar dezoito. Eu ficava maluca, tentando fazer com que sua mãe deixasse aquele marginal de lado. Mas ela persistiu. Até um dia que…
-
-— Seu pai veio como uma cura pra toda dor e sofrimento que ela tinha. Eu não o aprovei de início, estava farta de caras machucando minha pequena Karen. Então estipulei dias e horários para que eles se vissem. Sua mãe sempre foi muito disciplinada, ao contrário da sua tia. Ela obedeceu, e em alguns anos, se casou com seu pai. Tudo na vida tem o seu tempo, Priscila.
-
-“Tudo tem seu tempo.” Minha avó adorava dizer isso. Eu detestava, principalmente quando ela estava certa.
-
-— Eu sei, vó. Mas minha mãe… sua filha… depois de tudo o que aconteceu… a minha vida inteira…
-
-— Eu sei que acha que ela não te ama, Priscila. Mas eu te digo uma coisa… é impossível uma mãe não amar algo que veio de dentro de si. Não tem como ela não olhar pra você e se lembrar daquela coisa inocente que ela carregava no colo e que dependia dela pra tudo.
-
-— Não seja ingênua, vó. Ela não sente isso por mim.
-
-— Não estou dizendo que ela não devesse demonstrar mais, minha menina. Ela falhou em te ter mais por perto. Mas isso não significa que você deve falhar com ela também. Daqui a alguns anos, espero vê-las bem novamente. Isso me faria muito feliz.
-
-Daqui a alguns anos. Ela disse como se fosse uma coisa garantida. Ela não me contou da doença. Claro que não contou. Minha avó preferia morrer de pé do que admitir fraqueza sentada.
-
-— Obrigada, vó. Estou feliz por saber que está bem.
-
-— Eu estou ótima, Priscila. Hoje mesmo fiz uma faxina no velho escritório do seu avô. E aquele lugar estava encardido, viu.
-
-— Que bom, vó. Cuide-se.
-
-— Você também. E vê se não desaparece.
-
-Desliguei. Fechei os olhos e encostei a testa na parede. Meu corpo pedia pra chorar, mas eu não queria. Chorar é aquela coisa que a gente faz quando não tem mais o que controlar. Fui para o banheiro, abri o chuveiro e tomei banho para ir ao trabalho, como se “ir ao trabalho” fosse a cura de alguma coisa.
-
-Passei mais uma tarde fazendo lanches, enquanto a minha cabeça voltava sozinha para a noite de segunda-feira e para aquele mal-estar que não era exatamente saudade, nem raiva, nem medo. Eu estava passando pano no chão, já me preparando para fechar a loja, quando o Sr. Estevan apareceu na cozinha. Tirei os fones.
+Passei mais uma tarde fazendo lanches, distraída, pensando no Jason. Estava passando pano no chão, já me preparando para fechar a loja, quando o Sr. Estevan apareceu na cozinha. Tirei os fones.
 
 — Ainda por aqui? Achei que já tivesse ido embora.
 
@@ -108,51 +124,51 @@ Passei mais uma tarde fazendo lanches, enquanto a minha cabeça voltava sozinha 
 
 — Ah, pode pedir pra entrar.
 
-Assenti. Assim que ele saiu, eu coloquei os fones de novo. Senti aquele calor familiar no peito e tentei ignorá-lo. Só que dessa vez eu não ia correr. Se Jason queria me ver, ele que viesse até mim.
+Assenti. Quando ele saiu, coloquei os fones de novo. Se Jason queria me ver, que viesse até mim.
 
-Até que um vulto entrou no meu campo de visão. Eu me virei para fingir surpresa… e a surpresa virou de verdade, porque o vulto era a insuportável prima do Jason, parada na entrada da cozinha como se tivesse direito de estar ali.
+Vi alguém entrando e me virei, preparada pra fingir surpresa. Só que era a insuportável prima do Jason.
 
 — O que você está fazendo aqui? — perguntei, tirando um dos fones.
 
 — Vim conversar com você — ela disse.
 
-Eu dei um sorriso irônico e reparei, em cima do balcão, no par de óculos do Sr. Estevan. Ele vivia esquecendo na cozinha. Tudo naquele lugar tinha o mesmo padrão: gente esquecida, coisas esquecidas, e eu limpando o chão como se isso resolvesse.
+Dei um sorriso irônico e reparei no par de óculos do Sr. Estevan em cima do balcão. Ele vivia esquecendo aquilo na cozinha.
 
 — Eu não tenho nada pra conversar com você — falei, continuando meu trabalho.
 
 — Tira esse fone e olha pra mim.
 
-A voz dela veio baixa, aquela voz de gente que gosta de mandar. Eu tirei o outro fone e virei o rosto devagar, lançando o tipo de olhar que diz “testa e vê”.
+Tirei o outro fone e virei o rosto pra ela.
 
 — Escuta, eu sei pelo seu olhar que você não gosta de mim, mas eu não vim aqui pra ter confusão. Eu precisava conversar algo com você. Sobre o que aconteceu em Vila Velha.
 
 — O Vinícius me contou o que houve lá.
 
-Eu parei. Vinícius. E tudo o que veio com ele: risadas, confusão, gritos, e aquela sensação de que a vida estava sempre prestes a dar errado.
+Parei ao ouvir o nome do Vinícius.
 
 — Quem? Do que você está falando? — perguntei, porque a minha primeira reação foi achar que ela estava brincando com a minha cara.
 
 — Eu fui ver ele na prisão. Ele me contou o que aconteceu. É difícil de acreditar, eu sei. Mas eu sei reconhecer quando alguém fala a verdade. E… aconteceram muitas coisas na minha vida. Coisas que eu não sei explicar. Eu acredito nele.
 
-E aí a minha mente me puniu: lembrei do primeiro encontro com ela. Daquele ar de superioridade, como se o mundo fosse uma sala onde ela sempre escolhe a cadeira melhor.
+Lembrei da cara de nojo que ela tinha feito no nosso primeiro encontro.
 
 — Você realmente acha que eu sou idiota? — eu falei. — Está tentando ver como eu vou reagir quando fala do Vinícius.
 
 — Ah, sério? Eu não acredito que sua mente brilhante chegou a essa conclusão. Parabéns.
 
-Ela bateu palmas, tentando me humilhar. Só que escolheu a pessoa errada. Eu olhei nos olhos dela sem piscar.
+Ela bateu palmas. Olhei nos olhos dela.
 
 — Aquele dia você quis me dar um recado sobre seu primo. Eu não tive tempo de responder. Então vou responder agora: eu não levo ameaça na esportiva. E se você não fosse prima do Jason, eu não estaria aqui conversando com você. Acho que nem você estaria aqui.
 
 — Ah, eu não estaria? Então eu estaria onde? — ela perguntou, cínica, com um sorrisinho.
 
-Eu encostei o rodo de canto e caminhei até a pia. Peguei uma faca do escorredor, como se fosse a coisa mais normal do mundo. Voltei e parei na frente dela.
+Encostei o rodo de canto e fui até a pia. Peguei uma faca do escorredor. Voltei e parei na frente dela.
 
 — O que eu quero dizer é simples. Se me ameaçar de novo, garota, eu te corto. E faço você sangrar… muito.
 
 — Abaixa essa faca, sua vaca. Você acha mesmo que eu tô com medo de você?
 
-Foi automático. Nem pensei. Eu senti o insulto entrar e a minha mão já estava indo.
+Nem pensei.
 
 — QUEM É VACA, SUA PUTA? — gritei e dei um soco na cara dela.
 
@@ -166,21 +182,21 @@ Avancei de faca na mão. Glenda recuou até esbarrar na bancada e ergueu os bra�
 
 — PRISCILA!
 
-A voz veio atrás de mim. Eu larguei a faca no mesmo instante e recuei quando vi o Sr. Estevan parado na porta, apavorado, como se eu tivesse virado outra coisa na frente dele.
+Larguei a faca no mesmo instante e recuei. O Sr. Estevan estava parado na porta, apavorado.
 
 — Que droga é essa?
 
 — Essa idiota estava tentando me matar — Glenda disse, cínica, limpando o sangue da boca. — Eu vou embora, e eu sugiro você fazer o mesmo. Antes que a doida te arranque um olho.
 
-Eu fiquei ali, num misto de ódio e vergonha. Olhei para o Sr. Estevan sem saber o que falar. Pela primeira vez em muito tempo, eu não tinha uma frase pronta.
+Olhei pro Sr. Estevan. Não sabia o que dizer.
 
 — Eu…
 
 — Você avançou com uma faca dentro da minha cozinha, Priscila. Você podia ter matado essa menina. — Ele olhou para a faca que eu deixara no chão. — Vai embora daqui. E se aparecer de novo, eu chamo a polícia.
 
-Eu não consegui acreditar. Desempregada. Num segundo eu tinha trabalho, no outro eu era “problema”. Senti os olhos encherem de lágrimas e sacudi a cabeça, como se negar pudesse mudar o fato. Não mudou.
+Desempregada. Não acreditei. Senti os olhos encherem de lágrimas e balancei a cabeça.
 
-Saí do restaurante e fui direto para casa, arrasada. A chuva forte me encharcou inteira. O cabelo colava no rosto, a roupa pesava, e por dentro eu parecia um balão cheio demais prestes a estourar. Eu tinha vontade de quebrar alguma coisa. De preferência a cara da Glenda, mas me contentei em andar mais rápido.
+Saí do restaurante e fui direto pra casa. A chuva me encharcou inteira, e o cabelo colava no rosto. Tinha vontade de quebrar a cara da Glenda. Apertei o passo.
 
 Quando passei perto da escola, a meio caminho de casa, ouvi passos à esquerda. Virei e vi a rua deserta. Aí uma luz forte surgiu na avenida: um carro se aproximando. Jason? Aquele tipo de carro, os vidros escuros… podia ser.
 
@@ -190,51 +206,51 @@ Eu caminhei a passos curtos, esperando o carro me alcançar, e quando ele chegou
 
 O motor desligou, mas os faróis continuaram ligados, estourando luz branca na chuva.
 
-Eu continuei andando. O carro ligou de novo e começou a me acompanhar. Eu apertei o passo, virei a esquina, e ele veio atrás, como um cachorro silencioso.
+Continuei andando. O carro ligou de novo e começou a me acompanhar. Apertei o passo, virei a esquina, e ele veio atrás.
 
-Pensei em procurar um orelhão e ligar para o número que ele tinha me passado na segunda-feira. Mas eu não queria ficar de costas para aquele carro. Parei junto à calçada. Então os vidros começaram a descer lentamente, como se alguém quisesse me dar um espetáculo.
+Pensei em procurar um orelhão e ligar pro Jason, mas não queria ficar de costas praquele carro. Parei junto à calçada. Os vidros começaram a descer.
 
 Primeiro vi uma mão no volante. Os dedos estavam escuros, inchados, com a pele aberta junto às unhas. Depois distingui o braço, a manga grudada a alguma coisa negra. A pessoa ao volante mantinha a cabeça baixa, os cabelos pendendo sobre o rosto.
 
 — Jason? — chamei de novo, embora já soubesse que não era ele.
 
-A cabeça se levantou aos poucos. Havia terra presa ao cabelo. Um lado do rosto parecia ter afundado, e os lábios tinham recuado dos dentes. Sob o queixo, a pele se abria em linhas escuras. O olho direito estava turvo; o esquerdo, voltado para mim, ainda tinha o formato do olhar que eu conhecia desde pequena.
+A cabeça se levantou aos poucos. Havia terra presa ao cabelo. Um lado do rosto parecia ter afundado, e os lábios tinham recuado dos dentes. Sob o queixo, a pele se abria em linhas escuras. O olho direito estava turvo. O esquerdo, voltado para mim, ainda tinha o formato do olhar que eu conhecia desde pequena.
 
 Kelly.
 
-A minha irmã estava morta havia quase um ano. Eu tinha visto o caixão. Sabia o que a terra fazia aos corpos. Mesmo assim, demorei para aceitar que aquilo era uma tentativa de reproduzir o rosto dela. O peito do vestido estava rasgado no lugar onde a tinham atingido. Uma coisa úmida se movia por baixo do tecido.
+Minha irmã estava morta havia quase um ano. Eu tinha visto o caixão. O vestido estava rasgado no lugar onde a tinham atingido. Uma coisa úmida se mexia por baixo do tecido.
 
 Recuei até bater o calcanhar no meio-fio. A janela do carro estava subindo. A boca da minha irmã se abriu antes que o vidro cobrisse o rosto. Não ouvi palavra nenhuma. Os faróis se apagaram.
 
-Foi aí que eu senti o frio. Aquele frio específico. Eu abri os olhos e olhei para o outro lado da rua. Havia alguém parado ao lado de um poste cuja luz estava queimada. Eu não via o rosto, só o corpo envolto num moletom, um volume de gente no escuro.
+Senti frio. Olhei pro outro lado da rua. Havia alguém parado ao lado de um poste cuja luz estava queimada. Não via o rosto, só um corpo de moletom.
 
 — JÁ NÃO É O SUFICIENTE LEVAR MINHA IRMÃ? VÃO FICAR ME ASSOMBRANDO COM A PORRA DA IMAGEM DELA? FODAM-SE VOCÊS, ESPÍRITOS DE MERDA! — eu gritei para o vulto, mostrando os dois dedos do meio.
 
-Quando abri a porta de casa, eu senti aquela sensação de fortaleza. Meu único lugar. Um cubículo, mas meu. Um lugar onde eu podia ser exatamente o que eu estava sentindo sem ninguém assistir.
+Entrei em casa e fechei a porta depressa. Finalmente.
 
-Sentei no chão e desabei de tanto chorar. Com as luzes apagadas, a porta fechada, era só eu e as minhas lágrimas. E o meu dedo do pé latejando, a unha encravada pulsando como se quisesse me lembrar que sempre tem dor extra.
+Sentei no chão, no escuro, e desabei de tanto chorar. O meu dedão ainda latejava. Era só o que me faltava.
 
 A televisão acendeu sozinha. Primeiro veio o chiado, alto demais para o volume em que eu costumava deixá-la. Depois a imagem estabilizou. Na tela apareceu uma sala escura, com uma cadeira e alguém sentado de costas. Reconheci o cabelo antes de conseguir ver o rosto.
 
-A cadeira virou devagar. O rosto que vi era o do carro. O cadáver abriu a boca. A imagem não tinha som, mas eu sabia ler aqueles lábios; passara a infância inteira brigando com a dona deles.
+A cadeira virou devagar. O rosto que vi era o do carro. O cadáver abriu a boca. A imagem não tinha som, mas eu sabia ler aqueles lábios. Passara a infância inteira brigando com a dona deles.
 
 *Você não me queria perto.*
 
 — Cala a boca — falei. Peguei o controle e apertei o botão de desligar. A tela escureceu por um segundo. Quando voltou, o rosto estava mais perto, quase preenchendo tudo. A boca se abriu novamente. Não aguentei ver o que viria depois.
 
-Atirei o ferro de passar roupa contra a televisão. O vidro estalou, faíscas voaram para o chão e o aparelho morreu. Fiquei encolhida junto à cama até o silêncio voltar a parecer silêncio. Depois chorei até não ter mais forças.
+Atirei o ferro de passar roupa contra a televisão. O vidro estalou e faíscas voaram pro chão. Fiquei encolhida junto à cama até o barulho parar. Depois chorei até não ter mais forças.
 
 Acordei tarde da noite com o telefone da sala tocando. Podia ser Jason. Deixei tocar até parar.
 
-Eu me deitei e peguei o álbum de fotos de novo. Passei longos minutos presa na infância, nos meus pais, na Kelly, nos meus avós, naquela mentira confortável de que um dia a vida foi “normal”. Folheando, eu parei numa foto que a gente costuma ignorar, porque só tem gente que a gente não conhece. Eu já tinha visto antes, mas nunca tinha olhado direito.
+Me deitei e peguei o álbum de fotos. Passei um tempão vendo fotos dos meus pais, da Kelly e dos meus avós. Parei numa que já tinha visto antes, mas nunca olhado direito. Não conhecia ninguém nela.
 
 Era uma foto preto-e-branca: dois garotos e duas garotas em frente a uma floresta. Um dos garotos estava sem camisa. Uma das meninas não tinha cabelo. Atrás deles, havia uma árvore… uma coisa que eu sempre achei que era uma árvore com formato estranho.
 
-Eu senti o ar indo embora do peito.
+Aproximei a foto do rosto.
 
 Aquilo não era uma árvore.
 
-Era um homem, de roupas sociais. Só que a cabeça… não era humana. A cabeça era de bode. E o rosto parecia morto, como se aquela cabeça estivesse em decomposição há dias. O que antes eu achava que eram folhas era pelo de bode. E eu fiquei ali, olhando, com a garganta seca, sentindo o corpo reagir antes da mente conseguir achar um insulto para se proteger.
+Era um homem de roupas sociais, com cabeça de bode. Parecia morta, em decomposição. O que eu achava que eram folhas era pelo. Fiquei olhando, de boca seca.
 
 Foi quando ouvi uma batida forte na porta.
 
@@ -242,6 +258,6 @@ Foi quando ouvi uma batida forte na porta.
 
 A dor na unha encravada veio de novo quando pisei errado. Pronto. Já estava de saco cheio. Mexi no dedo até me arrepender. Acabei enrolando um pedaço de pano limpo em volta dele antes de ir até a porta.
 
-A casa era de um só cômodo. Não tinha para onde fugir. Eu fui até a pia, peguei o facão e mancando voltei para a porta. Antes de abrir, pensei: se fosse mais alguma brincadeira, eu juro que ia fazer uma loucura.
+Minha casa tinha um cômodo só. Fui até a pia, peguei o facão e voltei mancando pra porta. Se fosse mais alguma brincadeira, eu ia acabar fazendo uma loucura.
 
 E me surpreendi com quem estava me visitando àquela hora da noite.

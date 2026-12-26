@@ -214,8 +214,6 @@ Rendar olhou para ele.
 
 — Um homem esperto pode pôr Tondrar e Buldar sob as mesmas árvores. Precisa ser esperto de verdade para mantê-los aqui quando a comida começa a faltar.
 
-Rendar não respondeu.
-
 — Não acha que realmente conseguiu unir todos esses clãs, acha?
 
 — Não. Mas todos querem o mesmo que eu.
@@ -225,8 +223,6 @@ Rendar não respondeu.
 Hadrun olhou para os Buldar ao longe.
 
 — Nynestra me contou do Acordo das Três Medidas — disse Rendar. — Do grão comprado a preço fixo, do sal retido quando as aldeias recusaram.
-
-Hadrun olhou para os Buldar ao longe.
 
 — Contou o que aconteceu na casa da mãe dela?
 
@@ -242,7 +238,7 @@ Hadrun tocou a terra molhada.
 
 Ao longe, um trovão rolou baixo. Hadrun apoiou as costas no tronco.
 
-— E nos últimos anos, os Polar começaram de novo. Abriram um posto avançado aqui. Vigia em rota de sal ali. Um escriba dizendo que uma linha velha no mapa prova que certo campo sempre foi área de proteção Polar. Proteção. Palavra bonita para mão entrando devagar no saco alheio.
+— E nos últimos ciclos, os Polar começaram de novo. Abriram um posto avançado aqui. Vigia em rota de sal ali. Um escriba dizendo que uma linha velha no mapa prova que certo campo sempre foi área de proteção Polar. Proteção. Palavra bonita para mão entrando devagar no saco alheio.
 
 Rendar disse:
 

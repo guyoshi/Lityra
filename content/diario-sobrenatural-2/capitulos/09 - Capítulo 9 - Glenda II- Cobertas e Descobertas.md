@@ -2,49 +2,47 @@
 
 Desliguei a filmadora do lado de fora do presídio. O sol estava forte, e a roupa grudava nas costas. Eu tinha passado horas entre perguntas, documentos e gente que me olhava atravessado. Vinícius contara uma história difícil de acreditar. Jennifer, a garota que conheci ali, parecera acreditar em cada palavra.
 
-Queria encontrar Jennifer outra vez. Ela tinha visto coisas que o rapaz não podia explicar. Além disso, havia alguma coisa nela que não combinava com aquele ambiente, uma tristeza quieta que me deixou curiosa mesmo depois de sair.
+Queria encontrar Jennifer outra vez. Ela tinha visto coisas que Vinícius não podia explicar. E fiquei curiosa a respeito dela.
 
 Consegui uma carona de volta para São Paulo com um casal que estava viajando pelo interior. O caminho levou pouco mais de duas horas. Eles falavam em descer para o sul e talvez conhecer a Argentina e o Chile.
 
-Desci perto do terminal da Barra Funda e peguei um ônibus até a casa do pai do Jason. O céu já tinha aquela cor de latinha amassada quando eu cheguei. Abri o portão com a chave que Jason tinha me dado e entrei.
+Desci perto do terminal da Barra Funda e peguei um ônibus até a casa do pai do Jason. Já estava escurecendo quando cheguei. Abri o portão com a chave que Jason tinha me dado e entrei.
 
-Fui direto para a cozinha beber alguma coisa. Peguei suco de laranja natural da geladeira, misturei com um pouco de vodca. Já eram dezenove horas e Jason ainda não tinha chegado. Jason devia estar por aí com Priscila. Desde que se reaproximaram, os dois pareciam incapazes de passar uma noite longe um do outro. Eu não ia reclamar: a casa ficava mais tranquila.
+Fui direto para a cozinha. Peguei suco de laranja natural na geladeira e misturei com um pouco de vodca. Já eram dezenove horas e Jason ainda não tinha chegado.
 
-Subi ao quarto de Jason para usar o computador dele. O quarto era organizado de um jeito quase ofensivo. Claro, limpo, com pôsteres alinhados como se existisse alguém ali dentro que acreditasse que ordem fosse uma forma de proteção. Nas prateleiras, mini modelos de carros, bem cuidados. Próximo à cama, a mesa com o desktop montado: preto, com aquele ar de máquina cara para quem quer parecer adulto. Vi um adesivo no gabinete: “256MB / 80GB / XP”. Para mim, podia ser uma oração em latim. Só precisava que funcionasse.
+Subi para usar o computador do Jason. O quarto era organizado de um jeito quase ofensivo. Pôsteres alinhados, miniaturas de carros nas prateleiras e um desktop preto que devia custar uma fortuna. Vi um adesivo no gabinete: “256MB / 80GB / XP”. Para mim, podia estar escrito em latim. Só precisava que funcionasse.
 
-Liguei a máquina e conectei à internet. Esperei aquele barulho infernal da conexão discada terminar. Enquanto a conexão negociava com a linha telefônica, observei os pôsteres: cantoras favoritas, o time de futebol e um pôster horizontal maravilhoso dos Mamonas Assassinas, com aquela energia de coisa proibida e ao mesmo tempo inocente. Eu gostei mais do que gostaria de admitir. Sorri ao ver o pôster. Jason continuava gostando das mesmas bobagens de quando éramos pequenos. Por um instante senti falta do garoto com quem eu corria pela casa quando éramos crianças.
+Liguei a máquina e esperei aquele barulho infernal da conexão discada terminar. No quarto havia pôsteres de cantoras, do time de futebol e um horizontal maravilhoso dos Mamonas Assassinas. Sorri. Jason continuava gostando das mesmas bobagens de quando éramos pequenos.
 
 Quando a internet finalmente “entrou”, abri meu e-mail. Entre as mensagens havia o boletim da Paper, que eu assinava desde o ano anterior.
 
 “Um ano sem respostas: Onde está Kátia Sobral?”
 
-Era a mesma Kátia cujos textos eu guardava. A Paper tinha dedicado uma matéria à colega desaparecida. Desaparecera na região do Morumbi, a poucos quilômetros dali. Antes de desaparecer, passou por um PUB e depois seguiu para o carro. Era o que a cronologia oficial dizia. Ela deveria dirigir para casa. Não dirigiu. Os fóruns de crimes não resolvidos estavam cheios de teorias, aquelas teorias que pessoas fazem quando querem sentir que o mundo é decifrável.
+Era a mesma Kátia cujos textos eu guardava. Desaparecera na região do Morumbi, a poucos quilômetros dali. Antes de desaparecer, passou por um PUB e depois seguiu para o carro, segundo a cronologia oficial. Deveria ter dirigido para casa. Os fóruns de crimes não resolvidos estavam cheios de teorias.
 
 Cliquei na notícia, abri o vídeo da última vez em que ela foi vista. Lembrava de ter visto aquele vídeo antes. A notícia mencionava um detalhe que me escapara, então voltei a assistir.
 
-No fundo, eu reconheci o edifício Penthouse, os comércios, o McDonald’s com o letreiro lançando luz como um farol ridículo numa cena que nunca deveria ter acontecido. Mas dessa vez havia algo a mais. Algo que eu não tinha notado. Rebusquei o trecho em que Kátia chega ao local. Pausei. Voltei. Pausei de novo.
+No fundo, reconheci o edifício Penthouse, os comércios e o letreiro do McDonald’s. Voltei ao trecho em que Kátia chegava ao local. Pausei a imagem, deixei correr um pouco e pausei de novo.
 
 O carro estacionado ao lado do dela era um sedã claro. Quando Kátia saiu, havia outro veículo naquela vaga. A filmagem era em preto e branco, então não dava para confiar na cor, mas o formato tinha mudado: agora era um SUV alto, que precisava de mais espaço para estacionar.
 
-Mesmo com a granulação, a silhueta era inconfundível: um utilitário de luxo, alto, com estribos laterais que refletiam a luz do poste. Era um carro de alguém que acredita que o mundo deve abrir caminho.
+Mesmo com a granulação, dava para distinguir um utilitário de luxo, alto, com estribos laterais que refletiam a luz do poste.
 
-Mas o que me fez travar o mouse de vez foi o frame exato em que Kátia abria a porta do próprio veículo.
+Parei no instante em que Kátia abria a porta do próprio veículo.
 
-A luz do letreiro do McDonald’s refletiu no vidro traseiro do SUV ao lado, revelando um detalhe: um adesivo cromado de um clube de tiro exclusivo. Pequeno, mas brilhante o suficiente para existir mesmo num vídeo pobre, como uma assinatura.
+A luz do letreiro do McDonald’s refletia no vidro traseiro do SUV e revelava um adesivo cromado de um clube de tiro exclusivo. Era pequeno, mas dava para vê-lo mesmo naquela gravação.
 
 Anotei a parte da placa que consegui ler e desenhei o adesivo no caderno. Já tinha visto um emblema parecido numa jaqueta, mas o símbolo da filmagem estava borrado demais para afirmar qualquer coisa. Procurei outras imagens do clube. Encontrei fotografias de vários associados e nenhum dado que permitisse identificar o motorista. Guardei a anotação entre as páginas do caderno.
 
-Jason sempre dizia que eu tinha curiosidade demais. Guardei as anotações e voltei às pesquisas sobre Vila Velha.
+Voltei às pesquisas sobre Vila Velha.
 
 Encontrei algumas notícias de enchentes de três anos atrás, uma página contendo informações básicas sobre a cidade, e uma reportagem com uma tal de Luiza Salomandra. Eram os únicos tópicos que valiam o clique. O de Luiza, porém, veio com um título que tinha o tipo de ousadia que chama atenção: “Relatos de uma Médium em Vila Velha — por Luiza Salomandra.”
 
-Médium. Palavra que as pessoas usam quando não têm linguagem melhor para o que não conseguem explicar.
-
-Abri e comecei a ler. O blog se chamava Postagem Diária, com aquele visual de blog caseiro: fundo simples, fonte padrão, imagens pequenas e carregamento lento. A introdução dizia:
+O blog se chamava Postagem Diária. As imagens ainda estavam carregando quando comecei a ler a introdução:
 
 “Hoje, o Postagem Diária trará mais um relato sobrenatural para vocês. Eu e a Amélia recebemos uma carta de Luiza Salomandra. Ela queria nos contar sobre fenômenos paranormais que ela tinha presenciado em sua cidade. Então resolvemos convidar para uma entrevista, e abaixo segue a transcrição de seus relatos:”
 
-Li a entrevista inteira, como se estivesse ouvindo. O jeito como alguém conta uma coisa diz mais do que a coisa em si.
+Li a entrevista inteira.
 
 A entrevista começava com uma pergunta simples sobre o que era ser médium. Luiza respondia que via, ouvia e sentia coisas que os outros não percebiam. Não falava apenas em espíritos. Havia outras forças, e algumas delas podiam ser perigosas.
 
@@ -54,11 +52,11 @@ Passei por uma pergunta sobre a infância e parei num trecho em que ela menciona
 
 “Luiza: Uma força maligna. Eu sei quando está por perto. O ar muda, os espíritos ficam diferentes. É o contrário do fogo, e o fogo liberta.”
 
-Copiei a frase no meu caderno. “O fogo liberta.” Era um jeito estranho de responder, mas aquele nome da cidade continuava aparecendo nos meus caminhos. Abri outra aba com o mapa da região e marquei o lugar.
+Copiei a frase no caderno. “O fogo liberta.” Que resposta estranha. Abri outra aba com o mapa da região e marquei o lugar.
 
 Amélia perguntava sobre as aparições. Luiza falava de mortos parados nas janelas e ao pé das camas. Mencionava um cão negro que farejava coisas que ninguém via.
 
-Continuei a leitura. A entrevista se tornava menos confortável quando falava de comandar os mortos.
+Continuei a leitura até o trecho em que falava de comandar os mortos.
 
 “Amélia: Então os espíritos podem ser obrigados a fazer coisas?”
 
@@ -74,9 +72,9 @@ No final, Luiza convidava outras médiuns a procurá-la caso precisassem de ajud
 
 Voltei a ler as frases que tinha anotado. Eu não sabia se aquela mulher estava inventando histórias ou se acreditava nelas. Em todo caso, alguém que descrevia um cão negro, mortos dominados e uma cidade isolada merecia ao menos outra pesquisa.
 
-Havia comentários abaixo, muitos. A maioria era de jovens que a ridicularizavam. Um dizia que era médium e queria ajuda para mandar espíritos atormentarem a sogra dele. Eu li aquilo e, apesar do desprezo automático, um canto da minha boca quase subiu, não porque fosse engraçado, mas porque esse tipo de humor é sintoma. Pessoas riem mais alto quando estão com medo de levar algo a sério.
+Havia muitos comentários abaixo, a maioria de jovens ridicularizando a mulher. Um dizia que era médium e queria ajuda para mandar espíritos atormentarem a sogra dele. Quase ri.
 
-Vila Velha tinha histórico de coisas “paranormais”, ao menos na linguagem daquela mulher. Eu não precisava acreditar para reconhecer utilidade. Eu precisava de conexões. Será que Hebert e Amélia tinham entrevistado Luiza outras vezes? Abri a página inicial do blog. Eles não postavam havia quase três anos. A última publicação era uma mensagem de Feliz Páscoa em 2000.
+Será que Hebert e Amélia tinham entrevistado Luiza outras vezes? Abri a página inicial do blog. Eles não postavam havia quase três anos. A última publicação era uma mensagem de Feliz Páscoa em 2000.
 
 Uma foto de um coelho segurando um ovo, com os dizeres “Feliz Páscoa”. Abaixo, agradecimentos aos leitores. Era simples, até doce. E então eu desci até os comentários.
 
@@ -88,33 +86,31 @@ Uma foto de um coelho segurando um ovo, com os dizeres “Feliz Páscoa”. Abai
 
 As publicações haviam acabado com a morte dos donos do blog.
 
-Eu digitei os nomes dos dois na busca, com a paciência de quem já sabe que vai encontrar o que procura. As notícias apareceram rápido.
+Digitei os nomes dos dois na busca. Logo apareceram notícias.
 
 “Blogueiros Hebert Santos e Amélia Alves são encontrados mortos em estrada.”
 
 Abri um site e li a matéria. Os corpos estavam com a pele ressecada e queimada devido à exposição ao sol. Já estavam em decomposição quando foram encontrados numa via proveniente da Rodovia Raposo Tavares, há mais de cem quilômetros de suas casas.
 
-Aquilo me deu um desconforto imediato, não exatamente choque. Eu só senti o mundo ficar mais estreito. A morte deles era um mistério. Havia suspeita de assassinato, mas nada nos corpos indicava isso, segundo os textos. Em um dos sites, vi a foto deles, embaçada, pequena, carregada daquele jeito lento que a internet faz de propósito só para irritar.
+Havia suspeita de assassinato, mas nada nos corpos indicava isso, segundo os textos. Em um dos sites, vi uma foto embaçada dos dois.
 
-E eu vi.
-
-No canto da imagem, algo escuro. Um detalhe que eu não lembrava de ter notado antes. Desci a roda do mouse sem querer, mas aquilo continuou no mesmo lugar da tela.
+Reparei numa mancha escura no canto da imagem. Desci a roda do mouse sem querer, mas aquilo continuou no mesmo lugar da tela.
 
 Pensei que fosse um defeito do monitor. Pisquei. Apertei os olhos.
 
-E o escuro… se mexia.
+A mancha se mexeu.
 
-Minha mente tentou catalogar: sombra, artefato da imagem, compressão do arquivo. Mas, aos poucos, o contorno ficou impossível de negar. Parecia um corpo nu de um homem, sujo, com sangue em várias partes. E o rosto vinha se desenhando como uma piada de mau gosto.
+Pensei que fosse algum defeito no arquivo, mas distinguia cada vez melhor o contorno de um homem nu, sujo, com sangue em várias partes do corpo.
 
-Ele sorria. Um sorriso grande demais, aberto demais. Dentro da boca, nada: nem dentes, nem língua. Os olhos apertados, quase em arco, como se ele estivesse rindo sem som. Minha respiração acelerou. Virei lentamente.
+Ele sorria. Dentro da boca aberta, não havia dentes nem língua. Os olhos estavam apertados, quase em arco. Comecei a respirar mais depressa e me virei.
 
 — Glenda? — disse uma voz na porta.
 
 Dei um grito antes de conseguir me conter.
 
-Virei de vez. Não havia nada atrás de mim. Olhei para a porta e vi Diego parado, olhando como se eu fosse uma cena divertida.
+Não havia nada atrás de mim. Diego estava parado à porta.
 
-— Não faz isso — eu disse, respirando forte demais para o meu gosto.
+— Não faz isso — eu disse, ainda ofegante.
 
 — Me desculpe se lhe assustei, querida. Só queria lhe dizer que comprei alguns cupcakes para você e o Jason.
 
@@ -140,55 +136,55 @@ Ele deu uma mordida no mesmo cupcake. Olhei para a porta.
 
 — Os outros cupcakes estão na cozinha, se quiser mais — disse, piscando, e caminhou para a saída.
 
-Quando ele saiu, eu olhei de volta para a tela. O homem nu não estava mais lá. Abri de novo a foto do casal na estrada. Apenas os corpos. Baixa qualidade. Nenhuma sombra. Nenhum sorriso impossível.
+Quando ele saiu, olhei de volta para a tela. O homem não estava mais lá. Abri de novo a foto do casal na estrada. Só os corpos, numa imagem de péssima qualidade.
 
 Os relatos de Luiza e a morte de Hebert e Amélia rendiam uma matéria. Fechei a fotografia antes de olhar mais uma vez para o canto da tela.
 
-Peguei papel e caneta, reabri a entrevista com Luiza e comecei a rascunhar. Escrevi rápido, o bastante para não dar espaço ao meu cérebro para inventar imagens no canto do olho.
+Peguei papel e caneta, reabri a entrevista com Luiza e comecei a rascunhar.
 
 Quando terminei, já eram quase meia-noite. Jason ainda não tinha chegado.
 
-Desliguei o computador e fui para o meu quarto. A casa estava quieta. Ouvi o relógio do corredor bater e descobri que ainda me lembrava daquele rosto sorridente que tinha aparecido na fotografia.
+Desliguei o computador e fui para o meu quarto. Ouvi o relógio do corredor bater. Ainda me lembrava daquele rosto sorridente.
 
 Antes de deitar, resolvi conhecer o salão de jogos que Jason tinha mencionado. Subi ao segundo andar e passei pela porta fechada da suíte de Diego antes de entrar num salão enorme: mesa de sinuca, um fliperama encostado na parede. O “salão de jogos” que Jason tinha dito. Na parede, um quadro enorme de uma mulher de biquíni. Nas prateleiras, jogos e bonecos. Um Xbox largado numa mesinha ao lado dos controles.
 
-O lustre no meio da sala era fantástico, digno daqueles filmes de Hollywood em que, no meio da luta, alguém corta a corrente e ele cai em cima de alguém. Eu gostei do lustre, o que provavelmente diz alguma coisa errada sobre mim.
+Adorei o lustre no meio da sala. Parecia um daqueles de filme de Hollywood que sempre acabam caindo em cima de alguém.
 
 Segui pelo salão e vi uma mesa de tênis ao lado da de sinuca. Na lateral dela, uma mancha estranha, meio roxa, talvez vermelho escuro. Passei a mão por cima. A mancha parecia antiga e não saiu quando passei a mão.
 
-Um boneco tinha caído de uma prateleira. Um personagem gordo e grande. Eu o peguei e coloquei de volta no lugar, observando o ângulo da queda, se havia vento, se o chão vibrava. Não senti nada. Mesmo assim, a casa parecia estar mexendo em detalhes pequenos demais para serem ignorados.
+Um boneco gordo e grande tinha caído de uma prateleira. Coloquei-o de volta no lugar. Não senti vento nem vibração no chão.
 
-A porta do fundo da sala fez um som, como se estivesse sendo empurrada. Não estava fechada. Fui até ela e, quando ia fechar, decidi sair para explorar o exterior. Se havia alguém ali, eu preferia saber agora, com os olhos abertos, do que de madrugada, com os pés puxados.
+A porta do fundo fez um ruído e vi que estava entreaberta. Fui até ela para fechá-la, mas decidi conhecer o lado de fora.
 
-Saí e me vi num dos terraços da casa. A mansão tinha pelo menos três, como uma escadaria gigante onde cada degrau era um andar. Segui até o limite e segurei a cerca, gelada, tal como o ar daquela noite. Ventava muito. Eu estava só com uma blusinha, e os pés, congelados, por culpa do meu hábito idiota de andar descalça.
+Saí num dos terraços. A mansão tinha pelo menos três, um em cada andar. Fui até a cerca e segurei o metal gelado. Ventava muito, eu estava de blusinha e, para variar, descalça.
 
-A vista era bonita, ou seria, se desse para ver alguma coisa naquela escuridão. Olhei para baixo. A queda não parecia nada amigável. Embora eu estivesse no segundo andar, os tetos eram altos e a queda parecia maior do que eu imaginava. Vi um reflexo fraco no vidro que cobria a piscina lá embaixo.
+A vista seria bonita se desse para ver alguma coisa naquela escuridão. Olhei para baixo. Embora estivesse no segundo andar, a queda era maior do que imaginava. Vi um reflexo fraco no vidro que cobria a piscina.
 
 Fechei a porta e fui em direção às escadas. Então ouvi, de novo, o som de um boneco caindo.
 
-Caminhei até ele e, antes de pegar, ouvi o barulho da porta sendo empurrada novamente. Ela estava aberta outra vez. Eu tinha fechado com a mão, com intenção, com certeza.
+Caminhei até o boneco, mas a porta fez barulho outra vez. Estava aberta. Eu tinha acabado de fechá-la.
 
 Fiquei olhando para a porta aberta. Caminhei de costas até a escada, sem tirar os olhos dela.
 
-Desci rápido para o meu quarto. Fechei a porta ao entrar, coloquei o caderno na mesa de cabeceira e puxei os cobertores. Onde Jason estava até aquela hora? Não era da minha conta. Se ele tinha voltado e eu não vi, ele apareceria de manhã com cara de ressaca e um sorriso idiota. Fechei os olhos e adormeci.
+Desci rápido para o quarto, fechei a porta, coloquei o caderno na mesa de cabeceira e puxei os cobertores. Jason ainda não tinha voltado? Se tivesse chegado, apareceria de manhã com cara de ressaca. Fechei os olhos e adormeci.
 
 Meus sonhos sempre foram estranhos. Dessa vez, sonhei que estava com meus pais no shopping, subindo uma escada rolante. Quando olhei para o lado, eles tinham desaparecido. Tentei descer, mas a escada continuava subindo. Senti algo agarrar minhas pernas. Olhei para baixo e vi uma mão completamente preta me segurando com força.
 
 Acordei num susto. Eu estava na cama, no meu quarto. Deitei a cabeça novamente e fechei os olhos.
 
-Aos poucos, a minha mente começou a se distanciar de novo, mas eu senti algo nas pernas. Por um instante, o cérebro tentou me pregar a peça perfeita: “é a mão preta”. Só que eu estava acordada o suficiente para perceber que aquilo não era imaginação. Algo fora dos meus sonhos agarrou meus pés com força.
+Estava quase pegando no sono outra vez quando senti alguma coisa agarrar meus pés. Lembrei da mão preta. Dessa vez, estava acordada.
 
 Eu puxei as pernas para cima de imediato e soltei um gritinho, me encolhendo perto do travesseiro. Puxei os cobertores para ver se havia alguma coisa embaixo. Não havia nada.
 
-Quando acordei pela manhã, desci para ir ao banheiro do andar de baixo. Aquela casa tinha banheiros em todos os lugares possíveis, como se o dinheiro também comprasse alívio.
+De manhã, desci para usar um dos muitos banheiros da casa.
 
-Quando saí do banheiro, vi Jason descendo as escadas com uma cara de sono que parecia um crime.
+Quando saí, vi Jason descendo a escada com uma cara de ressaca maravilhosa.
 
 — Parece que a noite foi boa — comentei, rindo. — Não podia ter convidado sua prima?
 
 — Ia ficar de vela. Não estava com nenhum amigo.
 
-Jason sorriu. O corpo dele se movia cansado, mas leve. Pelo jeito, tinha se divertido.
+Jason sorriu.
 
 — Você saiu com a menina da lanchonete, não é? Aquela que estudou com você? — perguntei.
 
@@ -200,7 +196,7 @@ Jason sorriu. O corpo dele se movia cansado, mas leve. Pelo jeito, tinha se dive
 
 — Sei lá. Pra mim você é tipo aqueles caras bonitões que quando descem as calças precisam puxar o menino pra fora com uma pinça.
 
-— Engraçadinha. Não chegamos a fazer nada disso. Eu e a Priscila temos um lance tranquilo, sabe? Passo por passo. Não é só um rolo como qualquer outro — disse, indo até a geladeira e pegando uma garrafa d’água. Virou-a na boca.
+— Engraçadinha. Não aconteceu nada disso. Eu gosto dela, tá? A gente só saiu ontem — disse, indo até a geladeira e pegando uma garrafa d’água. Virou-a na boca.
 
 — Entendi. Bem legal vocês dois juntos. Quero dizer, bem legal ver que gosta dela. Mas não se apega não, viu.
 
@@ -220,7 +216,7 @@ Jason sorriu. O corpo dele se movia cansado, mas leve. Pelo jeito, tinha se dive
 
 — Ah, não, querido. Comigo isso não funciona. Cuida da sua vida.
 
-Enquanto ele passava manteiga no pão de forma, o sorriso no rosto dele denunciava: ele parecia realmente feliz com Priscila. Se aquela menina magoasse meu primo, ela se veria comigo. Eu só precisava estar pronta.
+Ele passou manteiga no pão de forma, sorrindo feito um bobo. Gostava mesmo da Priscila. Coitado dela se o magoasse.
 
 — Jason… deixa eu te perguntar. Que horas você chegou?
 
@@ -236,4 +232,4 @@ Só podia ser Gisele, a cobra.
 
 — Já acordei assim também — ele disse, bebendo leite para engolir o pão. — Acordei com um susto, achando que alguém me puxava. Mas quando eu olhava, não tinha nada. É normal, Gle.
 
-— É. Eu espero que seja — respondi, e deixei a frase morrer onde precisava morrer.
+— É. Eu espero que seja — respondi.

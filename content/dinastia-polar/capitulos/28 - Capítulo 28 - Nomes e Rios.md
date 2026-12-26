@@ -2,9 +2,9 @@ Antes de qualquer campeão se apresentar, já existiam relatórios sobre ele.
 
 A comunicação oficial entre as dinastias fora simples, quase seca: cada uma enviara às demais o nome de quem a representaria no Primeiro Torneio Decenal. Khalir Buldar representará a Dinastia Buldar. Karev Quendrar representará os Quendrar. Uma linha, um nome, um selo. As dinastias, porém, já reuniam informações por conta própria.
 
-Durante meses, funcionários e viajantes pagos pelos Polar haviam conversado com carregadores, comerciantes, tratadores e gente das estradas. Às vezes bastava pagar uma bebida e perguntar se Khalir usava escudo para ouvir uma história inteira de alguém que talvez só o tivesse visto de longe. Outros agentes escutavam conversas de taberna ou perguntavam aos trabalhadores das delegações. Nenhum relato era garantia de verdade.
+Durante meses, funcionários e viajantes pagos pelos Polar haviam conversado com carregadores, comerciantes, tratadores e gente das estradas. Às vezes bastava pagar uma bebida e perguntar se Khalir usava escudo para ouvir uma história inteira de alguém que talvez só o tivesse visto de longe. Outros agentes escutavam conversas de taberna ou perguntavam aos trabalhadores das delegações.
 
-Os relatórios chegaram a Kaeliran ao longo de semanas, e Dareth os lera um por um, sabendo o que lia: não fichas perfeitas, mas um amontoado de verdade, exagero, informação velha, contradição, mentira deliberada e boato honesto. Um relatório dizia que Khalir não perseguia adversários. Outro dizia que Khalir era lento. As duas frases podiam descrever o mesmo comportamento, e Dareth sabia, pela própria experiência, que interpretações divergentes sobre um mesmo homem às vezes revelavam mais do que qualquer uma sozinha.
+Os relatórios chegaram a Kaeliran ao longo de semanas, e Dareth os lera um por um, sabendo que aquilo não eram fichas perfeitas, e sim um amontoado de verdade, exagero, informação velha, contradição, mentira deliberada e boato honesto. Um relatório dizia que Khalir não perseguia adversários. Outro dizia que Khalir era lento. As duas frases podiam descrever o mesmo comportamento, e Dareth sabia, pela própria experiência, que interpretações divergentes sobre um mesmo homem às vezes revelavam mais do que qualquer uma sozinha.
 
 As outras dinastias tinham feito o mesmo. Em Braivar, alguém também reunira relatórios sobre Quatro-Dedos. Dareth imaginou quantos ainda o descreviam como o homem de vinte ciclos atrás. O pensamento não o incomodou, mas o deixou mais atento aos adversários.
 
@@ -38,7 +38,7 @@ Dareth não soube dizer se estavam rindo dele.
 
 A cidade que apareceu adiante era, administrativamente, território Buldar. Culturalmente, era inconfundivelmente outra coisa.
 
-A antiga Margem dos Zírrios ainda existia, erguida sobre estacas na água, madeira escurecida por décadas de umidade, escadas tortas subindo entre um nível e outro, passarelas estreitas ligando casas penduradas quase sobre o rio. Barcos estreitos balançavam em pequenos ancoradouros. Redes secavam entre postes. Alguém limpava zírrio numa bancada ao ar livre. Crianças corriam sobre tábuas que fariam qualquer adulto de Kaeliran diminuir o passo.
+A antiga Margem dos Zírrios ainda existia, erguida sobre estacas na água, madeira escurecida por ciclos e ciclos de umidade, escadas tortas subindo entre um nível e outro, passarelas estreitas ligando casas penduradas quase sobre o rio. Barcos estreitos balançavam em pequenos ancoradouros. Redes secavam entre postes. Alguém limpava zírrio numa bancada ao ar livre. Crianças corriam sobre tábuas que fariam qualquer adulto de Kaeliran diminuir o passo.
 
 O cheiro chegou antes da maior parte da cidade: água parada, madeira úmida, zírrio, gordura derretida, lodo, fumaça de fogueira.
 
@@ -70,7 +70,7 @@ Dareth contou o que conhecia da história: que depois das antigas guerras os Bul
 
 — É essa a história que vocês contam em Kaeliran?
 
-Não havia agressividade na pergunta, quase curiosidade. Contou então a versão que aprendera: depois de Guerras de Sangue, Polar e Buldar tinham disputado passagem pelo Rio Grande, e os Polar obrigaram os Glydar a impedir determinada travessia. Depois os Polar fizeram acordo, mas não com os Glydar.
+Não havia agressividade na pergunta, quase curiosidade. Ela contou então a versão que aprendera: depois de Guerras de Sangue, Polar e Buldar tinham disputado passagem pelo Rio Grande, e os Polar obrigaram os Glydar a impedir determinada travessia. Depois os Polar fizeram acordo, mas não com os Glydar.
 
 — Brigaram pra decidir quem atravessava nossa água — disse Riala. — E esqueceram de perguntar pra quem morava aqui.
 
@@ -114,7 +114,7 @@ Outro Glydar chamou alguém, num tom quase carinhoso, de "remo cego". Um nobre d
 
 Dareth ouviu também um comentário Glydar sobre gente de campo que achava que pôr cerca mudava o nome da terra, e um comentário Buldar sobre gente que chamava medo de prudência. Alguns eram claramente injustos.
 
-Dareth pensou nos Nulares de Kaeliran. Ali também, quem tinha poder decidia qual versão parecia normal.
+Dareth pensou nos Nulares de Kaeliran.
 
 Selina encontrou Maren Buldar trabalhando junto aos canais, inspecionando cargas, comparando registros com o que chegava em cada barcaça.
 
@@ -146,7 +146,7 @@ Maren pareceu pensar, ou fingir que pensava. Selina não conseguiu decidir qual 
 
 — Nos registros — Selina insistiu.
 
-Maren demorou mais para responder. Explicou que as pessoas partiam, casavam, mudavam de território, podiam ser reconhecidas por outros povos: os Buldar não controlavam o que Kaeliran escrevia sobre alguém décadas depois. Quando Selina perguntou se existia algum registro específico de um Aleris daquela idade, ele disse que precisaria procurar.
+Maren demorou mais para responder. Explicou que as pessoas partiam, casavam, mudavam de território, podiam ser reconhecidas por outros povos: os Buldar não controlavam o que Kaeliran escrevia sobre alguém tantos ciclos depois. Quando Selina perguntou se existia algum registro específico de um Aleris daquela idade, ele disse que precisaria procurar.
 
 Continuou cordial. Selina não soube decidir se a pausa significava alguma coisa ou se ela só procurava suspeita onde ainda não havia prova.
 
@@ -166,7 +166,7 @@ Numa mesa mais baixa, trabalhadores comiam krolho de lama, carne mais dura, chei
 
 — Fome melhora muito o gosto — disse.
 
-Os donos de cais também comiam ulmara, os trabalhadores, krolho. As famílias ricas moravam nas partes altas e secas da cidade, longe do lodo onde as outras permaneciam.
+As famílias ricas moravam nas partes altas e secas da cidade, longe do lodo onde as outras permaneciam.
 
 Na tarde do dia seguinte chegaram os Quendrar: primeiro os sons, animais bufando, arreios chacoalhando, gente chamando bichos por nome como se fossem parentes. Uma carroça parou de repente porque uma tratadora se recusou a continuar antes de examinar a pata de um animal. Um Buldar reclamou da fila. Ela nem respondeu, cuidou do animal primeiro, e só depois mandou a carroça seguir.
 
@@ -208,7 +208,7 @@ Ao longo da tarde as pequenas colisões continuaram. Um Polar comentou que os Qu
 
 — Então o problema são os papéis de vocês.
 
-Um Buldar disse que os Glydar tinham "aceitado" a administração Buldar havia séculos. Riala, por perto, não deixou passar.
+Um Buldar disse que os Glydar tinham "aceitado" a administração Buldar havia centenas de ciclos. Riala, por perto, não deixou passar.
 
 — A gente também aguenta enchente. Não quer dizer que foi a gente que chamou a água.
 
@@ -238,7 +238,7 @@ Maren riu, sem surpresa.
 
 — Eu digo que muitos de nós acreditam nisso — respondeu Maren. — É diferente de dizer que sei o que teria acontecido.
 
-Explicou que por muito tempo Nynestra fora lembrada por preservar campos e evitar mais mortes numa guerra que já parecia perdida de outras formas. Mas a leitura mudara nos últimos anos: a atual Mão das Terras, Saelira, falava dela como a mulher que parara justo quando a supremacia Polar podia ter acabado de vez. Nem todo Buldar concordava. Alguns mais velhos ainda achavam o recuo sensato. Alguns agricultores diziam que quem criticava Nynestra não precisara plantar depois daquela guerra. Um Ceifador mais jovem, ouvindo de longe, não resistiu:
+Explicou que por muito tempo Nynestra fora lembrada por preservar campos e evitar mais mortes numa guerra que já parecia perdida de outras formas. Mas a leitura mudara nos últimos ciclos: a atual Mão das Terras, Saelira, falava dela como a mulher que parara justo quando a supremacia Polar podia ter acabado de vez. Nem todo Buldar concordava. Alguns mais velhos ainda achavam o recuo sensato. Alguns agricultores diziam que quem criticava Nynestra não precisara plantar depois daquela guerra. Um Ceifador mais jovem, ouvindo de longe, não resistiu:
 
 — E por causa dela ainda precisamos ouvir Polar dizer que nunca caíram.
 
@@ -276,7 +276,7 @@ Khalir riu de verdade, o som largo e fácil que Dareth já tinha visto de longe 
 
 — O que contam dela em Kaeliran?
 
-Dareth repetiu o que aprendera: que ela chegara com os outros, que a aliança inimiga começara a se romper, que os atacantes perceberam que Kaendar não cairia, e que os Buldar então se retiraram. Khalir escutou sem corrigir nada de imediato.
+Dareth repetiu o que já dissera a Maren. Khalir escutou sem corrigir nada de imediato.
 
 — Dizem que ela percebeu que não venceria?
 

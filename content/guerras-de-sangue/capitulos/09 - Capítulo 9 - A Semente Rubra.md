@@ -6,7 +6,7 @@ Em estações generosas, grão-de-caule, raízes vermelhas e grão-de-Dorran enc
 
 Agora o campo parecia envelhecido.
 
-A terra continuava escura e rica, cobiçada por outros clãs. Mesmo ali, porém, rachaduras finas já a cortavam. Os canais de Maldrin estavam baixos, mostrando lama dura nas bordas. Algumas folhas, mais adiante, dobravam-se para dentro de si mesmas, como mãos fechadas. O verde perdera brilho. O amarelo começava a aparecer cedo demais. Num canto do campo, marcas recentes de javalhos de espinho cortavam a terra, focinhos cavando onde a raiz ainda nem engrossara. Nos anos bons, aqueles campos enchiam panelas. Naquele, os trabalhadores contavam as folhas amareladas.
+A terra continuava escura e rica, cobiçada por outros clãs. Mesmo ali, porém, rachaduras finas já a cortavam. Os canais de Maldrin estavam baixos, mostrando lama dura nas bordas. Algumas folhas, mais adiante, dobravam-se para dentro de si mesmas, como mãos fechadas. O verde perdera brilho. O amarelo começava a aparecer cedo demais. Num canto do campo, marcas recentes de javalhos de espinho cortavam a terra, focinhos cavando onde a raiz ainda nem engrossara. Nos bons ciclos, aqueles campos enchiam panelas. Naquele, os trabalhadores contavam as folhas amareladas.
 
 Mesmo assim, o ritual continuava. Depois do plantio, a família deveria dividir o Caldo da Próxima Estação, feito com parte da última colheita e servido como promessa de que ainda haveria outra.
 
@@ -80,7 +80,7 @@ Orven hesitou.
 
 — Quase todas, se a seca continuar.
 
-Nynestra passou a língua pelos dentes. Não por nervosismo. Por cálculo.
+Nynestra passou a língua pelos dentes. Fazia aquilo por cálculo.
 
 — Se cair mais dois dedos, as famílias do sul perdem os viveiros. Quero saber por onde a água está saindo.
 
@@ -176,7 +176,7 @@ Uma mulher cuspiu no chão. Marev pousou o estilete sobre a tábua, à espera da
 
 — Água com ferro ainda é água — respondeu outro.
 
-A discussão cresceu. Uns queriam proteger o viveiro, outros insistiam na água para as casas. Marev falava de racionamento, enquanto as Mães de Linha cobravam comida para as crianças. As vozes se atropelaram e Nynestra deixou que falassem.
+A discussão cresceu. Uns queriam proteger o viveiro, outros insistiam na água para as casas. Marev falava de racionamento, enquanto as Mães de Linha cobravam comida para as crianças. As vozes se atropelaram.
 
 Nynestra deixou que falassem. Era assim que se ouvia um celeiro partir por dentro. Então uma velha chamada Saira, Mãe de Linha de uma família pequena, colocou sobre a mesa um saquinho de pano. Desamarrou o nó queimado pela metade. Dentro, havia sementes. Ninguém respirou. Sementes antigas.
 
@@ -248,7 +248,7 @@ No limite da luz, além das últimas fogueiras, onde o campo mergulhava na noite
 
 Uma criança começou a perguntar algo e foi calada pela mão de alguém. Os dançarinos afastaram-se. Homens buscaram lanças. Mulheres puxaram crianças para trás. Dois guardas ergueram arcos. Um velho apagou metade de uma tocha com o pé, deixando o pátio mais escuro para quem olhava de fora e mais claro para quem já conhecia cada palmo do lugar. A figura caminhava devagar.
 
-Não cambaleava como bêbado, não corria como mensageiro, nem avançava como invasor. Vinha com a lentidão de alguém que havia atravessado distância demais para desperdiçar o último trecho com pressa.
+Vinha firme e sem pressa, longe do passo de um bêbado, de um mensageiro ou de um invasor. Vinha com a lentidão de alguém que havia atravessado distância demais para desperdiçar o último trecho com pressa.
 
 — Quem vem? — gritou um dos guardas.
 
@@ -456,7 +456,7 @@ Nynestra deu um sorriso mínimo.
 
 — Hoje, não. Ainda preciso fazer você me ouvir.
 
-— Que trabalho?
+— Ouvir o quê? O que você quer dos meus?
 
 Rendar olhou para o norte, embora Kaendar não pudesse ser vista dali.
 
@@ -478,7 +478,7 @@ O nome de Orionus mudou o rosto de alguns presentes. Mesmo entre inimigos, havia
 
 Nynestra por fim riu. Foi curto. Seco. Sem alegria.
 
-— Sabe que coragem não é plano, não é Fendelar?
+— Sabe que coragem não é plano, não é, Fendelar?
 
 — Eu sei.
 

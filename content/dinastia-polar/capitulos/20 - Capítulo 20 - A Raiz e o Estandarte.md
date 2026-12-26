@@ -1,4 +1,4 @@
-A Câmara dos Onze ocupava uma das maiores salas de Kaendar, com colunas antigas e uma mesa na qual os conselheiros podiam se ouvir sem se aproximar. Dareth detestava reuniões. Detestava ainda mais ser chamado a uma delas como se sua presença fosse parte da decoração.
+A Câmara dos Onze ocupava uma das maiores salas de Kaendar, com colunas antigas e uma mesa na qual os conselheiros podiam se ouvir sem se aproximar. Dareth detestava reuniões. Detestava ainda mais ser chamado a uma delas para fazer parte da decoração.
 
 Mas era campeão Polar agora, gostasse ou não, e boa parte da pauta daquela manhã dizia respeito à partida. Sentou-se onde indicaram, perto o bastante da cabeceira para ouvir tudo, longe o bastante para que ninguém esperasse que falasse primeiro.
 
@@ -18,9 +18,9 @@ Dareth lançou um último olhar para a cadeira vazia de Hadris e deixou o assunt
 
 Dareth reconhecia os conselheiros pelos hábitos. O dos Celeiros contava sacos e bocas a alimentar. A senhora de linhagem falava de prestígio. O de Obras queria saber quem consertaria os estragos. O dos Tributos girava anéis nos dedos enquanto calculava despesas. Todos usavam bons tecidos e algum adorno de dravenito. Dareth se perguntava quantos já haviam descarregado uma carroça com as próprias mãos.
 
-Perto da porta, Nessa servia água e recolhia copos sem participar de conversa nenhuma. Oren, mais velho, entrava e saía com pastas, selos e mensagens entre a Câmara e os aposentos internos. Dareth conhecia os dois de vista havia anos. Conhecia também os cordões cinzentos nos pulsos deles, com pequenos nós de metal.
+Perto da porta, Nessa servia água e recolhia copos sem participar de conversa nenhuma. Oren, mais velho, entrava e saía com pastas, selos e mensagens entre a Câmara e os aposentos internos. Dareth conhecia os dois de vista havia ciclos. Conhecia também os cordões cinzentos nos pulsos deles, com pequenos nós de metal.
 
-Kaendar tinha muitos assim. Casas nobres, famílias da Cidade Alta e os próprios palácios mantinham trabalhadores ligados por dívida. Nerya abolira a escravidão formal séculos antes, e os registros faziam questão da diferença: Nessa e Oren possuíam contas, não donos. A conta, porém, podia incluir cama, comida, tratamento, roupa, ferramenta quebrada e juros. Podia ser transferida e, quando uma pessoa morria devendo mais do que deixara, parte da obrigação alcançava a família.
+Kaendar tinha muitos assim. Casas nobres, famílias da Cidade Alta e os próprios palácios mantinham trabalhadores ligados por dívida. Nerya abolira a escravidão formal havia centenas de ciclos, e os registros faziam questão da diferença: Nessa e Oren possuíam contas, não donos. A conta, porém, podia incluir cama, comida, tratamento, roupa, ferramenta quebrada e juros. Podia ser transferida e, quando uma pessoa morria devendo mais do que deixara, parte da obrigação alcançava a família.
 
 Dareth nunca ouvira alguém naquela Câmara usar a palavra escravo para nenhum deles.
 
@@ -30,13 +30,13 @@ O torneio aconteceria em duas semanas, e a partida precisava ocorrer bem antes: 
 
 A delegação Polar teria mais de mil pessoas.
 
-Eram mais de mil pessoas, não soldados. Havia guardas sob comando de Amaric, auxiliares de Dareth, tratadores e tarraks, carregadores, cozinheiros, curadores, ferreiros, escribas, mensageiros, representantes políticos e comerciantes. Selina seguiria com sua própria comitiva. Famílias ricas tinham pago por lugares na tribuna Polar, ajudando a financiar a viagem, os alojamentos e as estruturas que seriam montadas pelo caminho.
+Não eram soldados. Havia guardas sob comando de Amaric, auxiliares de Dareth, tratadores e tarraks, carregadores, cozinheiros, curadores, ferreiros, escribas, mensageiros, representantes políticos e comerciantes. Selina seguiria com sua própria comitiva. Famílias ricas tinham pago por lugares na tribuna Polar, ajudando a financiar a viagem, os alojamentos e as estruturas que seriam montadas pelo caminho.
 
 Os relatórios também traziam o custo do dravenito de Khar-Kaelyr. Dareth conhecia a história daquele nome: Kaelyr dera à metrópole o nome de Kaeliran, tomara a antiga Khar-Tondr e a renomeara depois da conquista. As minas exploradas desde seu reinado ainda abasteciam oficinas e cofres Polar. Na Câmara, porém, só discutiam o preço do metal para a marcha.
 
 Vetarius propôs levar algumas crianças gratuitamente.
 
-— Não centenas — disse, antecipando a objeção que já via se formar em metade dos rostos. — Talvez quarenta. Escolhidas entre escolas, aprendizes, famílias que nunca teriam meio de bancar isso sozinhas. — Abriu as mãos, como se a ideia fosse simples demais para precisar de defesa. — Para verem um estandarte Polar entrar no Altar dos Dez Estandartes. Vão contar isso aos netos.
+— Não centenas — disse, antecipando a objeção que já via se formar em metade dos rostos. — Talvez quarenta. Escolhidas entre escolas, aprendizes, famílias que nunca teriam meio de bancar isso sozinhas. — Abriu as mãos. A ideia dispensava defesa. — Para verem um estandarte Polar entrar no Altar dos Dez Estandartes. Vão contar isso aos netos.
 
 O conselheiro dos Celeiros objetou que já faltavam carroças, água e provisões para a comitiva. Levar quarenta crianças significaria tirar espaço e comida de quem tinha obrigação de estar na marcha.
 
@@ -88,7 +88,7 @@ Alveris não pertencia à Câmara. Dareth estranhou a presença antes de entende
 
 Vetarius anunciou, sem grande cerimônia, que Alveris coordenaria diretamente o abastecimento da marcha: transporte civil, depósitos de trânsito, contratação de trabalhadores e toda a circulação material da delegação Polar. Amaric continuaria responsável pela segurança. Selina continuaria com política e rotas diplomáticas. Mas tudo que precisasse ser comprado, transportado, armazenado, pesado, redistribuído ou entregue passaria pela Balança.
 
-— Sem a Companhia — explicou Vetarius, num tom que soava mais a justificativa do que a ordem —, essa delegação já estaria atrasada, e precisaríamos retirar demais das reservas da cidade. — Olhou ao redor da mesa, como se convencesse alguém que ainda não convencera a si mesmo. — Eu não vou mandar mil pessoas embora e deixar Maruva pagando mais caro pelo pão porque tiramos comida demais de Kaeliran pra alimentar uma marcha.
+— Sem a Companhia — explicou Vetarius, num tom que soava mais a justificativa do que a ordem —, essa delegação já estaria atrasada, e precisaríamos retirar demais das reservas da cidade. — Olhou ao redor da mesa, ainda sem se convencer. — Eu não vou mandar mil pessoas embora e deixar Maruva pagando mais caro pelo pão porque tiramos comida demais de Kaeliran pra alimentar uma marcha.
 
 Era uma boa decisão.
 
@@ -168,17 +168,9 @@ Dareth desceu do tarrak sem pressa.
 
 Só então Dareth entendeu por que Hadris não fora à Câmara naquela manhã.
 
-Enquanto atravessava o pátio interno, Dareth viu a assistência acontecendo ao redor, do jeito discreto e cotidiano de quem já fazia aquilo havia gerações. Fichas de alimento distribuídas numa mesa lateral. Uma família recebendo uma pequena medida de grão, embrulhada com o cuidado que se dedicaria a algo valioso. Um trabalhador ferido recebendo autorização para refeições enquanto o braço não sarava. Uma criança carregando um frasco de remédio maior do que a própria mão. Uma mulher sendo orientada, com paciência, sobre onde encontrar alojamento antes do inverno.
+Enquanto atravessava o pátio interno, Dareth viu a assistência do Culto acontecer do jeito discreto de quem fazia aquilo havia gerações: fichas de alimento numa mesa lateral, uma pequena medida de grão entregue a uma família, um trabalhador ferido autorizado a receber refeições até o braço sarar, uma criança carregando um frasco de remédio maior do que a própria mão. O Culto sustentava partes inteiras daquela cidade, e Dareth crescera acreditando naquilo muito antes de aprender a desconfiar de quem falava em nome da Raiz.
 
-Nada daquilo era teatro. Era só serviço, repetido todos os dias, sem plateia para admirar.
-
-O Culto sustentava partes inteiras daquela cidade, e isso importava porque Dareth também crescera acreditando naquilo, muito antes de aprender a desconfiar de quem falava em nome da Raiz.
-
-O Santuário era belo do jeito que só coisas antigas e bem cuidadas conseguem ser. Pedra clara. Azul profundo nos panos e nos vitrais altos. Dravenito embutido em friso ao longo das colunas, que se dividiam perto do teto em formas semelhantes a raízes e se ramificavam por cima de quem passava embaixo. Inscrições do Livro da Permanência cobriam trechos inteiros de parede: nomes de mortos, de soberanos, de doações registradas havia séculos. A luz descia de aberturas altas, em feixes que mudavam de lugar devagar ao longo do dia.
-
-O espaço não tentava representar nenhuma divindade com rosto. A permanência da estrutura, o fato de continuar de pé depois de tudo, era a mensagem inteira.
-
-Dareth conhecia aquilo. Já rezara ali, jovem demais para saber o que pedia. Já entrara antes de guerra e voltara depois, agradecendo por seguir vivo quando homens melhores não tinham voltado.
+O Santuário era belo do jeito que só coisas antigas e bem cuidadas conseguem ser: pedra clara, azul profundo nos panos e vitrais, dravenito nas colunas que se abriam em raízes perto do teto, inscrições do Livro da Permanência cobrindo as paredes. Nenhuma divindade com rosto. A estrutura continuar de pé depois de tudo era a mensagem inteira. Dareth já rezara ali antes de guerra e voltara depois, agradecendo por seguir vivo quando homens melhores não tinham voltado.
 
 Encontrou o Sumo Vigia de costas, parado diante de uma das inscrições mais antigas, como se a lesse pela primeira vez e não pela milésima.
 
@@ -188,11 +180,11 @@ Encontrou o Sumo Vigia de costas, parado diante de uma das inscrições mais ant
 
 — Estas paredes, sim. — O Sumo não se virou de imediato. — Mas Vaelyr não criou a fé. Foi inteligente o bastante para entender que Kaeliran precisava construir alguma coisa ao redor dela. — Só então se virou, devagar. — Homens gostam de acreditar que uma coisa começa quando alguém escreve seu nome numa pedra. A Raiz não começou com Vaelyr.
 
-O Sumo Vigia recordou Odrivar, ainda criança quando assumira o trono, e a fome que atingira os novos anéis. Antes de qualquer ordem do palácio, homens e mulheres da Raiz tinham distribuído comida aos que esperavam nas ruas. Para o Sumo, aquela era a prova de que a fé já sustentava Kaeliran antes de se tornar uma instituição.
+O Sumo Vigia recordou Odrivar, ainda criança no trono, e a fome que atingira os novos anéis. Antes de qualquer ordem do palácio, homens e mulheres da Raiz já distribuíam comida nas ruas.
 
 — Quando a cidade teve fome — disse —, não inventou a Raiz. Lembrou dela.
 
-Vaelyr, explicou, dera forma ao que existia disperso: reconhecera o primeiro Sumo Vigia, reunira as Casas sob uma autoridade, estabelecera os Preceitos do Solo, mandara erguer o Santuário e organizara o Livro da Permanência. Dareth conhecia aqueles fatos desde jovem, mas, ouvindo-os ali, percebeu como o Sumo costurava séculos de assistência e poder numa única história.
+Vaelyr, explicou, só dera forma ao que existia disperso: o primeiro Sumo Vigia, as Casas sob uma autoridade, os Preceitos do Solo, o Santuário e o Livro da Permanência. Dareth conhecia aqueles fatos, mas percebeu como o Sumo costurava centenas de ciclos de assistência e poder numa única história.
 
 Passou a mão, de leve, sobre uma inscrição específica, sem precisar olhar para lê-la.
 
@@ -258,11 +250,9 @@ O Sumo caminhou alguns passos, as mãos cruzadas atrás das costas.
 
 — Quais?
 
-O Sumo olhou para uma das inscrições distantes, como se a resposta estivesse escrita ali e só precisasse ser encontrada de novo.
+O Sumo olhou para uma das inscrições distantes, à procura de uma resposta já escrita.
 
 — O conteúdo não altera o crime.
-
-Dareth não respondeu de imediato.
 
 Dareth observou o rosto do Sumo. Se os papéis fossem tão banais quanto ele afirmava, por que se recusava a dizer quais eram?
 
@@ -317,8 +307,6 @@ Só depois veio a contrapartida, oferecida quase como favor:
 Nenhuma promessa quanto a Kalan. Nenhuma promessa sequer de soltura imediata. Só uma possibilidade, pendurada alto o bastante para que Dareth precisasse esticar-se até ela.
 
 Dareth não acusou o Sumo de nada. Não valia a pena. Guardou a informação, como guardava tudo naquele dia, e entendeu que acabara de ser transformado em instrumento de interrogatório.
-
-Não demonstrou nada daquilo no rosto.
 
 — A fé pode acolher quem retorna ao caminho — disse o Sumo, quando Dareth já se preparava para sair. — O que ela não pode fazer é aprender a recuar diante de quem a desafia.
 

@@ -2,7 +2,7 @@ Maruva começava a acordar muito antes de o sol conseguir alcançar suas ruas.
 
 A luz já clareava as partes mais altas de Kaeliran quando as passagens inferiores ainda permaneciam cobertas pelas sombras de prédios, passarelas e telhados amontoados. Uma carroça atravessava a rua principal saltando sobre pedras desniveladas, um tarrak amarrado diante de uma casa batia o casco no chão, panelas começavam a bater nas cozinhas coletivas, água era puxada em baldes, alguém discutia porque outra pessoa usara lenha demais durante a noite, e do outro lado da passagem uma criança chorava com determinação suficiente para acordar quem ainda tentasse dormir.
 
-Dentro da casa, Kalan já trabalhava havia algum tempo. Elis sentiu o cheiro antes mesmo de entrar.
+Dentro da casa, Kalan já cortava carne havia algum tempo. Elis sentiu o cheiro antes mesmo de entrar.
 
 — Isso está horrível.
 
@@ -42,7 +42,7 @@ Elis apontou vagamente para a parede.
 
 — Só caí por aí. 
 
-Kalan olhou para ela e Elis ignorou, andando perto dos recipientes de vidro no armário e passando os dedos sobre eles. Ele tornou a cortar a carne. Kalan tinha dezessete ciclos, mas Elis, aos treze, achava que ele fazia força para parecer quarenta. Não conseguia simplesmente perguntar alguma coisa e aceitar uma resposta: precisava descobrir onde ela estivera, por qual caminho passara, com quem falara e, se possível, quantas pedras havia pisado entre sair e voltar para casa.
+Kalan olhou para ela e Elis ignorou, andando perto dos recipientes de vidro no armário e passando os dedos sobre eles. Ele tornou a cortar a carne. Tinha dezessete ciclos, mas Elis, aos treze, achava que fazia força para parecer quarenta. Já sabia o que vinha: onde ela estivera, por qual caminho passara, com quem falara e, se ele pudesse, quantas pedras pisara entre sair e voltar.
 
 — Sabe que não é meu responsável, certo?
 
@@ -126,7 +126,7 @@ Kalan ergueu uma sobrancelha. Elis bebeu mais água para manter a boca ocupada e
 
 — Carga pra ser transportada pras arenas. Primeiro passa por aqui. Parte segue para Braedar depois. Parte fica nos depósitos até decidirem o que fazer. 
 
-Kalan tornou a trabalhar enquanto falava. Naro apostava que a Companhia teria de contratar gente de fora antes do fim da semana, Neris reclamava que os registros de carga chegavam mais rápido do que conseguia conferir, e Corven fechara dois acessos próximos aos armazéns para impedir curiosos, o que para Elis pareceu uma informação especialmente interessante, embora tivesse o bom senso de não demonstrar isso diante do irmão.
+Kalan voltou a cortar a carne enquanto falava. Naro apostava que a Companhia teria de contratar gente de fora antes do fim da semana, Neris reclamava que os registros de carga chegavam mais rápido do que conseguia conferir, e Corven fechara dois acessos próximos aos armazéns para impedir curiosos, o que para Elis pareceu uma informação especialmente interessante, embora tivesse o bom senso de não demonstrar isso diante do irmão.
 
 — E você acha que funcionará? — perguntou Tair.
 
@@ -160,7 +160,7 @@ No caminho, encontrou um cacho de uva-de-raiz sobre o parapeito de uma janela. O
 
 Dali via uma parte enorme de Maruva. Os telhados se apertavam uns contra os outros, de pedra, madeira, tecido endurecido e remendos de todo tipo, e a fumaça das cozinhas coletivas se misturava ao ar antes de sumir acima dos prédios. Mais longe, as muralhas da Cidade Exterior recortavam o horizonte, e além delas havia pedaços de estradas, campos e o brilho distante da água.
 
-O mundo continuava depois de Kaeliran. Era uma ideia simples e ainda assim estranha. Elis conhecia nomes: Buldar, Cendar, Vendrar, Braedar, Leidar. Sabia histórias, conhecia mercadorias e ouvira falar de rios largos demais para atravessar sem barco, de cidades construídas sobre água e de terras onde alguém podia caminhar um dia inteiro sem encontrar uma muralha. Mas nunca estivera lá fora, e tentou imaginar como seria acordar num lugar em que Kaendar não estivesse no centro de tudo, sem conseguir.
+O mundo continuava depois de Kaeliran. Elis olhou para além dos telhados e experimentou os nomes baixinho, Buldar, Cendar, Vendrar, Braedar, Leidar, cada um puxando uma coisa: o carregador que jurava haver rios sem outra margem, um tecido de cor estranha na banca, a cidade sobre a água de uma história de Karesis. Tentou imaginar-se acordando num lugar onde abrisse a janela e não desse com Kaendar. Não conseguiu.
 
 Uma discussão na rua chamou sua atenção. Vessa estava diante de uma das cozinhas coletivas, com uma concha numa mão, afastando com a outra um homem que insistia em ter recebido menos comida que o vizinho. Mais adiante, Yaro atravessava uma viela com uma corda enrolada no ombro, parando para cumprimentar praticamente todo mundo, e duas crianças tentavam fazer um bravão carregado virar a cabeça oferecendo alguma coisa que provavelmente nem era comida, enquanto o dono do animal ameaçava contar aos pais delas.
 
@@ -226,7 +226,7 @@ Na parede lateral de uma casa, quase escondido por cal nova, ainda aparecia um n
 
 SARVEN SEM-ANEL.
 
-Alguém tentara raspar as letras anos antes, e restavam sulcos irregulares na pedra. Elis conhecia o nome como conhecia dezenas de coisas antigas de Kaeliran: sem saber a história inteira. Para os Filhos da Raiz, Sarven tinha sido traidor. Para alguns velhos de Maruva, era um nome que aparecia em discussões quando a água faltava ou um portão fechava cedo demais. Kalan já dissera para ela não repetir aquilo perto de gente do Culto.
+Alguém tentara raspar as letras ciclos antes, e restavam sulcos na pedra, fundos o bastante para ela seguir com o dedo. Sarven. Os Filhos da Raiz cuspiam a palavra traidor junto com o nome. Os velhos de Maruva falavam dele baixo, quando a água faltava ou um portão fechava cedo demais, e Kalan já a mandara não repetir aquilo perto de gente do Culto.
 
 Elis nunca perguntara o suficiente para descobrir por quê.
 
@@ -698,7 +698,7 @@ Elis fechou a boca com dificuldade e Kalan permaneceu diante da porta.
 
 — Eles estavam batendo nele.
 
-— A denúncia veio de quatro jovens Polar. Um deles sobrinho de Belan Polar. A denúncia foi apresentada por Belan Polar, trabalhador registrado em Roven. Segundo ele, o sobrinho e três companheiros foram atacados por um homem chamado Orel. Disseram que mora nesta casa.
+— A denúncia foi apresentada por Belan Polar, trabalhador registrado em Roven. Segundo ele, o sobrinho e três companheiros foram atacados por um homem chamado Orel, que mora nesta casa.
 
 Orel fez um pequeno ruído atrás deles. Os olhos do guarda se moveram imediatamente para dentro.
 
@@ -722,17 +722,11 @@ O silêncio pesou dentro da casa. Elis viu o maxilar de Kalan endurecer.
 
 A mão do guarda parou. O segundo homem consultou a tábua.
 
-— A denúncia diz outra coisa. Segundo a denúncia, ele os atacou com um pedaço de madeira.
+— A denúncia diz outra coisa. Diz que ele os atacou com um pedaço de madeira.
 
-Elis protestou:
+— A madeira era deles! — protestou Elis.
 
-— A madeira era deles.
-
-— Elis — avisou Kalan.
-
-— Era sim! 
-
-— A denúncia foi feita por Belan Polar — respondeu Kalan. — Não pelos garotos.
+— Elis — avisou Kalan, antes de voltar ao guarda. — Quem denunciou foi Belan, não os garotos.
 
 — Belan afirma que um deles é sobrinho dele.
 
@@ -845,10 +839,6 @@ Elis olhou para ele.
 Tair ficou em silêncio. Kalan virou lentamente.
 
 — Tair.
-
-— Eu já disse que copiei a cobrança.
-
-— Isso não responde.
 
 — Eu copiei a cobrança de Meral. Ele estava listado como dependente. Não fiquei estudando a linhagem da família.
 

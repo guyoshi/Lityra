@@ -24,9 +24,9 @@ Minha mãe estava deitada entre a pia e a parede, com os olhos abertos e a boca 
 
 Pisquei.
 
-A luz estava apagada. O piso estava seco. Minha mãe não estava mais lá.
+A luz estava apagada e o chão seco. Minha mãe não estava lá.
 
-Fiquei sentado por alguns segundos, olhando para a minha mão. Não havia sangue nela. Levantei e corri para as escadas.
+Olhei para a mão que bati no chão. Não tinha sangue. Levantei e corri para as escadas.
 
 — Mãe! Mãe!
 
@@ -58,7 +58,7 @@ Demorei um pouco para soltá-la. Quando desci, joguei o pão fora sem conseguir 
 
 Eu saía da escola às 12:30 nas segundas-feiras e, como morava perto, às 12:45 já costumava estar em casa. Naquele dia fiz um caminho mais longo. Queria ver a casa dos Marques.
 
-Durante a aula fiquei lembrando de uma coisa que preferia não lembrar. O Agouro tinha me feito acreditar que minha mãe corria perigo. Agora, um ano depois, eu tinha acabado de vê-la morta no banheiro.
+O Agouro tinha me feito acreditar que minha mãe corria perigo. E naquela manhã eu tinha visto a minha mãe morta no banheiro. Não consegui prestar muita atenção nas aulas.
 
 O mato da Rua dos Afogados tinha sido cortado. A casa estava exposta, e daqui de fora eu conseguia enxergar parte da escada pela porta. Parei na calçada. Não pretendia entrar. Só queria ter certeza de que nada tinha mudado.
 
@@ -76,7 +76,7 @@ Ele levantou os óculos escuros.
 
 — Não pega bem você ficar rondando isso aqui, não. Ainda mais com a menina sendo filha de policial.
 
-Eu sabia que o Vinícius estava preso. Sabia também que aquele homem não fazia ideia do que eu tinha feito. Mesmo assim, enquanto ele me encarava, achei que ia pedir para eu pôr as mãos na parede.
+O Vinícius estava preso. Aquele policial não fazia ideia do que eu tinha feito, mas fiquei esperando que me mandasse pôr as mãos na parede.
 
 Voltei para casa.
 
@@ -130,7 +130,7 @@ Ela abriu o portão.
 
 — Entra um pouquinho. Quero te perguntar uma coisa. Anda, antes que esse cachorro fuja.
 
-Eu não tinha a menor vontade de entrar ali. Ainda mais com ela. Olhei para o portão da minha casa, a poucos passos de mim.
+Olhei pro portão de casa. Não queria entrar ali.
 
 — É rapidinho — insistiu. — Ou agora a gente precisa marcar hora pra conversar com os vizinhos?
 
@@ -142,8 +142,6 @@ Não havia mais o sofá da família da Kelly, nem a estante que eu lembrava. No 
 
 — Não deixa ele subir no sofá — ela avisou.
 
-Eu ainda estava de pé.
-
 — Pode sentar, menino. Não vou te cobrar aluguel.
 
 Sentei na ponta do sofá. Ela ficou em pé, abrindo uma caixa em cima da mesa.
@@ -154,7 +152,7 @@ Tirou dois copos embrulhados em jornal e os examinou. Levou um deles para a cozi
 
 — Bebe. Você tá com uma cara péssima. E põe o copo em cima desse jornal, que eu não quero marca na mesa.
 
-Peguei o copo. Não me lembrava de ela ter me oferecido nem água quando eu era criança.
+Peguei o copo. Não me lembrava de ela ter me oferecido água nem quando eu era criança.
 
 — Mas me conta uma coisa. A menina que morava aqui era sua namorada, não era?
 
@@ -176,7 +174,7 @@ Demorei para responder.
 
 — Mas por que foram se enfiar num lugar daqueles? Já era uma tranqueira quando eu morava aqui. Se eu sou mãe de vocês, ninguém sai de casa por um mês.
 
-Olhei para o chão. Eu queria estar em qualquer outro lugar.
+Olhei pro chão.
 
 — A Kelly não foi pra lá por causa de namorado, se é isso que a senhora quer saber.
 
@@ -190,7 +188,7 @@ Ela parou de desembrulhar um prato.
 
 — Eu disse que não foi por ciúme.
 
-Tive vontade de me dar um tapa. Ela ficou olhando para mim, à espera de mais alguma coisa.
+Putz, Junior. Ela ficou me encarando, esperando que eu continuasse.
 
 — A senhora não precisa ficar espalhando isso, tá?
 
@@ -206,7 +204,7 @@ Ela me encarou.
 
 — Eu conheço você desde pequeno, Junior. É diferente.
 
-Não achei que fosse tão diferente assim. Bebi o resto da água e deixei o copo em cima do jornal.
+Bebi o resto da água e deixei o copo em cima do jornal. Por mim, não tinha diferença nenhuma.
 
 Levantei do sofá.
 
@@ -216,7 +214,7 @@ Levantei do sofá.
 
 Eu não sentei.
 
-Olhei para o corredor. Lá no fundo ficava a escada que levava aos quartos. Lembrei da Kelly descendo por ela, no dia em que tinha ido buscá-la. Não consegui evitar.
+Olhei para o corredor. Lá no fundo ficava a escada por onde a Kelly tinha descido no dia em que fui buscá-la.
 
 Dona Esther acompanhou meu olhar.
 
@@ -248,15 +246,13 @@ Fiquei com tanta raiva que por um instante pensei em mandar a Dona Esther à mer
 
 — A senhora não entende. Parece errado outra pessoa morar aqui.
 
-Ela me olhou, indignada.
-
 — E eu vou morar onde?
 
 — Não quis dizer isso.
 
 — Venderam a casa, eu comprei. Você queria que ficasse fechada até quando? Dez anos? Até você resolver sair do quarto? Tenho minhas coisas pra fazer, Junior.
 
-Eu sabia que a casa era dela. Não adiantava discutir. Mas, se nem aquele quarto ia continuar igual, o que sobrava? As fotografias? A fita que a Kelly tinha me dado? O diário dela, que nem era meu? O túmulo?
+Sabia que a casa era dela, mas até aquele quarto ia deixar de existir do jeito que eu lembrava. O que eu ainda tinha da Kelly? As fotografias, a fita que ela me deu e o diário, que nem era meu.
 
 — A senhora não ia entender — murmurei.
 
@@ -320,9 +316,9 @@ Ela começou a empilhar os pratos. Continuei olhando para a escada.
 
 Dona Esther nunca quis sair daquela casa.
 
-Eu tinha visto o caminhão dos Fontenelle da janela do meu quarto. Conheci a Kelly porque aquela casa estava à venda. Ela foi morar ao meu lado, e eu a encontrei, e me apaixonei por ela. Durante todo aquele tempo, eu achei que pelo menos o lugar onde nos conhecemos tinha sido um acaso.
+Lembrei do caminhão de mudança que vi da janela do meu quarto. Conheci a Kelly porque aquela casa estava à venda. E a Dona Esther só a vendeu por causa de uma queda da qual nem se lembrava.
 
-Lembrei da Ingrid. Lembrei dos objetos que tinham aparecido nas nossas casas e das coisas que só entendi quando já era tarde.
+Lembrei da Ingrid e dos objetos que tinham aparecido nas nossas casas.
 
 Até a Dona Esther?
 
@@ -340,15 +336,13 @@ Já estava no corredor quando ela gritou:
 
 Saí sem olhar para a escada outra vez. Na calçada, olhei para a janela do meu quarto e depois para a do quarto da Kelly. Nunca tinha reparado em como eram próximas.
 
-Por um instante senti alívio. Eu nem conhecia a Kelly quando tudo começou. Se eu estava certo, o Agouro já tinha preparado o nosso encontro antes que eu pudesse fazer qualquer coisa.
+Por um instante me senti aliviado. Se eu estivesse certo, o Agouro tinha preparado nosso encontro quando eu nem sabia da existência da Kelly.
 
 Eu ainda tinha apertado o gatilho.
 
-Mas já não conseguia olhar para aquele portão e pensar que tudo havia começado por acaso.
-
 Entrei em casa. Minha mãe não estava. Deixei os livros da escola, peguei a mochila com uma garrafa de água e o meu caderno de anotações e fui ao ponto de ônibus.
 
-Queria ver a Kelly. Queria tentar contar a ela o que acabara de descobrir, ainda que só conseguisse falar com uma lápide.
+Queria passar no cemitério e contar à Kelly o que tinha descoberto.
 
 Desci no cemitério. Caminhei por entre os túmulos até encontrar o dela.
 
@@ -367,7 +361,7 @@ Fiquei um tempo olhando para o nome da Kelly.
 
 — Acho que ele sabia. Antes de você chegar. Acho que ele já sabia onde eu morava.
 
-Era estranho falar aquilo em voz alta. Durante um ano eu tinha voltado à mesma noite na cabeça, procurando o instante em que devia ter feito alguma coisa diferente. Agora teria de voltar muito mais longe.
+Durante um ano eu tinha voltado àquela noite, tentando lembrar em que momento podia ter feito algo diferente. E se tudo tivesse começado meses antes de eu conhecer a Kelly?
 
 — Me desculpa. Eu queria tanto poder voltar a escrever, Kelly. Outro dia eu consegui escrever um pouquinho e até achei graça de uma coisa que inventei. Aí pensei em você.
 
@@ -387,7 +381,7 @@ O caderno estava aberto no chão, preso por uma pedra. Na folha havia a data daq
 
 Procurei a caneta. Estava no bolso, tampada.
 
-A última coisa de que me lembrava era de ter começado a escrever. Agora estava no chão e não sabia como tinha ido parar ali.
+Não lembrava de ter escrito a mesma data, muito menos de ter deitado no chão.
 
 Lembrei de Dona Esther dizendo que estava no andar de cima e, de repente, no pé da escada.
 
@@ -397,66 +391,40 @@ Peguei o caderno e a mochila. Fui andando depressa em direção ao portão. Ante
 
 O portão rangeu quando passei por ele. Já na calçada, ouvi o mesmo rangido outra vez. O portão estava imóvel.
 
-Fui embora.
-
 Quando cheguei à minha rua, havia uma garota parada em frente à minha porta.
 
-Ela tinha olhos escuros. A franja caída na testa. O rosto e o cabelo estavam sujos de terra, de estrada, de fuga.
+Tinha olhos escuros, franja na testa e tava com o rosto e o cabelo sujos de terra.
 
-E eu tentei puxar um pedaço de normalidade do fundo de mim.
-
-— Oi — eu falei, com um sorriso automático, desses que a gente usa quando quer afastar o estranho. — Você precisa de ajuda?
+— Oi. Tá precisando de ajuda?
 
 — Onde eu estou? — ela perguntou.
 
-— Onde…? Em Vila Velha — eu respondi, e a palavra “Vila Velha” saiu quase como piada, porque eu mesmo já não sabia mais o que aquela cidade era.
+— Em Vila Velha. Você não é daqui?
 
-— Vila Velha? Que lugar é esse? — ela perguntou, olhando ao redor como se esperasse que as placas explicassem.
+— Vila Velha? Que lugar é esse? — perguntou, olhando em volta.
 
-— É… é onde você está. Você… está perdida?
-
-Ela me olhou com uma confusão que parecia honesta.
+— Você tá perdida?
 
 — Eu não sei.
 
-Eu franzi a testa.
-
 — Como assim você não sabe? Não lembra de como veio parar aqui?
-
-Ela respirou, como se puxar memória doesse.
 
 — Não. Eu não lembro de como vim parar aqui.
 
 — Tudo bem… — eu disse. — Você sabe seu nome?
 
-Ela hesitou.
-
 — Acho… acho que me chamo Manu.
 
-— Manu — eu repeti, e o nome ficou um segundo na minha boca, como se eu estivesse testando se ele tinha peso. — Tá. A gente pode procurar a polícia. Eles podem te ajudar a achar sua família.
-
-Quando eu disse “família”, a expressão dela mudou, como se a palavra tivesse um gosto ruim.
+— Manu. Tá. A gente pode procurar a polícia. Eles podem te ajudar a achar sua família.
 
 — Eu não tenho família — ela disse. — Estão todos mortos.
 
-Eu parei.
-
-Senti a pele esfriar.
-
 — Como é? Quem te disse isso?
-
-Ela fechou os olhos por um instante.
 
 — Ele.
 
-Meu coração apertou.
-
 — Ele quem?
 
-Ela abriu os olhos e me encarou com uma seriedade que não combinava com alguém “perdida”.
-
 — A sombra escura que me seguiu até aqui.
-
-Eu fiquei imóvel, como se o ar tivesse mudado de densidade.
 
 — O Agouro.

@@ -34,9 +34,9 @@ Ele conferiu os pratos.
 
 Claro. O salão. A parte que eu mais odiava.
 
-Não porque eu “não gostava de gente”. Eu gostava de gente quando gente não se achava dona do mundo porque pagou por um lanche. Alguns entravam ali e achavam que compravam comida e o direito de ser insuportáveis no mesmo combo. E ainda pediam mais ketchup.
+Alguns clientes achavam que, porque pagaram por um lanche, podiam tratar a gente feito lixo. E ainda pediam mais ketchup.
 
-Limpei uma mancha de molho na blusa e saí ensaiando o sorriso que eu usava quando precisava fingir que educação era escolha, não ferramenta de sobrevivência.
+Limpei uma mancha de molho na blusa e ensaiei um sorriso antes de sair.
 
 — Boa tarde, sejam bem-vindos à hamburgueria Cha…
 
@@ -46,7 +46,7 @@ Travei quando reconheci o Jason. Que vergonha. Logo na frente de todos eles.
 
 — Priscila? Caramba… você trabalha aqui? — Jason falou com leveza.
 
-Um sorriso bobo apareceu no meu rosto sem pedir autorização.
+Não consegui segurar o sorriso.
 
 — Trabalho. O que você tá fazendo aqui?
 
@@ -54,19 +54,17 @@ Um sorriso bobo apareceu no meu rosto sem pedir autorização.
 
 Foi aí que eu vi os outros dois de verdade.
 
-O pai dele era alto, magro, cabelo comprido preso. Usava um terno muito bonito e caro e um relógio prateado. O tipo de homem que parece relaxado e consegue. Ele tinha aquele ar de quem nunca se apressa e nunca se desculpa. Eu conhecia Jason da escola e do baile, mas praticamente nada da vida dele fora dali. Nunca tinha conhecido o pai. Olhei outra vez para aquele relógio, depois para Jason, tentando entender como nunca tinha reparado que havia tanto sobre ele que eu não sabia. E a garota era mais baixa que Jason, com uma aparência bizarra: um olho verde, o outro castanho, uma mecha branca no cabelo como assinatura. O que me prendeu foi o olhar.
+O pai dele era alto, magro, cabelo comprido preso. Que terno bonito! O relógio prateado também devia custar uma fortuna. Eu conhecia Jason da escola e do baile, mas nunca tinha visto o pai dele. Também reparei na garota: mais baixa que Jason, um olho verde, o outro castanho e uma mecha branca no cabelo. Que visual bizarro.
 
-Ela me observava como se eu fosse um osso de frango que deveria ser descartado. Eu conhecia o tipo. 
+E ainda me olhava com uma cara de nojo.
 
-— Diego Tavolieri — o homem disse, pegando minha mão e se inclinando como se eu fosse uma princesa num castelo, não uma garota com cheiro de cebola e gordura no cabelo.
+— Diego Tavolieri — o homem disse, pegando minha mão e se inclinando para beijá-la.
 
 Eu puxei a mão antes do beijo acontecer.
 
 — Não precisa disso. Eu tava… cortando carne. Prazer.
 
 A menina não sorriu. Não falou nada. Só continuou a me olhar daquele mesmo jeito insuportável.
-
-A minha resposta foi simples e pouco civilizada.
 
 — E você deve ser a namorada do Jason, né? — perguntei.
 
@@ -80,11 +78,11 @@ Jason tossiu uma risada rápida.
 
 — Priscila, vem cá! — o senhor Estevan gritou da cozinha.
 
-Ótimo. O universo conspirando contra mim mais uma vez. 
+Ótimo. Era só o que me faltava.
 
 — Fiquem à vontade. Já volto.
 
-Fui até a porta da cozinha e o senhor Estevan me recebeu com a cara clássica de quem nasceu para achar defeito em tudo.
+Fui até a porta da cozinha e o senhor Estevan já estava de cara fechada.
 
 — Tô te pagando pra conversar ou pra trabalhar? Quem são aqueles ali?
 
@@ -92,11 +90,11 @@ Fui até a porta da cozinha e o senhor Estevan me recebeu com a cara clássica d
 
 — Volta pra cozinha. Eu atendo.
 
-Assenti e voltei, mas meus olhos traíram um segundo a mais em Jason. Ele olhou de volta, e tive a sensação idiota de que ele ainda me via do jeito que me viu no baile, no ano anterior. Como se eu fosse alguém além do meu mau humor. Ele desviou quando o chefe começou a falar com eles e conduzir a mesa.
+Assenti e voltei para a cozinha. Olhei mais uma vez para Jason, que olhou de volta. O chefe começou a conversar com eles e os levou até uma mesa.
 
-Que droga. Jason ali, e eu presa nesse avental, nessa chapa, nesse cheiro. Não. Eu não estava presa. Eu só precisava lembrar que eu não era mais adolescente e que existia um relógio. Olhei: 13:54. Meu almoço começava às 14:00.
+Que droga. Jason ali, e eu nesse avental, fedendo a fritura. Olhei o relógio: 13:54. Meu almoço começava às 14:00.
 
-Eu fiz o básico: fingi que estava ocupada na louça enquanto o Charles me olhava de canto, e quando deu duas horas eu larguei tudo com a dignidade de quem está prestes a fazer algo fútil e necessário: passar perfume antes de falar com um rapaz.
+Fingi que estava ocupada com a louça enquanto o Charles me olhava de canto. Assim que deu duas horas, larguei tudo.
 
 — Vou almoçar, gente.
 
@@ -106,15 +104,13 @@ Passei pelo senhor Estevan.
 
 — Almoço.
 
-Só isso. Uma palavra. Porque discutir com ele fora do meu horário era dar combustível de graça.
-
 Fui ao armazém, tirei o avental, soltei o cabelo e borrifei perfume. Fazia meses que não via Jason. A última vez que nos abraçamos foi no enterro da Kelly. Não queria que aquela fosse a única lembrança que ele tivesse de mim.
 
 Voltei pro salão e fui até a mesa.
 
 — Oi.
 
-Jason sorriu como quem esperava que eu voltasse.
+Jason sorriu.
 
 — E aí. Achou um tempinho?
 
@@ -122,7 +118,7 @@ Jason sorriu como quem esperava que eu voltasse.
 
 — Claro — Diego respondeu com um sorriso, antes de Jason abrir a boca.
 
-Eu sentei e o barulho do salão continuou normal, talheres, gente rindo, cadeira arrastando. Mas, ali na mesa, havia uma espécie de foco, uma presença que me conectava com uma das poucas fases bonitas do meu passado.
+Me sentei. Fazia tempo que eu não encontrava alguém da escola.
 
 — O que você faz aqui na cidade? — perguntei a Jason.
 
@@ -132,15 +128,13 @@ Eu sentei e o barulho do salão continuou normal, talheres, gente rindo, cadeira
 
 — É… você sabe que eu perdi meu irmãozinho. Minha mãe não tá bem. Pediu um tempo sozinha. Então eu vim pra cá. E coincidiu com a Glenda estar aqui.
 
-Eu assenti. Era estranho como “irmão” sempre virava uma palavra pesada pra mim.
+Assenti. Lembrei da Kelly.
 
 — É bom ver um rosto conhecido — eu disse. Por sorte, ele ainda não tinha perguntado pela Kelly.
 
-Jason me olhou com cuidado.
-
 — E seus pais? Vocês sumiram… eu não soube mais nada depois do que aconteceu em Vila Velha.
 
-Eu podia mentir, como tantas vezes fizera antes. Eu mentia desde criança: para não pegar, para não ser julgada, para não dar o gostinho de me ver fraca. Mas naquela mesa, com Jason me olhando daquele jeito, a verdade escorregou antes da estratégia.
+Pensei em inventar alguma desculpa, mas acabei contando.
 
 — Eu não vejo meus pais faz quase um ano.
 
@@ -156,15 +150,15 @@ Diego apoiou os cotovelos na mesa.
 
 — A fase da rebeldia passou — riu Diego. 
 
-Jason riu meio sem graça e começou a falar das inscrições que tinha feito, das provas que ainda ia prestar, do sítio onde morara com a mãe. Eu escutei mais do que esperava. Era bom ouvir alguém falando de um futuro que ainda parecia possível. 
+Jason riu meio sem graça e começou a falar das inscrições, das provas que ainda ia prestar e do sítio onde morara com a mãe. Até me interessei.
 
 Até que Glenda perguntou:
 
 — Desculpa perguntar… mas o que aconteceu em Vila Velha que trouxe você pra cá?
 
-O salão continuou barulhento. Mas na minha cabeça o som diminuiu, como se alguém tivesse fechado uma porta por dentro. Eu senti a mudança antes de entender.
+Parei de prestar atenção no barulho do salão.
 
-Eu devia ter mentido mais uma vez. Devia. Mas não queria dar esse gostinho a essa garota. 
+Eu devia ter inventado alguma desculpa. Mas não ia fazer isso por causa daquela garota.
 
 — Minha irmã caçula morreu.
 
@@ -190,7 +184,7 @@ Jason ficou quieto. Manuela apareceu com os pedidos antes que alguém dissesse m
 
 — Sem problemas, querida — Diego respondeu, tocando de leve a mão dela com um sorriso. 
 
-Quando Manuela saiu, terminei o que tinha começado, porque já estava feito.
+Quando Manuela saiu, resolvi contar o resto.
 
 — Ela foi assassinada.
 
@@ -198,15 +192,13 @@ Glenda largou o garfo.
 
 — Caramba! Mas pegaram o desgraçado, né?
 
-Jason respondeu por mim, para me impedir de mastigar isso de novo.
+Jason respondeu antes de mim.
 
 — Sim. Ele foi preso, e vai ficar lá até virar osso.
 
 Fiquei olhando para a mesa. Tive medo de começar a chorar ali, na frente de todo mundo. Jason olhou pra mim.
 
 — Pri…
-
-Acordei do transe. 
 
 — Ahm? Dá pra mudar de assunto? — eu pedi, seca.
 
@@ -234,7 +226,7 @@ Eu encarei.
 
 Diego pegou as batatas. Por um instante, aquilo me lembrou dos almoços em família.
 
-No fundo, ouvi um prato quebrar e o senhor Estevan gritar. Pelo menos uma coisa no mundo continuava coerente.
+No fundo, ouvi um prato quebrar e o senhor Estevan gritar. De novo.
 
 — Qualquer dia dê uma passada em casa — disse Jason. — Moramos no Jardim Everest, não é tão longe daqui. 
 
@@ -248,7 +240,7 @@ Diego deu um sorriso e eu retribuí.
 
 — Bom, vou deixá-los à vontade, não quero tomar o tempo de vocês.
 
-— Mas ainda nem chegou a sobremesa, querida — Glenda comentou, com uma doçura que dava vontade de arrancar com a unha, só para ver o que tinha por baixo. 
+— Mas ainda nem chegou a sobremesa, querida — Glenda comentou, com aquela voz doce e irritante.
 
 — Não se preocupe, ela está vindo. A sua, então, virá deliciosa — respondi. Tomara que ela tenha entendido o recado. 
 
@@ -258,17 +250,17 @@ Quando os três se levantaram para ir embora, eu engoli o resto rápido demais e
 
 — E aí, gostou do lanche?
 
-Jason chegou perto do balcão, sorrindo daquele jeito que me lembrava coisas que eu não queria lembrar.
+Jason chegou perto do balcão, sorrindo.
 
 — Pra ser sincero, eu esperava mais… mas gostei de te ver.
 
-Eu sorri para ele, bancando a idiota. Sabia exatamente o que aquela frase fazia comigo.
+Sorri feito uma idiota.
 
 Diego acenou. Eu acenei de volta. Glenda ficou a meio passo atrás de Jason, brincando com a alça da bolsa. Quando ele virou para acompanhar o pai, ela se aproximou de mim com a voz baixa e doce.
 
 — Só um toque — ela disse. — Jason é mais do que irmão pra mim. Eu vi como você olhou pra ele. A pergunta sobre “namorada”. Você é esperta, então vou ser bem clara: se você fizer ele de idiota, eu vou saber. 
 
-Eu soltei uma risada curta, involuntária, porque era tão absurdo que dava vontade de bater palma pela ousadia.
+Eu ri. Quem ela pensava que era?
 
 — Você vai saber? É sério, garota? 
 
@@ -276,9 +268,9 @@ Glenda continuou me olhando. Ah, como eu sentia vontade de esmurrar aqueles olho
 
 Ela foi embora. Eu fiquei olhando para as costas dela, irritada por ter dado àquela metida a satisfação de me ver perder a paciência. 
 
-Perfeito. Agora, além de contas, eu tinha ameaça de prima possessiva para colecionar.
+Mais uma pra lista de gente que eu não suportava.
 
-Quando meu expediente acabou, guardei minhas coisas e fui até o senhor Estevan, que fazia contas como se estivesse calculando o destino do planeta.
+Quando meu expediente acabou, guardei minhas coisas e fui até o senhor Estevan, que fazia contas.
 
 — Senhor Estevan, a gente pode conversar?
 
@@ -286,7 +278,7 @@ Quando meu expediente acabou, guardei minhas coisas e fui até o senhor Estevan,
 
 — O senhor disse que ia acertar meu salário na sexta. Hoje já é domingo.
 
-Ele virou devagar, como se eu tivesse cometido um crime. Manuela percebeu que a conversa era particular, e se retirou. 
+Ele parou de fazer as contas. Manuela saiu de perto.
 
 — Você tá me cobrando?
 
@@ -302,7 +294,7 @@ Ele virou devagar, como se eu tivesse cometido um crime. Manuela percebeu que a 
 
 — Então fica tranquila. Pede mais uns dias. Até a próxima sexta o dinheiro cai.
 
-Eu senti o cansaço subir pelo peito como vontade de quebrar alguma coisa.
+Eu já estava perdendo a paciência.
 
 — Não. Mês passado foi igual. Eu não vou me humilhar de novo porque você não faz sua parte. Eu faço hora extra, faço o que não é meu, chego no horário. Eu quero meu salário em dia.
 
@@ -320,23 +312,23 @@ Estava cansada daquilo.
 
 — Amanhã eu quero meu pagamento. 
 
-Saí de lá com a sensação de que eu tinha brigado com o mundo inteiro e o mundo tinha bocejado.
+Saí de lá furiosa.
 
-Cheguei em casa por volta de seis e meia, tirei os sapatos na entrada e me joguei na cama como se o colchão fosse a única coisa na cidade que não me exigia nada. Eu ainda precisava falar com a dona Elisa e o senhor Joaquim sobre o aluguel, mas minha cabeça implorava por silêncio.
+Cheguei em casa por volta de seis e meia, tirei os sapatos na entrada e me joguei na cama. Ainda precisava falar com dona Elisa e senhor Joaquim sobre o aluguel.
 
 Foi quando meus olhos caíram no álbum de fotos.
 
-Eu tinha arrancado ele da casa dos meus pais antes de ir embora. Não por nostalgia. Por raiva, talvez. Por necessidade de provar para mim mesma que certas coisas tinham acontecido, que eu não estava inventando a própria história. Estiquei a mão e abri.
+Eu tinha tirado o álbum da casa dos meus pais antes de ir embora. Nem sei por que trouxe aquilo. Abri.
 
 A primeira foto era Kelly com a cara suja de sorvete, boca aberta num susto combinado, riso de verdade. Nove anos. No Beto Carrero. Lembrava daquele dia com tanta saudade que cheguei a esquecer por que tinha passado boa parte dele emburrada.
 
-Kelly queria ir em todos os brinquedos. Eu estava emburrada, como sempre. Ela pediu tantas vezes pra eu ir na montanha-russa que eu aceitei só pra ela calar a boca. Acabei gostando muito mais do que queria admitir. Saí do carrinho querendo mais: algodão-doce, fotos, barulho, aquela sensação de existir sem dever nada.
+Kelly queria ir em todos os brinquedos. Eu estava emburrada, como sempre. Ela pediu tantas vezes pra eu ir na montanha-russa que aceitei só pra ela calar a boca. Acabei gostando. Quando saímos, já queria ir de novo, comer algodão-doce e tirar mais fotos.
 
-Eu sujei a cara dela com sorvete e ela riu como se o mundo não tivesse maldade. Como se nada pudesse alcançar a gente.
+Sujei a cara dela com sorvete e ela caiu na risada.
 
 Aí meus pais apareceram com três ursos enormes. Três. Para ela.
 
-Minha mãe beijou a testa de Kelly e entregou os três como se fosse Natal. Meu pai passou o braço por mim, satisfeito, feliz.
+Minha mãe beijou a testa da Kelly e entregou os três. Meu pai passou o braço por mim, todo satisfeito.
 
 Eu empurrei o braço dele.
 
@@ -346,15 +338,15 @@ Peguei um dos ursos da mão de Kelly.
 
 — Priscila, devolve o ursinho da sua irmã — minha mãe disse.
 
-— Por que ela ganha isso e eu não ganho nada? — eu perguntei. Eu lembro do tom com perfeição. Raiva, e das antigas.
+— Por que ela ganha isso e eu não ganho nada? — perguntei.
 
 — Olha o seu tamanho pra ficar ganhando ursinho — minha mãe respondeu, sem nem pensar.
 
-Eu não queria ursinho. Eu queria, na verdade, qualquer coisa que fosse minha. Qualquer coisa que provasse que eu também tinha lugar.
+Eu nem queria um ursinho.
 
 — Eu pedi um violão semana passada e você disse que não tinha dinheiro. Agora tem dinheiro pra três ursos pra Kelly?
 
-Kelly começou a cantarolar, achando graça, porque ela era criança e eu era… eu era a irmã que já tinha entendido que a vida funcionava por comparação.
+Kelly começou a cantarolar, achando graça.
 
 — A Priscila tá com ciúmes… a Priscila tá com ciúmes…
 
@@ -368,7 +360,7 @@ Kelly começou a cantarolar, achando graça, porque ela era criança e eu era…
 
 E eu puxei a cabeça do urso com toda a força que eu tinha. 
 
-O tecido rasgou e o estofamento explodiu como neve suja, caindo no chão, no meu cabelo, na blusa da minha mãe. Meus pais correram, mas já era tarde.
+O tecido rasgou e o enchimento voou no chão, no meu cabelo e na blusa da minha mãe. Meus pais tentaram me impedir, mas já era tarde.
 
 Kelly gritou e começou a chorar. Na hora, o choro dela me irritou mais do que me doeu.
 
@@ -378,24 +370,22 @@ Minha mãe me agarrou pelo braço com força demais.
 
 Eu não respondi.
 
-Eu olhei pro urso rasgado no chão, vazio por dentro, e senti uma coisa que eu não soube nomear na época.
+Olhei pro urso rasgado no chão.
 
-O choro da Kelly enchia o parque como sirene.
+Kelly continuava chorando.
 
-E o pior é que… naquela hora… eu não senti culpa.
+E o pior é que naquela hora eu nem senti culpa.
 
 Então ouvi um som no corredor e fechei o álbum imediatamente. 
 
-Era como… como se alguém tivesse arrastado uma unha na parede bem de leve, só para avisar que estava ali.
+Parecia uma unha arranhando a parede devagar.
 
 Meu peito apertou.
 
 Fiquei imóvel, encarando a porta do quarto.
 
-A sombra no canto parecia mais escura do que devia. E tive a sensação ridícula de que ia ouvir a voz da Kelly me chamando, como ela fazia quando queria me irritar, ou quando queria colo, ou quando queria existir perto de mim.
+A sombra no canto parecia mais escura. Fiquei esperando ouvir a Kelly me chamar.
 
-Eu não deixei.
-
-Levantei de uma vez, fui até a cozinha, acendi todas as luzes e abri a torneira, como se água e claridade fossem suficientes pra expulsar qualquer coisa que eu não estivesse pronta pra encarar.
+Levantei, fui até a cozinha, acendi todas as luzes e abri a torneira.
 
 — Não hoje.

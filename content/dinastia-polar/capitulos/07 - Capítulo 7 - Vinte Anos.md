@@ -10,7 +10,7 @@ O homem parou o tarrak a um braço de distância da lança, desceu com o mesmo m
 
 — E quem é você?
 
-O guarda mais velho já não olhava para a lança nem para o procedimento. Olhava para as mãos do homem, para a cicatriz que cortava o pulso esquerdo, para o jeito como os dedos dele, quatro numa das mãos, cinco na outra, seguravam as rédeas sem nenhuma tensão, como se nada ali pudesse assustá-lo. Deu dois passos para trás, puxou o mais novo pelo braço e falou baixo, quase no ouvido dele.
+O guarda mais velho já não olhava para a lança nem para o procedimento. Olhava para as mãos do homem, para a cicatriz que cortava o pulso esquerdo, para o jeito como os dedos dele, quatro numa das mãos, cinco na outra, seguravam as rédeas sem nenhuma tensão. Deu dois passos para trás, puxou o mais novo pelo braço e falou baixo, quase no ouvido dele.
 
 — Ficou maluco? É quatro-dedos.
 
@@ -36,7 +36,7 @@ Ali, o trabalho não parava por nada. Armazéns ocupavam fileiras inteiras até 
 
 Corven atravessou o pátio na direção dele limpando as mãos num pano preso ao cinto, o mesmo colete de trabalhador que todos ali usavam, mas nele tudo parecia mais organizado do que deveria: o cabelo rente e grisalho, a barba curta da mesma cor, os olhos que não paravam de correr pelo movimento ao redor mesmo enquanto falava. Segurou o braço de Dareth com firmeza, quase um abraço que não chegou a se completar, e deu um passo atrás para olhá-lo de cima a baixo.
 
-— Ainda com essa cara de quem não dorme direito. Achei que você tinha desaparecido de vez, homem. Última vez que ouvi falar de você foi há uns bons anos, e olha que aqui a gente ouve tudo, até o que não devia — riu, sem esperar resposta, e começou a andar ao lado do tarrak enquanto Dareth desmontava e seguia a pé, puxando o animal pelas rédeas. — Fui promovido este ano por causa do torneio. O trabalho cresceu tanto que precisaram de alguém que soubesse organizar direito, e adivinha quem sabia.
+— Ainda com essa cara de quem não dorme direito. Achei que você tinha desaparecido de vez, homem. Última vez que ouvi falar de você foi há uns bons ciclos, e olha que aqui a gente ouve tudo, até o que não devia — riu, sem esperar resposta, e começou a andar ao lado do tarrak enquanto Dareth desmontava e seguia a pé, puxando o animal pelas rédeas. — Fui promovido este ano por causa do torneio. O trabalho cresceu tanto que precisaram de alguém que soubesse organizar direito, e adivinha quem sabia.
 
 Dareth murmurou alguma coisa, mas Corven já reclamava dos Buldar que chegavam sem declarar toda a carga.
 
@@ -44,19 +44,19 @@ Dareth murmurou alguma coisa, mas Corven já reclamava dos Buldar que chegavam s
 
 Dareth guardou o nome sem perguntar mais nada. Corven passou à visita dos Filhos da Raiz na semana anterior, depois ao joelho que vivia doendo, e em cada assunto encontrou motivo para se orgulhar do trabalho que fazia no cais.
 
-— E você, hein? O que trouxe você até aqui, depois de tanto tempo enterrado lá no oeste? — Corven perguntou, por fim, como se a pergunta tivesse acabado de ocorrer a ele.
+— E você, hein? O que trouxe você até aqui, depois de tanto tempo enterrado lá no oeste? — Corven perguntou, por fim, fingindo que só agora lhe ocorria.
 
 — Assunto com o soberano.
 
-— Assunto com o soberano — Corven repetiu, e riu de novo, mas dessa vez o riso demorou um instante a mais para sair, como se alguma coisa no tom de Dareth o tivesse deixado sem certeza do que fazer com a resposta. — Bom, se ele te chamou, deve ser importante. Vai por aí, então, o Caminho da Permanência ainda é reto como sempre foi.
+— Assunto com o soberano — Corven repetiu, e riu de novo, mas dessa vez o riso demorou um instante a mais para sair, sem saber o que fazer com o tom de Dareth. — Bom, se ele te chamou, deve ser importante. Vai por aí, então, o Caminho da Permanência ainda é reto como sempre foi.
 
 Dareth agradeceu com um aceno e entregou o tarrak a um dos moços do curral, que o levou sem perguntas assim que viu o selo de passagem preso à sela. Seguiu a pé pelo Caminho da Permanência, a via de pedra clara que cortava a Cidade Interna em linha reta até as entradas de Kaendar, ladeada por prédios que tinham envelhecido sem perder a pretensão: a antiga Casa das Bandeiras Fechadas, que ele conhecera como quartel de reserva e hoje abrigava só escritórios de licenças, e o pátio onde um escriturário chamado Dorvel costumava sentar todas as manhãs com uma mesa dobrável e uma pilha de selos, resolvendo disputas de fronteira entre vizinhos por meia moeda cada uma. Procurou a mesa com os olhos, por hábito, e não a encontrou. Até a placa de pedra que nomeava a rua parecia outra: mais nova, as letras mais fundas, um título honorífico acrescentado ao nome que ele não lembrava de ter existido.
 
-As entradas de Kaendar apareceram como sempre apareciam, primeiro como uma sombra maior entre as outras sombras, depois como pedra de verdade: os mesmos portões duplos reforçados com dravenito, os mesmos estandartes Polar pendurados alto demais para o vento os mover. Só os uniformes dos guardas na muralha tinham mudado, um azul mais escuro do que o que ele usara, e um brasão novo fora acrescentado ao lado do símbolo antigo da Raiz sobre o portão principal. Um oficial de meia-idade, cinturão carregado de insígnias, avançou dois passos ao vê-lo e parou de repente, como se tivesse batido contra alguma coisa invisível.
+As entradas de Kaendar apareceram como sempre apareciam, primeiro como uma sombra maior entre as outras sombras, depois como pedra de verdade: os mesmos portões duplos reforçados com dravenito, os mesmos estandartes Polar pendurados alto demais para o vento os mover. Só os uniformes dos guardas na muralha tinham mudado, um azul mais escuro do que o que ele usara, e um brasão novo fora acrescentado ao lado do símbolo antigo da Raiz sobre o portão principal. Um oficial de meia-idade, cinturão carregado de insígnias, avançou dois passos ao vê-lo e estacou.
 
 — Não pode ser — disse, e um sorriso largo abriu no meio da barba grisalha. — Dareth! Vem cá, seu velho osso!
 
-O Primeiro Kae Amaric o cumprimentou com os dois braços, um aperto forte o bastante para lembrar Dareth de quantas vezes os dois tinham dividido a mesma muralha, o mesmo turno de guarda, os mesmos anos em que ainda faziam sentido um para o outro.
+O Primeiro Kae Amaric o cumprimentou com os dois braços, um aperto forte o bastante para lembrar Dareth de quantas vezes os dois tinham dividido a mesma muralha, o mesmo turno de guarda, os mesmos ciclos em que ainda faziam sentido um para o outro.
 
 — O que você faz aqui? — Amaric perguntou, ainda sem soltar o braço dele. — Não me diga que finalmente cansou das plantações.
 
@@ -72,17 +72,17 @@ Dareth confirmou com um aceno, e Amaric ficou um instante só olhando para ele, 
 
 — É uma excelente opção — disse, por fim, batendo a mão no ombro de Dareth com força demais para ser só cordialidade. — Quem mais ele chamaria. — Virou-se para dois guardas parados perto do portão e chamou os dois pelo nome, ordenando que conduzissem Dareth até o soberano. Só então baixou a voz, quase constrangido. — Só preciso que deixe a espada aqui, Dareth. Regra de sempre, você sabe como é.
 
-Dareth olhou para Amaric por mais tempo do que a pergunta exigia, o tipo de olhar que não precisava de palavras porque os dois sabiam exatamente o que ele significava: que havia um tempo em que ninguém, nem o próprio Amaric, teria ousado pedir aquilo a ele. Depois desafivelou a espada devagar, sem pressa, e a entregou com o cabo virado para frente.
+Dareth olhou para Amaric por mais tempo do que a pergunta exigia. Os dois sabiam que houvera um tempo em que ninguém, nem o próprio Amaric, teria ousado pedir aquilo a ele. Depois desafivelou a espada devagar, sem pressa, e a entregou com o cabo virado para frente.
 
 Os dois guardas o conduziram para dentro, e Dareth seguiu entre eles pelos corredores que conhecia melhor do que qualquer casa que já tivesse habitado. Passou pelo pátio onde costumava treinar recrutas ao amanhecer, pela escadaria estreita onde um dia carregara Vetarius ferido nas costas depois de uma emboscada que ninguém mais lembrava o nome, pela sala do conselho onde já vira decisões de guerra serem tomadas em menos tempo do que levava para esfriar um chá. Quase nada tinha mudado: as tochas nos mesmos suportes de ferro, o cheiro de pedra fria e fumaça represada. Chegou à base da última escadaria, a que subia direto para os aposentos privados do soberano, e começou a subir. Vetarius raramente ficava na sala do trono a não ser quando a ocasião exigia. Passava os dias no próprio quarto ou na mesa do conselho, bebendo com os guardas ou até com conselheiros, o que em eras anteriores teria sido tratado como crime contra a dignidade do cargo.
 
-Uma mulher esperava junto à porta dos aposentos privados, imóvel com a paciência de quem já tinha aprendido que esperar também era parte do ofício. Dareth a reconheceu antes que ela dissesse qualquer coisa, embora levasse um instante para encaixar aquele rosto mais velho sobre a lembrança que guardava: uma recruta magra de uns vinte ciclos, rápida demais para o próprio treino, cuja postura de lança ele mesmo corrigira mais vezes do que conseguia contar. Vinte anos tinham lhe dado ombros mais largos, linhas finas ao redor dos olhos, e uma insígnia que ele jamais imaginara vê-la usar. Da têmpora esquerda até o maxilar descia a raiz branca, e outra igual marcava as costas da mão da espada.
+Uma mulher esperava junto à porta dos aposentos privados, imóvel com a paciência de quem já tinha aprendido que esperar também era parte do ofício. Dareth a reconheceu antes que ela dissesse qualquer coisa, embora levasse um instante para encaixar aquele rosto mais velho sobre a lembrança que guardava: uma recruta magra de uns vinte ciclos, rápida demais para o próprio treino, cuja postura de lança ele mesmo corrigira mais vezes do que conseguia contar. Vinte ciclos tinham lhe dado ombros mais largos, linhas finas ao redor dos olhos, e uma insígnia que ele jamais imaginara vê-la usar. Da têmpora esquerda até o maxilar descia a raiz branca, e outra igual marcava as costas da mão da espada.
 
 — Kerath. — Deu um passo à frente e segurou o antebraço dela, o mesmo cumprimento de soldado que Amaric lhe dera minutos antes, ainda que com metade da força.
 
 — Dareth Quatro-Dedos. — Ela retribuiu o gesto, breve e exato, sem nenhum traço de surpresa. Era óbvio que já sabia, fazia horas, que ele vinha a caminho. Não sorriu, mas algo nos olhos dela se abrandou por um instante, o bastante para valer por um sorriso inteiro em outra pessoa.
 
-— Calandrir — disse ele, olhando de novo para a insígnia e para a raiz, ainda sem acreditar de todo. Sem perceber, levou dois dedos à própria têmpora, onde a pele escura, vinte anos depois da cerimônia em que a lavaram, ainda era um tom mais clara que o resto do rosto.
+— Calandrir — disse ele, olhando de novo para a insígnia e para a raiz, ainda sem acreditar de todo. Sem perceber, levou dois dedos à própria têmpora, onde a pele escura, vinte ciclos depois da cerimônia em que a lavaram, ainda era um tom mais clara que o resto do rosto.
 
 — Seu antigo posto. Amaric disse que você ia gostar de saber. — Kerath ajeitou a tira de couro que prendia a insígnia. — No meu terceiro ano, contive um motim no Armazém Norte. Vetarius resolveu que eu devia ficar mais perto dele. Estou aqui desde então.
 
@@ -146,9 +146,9 @@ Vetarius riu, um riso curto, quase ofendido pela pergunta.
 
 — Traga meus mortos de volta, então.
 
-Aquilo silenciou Vetarius por completo. Ele deu um riso sem graça, a taça parada a meio caminho da boca, e chegou a abrir a boca como se fosse dizer alguma coisa, mas nada saiu por um bom tempo.
+Aquilo silenciou Vetarius por completo. Ele deu um riso sem graça, a taça parada a meio caminho da boca, e chegou a abrir a boca, mas nada saiu por um bom tempo.
 
-— Dareth... eu sinto muito. Já te disse. — Vetarius apoiou a taça na mesa. — Elena também morreu, cinco ciclos atrás. Febre. Trouxe curandeiros de todas as terras, e nenhum conseguiu salvá-la. Fiquei com Caeren e uma cidade pra governar. Tem dias em que mal sei cuidar de um dos dois. Mas continuo aqui.
+— Dareth... eu sinto muito. Já te disse. — Vetarius apoiou a taça na mesa. — Elena também morreu, cinco ciclos atrás. Febre. Trouxe curandeiros de todas as terras, e nenhum conseguiu salvá-la. Fiquei com Caeren e uma cidade pra governar. Tem dias em que mal sei cuidar de um dos dois. Mas continuo aqui, e aproveito a vida que me sobrou.
 
 — Eu também aproveito a minha. Do jeito que me faz bem. 
 
@@ -178,7 +178,7 @@ Kerath riu e logo conteve o riso.
 
 — Se ele quiser, pode ir pros aposentos dele agora mesmo — disse Vetarius, já se servindo de mais uma taça. — Mando organizarem o espaço já.
 
-Selina se virou para ele, os braços cruzados, o peso do dia inteiro ainda pela frente pesando visivelmente sobre os ombros dela.
+Selina se virou para ele, os braços cruzados, os ombros já caídos sob o dia que ainda tinha pela frente.
 
 — Então ele será nosso campeão?
 
@@ -196,9 +196,9 @@ Selina hesitou, os olhos fixos num ponto qualquer da parede atrás dele.
 
 — Como?
 
-— A mulher dele morreu anos atrás. Ele é viúvo. Foi por isso que deixou a cidade. Quis passar o resto da vida na casa onde a família tinha vivido, em terras que eu mesmo ofereci a ele no primeiro ano dele como Calandrir.
+— A mulher dele morreu ciclos atrás. Ele é viúvo. Foi por isso que deixou a cidade. Quis passar o resto da vida na casa onde a família tinha vivido, em terras que eu mesmo ofereci a ele no primeiro ano dele como Calandrir.
 
-Selina não respondeu de imediato. Tinha estudado tudo sobre Dareth antes daquela viagem, cada registro militar, cada menção à Passagem de Arven, e em nenhum lugar daquilo havia uma esposa, muito menos uma família inteira escondida atrás de um homem que a cidade só sabia enxergar como lenda.
+Selina não respondeu de imediato. Nenhum registro que estudara antes da viagem falava de uma esposa, muito menos de uma família inteira escondida atrás de um homem que a cidade só sabia enxergar como lenda.
 
 — Do que ela morreu?
 

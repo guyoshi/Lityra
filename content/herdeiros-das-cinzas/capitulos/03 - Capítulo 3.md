@@ -1,6 +1,4 @@
-A lenha de casca-de-fogo só dava boa brasa depois de uma noite seca sob a laje, e por isso Sefter e Kedran passaram a manhã do quarto dia de tosse empilhando junto da parede do abrigo o que tinham arrastado da mata nos dois dias anteriores. Cada tora entrava de lado, com a casca para fora, e Kedran conferia o monte com a palma aberta, como se conferisse a testa de uma criança, e puxava de volta a que tivesse ficado torta. Quase não falava. Desde o rio só falava de lenha, de gelo e de comida, e Sefter, que sentia o cordão da moça roçar o pulso a cada tora que levantava, aceitava a conversa que havia e carregava a seguinte, com a manga puxada até o nó dos dedos.
-
-Maltaren e Klafres tinham saído antes de clarear para a encosta do norte, com uma ordem que Kedran repetira duas vezes aos que ficavam: ninguém vai além do riacho, e fogo de cozinha só dentro, sob a laje. O céu estava baixo e da cor de cinza de fogueira, sem vento, e a neve da ravina tinha o brilho opaco de coisa que espera. De dentro do abrigo, a tosse da vovó subia e descia como o vento na boca da ravina, e a família já tinha parado de ouvi-la. Só se ouvia quando parava.
+Na manhã do quarto dia de tosse, Sefter e Kedran empilhavam lenha de casca-de-fogo junto da parede do abrigo. Desde o rio o irmão só falava de lenha, de gelo e de comida, e Sefter, que sentia o cordão da moça roçar o pulso a cada tora, aceitava a conversa que havia, com a manga puxada até o nó dos dedos. De dentro, a tosse da vovó subia e descia, e a família já tinha parado de ouvi-la. Só se ouvia quando parava. Maltaren e Klafres tinham saído antes de clarear para a encosta do norte, e a ordem que ficou era que ninguém fosse além do riacho.
 
 Litara apareceu no meio da manhã arrastando pela neve um galho do tamanho dela, que tinha decidido ser lenha, e o depositou aos pés de Kedran com a solenidade de uma entrega. Kedran o examinou por todos os lados, mediu-o com o antebraço e o pôs no topo do monte, torto como estava, onde ela pudesse ver.
 
@@ -12,15 +10,13 @@ A menina foi embora satisfeita, deixando um sulco largo na neve, que Bera farejo
 
 — Tá. Nem conseguiu tomar o chá todo de manhã. — Kedran puxou uma tora do monte para refazer o lugar dela.
 
-Nos três últimos troncos Kedran pegou as pontas mais pesadas sem explicar, e Sefter, que sabia a razão, porque os dedos ainda respondiam devagar desde o gelo da curva e os dois sabiam disso, não agradeceu, que era o jeito de agradecer entre eles.
-
 Mentesra apareceu na entrada com as mangas arregaçadas e as mãos vermelhas de lavar pano. Olhou para o monte de lenha, não para ele.
 
 — Sua avó quer falar com você — disse. — Só com você. Kedran fica aqui. E não demora, que ela mal tem fôlego.
 
 Kedran largou a tora que carregava, sem pressa, e acompanhou o irmão com os olhos até a pele da entrada cair atrás dele.
 
-O canto do fundo era o mais baixo do abrigo, onde a laje descia quase até os colchões e a fumaça chegava mais fina, e tinham arrumado ali uma cama de ramos de pinho alta o bastante para que a velha dormisse meio sentada, com sacos de raiz atrás das costas. Cheirava a chá de casca e a lã suada. Litara dormia encostada no flanco de Bera, que ocupava o chão como uma parede deitada, e Nefestra, ao lado da cama, segurava uma tigela fumegante com a única mão e os olhos postos na avó, sem piscar, como quem vigia uma panela para que ela não derrame.
+O canto do fundo era o mais baixo do abrigo, onde a laje descia quase até os colchões e a fumaça chegava mais fina, e tinham arrumado ali uma cama de ramos de pinho alta o bastante para que a velha dormisse meio sentada, com sacos de raiz atrás das costas. Cheirava a chá de casca e a lã suada. Litara dormia encostada no flanco de Bera, que ocupava o chão como uma parede deitada, e Nefestra, ao lado da cama, segurava uma tigela fumegante com a única mão e os olhos postos na avó, sem piscar.
 
 Jelatira abriu os olhos quando Sefter se agachou. Estavam turvos, mas achavam o rosto dele sem procurar.
 
@@ -44,7 +40,7 @@ Mentesra apertou a boca e olhou para a panela, e Sefter reconheceu aquele silên
 
 Mentesra olhou para ele e depois, finalmente, para Sefter, por tempo suficiente para decidir que a velha pedia uma coisa pequena e que recusar seria pior do que conceder. Então tirou do prego o xale de lã grossa e começou a enrolá-lo nos ombros de Jelatira sem pedir ajuda, e entregou o bastão a Nefestra para que Nefestra o entregasse a ele.
 
-Pesava menos do que o casaco de sarnak encharcado. Foi o que Sefter pensou quando a levantou, com um braço sob os joelhos e outro nas costas, e a avó lhe passou os dela em volta do pescoço com a obediência de uma criança grande. Nos primeiros cem passos ele insistiu em deixá-la andar, porque o caminho descia pelo pinhal e a neve estava pisada, mas no fim da descida os pés dela já arrastavam, e ele a içou para as costas, com o bastão cruzado no peito, e continuou. A respiração dela lhe entrava pelo colarinho, curta e quente, e a cada quatro passos virava tosse e voltava a ser respiração.
+Pesava menos do que o casaco de sarnak encharcado. Foi o que Sefter pensou quando a levantou, e a avó lhe passou os braços em volta do pescoço com a obediência de uma criança grande. Nos primeiros cem passos ele insistiu em deixá-la andar, mas no fim da descida os pés dela já arrastavam, e ele a içou para as costas, com o bastão cruzado no peito. A cada quatro passos a respiração dela virava tosse e voltava a ser respiração.
 
 — Mais devagar, menino — disse ela, no ouvido dele.
 
@@ -54,9 +50,9 @@ Pesava menos do que o casaco de sarnak encharcado. Foi o que Sefter pensou quand
 
 Ele diminuiu o passo. Passaram pela pedra com a marca de fogo, onde o musgo tinha ficado preto de tantas fagulhas antigas, e pelo toco partido, e a mata foi fechando em volta com o ruído abafado de quem entra num lugar de que gosta. Jelatira começou a falar do tempo.
 
-A neve de fim de inverno, dizia, é macia e cai de lado, e a de começo é de vidro e corta o rosto. Havia o vento dos dias pares e o dos ímpares, coisa que Klafres dizia ser mentira e que ela jurava ter contado durante trinta ciclos. E havia o céu antes de nevar, que não era cinza nem branco e tinha gosto de pedra molhada. Em cada lugar onde morara, dizia, aquele céu tivera um nome diferente, e ela começou a dizê-los, perdeu o fio no terceiro, riu do próprio esquecimento, e a risada virou tosse. Sefter parou até ela acabar. Depois andou mais devagar do que já andava.
+A neve de fim de inverno, dizia ela, é macia e cai de lado, e a de começo é de vidro e corta o rosto. Havia o vento dos dias pares e o dos ímpares, coisa que Klafres dizia ser mentira e que ela jurava ter contado durante trinta ciclos. E o céu antes de nevar, que tinha gosto de pedra molhada e um nome diferente em cada lugar onde ela morara. Começou a dizê-los, perdeu o fio no terceiro, riu do próprio esquecimento, e a risada virou tosse. Sefter parou até ela acabar. Depois andou mais devagar do que já andava.
 
-O riacho ali era estreito, escondido entre dois barrancos, e o gelo cobria quase tudo, menos uma bacia redonda onde uma nascente mantinha a água aberta e preta, e dela subia reto um vapor fino. Sefter a sentou numa laje chata, de frente para a água, e armou o bastão ao lado dela. A velha curvou-se devagar, molhou os dedos na nascente e passou-os no rosto, nas faces, atrás das orelhas, no fio dos cabelos brancos junto às têmporas, e a água miúda ficou presa nas rugas antes de começar a gelar.
+O riacho ali era estreito, escondido entre dois barrancos, e o gelo cobria quase tudo, menos uma bacia redonda onde uma nascente mantinha a água aberta e preta, e dela subia reto um vapor fino. Sefter a sentou numa laje chata, de frente para a água, e armou o bastão ao lado dela. A velha curvou-se, molhou os dedos na nascente e passou-os no rosto, nas faces, atrás das orelhas, no fio dos cabelos brancos junto às têmporas, e a água miúda ficou presa nas rugas antes de começar a gelar.
 
 — Vai nevar antes de escurecer — disse.
 
@@ -82,9 +78,17 @@ Ele ouviu. Sentiu que devia fazer alguma coisa com o rosto e não soube o quê, 
 
 — O sal dele é bom. O resto ele repete por medo — disse Jelatira. — E tem gente que mata por causa disso, menino. É por isso que existe a regra. Perdemos a cidade faz muito tempo. Não podemos perder o que sobrou. Escuta bem, antes que essa tosse volte.
 
-Tossiu antes de terminar a frase, e a tosse a dobrou sobre o próprio colo e a manteve ali por um tempo longo demais, enquanto Sefter se erguia sem saber para quê e se sentava de novo, com as mãos abertas sobre os joelhos. Quando ela se endireitou, tinha uma pontinha de sangue no canto do lábio, e a limpou com o dedo, sem olhar, como quem tira uma migalha.
+Tossiu antes de terminar a frase, e a tosse a dobrou sobre o próprio colo e a manteve ali por um tempo longo demais, enquanto Sefter se erguia sem saber para quê e se sentava de novo, com as mãos abertas sobre os joelhos. Quando ela se endireitou, tinha uma pontinha de sangue no canto do lábio, e a limpou com o dedo, sem olhar.
 
-— Não se conta a quem é de fora. A ninguém. Nem que a pessoa seja boa com você, te tire de um buraco ou te dê comida quando não tiver mais nada. Meu pai tinha dois irmãos. Um deles tinha mulher e uma filha menor que a Litara. Os quatro moravam longe, num lugar de moinho. Uma madrugada, vieram buscar todos. Nem perguntaram os nomes. Um dos irmãos tinha contado nosso segredo a uma mulher que deu pouso a ele numa noite de chuva. Que eu saiba, ela nunca contou a ninguém. Nunca soubemos quem avisou aqueles homens. Mas ele tinha contado uma vez, e eles vieram. Meu pai repetiu isso até morrer. Basta ter alguém que saiba, Sefter. Não importa quem foi que falou.
+— Não se conta a quem é de fora. A ninguém. Nem que a pessoa seja boa com você, te tire de um buraco ou te dê comida quando não tiver mais nada. Meu pai tinha dois irmãos. Um deles tinha mulher e uma filha menor que a Litara. Os quatro moravam longe, num lugar de moinho. Uma madrugada, vieram buscar todos. Nem perguntaram os nomes.
+
+Ela enfiou a mão por baixo do xale e tirou da faixa da cintura um sapatinho de couro, escuro e duro de tão velho, que sumia na palma. Sefter nunca o tinha visto. A velha passou o polegar pela costura do bico antes de continuar.
+
+— Meu pai foi lá depois e só achou isso, caído perto da roda do moinho. — Ergueu o sapatinho um pouco. — É menor que o da Litara.
+
+Sefter olhou o couro torto na mão dela e pensou no pé da irmã, que de manhã tinha chutado a bota longe duas vezes. Jelatira fechou os dedos e guardou o sapatinho onde estava.
+
+— Um dos irmãos tinha contado nosso segredo a uma mulher que deu pouso a ele numa noite de chuva. Que eu saiba, ela nunca contou a ninguém. Nunca soubemos quem avisou aqueles homens. Mas ele tinha contado uma vez, e eles vieram. Meu pai repetiu isso até morrer. Basta ter alguém que saiba, Sefter. Não importa quem foi que falou.
 
 O cordão da moça do rio coçou sob a manga, no lugar em que a lã o apertava. Sefter não mexeu o braço.
 
@@ -120,7 +124,7 @@ Nefestra viu a avó entrar nas costas de Sefter e soube, pelo modo como as mãos
 
 Ela ia perguntar. Tinha as perguntas organizadas, em ordem de tamanho, e a primeira era se a água tinha chegado ao joelho. Mas Jelatira, já deitada, com um pano úmido na testa e a respiração raspando como lixa de madeira, procurou a mão dela, a única, e a prendeu entre as suas, e Nefestra ficou onde estava.
 
-O dia passou lento, no ritmo de uma casa que se concentra em não fazer barulho. Mentesra trouxe chá, trocou o pano da testa, abriu a gola da velha para deixá-la respirar e voltou a fechá-la quando a tosse piorou. Depois do cochilo, Litara acordou chorando com o pano de baixo molhado. Mentesra limpou a menina com água que mantinha morna perto da brasa e pôs roupa seca, enquanto Nefestra tentava distraí-la com uma tira de couro dobrada em duas. Litara passou a tarde sendo calada, e a cada vez que alguém lhe dizia chiu olhava para a pessoa com uma indignação cada vez mais bem fundamentada, até que foi parar no colo de Nefestra por falta de lugar melhor e ali se acomodou, com um braço em volta do pescoço dela e a mecha branca roçando o queixo.
+O dia passou no ritmo de uma casa que se concentra em não fazer barulho. Litara acordou do cochilo com o pano de baixo molhado, a tia a trocou com a água que mantinha morna perto da brasa, e a menina passou a tarde sendo calada, olhando para quem lhe dizia chiu com uma indignação cada vez mais bem fundamentada, até parar no colo de Nefestra por falta de lugar melhor, com um braço em volta do pescoço dela e a mecha branca roçando o queixo.
 
 — Vovó tá mimindo — disse, num segredo que se ouviu da entrada.
 
@@ -154,7 +158,7 @@ Era hora da pele de dormir quando Jelatira a chamou. Falou baixo, e foi tão bai
 
 Era pedido de todas as noites e ninguém olhou. Mentesra lavava as tigelas, Klafres tentava convencer Litara a largar a perna da cátila, Kedran afiava a faca onde Sefter, longe do fogo, esfregava um pedaço de couro que já não precisava ser esfregado. Nefestra desatou o xale da avó com a mão só, o nó teimoso do lado esquerdo cedendo aos poucos, e puxou a primeira pele, e a segunda, e a mão da velha, trêmula, foi à gola da túnica e tirou de dentro um cordão.
 
-Era longo, de couro trançado, escurecido de suor e de anos, e saiu devagar, de dentro da roupa, com um peso na ponta. Nefestra ficou olhando. Em onze ciclos tinha visto a avó levar a mão àquele lugar milhares de vezes, e jamais tinha visto o que ficava na ponta.
+Era longo, de couro trançado, escurecido de suor e de anos, e saiu de dentro da roupa, com um peso na ponta. Nefestra ficou olhando. Em onze ciclos tinha visto a avó levar a mão àquele lugar milhares de vezes, e jamais tinha visto o que ficava na ponta.
 
 — Chega perto. Não, aqui, onde o fogo não bate. — Jelatira abriu a mão sobre a pele de dormir e deixou a coisa descansar na palma. — Olha.
 
@@ -202,13 +206,13 @@ Os outros tinham ido parando. Klafres sentou-se de pernas cruzadas, com a flauta
 
 Litara dormiu na palavra.
 
-Nefestra esperou o aqui. Era a palavra que ela tinha posto ali, na noite do sarnak, e que ela vinha dizendo por dentro, no fim de cada cantiga, enquanto a avó seguia só com a melodia, como quem repete uma coisa dita por outra pessoa para ver se ainda cabe na boca. Contou uma respiração. Contou duas. A mão de Jelatira estava aberta sobre o cabelo de Litara, e os dedos, que sempre se mexiam um pouco no fim, não se mexeram. Nefestra tinha a palavra inteira na boca, e não a disse.
+Nefestra esperou o aqui. Era a palavra que ela tinha posto ali, na noite do sarnak, e que ela vinha dizendo por dentro, no fim de cada cantiga, enquanto a avó seguia só com a melodia. Contou uma respiração. Contou duas. A mão de Jelatira estava aberta sobre o cabelo de Litara, e os dedos, que sempre se mexiam um pouco no fim, não se mexeram. Nefestra tinha a palavra inteira na boca, e não a disse.
 
 O fogo estalou. O vento, lá fora, passou pela boca da ravina e fez o som de jarro soprado, grave, e foi embora. Nefestra contou a quinta respiração e a sexta e a sétima, e não houve a oitava.
 
 Contou outra vez, de olhos nas pessoas, na ordem: o pai, a mãe, o tio Maltaren lá fora, Kedran, Sefter, Litara e ela. Sete pessoas e uma cátila. Contou de novo, do começo, e a conta fechou do mesmo jeito, sem que sobrasse nada a pular.
 
-A mãe tinha se virado. Veio devagar, limpando as mãos no avental, olhou primeiro Nefestra e depois a velha, e ajoelhou-se ao lado da cama. Pôs dois dedos no pescoço de Jelatira, na dobra sob a mandíbula, e esperou o tempo que se espera quando já se sabe. Depois pousou a palma sobre os olhos da avó e fechou-os com o polegar, devagar, uma pálpebra de cada vez, e tirou a mão.
+A mãe tinha se virado. Veio limpando as mãos no avental, olhou primeiro Nefestra e depois a velha, e ajoelhou-se ao lado da cama. Pôs dois dedos no pescoço de Jelatira, na dobra sob a mandíbula, e esperou o tempo que se espera quando já se sabe. Depois pousou a palma sobre os olhos da avó e fechou-os com o polegar, uma pálpebra de cada vez, e tirou a mão.
 
 — Chama o seu tio — disse a Nefestra, sem erguer a voz. — E não corre.
 
@@ -216,7 +220,7 @@ Nefestra se levantou. O metal estava mais frio contra o peito do que um momento 
 
 Lá fora a neve caía grossa, quase sem som, e o frio entrou nos pulmões dela como uma lâmina limpa. Na pedra da vigia, uma figura larga, de capuz, tinha o rosto virado para a ravina em vez de para a encosta. Ele se virou antes que ela abrisse a boca.
 
-Sefter passou o resto da noite sentado ao lado de Kedran, perto da entrada, e nenhum dos dois dormiu nem falou. Maltaren ficou ao pé da cama até quase clarear, com as mãos entre os joelhos, e uma vez Sefter o viu levantar os olhos e pousá-los nele, e baixá-los. Não foi pergunta nem resposta. Lá fora a neve continuou até a madrugada e parou de uma vez, como se alguém tivesse fechado uma porta.
+Sefter passou o resto da noite sentado ao lado de Kedran, perto da entrada, e nenhum dos dois dormiu nem falou. Maltaren ficou ao pé da cama até quase clarear, com as mãos entre os joelhos, e uma vez Sefter o viu levantar os olhos e pousá-los nele, e baixá-los. Não foi pergunta nem resposta. Lá fora a neve continuou até a madrugada e parou de uma vez.
 
 Cavar estava fora de questão. O chão da ravina tinha gelado até uma profundidade que ninguém ali medira e que não se vencia com machado, de modo que Maltaren e Kedran carregaram Jelatira antes do sol, enrolada nas duas melhores peles da casa e atada com tiras de couro, até um vão de rocha no flanco da ravina, acima da boca, onde o vento não deixava a neve se assentar. Sefter e Klafres vinham atrás, com os braços carregados de pedras. A neve da noite tinha coberto tudo com uma camada nova e limpa, e cada passo dele fazia no pó um som seco de fruta mordida. Atrás vinham a tia Mentesra, com Litara no colo, de olhos arregalados, sem entender por que ninguém falava, e Nefestra agarrada à manga dela.
 
@@ -240,7 +244,7 @@ Litara, no colo da tia, olhou de rosto em rosto.
 
 — O nome.
 
-— Jetira — disse Litara, muito séria, e olhou para as pedras, e acrescentou, como quem corrige o que as outras bocas fizeram: — Jetira dormiu.
+— Jetira — disse Litara, muito séria, e olhou para as pedras, e corrigiu os outros: — Jetira dormiu.
 
 Ninguém respondeu. Klafres virou a cara para a encosta. Mentesra apertou a menina contra o peito. Sefter pôs a última pedra que tinha nas mãos, e disse o nome, na sua vez, em voz alta, e escutou-o sair da boca e se dissolver no ar branco.
 
@@ -280,7 +284,7 @@ Ele desceu. Na entrada do abrigo, ao lado da pele de sarnak, Nefestra o esperava
 
 — Qual?
 
-Ele olhou para Litara, que arrastava a pele pelo chão e fingia não escutar, e depois para a pele de sarnak da entrada, e disse a primeira coisa que a boca achou, que já estava lá, pronta, com a forma de todas as noites.
+Ele olhou para Litara, que fingia não escutar, e depois para a pele de sarnak da entrada, e disse a primeira coisa que a boca achou, que já estava lá, pronta, com a forma de todas as noites.
 
 — A dos tarraks. Eram nove, e o vento era do sul.
 

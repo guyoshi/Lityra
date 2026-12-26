@@ -12,7 +12,7 @@ Kaelina estava no salão antes do amanhecer, Ramagem refeita e olhos cansados.
 
 Alyra permanecia rígida no outro trono, pálida e ainda marcada pelo ferimento de Alestir.
 
-Homens entravam, falavam, reclamavam, imploravam. Alguns vinham sozinhos. Outros vinham em pequenos grupos, empurrados por necessidades comuns e medos diferentes. Um mestre de barris dizia que não havia madeira suficiente para novos tonéis. Um fiscal dos canais afirmava que a água retirada das cisternas altas não chegaria aos anéis baixos se continuassem a roubá-la pelo caminho. Uma mulher velha, autorizada a falar por três famílias da descida dos curtidores, ainda com cheiro de couro úmido preso à roupa, dizia que crianças estavam com dores no ventre depois de beberem água fervida do rio.
+Homens entravam, reclamavam, imploravam. Um mestre de barris dizia não haver madeira para novos tonéis, um fiscal dos canais avisava que a água das cisternas altas não chegaria aos anéis baixos se continuassem a roubá-la pelo caminho, e uma mulher velha, autorizada a falar por três famílias da descida dos curtidores, ainda com cheiro de couro úmido na roupa, dizia que crianças estavam com dores no ventre depois de beberem água fervida do rio.
 
 — Não era água — disse ela, segurando o próprio lenço com ambas as mãos. — Era água com pele por cima. Eu disse ao meu neto para esperar. Ele não esperou. Criança não espera sede, minha soberana.
 
@@ -140,7 +140,7 @@ Alyra virou o rosto para Kaelina com uma atenção fria.
 
 — Palavra? Eles são clãs, não são Polar. Não ligam pra nossa palavra.
 
-Kaelina levantou-se. Não rápido, nem com fúria, e sim como alguém que compreendia que certas decisões não podiam ser dadas sentada.
+Kaelina levantou-se. Ergueu-se devagar, sem fúria, como alguém que compreendia que certas decisões não podiam ser dadas sentada.
 
 — Nosso pai manteve as rotas abertas porque os outros clãs sabiam que ele cumpria o que prometia. Se acusarmos Nynestra sem ouvir os sobreviventes, perderemos até quem ainda aceita negociar conosco.
 
@@ -204,7 +204,7 @@ O chefe de passagem empalideceu.
 
 — Então o Conselho ficará feliz em provar que a ordem está limpa.
 
-Iressa, que estava entre os membros chamados naquela manhã para acompanhar as audiências, assentiu de leve. A Mão-de-Sal não sorria muito. Tinha o tipo de rosto de quem passara a vida aprendendo que conservação era uma guerra silenciosa contra o apodrecimento. Mas naquele instante, Kaelina viu nela uma aprovação contida.
+Iressa, chamada naquela manhã para acompanhar as audiências, assentiu de leve. A Mão-de-Sal não sorria muito, mas Kaelina viu nela uma aprovação contida.
 
 — E os invasores? — perguntou Varron Meio-Olho, encostado mais atrás, a cicatriz repuxando-lhe a pálpebra.
 
@@ -406,13 +406,9 @@ Alyra olhou por cima do ombro.
 
 Kaelina aproximou-se alguns passos. O quarto tinha cheiro de óleo medicinal, metal e algo amargo, talvez uma infusão deixada esfriar sobre a mesa. Alyra virou-se devagar, pegou uma túnica leve e vestiu sem pressa, mas os dedos falharam uma vez no nó. Pouca coisa. Quase nada. Mas Kaelina viu.
 
-— Vou fazer algumas perguntas.
+— Vou fazer algumas perguntas. E quero respostas.
 
-— Sempre quer fazer perguntas.
-
-— E quero respostas.
-
-— Também sempre quer respostas.
+— Você sempre quer.
 
 — Sobre o talismã.
 
@@ -528,7 +524,7 @@ Kaelina sentiu o golpe, mas não recuou.
 
 — Você quer guerra, Alyra. Você quer ver nossos inimigos nos atacarem. Porque quer provar que os Polar são superiores. Com você no comando deles.
 
-Por um instante, o quarto pareceu pequeno demais para as duas. Alyra abriu a boca para responder, mas empalideceu. Levou a mão ao ventre, respirou pela boca e se virou em direção à bacia. Ela levou a mão à boca, virou-se bruscamente e caminhou até a bacia. Não chegou com elegância. Dobrou o corpo sobre ela e vomitou. Kaelina parou.
+Por um instante, o quarto pareceu pequeno demais para as duas. Alyra abriu a boca para responder, mas empalideceu. Levou a mão ao ventre e depois à boca, virou-se bruscamente e caminhou até a bacia. Não chegou com elegância. Dobrou o corpo sobre ela e vomitou. Kaelina parou.
 
 Alyra apoiou uma mão na mesa e outra na bacia, respirando pelo nariz. Kaelina deu um passo. Antes da morte de Orionus, Alyra cuidava dela quando adoecia sem nunca admitir que era cuidado.
 
@@ -680,7 +676,7 @@ Os guardas não se moveram. No início, Kaelina pensou que não tinham ouvido.
 
 — Estão me ouvindo?
 
-O guarda mais próximo, um homem que ela conhecia de vista havia anos, manteve os olhos baixos. Não por submissão. Por vergonha.
+O guarda mais próximo, um homem que ela conhecia de vista havia ciclos, manteve os olhos baixos. O que o baixava era vergonha.
 
 Alyra aproximou-se o bastante para que só algumas pessoas ouvissem a respiração entre elas, mas falou alto o suficiente para que todos entendessem.
 
@@ -722,13 +718,13 @@ Kaelina não baixou os olhos. Alyra afastou-se e olhou para a sala.
 
 Kaelina virou-se e saiu. Ninguém tentou detê-la. No quarto, fechou a porta e ficou parada.
 
-Kaelina entendia por que parte da sala seguira Alyra. A cidade tinha sede, Edran estava morto e os guardas precisavam de ordens claras. Ela abrira as fontes sem calcular o número de homens necessários para manter as filas. Alyra usara essa falha para concentrar a autoridade.
+Kaelina entendia por que parte da sala seguira Alyra. A cidade tinha sede, Edran estava morto e os guardas precisavam de ordens claras. Ela abrira as fontes sem calcular o número de homens necessários para manter as filas.
 
-Sentou-se na beira da cama e ficou assim por algum tempo, olhando para nada. Sobre a mesa, a peça antiga de Orionus continuava onde sempre estivera. Aquele objeto de estratégia, madeira marcada por linhas, caminhos, gargantas e posições, parecia ofensivo naquela noite. Um jogo de condições para um mundo que já mordia.
+Sentou-se na beira da cama e ficou assim por algum tempo, olhando para nada. Sobre a mesa, a peça antiga de Orionus continuava onde sempre estivera. Aquele objeto de estratégia, osso marcado por linhas, caminhos, gargantas e posições, parecia ofensivo naquela noite. Um jogo de condições para um mundo que já mordia.
 
 Kaelina levantou-se de súbito e foi até ele. Quase o atirou contra a parede. Não atirou. Segurou a peça com força suficiente para doer. Lembrou-se da voz de Cal Edran, não como estava em Alestir, mas como ficava quando falava de Orionus: cansada, grave, cheia de uma lealdade que não precisava fingir. Quase ouviu a reprimenda dele: não lutar no campo escolhido por Alyra.
 
-Informação sobre quem aplaudia, quem silenciava, quem obedecia. Kaelina colocou a peça de volta.
+Kaelina colocou a peça de volta.
 
 Kaelina voltou a Daryon. Alyra podia transformar raiva em comando, mas alguém precisava transformar comando em método, mensagens, homens e desculpas. Daryon estivera perto de cada decisão sem precisar aparecer no centro dela.
 

@@ -1,5 +1,3 @@
-# Capítulo 34: Marcas na Cidade
-
 Desde que vira os homens da Balança descarregarem caixas numa oficina de Maruva, Elis passou a sair antes do sol. Refazia o caminho, examinava portas e voltava sem descobrir nada.
 
 Naquela manhã, acordou ainda no escuro.
@@ -86,7 +84,7 @@ Mais adiante, perto de uma bifurcação, avistaram uma terceira pessoa fazendo o
 
 — Eu sei.
 
-As marcas começaram a se multiplicar aos olhos de Elis, agora que sabia o que procurar. Uma perto de uma porta comum. Outra na base de uma parede, quase invisível sob a sujeira acumulada. Outra no canto onde duas ruas estreitas se encontravam. Nem todas eram iguais: algumas tinham só duas linhas cruzadas, outras um pequeno risco adicional, como se apontassem para um lado específico. Uma aparecia sempre um pouco antes de qualquer bifurcação importante.
+As marcas começaram a se multiplicar aos olhos de Elis, agora que sabia o que procurar. Uma perto de uma porta comum. Outra na base de uma parede, quase invisível sob a sujeira acumulada. Outra no canto onde duas ruas estreitas se encontravam. Nem todas eram iguais: algumas tinham só duas linhas cruzadas, outras um pequeno risco adicional, apontando para um dos lados. Uma aparecia sempre um pouco antes de qualquer bifurcação importante.
 
 Elis parou, olhou a rua inteira, voltou alguns passos, comparou as marcas anteriores com a que tinha acabado de ver.
 
@@ -242,7 +240,7 @@ Ela já estava se aproximando da construção, os olhos fixos na fachada silenci
 
 Não bateram. Ficaram parados, escutando, até os corações se acalmarem um pouco. Nada. Nenhum som vindo de dentro. Elis observou a passagem de serviço. Os trabalhadores que vira descarregando ali semanas antes não estavam, e a carroça que costumava ocupar o espaço havia desaparecido. Se alguém voltasse, podiam ficar presos entre o muro e a porta.
 
-Elis contornou o prédio, avaliando cada janela e cada porta. Encontrou uma abertura lateral cuja madeira cedia havia anos, o ponto fraco que qualquer casa daquele bairro acabava tendo em algum lugar.
+Elis contornou o prédio, avaliando cada janela e cada porta. Encontrou uma abertura lateral cuja madeira cedia havia ciclos, o ponto fraco que qualquer casa daquele bairro acabava tendo em algum lugar.
 
 — A gente tá invadindo uma casa, Elis.
 
@@ -254,7 +252,7 @@ Mesmo assim ele ajudou a forçar a abertura, os dedos escorregando na madeira ú
 
 Dentro, o escuro era quase completo. Elis sentiu o cheiro antes de enxergar: madeira, óleo, metal, poeira. Alguém usava aquele lugar, mas com cuidado para deixar poucos rastros.
 
-Tair acendeu a pequena lamparina que carregava por hábito, uma chama fraca que mal iluminava um braço de distância, mas bastava para transformar sombras em formas. Segurou a luz erguida, o pulso tremendo um pouco, enquanto Elis avançava alguns passos, tocando as paredes como se as mãos entendessem o espaço antes dos olhos.
+Tair acendeu a pequena lamparina que carregava por hábito, uma chama fraca que mal iluminava um braço de distância, mas bastava para transformar sombras em formas. Segurou a luz erguida, o pulso tremendo um pouco, enquanto Elis avançava alguns passos, tocando as paredes, lendo o espaço com as mãos.
 
 Os olhos foram se acostumando. O chão, sob a poeira, tinha áreas mais limpas, caminhos que alguém percorria com frequência. Perto de um canto, restos de comida ainda frescos. Uma lamparina pequena, o óleo com cheiro forte. Tecidos dobrados com um cuidado que ninguém aplicaria a um trapo.
 
@@ -266,7 +264,7 @@ Mais ao fundo, encostadas na parede, havia caixas de tamanhos diferentes. Alguma
 
 Elis lembrou, de repente, com clareza incômoda, da frase que ouvira semanas antes.
 
-— No registro, está.
+— No registro, tá.
 
 — O quê?
 
@@ -274,7 +272,7 @@ Elis lembrou, de repente, com clareza incômoda, da frase que ouvira semanas ant
 
 Tair não respondeu, mas o jeito como olhou para as caixas mudou completamente.
 
-Escolheram uma das caixas sem identificação da Balança, uma das maiores, num canto mais escuro. Não precisaram destruir nada: a tampa cedeu com um pouco de força. Os pregos já estavam soltos e havia marcas recentes de abertura na madeira. Aquilo não fora guardado para ficar esquecido por anos.
+Escolheram uma das caixas sem identificação da Balança, uma das maiores, num canto mais escuro. Não precisaram destruir nada: a tampa cedeu com um pouco de força. Os pregos já estavam soltos e havia marcas recentes de abertura na madeira. Aquilo não fora guardado para ficar esquecido por ciclos.
 
 Dentro, embrulhadas em pano oleado, havia armas desmontadas. Lâminas separadas dos cabos, pontas de lança soltas, mecanismos de encaixe que Elis não sabia nomear, mas reconhecia como partes de algo feito para matar, não para trabalhar.
 
@@ -284,7 +282,7 @@ Tair recuou meio passo, sem esconder o desconforto.
 
 — Não.
 
-Fecharam a caixa com cuidado exagerado, como se um barulho pudesse trazer alguém correndo.
+Fecharam a caixa com cuidado exagerado, para que nenhum barulho trouxesse alguém correndo.
 
 A segunda caixa continha componentes que nenhum dos dois reconheceu por completo: peças metálicas pequenas, presas por fios finos, algo que lembrava os mecanismos que Elis vira de relance na preparação da caravana para o Torneio, meses antes. Tair examinou uma peça de perto, virando-a devagar.
 
@@ -334,7 +332,7 @@ Elis sentiu um arrepio que não vinha do frio.
 
 — Sua mãe falava mais alguma coisa sobre ele?
 
-Tair pensou, reconstruindo uma lembrança que claramente não visitava havia anos.
+Tair pensou, reconstruindo uma lembrança que claramente não visitava havia ciclos.
 
 — Um dia morava aqui, no outro não. Minha mãe achava que tinha mudado de distrito. Os vizinhos inventavam um monte de história.
 
@@ -354,10 +352,6 @@ Dentro, embrulhadas no mesmo tecido grosso de antes, havia lanças inteiras, mon
 
 Elis olhou por um longo instante, sentindo as peças se encaixarem sem precisar de palavra para o que via.
 
-Reconheceu as formas dos embrulhos que vira os homens descarregarem naquela primeira madrugada.
-
 Olhou para Tair.
 
 Ele olhou de volta.
-
-Elis e Tair permaneceram imóveis diante da caixa aberta.

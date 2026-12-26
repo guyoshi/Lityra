@@ -158,7 +158,7 @@ O que não podiam levar inteiro, marcaram. O que não podiam remar, prenderam. O
 
 A Margem dos Zírrios ficou parada vendo. Ninguém disparou flecha, ninguém saltou sobre os guardas, ninguém se atirou no rio para cortar caminho.
 
-Ninguém enfrentou os guardas. Enquanto os barcos desapareciam, os pescadores começaram a contar quantos dias de comida restavam. Saela ficou no cais até os últimos barcos desaparecerem rio abaixo.
+Enquanto os barcos desapareciam, os pescadores começaram a contar quantos dias de comida restavam. Saela ficou no cais até os últimos barcos desaparecerem rio abaixo.
 
 A água escura batia nas estacas, dobrando as pequenas flores da erva-de-cheia sem arrancá-las do lodo.
 
@@ -296,7 +296,7 @@ Saela percebeu que Ossar não tinha outro plano. Mesmo assim, deixou que os home
 
 Durante três dias, Ossar preparou uma tentativa de resgate com cuidado demais. Escolheu homens que nadavam contra a corrente, barqueiros de Veyra-d’Água que sabiam atravessar canais sem lanterna, dois jovens das Pontes Suspensas que cortavam corda sem fazer madeira gemer e uma mulher de Mavren Baixa que conhecia lodo pelo cheiro.
 
-Saela observou tudo. Não criticou, nem elogiou, apenas observou. Na terceira noite, esperaram a lua maior cair atrás da mata enquanto a menor ainda permanecia baixa, escondida por nuvens e copas. Para qualquer homem de Kaendar, era apenas uma hora escura. Para um Glydar, era uma janela conhecida. Os homens partiram sem barco, pela mata úmida e pelos caminhos de raiz que acompanhavam o rio. Levaram facas curtas, ganchos, corda fina, dois potes de gordura para calar dobradiça e pão de raiz escura enrolado em folhas. Ossar ficou na margem vendo-os desaparecer. Saela apareceu ao lado dele.
+Saela observou tudo. Guardou para si a crítica e o elogio. Na terceira noite, esperaram a lua maior cair atrás da mata enquanto a menor ainda permanecia baixa, escondida por nuvens e copas. Para qualquer homem de Kaendar, era apenas uma hora escura. Para um Glydar, era uma janela conhecida. Os homens partiram sem barco, pela mata úmida e pelos caminhos de raiz que acompanhavam o rio. Levaram facas curtas, ganchos, corda fina, dois potes de gordura para calar dobradiça e pão de raiz escura enrolado em folhas. Ossar ficou na margem vendo-os desaparecer. Saela apareceu ao lado dele.
 
 — Não vai com eles?
 
@@ -478,9 +478,7 @@ Ossar levantou a cabeça com dificuldade. Entre as árvores, havia uma luz. Pequ
 
 Ninguém respondeu. A mata à esquerda brilhou de repente, como se uma linha invisível tivesse sido puxada pelo chão. O fogo correu por folhas molhadas com uma pressa errada, agarrando-se a troncos, cordas, arbustos de margem e pedaços de couro esquecidos. Um soldado gritou que havia fogo atrás. Outro gritou que vinha da estrada. Um terceiro correu para os barcos. Lutharus ergueu a espada.
 
-Um ruído veio da mata, baixo no começo, depois mais próximo. Era como o som de muitos pés sobre chão úmido, escondidos pelo estalo do fogo. As chamas abriram-se entre duas árvores inclinadas. E homens atravessaram. Por um instante, os Polar não se mexeram.
-
-Os Polar hesitaram diante das figuras que vinham através do fogo, com capas escuras coladas ao corpo, rostos cobertos de fuligem, lâminas baixas, escudos pequenos e olhos estreitos contra o calor. As chamas lambiam suas roupas e pareciam escorregar rápido demais para morder fundo. Um deles saiu ardendo no ombro, bateu a própria capa contra uma pedra e continuou correndo.
+Um ruído veio da mata, baixo no começo, depois mais próximo. Era como o som de muitos pés sobre chão úmido, escondidos pelo estalo do fogo. As chamas abriram-se entre duas árvores inclinadas. E homens atravessaram. Os Polar hesitaram diante das figuras que vinham através do fogo, com capas escuras coladas ao corpo, rostos cobertos de fuligem, lâminas baixas, escudos pequenos e olhos estreitos contra o calor. As chamas lambiam suas roupas e pareciam escorregar rápido demais para morder fundo. Um deles saiu ardendo no ombro, bateu a própria capa contra uma pedra e continuou correndo.
 
 Eram Vendrar. O primeiro choque quebrou a linha Polar antes que ela terminasse de se formar.
 
@@ -498,7 +496,7 @@ Um Polar tentou correr entre dois bravões. Um deles girou a cabeça pesada e la
 
 Ossar acompanhou o combate preso à estaca, incapaz de alcançar Varael ou os próprios homens.
 
-Os Polar lutaram bem onde conseguiram juntar-se. Eram homens de Kaendar. Tinham treino, disciplina, aço melhor que a maioria, e uma arrogância fundada em vitórias antigas. Um grupo fechou escudos perto dos barcos e segurou três investidas. Outro recuou para a margem elevada e abriu espaço com lanças. Um terceiro Kae cortou dois Tondrar antes de uma flecha Buldar entrar pela lateral do pescoço.
+Os Polar lutaram bem onde conseguiram juntar-se. Eram homens de Kaendar. Tinham treino, disciplina, aço melhor que a maioria, e uma arrogância fundada em vitórias antigas. Um grupo fechou escudos perto dos barcos e segurou três investidas. Outro recuou para a margem elevada e abriu espaço com lanças. Um Kae cortou dois Tondrar antes de uma flecha Buldar entrar pela lateral do pescoço.
 
 Rendar surgiu no meio da fumaça.
 
@@ -514,7 +512,7 @@ Lutharus recuou para os barcos com um grupo pequeno de homens. O rosto já não 
 
 Então uma figura saltou de uma árvore.
 
-A mulher aterrissou sobre a carroça que guardava os potes de óleo, agachada como bicho de pedra, uma mão apoiada na madeira, a outra segurando uma lâmina curva que ardia chamas na ponta. O cabelo estava preso para trás de qualquer jeito, mas mechas soltas colavam-se ao rosto suado. Havia fuligem no pescoço, sangue na boca e um sorriso que não pertencia a campo de batalha nenhum.
+A mulher aterrissou sobre a carroça que guardava os potes de óleo, agachada como bicho de pedra, a única mão segurando uma lâmina curva que ardia chamas na ponta. No lugar do antebraço esquerdo, um tubo curto de metal escuro, feio, grosso, com marcas de uso, estava preso ao coto por couro e pequenos fios. O cabelo estava preso para trás de qualquer jeito, mas mechas soltas colavam-se ao rosto suado. Havia fuligem no pescoço, sangue na boca e um sorriso que não pertencia a campo de batalha nenhum.
 
 Tavra Vendrar lambeu os lábios. Parecia ter vindo para onde a luta estava mais quente, sem a postura de quem esperava vencer tudo sozinho. Lutharus ergueu a espada.
 
@@ -524,13 +522,13 @@ Ela riu, então pulou da carroça. Atacou antes de tocar o chão por completo. L
 
 Lutharus atacou de novo, desta vez com disciplina real: golpe curto, passo firme, pressão contra o flanco, tentativa de empurrá-la para a margem. Tavra cedeu dois passos. Depois três. Parecia recuar. Parecia.
 
-Então pisou na lateral de um barco tombado e saltou para cima dele, usando a inclinação da madeira para ganhar altura. Desceu sobre Lutharus com as duas lâminas. Uma ele bloqueou. A outra riscou sua capa e abriu fogo no tecido.
+Então pisou na lateral de um barco tombado e saltou para cima dele, usando a inclinação da madeira para ganhar altura. Desceu sobre Lutharus com a lâmina. Ele bloqueou, mas a ponta em brasa escorregou pelo aço, riscou sua capa e abriu fogo no tecido.
 
 Ele arrancou a capa antes que a chama subisse. Tavra girou a lâmina em círculos pequenos, quase dançando. Lutharus respirava mais pesado, avançando com raiva.
 
 Tavra desviou para a esquerda, deixou a espada dele bater contra a lateral de um barco, chutou-lhe o joelho e acertou o punho com a guarda da própria lâmina. Lutharus não largou a espada. Era treinado demais para isso. Bateu o ombro contra ela e a derrubou na lama. Por um instante, os dois ficaram baixos. Ele tentou cravar a lâmina. Tavra rolou.
 
-A espada entrou na lama onde o rosto dela estivera. Ela puxou do cinto um tubo curto de metal escuro, feio, grosso, com marcas de uso e pequenos fios presos ao cabo. Lutharus viu, mas não entendeu a tempo. Tavra apontou para o braço dele. O tubo cuspiu fogo.
+A espada entrou na lama onde o rosto dela estivera. Ela ergueu o coto e deixou o tubo a um palmo dele. Lutharus viu, mas não entendeu a tempo. Tavra apontou para o braço dele. O tubo cuspiu fogo.
 
 O mecanismo soltou um jato curto e irregular, brutal o bastante para agarrar tecido, couro e pele. O braço direito de Lutharus acendeu. Ele gritou. Um grito alto, sem honra, sem título, sem Kaendar.
 
@@ -686,7 +684,7 @@ O Tondrar estreitou os olhos.
 
 — Não quero que me sigam.
 
-Rendar subiu numa carroça tombada. A madeira rangia sob seus pés. Ao redor, a batalha terminava em gemidos, estalos de fogo, ordens curtas e passos na lama. O corpo de Lutharus jazia perto da margem, queimado o bastante para calar, inteiro o bastante para ser reconhecido. Tavra estava sentada sobre um barril partido, limpando uma lâmina com o tecido de uma capa Polar. Sorria sozinha.
+Rendar subiu numa carroça tombada. A madeira rangia sob seus pés. Ao redor, a batalha terminava em gemidos, estalos de fogo, ordens curtas e passos na lama. O corpo de Lutharus jazia perto da margem, queimado o bastante para calar, inteiro o bastante para ser reconhecido. Tavra estava sentada sobre um barril partido, limpando a lâmina numa capa Polar que prendia entre os joelhos. Sorria sozinha.
 
 Rendar ergueu a voz.
 

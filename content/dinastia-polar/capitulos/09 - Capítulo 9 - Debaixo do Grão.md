@@ -94,13 +94,11 @@ Registro de origem: transferido.
 
 Essa palavra ela já conhecia (Tair e os recibos), mas não entendia bem o que significava ali, encostada logo abaixo do nome da própria mãe, sem nenhum lugar de origem escrito ao lado para dizer transferido de onde.
 
-E por fim, na última linha, numa letra mais apertada do que as outras, como se tivesse sido escrita depois, por outra mão:
+E por fim, na última linha, numa letra mais apertada do que as outras, talvez escrita depois, por outra mão:
 
 Alteração/desvinculação: Ref. DV-0417.
 
 Desvinculação.
-
-A palavra recém-aprendida aparecia ao lado do nome da mãe e da referência DV-0417. O código apontava para outro registro, que ela não tinha.
 
 Desvinculada de quê?
 
@@ -114,7 +112,7 @@ Só ao se levantar, com os joelhos doloridos da pedra fria, Elis olhou para o es
 
 Rovan estava parado perto da esquina onde a rua de Maruva se estreitava antes de virar para o mercado, discutindo com um homem que Elis não conhecia, a voz alta o bastante para que meia rua ouvisse mesmo sem querer.
 
-— Sem raiz — dizia ele, batendo o dedo no próprio peito como se aquilo provasse alguma coisa. — No tempo de Naryon, gente como você agradecia por ter permissão de respirar o ar de dentro das muralhas. Hoje reclamam de fila, reclamam de preço, reclamam de tudo, como se tivessem direito a alguma coisa.
+— Sem raiz — dizia ele, batendo o dedo no próprio peito. — No tempo de Naryon, gente como você agradecia por ter permissão de respirar o ar de dentro das muralhas. Hoje reclamam de fila, reclamam de preço, reclamam de tudo, como se tivessem direito a alguma coisa.
 
 O outro homem tentou responder, mas Rovan já tinha emendado outra frase, e outra depois dessa, a mesma cadência de sempre, o mesmo desprezo adornado de nostalgia por um tempo que ele parecia lembrar melhor do que realmente vivera.
 
@@ -146,7 +144,7 @@ Elis olhou para o caderno ainda aberto, para as linhas que Vesna acabara de pree
 
 — Talvez nunca tenha achado que precisava contar.
 
-Elis ficou olhando as anotações. Durante anos, pensara em Neiva trabalhando com as redes e voltando para casa cansada, sem imaginar que ela pudesse compreender tão bem aqueles papéis difíceis.
+Elis ficou olhando as anotações. Durante ciclos, pensara em Neiva trabalhando com as redes e voltando para casa cansada, sem imaginar que ela pudesse compreender tão bem aqueles papéis difíceis.
 
 — Você conheceu ela em Roven? — perguntou. — Antes de a gente vir morar aqui?
 
@@ -170,7 +168,7 @@ Vesna endureceu o corpo de um jeito que Elis reconheceu na hora, o mesmo tipo de
 
 Alguma coisa no rosto de Vesna se moveu, uma dor rápida que ela não conseguiu esconder totalmente antes de voltar a fechar a expressão.
 
-— Eu sei que você quer. — Ela tocou, de leve, o ombro de Elis, um gesto breve, quase contido demais para ser um consolo completo. — Mas hoje eu não posso te ajudar.
+— Eu sei que você quer. — Ela tocou, de leve, o ombro de Elis, um gesto breve, contido demais para consolar. — Mas hoje eu não posso te ajudar.
 
 Elis assentiu. Vesna voltou ao caderno de anotações.
 
@@ -184,11 +182,11 @@ Orel se levantou sem dizer uma palavra, contornou a mesa e envolveu Tair num abr
 
 — Orel, eu tô só contando uma história — protestou Tair, mas não se afastou, e a voz tinha perdido metade da indignação no meio da frase.
 
-Orel soltou, satisfeito, e voltou a se sentar, e Tair continuou a história como se nada tivesse interrompido, e no meio da queixa seguinte Orel já estava de pé outra vez, abraçando-o de novo, com a mesma seriedade tranquila de antes.
+Orel soltou, satisfeito, e voltou a se sentar, e Tair continuou a história sem perder o fio, e no meio da queixa seguinte Orel já estava de pé outra vez, abraçando-o de novo, com a mesma seriedade tranquila de antes.
 
 — Você não precisa me abraçar cada vez que eu reclamo de alguma coisa — disse Tair, mas dessa vez ria enquanto dizia, e Elis, sentada perto da porta tirando as botas, riu também.
 
-Karesis observava tudo aquilo com uma espécie de sorriso torto, sem comentar, enrolando a mesma corda fina de mais cedo entre os dedos como se aquilo o ajudasse a pensar em outra coisa.
+Karesis observava tudo aquilo com uma espécie de sorriso torto, sem comentar, enrolando a mesma corda fina de mais cedo entre os dedos, o pensamento longe.
 
 Tair terminou de contar a história, resmungou mais um pouco sobre o preço injusto que acabara pagando, e ficou quieto, contando de novo as pequenas moedas guardadas na faixa. Foi então que sentiu, mais do que viu, Orel parado atrás dele outra vez, esperando.
 

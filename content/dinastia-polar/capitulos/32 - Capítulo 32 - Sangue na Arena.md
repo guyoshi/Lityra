@@ -1,5 +1,3 @@
-# Capítulo 32: Sangue na Arena
-
 Os dez estandartes tremulavam acima da arena. Dareth contou os campeões ao redor sem precisar mover muito a cabeça. Nove rostos, nove posturas.
 
 A multidão continuava de pé. Bandeiras pequenas batiam nas mãos de crianças e adultos. Uma parte da arquibancada vaiava os Polar. Outra berrava a mesma palavra repetidas vezes:
@@ -8,7 +6,7 @@ A multidão continuava de pé. Bandeiras pequenas batiam nas mãos de crianças 
 
 Dareth ouviu, mas não respondeu.
 
-Cheirava a terra seca, couro oleado e suor. Dareth respirou fundo para se acostumar ao peso da armadura e acompanhou os funcionários que preparavam o sorteio.
+O ar cheirava a terra seca, couro oleado e suor. Dareth respirou fundo para se acostumar ao peso da armadura e acompanhou os funcionários que preparavam o sorteio.
 
 Funcionários Braedar já esperavam no centro da arena com a urna do sorteio. As dez peças tinham o mesmo formato e estavam marcadas, cada uma, com o símbolo de uma dinastia. A urna fora preparada e lacrada pela Administração antes de o público entrar. Representantes de várias dinastias se aproximaram para conferir a cera e a identificação do recipiente. Nareva Mardrar examinou o selo de perto, sem pressa. Um homem Lusdar fez o mesmo. O lacre estava inteiro. A preparação das peças, porém, não era algo que Dareth tivesse acompanhado.
 
@@ -20,9 +18,9 @@ O sorteio começou sem cerimônia excessiva. Um funcionário retirava uma peça 
 
 Antes do primeiro nome sair, já havia tensão suficiente para preencher a arena inteira.
 
-Serka estava quase imóvel, mais interessada no espaço vazio da arena do que em qualquer campeão, como se já medisse distâncias que ainda nem existiam. Orven trocava um comentário baixo com um Vendrar mais velho perto da grade, sorrindo de um jeito relaxado demais para Dareth decidir se era confiança ou só o jeito dele. Rhevara não reagia a nada, o rosto impassível como sempre. Khalir recebeu o primeiro anúncio com uma calma tão completa que parecia ouvir previsão de tempo. Tavena permanecia em silêncio, o capuz baixo sobre o rosto. Barek, ao ouvir um resultado que já soava difícil para outra pessoa, deixou escapar um sorriso rápido, não de crueldade, só de quem foi ali para lutar de verdade e finalmente ia poder.
+Serka estava quase imóvel, mais interessada no espaço vazio da arena do que em qualquer campeão, medindo distâncias que ainda nem existiam. Orven trocava um comentário baixo com um Vendrar mais velho perto da grade, sorrindo de um jeito relaxado demais para Dareth decidir se era confiança ou só o jeito dele. Rhevara não reagia a nada, o rosto impassível como sempre. Khalir recebeu o primeiro anúncio com uma calma tão completa que parecia ouvir o preço do grão. Tavena permanecia em silêncio, o capuz baixo sobre o rosto. Barek, ao ouvir um resultado que já soava difícil para outra pessoa, deixou escapar um sorriso rápido, não de crueldade, só de quem foi ali para lutar de verdade e finalmente ia poder.
 
-Karev procurou alguém nas arquibancadas antes do primeiro nome ser lido. Encontrou. Yamara estava de pé, perto da grade baixa reservada aos Quendrar, os braços cruzados, o rosto sério do jeito que ficava quando queria esconder o nervosismo. Karev ergueu dois dedos da mão direita, um gesto pequeno, quase escondido pelo corpo. Ela levou a mão fechada ao peito por um instante, sem sorrir. Só então Karev voltou ao sorteio, como se tivesse resolvido alguma coisa importante antes de poder se concentrar no resto.
+Karev procurou alguém nas arquibancadas antes do primeiro nome ser lido. Encontrou. Yamara estava de pé, perto da grade baixa reservada aos Quendrar, os braços cruzados, o rosto sério do jeito que ficava quando queria esconder o nervosismo. Karev ergueu dois dedos da mão direita, um gesto pequeno, quase escondido pelo corpo. Ela levou a mão fechada ao peito por um instante, sem sorrir. Só então, com aquilo resolvido, Karev voltou ao sorteio.
 
 O primeiro grupo se formou por completo em menos de um minuto.
 
@@ -38,7 +36,7 @@ Orven, ainda perto da grade, ergueu as sobrancelhas na direção de Serka, um ge
 
 O segundo grupo trouxe uma reação bem mais discreta: Vendrar, Grastar, Lusdar. Nenhuma história antiga entre os três povos, nenhuma provocação pronta. Orven recebeu o próprio nome com um sorriso torto, comentando algo em voz baixa com o Vendrar mais velho, que riu antes de responder. Tavena permaneceu impassível sob o capuz. Saren só assentiu, como quem aceitava mais um trabalho.
 
-O terceiro grupo, o último a se completar, fez a arena baixar de volume por um instante, como se todos ali precisassem processar o que tinham acabado de ouvir.
+O terceiro grupo, o último a se completar, fez a arena baixar de volume por um instante.
 
 Buldar.
 
@@ -48,7 +46,7 @@ Braedar.
 
 Leidar.
 
-Foi aí que veio o assobio coletivo, mais agudo do que qualquer coisa ouvida até então naquele dia. Braedar e Leidar na mesma chave, menos de um ano depois de Ardren. Uma parte do setor Leidar vaiou o nome Braedar logo depois do próprio. Do outro lado, os Braedar responderam no mesmo tom. Averna e Jovar, a poucos metros um do outro na área dos representantes, não trocaram olhar. Nenhum dos dois precisou.
+Foi aí que veio o assobio coletivo, mais agudo do que qualquer coisa ouvida até então naquele dia. Braedar e Leidar na mesma chave, menos de um ciclo depois de Ardren. Uma parte do setor Leidar vaiou o nome Braedar logo depois do próprio. Do outro lado, os Braedar responderam no mesmo tom. Averna e Jovar, a poucos metros um do outro na área dos representantes, não trocaram olhar. Nenhum dos dois precisou.
 
 Khalir recebeu o próprio anúncio com a mesma calma de sempre. Karev olhou de novo para Yamara. Ela fez o mesmo gesto de antes, a mão fechada sobre o peito, e dessa vez ele sorriu antes de se virar de volta para o centro da arena.
 
@@ -62,13 +60,11 @@ Antes do primeiro golpe, os gritos diminuíram nas arquibancadas. Dareth ouviu o
 
 Ele já conhecia aquilo pelos relatórios. Conhecer não era o mesmo que enfrentar.
 
-O primeiro erro veio rápido. Dareth percebeu Serka mudar o apoio e soube o que vinha. O corpo reagiu uma fração de segundo tarde demais. A corda pegou seu braço, ou o gancho alterou o equilíbrio dele, e Dareth precisou recuperar a postura num movimento que, dez anos antes, nem teria contado como esforço.
+O primeiro erro veio rápido. Dareth percebeu Serka mudar o apoio e soube o que vinha. O corpo reagiu uma fração de segundo tarde demais. A corda pegou seu braço, ou o gancho alterou o equilíbrio dele, e Dareth precisou recuperar a postura num movimento que, dez ciclos antes, nem teria contado como esforço.
 
 A multidão vibrou sem entender o movimento inteiro, apenas o perigo que passara perto demais.
 
 A perna e o ombro respondiam, mas cobravam mais esforço do que antes. Serka percebia a diferença. Dareth não podia se dar ao luxo de ignorá-la.
-
-Sabia ler os movimentos de Serka. Nem sempre conseguia responder a tempo.
 
 Ela lia cada detalhe com paciência quase clínica. Não tentava golpeá-lo com mais força a cada tentativa. Procurava apoio, equilíbrio, direção, a forma como o peso dele se distribuía entre um pé e outro, as pequenas compensações que a mão mutilada obrigava o corpo dele a fazer sem que ele percebesse mais. Descobriu, no meio da troca de golpes, que Dareth protegia um lado do tronco sempre que trocava a empunhadura da espada. Começou a explorar exatamente aquilo, sem pressa, sem comemorar a descoberta.
 
@@ -112,7 +108,7 @@ Selina apareceu enquanto ainda cuidavam dele, o rosto controlado demais para ser
 
 — É a única que eu tenho — Dareth respondeu, e tentou um meio sorriso que doeu mais do que devia.
 
-Selina não sorriu de volta. Olhou o curativo mais uma vez, como se pudesse encontrar ali alguma informação que os curadores tivessem deixado passar, e se afastou para deixá-los terminar.
+Selina não sorriu de volta. Olhou o curativo mais uma vez, à procura de algo que os curadores tivessem deixado passar, e se afastou para deixá-los terminar.
 
 Enquanto isso, na arena, Rhevara lutava contra Serka para completar a rodada da chave. Selina soube do resultado só depois, entre um curativo e outro: Rhevara vencera sem grande dificuldade, prendendo o braço de Serka antes que a vara e o gancho encontrassem espaço para funcionar.
 
@@ -174,8 +170,6 @@ Depois que Dareth foi levado para atendimento definitivo, Selina permaneceu junt
 
 Pessoas discutiam o resultado em voz alta em vários idiomas. Comida circulava entre as fileiras, vendida por preços que subiam a cada hora. Crianças imitavam os golpes que tinham visto, brigando com gravetos no lugar de armas. Homens apostavam abertamente, apesar do desagrado de alguns funcionários da Administração. Representantes reclamavam de marcações que consideravam injustas. Guardas separavam pequenos conflitos antes que virassem coisa maior. Trabalhadores limpavam sangue da areia com a rapidez da prática repetida. A arena recebia preparação mínima para o próximo combate enquanto os feridos ainda eram carregados para fora.
 
-Os funcionários nivelaram a areia antes de chamar os próximos campeões. Dareth já seguia para os curadores.
-
 O segundo grupo entrou logo em seguida, e Selina percebeu que aquelas lutas pareciam diferentes das anteriores. Não mais fáceis. Também não falsas, nem no sentido que ela seria capaz de nomear. Só havia menos desespero, mais controle. Ela pensou em experiência. Pensou também que talvez estivessem economizando esforço para a fase seguinte. Antes de pensar mais, algo no público chamou sua atenção: um organizador atravessando o corredor às pressas, Nareva perguntando algo a alguém próximo, Maerys rindo alto de outro ponto da arquibancada. A atenção de Selina se dispersou sem que ela formasse nenhuma conclusão sobre o que notara.
 
 Orven lutava como o próprio equipamento sugeria: sempre um recurso a mais escondido em algum lugar do corpo, nunca o mesmo padrão duas vezes. Tavena tentou contra ele o que fazia de melhor, reduzir o espaço com corda e peso até sobrar só uma direção. Quase funcionou. Orven, porém, entendeu o encurralamento cedo demais para ela confirmar a armadilha: um jato curto de fogo saltou do mecanismo no antebraço, breve e controlado, no momento em que Tavena puxava a corda, e ele usou a confusão de um segundo para cortar a própria linha antes que ela se fechasse. Tavena insistiu mais um pouco, sem sucesso, e se rendeu depois de um golpe raso que não deixou opção boa.
@@ -231,8 +225,6 @@ A arena, com milhares de pessoas, ficou estranhamente pequena por um instante de
 Talira não tinha condições de continuar. Prendia a mão contra o peito num ângulo que não deveria existir. Karev, que esperava perto da grade, aproximou-se depois dos curadores e perguntou algo baixo, agachado ao lado dela. Talira respondeu com um aceno curto, o rosto cinzento de dor. Ele ficou ali até terminarem de estabilizar o braço.
 
 Selina observou como a Administração respondia, e a resposta funcionou como deveria. Curadores entraram sem hesitar. O combate foi encerrado ali mesmo. Um relatório oficial começou a ser produzido na hora. Representantes das duas dinastias foram chamados para acompanhar o procedimento de perto. Nada foi deixado à decisão da arquibancada.
-
-Selina acompanhou os representantes chamados à beira da arena. Ninguém esperou a reação da arquibancada para atender Talira.
 
 Jovar Leidar desceu até a beirada da arena antes do procedimento oficial, o rosto fechado, e não foi atrás de explicação sobre culpa. Foi atrás de garantia de que Talira seria tratada pelos melhores curadores disponíveis, imediatamente, sem espera de protocolo. Um representante Buldar concordou sem discutir, numa conversa que parecia menos sobre culpa e mais sobre impedir que aquilo virasse coisa maior entre as duas dinastias. Nenhuma acusação formal chegou a ser aberta. O relatório, assinado naquela noite, registrou acidente de combate, sem intenção atribuída a qualquer dos lados.
 

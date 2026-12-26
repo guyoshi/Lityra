@@ -134,7 +134,7 @@ O espaço era apertado, um velho marn cujo interior morrera antes da casca. Serv
 
 A entrada estava meio coberta por folhas queimadas e uma manta pequena, enfiada às pressas entre as raízes. Rendar reconheceu na altura da manta o alcance das mãos de uma criança. Afastou-a. Ilo estava lá dentro.
 
-Encolhido atrás de um cesto quebrado, pequeno demais para parecer real. Os olhos estavam abertos. A boca também, como se tivesse prendido um grito e esquecido de soltar. Não havia grande ferida visível, apenas uma mancha escura no peito e o corpo mole demais. Talvez uma lâmina curta. Talvez pressão de mão adulta. Talvez medo. Rendar não soube. Uma parte dele agradeceu por não saber.
+Encolhido atrás de um cesto quebrado, pequeno demais para parecer real. Os olhos estavam abertos. A boca também, como se tivesse prendido um grito e esquecido de soltar. Quase não se via ferida, só uma mancha escura no peito e o corpo mole demais. Talvez uma lâmina curta. Talvez pressão de mão adulta. Talvez medo. Rendar não soube. Uma parte dele agradeceu por não saber.
 
 Pegou Ilo no colo. Era leve demais. Rendar o embalou uma vez, duas, como fazia quando o menino acordava chorando. O corpo não respondeu.
 
@@ -188,7 +188,7 @@ Sentado numa plataforma chamuscada, olhou novamente o talismã plantado. Quem ga
 
 Não havia tempo para enterrar todos. Rendar cobriu os corpos Fendelar e levou Vita, Ilo e Nara até a base de uma veyra antiga, onde cavou com faca, pá quebrada e mãos.
 
-Enterrou Vita, Ilo e Nara juntos. Como em um abraço de família. Antes de cobri-la, retirou a fitinha do Olho da Fera do pulso dela. A mão dele tremeu tanto que quase não conseguiu desfazer o nó. Por um instante, sentiu vergonha, como se estivesse roubando algo da filha. Depois apertou a fita contra a boca e fechou os olhos.
+Enterrou Vita, Ilo e Nara juntos. Como em um abraço de família. Antes de cobri-los, retirou a fitinha do Olho da Fera do pulso dela. A mão dele tremeu tanto que quase não conseguiu desfazer o nó. Por um instante, sentiu vergonha, como se estivesse roubando algo da filha. Depois apertou a fita contra a boca e fechou os olhos.
 
 — Vou olhar por você — disse. — Vou olhar até o fim.
 
@@ -206,7 +206,7 @@ Rendar desceu para o chão e seguiu a trilha por entre árvores baixas. A cada p
 
 Rendar parou antes de entrar. O ar ali era diferente, mais pesado. As aves ainda evitavam aquela zona. A floresta guardava uma memória recente de violência, mas não de violência humana organizada. Havia galhos partidos em alturas estranhas, como se uma coisa grande tivesse atravessado sem se importar com caminho. A lama apresentava marcas fundas, irregulares, que não eram de bota nem de pata comum. Um tronco trazia sulcos longos, paralelos, cravados na madeira até a seiva. Rendar tocou-os com a ponta dos dedos e sentiu o estômago fechar. E o pior: nenhuma ave reclamava do sangue.
 
-Raukhar. Ninguém dizia esse nome perto de criança pequena. Não por superstição, mas por respeito ao medo certo. Rendar vira um apenas uma vez, de longe: o corpo pesado parado entre as samambaias, a crista erguida no dorso, as presas curvas para fora da mandíbula e os olhos amarelos, pequenos demais para o tamanho da cabeça, presos nele sem pressa nenhuma. Avara avisara e Veyr ignorara.
+Raukhar. Ninguém dizia esse nome perto de criança pequena. Calar o nome era respeito pelo medo certo. Rendar vira um apenas uma vez, de longe: o corpo pesado parado entre as samambaias, a crista erguida no dorso, as presas curvas para fora da mandíbula e os olhos amarelos, pequenos demais para o tamanho da cabeça, presos nele sem pressa nenhuma. Avara avisara e Veyr ignorara.
 
 Rendar avançou devagar e encontrou sangue antigo, uma flecha de fabricação Polar partida, marcas de luta, couro rasgado, uma fivela com a Raiz Polar e parte de uma haste de estandarte.
 
@@ -214,7 +214,7 @@ Mais adiante, num pequeno declive, encontrou o que restava de um manto, escuro, 
 
 Não encontrou o corpo de Veyr. O Raukhar raramente deixava um corpo inteiro.
 
-Rendar ajoelhou-se junto à fivela. Veyr desobedecera ao aviso de Avara. Rendar conhecia as marcas de Raukhar e não tinha dúvida de que a fera o matara, mesmo sem encontrar o corpo. Em Kaendar, a ausência do emissário já servira para condenar os Fendelar.
+Rendar ajoelhou-se junto à fivela. Veyr desobedecera ao aviso de Avara. Rendar conhecia as marcas de Raukhar e não tinha dúvida de que a fera o matara, mesmo sem encontrar o corpo.
 
 Velarim queimara porque alguém transformara o desaparecimento de um emissário numa acusação.
 
